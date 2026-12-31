@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 Nơi gửi khiếu nại
 
-Kết luận phân loại dựa trên [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) được khiếu nại theo lộ trình sẵn có, không thêm văn phòng, diễn đàn hay phí:
+Kết luận phân loại dựa trên [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) được khiếu nại theo lộ trình sẵn có, không thêm văn phòng, diễn đàn hay phí:
 
 - **Đối với hệ thống:** [CS-8.305 §7.4 Khiếu nại hồ sơ phân loại hệ thống](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **Đối với tổ chức:**

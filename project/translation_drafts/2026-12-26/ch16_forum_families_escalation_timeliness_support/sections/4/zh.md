@@ -23,7 +23,7 @@
  - 第4节内：[案件在场所间移转的方式](#ways-a-matter-moves-between-forums)（*场所间五种移动*）；[临时保护](#interim-protection)（*实体裁定前维持现状及多场所临时命令冲突协调*）；[对指定感知者路径的临时暂停](#interim-hold-on-a-named-sentients-pathway)（*具体核实事实、范围狭窄、限时、不影响当事人资格*）。
 - 参照：
   - [第六-B条：感知者地位裁定底线](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor)；
-  - [第三章——感知者地位裁定](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication)；
+  - [第三章——感知者地位裁定](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication)；
   - [第十七-B条](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)（*提请裁定的问题——协调裁定与一般原则*）；以及
   - [第二十九-A条](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)（*正义目标与范围*）至[第二十九-B条](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors)（*与第十四章 (反宪法不当行为认定)认定相关的复核保障*）。
 </details>

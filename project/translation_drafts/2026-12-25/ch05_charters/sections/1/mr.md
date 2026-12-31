@@ -26,7 +26,7 @@
 
 तीन अध्याय एक साखळी म्हणून काम करतात:
 
-- गठित पक्ष काय करण्याचा दावा करतो आणि काम करताना प्रत्येक पदावर कोण राहू शकतो ते सांगतो ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- गठित पक्ष काय करण्याचा दावा करतो आणि काम करताना प्रत्येक पदावर कोण राहू शकतो ते सांगतो ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - ती पदे कशी वेगळी ठेवावी ते सांगतो ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - प्रणालीचे आणि स्वतंत्रपणे संस्थेचे प्रमाणन करतो. प्रत्येक पदांचा वापर करणारी बंधनकारक कृती आहे. निष्कर्ष प्रणाली किंवा संस्थात्मक सनदेकडे परत पाठवतो. ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

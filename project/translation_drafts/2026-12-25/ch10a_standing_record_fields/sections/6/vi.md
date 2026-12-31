@@ -31,7 +31,7 @@ Phân tách nhiệm vụ tương xứng với lợi ích đáng kể liên quan,
 Trên Hồ sơ Địa vị như vậy:
 
 - **Ai có thể yêu cầu:**
-  - sinh thể có ý thức hành động một mình không cần nhóm, thể chế, [Hiến chương Hệ thống](definitions/systems_institutions_charters.md#defc-s911-system-charter) hay [Hiến chương Thể chế](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) để yêu cầu ghi đóng góp của mình. Khi đó:
+  - sinh thể có ý thức hành động một mình không cần nhóm, thể chế, [Hiến chương Hệ thống](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) hay [Hiến chương Thể chế](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) để yêu cầu ghi đóng góp của mình. Khi đó:
     - **Vị trí:**
       - **Ai yêu cầu:** Họ giữ vị trí khởi tạo theo yêu cầu của mình, với tư cách chủ thể và người yêu cầu.
       - **Tài liệu của họ:** Lời kể, nhật ký và ảnh của họ là đầu vào, không bao giờ là xác minh.
@@ -54,12 +54,12 @@ Trên Hồ sơ Địa vị như vậy:
     - **Bên không tham gia:** Người thụ hưởng, hàng xóm và bên khác cung cấp xác nhận làm tài liệu xác minh theo [Tiểu lõi 10-B §6.1 Nội dung Hồ sơ Tối thiểu](subcore_10.020_standing_assessment.md#61-minimum-record-contents).
     - **Nhật ký của nhóm:** Sinh thể có ý thức giữ nó là người ghi và nhân chứng theo [Tiểu lõi 10-B §8.1 Lời Người ghi là Đầu vào](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs).
   - bên lưu giữ của cơ quan dựa vào Hồ sơ nhập và giữ những gì cơ quan xác minh riêng đã xác minh:
-    - **Ai không được giữ vị trí nào:** Bên lưu giữ và cơ quan xác minh không được là người yêu cầu hay trong [Tuyến Kiểm soát Thực chất](definitions/governance_architecture.md#defa-s48-material-control-line) của họ.
+    - **Ai không được giữ vị trí nào:** Bên lưu giữ và cơ quan xác minh không được là người yêu cầu hay trong [Tuyến Kiểm soát Thực chất](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) của họ.
     - **Một cơ quan, hai vị trí:** Cùng cơ quan có thể giữ cả hai theo Bản đồ Vai trò Hiến chương đã công bố với bảo đảm độc lập có thể kiểm toán và phản đối.
     - **Không bao giờ cùng một bên:** Không cơ quan, bên lưu giữ hay sinh thể có ý thức nào được làm cả hai nhiệm vụ trên cùng Hồ sơ.
 - **Nhóm và vi phạm:**
   - địa vị của nhóm không chi phối yêu cầu của thành viên:
-    - **Nhóm không chính thức:** Nhóm không có [Hiến chương Hệ thống](definitions/systems_institutions_charters.md#defc-s911-system-charter) hay [Hiến chương Thể chế](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), hoặc hoàn toàn không là Thể chế, không ngăn thành viên.
+    - **Nhóm không chính thức:** Nhóm không có [Hiến chương Hệ thống](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) hay [Hiến chương Thể chế](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), hoặc hoàn toàn không là Thể chế, không ngăn thành viên.
     - **Mỗi người tham gia:** Có thể yêu cầu công nhận cá nhân cho việc làm trong hay ngoài nhóm.
     - **Hồ sơ bao quát gì:** Đóng góp của người tham gia chứ không phải địa vị nhóm.
     - **Ví dụ, nhóm may chăn:** Nhóm tặng chăn cho người tị nạn mới đến là mẫu. Mỗi người có thể yêu cầu Hồ sơ do cơ quan độc lập dựa vào nó xác minh, như cơ quan nhận chăn. Nhóm không cần Hiến chương Hệ thống hay Thể chế.
@@ -70,7 +70,7 @@ Trên Hồ sơ Địa vị như vậy:
         - **Video là đầu vào:** Sinh thể quay là nhân chứng. Cảnh quay là đầu vào, tự nó không bao giờ là xác minh và sự tồn tại của nó không tự mở gì ([Tiểu lõi 10-B §4.2 Im lặng là Mặc định](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
         - **Sinh thể trong video:** Họ là chủ thể. Họ được báo khi mở Hồ sơ và không được giữ vị trí nào ([Tiểu lõi 10-B §7.4 Không Tự Lưu giữ](subcore_10.020_standing_assessment.md#74-no-self-custody)).
       - **Vị trí:**
-        - **Vị trí xác minh:** Cơ quan độc lập có thẩm quyền công bố để dựa vào Hồ sơ, như cơ quan cấp phép hoặc an toàn địa phương, hay diễn đàn theo [Tiểu lõi 10-B §4.7 Ranh giới Diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary). Người quay và chủ quán bị loại nếu là người yêu cầu hoặc trong [Tuyến Kiểm soát Thực chất](definitions/governance_architecture.md#defa-s48-material-control-line) của người yêu cầu.
+        - **Vị trí xác minh:** Cơ quan độc lập có thẩm quyền công bố để dựa vào Hồ sơ, như cơ quan cấp phép hoặc an toàn địa phương, hay diễn đàn theo [Tiểu lõi 10-B §4.7 Ranh giới Diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary). Người quay và chủ quán bị loại nếu là người yêu cầu hoặc trong [Tuyến Kiểm soát Thực chất](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) của người yêu cầu.
         - **Nhập, lưu giữ và phản đối:** Bên lưu giữ riêng nhập và giữ Hồ sơ, phản đối đến Vị trí Phản đối hoặc diễn đàn theo [Tiểu lõi 10-B §4.7 Ranh giới Diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary), không về cơ quan xác minh.
 - **Rào cản tùy tiện:**
   - Đòi thể chế chính thức mà nhóm không chính thức không tiếp cận được xác minh, khi có cơ quan độc lập có thể dựa vào Hồ sơ, là mẫu rào cản tùy tiện ở [Chương Mười Một §3.2 Rào cản và Thông qua Năng lực](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), không là phân tách nhiệm vụ.

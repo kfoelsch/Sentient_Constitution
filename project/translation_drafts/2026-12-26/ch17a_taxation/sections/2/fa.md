@@ -26,9 +26,9 @@
 
 - دیباچه:
   - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این پرونده پشتیبانی می‌کند:
-    - [مشارکت](definitions/apex_participation_leg.md#participation): مالیات را مجالس منتخب جامعه آشکارا تعیین می‌کنند و هر مالیات‌دهنده می‌تواند خواسته را بفهمد و به آن اعتراض کند؛
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر مالیات و هر معافیت تصویب و ثبت می‌شود، هزینه آن تعیین می‌شود و درباره‌اش پاسخ داده می‌شود؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): وصولی کا حسابرسی ہوتا ہے، نفاذ قابل بازبینی ہے اور نتائج کی پیمائش اور اشاعت ہوتی ہے؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): مالیات را مجالس منتخب جامعه آشکارا تعیین می‌کنند و هر مالیات‌دهنده می‌تواند خواسته را بفهمد و به آن اعتراض کند؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر مالیات و هر معافیت تصویب و ثبت می‌شود، هزینه آن تعیین می‌شود و درباره‌اش پاسخ داده می‌شود؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): وصولی کا حسابرسی ہوتا ہے، نفاذ قابل بازبینی ہے اور نتائج کی پیمائش اور اشاعت ہوتی ہے؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این پرونده در خدمت آن‌هاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): مالیات هرگز به نیازهای بقای حس‌مندان نمی‌رسد و هزینه رعایت آن پایین نگه داشته می‌شود؛
     - [پیوستگی](core_00.000_preamble.md#continuity): درآمد پایدار، کافی و مشترک، نهادهای عمومی را فعال نگه می‌دارد؛

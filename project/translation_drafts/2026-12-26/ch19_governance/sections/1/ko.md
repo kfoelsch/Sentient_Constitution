@@ -12,7 +12,7 @@
 
 - 상위: 원칙: [제2장](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role)(2.040)의 통합 제약 체계, [제4장](core_04.000_rights_part_a.md#chapter-four-foundational-rights)(4.000)부터 [제4장 G부](core_04.060_rights_part_g.md)(4.060)까지의 기본권 최저 기준.
 - 하위: [§§3–7](#3-authorization-and-legitimacy-of-governing-authority)(이 장의 관리 책임과 집단 선택 요건), [§8](#8-continuity-of-public-functions-and-handover)(공공 기능의 연속성), [서브코어 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)(S10-B)의 일반 **기여, 위반 및 지위** 측정(기여 축과 위반 축, 모든 수치 영향 슬롯 포함), 해당 **위반 축 7, 8, 9번 슬롯** 판단에 대한 [제14장](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)의 최종 반헌법적 비위 지정.
-- 함께 읽기: [서브코어 3-A부터 3-C](subcore_03.010_definition_structure.md)(무결성, 추적, 검증), [제3장](core_03.000_definitions_home.md#chapter-three-foundational-definitions)(3.000)(정규 정의), [거버넌스 구조, 감독, 의존, 분권, 집중, 시장 구조 및 퇴출 경로 무결성](definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)(권한 배치, 감독 설계, 의존, 분권, 집중, 유인 경로 또는 퇴출 경로 분석이 준수에 실질적으로 영향을 줄 때 함께 적용하는 묶음).
+- 함께 읽기: [서브코어 3-A부터 3-C](subcore_03.010_definition_structure.md)(무결성, 추적, 검증), [제3장](core_03.000_definitions_home.md#chapter-three-foundational-definitions)(3.000)(정규 정의), [거버넌스 구조, 감독, 의존, 분권, 집중, 시장 구조 및 퇴출 경로 무결성](definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration)(권한 배치, 감독 설계, 의존, 분권, 집중, 유인 경로 또는 퇴출 경로 분석이 준수에 실질적으로 영향을 줄 때 함께 적용하는 묶음).
 </details>
 
 <br>

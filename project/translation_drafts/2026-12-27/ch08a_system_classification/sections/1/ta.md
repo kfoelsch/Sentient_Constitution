@@ -13,9 +13,9 @@
 
 - முந்தைய தொடர்பு: [எட்டாம் அத்தியாயம் அமைப்பு இணக்கச் சான்றளிப்பு](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [துணைப்பிரிவு 8-B அமைப்பு இணக்கச் சான்றளிப்பு மதிப்பீடு](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - இதனுடன் படிக்கவும்:
-  - [அபாயம்](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [கணிசமான தாக்கம்](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [சார்பு](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); மற்றும்
+  - [அபாயம்](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [கணிசமான தாக்கம்](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [சார்பு](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); மற்றும்
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*அமைப்பு வகைப்பாட்டு வழிமுறை*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [எட்டாம் அத்தியாயம் அமைப்பு இணக்கச் சான்றளிப்பு](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) மற்றும் [துணைப்பிரிவு 8-B — அமைப்பு இணக்கச் சான்றளிப்பு — மதிப்பீடு](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) ஆகியவை சான்றளிப்புக்கும் மறுஆய்வுக்கும் அமைப்பு வகைப்பாட்டைப் பயன்படுத்துகின்றன.
 - [மூன்றாம் அத்தியாயத்தின் அடிப்படை வரையறைகள்](core_03.000_definitions_home.md#chapter-three-foundational-definitions) என்பது *அபாயம்*, *கணிசமான தாக்கம்*, *சார்பு* ஆகியவற்றின் அதிகாரப்பூர்வ வரையறைகளைக் கொண்டுள்ளது. அந்தப் பொருள்களைப் பயன்படுத்தி அமைப்புகளை எவ்வாறு வகைப்படுத்துவது என்பதை இத்துணைப்பிரிவு நிர்ணயிக்கிறது.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*அமைப்பு வகைப்பாட்டு வழிமுறை*) வகைப்பாட்டைப் பதிவு செய்தல், வெளியிடுதல், தணிக்கை செய்தல், சவால் செய்தல் ஆகிய நடைமுறைகளை நிர்ணயிக்கிறது. [துறைக்குரிய கணிசத்தன்மை](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) பற்றிய சவால் இந்த வழியில் எவ்வாறு நடக்க வேண்டும் என்பதை §9 (*வகைப்பாட்டைச் சவால் செய்யும் எளிய நடைமுறை*) கூறுகிறது.
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*அமைப்பு வகைப்பாட்டு வழிமுறை*) வகைப்பாட்டைப் பதிவு செய்தல், வெளியிடுதல், தணிக்கை செய்தல், சவால் செய்தல் ஆகிய நடைமுறைகளை நிர்ணயிக்கிறது. [துறைக்குரிய கணிசத்தன்மை](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) பற்றிய சவால் இந்த வழியில் எவ்வாறு நடக்க வேண்டும் என்பதை §9 (*வகைப்பாட்டைச் சவால் செய்யும் எளிய நடைமுறை*) கூறுகிறது.
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*முக்கிய அமைப்புகளின் பொறுப்பாளர் பராமரிப்பு*) பொறுப்பாளரின் கடமைகளை நிர்ணயிக்கிறது. யார் பொறுப்பாளர் என்பதை [துணைப்பிரிவு 9-A §6 பொறுப்பாளராக வகைப்பாடு](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) தீர்மானிக்கிறது.
 
 **துணைப்பிரிவின் வரம்பு:** இதில் அடங்குபவை:

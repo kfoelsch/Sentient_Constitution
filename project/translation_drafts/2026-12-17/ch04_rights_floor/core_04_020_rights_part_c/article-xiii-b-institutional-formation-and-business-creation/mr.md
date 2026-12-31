@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - यासोबत वाचा: अध्याय तीन
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [मर्यादा](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [मर्यादा](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [अनुच्छेद III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [अनुच्छेद XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [अनुच्छेद XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [अनुच्छेद XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [अनुच्छेद XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- पुढील: [अनुच्छेद X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [अनुच्छेद XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- पुढील: [अनुच्छेद X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [अनुच्छेद XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यांकन · अनुपालन</span></strong></summary>
 
-- [प्रणाली निर्मिती](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [व्यवसाय निर्मिती](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [संवेदनक्षमतेचे वगळणे नाही](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [आवश्यकता](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [प्रमाणबद्धता](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [प्रणाली निर्मिती](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [व्यवसाय निर्मिती](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [संवेदनक्षमतेचे वगळणे नाही](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [आवश्यकता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [प्रमाणबद्धता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@
 
 **हक्क व त्याची अट:**
 
-- **संस्था आणि व्यवसाय निर्माण करण्याचा अधिकार:** प्रत्येक संज्ञ प्राण्याला [संवेदनक्षमतेचे वगळणे नाही](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) नुसार नवीन संस्था आणि व्यवसाय निर्माण, स्थापन, चालवण्याचा आणि विकसित करण्याचा अधिकार आहे. यात पुढील गोष्टी येतात:
+- **संस्था आणि व्यवसाय निर्माण करण्याचा अधिकार:** प्रत्येक संज्ञ प्राण्याला [संवेदनक्षमतेचे वगळणे नाही](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) नुसार नवीन संस्था आणि व्यवसाय निर्माण, स्थापन, चालवण्याचा आणि विकसित करण्याचा अधिकार आहे. यात पुढील गोष्टी येतात:
 
-  - [प्रणाली निर्मिती](definitions/collective_choice_and_association.md#defp-s25-system-creation) अंतर्गत परिभाषित गैर-व्यावसायिक संस्था — शैक्षणिक, सांस्कृतिक, वैज्ञानिक, परस्पर-सहाय्य, समुदायाधारित, सामायिक संसाधनांचे शासन, आणि तुल्य स्वरूपे; आणि
+  - [प्रणाली निर्मिती](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) अंतर्गत परिभाषित गैर-व्यावसायिक संस्था — शैक्षणिक, सांस्कृतिक, वैज्ञानिक, परस्पर-सहाय्य, समुदायाधारित, सामायिक संसाधनांचे शासन, आणि तुल्य स्वरूपे; आणि
 
-  - [व्यवसाय निर्मिती](definitions/collective_choice_and_association.md#defp-s22-business-creation) अंतर्गत परिभाषित व्यावसायिक उपक्रम — एकल मालकी, भागीदारी, निगम, व्यावसायिक सहकारी संस्था, प्लॅटफॉर्म-आधारित व्यवसाय आणि तुल्य स्वरूपे; त्यांची निर्मिती व संचालनासाठी आवश्यक भांडवल-प्रवेश, बाजार-प्रवेश आणि परवाना मार्गांसह.
+  - [व्यवसाय निर्मिती](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) अंतर्गत परिभाषित व्यावसायिक उपक्रम — एकल मालकी, भागीदारी, निगम, व्यावसायिक सहकारी संस्था, प्लॅटफॉर्म-आधारित व्यवसाय आणि तुल्य स्वरूपे; त्यांची निर्मिती व संचालनासाठी आवश्यक भांडवल-प्रवेश, बाजार-प्रवेश आणि परवाना मार्गांसह.
 
   हा अधिकार नवीन संस्था अस्तित्वात आणण्याचा आहे; आधीच अस्तित्वात असलेल्यांत भाग घेण्यापुरता नाही.
 
@@ -78,7 +78,7 @@
 
   - हेतू संस्थापक किंवा धारकाच्या पडताळण्याजोग्या वर्तनावर, संचालन पक्षाच्या रचनेवर व नियंत्रणावर, बक्षिसांवर आणि संवेदनक्षम जीवाच्या विधानांवर ठरतो. इतर हानी किंवा निषिद्ध भेदभावास पात्र असल्याचे पडताळलेले विधान, आवाहन किंवा योजना अध्याय दोन §7.5 नुसार हानीच्या हेतूचा पुरावा आहे. धार्मिक, राजकीय किंवा वैचारिक नाव काहीही असले तरी विधान काय सांगते, मागते किंवा करते ते पाहिले जाते. केवळ विश्वास किंवा सदस्यत्व विरोधात जात नाही, तसेच निव्वळ सद्हेतूचे विधान बाजूने जात नाही. विधानांचे संरक्षण अध्याय पाच §7 मध्ये आहे. [अनुच्छेद VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **मर्यादा:** निर्मिती हक्काच्या मर्यादा संविधानाचे निर्बंध मोडण्यासाठी, हानी किंवा उद्देश, नियंत्रण वा हितसंबंधांबाबत फसवणुकीने सुरक्षितता किंवा सत्य दुर्बल करण्यासाठी, अथवा अध्याय दोन §11 च्या बाजाररचनेविरुद्ध सत्ता केंद्रित करण्यासाठी रचलेल्या संस्था व व्यवसायांना वगळतात. [मर्यादा](definitions/collective_choice_and_association.md#creation-rights-limits) · [मर्यादा](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **मर्यादा:** निर्मिती हक्काच्या मर्यादा संविधानाचे निर्बंध मोडण्यासाठी, हानी किंवा उद्देश, नियंत्रण वा हितसंबंधांबाबत फसवणुकीने सुरक्षितता किंवा सत्य दुर्बल करण्यासाठी, अथवा अध्याय दोन §11 च्या बाजाररचनेविरुद्ध सत्ता केंद्रित करण्यासाठी रचलेल्या संस्था व व्यवसायांना वगळतात. [मर्यादा](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [मर्यादा](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **आडमार्गाने नकार निषिद्ध:** हा अधिकार पुढील मार्गांनी निष्फळ करता येणार नाही:
 
@@ -110,13 +110,13 @@ XIII-A चे अडथळे इतरांना लॉक न पोहो�
 
   - सभा आणि संघटना **अनुच्छेद XII-A** अंतर्गत येतात;
 
-  - विद्यमान उत्पादन प्रणालीतील कामगार संघटना **अनुच्छेद III-C** अंतर्गत [सामूहिक संघटन](definitions/collective_choice_and_association.md#defp-s23-collective-organization) द्वारे येते; आणि
+  - विद्यमान उत्पादन प्रणालीतील कामगार संघटना **अनुच्छेद III-C** अंतर्गत [सामूहिक संघटन](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization) द्वारे येते; आणि
 
-  - निर्माण केलेली संस्था किंवा व्यवसाय इतरांवर महत्त्वपूर्ण परिणाम करताच **अनुच्छेद X-C** आणि **XIV** मधील प्रभावित पक्षांचे अधिकार लागू होतात. [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - निर्माण केलेली संस्था किंवा व्यवसाय इतरांवर महत्त्वपूर्ण परिणाम करताच **अनुच्छेद X-C** आणि **XIV** मधील प्रभावित पक्षांचे अधिकार लागू होतात. [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 अनुच्छेद X-C · XIV
 
-**अंमलबजावणी:** नोंदणी, प्रणाली किंवा संस्थात्मक सनद स्वीकारणे, वित्तीय वागणूक, दायित्व, प्रतिभूती नियमन व विसर्जन मार्ग अध्याय तेवीसच्या समावेशन शिस्तीनुसार अंमलबजावणी मजकुरावर सोडले आहेत. XIII-A चे तीन अडथळे, तयारीची प्रतीक्षा, XIII-C चे पुनर्प्रमाणन आणि XIII-D चा परवाना व मंजुरी यांपलीकडे हक्क मर्यादित करता येत नाही. [प्रणाली सनद](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [संस्थात्मक सनद](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**अंमलबजावणी:** नोंदणी, प्रणाली किंवा संस्थात्मक सनद स्वीकारणे, वित्तीय वागणूक, दायित्व, प्रतिभूती नियमन व विसर्जन मार्ग अध्याय तेवीसच्या समावेशन शिस्तीनुसार अंमलबजावणी मजकुरावर सोडले आहेत. XIII-A चे तीन अडथळे, तयारीची प्रतीक्षा, XIII-C चे पुनर्प्रमाणन आणि XIII-D चा परवाना व मंजुरी यांपलीकडे हक्क मर्यादित करता येत नाही. [प्रणाली सनद](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [संस्थात्मक सनद](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - अनुच्छेद XIII-A · XIII-C · XIII-D
 

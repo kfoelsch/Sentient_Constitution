@@ -10,8 +10,8 @@
 
 هر سنجه به‌طور پیوسته فاصله اقتصاد از وضعیت عادی را اندازه می‌گیرد.
 
-- **ملی:** [سنجه اقتصادی ملی](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) کل پذیرنده را پوشش می‌دهد، چه خود را ملت بنامد چه نه.
-- **منطقه‌ای:** [سنجه اقتصادی منطقه‌ای](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) یک منطقه را با وضعیت عادی خودش می‌سنجد. هر پذیرنده دارای منطقه برای هر یک سنجه‌ای نگه می‌دارد.
+- **ملی:** [سنجه اقتصادی ملی](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) کل پذیرنده را پوشش می‌دهد، چه خود را ملت بنامد چه نه.
+- **منطقه‌ای:** [سنجه اقتصادی منطقه‌ای](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) یک منطقه را با وضعیت عادی خودش می‌سنجد. هر پذیرنده دارای منطقه برای هر یک سنجه‌ای نگه می‌دارد.
 
 سه نشان یکسان مقیاس هر سنجه را می‌سازند.
 

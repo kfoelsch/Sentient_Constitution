@@ -31,7 +31,7 @@ La séparation des devoirs est proportionnée à l’enjeu matériel, non à la 
 Sur un tel Registre du statut :
 
 - **Qui peut le demander :**
-  - un être conscient agissant seul n’a besoin ni de groupe, ni d’institution, ni de [Charte de Système](definitions/systems_institutions_charters.md#defc-s911-system-charter) ni de [Charte institutionnelle](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) pour demander l’enregistrement de sa contribution. Dans ce cas :
+  - un être conscient agissant seul n’a besoin ni de groupe, ni d’institution, ni de [Charte de Système](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) ni de [Charte institutionnelle](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) pour demander l’enregistrement de sa contribution. Dans ce cas :
     - **Sièges :**
       - **Qui demande :** Il occupe le siège initiateur sur sa demande, comme sujet et demandeur.
       - **Ses éléments propres :** Son récit, ses journaux et photos sont des données, jamais une vérification.
@@ -54,12 +54,12 @@ Sur un tel Registre du statut :
     - **Non-participants :** Bénéficiaires, voisins et autres non-participants fournissent des attestations comme éléments de vérification selon [Sous-noyau 10-B §6.1 Contenu minimal du registre](subcore_10.020_standing_assessment.md#61-minimum-record-contents).
     - **Journal du groupe :** L’être conscient qui l’a tenu est le rédacteur et un témoin selon [Sous-noyau 10-B §8.1 Les déclarations du rédacteur sont des données](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs).
   - le gardien de l’organisme utilisateur inscrit et garde ce qu’une autorité vérificatrice distincte a vérifié :
-    - **Qui ne peut occuper aucun siège :** Ni le gardien ni l’autorité vérificatrice ne peuvent être demandeurs ou dans la [Ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line) d’un demandeur.
+    - **Qui ne peut occuper aucun siège :** Ni le gardien ni l’autorité vérificatrice ne peuvent être demandeurs ou dans la [Ligne de contrôle matériel](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) d’un demandeur.
     - **Un organisme, deux sièges :** Le même organisme peut accueillir les deux selon une Carte des rôles de Charte publiée, avec garanties d’indépendance auditables et contestables.
     - **Jamais le même :** Aucune autorité, gardien ou être conscient ne peut accomplir les deux devoirs sur le même Registre.
 - **Groupes et violations :**
   - le statut du groupe ne conditionne pas la demande d’un membre :
-    - **Groupes informels :** Un groupe sans [Charte de Système](definitions/systems_institutions_charters.md#defc-s911-system-charter) ni [Charte institutionnelle](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), ou qui n’est pas une Institution, ne bloque pas ses membres.
+    - **Groupes informels :** Un groupe sans [Charte de Système](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) ni [Charte institutionnelle](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), ou qui n’est pas une Institution, ne bloque pas ses membres.
     - **Chaque participant :** Peut demander reconnaissance comme demandeur individuel pour le travail dans ou hors du groupe.
     - **Portée du Registre :** Il concerne la contribution du participant et non le statut du groupe.
     - **Exemple, cercle de matelassage :** Un cercle donnant des courtepointes à des réfugiés nouvellement arrivés illustre le cas. Chaque membre peut demander un Registre vérifié par un organisme indépendant qui s’y fie, comme l’agence recevant les couvertures. Le cercle n’a besoin d’aucune Charte de Système ou institutionnelle.
@@ -70,7 +70,7 @@ Sur un tel Registre du statut :
         - **La vidéo est une donnée :** L’être qui a filmé est témoin. La vidéo est une donnée et jamais une vérification en soi, et sa seule existence n’ouvre rien ([Sous-noyau 10-B §4.2 Le silence est la règle par défaut](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
         - **L’être dans la vidéo :** Il est le sujet. Il est avisé de l’ouverture d’un Registre et ne peut occuper aucun siège ([Sous-noyau 10-B §7.4 Pas d’autogarde](subcore_10.020_standing_assessment.md#74-no-self-custody)).
       - **Sièges :**
-        - **Siège de vérification :** Un organisme indépendant ayant autorité publiée pour se fonder sur le Registre, comme un organisme local de licences ou de sécurité, ou un forum selon [Sous-noyau 10-B §4.7 Limite du forum](subcore_10.020_standing_assessment.md#47-forum-boundary). L’être qui a filmé et le propriétaire du bar en sont exclus si l’un est demandeur ou dans la [Ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line) d’un demandeur.
+        - **Siège de vérification :** Un organisme indépendant ayant autorité publiée pour se fonder sur le Registre, comme un organisme local de licences ou de sécurité, ou un forum selon [Sous-noyau 10-B §4.7 Limite du forum](subcore_10.020_standing_assessment.md#47-forum-boundary). L’être qui a filmé et le propriétaire du bar en sont exclus si l’un est demandeur ou dans la [Ligne de contrôle matériel](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) d’un demandeur.
         - **Inscription, garde et contestation :** Un gardien distinct inscrit et garde le Registre, et la contestation va au Siège de contestation ou à un forum selon [Sous-noyau 10-B §4.7 Limite du forum](subcore_10.020_standing_assessment.md#47-forum-boundary), sans retour à l’organisme vérificateur.
 - **Exclusion arbitraire :**
   - Une exigence de vérification par une institution formelle inaccessible à un groupe informel, lorsqu’un organisme indépendant peut se fonder sur le Registre, est le modèle d’exclusion arbitraire de [Chapitre Onze §3.2 Seuils de compétence et autorisations](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), pas une séparation des devoirs.

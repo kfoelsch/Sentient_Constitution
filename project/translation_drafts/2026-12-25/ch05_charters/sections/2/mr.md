@@ -15,9 +15,9 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad):
-    - [सहभाग](definitions/apex_participation_leg.md#participation): प्रभावित जीव अवलंबून राहण्यापूर्वी मर्यादा वाचू शकतात.
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): प्रत्येक भूमिका नाव दिलेल्या पदधारकाकडे असून तो जबाबदार असतो.
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): समीक्षक कृती आणि वचन यांची तुलना करतात.
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): प्रभावित जीव अवलंबून राहण्यापूर्वी मर्यादा वाचू शकतात.
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रत्येक भूमिका नाव दिलेल्या पदधारकाकडे असून तो जबाबदार असतो.
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): समीक्षक कृती आणि वचन यांची तुलना करतात.
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims):
     - [भरभराट](core_00.000_preamble.md#flourishing): जीव प्रकाशित मर्यादा पाळणाऱ्या प्रणाली व संस्थांवर विसंबू शकतात.
     - [सातत्य](core_00.000_preamble.md#continuity): लिखित मर्यादा वाढताना प्रणाली किंवा संस्थेला व्याप्तीत ठेवतात.

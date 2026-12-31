@@ -25,9 +25,9 @@
 
 - ప్రస్తావన:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైల్ మోసే అంశాలు:
-    - [భాగస్వామ్యం](definitions/apex_participation_leg.md#participation): అనధికారిక, వేతనంలేని పని అధికారిక అర్హతతో సమాన ప్రమాణంలో నిలుస్తుంది;
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): ప్రతి బరువు, అనుమతి ఫలితం ఆధారాన్ని, ఎవరు సవాలు చేయగలరో చూపుతుంది;
-    - [సమయబద్ధత](definitions/apex_timeliness_leg.md#timeliness): బరువులు మానవ అనుమతి కోసం వేచి ఉండకుండా స్వయంచాలకంగా లెక్కిస్తారు;
+    - [భాగస్వామ్యం](definitions/subcore_03.apex_participation_leg.md#participation): అనధికారిక, వేతనంలేని పని అధికారిక అర్హతతో సమాన ప్రమాణంలో నిలుస్తుంది;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి బరువు, అనుమతి ఫలితం ఆధారాన్ని, ఎవరు సవాలు చేయగలరో చూపుతుంది;
+    - [సమయబద్ధత](definitions/subcore_03.apex_timeliness_leg.md#timeliness): బరువులు మానవ అనుమతి కోసం వేచి ఉండకుండా స్వయంచాలకంగా లెక్కిస్తారు;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైల్ సేవ చేసే రెండు లక్ష్యాలు:
     - [వికాసం](core_00.000_preamble.md#flourishing): సెంటియెంట్లు అనవసర అడ్డంకులు లేకుండా సిద్ధమైన పాత్రలను చేరుతారు;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): ఇతరులు ఆధారపడే పాత్రలను సిద్ధమైన సెంటియెంట్లు నిర్వహిస్తారు.

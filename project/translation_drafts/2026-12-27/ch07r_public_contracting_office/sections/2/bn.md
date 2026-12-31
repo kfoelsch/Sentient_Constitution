@@ -26,7 +26,7 @@
 
 - প্রস্তাবনা:
   - [দুটি মৌলিক প্রশ্ন](core_00.000_preamble.md#two-fundamental-questions): সরকারি অর্থকে সৎ সরবরাহে পুরস্কৃত করতে হবে, অতিরিক্ত ব্যয় বা ত্রুটির জন্য কখনো নয়;
-  - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): [জবাবদিহি](definitions/apex_accountability_leg.md#accountability) ও [তদারকি](definitions/apex_oversight_leg.md#oversight), কারণ প্রতিটি দরপত্রের নম্বর, পরিবর্তন আদেশ ও মানের ফল প্রকাশ্য থাকে;
+  - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability) ও [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight), কারণ প্রতিটি দরপত্রের নম্বর, পরিবর্তন আদেশ ও মানের ফল প্রকাশ্য থাকে;
 - দ্বিতীয় অধ্যায়ের নীতি:
   - [বাজার কাঠামো](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [দ্বিতীয় অধ্যায় §19.1.1 প্রণোদনার যা করা উচিত](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

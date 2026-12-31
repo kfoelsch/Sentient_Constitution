@@ -13,9 +13,9 @@
 
 - 上游: [第八章 系统一致性认证](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [子核心8-B 系统一致性认证评估](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - 参照阅读:
-  - [风险](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [重大影响](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [依赖](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); 以及
+  - [风险](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [重大影响](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [依赖](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); 以及
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*系统分类机制*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [第八章 系统一致性认证](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) 以及 [子核心8-B — 系统一致性认证 — 评估](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) 将系统分类用于认证与审查。
 - [第三章 基础定义](core_03.000_definitions_home.md#chapter-three-foundational-definitions) 规定以下正式定义： *风险*, *重大影响*, 以及 *依赖*; 本子核心规定如何运用这些含义对系统分类。
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*系统分类机制*) 规定记录、披露、审计和质疑分类的程序。 §9 (*简易分类质疑程序*) 规定有关以下事项的质疑如何处理： [领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) 。
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*系统分类机制*) 规定记录、披露、审计和质疑分类的程序。 §9 (*简易分类质疑程序*) 规定有关以下事项的质疑如何处理： [领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) 。
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*关键系统管理*) 规定管理者义务。 [子核心9-A §6 作为管理者的分类](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) 决定谁是管理者。
 
 **子核心范围：** 本子核心涵盖：

@@ -16,7 +16,7 @@
   - [துணைப்பகுதி 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B), [அத்தியாயம் பதினான்கு](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) ஆகியவை மூலப் பொறுப்பாளர்கள்.
 - பின்தொடர்வது: ஆய்வுச் செயலாக்க முறைக்கான செயலாக்க உரை.
 - இவற்றுடன் படிக்கவும்:
-  - [அதிகார அடுக்கும் உள் படிநிலையும்](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [அதிகார அடுக்கும் உள் படிநிலையும்](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [அத்தியாயம் ஒன்று — அரசியலமைப்புப் பொறுப்புப் பதிவேடு](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
   - மாற்றப் பாதை மற்றும் இணைப்பு குறித்து [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md);
   - இட வகைப்பாட்டை மீண்டும் செய்யாத நடைமுறைச் சோதனைகளுக்கு [அத்தியாயம் இருபத்திரண்டு](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000).

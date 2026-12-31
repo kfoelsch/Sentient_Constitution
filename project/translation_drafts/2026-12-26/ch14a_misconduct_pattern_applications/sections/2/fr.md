@@ -25,8 +25,8 @@ La capture, la manipulation des preuves et la domination des marchés ou de l’
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers couverts par ce fichier :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : les formes répétées d’attaque reçoivent une réponse cohérente ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : les examinateurs reconnaissent un même schéma de la même manière ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : les formes répétées d’attaque reçoivent une réponse cohérente ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : les examinateurs reconnaissent un même schéma de la même manière ;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : les deux objectifs servis par ce fichier :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les sentients sont protégés de tactiques qui se répéteraient autrement ;
     - [Continuité](core_00.000_preamble.md#continuity) : reconnaître tôt les schémas empêche l’érosion des protections ;

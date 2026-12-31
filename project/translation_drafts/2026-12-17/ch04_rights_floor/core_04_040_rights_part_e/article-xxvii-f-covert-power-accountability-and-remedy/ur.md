@@ -17,9 +17,9 @@ status: AI-assisted draft; requires human review
 +<details>
 +<summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
 +
-+- [قابلِ آڈٹ ہونا](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-+- [ظلم](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-+- [تلافی اور ازالہ](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
++- [قابلِ آڈٹ ہونا](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
++- [ظلم](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
++- [تلافی اور ازالہ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
 +
 +</details>
 +
@@ -54,7 +54,7 @@ status: AI-assisted draft; requires human review
 +  - ازالہ۔
 +
 +  جب اہم آئینی خلاف ورزی ثابت ہو تو تلافی ناکام بنانے کے لیے رازداری استعمال نہیں کی جا سکتی۔
-+- **ممکنہ ظلم کی لازمی اطلاع:** کوئی رکن، افسر، ٹھیکیدار، آپریٹر یا نگرانی کا جائزہ لینے والا جو خفیہ، انٹیلی جنس یا سلامتی کے آپریشن سے متعلق [ظلم](definitions/harm_and_proportionality.md#defa13-cruelty)، تشدد، یا جبری بدسلوکی دیکھے یا شبہ کرنے کی قابلِ اعتبار وجہ رکھتا ہو، اسے ممکنہ خلاف ورزی کے طور پر فوراً عملی کمان کے سلسلے سے باہر کسی آزاد نگران ادارے یا فورم کو اطلاع دے گا۔ درجہ بندی یا رازداری کے احکامات ایسی اطلاع روکنے کا جواز کبھی نہیں بنتے، اور اطلاع دینے والی باشعور ہستی کو [محفوظ اطلاع (انکشافِ بدعنوانی)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) کے تحت تحفظ حاصل ہے۔
++- **ممکنہ ظلم کی لازمی اطلاع:** کوئی رکن، افسر، ٹھیکیدار، آپریٹر یا نگرانی کا جائزہ لینے والا جو خفیہ، انٹیلی جنس یا سلامتی کے آپریشن سے متعلق [ظلم](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty)، تشدد، یا جبری بدسلوکی دیکھے یا شبہ کرنے کی قابلِ اعتبار وجہ رکھتا ہو، اسے ممکنہ خلاف ورزی کے طور پر فوراً عملی کمان کے سلسلے سے باہر کسی آزاد نگران ادارے یا فورم کو اطلاع دے گا۔ درجہ بندی یا رازداری کے احکامات ایسی اطلاع روکنے کا جواز کبھی نہیں بنتے، اور اطلاع دینے والی باشعور ہستی کو [محفوظ اطلاع (انکشافِ بدعنوانی)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) کے تحت تحفظ حاصل ہے۔
 +
 +---
 +

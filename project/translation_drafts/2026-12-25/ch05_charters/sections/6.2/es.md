@@ -9,7 +9,7 @@
 
 El Capítulo Seis establece las pruebas; el mapa solo registra quién ocupa cada puesto:
 
-- **[Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line):** la cadena real de poder alrededor de un acto. La parte cuyo acto se examina es quien lo inicia, o aquella cuyo acto se verifica, impugna o registra. Esa parte controla un puesto cuando, para ese acto, puede dirigir, revocar, recompensar, sancionar o destituir a la persona titular, o retrasar su trabajo. Las personas sencientes, oficinas y sistemas que pueden hacerlo forman la Línea de Control Material de esa parte para el acto.
+- **[Línea de Control Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line):** la cadena real de poder alrededor de un acto. La parte cuyo acto se examina es quien lo inicia, o aquella cuyo acto se verifica, impugna o registra. Esa parte controla un puesto cuando, para ese acto, puede dirigir, revocar, recompensar, sancionar o destituir a la persona titular, o retrasar su trabajo. Las personas sencientes, oficinas y sistemas que pueden hacerlo forman la Línea de Control Material de esa parte para el acto.
 
 - **Independencia:** el puesto que revisa un acto no es independiente si la parte cuyo acto se examina puede controlarlo ([6 §4](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)). Por lo tanto, el mapa debe ubicar el Puesto de Registro, el Puesto de Impugnación y cada Puesto de Verificación o Autorización fuera de la Línea de Control Material de esa parte. La parte tampoco puede cambiar por sí sola quién ocupa esos puestos ([§6.5](#65-changing-seat-rules-and-seat-holders)).
 

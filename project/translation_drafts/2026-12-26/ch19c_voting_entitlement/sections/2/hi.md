@@ -27,9 +27,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल से संबंधित पक्ष:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): गंभीर कदाचार प्रतिपूर्ति तक मूल स्वर रोक सकता है;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): स्वर की हर पाबंदी व्यक्तिगत और समीक्षा योग्य है;
-    - [Participation](definitions/apex_participation_leg.md#participation): हर निवासी संवेदनशील प्राणी मूल प्रश्नों पर समान भार से मत देता है;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): गंभीर कदाचार प्रतिपूर्ति तक मूल स्वर रोक सकता है;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): स्वर की हर पाबंदी व्यक्तिगत और समीक्षा योग्य है;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): हर निवासी संवेदनशील प्राणी मूल प्रश्नों पर समान भार से मत देता है;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह फ़ाइल सेवा करती है:
     - [Flourishing](core_00.000_preamble.md#flourishing): प्राणियों की उन नियमों में वास्तविक राय है जिनके तहत वे रहते हैं;
     - [Continuity](core_00.000_preamble.md#continuity): सत्ता वालों को जमाने के लिए मतदाता समूह नहीं बदला जा सकता;

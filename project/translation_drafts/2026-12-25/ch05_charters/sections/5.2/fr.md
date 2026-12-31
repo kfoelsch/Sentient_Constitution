@@ -7,4 +7,4 @@
 
 #### 5.2 Renvois de Charte
 
-Une Charte de système ou une Charte institutionnelle peut renvoyer à un autre document ou à une disposition publiée (ensemble de règles, Carte des rôles de la Charte, Charte de système) au lieu de les recopier. Chaque renvoi de ce type est un [Renvoi de Charte](definitions/systems_institutions_charters.md#defc-s91-charter-pointer). Il doit aboutir à un document publié, en vigueur et à jour. Un Renvoi de Charte inactif ou périmé équivaut à un élément manquant.
+Une Charte de système ou une Charte institutionnelle peut renvoyer à un autre document ou à une disposition publiée (ensemble de règles, Carte des rôles de la Charte, Charte de système) au lieu de les recopier. Chaque renvoi de ce type est un [Renvoi de Charte](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer). Il doit aboutir à un document publié, en vigueur et à jour. Un Renvoi de Charte inactif ou périmé équivaut à un élément manquant.

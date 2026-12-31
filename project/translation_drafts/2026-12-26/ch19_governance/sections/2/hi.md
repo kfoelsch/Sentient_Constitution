@@ -16,10 +16,10 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस अध्याय के आधार स्तंभ:
-    - [Participation](definitions/apex_participation_leg.md#participation): शासितों की राय हो कि उन पर कौन और कैसे शासन करे;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): शासन शक्ति अर्जित और कायम रखनी तथा उसका जवाब देना होगा;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): वैधता समीक्षा के लिए खुली है, केवल दावा पर्याप्त नहीं;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): अधिकार समय पर समाप्त या नवीकृत होता है, सदा नहीं रहता;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): शासितों की राय हो कि उन पर कौन और कैसे शासन करे;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): शासन शक्ति अर्जित और कायम रखनी तथा उसका जवाब देना होगा;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): वैधता समीक्षा के लिए खुली है, केवल दावा पर्याप्त नहीं;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): अधिकार समय पर समाप्त या नवीकृत होता है, सदा नहीं रहता;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह अध्याय सेवा करता है:
     - [Flourishing](core_00.000_preamble.md#flourishing): शासन शक्ति प्राणियों के लिए है, उन पर नहीं;
     - [Continuity](core_00.000_preamble.md#continuity): वैध शासन साझा तंत्रों को पीढ़ियों तक स्थिर रखता है;

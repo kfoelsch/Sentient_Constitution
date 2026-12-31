@@ -25,9 +25,9 @@
 
 - पूर्वकथन:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): ये अंग यह फ़ाइल आगे बढ़ाती है:
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): अनौपचारिक और अवैतनिक काम उसी मानक पर मानदंड पूरा करता है जिस पर औपचारिक प्रमाणपत्र;
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): हर भार और मंज़ूरी परिणाम बताता है कि वह किस पर आधारित है और कौन उसे चुनौती दे सकता है;
-    - [समयबद्धता](definitions/apex_timeliness_leg.md#timeliness): भार स्वतः गिने जाते हैं, हस्तचालित मंज़ूरी की प्रतीक्षा नहीं होती;
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): अनौपचारिक और अवैतनिक काम उसी मानक पर मानदंड पूरा करता है जिस पर औपचारिक प्रमाणपत्र;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): हर भार और मंज़ूरी परिणाम बताता है कि वह किस पर आधारित है और कौन उसे चुनौती दे सकता है;
+    - [समयबद्धता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): भार स्वतः गिने जाते हैं, हस्तचालित मंज़ूरी की प्रतीक्षा नहीं होती;
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य जिनकी यह फ़ाइल सेवा करती है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): संवेदनशील प्राणी अनावश्यक बाधाओं के बिना उन भूमिकाओं तक पहुँचते हैं जिनके लिए तैयार हैं;
     - [निरंतरता](core_00.000_preamble.md#continuity): जिन भूमिकाओं पर अन्य निर्भर हैं उन्हें तैयार संवेदनशील प्राणी निभाते हैं।

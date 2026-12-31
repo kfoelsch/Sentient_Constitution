@@ -7,7 +7,7 @@
 
 ### వ్యాసం XXXII: రాజ్యాంగ పరిణామం, స్థిరపరచకపోవడం
 
-<strong><span style="color: #2563eb;">నిర్వచనం:</span></strong> [పాలన](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">నిర్వచనం:</span></strong> [పాలన](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *సరళంగా చెప్పాలంటే: మనల్ని మనం పాలించుకునే విధానం శాశ్వతంగా ఒకచోటే నిలిచిపోకుండా ఉండేందుకు **వ్యాసం XXXII** కనీస ప్రమాణాన్ని నిర్దేశిస్తుంది. ఎవరు నిర్ణయిస్తారు, సజ్ఞ జీవులు ఎలా పాల్గొంటారు, ఓట్లకు ఎలా బరువు కేటాయిస్తారు, డబ్బు ఎలా ప్రవహిస్తుంది అనే నియమాలు రాజ్యాంగానికి ఇంకా సేవ చేస్తున్నాయని నిరంతరం నిరూపించుకోవాలి—అవి పాతవి, పరిచితమైనవి లేదా అధికారంలో ఉన్నవారికి అనుకూలమైనవి కాబట్టి గడ్డకట్టకూడదు. రాజ్యాంగమే పరిణామం చెందితే, ఆ మార్పు బహిరంగంగా, పేర్కొన్న కారణాలతో జరగాలి—అత్యవసరపు అడ్డదారుల ద్వారా లేదా దాచిన అమలు ఉపాయాలతో కాదు. పట్టు, మినహాయింపు లేదా వైఫల్య సంకేతాలు కనబడగానే సమీక్ష వేగవంతం కావాలి.*
 

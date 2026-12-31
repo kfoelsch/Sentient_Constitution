@@ -16,8 +16,8 @@ Bảo vệ thường mất đi qua từng bước nhỏ như định nghĩa hẹ
 
 - Lời mở đầu:
   - [Bộ bốn hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành tố chương này thực hiện:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mọi thay đổi làm yếu bảo đảm đều phải được phát hiện và biện minh;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): mọi thay đổi được so với điều Hiến pháp bảo đảm;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mọi thay đổi làm yếu bảo đảm đều phải được phát hiện và biện minh;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): mọi thay đổi được so với điều Hiến pháp bảo đảm;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu chương này phục vụ:
     - [Phồn thịnh](core_00.000_preamble.md#flourishing): không được âm thầm bỏ bảo vệ mà chủ thể có cảm nhận dựa vào;
     - [Tính liên tục](core_00.000_preamble.md#continuity): bảo đảm tồn tại qua thời gian và thay đổi quyền lực;

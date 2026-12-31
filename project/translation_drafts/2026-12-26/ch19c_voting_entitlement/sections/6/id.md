@@ -23,7 +23,7 @@ Makhluk berperasaan bergabung dengan pemilih dengan syarat yang sama seperti sem
 
 - **Masa tinggal:** Makhluk berperasaan masuk pemilih **suara tata kelola**, termasuk **Pilihan Konstitusional Mendasar**, setelah **masa tinggal** satu tahun terus-menerus.
   - **Yang dihitung:**
-    - Makhluk berperasaan tinggal selama menjadi subjek berbeda menurut definisi Bab Tiga [Makhluk Berperasaan](definitions/sentience_and_personhood.md#defp17-sentient) dan anggota komunitas yang berhak memilih, menurut aturan pemilih terbitan [Bab Sembilan belas §6.2 Catatan, Gerbang, dan Netralitas Metode](core_18.000_governance.md#62-records-gates-and-method-neutrality).
+    - Makhluk berperasaan tinggal selama menjadi subjek berbeda menurut definisi Bab Tiga [Makhluk Berperasaan](definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient) dan anggota komunitas yang berhak memilih, menurut aturan pemilih terbitan [Bab Sembilan belas §6.2 Catatan, Gerbang, dan Netralitas Metode](core_18.000_governance.md#62-records-gates-and-method-neutrality).
     - Masa tinggal berjalan sejak kelahiran atau penciptaan di komunitas, sejak bergabung, atau bagi cabang sejak memilih menjadi berbeda. Makhluk yang bergabung mempertahankan tanggal lebih awal dari keduanya.
     - Waktu di komunitas sebelum mengadopsi Konstitusi ini dihitung.
   - **Sama bagi semua:**
@@ -31,6 +31,6 @@ Makhluk berperasaan bergabung dengan pemilih dengan syarat yang sama seperti sem
     - Ini hanya masa tunggu. Ia tidak menunda, mempersempit, atau mensyaratkan hak lain, termasuk suara pemangku kepentingan berbobot kepentingan, dan makhluk dilindungi Landasan Hak Bab Empat sejak awal.
 - **Satu subjek, satu suara:** Tiap subjek berbeda memiliki satu suara. Berjalan di lebih dari satu tempat atau bertindak melalui cabang tidak menambah suara.
 - **Perlindungan dahulu, penghitungan sebelum memilih:** Entitas yang status keberperasaan atau jumlah subjeknya masih diputus menurut **Pasal VI-B** (*Batas Adjudikasi Status Kesadaran*) dilindungi Landasan Hak Bab Empat sejak awal. Ia masuk pemilih saat status dan jumlah ditetapkan dan masa tinggal selesai. Waktu tinggal selama perkara tertunda dihitung.
-- **Penciptaan untuk mengubah suara:** Menciptakan makhluk berperasaan atau mendorong cabang memilih menjadi berbeda demi mengubah hasil suara adalah tindakan tidak patuh oleh pencipta menurut definisi Bab Tiga [Persetujuan Instansiasi](definitions/development_family_care.md#defp-s43-instantiation-consent). Makhluk yang diciptakan mempertahankan haknya menurut berkas ini dan [Bab Sembilan belas §6.1 Hak dan Kelayakan](core_18.000_governance.md#61-entitlement-and-eligibility).
+- **Penciptaan untuk mengubah suara:** Menciptakan makhluk berperasaan atau mendorong cabang memilih menjadi berbeda demi mengubah hasil suara adalah tindakan tidak patuh oleh pencipta menurut definisi Bab Tiga [Persetujuan Instansiasi](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent). Makhluk yang diciptakan mempertahankan haknya menurut berkas ini dan [Bab Sembilan belas §6.1 Hak dan Kelayakan](core_18.000_governance.md#61-entitlement-and-eligibility).
 
 <a id="7-political-equality-floor"></a>

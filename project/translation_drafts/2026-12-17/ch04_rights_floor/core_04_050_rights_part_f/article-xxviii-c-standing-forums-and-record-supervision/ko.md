@@ -18,9 +18,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [동결](definitions/accountability_and_redress.md#defa-s112-freeze) · [O](definitions/accountability_and_redress.md#defa-s112-freeze) · [M](definitions/accountability_and_redress.md#freeze-a) · [A](definitions/accountability_and_redress.md#freeze-a) · [C](definitions/accountability_and_redress.md#freeze-c)
-- [임시 보류](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
+- [다툴 수 있음](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [동결](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#freeze-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#freeze-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#freeze-c)
+- [임시 보류](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-c)
 
 </details>
 
@@ -33,8 +33,8 @@
 - **포럼 감독 및 기록 이의 제기:** 감독하는 [제15장](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) 포럼은 [하위핵심 10-B §4.7 포럼 경계](subcore_10.020_standing_assessment.md#47-forum-boundary)의 규칙에 따라 다음을 할 수 있다.
   - 하위핵심 3-A부터 3-C까지에 따라 사실이 검증되면 [하위핵심 10-B §6.1 최소 기록 내용](subcore_10.020_standing_assessment.md#61-minimum-record-contents)에 따라 지위 기록을 **열고, 갱신하거나, 바로잡는다**.
   - 이의를 받은 부정확한 기록을 **배제한다**.
-  - 중대한 부정확성을 나타내는 상당한 증거가 있는 다툼 중인 지위 기록에 대해 [제15장 §5.5 지위 기록에 대한 이의 제기](core_15.000_forum.md#55-contests-of-standing-records)와 [동결](definitions/accountability_and_redress.md#defa-s112-freeze)에 따른 심사 결과가 나올 때까지 그 기록에 의존하는 일을 **동결(중단)**한다.
-  - 사건이 진행 중일 때 안전, 무결성 또는 공정한 절차상 필요한 경우 [제16장 §4 지정 sentient의 경로에 대한 임시 보류](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)에 따라 제한 경로를 [임시 보류](definitions/accountability_and_redress.md#defa-s113-interim-hold)한다.
+  - 중대한 부정확성을 나타내는 상당한 증거가 있는 다툼 중인 지위 기록에 대해 [제15장 §5.5 지위 기록에 대한 이의 제기](core_15.000_forum.md#55-contests-of-standing-records)와 [동결](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze)에 따른 심사 결과가 나올 때까지 그 기록에 의존하는 일을 **동결(중단)**한다.
+  - 사건이 진행 중일 때 안전, 무결성 또는 공정한 절차상 필요한 경우 [제16장 §4 지정 sentient의 경로에 대한 임시 보류](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)에 따라 제한 경로를 [임시 보류](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)한다.
   - 지위 기록 검증에 필요한 핵심 사실 질문을 독립 조사 경로를 통해 **조사하도록 지시한다**.
   - 사건의 자료 공개로 시스템 또는 기관의 불이행을 뒷받침하는 신뢰할 만한 근거가 드러나면 해당 시스템이나 기관에 대한 조사를 **개시한다**.
   - 전문적인 기술 검증이 필요한 기술 문제를 [기술 포럼](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)에 **위임한다**.

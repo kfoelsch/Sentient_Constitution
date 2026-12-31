@@ -25,9 +25,9 @@ Dois adotantes que confiam um no outro podem ser tentados a compartilhar demais,
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os pilares que este arquivo abrange:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): bloqueios e reparações verificados seguem o responsável além-fronteiras;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): decisões de confiança são publicadas e desvios da orientação técnica recebem escrutínio reforçado;
-    - [Tempestividade](definitions/apex_timeliness_leg.md#timeliness): sistemas de reparação têm pessoal e fundos para cumprir seus prazos por nível;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): bloqueios e reparações verificados seguem o responsável além-fronteiras;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): decisões de confiança são publicadas e desvios da orientação técnica recebem escrutínio reforçado;
+    - [Tempestividade](definitions/subcore_03.apex_timeliness_leg.md#timeliness): sistemas de reparação têm pessoal e fundos para cumprir seus prazos por nível;
   - [Dois Fins Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos a que este arquivo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): o dano é reparado e os dados privados permanecem privados;
     - [Continuidade](core_00.000_preamble.md#continuity): a capacidade de reparação perdura e os adotantes podem cooperar e depois se unir;

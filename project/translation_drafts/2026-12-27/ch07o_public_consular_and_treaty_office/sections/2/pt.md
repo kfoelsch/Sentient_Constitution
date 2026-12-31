@@ -25,7 +25,7 @@ A política externa exige um executivo responsável que possa negociar e respond
 **Fundamenta-se em:**
 
 - Preâmbulo:
-  - [Tríade constitucional e seu quarto elemento](core_00.000_preamble.md#constitutional-tetrad): [Responsabilização](definitions/apex_accountability_leg.md#accountability) e [Supervisão](definitions/apex_oversight_leg.md#oversight), porque os compromissos externos vinculantes permanecem públicos e verificáveis;
+  - [Tríade constitucional e seu quarto elemento](core_00.000_preamble.md#constitutional-tetrad): [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability) e [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight), porque os compromissos externos vinculantes permanecem públicos e verificáveis;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): [Florescimento](core_00.000_preamble.md#flourishing) e [Continuidade](core_00.000_preamble.md#continuity), porque seres sencientes mantêm proteção e direitos de circulação através de fronteiras e mudanças de governo;
 - Princípios do Capítulo Dois:
   - [Separação de deveres](core_02.050_governance_incentive_application.md#173-separation-of-duties);

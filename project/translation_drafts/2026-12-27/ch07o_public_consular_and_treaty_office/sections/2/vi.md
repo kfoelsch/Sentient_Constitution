@@ -25,7 +25,7 @@ Chính sách đối ngoại cần một hành pháp chịu trách nhiệm, có t
 **Căn cứ:**
 
 - Lời nói đầu:
-  - [Bộ tứ hiến định](core_00.000_preamble.md#constitutional-tetrad): [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability) và [Giám sát](definitions/apex_oversight_leg.md#oversight), vì cam kết bên ngoài có tính ràng buộc luôn công khai và kiểm tra được;
+  - [Bộ tứ hiến định](core_00.000_preamble.md#constitutional-tetrad): [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability) và [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight), vì cam kết bên ngoài có tính ràng buộc luôn công khai và kiểm tra được;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): [Phồn vinh](core_00.000_preamble.md#flourishing) và [Liên tục](core_00.000_preamble.md#continuity), vì các hữu thể có cảm nhận giữ sự bảo vệ và quyền đi lại qua biên giới và những lần đổi chính phủ;
 - Nguyên tắc Chương Hai:
   - [Phân tách nhiệm vụ](core_02.050_governance_incentive_application.md#173-separation-of-duties);

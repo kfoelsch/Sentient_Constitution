@@ -16,10 +16,10 @@ Tranh chấp khác nhau cần chuyên môn khác nhau, và một số câu hỏi
 
 - Lời nói đầu:
   - [Bộ Tứ Hiến pháp](core_00.000_preamble.md#constitutional-tetrad): các thành tố chương này bảo đảm:
-    - [Tham gia](definitions/apex_participation_leg.md#participation): một chủ thể cảm thụ có thể tiếp cận diễn đàn có chuyên môn phù hợp;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): câu hỏi khó được chuyển đến diễn đàn phải trả lời;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): hỗ trợ và chuyển cấp giúp diễn đàn giữ tính liêm chính và năng lực;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): thời hạn bảo đảm quyết định được đưa ra đúng lúc;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): một chủ thể cảm thụ có thể tiếp cận diễn đàn có chuyên môn phù hợp;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): câu hỏi khó được chuyển đến diễn đàn phải trả lời;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): hỗ trợ và chuyển cấp giúp diễn đàn giữ tính liêm chính và năng lực;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): thời hạn bảo đảm quyết định được đưa ra đúng lúc;
   - [Hai Mục tiêu Hiến pháp](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu chương này phục vụ:
     - [Phát triển](core_00.000_preamble.md#flourishing): các chủ thể cảm thụ nhận được quyết định có thể tin cậy;
     - [Tính liên tục](core_00.000_preamble.md#continuity): diễn đàn duy trì năng lực khi số vụ và câu hỏi thay đổi;

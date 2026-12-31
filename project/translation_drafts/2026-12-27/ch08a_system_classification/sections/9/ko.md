@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">출처</span></strong></summary>
 
-- 상위: [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [제오장 §3 시스템 및 기관 헌장이 필요한 경우](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required)(5.000 §3).
+- 상위: [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [제오장 §3 시스템 및 기관 헌장이 필요한 경우](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required)(5.000 §3).
 - 함께 읽기: [CS-8.305 §7.4 시스템 분류 기록에 이의 제기](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record); [하위 핵심 9-F §5 인증에 이의 제기](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
 
 </details>

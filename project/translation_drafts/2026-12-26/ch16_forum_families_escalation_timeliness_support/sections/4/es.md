@@ -23,7 +23,7 @@
 - Dentro del §4: [Vías de traslado de un asunto entre foros](#ways-a-matter-moves-between-forums) (*los cinco movimientos entre foros*); [Protección provisional](#interim-protection) (*estado actual hasta decidir el fondo y coordinación de conflictos entre órdenes provisionales de varios foros*); [Retención provisional de la vía de un sentiente identificado](#interim-hold-on-a-named-sentients-pathway) (*hechos específicos verificados, alcance estrecho, plazo limitado, sin efecto en trayectoria*).
 - Leer con:
   - [Artículo V-E: Piso de adjudicación de estatus de sentiencia](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [Capítulo Tres — Adjudicación del estatus de sentiencia](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [Capítulo Tres — Adjudicación del estatus de sentiencia](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [Artículo XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*preguntas para decisión — decisiones de alineación y doctrina general*); y
   - [Artículo XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Objetivo y alcance de la justicia*) hasta [Artículo XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*salvaguardas de revisión mencionadas con designaciones del Capítulo Catorce (designación de conducta indebida anticonstitucional)*).
 </details>

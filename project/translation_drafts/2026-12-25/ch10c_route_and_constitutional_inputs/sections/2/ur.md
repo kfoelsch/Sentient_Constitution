@@ -25,8 +25,8 @@
 
 - تمہید:
 [آئینی چوکڑی](core_00.000_preamble.md#constitutional-tetrad): اس فائل میں شامل ارکان:
-[جوابدہی](definitions/apex_accountability_leg.md#accountability): ہر پیمائش راستے اور اس کی بنیاد بننے والے ماخذ کو نام دیتی ہے؛
-[نگرانی](definitions/apex_oversight_leg.md#oversight): جائزہ لینے والے ہر جگہ انہی جدولوں سے پیمائش جانچ سکتے ہیں؛
+[جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر پیمائش راستے اور اس کی بنیاد بننے والے ماخذ کو نام دیتی ہے؛
+[نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): جائزہ لینے والے ہر جگہ انہی جدولوں سے پیمائش جانچ سکتے ہیں؛
 [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
 [خوش حالی](core_00.000_preamble.md#flourishing): نگہداشت، مرمت، تعلیم اور اختیار فائدے کے راستوں کے طور پر نامزد ہیں؛
 [تسلسل](core_00.000_preamble.md#continuity): ماحولیات اور مستعدی دونوں محوروں پر اپنا الگ شعبہ رکھتے ہیں؛

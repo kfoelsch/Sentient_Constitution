@@ -26,9 +26,9 @@ Políticas são frequentemente adotadas com base em previsões que ninguém veri
 
 - Preâmbulo:
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): os componentes abrangidos por este arquivo:
-    - [Prestação de contas](definitions/apex_accountability_leg.md#accountability): os efeitos prometidos são registrados e comparados com o que ocorreu;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): a avaliação é feita fora do órgão que propõe e decide;
-    - [Participação](definitions/apex_participation_leg.md#participation): os seres sencientes afetados podem ler a avaliação antes da decisão;
+    - [Prestação de contas](definitions/subcore_03.apex_accountability_leg.md#accountability): os efeitos prometidos são registrados e comparados com o que ocorreu;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): a avaliação é feita fora do órgão que propõe e decide;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): os seres sencientes afetados podem ler a avaliação antes da decisão;
   - [Dois objetivos constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos:
     - [Florescimento](core_00.000_preamble.md#flourishing): as políticas são julgadas pelo que fazem pelo bem-estar, não pelo que alegam;
     - [Continuidade](core_00.000_preamble.md#continuity): políticas que falham são identificadas e corrigidas;

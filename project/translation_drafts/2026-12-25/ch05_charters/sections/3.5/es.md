@@ -7,7 +7,7 @@
 
 #### 3.5 Cuándo vence la Carta de Sistema o la Carta Institucional
 
-Un Sistema o una Institución comprendidos publica su [Carta de Sistema](definitions/systems_institutions_charters.md#defc-s911-system-charter) o su [Carta Institucional](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) conforme a este calendario:
+Un Sistema o una Institución comprendidos publica su [Carta de Sistema](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) o su [Carta Institucional](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) conforme a este calendario:
 
 - **Sistema o Institución nuevos:** antes de entrar en funcionamiento o comenzar a ejercer autoridad sobre otras personas.
 - **Entidad que ya opera:** en su siguiente revisión de clasificación o certificación, o dentro del plazo de resolución tras una solicitud conforme a [§3.6, Si falta una Carta de Sistema o una Carta Institucional](#36-if-a-system-charter-or-institutional-charter-is-missing), lo que ocurra primero. Hasta que la publique, está en incumplimiento.

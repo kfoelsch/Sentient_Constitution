@@ -25,7 +25,7 @@ Las asambleas elegidas afrontan una fuerte presión para gastar de forma procíc
 **Fundamentado en:**
 
 - Preámbulo:
-  - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability) and [Supervisión](definitions/apex_oversight_leg.md#oversight), porque se publican y auditan el estado de los activos, los costos y las retiradas de la reserva;
+  - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight), porque se publican y auditan el estado de los activos, los costos y las retiradas de la reserva;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): [Continuidad](core_00.000_preamble.md#continuity) and [Florecimiento](core_00.000_preamble.md#flourishing), porque se mantiene la infraestructura compartida y las caídas crean capacidad productiva duradera;
 - Capítulo Dos:
   - [Capítulo Dos §9.1 Capacidad productiva](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

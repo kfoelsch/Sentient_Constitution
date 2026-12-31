@@ -20,7 +20,7 @@
 **امور توضیحی.** این خانواده اعتراض‌ها بر این‌ها را در بر دارد:
 - مأموریت نهادی، کنش مجاز، یا کارکرد مأمور؛
 - مرزهای دامنهٔ تحت نظارت و طبقه‌بندی طبق اسناد پذیرفته‌شده؛
-- دامنهٔ [منشور نهادی](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)، اختیار اصلاح منشور نهادی، ناسازگاری منشور نهادی با رفتار، یا فعالیت بیرون از دامنهٔ منشور؛
+- دامنهٔ [منشور نهادی](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)، اختیار اصلاح منشور نهادی، ناسازگاری منشور نهادی با رفتار، یا فعالیت بیرون از دامنهٔ منشور؛
 - اینکه آیا نهاد طبق **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*طراحی نهادی، تفکیک قوا و امانت‌داری اختیار*)، **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*تکالیف نهادی پیوندخورده با طبقه‌بندی*) و لایه‌های هم‌خانواده، تکالیف نهادی خود را رعایت کرده است.
 - اجرای محلی استانداردهای میان‌صلاحیت یا میان‌نهاد مشترک؛
 - سطح اعتمادی که یک پذیرنده به پذیرندهٔ دیگر می‌دهد، هنگامی که حس‌مندی تحت اختیار پذیرندهٔ نخست آن را به چالش می‌کشد و نه پذیرندهٔ دیگر ([فصل سیزدهم §3.4 بررسی‌های دروازه‌بان میان پذیرندگان و سطوح اعتماد](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust))؛

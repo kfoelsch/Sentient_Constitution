@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents)（*最低内容、審査状態*）；
     - [§6.4](#64-versioning)（*版管理*）；
   - **証拠：**
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)（*証拠の保管連鎖*）。
+    - [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)（*証拠の保管連鎖*）。
 - 四要素：**説明責任**（各記入に責任者）、**監督**（自分の主張を自ら検証しない）。主な目的：**繁栄**と**継続性**。
 - 併読：
   - **証拠と誠実さ：**
     - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7)（*検証席が記録者と当事者の陳述に適用する証拠基準*）；
-    - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith)（*率直さの推定であり正確さの推定ではない*）；
+    - [Good Faith](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)（*率直さの推定であり正確さの推定ではない*）；
   - **異議：**
-    - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability)および
+    - [Contestability](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)および
     - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)（*地位記録への異議は届出前に記録、送付される*）；
     - [Chapter Fifteen §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5)（*フォーラム到達後の地位記録争議*）；
   - **期限とコピー：**

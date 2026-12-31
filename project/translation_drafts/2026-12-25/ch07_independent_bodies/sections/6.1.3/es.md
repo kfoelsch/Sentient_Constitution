@@ -7,7 +7,7 @@
 
 ##### 6.1.3 Estadísticas de un solo sentido
 
-Según la regla de estadísticas de un solo sentido [Regla de estadísticas de un solo sentido](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule), los datos pueden entrar en las estadísticas desde cualquier fuente y nunca salir de ellas contra nadie a quien describan:
+Según la regla de estadísticas de un solo sentido [Regla de estadísticas de un solo sentido](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule), los datos pueden entrar en las estadísticas desde cualquier fuente y nunca salir de ellas contra nadie a quien describan:
 
 - **El flujo de datos:**
   - **Entrada:** cualquier fuente, incluidos hallazgos de infracciones, expedientes, actos de ejecución e informes de incidentes, puede contarse en estadísticas, investigación o medición;

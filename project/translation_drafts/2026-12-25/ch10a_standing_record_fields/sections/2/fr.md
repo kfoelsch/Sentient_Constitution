@@ -25,9 +25,9 @@ Les Registres du statut circulent entre adoptants, forums et systèmes, et leurs
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers couverts par ce fichier :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : chaque Registre du statut nomme qui l’a vérifié et qui le garde, et nul ne garde le sien ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : chaque Registre énumère les éléments permettant son examen et comment le contester ;
-    - [Participation](definitions/apex_participation_leg.md#participation) : le travail non rémunéré et informel peut être reconnu sans groupe, Charte de Système ou institutionnelle ni institution formelle ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : chaque Registre du statut nomme qui l’a vérifié et qui le garde, et nul ne garde le sien ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : chaque Registre énumère les éléments permettant son examen et comment le contester ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : le travail non rémunéré et informel peut être reconnu sans groupe, Charte de Système ou institutionnelle ni institution formelle ;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : les deux buts servis par ce fichier :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : soins, enseignement, réparation et aide mutuelle sont reconnus selon des normes égales ;
     - [Continuité](core_00.000_preamble.md#continuity) : l’aide et le tort écologiques et d’infrastructure figurent parmi les types d’événements ;

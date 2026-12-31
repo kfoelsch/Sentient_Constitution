@@ -10,7 +10,7 @@
 
 *Nói đơn giản, thay đổi đúng về nội dung vẫn có thể thất bại vì cách làm. Chương này quy định thủ tục và hồ sơ cho thay đổi chính đáng: đề xuất công khai, chuỗi thẩm quyền và lưu giữ rõ ràng chứng minh văn bản xác thực, cùng đường phản đối hữu hiệu để người rà soát độc lập và công chúng có thể chất vấn. Thay đổi ảnh hưởng quyền không được có hiệu lực không thể đảo ngược trước khi các bảo đảm thực sự được thực hiện. Hoàn tất hình thức không cứu được thay đổi không qua kiểm tra nội dung, công bố, lưu giữ hay khả năng phản đối.*
 
-**Mục đích:** Hiến pháp này, gồm [phần lõi phụ](definitions/corpus_and_authority.md#subcore), và văn bản thực thi trong [Bộ văn bản](definitions/corpus_and_authority.md#defi13-corpus) có thể được sửa đổi để cải thiện sự bảo vệ, tính rõ ràng, sức ràng buộc hoặc sự phù hợp thể chế khi điều kiện thay đổi. Cả ba được sửa đổi theo một thủ tục ở **mục 3**. Mọi sửa đổi chịu **Chương Hai mươi** (không thụt lùi), **Chương Hai mươi hai** (tính tối cao và giao diện trật tự bên ngoài) và các điều kiện hiệu lực của chương này.
+**Mục đích:** Hiến pháp này, gồm [phần lõi phụ](definitions/subcore_03.integrative_corpus_and_authority.md#subcore), và văn bản thực thi trong [Bộ văn bản](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) có thể được sửa đổi để cải thiện sự bảo vệ, tính rõ ràng, sức ràng buộc hoặc sự phù hợp thể chế khi điều kiện thay đổi. Cả ba được sửa đổi theo một thủ tục ở **mục 3**. Mọi sửa đổi chịu **Chương Hai mươi** (không thụt lùi), **Chương Hai mươi hai** (tính tối cao và giao diện trật tự bên ngoài) và các điều kiện hiệu lực của chương này.
 
 **Vai trò:** chương này quy định mặt thủ tục của hiệu lực thay đổi, gồm việc thay đổi có đúng cách hay không và hệ quả khi không đúng.
 

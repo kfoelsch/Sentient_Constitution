@@ -26,9 +26,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): ее составляющие в этом файле:
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): обещанные последствия записываются и сравниваются с произошедшим;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): оценку проводит орган, отличный от предлагающего и принимающего решение;
-    - [Участие](definitions/apex_participation_leg.md#participation): затронутые чувствующие существа могут прочесть оценку до решения;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): обещанные последствия записываются и сравниваются с произошедшим;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): оценку проводит орган, отличный от предлагающего и принимающего решение;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): затронутые чувствующие существа могут прочесть оценку до решения;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели:
     - [Процветание](core_00.000_preamble.md#flourishing): политику судят по ее влиянию на благополучие, а не по заявлениям;
     - [Преемственность](core_00.000_preamble.md#continuity): неудачные меры выявляются и исправляются;

@@ -9,7 +9,7 @@
 
 #### 5.4 ధృవీకరణ రికార్డుల సవాళ్లు
 
-ధృవీకరణ సవాలు ఒక [సమీక్ష కేసు](definitions/forums_and_routing.md#defa215-review-case). మార్గాలు, వాటి బాధ్యతలు [ఉపమూలం 15-B §5 ధృవీకరణ సవాలు మార్గాలు](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths)లో పూర్తిగా ఉన్నాయి. హామీలు ఇవి.
+ధృవీకరణ సవాలు ఒక [సమీక్ష కేసు](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). మార్గాలు, వాటి బాధ్యతలు [ఉపమూలం 15-B §5 ధృవీకరణ సవాలు మార్గాలు](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths)లో పూర్తిగా ఉన్నాయి. హామీలు ఇవి.
 
 - **వేదికలకు నాలుగు మార్గాలు:** ప్రకటిత రికార్డు సవాలు, భాగ వేదిక, ప్రధాన సమగ్రత, పైస్థాయి మార్గాలు వేదికలకు దారులు, కొత్త వేదిక కాదు. అంతర్గత నిర్వాహక సమీక్ష, విక్రేత ధ్రువీకరణ లేదా సాంకేతిక ఆమోదం ప్రకటిత మార్గం కాదు.
 - **అందినప్పటి నుంచి గడువు:** సవాలును ధృవీకరణ రికార్డులో నమోదు చేస్తారు. [16వ అధ్యాయం §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయిలు, ఆలస్య నిరోధ నియమాలు](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) స్థాయి గడువులు అందినప్పటి నుంచి సాగుతాయి.

@@ -18,10 +18,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف · ارزیابی · انطباق</span></strong></summary>
 
-- [حسن نیت](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [حقیقت (قید قانون اساسی)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [حریم خصوصی (اطلاعاتی)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [یکپارچگیِ معرفتی](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [حسن نیت](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [حقیقت (قید قانون اساسی)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [حریم خصوصی (اطلاعاتی)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [یکپارچگیِ معرفتی](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -32,12 +32,12 @@
 این ماده آزادیِ انتشار با حسن نیت و محدودیت‌های آن را مقرر می‌کند:
 
 - **آزادیِ انتشار (حسن نیت):** موجوداتِ دارای احساس می‌توانند اطلاعاتی را منتشر و منتقل کنند که به‌طور معقول راست می‌پندارند.
-  - انتشار باید با *[حسن نیت](definitions/truth_and_publication.md#defa-i4-good-faith)* در **فصل پنج** منطبق باشد.
+  - انتشار باید با *[حسن نیت](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)* در **فصل پنج** منطبق باشد.
   - **تصویر** قابل‌شناسایی—از جمله صدا و بازنماییِ مصنوعی‌ای که به‌طور معتبر به فرد نسبت داده شود—همچنان تابع قواعد پیش‌فرضِ **مادهٔ نهم-الف** (*مالکیت بر تصویر و آوازهٔ خود*) و استثنای **گزارشگریِ واقعی** در آن ماده است.
   - اعمال این آزادی باید یکپارچگیِ معرفتی را حفظ کند؛ از جمله بازنماییِ دقیقِ عدم‌قطعیت، محدودیت‌ها و زمینه.
   - این امر باید با انتظارات شفافیت و سلامت در متن اجرای پذیرفته‌شده که از طریق [فصل بیست و سوم](core_22.000_incorporation.md) ادغام شده، سازگار بماند.
   - موجوداتِ دارای احساس می‌توانند مشاهدات، شواهد و تفسیرهای با حسن نیت را به اشتراک بگذارند، مشروط بر آن‌که وضعیت‌های درونیِ استنباط‌شده را به‌عنوان واقعیت عرضه نکنند.
-- **محدودیت‌ها (خوشه‌ای):** انتشار خارج از این آزادی تابع محدودیت‌های زیر است [انتشار و ارتباط پُرتأثیر](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · حقیقت و یکپارچگی معرفتی).
+- **محدودیت‌ها (خوشه‌ای):** انتشار خارج از این آزادی تابع محدودیت‌های زیر است [انتشار و ارتباط پُرتأثیر](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · حقیقت و یکپارچگی معرفتی).
   - راست‌گویی و بی‌پروایی؛
   - داده‌های محافظت‌شده و محدودیت‌های مربوط به وضعیت‌های درونی؛
   - رابطِ تصویر؛

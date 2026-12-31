@@ -15,7 +15,7 @@
 **Vai trò:** vị trí của chương này:
 - Chương này đi cùng [Chương Mười lăm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), vốn giám sát diễn đàn, đặt nơi xét xử mặc định, mở vụ việc và chuyển vụ việc giữa các diễn đàn. Hai chương được đọc cùng nhau.
 Các thời hạn trong [§5 Giải quyết kịp thời, các mức trọng yếu và kỷ luật chống trì hoãn](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) là bảng thời hạn duy nhất mà các chương khác dẫn chiếu.
-- Việc thi hành [mệnh lệnh có tính ràng buộc](definitions/accountability_and_redress.md#defa-s14-binding-order) được trình bày trong [Chương Mười tám Thi hành](core_17.000_enforcement.md#chapter-eighteen-enforcement).
+- Việc thi hành [mệnh lệnh có tính ràng buộc](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) được trình bày trong [Chương Mười tám Thi hành](core_17.000_enforcement.md#chapter-eighteen-enforcement).
 
 **Phạm vi chương:** chương bao gồm
 

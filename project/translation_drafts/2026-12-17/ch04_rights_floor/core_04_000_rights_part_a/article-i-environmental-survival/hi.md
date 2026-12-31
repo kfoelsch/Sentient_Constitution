@@ -13,7 +13,7 @@
 - स्रोत: सिद्धांत, अध्याय 2 · [§3 मूलभूत उद्देश्य: कल्याण](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) · [§4 सुरक्षा](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 सत्य](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12 संवैधानिक टकराव का समाधान](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§17 संरक्षण अनुशासन के तहत शासन](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 </details>
 
-<strong><span style="color: #2563eb;">परिभाषाएँ:</span></strong> [पर्यावरणीय पूर्वशर्तें](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+<strong><span style="color: #2563eb;">परिभाषाएँ:</span></strong> [पर्यावरणीय पूर्वशर्तें](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 
 *अनुच्छेद I ग्रह को प्राथमिकता देने वाला अधिकार-न्यूनतम है। पृथ्वी की जीवन-सहायक प्रणालियाँ कायम रहनी चाहिए ताकि हर संवेदनशील प्राणी के लिए फलना-फूलना और निरंतरता संभव रहे।*
 
@@ -29,4 +29,4 @@
 - **जवाबदेही:** पर्यावरणीय हानि के उत्तरदायी तात्विक क्षति और उपचार से बचने के प्रयासों का उत्तर दें।
 - **समयबद्धता:** पता लगाने और उपचार में।
 
-अध्याय तीन इन दशाओं को पर्यावरणीय पूर्वशर्तों में परिभाषित करता है। जब परिभाषा स्थिति से संबंधित हो, तब पता लगाने योग्य अभिलेखों, स्वतंत्र सत्यापन, स्थिर परिभाषाओं और परिहार रोकने के लिए उपकोर 3-A से 3-C भी लागू होते हैं। · [पर्यावरणीय पूर्वशर्तें](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions)
+अध्याय तीन इन दशाओं को पर्यावरणीय पूर्वशर्तों में परिभाषित करता है। जब परिभाषा स्थिति से संबंधित हो, तब पता लगाने योग्य अभिलेखों, स्वतंत्र सत्यापन, स्थिर परिभाषाओं और परिहार रोकने के लिए उपकोर 3-A से 3-C भी लागू होते हैं। · [पर्यावरणीय पूर्वशर्तें](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions)

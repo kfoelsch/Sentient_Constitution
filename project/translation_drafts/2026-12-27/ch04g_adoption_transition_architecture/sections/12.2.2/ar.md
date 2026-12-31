@@ -8,7 +8,7 @@
 <a id="1222-restraint-records"></a>
 ##### 12.2.2 سجلات التقييد
 
-لكل شكوى عن انتهاك واجب التقييد [سجل التقييد](definitions/adoption_and_transition.md#defc-i45-restraint-record) خاص بها:
+لكل شكوى عن انتهاك واجب التقييد [سجل التقييد](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record) خاص بها:
 
 - **من يفتحه:** يفتحه من تسميه الخطة لتلقي الشكوى عند وصولها.
 - **محتواه:**
@@ -17,4 +17,4 @@
   - ما فعل مؤقتاً مثل وقف السلوك أو الاحتواء المؤقت أو الحفظ؛ و
   - النتيجة.
 - **يحسب في السجل:** يحصي سجل البلوغ كل سجل تقييد. تنطبق قاعدة الخصوصية في [§11.2.3 كيفية تقييم النتائج ونشرها](#1123-how-results-are-judged-and-published) على الأعداد ومعلومات الأشخاص.
-- **ليس إثبات انتهاك:** يبين السجل الادعاء وما اتخذ من إجراء ولا يثبت الانتهاك وحده وليس [سجل الصفة](definitions/standing.md#defa312-standing-record).
+- **ليس إثبات انتهاك:** يبين السجل الادعاء وما اتخذ من إجراء ولا يثبت الانتهاك وحده وليس [سجل الصفة](definitions/subcore_03.accountability_standing.md#defa312-standing-record).

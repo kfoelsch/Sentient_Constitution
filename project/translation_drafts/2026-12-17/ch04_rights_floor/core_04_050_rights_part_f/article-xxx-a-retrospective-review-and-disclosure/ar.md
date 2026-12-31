@@ -9,9 +9,9 @@
 </details>
 <details>
 <summary>التعريفات (O · M · A · C)</summary>
-- [قابلية التدقيق](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [المساءلة](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [الحقيقة (قيد دستوري)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [قابلية التدقيق](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [الحقيقة (قيد دستوري)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 </details>
 <br>
 *بعبارة مبسطة: بعد انتهاء الطوارئ، راجع ما حدث بأمانة وانشر النتائج، مع سرية ضيقة ومحددة المدة فقط.*

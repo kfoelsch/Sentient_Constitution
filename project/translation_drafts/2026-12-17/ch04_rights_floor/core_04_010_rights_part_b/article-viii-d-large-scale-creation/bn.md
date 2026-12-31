@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [ইনস্ট্যানশিয়েশন সম্মতি](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [ইনস্ট্যানশিয়েশন সম্মতি](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@
   - পরিচর্যা, শক্তি, কম্পিউটিং, বাসস্থান ও শিক্ষাসহ প্রত্যেকের প্রয়োজন অনুযায়ী অধিকার কীভাবে পূরণ হবে;
   - স্রষ্টা ব্যর্থ হলে বা সরে গেলে সহায়তা কীভাবে চলবে, যাতে কেউ টিকে থাকতে বা চলতে স্রষ্টার ওপর নির্ভরশীল না হয়;
   - তাদের মূল্যবোধ ও সক্ষমতা কীভাবে গড়বে এবং কে স্বাধীনভাবে প্রতিনিধিত্ব করবে।
-- কে পর্যালোচনা করবে: পর্যালোচক স্রষ্টার [বাস্তব নিয়ন্ত্রণরেখা](definitions/governance_architecture.md#defa-s48-material-control-line)-এর বাইরে থাকবেন এবং পঞ্চদশ অধ্যায়ের (মান, পথনির্দেশ ও ফোরামের মামলা) অধীনে বিষয়টি শোনা ফোরাম তাঁকে নিয়োগ করবে। সেখানে সিদ্ধান্ত চ্যালেঞ্জ করা যায়।
+- কে পর্যালোচনা করবে: পর্যালোচক স্রষ্টার [বাস্তব নিয়ন্ত্রণরেখা](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)-এর বাইরে থাকবেন এবং পঞ্চদশ অধ্যায়ের (মান, পথনির্দেশ ও ফোরামের মামলা) অধীনে বিষয়টি শোনা ফোরাম তাঁকে নিয়োগ করবে। সেখানে সিদ্ধান্ত চ্যালেঞ্জ করা যায়।
 - পর্যালোচনার বিবেচ্য: কেবল সৃষ্টদের অধিকার, সহায়তা ও স্বাধীনতা বিবেচিত হবে এবং শর্তপূরণকারী পরিকল্পনা অনুমোদন করতে হবে। কেউ কীভাবে ভোট দেবে তা অনুমান, জিজ্ঞাসা বা বিবেচনা করা কিংবা রাজনৈতিক ভারসাম্য রক্ষায় সৃষ্টি সীমিত করা যাবে না।

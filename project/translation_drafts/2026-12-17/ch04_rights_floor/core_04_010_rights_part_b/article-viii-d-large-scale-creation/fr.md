@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions · Évaluation · Conformité</span></strong></summary>
 
-- [Consentement à l’instanciation](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [Consentement à l’instanciation](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@ Le présent article établit quand la création à grande échelle exige un rée
   - comment le socle de droits de chacun sera assuré, y compris soins, énergie, calcul, logement et éducation selon ses besoins ;
   - comment le soutien continuera si le créateur échoue ou se retire, pour qu’aucun être ne dépende de lui pour survivre ou fonctionner ;
   - comment leurs valeurs et capacités seront formées et qui les représentera indépendamment.
-- Qui réexamine : le réviseur est extérieur à la [ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line) du créateur et nommé par l’instance saisie selon le chapitre Quinze (Normes, orientation et affaires des instances). La décision peut y être contestée.
+- Qui réexamine : le réviseur est extérieur à la [ligne de contrôle matériel](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) du créateur et nommé par l’instance saisie selon le chapitre Quinze (Normes, orientation et affaires des instances). La décision peut y être contestée.
 - Ce que le réexamen peut peser : seuls les droits, le soutien et l’indépendance des êtres créés comptent, et un plan conforme doit être approuvé. Il ne peut prédire, demander ou peser le vote de quiconque ni limiter la création pour préserver un équilibre politique.

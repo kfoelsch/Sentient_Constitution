@@ -23,7 +23,7 @@
 
 - **居住期：**感知主体连续**居住期**满一年后加入**治理投票**选民群体，包括**基础宪法选择**。
   - **计算内容：**
-    - 依第三章[感知主体](definitions/sentience_and_personhood.md#defp17-sentient)定义为独立主体且依[第十九章第6.2节 记录、门槛与方法中立](core_18.000_governance.md#62-records-gates-and-method-neutrality)公布的选民规则为有投票权的社区成员期间，计为居住。
+    - 依第三章[感知主体](definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient)定义为独立主体且依[第十九章第6.2节 记录、门槛与方法中立](core_18.000_governance.md#62-records-gates-and-method-neutrality)公布的选民规则为有投票权的社区成员期间，计为居住。
     - 居住期从在社区出生或创建、加入，或分支选择独立之日计算。合并主体保留两个日期中较早者。
     - 采纳本宪法前在社区的时间亦计入。
   - **人人相同：**
@@ -31,6 +31,6 @@
     - 这仅为等待期，不得延迟、缩小或附条件于其他权利，包括按利益加权的声音，主体自始受第四章权利底线保护。
 - **一主体一票：**每个独立主体持一票。在多处运行或通过分支行动不增加票数。
 - **保护优先，投票前确定数量：**依**第VI-B条**（*感知状态裁定底线*）仍在确定感知状态或主体数量的实体，自始受第四章权利底线保护。状态与数量确定且居住期满后加入选民群体。待审期间的居住时间计入。
-- **为改变投票而创造：**为改变投票结果创造感知主体或诱导分支选择独立，属于第三章[实例化同意](definitions/development_family_care.md#defp-s43-instantiation-consent)定义下创造者的违规行为。被创造主体保有本文件及[第十九章第6.1节 权利与资格](core_18.000_governance.md#61-entitlement-and-eligibility)规定的自身权利。
+- **为改变投票而创造：**为改变投票结果创造感知主体或诱导分支选择独立，属于第三章[实例化同意](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)定义下创造者的违规行为。被创造主体保有本文件及[第十九章第6.1节 权利与资格](core_18.000_governance.md#61-entitlement-and-eligibility)规定的自身权利。
 
 <a id="7-political-equality-floor"></a>

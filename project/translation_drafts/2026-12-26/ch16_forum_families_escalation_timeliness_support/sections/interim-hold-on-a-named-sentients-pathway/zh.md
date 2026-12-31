@@ -7,7 +7,7 @@
 
 #### 对指定感知者路径的临时暂停
 
-本小节规定介于指控与核实违规认定之间的措施，即[临时暂停](definitions/accountability_and_redress.md#defa-s113-interim-hold)。这是针对一名指定感知者行使一项指定角色、权限、受限路径或事项的临时保护，不属于违规认定、锁定或处罚。
+本小节规定介于指控与核实违规认定之间的措施，即[临时暂停](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)。这是针对一名指定感知者行使一项指定角色、权限、受限路径或事项的临时保护，不属于违规认定、锁定或处罚。
 
 **何时及如何作出暂停**
 
@@ -45,13 +45,13 @@
 
 **暂停不产生的效果：**
 
- - **无违规判定，无地位影响：** 暂停不能证明指控属实，也不支持不利推断。它不是[地位记录](definitions/standing.md#defa312-standing-record)、第十章输入或第十四章指定，只有实体程序才核实事实（[子核心10-B §4.7 场所界限](subcore_10.020_standing_assessment.md#47-forum-boundary)）。
+ - **无违规判定，无地位影响：** 暂停不能证明指控属实，也不支持不利推断。它不是[地位记录](definitions/subcore_03.accountability_standing.md#defa312-standing-record)、第十章输入或第十四章指定，只有实体程序才核实事实（[子核心10-B §4.7 场所界限](subcore_10.020_standing_assessment.md#47-forum-boundary)）。
  - **不得重发：** 暂停失效或终止后，没有新的经核实事实，不得基于相同或实质相同的事实再次签发。
  - **锁定与时间：** 暂停绝不转为地位锁定。实体程序核实违规后，自判定起适用锁定规则，同一设限路径上的暂停时间依[第十二章第4.6节临时暂停与锁定](core_12.000_violation_consequences.md#46-interim-holds-and-locks)计入锁定期限。
 
 **错误与公布：**
 
- - **暂停错误时：** 未认定违规而失效或被撤销的暂停须如实记录，不作不利推断。感知者有权就暂停期间损失获得[补偿与补救](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)，错误暂停的模式启动**完整性**审查。
+ - **暂停错误时：** 未认定违规而失效或被撤销的暂停须如实记录，不作不利推断。感知者有权就暂停期间损失获得[补偿与补救](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)，错误暂停的模式启动**完整性**审查。
  - **公布：** 采纳者按**CF-15.445**（*场所绩效、积压要求、公布及时性与可及性*）的时间表，按每种适用情形和每个时期公布已签发暂停、已启动实体事项、无违规认定而失效的暂停、撤销的暂停及期限中位数。未使用即失效或被撤销的暂停模式，或针对同一感知者和事项的重复暂停，是**完整性**审查的证据。
 
 **可使用暂停的范围：**
@@ -61,7 +61,7 @@
   - 治理投票或**基础宪制选择**，仅经核实违规判定后的锁定可涉及；
   - 言论、集会、异议、请愿、受保护举报或辩护；
   - 权利底线或生存必需的访问；
-  - [利益相关者](definitions/collective_choice_and_association.md#defp-s61-stakeholder)本身的地位；
+  - [利益相关者](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder)本身的地位；
   - 整个章程主体的存续或运作。若其将无合法持有人且他人依赖它，须指定临时管理人；
   - 由该感知者独自持有的运营主体的运作。仅可涉及较轻措施（披露与监测或独立共同持有人），除非依上述依据证明对他人有害；或
   - 一般财产，有别于争议的特定权重、资金或钥匙。

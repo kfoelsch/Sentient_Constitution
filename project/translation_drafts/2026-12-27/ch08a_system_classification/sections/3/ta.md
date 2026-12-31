@@ -13,10 +13,10 @@
 
 - முந்தைய தொடர்பு: [துணைப்பிரிவு 8-B அமைப்பு இணக்கச் சான்றளிப்பு மதிப்பீடு](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - இதனுடன் படிக்கவும்:
-  - [அபாயம்](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [தொடர் செயலிழப்பு](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [கணிசமான தாக்கம்](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); மற்றும்
-  - [சார்பு](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [அபாயம்](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [தொடர் செயலிழப்பு](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [கணிசமான தாக்கம்](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); மற்றும்
+  - [சார்பு](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 

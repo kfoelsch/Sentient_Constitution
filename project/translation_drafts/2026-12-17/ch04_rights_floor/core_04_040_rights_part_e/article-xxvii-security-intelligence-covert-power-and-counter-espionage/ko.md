@@ -29,9 +29,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Protected Internal-State Boundary](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary) · [O](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary) · [M](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [A](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [C](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-c)
+- [Necessity](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Proportionality](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Protected Internal-State Boundary](definitions/subcore_03.continuity_privacy_and_information.md#defc23-protected-internal-state-boundary) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc23-protected-internal-state-boundary) · [M](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-c)
 
 </details>
 
@@ -62,4 +62,4 @@
 
 **이 조의 범위 밖:**
 
-처벌로 죽이는 행위는 금지된다. XXVI와 마찬가지로 이 조는 이를 허용하거나 정당화하거나 확대하지 않는다. XXIX-B와 다음 정의에 따라 절대 금지된다 [불가역적 박탈](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure).
+처벌로 죽이는 행위는 금지된다. XXVI와 마찬가지로 이 조는 이를 허용하거나 정당화하거나 확대하지 않는다. XXIX-B와 다음 정의에 따라 절대 금지된다 [불가역적 박탈](definitions/subcore_03.accountability_force_and_coercion.md#defa44-irreversible-deprivation-measure).

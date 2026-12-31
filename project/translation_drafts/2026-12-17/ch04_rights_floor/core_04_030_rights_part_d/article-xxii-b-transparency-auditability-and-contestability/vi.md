@@ -15,9 +15,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa (O · M · A · C)</span></strong></summary>
 
-- [Tính minh bạch](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Khả năng kiểm toán](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Khả năng phản biện](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Tính minh bạch](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Khả năng kiểm toán](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Khả năng phản biện](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 </details>
 
 <br>
@@ -26,7 +26,7 @@
 
 Mọi chủ thể có tri giác đều có quyền so sánh các cách diễn giải khác nhau về thông tin chung. Hạ tầng tri thức trọng yếu phải duy trì sự đa dạng trong diễn giải để nhiều mô hình, khuôn khổ và phương pháp phân tích vẫn có thể tiếp cận một cách có ý nghĩa.
 
-- **Minh bạch và nguồn gốc:** Trước khi phân phối hoặc để cơ quan dựa vào thông tin có [Tác động Trọng yếu](definitions/materiality_and_scrutiny.md#defo-s14-material-impact), phải ghi lại:
+- **Minh bạch và nguồn gốc:** Trước khi phân phối hoặc để cơ quan dựa vào thông tin có [Tác động Trọng yếu](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact), phải ghi lại:
   - các nguồn trọng yếu;
   - phương pháp;
   - phạm vi;

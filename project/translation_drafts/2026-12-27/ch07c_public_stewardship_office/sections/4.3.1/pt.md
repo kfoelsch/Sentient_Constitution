@@ -25,4 +25,4 @@ As perspectivas acompanham as condições demográficas, tecnológicas, de recur
     - tendências de custos de bens essenciais como energia, alimentos, moradia, materiais-chave e trabalho;
     - ciclos econômicos: posição no ciclo e provável risco, profundidade e momento das recessões;
     - mudanças no trabalho e no emprego, inclusive o trabalho assumido pela automação; e
-    - condição da [capacidade produtiva](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity), inclusive o envelhecimento e a substituição da infraestrutura;
+    - condição da [capacidade produtiva](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity), inclusive o envelhecimento e a substituição da infraestrutura;

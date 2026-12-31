@@ -18,9 +18,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [উদ্ভাবনের পুরস্কার ও আবদ্ধকরণ প্রতিরোধ](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [সমতুল্য জীবনকাল একক](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
-- [ন্যায্য পারিশ্রমিক](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
+- [উদ্ভাবনের পুরস্কার ও আবদ্ধকরণ প্রতিরোধ](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [সমতুল্য জীবনকাল একক](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
+- [ন্যায্য পারিশ্রমিক](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-c)
 
 </details>
 
@@ -28,12 +28,12 @@
 
 *উন্মুক্ত লাইসেন্স পর্যায়ে উদ্ভাবন যে সময় বাঁচায় বা উপকার আনে, তার ন্যায্য মজুরির ভিত্তিতে ফি গণনা হয়। উৎপাদনশীলতা বাড়ানো উদ্ভাবন বেশি পুরস্কার পায়। ফি যাচাইকৃত লাভের সর্বোচ্চ অর্ধেক নিতে পারে এবং ব্যবহার ছড়ালে অংশ কমে, তবে উদ্ভাবক স্বেচ্ছায় কমালে বা মওকুফ না করলে ১% এর নিচে নয়। এটি বাজার কত দিতে চায় তার ওপর নির্ভর করে না। গ্রহণকারী অর্ধেকের চেয়ে কম সীমা নির্ধারণ করতে পারে। ফি নিলে উদ্ভাবকের পছন্দ সাপেক্ষে ১% নিম্নসীমা প্রযোজ্য।*
 
-অনুচ্ছেদ XXIII-F এর উন্মুক্ত লাইসেন্স পর্যায়ে ফি উদ্ভাবনের যাচাইকৃত সাংবিধানিক উপকারের সমানুপাতিক হতে হবে। [সমন্বিত আনুপাতিক LEQU স্কেল — অবদান ও লঙ্ঘন অক্ষ](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) অনুযায়ী অবদান অক্ষে তা [সমতুল্য জীবনকাল একক](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) দিয়ে মাপা হয়।
+অনুচ্ছেদ XXIII-F এর উন্মুক্ত লাইসেন্স পর্যায়ে ফি উদ্ভাবনের যাচাইকৃত সাংবিধানিক উপকারের সমানুপাতিক হতে হবে। [সমন্বিত আনুপাতিক LEQU স্কেল — অবদান ও লঙ্ঘন অক্ষ](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) অনুযায়ী অবদান অক্ষে তা [সমতুল্য জীবনকাল একক](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) দিয়ে মাপা হয়।
 
 - **সময়ের ন্যায্য মজুরি। যাচাইকৃত উপকারকে অনুভূতিসম্পন্ন সত্তার সময় হিসেবে ন্যায্য মজুরিতে মূল্যায়ন করে ফিতে রূপান্তর করা হয়।**
   - উৎপাদনশীলতার লাভে ব্যবহারকারীর বাঁচানো কর্মসময় বা যোগ হওয়া উৎপাদনশীল সময় গণনা করা হয়।
   - অন্য উপকারে LEQU মাপে পাওয়া সমতুল্য জীবনকাল গণনা করা হয়।
-  - সেই সময়ের মূল্য [ন্যায্য পারিশ্রমিক](definitions/labor_and_economic_floor.md#defc13-fair-compensation) পূরণকারী মজুরিতে নির্ধারিত হয়।
+  - সেই সময়ের মূল্য [ন্যায্য পারিশ্রমিক](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) পূরণকারী মজুরিতে নির্ধারিত হয়।
 
   উদ্ভাবন যাচাইযোগ্যভাবে উৎপাদনশীলতা বা কল্যাণ যত বাড়ায়, পুরস্কার তত বেশি হয়।
 

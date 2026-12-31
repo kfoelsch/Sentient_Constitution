@@ -29,9 +29,9 @@ A mesma lógica vale para a falha. Quando o mesmo tipo de ordem repetidamente de
 
 - Preâmbulo:
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): os pilares sustentados por este arquivo:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): congelamento, apreensão ou força só são usados sob regras estritas e revisáveis;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): essas medidas são acompanhadas de perto por serem tão fortes;
-    - [Oportunidade](definitions/apex_timeliness_leg.md#timeliness): são usadas apenas pelo tempo necessário;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): congelamento, apreensão ou força só são usados sob regras estritas e revisáveis;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): essas medidas são acompanhadas de perto por serem tão fortes;
+    - [Oportunidade](definitions/subcore_03.apex_timeliness_leg.md#timeliness): são usadas apenas pelo tempo necessário;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos servidos por este arquivo:
     - [Florescimento](core_00.000_preamble.md#flourishing): os sencientes são protegidos de quem continua perigoso;
     - [Continuidade](core_00.000_preamble.md#continuity): recuperar o que é devido permite reparar o dano;

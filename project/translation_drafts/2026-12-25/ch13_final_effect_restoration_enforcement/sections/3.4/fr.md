@@ -15,13 +15,13 @@ Les règles complètes figurent au [Sous-noyau 13-A — §3 Vérifications des g
 **La question et les niveaux de confiance :**
 
 - **Même question étroite :** le gardien d’un adoptant pose au dépositaire d’un autre, par le contact administratif de sa Charte d’adoption ou de son Registre de transition, la même vérification étroite qu’il poserait chez lui.
-- **Quatre niveaux, public par défaut :** chaque adoptant décide du [Niveau de confiance](definitions/inter_adopter_relations.md#defc-s114-level-of-trust) accordé à chaque autre (public, avis, requête ou conjoint) ; le niveau public est la valeur par défaut. La confiance est unilatérale sauf accord mutuel.
+- **Quatre niveaux, public par défaut :** chaque adoptant décide du [Niveau de confiance](definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s114-level-of-trust) accordé à chaque autre (public, avis, requête ou conjoint) ; le niveau public est la valeur par défaut. La confiance est unilatérale sauf accord mutuel.
 - <a id="34-lock-floor"></a>**Plancher du verrou :** quel que soit le niveau de confiance, chaque adoptant répond à la vérification d’un gardien de tout adoptant ayant une Charte d’adoption ou un Registre de transition publié, en indiquant seulement si un verrou s’applique à cette voie. Le verrou vérifié suit ainsi le sentient sans son registre.
 - **Ce qu’aucun niveau ne fait :** aucun niveau n’élargit la réponse autorisée, ne rend publiques les données privées, ne permet d’exiger du sujet son registre ni ne supprime son droit de le divulguer directement.
 
 **Comment fixer le niveau de confiance :**
 
-- **Qui décide et comment :** le Forum institutionnel de l’adoptant décide séparément du siège du dépositaire, sur avis technique publié. Tout écart relève de [Examen renforcé](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) et la décision est publiée dans la Charte d’adoption.
+- **Qui décide et comment :** le Forum institutionnel de l’adoptant décide séparément du siège du dépositaire, sur avis technique publié. Tout écart relève de [Examen renforcé](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) et la décision est publiée dans la Charte d’adoption.
 - **Abaissement avec avis :** le niveau est abaissé avec motifs publiés et avis à l’autre adoptant, immédiatement en urgence ou après le **délai de préavis d’abaissement** de quatorze jours civils. Cela ne met jamais fin à un verrou en vigueur.
 - **Décision et contrôles propres :** l’autre adoptant ne peut contester le niveau, mais un sentient sous l’autorité du décideur peut le contester devant ses propres forums.
 

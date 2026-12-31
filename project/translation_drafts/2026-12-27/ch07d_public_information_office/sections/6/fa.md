@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - منبع: [فصل هفتم §3 چه چیزی نهاد را مستقل می‌کند](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- همراه با: [قاعده آمار یک‌طرفه](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- همراه با: [قاعده آمار یک‌طرفه](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 
@@ -20,6 +20,6 @@
 
 *به زبان ساده، همه تضمین‌های حریم خصوصی و آمار یک‌طرفه نهاد مستقل بر سرشماری و دیگر کارهای هیئت اعمال می‌شود و پاسخ‌های سرشماری هرگز برای تغییر ثبت کسی در فهرست رأی‌دهندگان استفاده نمی‌شود.*
 
-[فصل هفتم §6.1 پردازش اطلاعات و حریم خصوصی](core_07.000_independent_bodies.md#61-information-handling-and-privacy)، از جمله [زیرقانون 4-A انواع داده](subcore_04.010_data_types.md#subcore-4-a-data-types) و [قاعده آمار یک‌طرفه](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)، به‌طور کامل بر سرشماری و دیگر کارهای هیئت اعمال می‌شود. افزون بر آن:
+[فصل هفتم §6.1 پردازش اطلاعات و حریم خصوصی](core_07.000_independent_bodies.md#61-information-handling-and-privacy)، از جمله [زیرقانون 4-A انواع داده](subcore_04.010_data_types.md#subcore-4-a-data-types) و [قاعده آمار یک‌طرفه](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule)، به‌طور کامل بر سرشماری و دیگر کارهای هیئت اعمال می‌شود. افزون بر آن:
 
 - **فهرست رأی‌دهندگان نیست:** سرشماری فهرست رأی‌دهندگان نیست و پاسخ‌های آن برای ایجاد یا اصلاح ثبت فهرست استفاده نمی‌شوند.

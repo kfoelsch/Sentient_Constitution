@@ -24,7 +24,7 @@
 **引継ぎの開始時点：** 機関が次のいずれかに該当すると、規則により自動的に始まる。
 
 - **期限徒過：** 「[第2章§15.7 期限徒過時の上申](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)」の期限が仕事未完了のまま過ぎる。
-- **能力超過：** 公表済みの「[能力閾値](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold)」を超え、自己の予備も、以下の*予備局による先行支援*に基づく貸出職員も、期限内に能力を回復できない。
+- **能力超過：** 公表済みの「[能力閾値](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold)」を超え、自己の予備も、以下の*予備局による先行支援*に基づく貸出職員も、期限内に能力を回復できない。
 - **公正に行動できない：** 忌避、利益相反または信頼できる機関掌握の申立てにより、機関内に案件を扱える者がいない。
 - **停止：** 仕事の完了前に解散、停止し、または離脱や連邦からの退出により採択者を失う。
 

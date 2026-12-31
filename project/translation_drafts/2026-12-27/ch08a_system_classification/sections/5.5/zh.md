@@ -8,15 +8,15 @@
 <a id="55-class-p-personal-private-use-isolated-and-experimental-systems"></a>
 #### 5.5 P类：个人、私人使用、隔离和实验系统
 
-*简言之，每项宪法约束均约束P类运营方，与约束所有系统类别一样。若影响留在私人单位内且无有意义的外部依赖，约束相关流程主要是内部指导。外部化成为现实时须至少重分类为L类。普通给予、制作、教学、照护、接待和分享均低于[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线的群体也属P类，并须证明这一点。*
+*简言之，每项宪法约束均约束P类运营方，与约束所有系统类别一样。若影响留在私人单位内且无有意义的外部依赖，约束相关流程主要是内部指导。外部化成为现实时须至少重分类为L类。普通给予、制作、教学、照护、接待和分享均低于[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线的群体也属P类，并须证明这一点。*
 
 P类系统通常支持个人使用、实验、学习、创造或私人协调，后果主要由私人单位内部承担。
 
 **P类 — 保留**（全部须成立）
 - **风险：** 每年处于风险中的LEQU仍低于[§4.1 风险线](#41-risk-line)的L类区间
 - **外部影响**（全部须成立）：
-  - 外部影响为附带性，或虽反复发生仍低于[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线，且未在私人单位之外造成实质预期、协调或依赖
-  - 影响基本局限于单一有感知主体、家庭或严格限定的私人单位，或运营方为低于[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线的普通社区活动（见[§5.6 P类普通社区活动](#56-class-p-ordinary-community-activity)）
+  - 外部影响为附带性，或虽反复发生仍低于[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线，且未在私人单位之外造成实质预期、协调或依赖
+  - 影响基本局限于单一有感知主体、家庭或严格限定的私人单位，或运营方为低于[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线的普通社区活动（见[§5.6 P类普通社区活动](#56-class-p-ordinary-community-activity)）
   - 无伤害、风险、依赖或宪法负担的实质外部化
 
 P类有两种典型模式，私人单位和普通社区活动：
@@ -32,12 +32,12 @@ P类有两种典型模式，私人单位和普通社区活动：
       - 使用保持普通且不造成干扰
       - 不引入不可忽略的外部风险、负担或依赖
       - 不实质性超出私人边界
-- **普通社区模式：** 群体给予、制作、教学、照护、接待或分享，任何人均无须接受，群体不控制任何人获取所需事物，且活动低于[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线（向新到难民赠送拼布被的缝纫小组）
+- **普通社区模式：** 群体给予、制作、教学、照护、接待或分享，任何人均无须接受，群体不控制任何人获取所需事物，且活动低于[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线（向新到难民赠送拼布被的缝纫小组）
 
 控制范围取决于模式：
 
 - **私人单位：** 控制包括信息和行为维度，以免输出、数据或影响间接传播到更广泛系统
-- **普通社区活动：** 低于[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线的活动不适用该控制检验
+- **普通社区活动：** 低于[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线的活动不适用该控制检验
 
 **不属P类的情形：**
 
@@ -50,10 +50,10 @@ P类有两种典型模式，私人单位和普通社区活动：
     - 共享基础设施承受有意义的负载、不稳定或脆弱性，或与共享或关键基础设施发生不可忽略的交互
     - 需要外部缓解、治理或响应
     - 外部有感知主体或系统开始有意义地依赖它
-- 重复或结构化参与、共同预期，或私人单位之外可衡量的共享基础设施影响，若在[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)某领域具有实质性 → 至少 **L**（未跨越界线时，这些是提示检查领域的指标）
-- 其自身活动在私人单位之外的[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)任何领域具有实质性（例如采取他人必须遵守或可视为已确定而依赖的[实质约束行为](definitions/governance_architecture.md#defa-s33-materially-binding-act)）→ 至少 **L**
+- 重复或结构化参与、共同预期，或私人单位之外可衡量的共享基础设施影响，若在[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)某领域具有实质性 → 至少 **L**（未跨越界线时，这些是提示检查领域的指标）
+- 其自身活动在私人单位之外的[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)任何领域具有实质性（例如采取他人必须遵守或可视为已确定而依赖的[实质约束行为](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)）→ 至少 **L**
 
-**检查理由并非答案：** 这些迹象要求按[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)检查领域。只有检查发现跨越界线时才将系统移至L类：
+**检查理由并非答案：** 这些迹象要求按[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)检查领域。只有检查发现跨越界线时才将系统移至L类：
 
 - 来自私人单位之外的多个独立参与者
 - 参与者之间重复或结构化的互动
@@ -64,4 +64,4 @@ P类有两种典型模式，私人单位和普通社区活动：
 
 - **敏感信息：** 处理敏感或高价值信息，除非其带来私人单位之外的实质风险、外部影响或外部依赖。
 - **私人决定：** 完全在私人单位内采取的实质约束行为，例如家庭助手批准家庭自身的支出。
-- **给予：** 无人必须接受的援助、商品、劳动或服务。给予是行为，并非[实质约束行为](definitions/governance_architecture.md#defa-s33-materially-binding-act)，应依本节其他检验判断。
+- **给予：** 无人必须接受的援助、商品、劳动或服务。给予是行为，并非[实质约束行为](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)，应依本节其他检验判断。

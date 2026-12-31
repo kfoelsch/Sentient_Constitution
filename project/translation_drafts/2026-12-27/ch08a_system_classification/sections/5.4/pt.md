@@ -15,8 +15,8 @@ Sistemas de Classe L geralmente oferecem bens locais modestos, obras, serviços,
 **Classe L — limiar** (ao menos Classe L por qualquer das vias)
 - **Via do risco:** o LEQU anual em risco alcança a faixa de Classe L de [§4.1 Linha de risco](#41-risk-line)
 - **Via de efeitos externos** (todas devem valer):
-  - Os efeitos externos vão além de uma única unidade privada (conforme [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit)) e são materiais, o que significa uma destas condições:
-    - a atividade da própria Parte Operadora cruza uma linha de [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (por exemplo, pode realizar [Atos materialmente vinculantes](definitions/governance_architecture.md#defa-s33-materially-binding-act) que vinculem outros); ou
+  - Os efeitos externos vão além de uma única unidade privada (conforme [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#domain-specific-materiality-private-unit)) e são materiais, o que significa uma destas condições:
+    - a atividade da própria Parte Operadora cruza uma linha de [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (por exemplo, pode realizar [Atos materialmente vinculantes](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) que vinculem outros); ou
     - seus efeitos externalizam materialmente dano, risco, dependência ou ônus constitucional. Atividade comunitária comum abaixo de todas as linhas permanece Classe P
   - Os efeitos permanecem locais, limitados, não sistêmicos e razoavelmente contíveis
   - Não há alta dependência de grandes populações, funções críticas ou sistemas fundamentais
@@ -24,7 +24,7 @@ Sistemas de Classe L geralmente oferecem bens locais modestos, obras, serviços,
 **A Classe L inclui** sistemas que:
 
 - **O que abrange:**
-  - **operam além** de um único ser senciente, domicílio ou unidade privada estreitamente limitada com vários participantes, e não são atividade comunitária comum abaixo de toda linha de [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - **operam além** de um único ser senciente, domicílio ou unidade privada estreitamente limitada com vários participantes, e não são atividade comunitária comum abaixo de toda linha de [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
   - geram efeitos externos **limitados** em alcance, escala, gravidade e impacto cumulativo
 - **O que não é:**
   - **não são pré-requisitos operacionais** de infraestrutura crítica, serviços essenciais, coordenação em larga escala ou estabilidade social
@@ -43,4 +43,4 @@ Sistemas de Classe L geralmente oferecem bens locais modestos, obras, serviços,
 - molda materialmente a coordenação além de um contexto limitado e substituível, seus efeitos materiais alcançam muitas comunidades, ou populações, organizações ou sistemas maiores dependem dele de modo amplo, duradouro e difícil de substituir → **C** ou superior
 - regula acesso a infraestrutura crítica, serviços essenciais ou sistemas fundamentais, ou sua falha ou uso indevido pode perturbá-los materialmente → **C** ou superior. Conectar-se a eles ou usá-los não basta por si só
 - influencia materialmente a coordenação pública em larga escala, a governança ou o acesso a recursos essenciais → **C** ou superior
-- o risco está abaixo da Classe L e os efeitos ficam numa unidade privada ou alcançam outros apenas como atividade comunitária comum abaixo de toda linha de [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → **P**
+- o risco está abaixo da Classe L e os efeitos ficam numa unidade privada ou alcançam outros apenas como atividade comunitária comum abaixo de toda linha de [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → **P**

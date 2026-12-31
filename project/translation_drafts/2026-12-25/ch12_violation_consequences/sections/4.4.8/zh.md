@@ -21,9 +21,9 @@
   - 使指定主体怀疑自身记忆、感知或判断，或损害其信任的不诚实陈述；
   - 威胁或呼吁对指定主体、机构或地点使用强力；
   - 明知而传播、用于欺诈、伪造保管或核实记录或淹没信息空间的指定虚假主张。
-- **认定：**依[骚扰与霸凌](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying)、[残酷行为](definitions/harm_and_proportionality.md#defa13-cruelty)、[强制与操纵](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)（包括煤气灯操纵）、[心理伤害](definitions/harm_and_proportionality.md#defa17-psychological-harm)或第三章其他适用定义，经核实认定主体自身表达是伤害手段。仅令人冒犯、困扰、具有批评性、不受欢迎或属于[严厉内容](definitions/agency_consent_expression.md#defp43-hard-content)的表达绝非认定。
+- **认定：**依[骚扰与霸凌](definitions/subcore_03.accountability_harm_and_proportionality.md#defa14-harassment-and-bullying)、[残酷行为](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty)、[强制与操纵](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation)（包括煤气灯操纵）、[心理伤害](definitions/subcore_03.accountability_harm_and_proportionality.md#defa17-psychological-harm)或第三章其他适用定义，经核实认定主体自身表达是伤害手段。仅令人冒犯、困扰、具有批评性、不受欢迎或属于[严厉内容](definitions/subcore_03.participation_agency_consent_expression.md#defp43-hard-content)的表达绝非认定。
 - **形式选择：**
-  - 限制基于所说内容，故须通过**第 XI-B 条**（*普通表达*）下的[最高审查](definitions/materiality_and_scrutiny.md#highest-scrutiny)。经核实违规认定是该审查所需证据。
+  - 限制基于所说内容，故须通过**第 XI-B 条**（*普通表达*）下的[最高审查](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny)。经核实违规认定是该审查所需证据。
   - 范围须尽行为所允许的狭窄程度。先禁止接触受害主体，再考虑限制对他人的言论。
   - 若影响路径限制或触达、规模限制（[§4.4.6 影响路径限制](#446-influence-pathway-locks)；[§4.4.7 能力限制](#447-capacity-locks)）能遏制风险，则使用该限制（[§4.2 相称性与校准](#42-proportionality-and-calibration)）。
 

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Source en amont: [Article XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Intégrité de l’infosphère*).
-- À lire avec: [Divulgation de la référence de contrôle public](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- À lire avec: [Divulgation de la référence de contrôle public](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@ L’ouverture protège aussi. Les êtres sensibles ont besoin des données envir
 
 - Préambule:
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): volets concernés par ce fichier:
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight): les évaluateurs et le public peuvent vérifier la gestion des systèmes;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability): la rétention de données ouvertes doit être justifiée et peut être contestée;
-    - [Participation](definitions/apex_participation_leg.md#participation): les êtres sensibles peuvent accéder aux données nécessaires à leur participation;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight): les évaluateurs et le public peuvent vérifier la gestion des systèmes;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability): la rétention de données ouvertes doit être justifiée et peut être contestée;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): les êtres sensibles peuvent accéder aux données nécessaires à leur participation;
   - [Deux objectifs constitutionnels](core_00.000_preamble.md#two-constitutional-aims): les deux objectifs servis par ce fichier:
     - [Épanouissement](core_00.000_preamble.md#flourishing): les êtres sensibles reçoivent à temps les informations essentielles à la sécurité;
     - [Continuité](core_00.000_preamble.md#continuity): la coordination en urgence n’attend pas de permission;

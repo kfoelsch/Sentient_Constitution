@@ -15,16 +15,16 @@
   - [باب دو §3.3 تحقیر آمیز عمل کی روک تھام](core_02.000_values_principles.md#33-anti-degrading-process) (2.000 §3.3)، اور
   - [§20 مربوط اطلاق](core_02.050_governance_incentive_application.md#20-integrated-application)۔
 - زیریں اطلاق: [باب بارہ §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*خلاف ورزی، اصلاح اور روک تھام*)؛ [دفعہ XXIX-B](#article-xxix-b-restriction-floors) (*پابندی کی کم از کم حدود*)۔
-- ساتھ پڑھیں: [ظلم](definitions/harm_and_proportionality.md#defa13-cruelty) (*باب تین میں انسدادِ ظلم کی اس کم از کم حد کی تعریف، جس کا معیار تکلیف کو مقصد بنانا ہے*)۔
+- ساتھ پڑھیں: [ظلم](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) (*باب تین میں انسدادِ ظلم کی اس کم از کم حد کی تعریف، جس کا معیار تکلیف کو مقصد بنانا ہے*)۔
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
 
-- [فیصلہ اور تنازع کا حل](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
-- [ظلم](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [ازالہ اور اصلاح](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [جوابدہی](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [فیصلہ اور تنازع کا حل](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [ظلم](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
+- [ازالہ اور اصلاح](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
 
 </details>
 <br>
@@ -38,4 +38,4 @@
   - واپسی، ازالے اور طرزِ عمل یا نظام میں تبدیلی کے ذریعے اصلاح یقینی بنانا؛
   - جہاں ممکن ہو بحالی، حفاظتی تدابیر اور دوسرے پائیدار کنٹرولز سے تکرار روکنا؛
   - **ذیلی کور 10-B اور 10-D** (*Standing Records اور Standing کی پیمائش*) کے تحت، سرکاری ریکارڈ میں موجود ثبوت سے تائید یافتہ درست فریقوں کو کریڈٹ اور نتائج دینا۔
-- **انسدادِ ظلم کی کم از کم حد:** انصاف کو تکلیف پہنچانے کو بذاتِ خود مقصد بنا کر نافذ نہیں کیا جا سکتا۔ باب تین میں اس کی تعریف [ظلم](definitions/harm_and_proportionality.md#defa13-cruelty) ہے۔
+- **انسدادِ ظلم کی کم از کم حد:** انصاف کو تکلیف پہنچانے کو بذاتِ خود مقصد بنا کر نافذ نہیں کیا جا سکتا۔ باب تین میں اس کی تعریف [ظلم](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) ہے۔

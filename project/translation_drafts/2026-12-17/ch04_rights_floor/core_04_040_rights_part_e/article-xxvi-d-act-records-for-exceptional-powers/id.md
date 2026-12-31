@@ -16,9 +16,9 @@
 <details>
 <summary><strong>Ketertelusuran</strong></summary>
 
-- [Catatan Tindakan](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [Catatan Tindakan](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
-- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) · [O](definitions/forums_and_routing.md#defa24-essential-record) · [M](definitions/forums_and_routing.md#essential-record-a) · [A](definitions/forums_and_routing.md#essential-record-a) · [C](definitions/forums_and_routing.md#essential-record-c)
-- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Catatan Tindakan](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [Catatan Tindakan](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
+- [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [M](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-c)
+- [Auditability](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [Auditability](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *Setiap penggunaan keamanan, intelijen, kontraintelijen, kekuatan, atau pemaksaan otonom meninggalkan Catatan Tindakan resmi yang menunjukkan tindakan, persetujuan, jalur gugatan, dan waktu berakhir. Setiap catatan esensial dicadangkan di beberapa wilayah agar bencana, penyitaan, atau penguasaan tidak menghapusnya. Darurat mengubah urutan, kerahasiaan membatasi akses, dan log pelaku tidak menggantinya.*
 
-Setiap keputusan menyetujui, menjalankan, memperpanjang, atau mengakhiri penggunaan kekuasaan luar biasa dalam Pasal XXVI dan XXVII adalah tindakan mengikat secara material. Ini mencakup perintah pengawasan atau pengumpulan rahasia, membuka atau memperpanjang penyelidikan kontraintelijen, pengerahan atau penggunaan kekuatan, serta penggunaan sistem mematikan otonom atau alat pemaksaan. Setiap tindakan memerlukan catatan yang memenuhi minimum Bab Enam §9 dan menunjukkan: [Catatan Tindakan](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
+Setiap keputusan menyetujui, menjalankan, memperpanjang, atau mengakhiri penggunaan kekuasaan luar biasa dalam Pasal XXVI dan XXVII adalah tindakan mengikat secara material. Ini mencakup perintah pengawasan atau pengumpulan rahasia, membuka atau memperpanjang penyelidikan kontraintelijen, pengerahan atau penggunaan kekuatan, serta penggunaan sistem mematikan otonom atau alat pemaksaan. Setiap tindakan memerlukan catatan yang memenuhi minimum Bab Enam §9 dan menunjukkan: [Catatan Tindakan](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 
 - apa yang dilakukan, jangkauan, dan kewenangannya;
 - siapa meminta, siapa menyetujui secara independen dan atas dasar apa, serta siapa menyimpan catatan;
@@ -35,7 +35,7 @@ Setiap keputusan menyetujui, menjalankan, memperpanjang, atau mengakhiri penggun
 
 Catatan resmi yang ada dapat dipakai bila memuat semuanya, tanpa duplikat terpisah.
 
-Catatan Esensial: setiap catatan memiliki cadangan fisik di wilayah terpisah pada pemegang independen agar satu bencana, penyitaan, perintah hukum, atau penguasaan tidak menghapusnya, dengan batas kerahasiaan dan akses tetap terjaga. [Catatan Esensial](definitions/forums_and_routing.md#defa24-essential-record)
+Catatan Esensial: setiap catatan memiliki cadangan fisik di wilayah terpisah pada pemegang independen agar satu bencana, penyitaan, perintah hukum, atau penguasaan tidak menghapusnya, dengan batas kerahasiaan dan akses tetap terjaga. [Catatan Esensial](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
 
 Darurat mengubah urutan: bila tindakan mendahului persetujuan menurut Bab Enam §8 dan Bab Enam belas §5.1, alasan, lingkup, awal, dan kedaluwarsa dicatat segera atau begitu secara fisik mungkin. Kelanjutan memerlukan persetujuan independen yang juga dicatat. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 

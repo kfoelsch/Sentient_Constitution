@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Соразмерность](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [Соразмерность](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Запрет безгражданства](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [Запрет безгражданства](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Соразмерность](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [Соразмерность](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Запрет безгражданства](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [Запрет безгражданства](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@
 
 - **Чрезвычайные меры:** Глава шестнадцать §5.1 требует срока, индивидуального основания, соразмерной проверки и восстановления. Общие ссылки на безопасность границ или вместимость не оправдывают длительного ограничения. Необходимость и соразмерность независимо доказываются и фиксируются.
 
-- **Запрет косвенного отказа:** Бюрократические, административные и распределительные механизмы оцениваются по действию. Изматывающие задержки, исключение по удостоверениям вопреки невыключению чувствующих существ и направление к неравноценным услугам недопустимы. [Недопущение исключения чувствующих существ](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **Запрет косвенного отказа:** Бюрократические, административные и распределительные механизмы оцениваются по действию. Изматывающие задержки, исключение по удостоверениям вопреки невыключению чувствующих существ и направление к неравноценным услугам недопустимы. [Недопущение исключения чувствующих существ](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

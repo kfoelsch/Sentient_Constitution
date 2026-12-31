@@ -22,26 +22,26 @@
 - অখণ্ডতা ও শাসনের প্রেক্ষাপট: চূড়ান্ত চতুর্দশ অধ্যায়ের নির্ধারণ প্রধান বিবেচ্য হলে অখণ্ডতা-শ্রেণির নির্দেশনার জন্য [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000); শাসন কর্তৃত্ব, তত্ত্বাবধান বা ভূমিকার বৈধতা গুরুত্বপূর্ণভাবে বিকৃত হলে [ঊনবিংশ অধ্যায়](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); বেআইনি বা অসাংবিধানিক আদেশের আচরণ সুরক্ষিত অধিকার, আপত্তি, পর্যালোচনা বা প্রতিকারে প্রভাব ফেললে অধিকারের ন্যূনতম সীমার জন্য [চতুর্থ অধ্যায়](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000)।
 - সঙ্গে পড়ুন:
   - **জবাবদিহি:**
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability),
-    - [সমষ্টিগত জবাবদিহির ব্যর্থতা](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure),
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [সমষ্টিগত জবাবদিহির ব্যর্থতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure),
   - **জবরদস্তি ও আপত্তি:**
-    - [জবরদস্তি ও প্রভাব খাটানো](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-    - [চ্যালেঞ্জযোগ্যতা](definitions/accountability_and_redress.md#defa-s17-contestability),
+    - [জবরদস্তি ও প্রভাব খাটানো](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+    - [চ্যালেঞ্জযোগ্যতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
   - **ন্যায্যতা ও প্রতিবেদন:**
-    - [প্রক্রিয়াগত ন্যায্যতা](definitions/community_and_fairness.md#defp-s31-procedural-fairness), and
-    - [সুরক্ষিত প্রতিবেদন (অনিয়ম প্রকাশ)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+    - [প্রক্রিয়াগত ন্যায্যতা](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), and
+    - [সুরক্ষিত প্রতিবেদন (অনিয়ম প্রকাশ)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞাসমূহ (O · M · A · C)</span></strong></summary>
 
-- [জবাবদিহি](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [সমষ্টিগত জবাবদিহির ব্যর্থতা](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [জবরদস্তি ও প্রভাব খাটানো](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [চ্যালেঞ্জযোগ্যতা](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [প্রক্রিয়াগত ন্যায্যতা](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [সুরক্ষিত প্রতিবেদন (অনিয়ম প্রকাশ)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [সমষ্টিগত জবাবদিহির ব্যর্থতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [জবরদস্তি ও প্রভাব খাটানো](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [চ্যালেঞ্জযোগ্যতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [প্রক্রিয়াগত ন্যায্যতা](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [সুরক্ষিত প্রতিবেদন (অনিয়ম প্রকাশ)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@
 আচরণ কেবল নিচের কোনো একটি গুরুত্বপূর্ণ প্রভাব ফেললে আওতাভুক্ত হয়।
 
 - **অধিকার ও হেফাজত:**
-  - **চতুর্থ অধ্যায়ের** অধিকারের ন্যূনতম সীমা, [সাংবিধানিক সীমাবদ্ধতা](definitions/corpus_and_authority.md#defi12-constitutional-constraint), বাধ্যতামূলক প্রতিকার বা সুরক্ষিত প্রতিবেদন ও আপত্তির পথ লঙ্ঘনের নির্দেশ বা প্ররোচনা দেওয়া।
-  - সাংবিধানিক হেফাজত, যাচাই, প্রকাশ, নিরীক্ষা, তথ্য উন্মোচন, [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation) বা নথির অখণ্ডতা বিকৃত, এড়িয়ে যাওয়া বা দমন করা।
+  - **চতুর্থ অধ্যায়ের** অধিকারের ন্যূনতম সীমা, [সাংবিধানিক সীমাবদ্ধতা](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint), বাধ্যতামূলক প্রতিকার বা সুরক্ষিত প্রতিবেদন ও আপত্তির পথ লঙ্ঘনের নির্দেশ বা প্ররোচনা দেওয়া।
+  - সাংবিধানিক হেফাজত, যাচাই, প্রকাশ, নিরীক্ষা, তথ্য উন্মোচন, [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) বা নথির অখণ্ডতা বিকৃত, এড়িয়ে যাওয়া বা দমন করা।
 - **আপত্তি ও পশ্চাদপসরণ:**
   - আপত্তি জানানোর সুযোগ, তদারকি, পর্যালোচনা, প্রয়োগ বা প্রতিকারের পথ রোধ, নিরুৎসাহিত, বিলম্বিত বা বেছে বেছে দুর্বল করা।
   - অধিকারের ন্যূনতম সীমার অবক্ষয়, গুরুত্বপূর্ণ পশ্চাদপসরণ, ব্যবস্থার দখল বা সমতুল্য কাঠামোগত পাশ কাটানো ঘটানো।

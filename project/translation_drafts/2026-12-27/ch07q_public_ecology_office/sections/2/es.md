@@ -25,7 +25,7 @@ La restauración ecológica complementa la infraestructura pesada como gasto con
 **Fundamentado en:**
 
 - Preámbulo:
-  - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability) and [Supervisión](definitions/apex_oversight_leg.md#oversight), porque se miden y auditan públicamente las condiciones ecológicas y los resultados de restauración;
+  - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight), porque se miden y auditan públicamente las condiciones ecológicas y los resultados de restauración;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): [Continuidad](core_00.000_preamble.md#continuity) and [Florecimiento](core_00.000_preamble.md#flourishing), porque los sistemas vivos se recuperan y los seres sintientes obtienen trabajo digno durante las caídas;
 - Capítulo Dos:
   - [§4 Seguridad](core_02.000_values_principles.md#4-safety-harm-constraint);

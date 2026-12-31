@@ -23,13 +23,13 @@
 
    - **적용 제외가 아님:** 목록에서 집단을 빠뜨려도 그 집단이 적용 범위 밖으로 제외되지 않는다. 헌장 당사자가 중대한 영향을 주는 감지자는 문서에 이름이 있든 없든 모든 권리 최저선 보호를 받으며, 실제 의존 관계보다 좁은 목록은 실제 관계에 맞춰 해석한다.
 
-6. **분류 전제:** 의존하는 등급 또는 책임 있는 관리 수준과, 해당되는 경우 [헌장 포인터](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)로 가리키는 **CS-8.305**(시스템 분류 기제), **8-A**(시스템 분류), **CS-19.305**(중요 시스템 책임 관리).
+6. **분류 전제:** 의존하는 등급 또는 책임 있는 관리 수준과, 해당되는 경우 [헌장 포인터](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer)로 가리키는 **CS-8.305**(시스템 분류 기제), **8-A**(시스템 분류), **CS-19.305**(중요 시스템 책임 관리).
 
-7. **[헌장 역할 지도](definitions/systems_institutions_charters.md#defc-s92-charter-role-map):** 헌장 역할 지도 또는 이를 구성하는 공개 문서를 가리키는 헌장 포인터([§6](#6-the-charter-role-map-and-standing-record-custody)).
+7. **[헌장 역할 지도](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map):** 헌장 역할 지도 또는 이를 구성하는 공개 문서를 가리키는 헌장 포인터([§6](#6-the-charter-role-map-and-standing-record-custody)).
 
 8. **구속력 있는 이해관계자 선택 헌장 포인터:**
 
-   - **적용 시점:** 영향을 받는 감지자 사이에 실제 의견 불일치가 있고 시스템 안에서 구속력 있는 이해관계자 선택이 필요할 때. [Def.P2 구속력 있는 이해관계자 선택](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice)은 이를 적용 범위라고 부른다.
+   - **적용 시점:** 영향을 받는 감지자 사이에 실제 의견 불일치가 있고 시스템 안에서 구속력 있는 이해관계자 선택이 필요할 때. [Def.P2 구속력 있는 이해관계자 선택](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice)은 이를 적용 범위라고 부른다.
 
    - **참조 대상:** 공개된 세 가지 규칙 모음의 유효한 헌장 포인터: 결정 순서(선택 방법), 가중치 규칙(각 주체의 발언권), 권리 충돌 기록 규칙(권리가 충돌할 때 기록할 사항).
 
@@ -55,4 +55,4 @@
 
 - **운영 전:** 기관은 타인에게 실질 권한을 행사하기 전 계획을 갖추고 A, B, C급은 준비 판정을 기다린다. 통지와 청문 후 없거나 불합리한 계획은 기한 내 수정해야 하며 미수정은 하위핵심 9-E §3.5에 따른 해산 사유다. [Subcore 9-E §3.5](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)
 
-13. **시스템 데이터 유형 기록:** 실질 영향이 있는 시스템은 현행 기록 또는 현행 공개 보기의 헌장 포인터를 둔다. 기록은 하위핵심 4-A에 따라 독립적으로 유지되고 감사 가능하다. 공개와 보호 정보는 CS-4.305 §8.2를 따르며 공개 보기는 원기록을 대체하지 않는다. [헌장 포인터](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) [시스템 데이터 유형 기록](definitions/system_certification.md#defc-s84-system-data-types-record) [4-A · 데이터 유형](subcore_04.010_data_types.md#subcore-4-a-data-types)
+13. **시스템 데이터 유형 기록:** 실질 영향이 있는 시스템은 현행 기록 또는 현행 공개 보기의 헌장 포인터를 둔다. 기록은 하위핵심 4-A에 따라 독립적으로 유지되고 감사 가능하다. 공개와 보호 정보는 CS-4.305 §8.2를 따르며 공개 보기는 원기록을 대체하지 않는다. [헌장 포인터](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) [시스템 데이터 유형 기록](definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record) [4-A · 데이터 유형](subcore_04.010_data_types.md#subcore-4-a-data-types)

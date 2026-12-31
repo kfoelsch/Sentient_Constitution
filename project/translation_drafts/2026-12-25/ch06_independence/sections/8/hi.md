@@ -15,9 +15,9 @@
 - पूर्ववर्ती: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [अध्याय 16 §5.1 — आपात उपाय और जारी रखने का भार](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [डिफ़ॉल्ट अंतरिम स्थिति](core_02.020_interaction_interpretation.md#default-interim-posture).
 - अनुवर्ती: निर्दिष्ट कार्यान्वयन-पाठ में घटना, नियंत्रण, विमोचन, निरंतरता और घटना-पश्चात समीक्षा प्रक्रियाएँ।
 - साथ पढ़ें:
-  - [समयबद्धता](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [साक्ष्य संरक्षण](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [अस्थायी निरंतरता प्राधिकार](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [समयबद्धता](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [साक्ष्य संरक्षण](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [अस्थायी निरंतरता प्राधिकार](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — शासन निकायों के प्रभावित होने पर शासन की निरंतरता](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*व्यापक स्तर पर समझौता और अंतिम उपाय के संरक्षक*);
   - [S6-A §6 — पद सूची — प्रक्रिया-भूमिका के आदर्श और परिचालन सीमाएँ](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

@@ -13,10 +13,10 @@
 - 군집 구성요소: 없음. 이 항목은 연속성 범주에서 독립적이다.
 - 하위 근거: [제XXXIII-A조](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (단계적 채택과 권리 하한의 연속성); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (채택 전환 헌정과 이행 거버넌스); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (채택 전환 거버넌스와 제도 발전).
 - 함께 읽기:
-  - [가동 개시](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live),
-  - [채택 전환 관문](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [채택 전환 관문 기준](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), 및
-  - [가역성](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [가동 개시](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live),
+  - [채택 전환 관문](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate),
+  - [채택 전환 관문 기준](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), 및
+  - [가역성](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -38,20 +38,20 @@
       - **권한과 시정 조치:**
         - 임시 권한, 그 한계와 재승인;
         - 실패 시 이탈 경로와 기준 재설정 및
-        - 채택 전환에 한정된 [자산 시정](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation).
+        - 채택 전환에 한정된 [자산 시정](../../../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
     - **규칙:** [제XXXIII조](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (채택 전환의 거버넌스, 연속성 및 기준 재설정)에 따라 채택 문서 발효일부터 기존 운영에서 헌법상 운영으로의 이동을 추적한다.
     - **항변 불가:** 일반적인 운영 변경은 채택 전환을 성립시키지 않는다.
   - **범위 밖:**
     - 시스템이 더 높은 영향 등급으로 올라가는 것은 제XXIII-C조(더 높은 의무 체제로의 전환)가 규율하며 이 항목에 속하지 않는다;
-    - 새 시스템의 가동 개시 또는 실질적 확장은 [가동 개시](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live)가 규율한다;
+    - 새 시스템의 가동 개시 또는 실질적 확장은 [가동 개시](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live)가 규율한다;
     - 연속성 운영의 모드나 상태 변경, 공급자나 형식 사이의 일반적 이전, 운영자 사이의 권한 변경 및
     - 노동 대체와 개인의 경력 변경은
     각각의 별도 규정에 속한다.
-  - **의존 항목:** [채택 전환 관문 기준](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+  - **의존 항목:** [채택 전환 관문 기준](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
   - 운영 규칙은 [제XXXIII조](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (채택 전환의 거버넌스, 연속성 및 기준 재설정)와 그 하위 조항에 규정되어 있다. 이 항목은 제3장(기초 정의)의 의미만 제시한다. 본문에서 단독으로 쓰인 “전환”은 일반적 의미이며 정의된 용어는 항상 채택 전환으로 쓴다.
 <a id="adoption-transition-a"></a>
 - **측정과 평가 방법**
-  - **주요 측정:** [연속성 측정 계열](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — 감각을 지닌 존재와 시스템이 생태적으로, 안정적으로, 장애를 넘어 지속될 수 있는가?
+  - **주요 측정:** [연속성 측정 계열](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — 감각을 지닌 존재와 시스템이 생태적으로, 안정적으로, 장애를 넘어 지속될 수 있는가?
 
     **주요 평가:** 다음을 평가한다.
     1. 채택 전환이 공개된 단계별 계획에 따라 진행되고, 경과 시간이나 편의 또는 압력이 아닌 검증된 증거로 공개 기준을 충족할 때 관문이 열리는가;

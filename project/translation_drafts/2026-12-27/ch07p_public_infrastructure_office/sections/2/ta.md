@@ -25,7 +25,7 @@
 **அடிப்படை:**
 
 - முன்னுரை:
-  - [அரசியலமைப்பு நான்கிணை](core_00.000_preamble.md#constitutional-tetrad): [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability) and [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight), சொத்து நிலை, செலவு, நிதி எடுத்தல் வெளியிடப்பட்டுத் தணிக்கை செய்யப்படுவதால்;
+  - [அரசியலமைப்பு நான்கிணை](core_00.000_preamble.md#constitutional-tetrad): [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability) and [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight), சொத்து நிலை, செலவு, நிதி எடுத்தல் வெளியிடப்பட்டுத் தணிக்கை செய்யப்படுவதால்;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): [தொடர்ச்சி](core_00.000_preamble.md#continuity) and [செழிப்பு](core_00.000_preamble.md#flourishing), பகிர்ந்த வசதிகள் பராமரிக்கப்பட்டு மந்தம் நீடித்த உற்பத்தித் திறனை உருவாக்குவதால்;
 - இரண்டாம் அத்தியாயம்:
   - [இரண்டாம் அத்தியாயம் §9.1 உற்பத்தித் திறன்](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

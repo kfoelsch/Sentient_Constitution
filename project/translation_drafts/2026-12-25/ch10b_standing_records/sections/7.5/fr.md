@@ -11,7 +11,7 @@
 
 Les conflits varient selon le sujet, comme les règles de garde. Si le sujet est une Partie sous Charte, son périmètre ou un système qu’elle garde, c’est un **Registre d’opérateur**. Pour un être ou une institution utilisant ces systèmes, en dépendant ou affecté, c’est un **Registre de partie prenante**. Sinon, seules *Séparation des devoirs* et *Aucune auto-garde* s’appliquent. Les deux types suivent ces règles, la réponse la plus étroite prévaut. Si les deux sujets sont inclus, les règles d’opérateur régissent.
 
-- **Registre d’opérateur :** Le conflit est permanent, la Partie sous Charte se jugeant elle-même. Tout bureau de sa [Ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line) est exclu de ces Registres pour tout le périmètre.
+- **Registre d’opérateur :** Le conflit est permanent, la Partie sous Charte se jugeant elle-même. Tout bureau de sa [Ligne de contrôle matériel](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) est exclu de ces Registres pour tout le périmètre.
   - La carte des rôles nomme l’autorité, le gardien, le siège de contestation et la voie indépendante, tous hors de cette ligne ([Chapitre Cinq §6 Carte des rôles de la Charte et garde des Registres](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
   - La Partie sous Charte ne peut les choisir, nommer, financer par un canal contrôlé ou révoquer, ni modifier seule ces entrées.
   - Aucun bureau interne ne peut tenir ces sièges, seul ou sous garantie d’hébergement commun.

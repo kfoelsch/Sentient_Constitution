@@ -13,7 +13,7 @@
 Um bloqueio é permanente apenas quando o foro que o estabelece registra no registro do bloqueio, com base nas conclusões verificadas de violação, um de dois fundamentos:
 
 - **Conduta anticonstitucional generalizada:** uma designação final de [Capítulo Catorze](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), com a conclusão de que a conduta permeia o controle, a operação ou a finalidade do sujeito, de modo que nenhuma parte possa ser separada dela e considerada confiável; ou
-- **Dano irreversível não reparado:** [Dano irreversível](definitions/harm_and_proportionality.md#defa16-irreversible-harm) verificado cuja reparação devida não foi entregue e não pode ser entregue por restituição ou restauração substitutiva lícita. A insolvência do sujeito não torna, por si só, a reparação impossível, e esse fundamento é registrado ou confirmado na prestação de contas final, quando se conhece o resultado da liquidação, e não na ordem.
+- **Dano irreversível não reparado:** [Dano irreversível](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) verificado cuja reparação devida não foi entregue e não pode ser entregue por restituição ou restauração substitutiva lícita. A insolvência do sujeito não torna, por si só, a reparação impossível, e esse fundamento é registrado ou confirmado na prestação de contas final, quando se conhece o resultado da liquidação, e não na ordem.
 
 - **Quais bloqueios podem ser permanentes:**
   - Somente o Bloqueio de Reforma por Dissolução é aqui definido como capaz de ser permanente.

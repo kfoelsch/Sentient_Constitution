@@ -34,8 +34,8 @@
   - [Глава девятнадцатая](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) контекст легитимности коллективных изменений.
 - Подразделы: [§§ 3–12](#3-amendment-procedure-requirements) процедура поправок, комплекс проверок процедуры и хранения (проверки 2–4) и ратификация.
 - Последующие положения:
-  - Документы принятия и хранение издания связаны с определением [*Корпус*](definitions/corpus_and_authority.md#defi13-corpus) в главе третьей.
-  - [Корпус и иерархия полномочий](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) определяет связанную группу норм о полномочиях (Def.I1).
+  - Документы принятия и хранение издания связаны с определением [*Корпус*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) в главе третьей.
+  - [Корпус и иерархия полномочий](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) определяет связанную группу норм о полномочиях (Def.I1).
   - Устранение последствий недействительности связано с соответствующими уровнями реализации.
 - См. также: [Подразделы 3-A–3-C](subcore_03.010_definition_structure.md) требования публикации, бремени обоснования и прослеживаемости в проверке 2 и §3.
 </details>

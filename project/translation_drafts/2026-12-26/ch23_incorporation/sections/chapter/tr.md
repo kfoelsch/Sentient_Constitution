@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Metin külliyatındaki yeri (işlemsel değil): dosya yapısı ve okuma kuralları</span></strong></summary>
 
-> Bu dosya **Duyarlı Varlıklar Anayasasının parçasıdır** ve çekirdeğin geri kalanıyla tek metin olarak okunduğunda **yalnızca birlikte bağlayıcıdır**. Dahil edilen uygulama dosyalarına anayasal köprü olan **Yirmi Üçüncü Bölümü** içerir. Benimseme ve geçerlilik denetimleri için [**Metin külliyatı**](definitions/corpus_and_authority.md#defi13-corpus) maddesinin [Üçüncü Bölüm](core_03.000_definitions_home.md#chapter-three-foundational-definitions) içindeki kaydı ve [Yirminci Bölümden Yirmi İkinci Bölüme Kadar](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) ile birlikte okunur. Dahil edilen uygulama metni, [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad) ve [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims) dahil, Birinci Bölümden Yirminci Bölüme kadar esaslı anayasal anlamı daraltamaz. Numaralar ve çapraz başvurular bütünleşik metinle uyumludur. Okuma sırası, bağlayıcı ve destekleyici metin ayrımı ve sürüm bilgileri [README.md](README.md) içinde tutulur.
+> Bu dosya **Duyarlı Varlıklar Anayasasının parçasıdır** ve çekirdeğin geri kalanıyla tek metin olarak okunduğunda **yalnızca birlikte bağlayıcıdır**. Dahil edilen uygulama dosyalarına anayasal köprü olan **Yirmi Üçüncü Bölümü** içerir. Benimseme ve geçerlilik denetimleri için [**Metin külliyatı**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) maddesinin [Üçüncü Bölüm](core_03.000_definitions_home.md#chapter-three-foundational-definitions) içindeki kaydı ve [Yirminci Bölümden Yirmi İkinci Bölüme Kadar](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) ile birlikte okunur. Dahil edilen uygulama metni, [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad) ve [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims) dahil, Birinci Bölümden Yirminci Bölüme kadar esaslı anayasal anlamı daraltamaz. Numaralar ve çapraz başvurular bütünleşik metinle uyumludur. Okuma sırası, bağlayıcı ve destekleyici metin ayrımı ve sürüm bilgileri [README.md](README.md) içinde tutulur.
 
 </details>
 
@@ -18,9 +18,9 @@
 <summary><strong><span style="color: #2563eb;">Okuma rehberi (işlemsel değil): Yirmi Üçüncü Bölümün yeri ve burada kalanlar</span></strong></summary>
 
 > Buradaki konular (gezinme):
-> - **Anayasal sorumluluk:** dahil etme köprüsü, hangi **uygulama metni** dosyalarının benimsendiğinde bağlayıcı olduğunu, **sürümün sabitlenmesini** ve **muhafaza zincirini**, sessiz değişim ve kaçınmaya karşı **önlemleri**, belirtilen benimseme kapsamında yükümlülüklerin **uygulanmasını** ve **benimseme çerçevesini** belirler. Kaynak katmanı statüsü **Üçüncü Bölümdeki [Yetki Yapısı ve İç Hiyerarşi](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)** kapsamındadır. Metin ve dahil etme katmanı çatışma usulü **[İkinci Bölüm — §14.4 Anayasal Anlam Çatışmasının Çözümü](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution)** içindedir. Burada ikisi de yeniden belirtilmez.
-> - **Uygulama sorumluluğu:** belirlenmiş **uygulama metni** dosyaları (`corpus_*.md` ve **Üçüncü Bölümdeki** [**Metin külliyatı**](definitions/corpus_and_authority.md#defi13-corpus) maddesindeki diğer listeler) işleyiş ayrıntılarını sağlar. Bu bölüm o katmanı ikinci bir anayasal kaynağa **kopyalamaz**.
-> - **Yer değiştirmeyi önleme kuralı:** benimseyenler dahil edilmiş yükümlülükleri [**Güvenlik (Anayasal Kısıt)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) veya [**Hakikat (Anayasal Kısıt)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) ihlali yoluyla yerine getiremez. Uygulama dosyalarının yükümlülükleri **İkinci Bölümle birlikte** uygulanır ve geçerli olduğu yerlerde **İkinci Bölümün** orantılılık, gereklilik, sistemik değerlendirme ve etkileşim kurallarına tabidir.
+> - **Anayasal sorumluluk:** dahil etme köprüsü, hangi **uygulama metni** dosyalarının benimsendiğinde bağlayıcı olduğunu, **sürümün sabitlenmesini** ve **muhafaza zincirini**, sessiz değişim ve kaçınmaya karşı **önlemleri**, belirtilen benimseme kapsamında yükümlülüklerin **uygulanmasını** ve **benimseme çerçevesini** belirler. Kaynak katmanı statüsü **Üçüncü Bölümdeki [Yetki Yapısı ve İç Hiyerarşi](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)** kapsamındadır. Metin ve dahil etme katmanı çatışma usulü **[İkinci Bölüm — §14.4 Anayasal Anlam Çatışmasının Çözümü](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution)** içindedir. Burada ikisi de yeniden belirtilmez.
+> - **Uygulama sorumluluğu:** belirlenmiş **uygulama metni** dosyaları (`corpus_*.md` ve **Üçüncü Bölümdeki** [**Metin külliyatı**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) maddesindeki diğer listeler) işleyiş ayrıntılarını sağlar. Bu bölüm o katmanı ikinci bir anayasal kaynağa **kopyalamaz**.
+> - **Yer değiştirmeyi önleme kuralı:** benimseyenler dahil edilmiş yükümlülükleri [**Güvenlik (Anayasal Kısıt)**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) veya [**Hakikat (Anayasal Kısıt)**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) ihlali yoluyla yerine getiremez. Uygulama dosyalarının yükümlülükleri **İkinci Bölümle birlikte** uygulanır ve geçerli olduğu yerlerde **İkinci Bölümün** orantılılık, gereklilik, sistemik değerlendirme ve etkileşim kurallarına tabidir.
 >
 > **Yapı — *Basitçe* yerleşimi:** her *Basitçe* satırı Trace gezinme bloğunun ve onu izleyen satır sonunun hemen ardından, ilgili bölüm veya alt bölümün işlemsel paragrafları ve listelerinden **önce** gelir. Yalnızca okuyucuya açıklamadır.
 
@@ -30,8 +30,8 @@
 <summary><strong><span style="color: #2563eb;">İzlenebilirlik</span></strong></summary>
 
 - Önceki başvurular:
-  - [**Metin külliyatı**](definitions/corpus_and_authority.md#defi13-corpus) (*külliyatın ne olduğu, hangi **uygulama metnini** listelediği ve kimin sakladığı*);
-  - [Yetki Yapısı ve İç Hiyerarşi](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*kaynak katmanı statüsü, burada yinelenmez*);
+  - [**Metin külliyatı**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*külliyatın ne olduğu, hangi **uygulama metnini** listelediği ve kimin sakladığı*);
+  - [Yetki Yapısı ve İç Hiyerarşi](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*kaynak katmanı statüsü, burada yinelenmez*);
   - [Yirminci Bölümden Yirmi İkinci Bölüme Kadar](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*onaylama, benimseme zinciri, üstünlük ve usule ilişkin geçerlilik*);
   - [Yirmi İkinci Bölüm](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) (22.000)(*geçerli olduğu yerde benimseyenler için iç hiyerarşi*).
 - Alt maddeler:
@@ -52,7 +52,7 @@
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad) ve
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims) — dahil edilen metin ilke katmanının yükümlülüklerini daraltamaz;
   - [İkinci Bölüm §14.4 — Anayasal Anlam Çatışmasının Çözümü](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*çatışma usulü*);
-  - [Yetki Yapısı ve İç Hiyerarşi](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*kaynak katmanı statüsü*).
+  - [Yetki Yapısı ve İç Hiyerarşi](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*kaynak katmanı statüsü*).
 - Birlikte okuyun: [README.md](README.md) (*okuma sırası ve benimseme çerçevesi*); [doc_architecture.md](doc_architecture.md) (*editör haritası, açıkça benimsenmedikçe bağlayıcı değil*).
 </details>
 

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">脉络</span></strong></summary>
 
 - 上游：[第二十二章](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders)为章框架，[第二十章](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)（20.000）为禁止倒退（扩展不得违反实质检验1）。
-- 下游：[第二十一章第10.1节 修正期间最高效力与异议权的连续性](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment)（21.000 §10.1）涉及变更期间的连续性；[权力结构与内部层级](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)（*包括规范文本中与第二章和第三章的一致性检查*）。
+- 下游：[第二十一章第10.1节 修正期间最高效力与异议权的连续性](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment)（21.000 §10.1）涉及变更期间的连续性；[权力结构与内部层级](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)（*包括规范文本中与第二章和第三章的一致性检查*）。
 - 参阅：增补涉及新权利或群体时见[第四章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）。
 </details>
 

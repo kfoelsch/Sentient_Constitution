@@ -13,7 +13,7 @@
 すべての議会は次の規則で決定する。
 
 - **公開：**第8節の狭い範囲の期限付き運用秘密を除き、会議と資料は公開される。
-- **投票記録：**すべての[実質的に拘束する行為](definitions/governance_architecture.md#defa-s33-materially-binding-act)に対する各議員の票を行為記録に記す。
+- **投票記録：**すべての[実質的に拘束する行為](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)に対する各議員の票を行為記録に記す。
 - **多数決：**一般規則、予算、執行機関の選任または解任は議員の過半数で可決する。次には議員の3分の2を要する。
   - 権利を制限する行為。
   - [第二十一章 §12 批准と採用](core_20.000_amendment_ratification.md#12-ratification-and-adoption)による同意。

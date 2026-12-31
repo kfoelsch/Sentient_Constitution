@@ -27,10 +27,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [感覚能力による排除の禁止](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [商業遵守](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/collective_choice_and_association.md#commercial-compliance-c)
+- [感覚能力による排除の禁止](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [商業遵守](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-c)
 
 </details>
 
@@ -44,9 +44,9 @@
 
 **その内容:**
 
-- 指定された感知者に、他者のため指定行為を行う前の能力承認を求めることができる。 [能力承認](definitions/standing.md#defa33-competency-clearance)
+- 指定された感知者に、他者のため指定行為を行う前の能力承認を求めることができる。 [能力承認](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance)
 - 上位の実践水準は実践許可、下位は実践承認である。
-- いずれも商業遵守の事例である。 [商業遵守](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)
+- いずれも商業遵守の事例である。 [商業遵守](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)
 - 適用対象：運営当事者のクラスを問わず、行為を行う感知者に付く。設立、運営、加入、サービス受領や当事者の活動を妨げない。
 
 **以下のすべてを満たす場合に限り要求できる:**

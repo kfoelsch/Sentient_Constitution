@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Глава Тринадцать §5.4</span></strong></summary>
 
 - След: [Статья XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Обязанности сдерживания, предоставления и готовность к исполнению*).
-- Источник: [Ввод в действие](definitions/system_certification.md#defc-i18-go-live).
+- Источник: [Ввод в действие](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
 
 </details>
 

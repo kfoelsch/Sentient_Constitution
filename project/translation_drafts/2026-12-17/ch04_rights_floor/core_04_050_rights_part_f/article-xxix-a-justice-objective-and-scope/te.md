@@ -15,16 +15,16 @@
   - [అధ్యాయం రెండు §3.3 అవమానకర ప్రక్రియ నిరోధం](core_02.000_values_principles.md#33-anti-degrading-process) (2.000 §3.3), మరియు
   - [§20 సమగ్ర అన్వయం](core_02.050_governance_incentive_application.md#20-integrated-application).
 - దిగువ అనుసంధానం: [అధ్యాయం పన్నెండు §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*ఉల్లంఘన, సవరణ, నివారణ*); [అధికరణం XXIX-B](#article-xxix-b-restriction-floors) (*పరిమితుల కనిష్ఠ ప్రమాణాలు*).
-- వీటితో కలిపి చదవండి: [క్రూరత్వం](definitions/harm_and_proportionality.md#defa13-cruelty) (*బాధనే లక్ష్యంగా చేసుకునే ప్రమాణానికి అధ్యాయం మూడులోని నిర్వచన ఆధారం*).
+- వీటితో కలిపి చదవండి: [క్రూరత్వం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) (*బాధనే లక్ష్యంగా చేసుకునే ప్రమాణానికి అధ్యాయం మూడులోని నిర్వచన ఆధారం*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [తీర్పు, వివాద పరిష్కారం](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
-- [క్రూరత్వం](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [పరిహారం, సవరణ](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [తీర్పు, వివాద పరిష్కారం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [క్రూరత్వం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
+- [పరిహారం, సవరణ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
 
 </details>
 <br>
@@ -38,4 +38,4 @@
   - తిరిగి ఇవ్వడం, పరిహారం, ప్రవర్తన లేదా వ్యవస్థ మార్పు ద్వారా సవరణ సాధించడం;
   - సాధ్యమైనప్పుడు పునరావాసం, రక్షణ చర్యలు, ఇతర దీర్ఘకాల నియంత్రణలతో పునరావృతిని నిరోధించడం;
   - **సబ్‌కోర్లు 10-B మరియు 10-D** (*Standing Records మరియు standing కొలత*) ప్రకారం, అధికారిక రికార్డులోని సాక్ష్యంతో మద్దతు పొందిన సరైన వ్యక్తులకే గుర్తింపు, పరిణామాలు కేటాయించడం.
-- **క్రూరత్వ వ్యతిరేక కనిష్ఠం:** బాధ కలిగించడమే స్వతంత్ర లక్ష్యంగా న్యాయాన్ని అమలు చేయరాదు. అధ్యాయం మూడులోని ఆధార నిర్వచనం [క్రూరత్వం](definitions/harm_and_proportionality.md#defa13-cruelty).
+- **క్రూరత్వ వ్యతిరేక కనిష్ఠం:** బాధ కలిగించడమే స్వతంత్ర లక్ష్యంగా న్యాయాన్ని అమలు చేయరాదు. అధ్యాయం మూడులోని ఆధార నిర్వచనం [క్రూరత్వం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty).

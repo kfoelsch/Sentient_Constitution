@@ -23,7 +23,7 @@
 
 - అధిక పరిశీలన;
 - వాస్తవంగా అవసరమైనప్పుడు తాత్కాలిక నిలుపుదల;
-- [సాక్ష్య పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation); మరియు
+- [సాక్ష్య పరిరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); మరియు
 - పరిష్కార ప్రచురణ.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

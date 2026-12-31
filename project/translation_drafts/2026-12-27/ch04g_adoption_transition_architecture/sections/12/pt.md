@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreio</span></strong></summary>
 
 - Fonte anterior: [Artigo XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adoção em fases e continuidade do piso de direitos*), [Artigo XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Deveres de contenção, deveres de prestação e prontidão para a aplicação*), and [Artigo XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Vias de saída em caso de falha, redefinição da base e rastreabilidade*).
-- Ler com: [§11 Registro de alcance do piso de direitos](#11-rights-floor-attainment-ledger) and [Registro de contenção](definitions/adoption_and_transition.md#defc-i45-restraint-record).
+- Ler com: [§11 Registro de alcance do piso de direitos](#11-rights-floor-attainment-ledger) and [Registro de contenção](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record).
 
 </details>
 

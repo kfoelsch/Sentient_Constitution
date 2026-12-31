@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالائی ماخذ: [آرٹیکل XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*ضبط کے فرائض، فراہمی کے فرائض اور نفاذ کی تیاری*) and [آرٹیکل XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*شراکت، اہلیت کی حدیں اور مشروط راستے کی اہلیت*).
-- ساتھ پڑھیں: [اہلیت کی حد](definitions/standing.md#defa32-competency-bar) and [اہلیت کی منظوری](definitions/standing.md#defa33-competency-clearance).
+- ساتھ پڑھیں: [اہلیت کی حد](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) and [اہلیت کی منظوری](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance).
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *سادہ الفاظ میں، معاشرے میں ڈاکٹر، جج، انجینئر، آڈیٹر، ثالث اور حفاظتی ذمہ دار ہیں، اور ایسے اہل افراد بھی ہیں جن کے پاس پرانے انسانی ڈپلومے نہیں۔ کوشش 2 اہلیت کو آئینی کرداروں سے ملاتی، مختصر تکمیلی تعلیم اور وقت محدود عارضی منظوری سے خلا بھرتی اور منصفانہ مساوات کے راستے کھولتی ہے تاکہ معاشرہ نہ رکے اور پرانے پیشہ ورانہ گروہ دوسروں کو نہ روکیں۔*
 
-**کوشش 2** (*آئینی کرداروں کے لیے اہلیت کی مطابقت اور تکمیل*) **کوشش 3** (*آئینی عوامی ادارے بنانا*)، **کوشش 4** (*پرانے اداروں اور نظاموں کی منتقلی*) اور **کوشش 5** (*نئے اداروں اور نظاموں کو پہلے دن سے ہم آہنگ کرنا*) میں عملے کی کمی [آرٹیکل XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*شراکت، اہلیت کی حدیں اور مشروط راستے کی اہلیت*) کے تحت [اہلیت کی حد](definitions/standing.md#defa32-competency-bar) کا معیار گھٹائے بغیر دور کرتی ہے۔
+**کوشش 2** (*آئینی کرداروں کے لیے اہلیت کی مطابقت اور تکمیل*) **کوشش 3** (*آئینی عوامی ادارے بنانا*)، **کوشش 4** (*پرانے اداروں اور نظاموں کی منتقلی*) اور **کوشش 5** (*نئے اداروں اور نظاموں کو پہلے دن سے ہم آہنگ کرنا*) میں عملے کی کمی [آرٹیکل XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*شراکت، اہلیت کی حدیں اور مشروط راستے کی اہلیت*) کے تحت [اہلیت کی حد](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) کا معیار گھٹائے بغیر دور کرتی ہے۔

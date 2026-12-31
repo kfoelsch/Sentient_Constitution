@@ -7,4 +7,4 @@
 
 #### 5.2 Punteros de Carta
 
-Una Carta de Sistema o Carta Institucional puede remitir a otro documento o disposición publicado (un conjunto de reglas, el Mapa de funciones de la Carta o una Carta de Sistema) en lugar de copiarlo. Cada remisión es un [Puntero de Carta](definitions/systems_institutions_charters.md#defc-s91-charter-pointer). Debe resolver a un documento publicado, vigente y actualizado. Un Puntero de Carta inactivo o desactualizado cuenta como un elemento faltante.
+Una Carta de Sistema o Carta Institucional puede remitir a otro documento o disposición publicado (un conjunto de reglas, el Mapa de funciones de la Carta o una Carta de Sistema) en lugar de copiarlo. Cada remisión es un [Puntero de Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer). Debe resolver a un documento publicado, vigente y actualizado. Un Puntero de Carta inactivo o desactualizado cuenta como un elemento faltante.

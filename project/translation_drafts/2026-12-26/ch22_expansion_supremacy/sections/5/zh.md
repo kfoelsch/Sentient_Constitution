@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">脉络</span></strong></summary>
 
-- 上游：[第二十一章第10.1节 修正期间最高效力与异议权的连续性](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment)（21.000 §10.1）为修正期间最高效力的连续性；[第三章 *权限体系与内部层级*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)。
+- 上游：[第二十一章第10.1节 修正期间最高效力与异议权的连续性](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment)（21.000 §10.1）为修正期间最高效力的连续性；[第三章 *权限体系与内部层级*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)。
 - 小节：[§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation)。
 - 下游：[第6节](#6-disputes-involving-external-legal-orders)涉及外部法庭及保留的内部审查途径；[第二十章](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)（20.000）涉及内部层级运用中的禁止倒退。
-- 参阅：规范文本第4.1节交叉引用的[第三章 *权限体系与内部层级*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)。
+- 参阅：规范文本第4.1节交叉引用的[第三章 *权限体系与内部层级*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)。
 </details>
 
 <br>

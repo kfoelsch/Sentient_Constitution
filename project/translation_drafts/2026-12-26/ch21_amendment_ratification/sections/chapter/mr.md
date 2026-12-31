@@ -34,8 +34,8 @@
   - [प्रकरण एकोणीस](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) सामूहिक बदलाच्या वैधतेचा संदर्भ.
 - उपविभाग: [§§ 3–12](#3-amendment-procedure-requirements) दुरुस्ती प्रक्रिया, प्रक्रिया व अभिरक्षा वैधतेच्या चाचण्या (2–4) आणि अनुमोदन.
 - पुढील संदर्भ:
-  - स्वीकाराची कागदपत्रे व आवृत्तीची अभिरक्षा प्रकरण तीनच्या व्याख्येशी जोडली आहेत [*पाठसंग्रह*](definitions/corpus_and_authority.md#defi13-corpus).
-  - हे [पाठसंग्रह आणि अधिकारक्रम](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) संबंधित अधिकार समूह (Def.I1) परिभाषित करतो.
+  - स्वीकाराची कागदपत्रे व आवृत्तीची अभिरक्षा प्रकरण तीनच्या व्याख्येशी जोडली आहेत [*पाठसंग्रह*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
+  - हे [पाठसंग्रह आणि अधिकारक्रम](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) संबंधित अधिकार समूह (Def.I1) परिभाषित करतो.
   - अवैधतेची दुरुस्ती संबंधित अंमलबजावणी स्तरांशी जोडली आहे.
 - सोबत वाचा: [उपखंड 3-A ते 3-C](subcore_03.010_definition_structure.md) प्रक्रियात्मक चाचणी 2 आणि कलम 3 मधील प्रकाशन, जबाबदारी व मागव्याच्या आवश्यकता.
 </details>

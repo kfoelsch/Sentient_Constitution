@@ -24,10 +24,10 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس فائل کے متعلقہ ستون:
-    - [شرکت](definitions/apex_participation_leg.md#participation): احساس رکھنے والا ادارے کے بغیر اندراج کرتا اور جانتا ہے کہ ہر اعتراض کہاں جاتا ہے؛
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): کوئی اپنے نتیجے پر اعتراض نہیں سنتا؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): قبضے اور عمل کی ناکامیاں متبادل کے ساتھ دیانت فورم کو جاتی ہیں؛
-    - [بروقت ہونا](definitions/apex_timeliness_leg.md#timeliness): ہر اعتراض کی وصولی سے درجے کی مدت شروع ہوتی ہے؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): احساس رکھنے والا ادارے کے بغیر اندراج کرتا اور جانتا ہے کہ ہر اعتراض کہاں جاتا ہے؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): کوئی اپنے نتیجے پر اعتراض نہیں سنتا؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): قبضے اور عمل کی ناکامیاں متبادل کے ساتھ دیانت فورم کو جاتی ہیں؛
+    - [بروقت ہونا](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ہر اعتراض کی وصولی سے درجے کی مدت شروع ہوتی ہے؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [فروغ](core_00.000_preamble.md#flourishing): غلط یا غلط استعمال شدہ حیثیت کے ریکارڈ درست کیے جا سکتے ہیں؛
     - [تسلسل](core_00.000_preamble.md#continuity): قبولیت کی منتقلی دوبارہ چلائے بغیر دیانت دار رکھی جاتی ہے؛

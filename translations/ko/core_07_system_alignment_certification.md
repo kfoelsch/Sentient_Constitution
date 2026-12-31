@@ -30,7 +30,7 @@
 *쉬운 말로: 제7장은 둘로 나뉩니다 — A부분은 평가하는 법, B부분은 기록과 과정. 한 장으로 읽으십시오.*
 
 평가 요건은 먼저 **A부분**을 읽고, 기록·포럼 과정·궤적 다리는 **B부분**을 읽으십시오.
-**감독** 사원(四元) 다리 아래, 감독은 감사를 요구합니다; 제7장은 다른 것들 가운데 특히 크고 고이해관계인 감사 과정 하나입니다(인정 결과를 내는 포럼 감독 정합 검토). 감사 바닥은 **제 XV조**와 제5장 [감사 가능성](definitions/transparency_and_audit.md#auditability)에 그대로 있습니다.
+**감독** 사원(四元) 다리 아래, 감독은 감사를 요구합니다; 제7장은 다른 것들 가운데 특히 크고 고이해관계인 감사 과정 하나입니다(인정 결과를 내는 포럼 감독 정합 검토). 감사 바닥은 **제 XV조**와 제5장 [감사 가능성](definitions/subcore_03.oversight_transparency_and_audit.md#auditability)에 그대로 있습니다.
 - [제7장, A부분 — 평가](core_07_a_system_alignment_certification_evaluation.md#chapter-seven-part-a-certification-evaluation)
 - [제7장, B부분 — 기록과 과정](core_07_b_system_alignment_certification_record_process.md#chapter-seven-part-b-certification-record-and-process)
 ---

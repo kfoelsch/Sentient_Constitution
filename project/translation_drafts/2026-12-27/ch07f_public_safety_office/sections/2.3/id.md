@@ -15,8 +15,8 @@ Kewajiban kantor ini bertumpu pada ketentuan berikut.
 - Mukadimah:
   - [Dua Pertanyaan Mendasar](core_00.000_preamble.md#two-fundamental-questions): sistem gagal ketika pengungkapan atau pengurangan risiko bagi orang lain tidak dihargai, dan ketika memaparkan orang lain pada risiko yang tidak mereka terima justru menguntungkan;
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad):
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): kerugian dihitung di luar lembaga yang menyebabkannya;
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): setiap makhluk berindra dapat melaporkan bahaya dan melihat hasil angkanya;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): kerugian dihitung di luar lembaga yang menyebabkannya;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): setiap makhluk berindra dapat melaporkan bahaya dan melihat hasil angkanya;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): [Kesinambungan](core_00.000_preamble.md#continuity), karena kerugian terlihat saat masih dapat dicegah, dan [Kemakmuran](core_00.000_preamble.md#flourishing), karena bahaya yang diklaim diuji terhadap kejadian nyata sebelum dipakai membatasi siapa pun;
 - Prinsip Bab Dua (*Nilai dan Prinsip*):
   - [§4.1 Menghadapi Risiko](core_02.000_values_principles.md#41-engaging-risk);

@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [무국적 방지](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [무국적 방지](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,10 +38,10 @@
 - **보장의 내용:** sentient는 다음 기능을 하는 체제가 없는 상태가 될 수 없다.
   - 기본 권리 최저선을 인정한다.
   - **제XXVIII조** (*지위 및 참여 상태*)에 따라 지위를 판정한다.
-  - [구제 및 시정](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) 경로를 제공한다.
+  - [구제 및 시정](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) 경로를 제공한다.
 
-  각 기능은 형식에 그치지 않고 실질적이어야 한다. sentient가 접근할 수 있고, 그 주장을 들어 줄 포럼을 통해 이용 가능해야 한다. 이는 **책임 체제 0개 금지 인정 최저선**이며 [Sentience 비배제](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)에 따라 적용된다.
-- **인정은 수용 또는 시민권이 아님:** 인정은 체제가 위 세 기능을 책임진다는 뜻이다. 그 자체로 해당 체제의 영토에 거주하거나 수용될 권리, 또는 완전한 지역 영토 참정권을 주지 않는다. 이는 제3장의 [인정과 수용의 구분](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)에 따른다. 지리와 무관한 참여 및 기여에 관해 인정이 보장하는 내용은 **제XXV-E조** (*인정된 sentient와 비영토적 참여*)에 정한다.
+  각 기능은 형식에 그치지 않고 실질적이어야 한다. sentient가 접근할 수 있고, 그 주장을 들어 줄 포럼을 통해 이용 가능해야 한다. 이는 **책임 체제 0개 금지 인정 최저선**이며 [Sentience 비배제](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)에 따라 적용된다.
+- **인정은 수용 또는 시민권이 아님:** 인정은 체제가 위 세 기능을 책임진다는 뜻이다. 그 자체로 해당 체제의 영토에 거주하거나 수용될 권리, 또는 완전한 지역 영토 참정권을 주지 않는다. 이는 제3장의 [인정과 수용의 구분](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)에 따른다. 지리와 무관한 참여 및 기여에 관해 인정이 보장하는 내용은 **제XXV-E조** (*인정된 sentient와 비영토적 참여*)에 정한다.
 
 **보장 범위에서 제외되는 사항:**
 

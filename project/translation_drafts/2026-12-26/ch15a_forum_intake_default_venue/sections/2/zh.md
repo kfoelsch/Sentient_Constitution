@@ -24,10 +24,10 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad): 四项要素均依赖固定默认场所：
-    - [参与](definitions/apex_participation_leg.md#participation): 有感知主体无需律师指引即可找到场所；
-    - [问责](definitions/apex_accountability_leg.md#accountability): 主办场所事先可知；
-    - [监督](definitions/apex_oversight_leg.md#oversight): 分流窗口不得裁决案件；
-    - [及时性](definitions/apex_timeliness_leg.md#timeliness): 当事方争论归属时案件不搁置；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation): 有感知主体无需律师指引即可找到场所；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability): 主办场所事先可知；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight): 分流窗口不得裁决案件；
+    - [及时性](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 当事方争论归属时案件不搁置；
   - [两个宪法目标](core_00.000_preamble.md#two-constitutional-aims): [连续性](core_00.000_preamble.md#continuity), 争议尽早到达适当场所可减少持久伤害；
 - 第二章原则：
   - [§3.1 公平](core_02.000_values_principles.md#31-fairness): 固定默认场所首先关乎公平；

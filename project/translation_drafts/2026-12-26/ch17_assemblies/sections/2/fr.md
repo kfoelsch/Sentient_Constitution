@@ -16,9 +16,9 @@ Les règles générales et les budgets lient tous les membres de la communauté.
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les composantes que porte ce chapitre :
-    - [Participation](definitions/apex_participation_leg.md#participation) : les êtres sensibles choisissent leurs assemblées, peuvent soumettre des questions au vote et voir chaque vote ;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : les membres et exécutifs répondent de leurs actes dans chaque Registre des actes et peuvent être remplacés ;
-    - [Contrôle](definitions/apex_oversight_leg.md#oversight) : les assemblées interrogent et révoquent l’exécutif, et les forums examinent chaque acte d’assemblée ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : les êtres sensibles choisissent leurs assemblées, peuvent soumettre des questions au vote et voir chaque vote ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : les membres et exécutifs répondent de leurs actes dans chaque Registre des actes et peuvent être remplacés ;
+    - [Contrôle](definitions/subcore_03.apex_oversight_leg.md#oversight) : les assemblées interrogent et révoquent l’exécutif, et les forums examinent chaque acte d’assemblée ;
   - [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux finalités que sert ce chapitre :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les règles générales et budgets sont établis près des communautés auxquelles ils s’appliquent ;
     - [Continuité](core_00.000_preamble.md#continuity) : les urgences typées prennent fin à temps et les élections reprennent, permettant à l’autogouvernement de survivre à la crise ;

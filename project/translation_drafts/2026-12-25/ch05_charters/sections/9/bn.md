@@ -24,15 +24,15 @@
 
 - পূর্বসূত্র: [§5](#5-what-system-and-institutional-charters-must-state); [অধ্যায় 2 §17.4](core_02.050_governance_incentive_application.md#174-ongoing-justification) (2.050 §17.4).
 - পরবর্তী ব্যবহারকারী: [8-F §4](subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4) ; [অধ্যায় 16 §3.3](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3)
-- সঙ্গে পড়ুন: [সিস্টেম সীমানার অখণ্ডতা](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity); **CI-6.205 §1** ; **CI-6.205 §6** .
+- সঙ্গে পড়ুন: [সিস্টেম সীমানার অখণ্ডতা](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s910-system-boundary-integrity); **CI-6.205 §1** ; **CI-6.205 §6** .
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · অনুবর্তিতা</span></strong></summary>
 
-- [সিস্টেম চার্টার](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [প্রতিষ্ঠানিক চার্টার](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
-- [শাসন](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+- [সিস্টেম চার্টার](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [প্রতিষ্ঠানিক চার্টার](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
+- [শাসন](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 </details>
 

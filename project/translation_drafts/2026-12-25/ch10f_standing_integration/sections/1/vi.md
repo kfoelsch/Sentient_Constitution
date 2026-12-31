@@ -23,7 +23,7 @@
 
 **Mục đích:** Tiểu lõi 10-F trả lời Câu hỏi 3 của quy trình địa vị: điều gì theo sau Hồ sơ Địa vị đã xác minh. [Tiểu lõi 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) xác lập điều đã xảy ra (Câu hỏi 1). [Tiểu lõi 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) đo mức tốt hay xấu (Câu hỏi 2). Tệp nhận cả hai là cố định và chuyển hồ sơ đã xác minh thành hệ quả bằng cách áp dụng [Bộ Tứ Hiến định](core_00.000_preamble.md#constitutional-tetrad) và [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims).
 
-**[lộ trình có điều kiện](definitions/standing.md#defa35-gated-pathway)** là vai trò, đặc quyền hoặc loại tiếp cận cụ thể mà tác động địa vị có thể mở, hạn chế hoặc đóng, như bỏ phiếu quản trị, nắm quyền trong tổ chức hay phục vụ tại diễn đàn. [Chương Mười Hai §3.2 Ngăn ngừa — Khóa Địa vị Chung](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) liệt kê các loại.
+**[lộ trình có điều kiện](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)** là vai trò, đặc quyền hoặc loại tiếp cận cụ thể mà tác động địa vị có thể mở, hạn chế hoặc đóng, như bỏ phiếu quản trị, nắm quyền trong tổ chức hay phục vụ tại diễn đàn. [Chương Mười Hai §3.2 Ngăn ngừa — Khóa Địa vị Chung](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) liệt kê các loại.
 
 **Vai trò:** Vị trí của tệp
 

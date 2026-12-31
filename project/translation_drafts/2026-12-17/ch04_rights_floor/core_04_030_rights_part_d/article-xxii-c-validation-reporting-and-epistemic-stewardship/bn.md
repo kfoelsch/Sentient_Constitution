@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা (O · M · A · C)</span></strong></summary>
 
-- [পরিবেশগত পদচিহ্ন](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/ecology_and_sustainability.md#ecological-footprint-c)
-- [স্বচ্ছতা](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [সত্য (সাংবিধানিক সীমাবদ্ধতা)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [পরিবেশগত পদচিহ্ন](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-c)
+- [স্বচ্ছতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [সত্য (সাংবিধানিক সীমাবদ্ধতা)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -37,7 +37,7 @@
 
 **দ্বিতীয় অধ্যায় §19** (*প্রণোদনা সামঞ্জস্য ও ব্যবস্থাগত দখল*) অনুযায়ী প্রকাশ সীমিত হলে, সীমা সংকীর্ণভাবে নির্ধারিত, সময়সীমাবদ্ধ এবং পর্যালোচনাযোগ্য থাকতে হবে।
 
-- **পদচিহ্নের তথ্য:** এই উপধারার প্রতিবেদন **তৃতীয় অধ্যায়ে** সংজ্ঞায়িত [পরিবেশগত পদচিহ্ন](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint)-এর স্বচ্ছতা বাস্তবায়ন করে।
+- **পদচিহ্নের তথ্য:** এই উপধারার প্রতিবেদন **তৃতীয় অধ্যায়ে** সংজ্ঞায়িত [পরিবেশগত পদচিহ্ন](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint)-এর স্বচ্ছতা বাস্তবায়ন করে।
   - সব sentient-এর স্বচ্ছ ও সিদ্ধান্তে ব্যবহারযোগ্য প্রতিবেদন পাওয়ার অধিকার থাকতে হবে।
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*ব্যবস্থা শ্রেণিবিন্যাসের কাঠামো*) এবং [সাবকোর 8-A — ব্যবস্থা শ্রেণিবিন্যাস](subcore_08.010_system_classification.md#subcore-8-a-system-classification)-এ সংজ্ঞায়িত **Class A**, **Class B** এবং **Class C** ব্যবস্থাকেও একই প্রবেশাধিকার দিতে হবে।
   - তুলনা, নিরীক্ষা এবং পদচিহ্ন হ্রাসের কাজে যথেষ্টভাবে শক্তি ও সম্পদ ব্যবহার এবং প্রাকৃতিক জগতের আনুমানিক প্রভাবের প্রতিবেদন করতে হবে।

@@ -16,8 +16,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">راهنمای خواننده (غیرعملیاتی): جایگاه بخش د در فصل ششم</span></strong></summary>
 
-- [پناه از عدم‌انطباق](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [O](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [M](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
-- [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [پناه از عدم‌انطباق](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
+- [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -32,8 +32,8 @@
 6. زیست‌ناپذیری اقلیمی: در نبود اثبات عدم انطباق اساسی نظام مبدأ، این ماده پناه را تعیین، الزامی یا ممنوع نمی‌کند.
 
   - تکلیف رژیم پذیرنده برای بررسی و، هرگاه با کف حقوق خودش سازگار باشد، اعطای پناه در اینجا بیان شده است.
-  - پناه را نمی‌توان به این دلیل رد کرد که ردهٔ بسترِ مدعی با رده‌های بستری که رژیم پذیرنده معمولاً میزبانی می‌کند متفاوت است، مطابق منع حذف موجودات دارای احساس. [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-  - پذیرش برای جابه‌جایی و پناه می‌تواند برای تازه‌واردانی که رفتار ضدقانون‌اساسیِ ترمیم‌نشده دارند، دشمنی با قانون اساسی نشان می‌دهند یا تحقیر/رد جامعهٔ قانون اساسی را به‌طور مستند نشان داده‌اند، طبق قید پذیرش فصل سوم رد یا مشروط شود — با رعایت **ضرورت**، **تناسب**، **انصاف رویه‌ای** و منع حذف موجودات دارای احساس. [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+  - پناه را نمی‌توان به این دلیل رد کرد که ردهٔ بسترِ مدعی با رده‌های بستری که رژیم پذیرنده معمولاً میزبانی می‌کند متفاوت است، مطابق منع حذف موجودات دارای احساس. [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+  - پذیرش برای جابه‌جایی و پناه می‌تواند برای تازه‌واردانی که رفتار ضدقانون‌اساسیِ ترمیم‌نشده دارند، دشمنی با قانون اساسی نشان می‌دهند یا تحقیر/رد جامعهٔ قانون اساسی را به‌طور مستند نشان داده‌اند، طبق قید پذیرش فصل سوم رد یا مشروط شود — با رعایت **ضرورت**، **تناسب**، **انصاف رویه‌ای** و منع حذف موجودات دارای احساس. [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
   - اخراج یا رهاسازیِ عمدی و اجباری برای گرفتارکردن پذیرندگان در سیل ورودی، تخلفی در سطح رژیمِ مبدأ یا رژیم اخراج‌کننده است. وقتی شناسایی اصلیِ مبدأ یا پشتیبان مشترک/فدرال همچنان واقعی است، میزبانی را خودکار بر دوش پذیرندهٔ خاصی نمی‌گذارد. یک پذیرندهٔ مشخص می‌تواند چنین جریان ورودیِ ابزارمند و اجباری را طبق **ضرورت**، **تناسب** و **امکان‌پذیری** رد کند، بی‌آنکه شناسایی پایه در جای دیگر را از میان ببرد.
 
 - نظامی که پناه اقلیمی را بررسی می‌کند باید تصمیم را با شروط منتشرشده و قابل اعتراض بیان کند.

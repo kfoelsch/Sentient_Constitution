@@ -9,5 +9,5 @@
 
 ##### 4.7.1 Dossier de cas de forum
 
-Le dossier propre au forum sur un différend ouvert est le [**dossier de cas de forum**](definitions/forums_and_routing.md#defa25-forum-case-record), défini dans [Chapitre Quinze §5 Affaires de forum : admissions, sièges, registres et contestations](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). Ce n’est **pas** un Registre de statut.
+Le dossier propre au forum sur un différend ouvert est le [**dossier de cas de forum**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record), défini dans [Chapitre Quinze §5 Affaires de forum : admissions, sièges, registres et contestations](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). Ce n’est **pas** un Registre de statut.
 

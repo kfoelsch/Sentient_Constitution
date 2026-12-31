@@ -13,12 +13,12 @@
 **وضع الوصول:** مقيد افتراضيًا ([Subcore 4-A §4 فئات وضع الوصول](subcore_04.010_data_types.md#4-access-posture-bands)؛ [Subcore 4-A §7 تصنيفات البيانات](subcore_04.010_data_types.md#7-data-classifications)).
 
 **مجالات الخصوصية:**
-- [الخصوصية المعلوماتية](definitions/privacy_and_information.md#defc22-privacy-informational) — المعلومات الشخصية ومعلومات الشبه
-- [حماية بيانات الهوية](definitions/privacy_and_information.md#defc21-identity-data-protection) — الاستدلال المرتبط بالهوية
-- [واجهة الشبه والتصوير الوثائقي](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) و[المادة IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*ملكية الشبه والسمعة الذاتية*) — الشبه والصوت
+- [الخصوصية المعلوماتية](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — المعلومات الشخصية ومعلومات الشبه
+- [حماية بيانات الهوية](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — الاستدلال المرتبط بالهوية
+- [واجهة الشبه والتصوير الوثائقي](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) و[المادة IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*ملكية الشبه والسمعة الذاتية*) — الشبه والصوت
 - [المادة VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*ملكية الجسد الذاتية*) — سجلات الصحة والقياسات الحيوية والمرتبطة بالركيزة
 - [المادة IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*حقوق البيانات التجريبية والمشتقة*) — بيانات الكائن الواعي المشتقة من تفاعلاته
-- [حدود المراقبة](definitions/privacy_and_information.md#defc24-surveillance-boundary) — تسجيل الكائنات الواعية ومراقبتها وتتبع نشاطها
+- [حدود المراقبة](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — تسجيل الكائنات الواعية ومراقبتها وتتبع نشاطها
 
 **التعريف:** معلومات عن كائن واعٍ معروف الهوية أو يمكن التعرف عليه بصورة معقولة، بما فيه المتوفى، ومعلومات يمكن ربطها به بصورة معقولة وحدها أو مع معلومات أخرى متاحة بصورة معقولة. وتشمل المعلومات الشخصية والعلاقية والسلوكية والصحية والمالية ومعلومات الهوية والإسناد والمشاركة، والاستدلالات عن الكائن. ولا يزيل الاسم المستعار أو حذف الاسم أو النشر السابق أو تغير الحائز معاملة النوع I ما دام التعرف مجددًا ممكنًا بصورة معقولة. وتكون مواد الهوية والتحقق، كبيانات الاعتماد والمفاتيح والتوقيعات والمعرفات، **أيضًا من النوع K** حين تؤدي وظيفة التعريف أو المصادقة ([§6 النوع K](#6-type-k-key--identity-and-verification-data)). ومن أمثلتها:
 - **بيانات الاعتماد والمعرفات:**

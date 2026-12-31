@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa (O · M · A · C)</span></strong></summary>
 
-- [Khóa chặt mang tính hệ thống](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [Sự phụ thuộc](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [Năng lực tự chủ có ý nghĩa](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [Khóa chặt mang tính hệ thống](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [Sự phụ thuộc](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [Năng lực tự chủ có ý nghĩa](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -37,4 +37,4 @@ Các rào cản nhân tạo mà tác động chính là ngăn cản quyền rờ
 - giữ lại thông tin thiết yếu cho việc chuyển đổi trên thực tế;
 - phụ thuộc vào định dạng, giao diện hoặc giao thức đóng khi có phương án mở đáp ứng yêu cầu và những bên khác phụ thuộc vào hệ thống, mà không có lý do chính đáng theo **Điều XXIV-D** (*Định dạng và Tiêu chuẩn Mở*).
 
-Quy tắc này áp dụng vượt ra ngoài các chi phí giao dịch tương xứng, và áp dụng khi có liên quan đến [Khóa chặt mang tính hệ thống](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) (**Chương Ba**).
+Quy tắc này áp dụng vượt ra ngoài các chi phí giao dịch tương xứng, và áp dụng khi có liên quan đến [Khóa chặt mang tính hệ thống](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) (**Chương Ba**).

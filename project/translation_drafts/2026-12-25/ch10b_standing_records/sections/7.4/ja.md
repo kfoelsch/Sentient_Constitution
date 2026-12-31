@@ -13,7 +13,7 @@
 
 - 地位記録の対象。
 - 記録の貢献を主張し、または違反を申し立てる当事者。さらに
-- それらの当事者を実質的に統制し、または統制される[Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)内の部局。
+- それらの当事者を実質的に統制し、または統制される[Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)内の部局。
 
 この除外に加え、
 

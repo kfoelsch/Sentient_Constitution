@@ -18,10 +18,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [সদিচ্ছা](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [সত্য (সাংবিধানিক সীমা)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [গোপনীয়তা (তথ্যগত)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [জ্ঞানতাত্ত্বিক অখণ্ডতা](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [সদিচ্ছা](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [সত্য (সাংবিধানিক সীমা)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [গোপনীয়তা (তথ্যগত)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [জ্ঞানতাত্ত্বিক অখণ্ডতা](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -32,12 +32,12 @@
 এই অনুচ্ছেদ সদিচ্ছায় প্রকাশের স্বাধীনতা ও তার সীমা নির্ধারণ করে:
 
 - **প্রকাশের স্বাধীনতা (সদিচ্ছা):** সংজ্ঞ প্রাণীরা যুক্তিসংগতভাবে সত্য বলে বিশ্বাস করেন এমন তথ্য প্রকাশ ও যোগাযোগ করতে পারেন।
-  - প্রকাশনাকে অধ্যায় পাঁচের [সদিচ্ছা](definitions/truth_and_publication.md#defa-i4-good-faith) পূরণ করতে হবে।
+  - প্রকাশনাকে অধ্যায় পাঁচের [সদিচ্ছা](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) পূরণ করতে হবে।
   - শনাক্তযোগ্য **সাদৃশ্য**—কণ্ঠস্বর ও বিশ্বাসযোগ্যভাবে কারও নামে আরোপিত কৃত্রিম চিত্রায়নসহ—**অনুচ্ছেদ IX-A** (*সাদৃশ্য ও সুনামের স্ব-স্বত্ব*)-এর সাধারণ নিয়ম এবং সেখানে বর্ণিত **তথ্যভিত্তিক প্রতিবেদন** ব্যতিক্রমের অধীন থাকবে।
   - এই স্বাধীনতা প্রয়োগে অনিশ্চয়তা, সীমাবদ্ধতা ও প্রেক্ষাপটের নির্ভুল উপস্থাপনসহ জ্ঞানতাত্ত্বিক অখণ্ডতা বজায় রাখতে হবে।
   - [চব্বিশতম অধ্যায়](core_22.000_incorporation.md)-এর মাধ্যমে অন্তর্ভুক্ত গৃহীত বাস্তবায়ন পাঠের স্বচ্ছতা ও অখণ্ডতার প্রত্যাশার সঙ্গে এটি সামঞ্জস্যপূর্ণ থাকতে হবে।
   - অনুমিত অভ্যন্তরীণ অবস্থাকে সত্য হিসেবে উপস্থাপন না করে সংজ্ঞ প্রাণীরা পর্যবেক্ষণ, প্রমাণ ও সদিচ্ছাপূর্ণ ব্যাখ্যা ভাগ করতে পারেন।
-- **সীমা (গুচ্ছবদ্ধ):** উল্লিখিত স্বাধীনতার বাইরে প্রকাশ নিম্নলিখিত সীমার অধীন [প্রকাশনা ও উচ্চ-প্রভাব যোগাযোগ](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · সত্য ও জ্ঞানগত অখণ্ডতা).
+- **সীমা (গুচ্ছবদ্ধ):** উল্লিখিত স্বাধীনতার বাইরে প্রকাশ নিম্নলিখিত সীমার অধীন [প্রকাশনা ও উচ্চ-প্রভাব যোগাযোগ](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · সত্য ও জ্ঞানগত অখণ্ডতা).
   - সত্যনিষ্ঠা ও বেপরোয়াপনা;
   - সুরক্ষিত তথ্য ও অভ্যন্তরীণ-অবস্থার সীমা;
   - সাদৃশ্য ইন্টারফেস;

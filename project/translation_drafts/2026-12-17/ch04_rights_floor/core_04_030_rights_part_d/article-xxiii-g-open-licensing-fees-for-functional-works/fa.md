@@ -18,9 +18,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف · ارزیابی · انطباق</span></strong></summary>
 
-- [پاداش نوآوری و منع انحصار](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [واحدهای عمر معادل](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
-- [جبران منصفانه](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
+- [پاداش نوآوری و منع انحصار](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [واحدهای عمر معادل](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
+- [جبران منصفانه](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-c)
 
 </details>
 
@@ -28,12 +28,12 @@
 
 *در مرحلهٔ مجوز باز، هزینه مانند دستمزد منصفانه برای زمان صرفه‌جویی‌شده یا منفعت اختراع محاسبه می‌شود. اختراع‌های افزایش‌دهندهٔ بهره‌وری پاداش بیشتری دارند. هزینه حداکثر نصف منفعت تأییدشده است و با گسترش استفاده سهم آن کمتر می‌شود، اما جز به انتخاب مخترع برای کاهش یا بخشودگی از ۱٪ کمتر نمی‌شود. این هزینه به مبلغی که بازار حاضر به پرداخت است وابسته نیست. پذیرنده می‌تواند سقفی کمتر از نصف تعیین کند. کف ۱٪ هنگام دریافت هزینه با رعایت انتخاب مخترع اعمال می‌شود.*
 
-در مرحلهٔ مجوز باز طبق مادهٔ XXIII-F، هزینه باید با منفعت قانون اساسی تأییدشدهٔ اختراع متناسب باشد و طبق [مقیاس نسبی یکپارچهٔ LEQU — محورهای مشارکت و تخلف](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) بر محور مشارکت با [واحدهای عمر معادل](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) سنجیده شود.
+در مرحلهٔ مجوز باز طبق مادهٔ XXIII-F، هزینه باید با منفعت قانون اساسی تأییدشدهٔ اختراع متناسب باشد و طبق [مقیاس نسبی یکپارچهٔ LEQU — محورهای مشارکت و تخلف](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) بر محور مشارکت با [واحدهای عمر معادل](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) سنجیده شود.
 
 - **دستمزد منصفانه برای زمان. منفعت تأییدشده با ارزش‌گذاری زمان موجودات دارای احساس به دستمزدی منصفانه به هزینه تبدیل می‌شود.**
   - برای افزایش بهره‌وری، زمان کاری صرفه‌جویی‌شده یا زمان مولد افزوده‌شده برای کاربران محاسبه می‌شود.
   - برای دیگر منافع، زمان معادل عمر طبق سنجهٔ LEQU محاسبه می‌شود.
-  - آن زمان با دستمزدی که [جبران منصفانه](definitions/labor_and_economic_floor.md#defc13-fair-compensation) را برآورده کند ارزش‌گذاری می‌شود.
+  - آن زمان با دستمزدی که [جبران منصفانه](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) را برآورده کند ارزش‌گذاری می‌شود.
 
   هرچه اختراع بهره‌وری یا رفاه را به‌طور تأییدپذیر بیشتر کند، پاداش بیشتر است.
 

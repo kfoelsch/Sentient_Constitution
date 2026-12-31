@@ -23,7 +23,7 @@
 
 - усиленную проверку;
 - временное приостановление при существенной необходимости;
-- [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation); и
+- [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); и
 - публикацию исправления.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

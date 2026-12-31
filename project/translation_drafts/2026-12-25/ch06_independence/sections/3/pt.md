@@ -78,10 +78,10 @@ As setas pontilhadas dentro da caixa dos assentos mostram um ciclo de vida típi
 
 Todo ato materialmente vinculante tem quatro assentos funcionalmente distintos. O Capítulo Três fornece seus significados canônicos; esta seção estabelece as regras de alocação e incompatibilidade transversais aos processos:
 
-1. **[Assento Iniciador](definitions/governance_architecture.md#defa-s32-initiating-seat)** — solicita, propõe, opera, reivindica ou de outro modo inicia o ato.
-2. **[Assento de Verificar ou Autorizar](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — verifica evidências e autoridade segundo o padrão aplicável e verifica, autoriza, recusa ou impõe condições ao ato.
-3. **[Assento de Registro](definitions/governance_architecture.md#defa-s37-record-seat)** — insere, versiona, mantém, preserva e publica o [Registro do Ato](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) do que foi determinado pelo Assento de Verificar ou Autorizar.
-4. **[Assento de Contestação](definitions/governance_architecture.md#defa-s31-contest-seat)** — recebe e analisa uma contestação, ordena correções ou limites quando autorizado e encaminha qualquer questão fora de sua autoridade.
+1. **[Assento Iniciador](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — solicita, propõe, opera, reivindica ou de outro modo inicia o ato.
+2. **[Assento de Verificar ou Autorizar](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — verifica evidências e autoridade segundo o padrão aplicável e verifica, autoriza, recusa ou impõe condições ao ato.
+3. **[Assento de Registro](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — insere, versiona, mantém, preserva e publica o [Registro do Ato](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) do que foi determinado pelo Assento de Verificar ou Autorizar.
+4. **[Assento de Contestação](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — recebe e analisa uma contestação, ordena correções ou limites quando autorizado e encaminha qualquer questão fora de sua autoridade.
 
 Esses assentos se aplicam igualmente a guardiões humanos e de IA. Se um sistema executa um ato, o aprova e depois usa seu próprio registro como prova, ele ocupa ao mesmo tempo os assentos iniciador, verificador e de registro. Automatizar o processo não torna a verificação independente.
 

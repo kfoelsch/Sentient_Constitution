@@ -26,8 +26,8 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైల్ అమలు చేసే స్తంభాలు
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): వైఫల్యం అత్యధిక హాని చేసే చోట అత్యంత భారమైన బాధ్యతలు ఉంటాయి;
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): వ్యవస్థ తరగతి దాన్ని ఎంత నిశితంగా సమీక్షించాలో నిర్ణయిస్తుంది;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): వైఫల్యం అత్యధిక హాని చేసే చోట అత్యంత భారమైన బాధ్యతలు ఉంటాయి;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): వ్యవస్థ తరగతి దాన్ని ఎంత నిశితంగా సమీక్షించాలో నిర్ణయిస్తుంది;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైల్ సేవ చేసే రెండు లక్ష్యాలు
     - [వికాసం](core_00.000_preamble.md#flourishing): జీవులు అత్యధికంగా ఆధారపడే చోట వాటికి అత్యధిక రక్షణ లభిస్తుంది;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): కీలక ఉమ్మడి వ్యవస్థలకు అత్యంత బలమైన సంరక్షణ లభిస్తుంది;

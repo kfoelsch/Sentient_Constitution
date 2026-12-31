@@ -14,7 +14,7 @@
 - Hạ nguồn: tham gia quản trị và tư cách trong
   - [Điều X-B: Tham gia Quản trị và Quyền Bỏ phiếu](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [Điều XXVIII: Tư cách và Trạng thái Tham gia](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status); lựa chọn hiến định nền tảng và cơ chế bên liên quan trong
-  - [Chương Ba Lựa chọn Hiến định Nền tảng](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) và các
+  - [Chương Ba Lựa chọn Hiến định Nền tảng](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) và các
   - mục [Chương Ba](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) làm đường dẫn văn bản áp dụng;
   - **Chương Mười bốn** (*Hành vi sai trái Chống Hiến pháp*) về **chỉ định cuối cùng (ACMD)** đối với kết luận đủ điều kiện ở **ô Trục Vi phạm 7, 8 hoặc 9** và bảo đảm thủ tục đúng đắn gắn với điều khoản **hành vi chống hiến pháp — điều kiện bồi hoàn** trong mục này.
 - Đọc cùng:

@@ -23,8 +23,8 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad) — الأجزاء التي يحملها هذا الفصل:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): لكل خطوة من الفعل مقعد مسؤول عنها;
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): لا تبدأ جهة واحدة الفعل وتقره وتسجله وتحكم فيه.
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): لكل خطوة من الفعل مقعد مسؤول عنها;
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): لا تبدأ جهة واحدة الفعل وتقره وتسجله وتحكم فيه.
   - [المقصدان الدستوريان](core_00.000_preamble.md#two-constitutional-aims) — المقصدان اللذان يخدمهما الفصل:
     - [الازدهار](core_00.000_preamble.md#flourishing): تُكتشف الأخطاء والأكاذيب قبل أن تضر بالكائنات الواعية;
     - [الاستمرارية](core_00.000_preamble.md#continuity): فصل الوظائف يصعّب الاستحواذ والتدهور البطيء.

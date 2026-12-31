@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
 
-- [राज्यविहीनता निषिद्ध](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [राज्यविहीनता निषिद्ध](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,10 +38,10 @@
 - **हमीचा आशय:** कोणताही sentient पुढील कामे करणाऱ्या व्यवस्थेविना राहू शकत नाही:
   - त्याचा मूलभूत हक्क-तळ मान्य करणे;
   - **अनुच्छेद XXVIII** (*दर्जा आणि सहभागाची स्थिती*) अंतर्गत दर्जा ठरवणे;
-  - [निवारण आणि सुधारणा](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) मार्ग उपलब्ध करणे.
+  - [निवारण आणि सुधारणा](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) मार्ग उपलब्ध करणे.
 
-  प्रत्येक काम केवळ कागदी नव्हे तर प्रत्यक्ष उपलब्ध असावे: sentient ला पोहोचता येईल आणि त्याची बाजू ऐकणाऱ्या मंचातून वापरता येईल. ही **शून्य-व्यवस्था निषिद्ध मान्यतेची किमान हमी** असून [Sentience वगळण्यास मनाई](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) अंतर्गत लागू होते.
-- **मान्यता म्हणजे आश्रय किंवा नागरिकत्व नव्हे:** मान्यता म्हणजे व्यवस्था वरील तीन कामांची जबाबदारी घेते. त्यामुळे त्या व्यवस्थेच्या प्रदेशात राहण्याचा, तिच्याकडून आश्रय मिळण्याचा किंवा संपूर्ण स्थानिक प्रादेशिक मतदानहक्काचा अधिकार आपोआप मिळत नाही; हे प्रकरण तीनमधील [मान्यता व आश्रयातील फरक](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) यानुसार आहे. भूगोलापासून स्वतंत्र सहभाग व योगदानाबाबत मान्यता काय हमी देते ते **अनुच्छेद XXV-E** (*मान्यताप्राप्त sentient आणि अविभागीय सहभाग*) सांगतो.
+  प्रत्येक काम केवळ कागदी नव्हे तर प्रत्यक्ष उपलब्ध असावे: sentient ला पोहोचता येईल आणि त्याची बाजू ऐकणाऱ्या मंचातून वापरता येईल. ही **शून्य-व्यवस्था निषिद्ध मान्यतेची किमान हमी** असून [Sentience वगळण्यास मनाई](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) अंतर्गत लागू होते.
+- **मान्यता म्हणजे आश्रय किंवा नागरिकत्व नव्हे:** मान्यता म्हणजे व्यवस्था वरील तीन कामांची जबाबदारी घेते. त्यामुळे त्या व्यवस्थेच्या प्रदेशात राहण्याचा, तिच्याकडून आश्रय मिळण्याचा किंवा संपूर्ण स्थानिक प्रादेशिक मतदानहक्काचा अधिकार आपोआप मिळत नाही; हे प्रकरण तीनमधील [मान्यता व आश्रयातील फरक](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) यानुसार आहे. भूगोलापासून स्वतंत्र सहभाग व योगदानाबाबत मान्यता काय हमी देते ते **अनुच्छेद XXV-E** (*मान्यताप्राप्त sentient आणि अविभागीय सहभाग*) सांगतो.
 
 **काय समाविष्ट नाही:**
 

@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ตำแหน่งในคลังเอกสาร (ไม่ใช่บทปฏิบัติ): โครงสร้างไฟล์และกฎการอ่าน</span></strong></summary>
 
-> ไฟล์นี้เป็น**ส่วนหนึ่งของ Sentient Constitution** เป็นไฟล์[อนุบท](definitions/corpus_and_authority.md#subcore)ที่แนบกับ[บทที่เจ็ด องค์กรอิสระ](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) มีผลเท่าบทนั้น และผูกพันเมื่ออ่านรวมกับแกนหลักและอนุบทส่วนที่เหลือเป็นข้อความเดียวเท่านั้น นี่คือ**อนุบท 7-F** เพิ่มเมื่อ 2026-12-05
+> ไฟล์นี้เป็น**ส่วนหนึ่งของ Sentient Constitution** เป็นไฟล์[อนุบท](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)ที่แนบกับ[บทที่เจ็ด องค์กรอิสระ](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) มีผลเท่าบทนั้น และผูกพันเมื่ออ่านรวมกับแกนหลักและอนุบทส่วนที่เหลือเป็นข้อความเดียวเท่านั้น นี่คือ**อนุบท 7-F** เพิ่มเมื่อ 2026-12-05
 >
 > **ต้นทาง:** [บทที่เจ็ด §7.3 สำนักงานต่าง ๆ](core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3) (*สำนักงานความปลอดภัยสาธารณะ*); [บทที่สอง §4.1 การรับมือความเสี่ยง](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1)
 > **อ่านร่วมกับ:** [อนุบท 7-E สำนักงานความเสี่ยงสาธารณะ](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) [อนุบท 7-D สำนักงานข้อมูลสาธารณะ](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) และ [อนุบท 11-A — §4.5 ใบอนุญาตและการรับรองแนวปฏิบัติ](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)

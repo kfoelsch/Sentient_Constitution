@@ -12,12 +12,12 @@
 
 - Hulu:
   - Sumber batas minimum: kendala [Bab Dua](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000), [Subinti 3-A hingga 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [Bab Empat](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), dan [Bab Sembilan belas](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); definisi terpadu —
-  - [Keselamatan (Kendala Konstitusional)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [Kebenaran (Kendala Konstitusional)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [Integritas Epistemik](definitions/truth_and_publication.md#defo21-epistemic-integrity) (O/M/A/C kanonis menurut
-  - [Kebenaran dan Integritas Epistemik](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
-  - [Martabat dan Kedudukan Moral Setara](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [Agensi Bermakna](definitions/agency_consent_expression.md#defp-s14-meaningful-agency), dan batas minimum terkait yang disebut dalam teks operatif (
+  - [Keselamatan (Kendala Konstitusional)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [Kebenaran (Kendala Konstitusional)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [Integritas Epistemik](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) (O/M/A/C kanonis menurut
+  - [Kebenaran dan Integritas Epistemik](definitions/subcore_03.oversight_truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [Martabat dan Kedudukan Moral Setara](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Agensi Bermakna](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency), dan batas minimum terkait yang disebut dalam teks operatif (
   - [definisi Bab Tiga](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - Hilir: [§4](#4-substantive-test-1--substantive-non-regression-validity) daftar Uji Substantif 1; [§5](#5-anti-evasion-clause) pencegahan pengelakan.
 - Baca bersama: [Bab Empat](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) untuk rincian Batas Minimum Hak; [Subinti 3-A hingga 3-C](subcore_03.010_definition_structure.md) untuk verifikasi, gerbang kedudukan, dan keteramatan sebagai jalur penyempitan tidak langsung yang mungkin.

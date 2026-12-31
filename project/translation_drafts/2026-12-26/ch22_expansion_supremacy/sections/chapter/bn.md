@@ -30,9 +30,9 @@
 
 - পূর্বসূত্র:
   - [অধ্যায় বিশ](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) পশ্চাদপসরণ নিষেধ ও মৌলিক পরীক্ষা 1;
-  - [কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) ও সংশ্লিষ্ট
-  - [মূলপাঠসমষ্টি](definitions/corpus_and_authority.md#defi13-corpus)-এর সীমানার ধারণা।
+  - [কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) ও সংশ্লিষ্ট
+  - [মূলপাঠসমষ্টি](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)-এর সীমানার ধারণা।
 - উপধারাসমূহ:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - একসঙ্গে পড়ুন:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*ন্যায়বিচারের সুরক্ষা, ক্ষতিপূরণ ও পুনর্বাসন*) যেখানে এই অধ্যায়ের নিয়ম অধিক্ষেত্রের মধ্যে সিদ্ধান্ত কার্যকর করার জন্য সেগুলি উল্লেখ করে;
   - [অধ্যায় তেরো §5 — *প্রয়োগের বাস্তবতা*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) যেখানে অধ্যায় পনেরোর §4.3-এ উল্লেখিত;
-  - [মূলপাঠসমষ্টি ও কর্তৃত্বের বিন্যাস](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** গুচ্ছ — পড়ুন
-  - [মূলপাঠসমষ্টি](definitions/corpus_and_authority.md#defi13-corpus) হেফাজত ও গ্রহণের জন্য)।
+  - [মূলপাঠসমষ্টি ও কর্তৃত্বের বিন্যাস](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** গুচ্ছ — পড়ুন
+  - [মূলপাঠসমষ্টি](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) হেফাজত ও গ্রহণের জন্য)।
 </details>
 
 <br>

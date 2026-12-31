@@ -26,9 +26,9 @@ Yönetim gücü, etkiledikleri onun nasıl kullanıldığını görebildiği sü
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın desteklediği ayaklar:
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): olaylar, çatışmalar ve yaptırımlar bunların ait olduğu kurumla ilişkilendirilerek bildirilir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): dış güvence sonuçları ve gözetim eylemleri kurum içinde tutulmaz, yayımlanır;
-    - [Katılım](definitions/apex_participation_leg.md#participation): duyarlı varlıklar kuruma güvenmeden veya itiraz etmeden önce ne yaptığını okuyabilir;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): olaylar, çatışmalar ve yaptırımlar bunların ait olduğu kurumla ilişkilendirilerek bildirilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): dış güvence sonuçları ve gözetim eylemleri kurum içinde tutulmaz, yayımlanır;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): duyarlı varlıklar kuruma güvenmeden veya itiraz etmeden önce ne yaptığını okuyabilir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlıklar kurumun kendilerine hizmet edip etmediğini görebilir;
     - [Süreklilik](core_00.000_preamble.md#continuity): zaman içindeki raporlar sorunların düzeltilip düzeltilmediğini gösterir;

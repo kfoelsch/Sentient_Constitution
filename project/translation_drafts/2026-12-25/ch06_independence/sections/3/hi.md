@@ -80,10 +80,10 @@ flowchart TB
 
 हर वस्तुतः बाध्यकारी अधिनियम के चार कार्यात्मक रूप से अलग आसन होते हैं। अध्याय तीन उनके प्रामाणिक अर्थ देता है; यह खंड प्रक्रियाओं के पार उनके स्थापन और असंगति के नियम बताता है:
 
-1. **[आरंभकारी आसन](definitions/governance_architecture.md#defa-s32-initiating-seat)** — अधिनियम का अनुरोध करता, प्रस्ताव रखता, संचालन करता, दावा करता या अन्यथा आरंभ करता है।
-2. **[सत्यापन-या-प्राधिकरण आसन](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — शासकीय मानक के अनुसार साक्ष्य और प्राधिकार जाँचता है और अधिनियम का सत्यापन, प्राधिकरण, अस्वीकार या शर्तबद्ध करता है।
-3. **[अभिलेख आसन](definitions/governance_architecture.md#defa-s37-record-seat)** — सत्यापन-या-प्राधिकरण आसन के निर्धारण का [अधिनियम अभिलेख](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) दर्ज, संस्करणित, धारण, संरक्षित और प्रकाशित करता है।
-4. **[चुनौती आसन](definitions/governance_architecture.md#defa-s31-contest-seat)** — चुनौती प्राप्त कर उसकी समीक्षा करता है, जहाँ अधिकृत हो वहाँ सुधार या सीमाएँ आदेशित करता है, और अपने प्राधिकार से बाहर के मुद्दे को आगे भेजता है।
+1. **[आरंभकारी आसन](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — अधिनियम का अनुरोध करता, प्रस्ताव रखता, संचालन करता, दावा करता या अन्यथा आरंभ करता है।
+2. **[सत्यापन-या-प्राधिकरण आसन](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — शासकीय मानक के अनुसार साक्ष्य और प्राधिकार जाँचता है और अधिनियम का सत्यापन, प्राधिकरण, अस्वीकार या शर्तबद्ध करता है।
+3. **[अभिलेख आसन](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — सत्यापन-या-प्राधिकरण आसन के निर्धारण का [अधिनियम अभिलेख](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) दर्ज, संस्करणित, धारण, संरक्षित और प्रकाशित करता है।
+4. **[चुनौती आसन](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — चुनौती प्राप्त कर उसकी समीक्षा करता है, जहाँ अधिकृत हो वहाँ सुधार या सीमाएँ आदेशित करता है, और अपने प्राधिकार से बाहर के मुद्दे को आगे भेजता है।
 
 ये आसन मानव और AI संरक्षकों, दोनों पर समान रूप से लागू होते हैं। यदि कोई प्रणाली अधिनियम करती है, उस पर स्वीकृति देती है और फिर अपने ही लॉग को प्रमाण बताती है, तो वह एक साथ आरंभकारी, सत्यापनकारी और अभिलेख आसन पर बैठी है। प्रक्रिया को स्वचालित करने से जाँच स्वतंत्र नहीं हो जाती।
 

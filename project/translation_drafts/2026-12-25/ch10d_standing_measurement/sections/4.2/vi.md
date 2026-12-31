@@ -22,7 +22,7 @@
 | **Điều cần xem xét** | **Tác động** | **Được quy định ở đâu** |
 | --- | --- | --- |
 | **Độ lớn tổng thể (LEQU)** | Phép đo chính quyết định vị trí. Với đóng góp là tổng điều tốt đã xác minh tính bằng LEQU. Với vi phạm là tổng tổn thất hiến định đã xác minh. Định danh Chương Mười Bốn được quyết riêng. | [§8 Thang LEQU Tương xứng Thống nhất](#8-unified-proportional-lequ-scale--contribution-and-violation-axes) |
-| **Đến với ai (bao nhiêu, sâu đến đâu, dễ tổn thương thế nào)** | Điều chỉnh ước tính LEQU và tính trọng yếu của lợi ích hay hại. | [§6.2 Quy tắc Thang Tác động Chung](#62-shared-impact-scaling-rules); [Tính trọng yếu](definitions/materiality_and_scrutiny.md#defo-s16-materiality) |
+| **Đến với ai (bao nhiêu, sâu đến đâu, dễ tổn thương thế nào)** | Điều chỉnh ước tính LEQU và tính trọng yếu của lợi ích hay hại. | [§6.2 Quy tắc Thang Tác động Chung](#62-shared-impact-scaling-rules); [Tính trọng yếu](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) |
 | **Kéo dài bao lâu (thời gian, độ bền lợi ích, tính không đảo ngược của hại)** | Điều chỉnh ước tính LEQU. Quản trị bền, lợi ích qua thế hệ hay sửa chữa tổ chức lâu dài hướng đến vị trí cao. Sang chấn lâu dài, mất mát không thể đảo ngược và hại lâu dài khả năng tự hành động làm tăng tổng tổn thất. | [§6.2 Quy tắc Thang Tác động Chung](#62-shared-impact-scaling-rules) |
 | **Rộng đến đâu (địa điểm hay tổ chức)** | Điều chỉnh ước tính LEQU. Lợi ích qua cộng đồng, tổ chức hay quy mô nền văn minh có thể lan rộng. Hại lan ở các quy mô này có thể tăng tổng tổn thất ước tính. | [§6.2 Quy tắc Thang Tác động Chung](#62-shared-impact-scaling-rules) |
 

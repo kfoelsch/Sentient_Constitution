@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
-- முந்தைய தொடர்பு: [துறைக்குரிய கணிசத்தன்மை](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [ஐந்தாம் அத்தியாயம் §3 அமைப்பு மற்றும் நிறுவனச் சாசனங்கள் எப்போது தேவை](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- முந்தைய தொடர்பு: [துறைக்குரிய கணிசத்தன்மை](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [ஐந்தாம் அத்தியாயம் §3 அமைப்பு மற்றும் நிறுவனச் சாசனங்கள் எப்போது தேவை](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - இதனுடன் படிக்கவும்: [CS-8.305 §7.4 அமைப்பு வகைப்பாட்டுப் பதிவைச் சவால் செய்தல்](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record); [துணைப்பிரிவு 9-F §5 சான்றளிப்பைச் சவால் செய்தல்](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
 
 </details>

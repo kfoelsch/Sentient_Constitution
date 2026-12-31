@@ -12,7 +12,7 @@
 
  - 对事项有管辖权的任何类别均可作出为以下目的所必需的临时救济：
   - 防止迫近的不可逆伤害；
-  - 依[证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)保全证据；
+  - 依[证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)保全证据；
   - 维持**生态恢复能力**；
   - 在分流、认证或技术复核完成前制止实质升级；或
   - 在**实体审理**待决期间维持**现状**。

@@ -26,8 +26,8 @@ Los Subnúcleos 10-B y 10-D determinan qué ocurrió y cuánto importó. Aún ha
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad): los componentes que aplica este archivo:
-    - [Responsabilidad](definitions/apex_accountability_leg.md#accountability): las consecuencias de una medida son justas, ordenadas y trazables a ella;
-    - [Oportunidad](definitions/apex_timeliness_leg.md#timeliness): las consecuencias siguen un orden establecido, sin demora indefinida;
+    - [Responsabilidad](definitions/subcore_03.apex_accountability_leg.md#accountability): las consecuencias de una medida son justas, ordenadas y trazables a ella;
+    - [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): las consecuencias siguen un orden establecido, sin demora indefinida;
   - [Dos Objetivos Constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines, a los que sirve este archivo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): la ayuda y el daño se mantienen separados para que nadie oculte daño tras el mérito;
     - [Continuidad](core_00.000_preamble.md#continuity): un orden previsible evita que la posición derive con el tiempo;

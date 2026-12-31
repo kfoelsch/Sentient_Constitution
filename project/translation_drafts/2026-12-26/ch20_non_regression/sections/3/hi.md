@@ -12,12 +12,12 @@
 
 - पूर्ववर्ती संदर्भ:
   - न्यूनतम स्तर के स्रोत: [अध्याय दो](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000) की सीमाएं, [उपखंड 3-A से 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [अध्याय चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) और [अध्याय उन्नीस](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); एकीकृत परिभाषाएं —
-  - [सुरक्षा (संवैधानिक सीमा)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [सत्य (संवैधानिक सीमा)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [ज्ञान संबंधी सत्यनिष्ठा](definitions/truth_and_publication.md#defo21-epistemic-integrity) (इसके अंतर्गत प्रामाणिक O/M/A/C
-  - [सत्य और ज्ञान संबंधी सत्यनिष्ठा](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
-  - [गरिमा और समान नैतिक स्थान](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [सार्थक अभिकर्तृत्व](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) और प्रवर्तनीय पाठ में उल्लिखित संबंधित न्यूनतम स्तर (
+  - [सुरक्षा (संवैधानिक सीमा)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [सत्य (संवैधानिक सीमा)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [ज्ञान संबंधी सत्यनिष्ठा](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) (इसके अंतर्गत प्रामाणिक O/M/A/C
+  - [सत्य और ज्ञान संबंधी सत्यनिष्ठा](definitions/subcore_03.oversight_truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [गरिमा और समान नैतिक स्थान](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [सार्थक अभिकर्तृत्व](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) और प्रवर्तनीय पाठ में उल्लिखित संबंधित न्यूनतम स्तर (
   - [अध्याय तीन की परिभाषाएं](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - अनुवर्ती संदर्भ: [§4](#4-substantive-test-1--substantive-non-regression-validity) में विषयगत परीक्षण 1 की सूची; [§5](#5-anti-evasion-clause) बचाव के रास्तों पर रोक।
 - साथ पढ़ें: अधिकारों के न्यूनतम स्तर के विवरण के लिए [अध्याय चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000); सत्यापन, स्थिति की पात्रता और अवलोकनीयता के अप्रत्यक्ष संकुचन के संभावित रास्तों के लिए [उपखंड 3-A से 3-C](subcore_03.010_definition_structure.md)।

@@ -41,7 +41,7 @@ Se aplica la secuencia de supervisión de [Subnúcleo 8-D §3.2 Secuencia de sup
     - **Foros constitucionales:** conservan las cuestiones de significado, validez y reparación estructural.
 - **Los Sistemas se remiten, no se deciden:**
   - **A dónde se remiten:** una cuestión de componente que corresponda a un Sistema se envía al ciclo de certificación propio de ese Sistema, no al de la Institución.
-  - **Qué puede hacer el foro principal:** puede remitir la cuestión, enviarla para resolución o [congelar](definitions/accountability_and_redress.md#defa-s112-freeze), conforme a la [Subnúcleo 8-D §3.2 Secuencia de supervisión](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence).
+  - **Qué puede hacer el foro principal:** puede remitir la cuestión, enviarla para resolución o [congelar](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze), conforme a la [Subnúcleo 8-D §3.2 Secuencia de supervisión](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence).
     - **Remitir:** enviar la cuestión a la familia de foros a la que corresponda.
     - **Enviar para resolución:** remitirla a otro foro como cuestión para resolución y esperar la respuesta. El asunto sigue bajo competencia del foro principal.
     - **Suspender:** pausarla.

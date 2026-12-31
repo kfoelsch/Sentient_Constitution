@@ -12,7 +12,7 @@
 
 **Emrin içeriği:** daralma emri:
 
-1. Tarafın aştığı [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) alanlarını ve her aşımın ardındaki faaliyet, varlık veya yetkiyi listeler;
+1. Tarafın aştığı [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) alanlarını ve her aşımın ardındaki faaliyet, varlık veya yetkiyi listeler;
 2. her biri için **durdur**, belirli bağımsız devralana **devret**, belirtilen sınıra **indir** veya artık başkalarına ulaşmayan biçime **dönüştür** der;
 3. bağımlılara göre her biri için süre koyar, yaşam, gözetim, bağımlılık ve çıkışa en uzun süreyi verir;
 4. başkalarının bağımlı olduğu her hizmet için devralan veya ikameyi belirler ve hazır olmadan durmaya izin vermez;
@@ -23,14 +23,14 @@
 
 **Tamamlama ve doğrulama:**
 
-- Oluşturulmuş Taraf [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) içindeki birincil değerlendirmeye göre tüm sınırların altında olduğunu gerekçeli kısa yazılı beyanla bildirir. Beyan bir gösterimdir ve oradaki yükü taşır.
+- Oluşturulmuş Taraf [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) içindeki birincil değerlendirmeye göre tüm sınırların altında olduğunu gerekçeli kısa yazılı beyanla bildirir. Beyan bir gösterimdir ve oradaki yükü taşır.
 - Tarafın kontrol hattı dışındaki bağımsız doğrulama makamı beyanı Tarafın gerçekte yaptıkları, kararları, tuttukları ve etkiledikleriyle karşılaştırır, bölme, ortak kontrol ve paylaşılan sistem yükü için ikincil kontrol yapar. Baş forum sonucu kabul eder, reddeder veya geri gönderir.
 - Geçen İşletici Taraf emirdeki faaliyetler için P Sınıfı olarak kaydedilir. Güvenlik, Hakikat ve Haklar Tabanı bütünüyle bağlar.
 
 **Dolanmayı önleme:**
 
-- Emir hukuki biçimi değil faaliyeti izler. Oluşturulmuş Tarafı, haleflerini ve [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ortak kontrol testine göre onunla tek faaliyet oluşturan İşletici Tarafları [Bölüm On Üç §5.4 Kaçınmayı önleme ve kontrolü inceleme yetkisi](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) dolaylı incelemesiyle bağlar. Aynı güç merkezinden yönetilip faaliyeti alan yeni İşletici Taraf emri de alır.
-- Faaliyeti Taraflar arasında bölmek, paravan ya da namına tutana taşımak veya hâlâ kontrol edilen ortak sisteme koymak Tarafı sınır altına indirmez. Bu [Önemlilik Bütünlüğü Kısıtı](definitions/materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) uyarınca sınır oyunudur ve [§3 Sonuç Meselesinin Açılması](#3-opening-a-consequence-matter) madde 1 uyarınca yeni olgudur.
+- Emir hukuki biçimi değil faaliyeti izler. Oluşturulmuş Tarafı, haleflerini ve [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ortak kontrol testine göre onunla tek faaliyet oluşturan İşletici Tarafları [Bölüm On Üç §5.4 Kaçınmayı önleme ve kontrolü inceleme yetkisi](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) dolaylı incelemesiyle bağlar. Aynı güç merkezinden yönetilip faaliyeti alan yeni İşletici Taraf emri de alır.
+- Faaliyeti Taraflar arasında bölmek, paravan ya da namına tutana taşımak veya hâlâ kontrol edilen ortak sisteme koymak Tarafı sınır altına indirmez. Bu [Önemlilik Bütünlüğü Kısıtı](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) uyarınca sınır oyunudur ve [§3 Sonuç Meselesinin Açılması](#3-opening-a-consequence-matter) madde 1 uyarınca yeni olgudur.
 - Yalnız fon, yer, tedarikçi veya üye paylaşan Taraflar tek faaliyet değildir ve emir onlara ulaşmaz.
 
 **Süre, inceleme ve yeniden genişleme:**

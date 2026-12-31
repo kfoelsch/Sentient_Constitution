@@ -48,4 +48,4 @@
 - การยุบองค์กรหรือสั่งผลตามมาตรการต่อองค์กร เป็นอำนาจของเวทีที่พิจารณาเรื่องนั้น และ
 - อำนาจของคณะฉุกเฉิน ซึ่งกำหนดใน [บทที่สิบหก §7 สายการยกระดับ ขีดความสามารถ และการสืบตำแหน่งฉุกเฉิน](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession)
 
-**รอบเงินทุน:** กรอบเวลาทั้งหมดที่นับเป็นรอบเงินทุนในไฟล์นี้ใช้ [รอบเงินทุน](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) หนึ่งปีของ [บทที่สิบเก้า §8 ความต่อเนื่องของหน้าที่สาธารณะและการส่งมอบ](core_18.000_governance.md#8-continuity-of-public-functions-and-handover)
+**รอบเงินทุน:** กรอบเวลาทั้งหมดที่นับเป็นรอบเงินทุนในไฟล์นี้ใช้ [รอบเงินทุน](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) หนึ่งปีของ [บทที่สิบเก้า §8 ความต่อเนื่องของหน้าที่สาธารณะและการส่งมอบ](core_18.000_governance.md#8-continuity-of-public-functions-and-handover)

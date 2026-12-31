@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">الفصل الثالث عشر §5.4</span></strong></summary>
 
 - المسار: [المادة XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*التجسدات القائمة والحفظ واستثناء الحوافز غير المتوائمة*) and [المادة XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*الملكية والأنظمة غير الممتثلة وحوافز التسليم الطوعي*).
-- المصدر الأعلى: [معالجة الأصول](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- المصدر الأعلى: [معالجة الأصول](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

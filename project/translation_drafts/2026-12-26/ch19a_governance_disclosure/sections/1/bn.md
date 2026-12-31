@@ -13,7 +13,7 @@
 
 - পূর্বসূত্র: [ঊনবিংশ অধ্যায় সাংবিধানিক চুক্তি, বৈধতা, অনুমোদন ও তত্ত্বাবধান](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)।
 - সঙ্গে পড়ুন:
-  - [জনতদারকির ভিত্তি তথ্য প্রকাশ](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
+  - [জনতদারকির ভিত্তি তথ্য প্রকাশ](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [4-B উপকোর §6 A/B/C শ্রেণির ব্যবস্থা ও প্রতিষ্ঠানের O প্রকার ভিত্তি](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions); এবং
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*স্বচ্ছতা, অংশগ্রহণ ও সহজলভ্য আপত্তি ও সেবার পথ*)।
 

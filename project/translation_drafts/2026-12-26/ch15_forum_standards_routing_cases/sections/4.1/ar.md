@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 داخل نظام أو مؤسسة أو مجال قرار مأذون به بالفعل، يمر النزاع العادي بخطوتين:
 
-- يستخدم أولاً مسار [مشاركة أصحاب المصلحة في النظام](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) المنشور للطعن والإجراءات الواجبة.
+- يستخدم أولاً مسار [مشاركة أصحاب المصلحة في النظام](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) المنشور للطعن والإجراءات الواجبة.
 - يرسل الفصل المسألة إلى المنتدى الملائم لرهانها الأولي بموجب **القسم 4** حين يكون ذلك المسار:
   - يترك النتيجة متنازعاً عليها؛
   - غير موجود؛

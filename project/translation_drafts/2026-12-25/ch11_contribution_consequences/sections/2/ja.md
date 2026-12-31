@@ -16,8 +16,8 @@
 
 前文：
   - [憲法の四本柱](core_00.000_preamble.md#constitutional-tetrad)：本章が担う柱は次のとおり。
-    - [参加](definitions/apex_participation_leg.md#participation)：貢献するセンティエントは良い仕事が評価されると知る。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：貢献は検証された場合にのみ認められる。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：貢献するセンティエントは良い仕事が評価されると知る。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：貢献は検証された場合にのみ認められる。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)：本章が資する二つの目標。
     - [繁栄](core_00.000_preamble.md#flourishing)：良い仕事を促しつつ、過去の害を買い消させない。
     - [継続性](core_00.000_preamble.md#continuity)：検証済み貢献の承認は、皆が依存する共有システムを築く。

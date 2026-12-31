@@ -16,9 +16,9 @@
 
 - อารัมภบท:
   - [หลักสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่บทนี้รับผิดชอบ:
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation) การเปลี่ยนแปลงทุกครั้งเผยแพร่และเปิดให้คัดค้านก่อนมีผล;
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability) การเปลี่ยนแปลงแต่ละครั้งสืบถึงผู้เสนอและผู้อนุมัติได้;
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight) การเปลี่ยนแปลงได้รับการทบทวนอย่างเปิดเผย ไม่ทำโดยปิดบัง;
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation) การเปลี่ยนแปลงทุกครั้งเผยแพร่และเปิดให้คัดค้านก่อนมีผล;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) การเปลี่ยนแปลงแต่ละครั้งสืบถึงผู้เสนอและผู้อนุมัติได้;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight) การเปลี่ยนแปลงได้รับการทบทวนอย่างเปิดเผย ไม่ทำโดยปิดบัง;
   - [เป้าหมายสองประการตามรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims) ที่บทนี้รับใช้:
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing) รัฐธรรมนูญพัฒนาเพื่อสิ่งมีความรู้สึกได้โดยไม่เสียความไว้วางใจ;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity) วิธีเปลี่ยนแปลงที่เป็นธรรมรักษาข้อความให้ดำรงอยู่โดยไม่ทำลาย;

@@ -18,20 +18,20 @@
   - **CF-15.410** (*Pembentukan panel, pengungkapan, pengunduran diri, dan susunan majelis yang sah*).
 - Pengarahan forum: [Bab Lima belas §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) (*Pimpinan bawaan Integritas*); [Bab Lima belas §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) (*aturan lintas forum anti-penghakiman diri*).
 - Baca bersama:
-  - [Keadilan Prosedural](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
-  - [Kemampuan Mengajukan Keberatan](definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Pengambilalihan Sistem](definitions/capture_and_resistance.md#defc-s102-system-capture), dan
-  - [Keluarga Forum, Konstitusional](definitions/forums_and_routing.md#defa26-forum-family-constitutional).
+  - [Keadilan Prosedural](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness),
+  - [Kemampuan Mengajukan Keberatan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [Pengambilalihan Sistem](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture), dan
+  - [Keluarga Forum, Konstitusional](definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi (O · M · A · C)</span></strong></summary>
 
-- [Keadilan Prosedural](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Kemampuan Mengajukan Keberatan](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Pengambilalihan Sistem](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
-- [Keluarga Forum, Konstitusional](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
+- [Keadilan Prosedural](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Kemampuan Mengajukan Keberatan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Pengambilalihan Sistem](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
+- [Keluarga Forum, Konstitusional](definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/subcore_03.accountability_forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#forum-family-constitutional-c)
 
 </details>
 

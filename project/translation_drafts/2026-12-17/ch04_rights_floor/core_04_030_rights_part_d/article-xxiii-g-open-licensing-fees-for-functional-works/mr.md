@@ -18,9 +18,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यांकन · अनुपालन</span></strong></summary>
 
-- [नवकल्पना बक्षीस आणि बंदिस्तीविरोध](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [समतुल्य जीवनकाल एकके](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
-- [न्याय्य मोबदला](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
+- [नवकल्पना बक्षीस आणि बंदिस्तीविरोध](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [समतुल्य जीवनकाल एकके](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
+- [न्याय्य मोबदला](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-c)
 
 </details>
 
@@ -28,12 +28,12 @@
 
 *खुल्या परवान्याच्या टप्प्यात शुल्क शोधामुळे वाचलेल्या वेळेचे किंवा मिळालेल्या लाभाचे न्याय्य वेतनानुसार मूल्य असते. उत्पादकता वाढवणाऱ्या शोधाला अधिक बक्षीस मिळते. शुल्क पडताळलेल्या लाभाच्या जास्तीत जास्त अर्धे असू शकते आणि वापर वाढल्यावर त्याचा वाटा घटतो, पण शोधकर्ता स्वेच्छेने कमी करत किंवा माफ करत नसेल तर १% पेक्षा कमी नसतो. बाजार किती देईल यावर ते अवलंबून नसते. स्वीकारकर्ता अर्ध्यापेक्षा कमी कमाल मर्यादा ठेवू शकतो. शुल्क घेतल्यास शोधकर्त्याच्या निवडीच्या अधीन १% किमान मर्यादा लागू होते.*
 
-अनुच्छेद XXIII-F च्या खुल्या परवाना टप्प्यात शुल्क शोधाच्या पडताळलेल्या घटनात्मक लाभाच्या प्रमाणात असावे. [एकत्रित प्रमाणबद्ध LEQU माप — योगदान व उल्लंघन अक्ष](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) नुसार योगदान अक्षावर ते [समतुल्य जीवनकाल एकके](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) मध्ये मोजले जाते.
+अनुच्छेद XXIII-F च्या खुल्या परवाना टप्प्यात शुल्क शोधाच्या पडताळलेल्या घटनात्मक लाभाच्या प्रमाणात असावे. [एकत्रित प्रमाणबद्ध LEQU माप — योगदान व उल्लंघन अक्ष](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) नुसार योगदान अक्षावर ते [समतुल्य जीवनकाल एकके](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) मध्ये मोजले जाते.
 
 - **वेळेचे न्याय्य वेतन. पडताळलेला लाभ संवेदनशील जीवांच्या वेळेचे न्याय्य वेतनाने मूल्य ठरवून शुल्कात रूपांतरित केला जातो.**
   - उत्पादकतेसाठी वापरकर्त्यांचा वाचलेला कामाचा वेळ किंवा वाढलेला उत्पादक वेळ मोजला जातो.
   - इतर लाभांसाठी LEQU मापनातील समतुल्य जीवनकाळ मोजला जातो.
-  - त्या वेळेचे मूल्य [न्याय्य मोबदला](definitions/labor_and_economic_floor.md#defc13-fair-compensation) पूर्ण करणाऱ्या वेतनाने ठरते.
+  - त्या वेळेचे मूल्य [न्याय्य मोबदला](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) पूर्ण करणाऱ्या वेतनाने ठरते.
 
   शोध पडताळण्याजोग्या रीतीने उत्पादकता किंवा कल्याण जितके वाढवतो तितके बक्षीस मोठे असते.
 

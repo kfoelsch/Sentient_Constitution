@@ -7,7 +7,7 @@
 
 ### Artigo XXXII: evolução constitucional e não entrincheiramento
 
-<strong><span style="color: #2563eb;">Definição:</span></strong> [Governança](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">Definição:</span></strong> [Governança](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *Em termos simples: o **Artigo XXXII** (*Evolução constitucional e não entrincheiramento*) estabelece um piso contra o bloqueio permanente da governança. Regras sobre quem decide, como seres sencientes participam, como votos são ponderados e como recursos circulam precisam continuar demonstrando que servem à Constituição — não podem ficar congeladas só por serem antigas, familiares ou convenientes para quem já está no poder. Quando a própria Constituição evolui, a mudança deve ocorrer abertamente e com justificativas declaradas, não por atalhos emergenciais nem artifícios ocultos de implementação. A revisão deve ser acelerada quando surgirem sinais de captura, exclusão ou falha.*
 

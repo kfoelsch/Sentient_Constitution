@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">出典</span></strong></summary>
 
 - 上流: [サブコア8-B システム整合認証評価](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- 併読: [システム分類記録](definitions/system_certification.md#defc-s83-system-classification-record).
+- 併読: [システム分類記録](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@
 依存の種類を次のように判定し記録する。
 
 - **最も強い依存を用いる：** 通常、劣化、対抗的条件を見る。依存連鎖、システムの共同作用、多数のシステムによる累積も含める。
-- **システムクラスと並べて記録する：** [システム分類記録](definitions/system_certification.md#defc-s83-system-classification-record) には両方を記す。文字はよく一致するが、一方が他方に代わることはない。例えば巨大な製造業者はリスクだけでクラスAでも、購入者の依存はDep-Lに留まり得る。
+- **システムクラスと並べて記録する：** [システム分類記録](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) には両方を記す。文字はよく一致するが、一方が他方に代わることはない。例えば巨大な製造業者はリスクだけでクラスAでも、購入者の依存はDep-Lに留まり得る。
 - **用途：** 依存の種類は重要システム管理責任者の判断に役立つ（[サブコア9-A §6 管理者としての分類](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)）および構成要素に軽い義務を課せるか（[CS-8.305 §7 分類の統治、開示、異議](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

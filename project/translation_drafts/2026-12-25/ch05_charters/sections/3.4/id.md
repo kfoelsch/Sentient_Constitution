@@ -7,11 +7,11 @@
 
 #### 3.4 Kelas P: piagam opsional dan kapan menjadi wajib
 
-Pihak Pengoperasi Kelas P dianjurkan menerbitkan [Piagam Sistem](definitions/systems_institutions_charters.md#defc-s911-system-charter) (untuk satu sistem) atau [Piagam Institusi](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (untuk lebih dari satu sistem, atau tanpa sistem) yang sesuai dengan kegiatannya. Pihak itu dapat memakai daftar isi di [§5 Hal yang Wajib Dinyatakan Piagam Sistem dan Piagam Institusi](#5-what-system-and-institutional-charters-must-state) dan peta kursi di [§6 Peta Peran Piagam dan Penitipan Catatan Status](#6-the-charter-role-map-and-standing-record-custody) sebagai templat. Penerbitannya tidak menimbulkan kewajiban menurut proses bab ini:
+Pihak Pengoperasi Kelas P dianjurkan menerbitkan [Piagam Sistem](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) (untuk satu sistem) atau [Piagam Institusi](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (untuk lebih dari satu sistem, atau tanpa sistem) yang sesuai dengan kegiatannya. Pihak itu dapat memakai daftar isi di [§5 Hal yang Wajib Dinyatakan Piagam Sistem dan Piagam Institusi](#5-what-system-and-institutional-charters-must-state) dan peta kursi di [§6 Peta Peran Piagam dan Penitipan Catatan Status](#6-the-charter-role-map-and-standing-record-custody) sebagai templat. Penerbitannya tidak menimbulkan kewajiban menurut proses bab ini:
 
 - tidak ada tenggat ([§3.5 Kapan Piagam Sistem atau Piagam Institusi harus diterbitkan](#35-when-a-system-charter-or-institutional-charter-is-due));
 - tidak ada pemeriksaan pembentukan ([§7 Pemeriksaan Pembentukan: Status dan Keaslian Pemegang Jabatan](#7-formation-check-office-holder-standing-and-authenticity));
-- tidak wajib memiliki [Peta Peran Piagam](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ([§6 Peta Peran Piagam dan Penitipan Catatan Status](#6-the-charter-role-map-and-standing-record-custody)), meskipun Pihak itu boleh menyertakannya dalam piagam sukarela atau menerbitkannya tersendiri; dan
+- tidak wajib memiliki [Peta Peran Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) ([§6 Peta Peran Piagam dan Penitipan Catatan Status](#6-the-charter-role-map-and-standing-record-custody)), meskipun Pihak itu boleh menyertakannya dalam piagam sukarela atau menerbitkannya tersendiri; dan
 - tidak ada siklus amendemen atau tinjauan wajib ([§9 Amendemen, Tinjauan, dan Ketidakselarasan Lingkup](#9-amendment-review-and-scope-misalignment)).
 
 Penerbitan berhenti menjadi opsional apabila salah satu hal berikut terjadi:

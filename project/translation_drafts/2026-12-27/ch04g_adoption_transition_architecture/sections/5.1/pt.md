@@ -8,7 +8,7 @@
 <a id="51-role-to-qualification-crosswalk"></a>
 #### 5.1 Correspondência entre funções e qualificações
 
-O adotante associa licenças existentes, certificações profissionais, credenciais judiciais ou administrativas e experiência prática documentada às funções constitucionais específicas e vias condicionadas que exigem uma [Habilitação de competência](definitions/standing.md#defa33-competency-clearance). Começa pelas funções habilitadoras:
+O adotante associa licenças existentes, certificações profissionais, credenciais judiciais ou administrativas e experiência prática documentada às funções constitucionais específicas e vias condicionadas que exigem uma [Habilitação de competência](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance). Começa pelas funções habilitadoras:
 
 - membros de painéis de fóruns e pessoal dos escritórios do capítulo sete;
 - avaliadores de certificação e auditores; e

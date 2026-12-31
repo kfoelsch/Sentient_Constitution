@@ -22,7 +22,7 @@
 | **考察内容** | **作用** | **规定位置** |
 | --- | --- | --- |
 | **总体大小（LEQU）** | 决定槽位的主要测量。贡献以 LEQU 计算已核实的全部善益，违规计算已核实的宪法损失总量。第十四章的不当行为认定另行决定。 | [§8 Unified proportional LEQU scale](#8-unified-proportional-lequ-scale--contribution-and-violation-axes) |
-| **影响谁（人数、深度、脆弱性）** | 调整 LEQU 估计及利益或伤害的重要性。 | [§6.2 共同影响分级规则](#62-shared-impact-scaling-rules)；[Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) |
+| **影响谁（人数、深度、脆弱性）** | 调整 LEQU 估计及利益或伤害的重要性。 | [§6.2 共同影响分级规则](#62-shared-impact-scaling-rules)；[Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) |
 | **持续多久（利益持久性、伤害不可逆性）** | 调整 LEQU 估计。持久管理、跨代利益或机构长久修复指向较高贡献槽位。持久创伤、不可挽回的损失及自主行动能力的长期损伤提高违规总损失估计。 | [§6.2 共同影响分级规则](#62-shared-impact-scaling-rules) |
 | **波及多远（跨地域或机构）** | 调整 LEQU 估计。跨社区、机构或文明规模的利益，或扩散至社区、机构或文明的伤害，可提高相应总损失估计。 | [§6.2 共同影响分级规则](#62-shared-impact-scaling-rules) |
 

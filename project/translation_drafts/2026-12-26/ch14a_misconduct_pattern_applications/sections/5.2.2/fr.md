@@ -14,17 +14,17 @@ Cela s’applique à une directive illicite ou inconstitutionnelle bien étayée
   - la validité d’une règle, d’un acte ou d’une modification au titre de cette Constitution ;
   - le fonctionnement effectif des processus constitutionnels, dont examen, publication et surveillance ;
 - **Planchers et contestation :**
-  - le Plancher des droits du **chapitre quatre** ou autres [Contraintes constitutionnelles](definitions/corpus_and_authority.md#defi12-constitutional-constraint) ;
-  - [Possibilité de contestation](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - le Plancher des droits du **chapitre quatre** ou autres [Contraintes constitutionnelles](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) ;
+  - [Possibilité de contestation](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
 - **Réparation, dossiers et force :**
-  - l’accès aux recours ([Système de réparation](definitions/accountability_and_redress.md#remedy-system)) ;
-  - [Intégrité des dossiers](definitions/accountability_and_redress.md#defa-s118-record-integrity) ou [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) ; ou
-  - [Usage de la force](definitions/force_and_coercion.md#defa45-use-of-force) ou [Coercition et manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) visant l’autorité constitutionnelle.
+  - l’accès aux recours ([Système de réparation](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system)) ;
+  - [Intégrité des dossiers](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) ou [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ; ou
+  - [Usage de la force](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) ou [Coercition et manipulation](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) visant l’autorité constitutionnelle.
 
 Dans ce cas, tous les éléments suivants s’appliquent :
 
 - L’affaire est orientée vers l’examen du manquement anticonstitutionnel.
-- Les obligations de [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) s’appliquent.
+- Les obligations de [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) s’appliquent.
 - Les garanties du signalement protégé s’appliquent.
 - Un confinement provisoire est mis en place si nécessaire pour prévenir la poursuite du dommage.
 

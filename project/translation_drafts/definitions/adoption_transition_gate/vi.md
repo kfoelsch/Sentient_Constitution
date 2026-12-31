@@ -10,12 +10,12 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <summary><strong><span style="color: #2563eb;">Truy vết</span></strong></summary>
 
 - Căn cứ phía trước: [Điều XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity).
-- Nguồn chuẩn: Cổng Chuyển tiếp Tiếp nhận. [Tiêu chí Cổng Chuyển tiếp Tiếp nhận](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- Nguồn chuẩn: Cổng Chuyển tiếp Tiếp nhận. [Tiêu chí Cổng Chuyển tiếp Tiếp nhận](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 - Đọc cùng:
-  - [Tiêu chí Cổng Chuyển tiếp Tiếp nhận](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
-  - [Khả năng kiểm toán](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [Khả năng khiếu contest](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Khả năng đảo ngược](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [Tiêu chí Cổng Chuyển tiếp Tiếp nhận](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
+  - [Khả năng kiểm toán](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [Khả năng khiếu contest](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [Khả năng đảo ngược](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -33,7 +33,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - **Khái niệm**
   - **Trong phạm vi:**
     - **Bao gồm:** Bao gồm điểm giữa hai giai đoạn của kế hoạch theo Điều XXXIII-A hoặc trước khi mở rộng tiếp nhận. Các giai đoạn của cùng một thể chế có thể có cổng riêng.
-    - **Quy tắc:** Tại mỗi cổng, kế hoạch chỉ tiến nếu đáp ứng [Tiêu chí Cổng Chuyển tiếp Tiếp nhận](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) của bước đó. Nếu không thì tạm dừng.
+    - **Quy tắc:** Tại mỗi cổng, kế hoạch chỉ tiến nếu đáp ứng [Tiêu chí Cổng Chuyển tiếp Tiếp nhận](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) của bước đó. Nếu không thì tạm dừng.
   - **Ngoài phạm vi:**
     - Cột mốc thông thường không mở hay mở rộng vận hành hiến pháp
     - phê duyệt tùy nghi không có tiêu chí công bố
@@ -44,11 +44,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-a"></a>
 
 - **Đo lường và đánh giá**
-  - **Thước đo chính:** [họ đo lường Giám sát](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **Thước đo chính:** [họ đo lường Giám sát](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **Đánh giá chính:** Xác nhận từ Hồ sơ Hành vi rằng kế hoạch không thể tiến nếu thiếu quyết định ghi theo tiêu chí công bố và người bị ảnh hưởng thấy quyết định, bằng chứng, ngày.
 
-  - **Thước đo phụ:** [Tiêu chí Cổng Chuyển tiếp Tiếp nhận](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [Khả năng kiểm toán](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [Khả năng khiếu contest](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - **Thước đo phụ:** [Tiêu chí Cổng Chuyển tiếp Tiếp nhận](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [Khả năng kiểm toán](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [Khả năng khiếu contest](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 
     **Đánh giá phụ:** Cùng đánh giá chính, kiểm tra người bị ảnh hưởng có thể phản đối quyết định không và phạm vi tiếp nhận có được mở rộng mà chưa qua cổng không.
 

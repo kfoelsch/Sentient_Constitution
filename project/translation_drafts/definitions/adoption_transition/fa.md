@@ -13,10 +13,10 @@
 - جزء خوشه: ندارد. این مدخل در حوزه تداوم مستقل است.
 - منابع پایین‌دست: [ماده XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (پذیرش مرحله‌ای و تداوم کف حقوق)؛ [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (قانون اساسی و حکمرانی مهاجرت در گذار به پذیرش)؛ [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (حکمرانی گذار به پذیرش و تحول نهادی).
 - همراه بخوانید:
-  - [آغاز بهره‌برداری](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live)،
-  - [دروازه گذار به پذیرش](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)،
-  - [معیارهای دروازه‌های گذار به پذیرش](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) و
-  - [برگشت‌پذیری](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [آغاز بهره‌برداری](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live)،
+  - [دروازه گذار به پذیرش](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate)،
+  - [معیارهای دروازه‌های گذار به پذیرش](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) و
+  - [برگشت‌پذیری](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -38,20 +38,20 @@
       - **اختیار و اقدام اصلاحی:**
         - اختیار موقت، حدود آن و مجوزدهی مجدد؛
         - راه‌های خروج در صورت شکست و بازتنظیم مبنا؛ و
-        - [جبران دارایی](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation) محدود به گذار به پذیرش.
+        - [جبران دارایی](../../../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) محدود به گذار به پذیرش.
     - **قاعده:** گذر از کارکرد پیشین به کارکرد قانون اساسی را از تاریخ اجرای سند پذیرش طبق [ماده XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (حکمرانی گذار به پذیرش، تداوم و بازتنظیم مبنا) پیگیری کنید.
     - **دفاع محسوب نمی‌شود:** تغییر معمول عملیاتی گذار به پذیرش را برقرار نمی‌کند.
   - **خارج از دامنه:**
     - ارتقای سامانه به رده‌ای با اثر بیشتر، مشمول ماده XXIII-C (ارتقا به نظام‌های با تعهد بیشتر) است؛
-    - آغاز بهره‌برداری سامانه جدید یا گسترش اساسی، مشمول [آغاز بهره‌برداری](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live) است؛
+    - آغاز بهره‌برداری سامانه جدید یا گسترش اساسی، مشمول [آغاز بهره‌برداری](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live) است؛
     - تغییر حالت یا وضعیت در عملیات تداوم، مهاجرت معمول میان عرضه‌کنندگان یا قالب‌ها و تغییر اختیار میان بهره‌برداران؛ و
     - جابه‌جایی نیروی کار و تغییر شغل فردی —
     هر یک مقررات خود را دارند.
-  - **وابسته به:** [معیارهای دروازه‌های گذار به پذیرش](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+  - **وابسته به:** [معیارهای دروازه‌های گذار به پذیرش](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
   - قواعد عملیاتی در [ماده XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (حکمرانی گذار به پذیرش، تداوم و بازتنظیم مبنا) و زیربخش‌های آن آمده است. این مدخل فقط معنای فصل سوم (تعاریف بنیادی) را بیان می‌کند. واژه تنها «گذار» در متن معنای عادی دارد و اصطلاح تعریف‌شده همیشه گذار به پذیرش نوشته می‌شود.
 <a id="adoption-transition-a"></a>
 - **چگونه اندازه‌گیری و ارزیابی کنیم**
-  - **سنجه اصلی:** [خانواده سنجش تداوم](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — آیا موجودات دارای احساس و سامانه‌ها می‌توانند از نظر بوم‌شناختی، قابل اتکا و در میان شکست‌ها دوام آورند؟
+  - **سنجه اصلی:** [خانواده سنجش تداوم](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — آیا موجودات دارای احساس و سامانه‌ها می‌توانند از نظر بوم‌شناختی، قابل اتکا و در میان شکست‌ها دوام آورند؟
 
     **ارزیابی اصلی:** بررسی کنید آیا
     1. گذار به پذیرش طبق طرح مرحله‌ای منتشرشده پیش می‌رود و دروازه‌ها با تحقق معیارهای منتشرشده بر پایه شواهد تأییدشده باز می‌شوند، نه با گذشت زمان، سهولت یا فشار؛

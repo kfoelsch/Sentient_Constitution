@@ -31,27 +31,27 @@
 - **القراءة:**
   - اقرأ مع:
     - **التبعية والتسلسل:**
-      - [التبعية](definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
-      - [الإخفاق المتسلسل](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure),
+      - [التبعية](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency),
+      - [الإخفاق المتسلسل](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure),
     - **السلامة وقابلية العكس:**
-      - [السلامة (قيد دستوري)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-      - [قابلية العكس](definitions/safety_resilience_emergency.md#defc-s64-reversibility),
+      - [السلامة (قيد دستوري)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+      - [قابلية العكس](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility),
     - **الضرر والجوهرية والاستحواذ:**
-      - [الضرر](definitions/harm_and_proportionality.md#defa15-harm),
-      - [الأهمية الجوهرية](definitions/materiality_and_scrutiny.md#defo-s16-materiality), and
-      - [الاستحواذ على النظام](definitions/capture_and_resistance.md#defc-s102-system-capture).
+      - [الضرر](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm),
+      - [الأهمية الجوهرية](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality), and
+      - [الاستحواذ على النظام](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
 
-- [التبعية](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [الإخفاق المتسلسل](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](definitions/safety_resilience_emergency.md#cascading-failure-a) · [A](definitions/safety_resilience_emergency.md#cascading-failure-a) · [C](definitions/safety_resilience_emergency.md#cascading-failure-c)
-- [السلامة (قيد دستوري)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/safety_resilience_emergency.md#safety-constraint-c)
-- [قابلية العكس](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
-- [الضرر](definitions/harm_and_proportionality.md#defa15-harm) · [O](definitions/harm_and_proportionality.md#defa15-harm) · [M](definitions/harm_and_proportionality.md#harm-a) · [A](definitions/harm_and_proportionality.md#harm-a) · [C](definitions/harm_and_proportionality.md#harm-c)
-- [الاستحواذ على النظام](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [التبعية](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [الإخفاق المتسلسل](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-c)
+- [السلامة (قيد دستوري)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-c)
+- [قابلية العكس](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
+- [الضرر](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-c)
+- [الاستحواذ على النظام](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 
@@ -201,7 +201,7 @@
   - **السلامة**؛
 - **قابلية العكس والأدلة والاستعادة:**
   - **قابلية العكس** حيثما أمكن؛
-  - [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation)؛ و
+  - [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)؛ و
   - مسارات الاستعادة أو المراجعة في الوقت المناسب.
 
 لا يجوز استخدام تسميات الأمن أو الصيانة أو الملكية أو الميزانية أو الطوارئ ذريعة لأي مما يلي:

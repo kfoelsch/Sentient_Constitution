@@ -16,8 +16,8 @@
 
 - 전문:
   - [헌법의 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 장이 담당하는 요소는 다음과 같다:
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 요구된 행동이나 자제가 실제로 이루어져야 명령이 집행된 것으로 인정한다;
-    - [적시성](definitions/apex_timeliness_leg.md#timeliness): 명령된 구제를 무기한 지연 없이 제공한다;
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 요구된 행동이나 자제가 실제로 이루어져야 명령이 집행된 것으로 인정한다;
+    - [적시성](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 명령된 구제를 무기한 지연 없이 제공한다;
   - [헌법의 두 목적](core_00.000_preamble.md#two-constitutional-aims): 이 장이 기여하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 감응 존재가 받아야 할 구제를 받는다;
     - [연속성](core_00.000_preamble.md#continuity): 해를 끼치는 일이 이익이 되지 않아 공동 체계가 보호된다;

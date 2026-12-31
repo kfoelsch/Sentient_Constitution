@@ -15,8 +15,8 @@
 
 - प्रस्तावना:
   - [संविधानाचे चार घटक](core_00.000_preamble.md#constitutional-tetrad) — या प्रकरणातील घटक:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): स्वतंत्र संस्थेचे अधिकारी पदाच्या वापरासाठी उत्तरदायी राहतात;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): दबावमुक्त संस्था सत्ताधाऱ्यांची तपासणी करू शकतात;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): स्वतंत्र संस्थेचे अधिकारी पदाच्या वापरासाठी उत्तरदायी राहतात;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): दबावमुक्त संस्था सत्ताधाऱ्यांची तपासणी करू शकतात;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims) — हे प्रकरण ज्या दोन उद्दिष्टांना सेवा देते:
     - [समुन्नती](core_00.000_preamble.md#flourishing): जीवांना विश्वासार्ह प्रामाणिक निष्कर्ष आणि सुस्थितीतील पैसा मिळतो;
     - [सातत्य](core_00.000_preamble.md#continuity): सत्ता बदलली तरी स्वातंत्र्य सार्वजनिक कार्ये चालू ठेवते;

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 上游：[第XXXIII-A条](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（*分阶段采纳与权利底线连续性*）、[第XXXIII-B条](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness)（*约束义务、交付义务与执行准备*）和[第XXXIII-F条](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability)（*失败退出路径、基准重设与可追溯性*）。
-- 参照阅读：[采纳转型记录](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)和[采纳转型关口标准](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)。
+- 参照阅读：[采纳转型记录](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record)和[采纳转型关口标准](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)。
 
 </details>
 

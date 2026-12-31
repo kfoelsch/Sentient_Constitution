@@ -11,7 +11,7 @@
 
 Los conflictos varían con el sujeto y también las reglas de custodia. Si el sujeto es una Parte con Carta, su ámbito o un sistema que custodia, es **Registro de operador**. Si es un ser consciente o institución que usa esos sistemas, depende de ellos o resulta afectado, es **Registro de parte interesada**. Si no es ninguno, sigue *Separación de deberes* y *Sin autocustodia*. Ambos tipos siguen esas reglas y prevalece la respuesta más estrecha. Si incluye a la Parte con Carta y a una parte interesada, rigen las reglas del operador.
 
-- **Registro de operador:** El conflicto es permanente porque la Parte con Carta se juzgaría a sí misma. Toda oficina de su [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line) queda excluida de cada Registro de ese tipo para todo el ámbito, sin decisión caso por caso.
+- **Registro de operador:** El conflicto es permanente porque la Parte con Carta se juzgaría a sí misma. Toda oficina de su [Línea de Control Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) queda excluida de cada Registro de ese tipo para todo el ámbito, sin decisión caso por caso.
   - El Mapa de Funciones nombra autoridad de apertura, custodio, puesto de impugnación y ruta independiente, todos fuera de esa línea ([Capítulo Cinco §6 Mapa de Funciones de Carta y custodia de Registros](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
   - La Parte con Carta no puede elegirlos, nombrarlos, financiarlos por un canal que controla ni destituirlos, ni cambiar esas entradas por sí sola.
   - Ninguna oficina interna puede ocupar esos puestos, sola o bajo salvaguardia de asignación conjunta.

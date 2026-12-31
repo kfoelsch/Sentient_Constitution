@@ -20,7 +20,7 @@
 
 **環境負荷：** 個々には小さな多くの発生源が、合わせて存在が依存する生命システムを損なうことがある。温室効果ガスはその複合負荷の一部である（[第I-D条](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity)（*存亡リスクと生態系回復能力*））。環境負荷や多くの発生源から蓄積する他の危険については次のとおり。
 
-- **算入するもの：** システムは[環境負荷分担](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share)または他の危険の相当部分を[サブコア2-A §3.3 環境負荷](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)に従って算入する。その数値を他の年間リスク下のLEQUに加え、合計によって上記区分上の位置を定める。
+- **算入するもの：** システムは[環境負荷分担](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share)または他の危険の相当部分を[サブコア2-A §3.3 環境負荷](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)に従って算入する。その数値を他の年間リスク下のLEQUに加え、合計によって上記区分上の位置を定める。
 - **小規模と大規模の発生源：** 合計がクラスLの区分未満なら、他の試験で上位にならない限りクラスPに留まれる。より高い区分に達すれば、少なくともそのクラスとなり、上限はクラスAである。
 - **存亡リスク経路が適用される場合：** 環境負荷への追加だけでは[§5 システムクラス試験](#5-the-system-class-tests)の存亡リスク経路における重大な寄与とはならない。その経路は、システム自身の量だけで結果を引き起こすか転換点を越えられる場合に限り適用される。
 

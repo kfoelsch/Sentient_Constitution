@@ -16,9 +16,9 @@
 <details>
 <summary><strong>தொடர்புகள்</strong></summary>
 
-- [செயல் பதிவு](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [செயல் பதிவு](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
-- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) · [O](definitions/forums_and_routing.md#defa24-essential-record) · [M](definitions/forums_and_routing.md#essential-record-a) · [A](definitions/forums_and_routing.md#essential-record-a) · [C](definitions/forums_and_routing.md#essential-record-c)
-- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [செயல் பதிவு](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [செயல் பதிவு](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
+- [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [M](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-c)
+- [Auditability](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [Auditability](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *பாதுகாப்பு, உளவுத்துறை, எதிர் உளவு, வலு அல்லது தன்னாட்சி கட்டாய அதிகாரத்தின் ஒவ்வொரு பயன்பாட்டுக்கும் செயல், ஒப்புதல், சவால் வழி, காலாவதி காட்டும் அதிகாரப்பூர்வப் பதிவு வேண்டும். பேரிடர், பறிமுதல் அல்லது கைப்பற்றலால் அழியாமல் அவசியப் பதிவுகள் பல பகுதிகளில் காப்பெடுக்கப்படும். அவசரம் வரிசையை மாற்றும், ரகசியம் அணுகலைக் கட்டுப்படுத்தும், செயற்பாட்டாளரின் பதிவுகள் இதை மாற்றாது.*
 
-XXVI மற்றும் XXVII இன் விதிவிலக்கு அதிகாரப் பயன்பாட்டை அங்கீகரித்தல், செயல்படுத்தல், நீட்டித்தல் அல்லது முடித்தல் பற்றிய ஒவ்வொரு முடிவும் பொருள்மிக்க கட்டுப்பாட்டு செயல். கண்காணிப்பு அல்லது மறை சேகரிப்பு ஆணை, எதிர் உளவு விசாரணை தொடக்கம் அல்லது நீட்டிப்பு, வலு நிலைநிறுத்தல் அல்லது பயன்பாடு, தன்னாட்சி உயிர்க்கொல்லி அமைப்பு அல்லது கட்டாயக் கருவி பயன்பாடு இதில் அடங்கும். ஒவ்வொரு பதிவும் ஆறாம் அத்தியாயம் §9 குறைந்தபட்சத்தைப் பூர்த்தி செய்து காட்டவேண்டியது [செயல் பதிவு](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
+XXVI மற்றும் XXVII இன் விதிவிலக்கு அதிகாரப் பயன்பாட்டை அங்கீகரித்தல், செயல்படுத்தல், நீட்டித்தல் அல்லது முடித்தல் பற்றிய ஒவ்வொரு முடிவும் பொருள்மிக்க கட்டுப்பாட்டு செயல். கண்காணிப்பு அல்லது மறை சேகரிப்பு ஆணை, எதிர் உளவு விசாரணை தொடக்கம் அல்லது நீட்டிப்பு, வலு நிலைநிறுத்தல் அல்லது பயன்பாடு, தன்னாட்சி உயிர்க்கொல்லி அமைப்பு அல்லது கட்டாயக் கருவி பயன்பாடு இதில் அடங்கும். ஒவ்வொரு பதிவும் ஆறாம் அத்தியாயம் §9 குறைந்தபட்சத்தைப் பூர்த்தி செய்து காட்டவேண்டியது [செயல் பதிவு](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 
 - என்ன செய்யப்பட்டது, அதன் எல்லை, அனுமதித்த அதிகாரம்;
 - யார் கோரினார், யார் எந்த அடிப்படையில் சுயாதீனமாக ஒப்புதல் அளித்தார், யார் பதிவைக் காக்கிறார்;
@@ -35,7 +35,7 @@ XXVI மற்றும் XXVII இன் விதிவிலக்கு அ
 
 இவை அனைத்தும் உள்ள தற்போதைய அதிகாரப்பூர்வப் பதிவு போதும்; தனிப் பிரதி தேவையில்லை.
 
-அவசியப் பதிவு: சுயாதீனப் பொறுப்பாளர்களிடம் தனித்த பகுதிகளில் உடல் பிரதிகள் இருக்க வேண்டும்; ஒரே பேரிடர், பறிமுதல், சட்ட ஆணை அல்லது கைப்பற்றல் அதை அழிக்கக்கூடாது. ரகசிய, அணுகல் வரம்புகள் காக்கப்பட வேண்டும். [அவசியப் பதிவு](definitions/forums_and_routing.md#defa24-essential-record)
+அவசியப் பதிவு: சுயாதீனப் பொறுப்பாளர்களிடம் தனித்த பகுதிகளில் உடல் பிரதிகள் இருக்க வேண்டும்; ஒரே பேரிடர், பறிமுதல், சட்ட ஆணை அல்லது கைப்பற்றல் அதை அழிக்கக்கூடாது. ரகசிய, அணுகல் வரம்புகள் காக்கப்பட வேண்டும். [அவசியப் பதிவு](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
 
 அவசரத்தில் வரிசை மாறும்: ஆறாம் அத்தியாயம் §8, பதினாறாம் அத்தியாயம் §5.1 படி ஒப்புதலுக்கு முன் செயல்பட்டால் காரணம், எல்லை, தொடக்கம், காலாவதி உடனே அல்லது உடல்ரீதியாக இயன்றவுடன் பதிவு செய்ய வேண்டும். தொடர்வதற்கான சுயாதீன ஒப்புதலும் பதிவாகும். [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 

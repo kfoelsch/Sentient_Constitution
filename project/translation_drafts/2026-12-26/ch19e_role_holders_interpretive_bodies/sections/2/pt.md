@@ -26,9 +26,9 @@ Quem ocupa uma função decide como o poder é usado. Se critérios, vias de rem
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): as partes que este arquivo serve:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): titulares podem ser removidos por via publicada com devido processo;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): nenhum bloco nomeador controla órgão interpretativo em ciclos consecutivos;
-    - [Participação](definitions/apex_participation_leg.md#participation): qualquer pessoa pode ver os requisitos da função e se os cumpre;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): titulares podem ser removidos por via publicada com devido processo;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): nenhum bloco nomeador controla órgão interpretativo em ciclos consecutivos;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): qualquer pessoa pode ver os requisitos da função e se os cumpre;
   - [Dois Objetivos Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos a que este arquivo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): funções são preenchidas por mérito publicado, sem patronagem;
     - [Continuidade](core_00.000_preamble.md#continuity): cobertura de sucessão e rotação mantêm instituições operantes e livres de captura;

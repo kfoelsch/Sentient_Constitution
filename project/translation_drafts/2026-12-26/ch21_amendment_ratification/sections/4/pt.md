@@ -19,4 +19,4 @@
 
 *Em termos simples: mudanças em direitos, vias dos fóruns ou regras de integridade exigem exame mais rigoroso, independente, com registro oficial público e contestável antes da adoção.*
 
-Toda emenda proposta que afete materialmente os Pisos de Direitos do Capítulo Quatro, as vias de julgamento ou as condições de integridade e supervisão deve receber [Escrutínio Elevado](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). Antes da adoção, exige revisão independente e publicação contestável.
+Toda emenda proposta que afete materialmente os Pisos de Direitos do Capítulo Quatro, as vias de julgamento ou as condições de integridade e supervisão deve receber [Escrutínio Elevado](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny). Antes da adoção, exige revisão independente e publicação contestável.

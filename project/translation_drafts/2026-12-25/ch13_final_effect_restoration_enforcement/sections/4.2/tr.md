@@ -13,7 +13,7 @@
 Bir kilit ancak onu koyan forum, doğrulanmış ihlal bulgularına dayanarak kilit kaydına iki gerekçeden birini yazarsa kalıcıdır.
 
 - **Yaygın anayasa karşıtı davranış:** [Bölüm On Dört](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) kapsamında nihai belirleme ve davranışın öznenin kontrolüne, işleyişine veya amacına yayıldığı, hiçbir parçasının bundan ayrılarak güvenilir sayılamayacağı bulgusu; veya
-- **Giderilmemiş geri döndürülemez zarar:** borçlu olunan giderimin sağlanmadığı ve iade ya da hukuka uygun ikame onarımla sağlanamadığı doğrulanmış [Geri Döndürülemez Zarar](definitions/harm_and_proportionality.md#defa16-irreversible-harm). Öznenin iflası tek başına giderimin sağlanamaz olduğunu göstermez. Bu gerekçe, karar sırasında değil, tasfiyenin sonucu bilindiğinde nihai hesapta kaydedilir veya doğrulanır.
+- **Giderilmemiş geri döndürülemez zarar:** borçlu olunan giderimin sağlanmadığı ve iade ya da hukuka uygun ikame onarımla sağlanamadığı doğrulanmış [Geri Döndürülemez Zarar](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm). Öznenin iflası tek başına giderimin sağlanamaz olduğunu göstermez. Bu gerekçe, karar sırasında değil, tasfiyenin sonucu bilindiğinde nihai hesapta kaydedilir veya doğrulanır.
 
 - **Hangi kilitler kalıcı olabilir:**
   - Burada yalnızca Dağıtma Reformu Kilidi kalıcı olabilecek şekilde tanımlanır.

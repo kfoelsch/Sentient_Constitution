@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - مرجع بالادست: [ماده XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*پذیرش مرحله‌ای و تداوم کف حقوق*), [ماده XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*وظایف خویشتن‌داری، ارائه و آمادگی اجرا*), و [ماده XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*راه‌های خروج هنگام شکست، بازتعیین مبنا و ردیابی‌پذیری*).
-- همراه با مطالعه شود: [سابقه گذار به پذیرش](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) و [معیارهای مراحل گذار به پذیرش](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- همراه با مطالعه شود: [سابقه گذار به پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) و [معیارهای مراحل گذار به پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 

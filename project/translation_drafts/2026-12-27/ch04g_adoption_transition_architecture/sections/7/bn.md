@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">তেরো অধ্যায় §5.4</span></strong></summary>
 
 - সূত্র: [অনুচ্ছেদ XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*বিদ্যমান রূপ, সংরক্ষণ ও অসামঞ্জস্যপূর্ণ পুরস্কারের ব্যতিক্রম*) and [অনুচ্ছেদ XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*অননুগত সম্পত্তি ও ব্যবস্থা এবং স্বেচ্ছা হস্তান্তরের প্রণোদনা*).
-- মূল সূত্র: [সম্পদ সংশোধন](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- মূল সূত্র: [সম্পদ সংশোধন](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

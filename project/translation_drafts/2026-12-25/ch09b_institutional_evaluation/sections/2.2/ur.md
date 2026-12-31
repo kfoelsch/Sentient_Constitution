@@ -24,8 +24,8 @@
   - **نئے مادی اختیار کا انتظار:** نیا مادی اختیار لینے کا فیصلہ کرنے والا ادارہ اسے استعمال کرنے سے پہلے [ذیلی باب 9-F §4.2.2 نئے مادی اختیار کی دوبارہ توثیق](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) کے مطابق دوبارہ توثیق سے اس اختیار کی منظوری کا انتظار کرتا ہے۔ **آرٹیکل XIII-C** (*نئے مادی اختیار کی دوبارہ توثیق*) یہ انتظار بیان کرتا ہے۔ یہ تین محدود رکاوٹوں میں سے نہیں اور تشکیل یا چلانے کی رکاوٹ بھی نہیں۔ یہ صرف نئے اختیار سے متعلق ہے اور باقی کام جاری رہتے ہیں۔ [ذیلی باب 9-F §4.2.2 نئے مادی اختیار کی دوبارہ توثیق](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) کی شکل مراحل کا خلاصہ دیتی ہے۔
 - **پچھلا دروازہ نہیں:**
   - **پچھلے دروازے کی ممانعت:** فورم، اختیار کنندہ، یا موجودہ ادارہ اس باب کو اجازت کی ایسی حد نہیں بنا سکتا جو بانیوں کو باہر رکھے یا موجودہ ادارے کو تحفظ دے۔ ایسا کرنا [آرٹیکل XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*ادارہ جاتی تشکیل اور کاروبار کی تخلیق*) کو شکست دے گا۔
-    - [قابل اجتناب بوجھ](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) عمل کی لاگت پر لاگو ہے۔
-    - [درجہ بندی کے مطابق حکمرانی](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) اس کی گہرائی پر لاگو ہے۔
+    - [قابل اجتناب بوجھ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) عمل کی لاگت پر لاگو ہے۔
+    - [درجہ بندی کے مطابق حکمرانی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) اس کی گہرائی پر لاگو ہے۔
     - نئی مادی اتھارٹی کا انتظار ادارے کی جماعت کے ہر ادارے پر یکساں شرائط سے، اور صرف اس اتھارٹی کے لیے لاگو ہے جو دوسروں کے لیے پہلے ہی مادی ہو۔
 
 نظام کے آغازِ کار کی شرط اس سے الگ ہے اور اسی کے لیے برقرار ہے۔ [ذیلی باب 8-D §4.1 آغاز کار کی شرط](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate) کے تحت نیا نظام یا اس کا مادی پھیلاؤ صرف اپنی توثیق کے ذریعے شروع ہو سکتا ہے، چاہے ادارے کی حالت کچھ بھی ہو۔

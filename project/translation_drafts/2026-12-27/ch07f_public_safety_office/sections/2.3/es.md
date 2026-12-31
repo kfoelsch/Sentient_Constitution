@@ -15,8 +15,8 @@ Los deberes de la oficina se basan en estas disposiciones.
 - Preámbulo:
   - [Dos preguntas fundamentales](core_00.000_preamble.md#two-fundamental-questions): un sistema falla cuando detectar o reducir un riesgo ajeno no se recompensa y cuando exponer a otros a un riesgo no aceptado resulta lucrativo;
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad):
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): el daño se cuenta fuera de las entidades que lo causan;
-    - [Participación](definitions/apex_participation_leg.md#participation): cualquier ser sintiente puede informar de un peligro y ver qué muestran las cifras;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): el daño se cuenta fuera de las entidades que lo causan;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): cualquier ser sintiente puede informar de un peligro y ver qué muestran las cifras;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): [Continuidad](core_00.000_preamble.md#continuity), porque el daño se ve mientras aún puede prevenirse, y [Prosperidad](core_00.000_preamble.md#flourishing), porque un peligro alegado se contrasta con lo que ocurre antes de usarlo para restringir a alguien;
 - Principios del Capítulo Dos (*Valores y principios*):
   - [§4.1 Abordar el riesgo](core_02.000_values_principles.md#41-engaging-risk);

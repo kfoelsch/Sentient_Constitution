@@ -12,7 +12,7 @@
 
 - سابقہ حوالے:
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) سخت جانچ;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) طریقہ کار کی آزمائش 2 اور [اشاعتِ تجویز کی دیانت](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) طریقہ کار کی آزمائش 2 اور [اشاعتِ تجویز کی دیانت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [باب دوم §16.7 فریقوں کے مفادات کی نمائندگی کا فرض](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (نظام سے متاثر ہونے والوں کے لیے نگرانوں کا فرض);
   - [باب بیستم §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (20.000 §4)موضوعی آزمائش 1 اور اس کا فیصلہ کون کرتا ہے.
 - بعد کے حوالے: [§10](#10-provisional-effect-rule) عارضی اثر; [§3.3](#33-recorded-effectiveness) درج مؤثر ہونا.

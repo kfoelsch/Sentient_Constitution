@@ -7,7 +7,7 @@
 
 ### 第XXXII条：憲法の進化と固定化の禁止
 
-<strong><span style="color: #2563eb;">定義：</span></strong>[統治](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">定義：</span></strong>[統治](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *平易に言えば、**第XXXII条**（*憲法の進化と固定化の禁止*）は、統治を永久に固定しないための最低基準です。誰が決定するか、センティエントがどう参加するか、投票をどう重みづけするか、資金をどう流すかの規則は、憲法に資することを継続して示さなければなりません。古いこと、慣れ親しんでいること、権力を持つ者に都合がよいことを理由に固定化してはなりません。憲法自体が進化するときは、緊急時の近道や隠れた実施上の仕掛けではなく、理由を示して公開の場で変更します。捕獲、排除、機能不全の兆候があれば審査を速めなければなりません。*
 

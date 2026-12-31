@@ -13,7 +13,7 @@
 
 - **公表するもの：**
   - **能力数値：** 受入業務、処理中の業務、職員数、期限に対して要した時間は、業務記録の変化に伴い自動公表される。公表のための判断は不要であり、統計的工程管理にもそのまま用いる。
-  - **能力閾値：** [能力閾値](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) は、それを超えると機関が期限と基準を守って業務を遂行できなくなる数値水準である。
+  - **能力閾値：** [能力閾値](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) は、それを超えると機関が期限と基準を守って業務を遂行できなくなる数値水準である。
   - **下位警戒閾値：** 小さな変動で急増対応や引継ぎが開始と終了を繰り返さないよう、能力閾値より十分に低い水準を設定する。
 - **設定方法：**
   - **公表方法：** [下位基本法2-A — 工程監視と統計的工程管理](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) の方法を用い、機関自身の数値から公表手法により両閾値を設定する。

@@ -13,10 +13,10 @@
 - গুচ্ছ উপাদান: নেই। ধারাবাহিকতার স্তরে এই ভুক্তি স্বতন্ত্র।
 - পরবর্তী উৎস: [অনুচ্ছেদ XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (ধাপভিত্তিক গ্রহণ ও অধিকারের ন্যূনতম মানের ধারাবাহিকতা); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (গ্রহণের রূপান্তরের সংবিধান ও স্থানান্তর শাসন); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (গ্রহণের রূপান্তরের শাসন ও প্রাতিষ্ঠানিক বিবর্তন)।
 - একসঙ্গে পড়ুন:
-  - [কার্যক্রম শুরু](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live),
-  - [গ্রহণের রূপান্তরের দ্বার](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [গ্রহণের রূপান্তরের দ্বারের মানদণ্ড](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), এবং
-  - [ফিরিয়ে নেওয়ার সক্ষমতা](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility)।
+  - [কার্যক্রম শুরু](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live),
+  - [গ্রহণের রূপান্তরের দ্বার](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate),
+  - [গ্রহণের রূপান্তরের দ্বারের মানদণ্ড](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), এবং
+  - [ফিরিয়ে নেওয়ার সক্ষমতা](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility)।
 
 </details>
 
@@ -38,20 +38,20 @@
       - **কর্তৃত্ব ও সংশোধনী পদক্ষেপ:**
         - অন্তর্বর্তী কর্তৃত্ব, তার সীমা ও পুনঃঅনুমোদন;
         - ব্যর্থতায় বেরোনোর পথ ও ভিত্তি পুনর্নির্ধারণ; এবং
-        - রূপান্তরের মধ্যে সীমিত [সম্পদের প্রতিকার](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation)।
+        - রূপান্তরের মধ্যে সীমিত [সম্পদের প্রতিকার](../../../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation)।
     - **নিয়ম:** [অনুচ্ছেদ XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (গ্রহণের রূপান্তরের শাসন, ধারাবাহিকতা ও ভিত্তি পুনর্নির্ধারণ) অনুসারে দলিলের কার্যকর তারিখ থেকে পুরোনো কার্যক্রমের সাংবিধানিক কার্যক্রমে পরিবর্তন অনুসরণ করুন।
     - **সাফাই নয়:** সাধারণ পরিচালনাগত পরিবর্তন গ্রহণের রূপান্তর প্রতিষ্ঠা করে না।
   - **আওতার বাইরে:**
     - ব্যবস্থার বেশি প্রভাবের শ্রেণিতে উত্তরণ অনুচ্ছেদ XXIII-C (বেশি বাধ্যবাধকতার ব্যবস্থায় উত্তরণ) দ্বারা নিয়ন্ত্রিত;
-    - নতুন ব্যবস্থার কার্যক্রম শুরু বা উল্লেখযোগ্য সম্প্রসারণ [কার্যক্রম শুরু](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live) দ্বারা নিয়ন্ত্রিত;
+    - নতুন ব্যবস্থার কার্যক্রম শুরু বা উল্লেখযোগ্য সম্প্রসারণ [কার্যক্রম শুরু](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live) দ্বারা নিয়ন্ত্রিত;
     - ধারাবাহিকতার কার্যক্রমে ধরন বা অবস্থার পরিবর্তন, সরবরাহকারী বা বিন্যাসের মধ্যে সাধারণ স্থানান্তর এবং পরিচালকদের মধ্যে কর্তৃত্বের পরিবর্তন; এবং
     - শ্রমের স্থানচ্যুতি ও ব্যক্তির পেশা পরিবর্তন—
     এগুলোর নিজস্ব বিধান প্রযোজ্য।
-  - **নির্ভর করে:** [গ্রহণের রূপান্তরের দ্বারের মানদণ্ড](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)।
+  - **নির্ভর করে:** [গ্রহণের রূপান্তরের দ্বারের মানদণ্ড](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)।
   - কার্যকর বিধি [অনুচ্ছেদ XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (গ্রহণের রূপান্তরের শাসন, ধারাবাহিকতা ও ভিত্তি পুনর্নির্ধারণ) ও তার উপ-অনুচ্ছেদে আছে। এই ভুক্তি কেবল তৃতীয় অধ্যায়ের (মৌলিক সংজ্ঞা) অর্থ দেয়। পাঠ্যে একক «রূপান্তর» শব্দের সাধারণ অর্থ আছে এবং সংজ্ঞায়িত পদটি সর্বদা গ্রহণের রূপান্তর লেখা হয়।
 <a id="adoption-transition-a"></a>
 - **কীভাবে পরিমাপ ও মূল্যায়ন করবেন**
-  - **প্রধান পরিমাপ:** [ধারাবাহিকতার পরিমাপ পরিবার](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — অনুভূতিসম্পন্ন সত্তা ও ব্যবস্থা কি পরিবেশগতভাবে, নির্ভরযোগ্যভাবে এবং ব্যর্থতার মধ্যেও টিকে থাকতে পারে?
+  - **প্রধান পরিমাপ:** [ধারাবাহিকতার পরিমাপ পরিবার](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — অনুভূতিসম্পন্ন সত্তা ও ব্যবস্থা কি পরিবেশগতভাবে, নির্ভরযোগ্যভাবে এবং ব্যর্থতার মধ্যেও টিকে থাকতে পারে?
 
     **প্রধান মূল্যায়ন:** যাচাই করুন যে
     1. গ্রহণের রূপান্তর প্রকাশিত ধাপভিত্তিক পরিকল্পনায় চলে এবং সময় পার হওয়া, সুবিধা বা চাপের কারণে নয়, যাচাইকৃত প্রমাণে প্রকাশিত মানদণ্ড পূরণ হলে দ্বার খোলে;

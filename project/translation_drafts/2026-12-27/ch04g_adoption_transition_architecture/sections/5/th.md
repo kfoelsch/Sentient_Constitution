@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
 
 - ต้นทาง: [มาตรา XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*หน้าที่จำกัดตน หน้าที่ส่งมอบ และความพร้อมบังคับใช้*) และ [มาตรา XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*การมีส่วนร่วม เกณฑ์สมรรถนะ และคุณสมบัติเส้นทางมีเงื่อนไข*)
-- อ่านร่วมกับ: [เกณฑ์สมรรถนะ](definitions/standing.md#defa32-competency-bar) และ [การรับรองสมรรถนะ](definitions/standing.md#defa33-competency-clearance)
+- อ่านร่วมกับ: [เกณฑ์สมรรถนะ](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) และ [การรับรองสมรรถนะ](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance)
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *กล่าวอย่างง่าย สังคมมีแพทย์ ผู้พิพากษา วิศวกร ผู้ตรวจสอบ ผู้ไกล่เกลี่ย และผู้ดูแลความปลอดภัยอยู่แล้ว และมีสิ่งมีชีวิตที่รับรู้ที่มีความสามารถแต่ไม่เคยมีประกาศนียบัตรมนุษย์เดิม งานที่ 2 เทียบคุณสมบัติกับบทบาทรัฐธรรมนูญ เติมช่องว่างด้วยหลักสูตรเชื่อมสั้นและการรับรองชั่วคราวมีเวลา พร้อมเปิดทางเทียบเท่าที่เป็นธรรม เพื่อสังคมไม่หยุดชะงักและกลุ่มวิชาชีพเดิมปิดกั้นผู้อื่นไม่ได้*
 
-**งานที่ 2** (*เทียบและเชื่อมคุณสมบัติเข้ากับบทบาทรัฐธรรมนูญ*) แก้คอขวดบุคลากรของ **งานที่ 3** (*สร้างสถาบันสาธารณะตามรัฐธรรมนูญ*) **งานที่ 4** (*เปลี่ยนผ่านสถาบันและระบบเดิม*) และ **งานที่ 5** (*ทำสถาบันและระบบใหม่ให้สอดคล้องตั้งแต่วันแรก*) โดยไม่ลดมาตรฐาน [เกณฑ์สมรรถนะ](definitions/standing.md#defa32-competency-bar) ตาม [มาตรา XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*การมีส่วนร่วม เกณฑ์สมรรถนะ และคุณสมบัติเส้นทางมีเงื่อนไข*)
+**งานที่ 2** (*เทียบและเชื่อมคุณสมบัติเข้ากับบทบาทรัฐธรรมนูญ*) แก้คอขวดบุคลากรของ **งานที่ 3** (*สร้างสถาบันสาธารณะตามรัฐธรรมนูญ*) **งานที่ 4** (*เปลี่ยนผ่านสถาบันและระบบเดิม*) และ **งานที่ 5** (*ทำสถาบันและระบบใหม่ให้สอดคล้องตั้งแต่วันแรก*) โดยไม่ลดมาตรฐาน [เกณฑ์สมรรถนะ](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) ตาม [มาตรา XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*การมีส่วนร่วม เกณฑ์สมรรถนะ และคุณสมบัติเส้นทางมีเงื่อนไข*)

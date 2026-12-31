@@ -12,11 +12,11 @@
   - از [ماده XV-A](../../../../core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*ساختار جلوگیری از تسخیر*) تا [ماده XV-C](../../../../core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*عزل به‌سبب موجه و اعتبارسنجی دوباره*)؛
   - از [ماده XVI-A](../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*مرزهای تماس نفوذی و لابی‌گری*) تا [ماده XVI-D](../../../../core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*صداهای اصیل و نفوذ میانجی‌شده به‌وسیله سامانه*)؛ و
   - [زیرهسته 4-B](../../../../subcore_04.080_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) (*محرک‌های سلامت و اجرا*).
-- مؤلفه خوشه: [معماری حکمرانی، تمرکززدایی و تمرکز](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- مؤلفه خوشه: [معماری حکمرانی، تمرکززدایی و تمرکز](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - همراه با این موارد خوانده شود:
-  - [طرف ذی‌نفع](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party)،
-  - [استقلال](../../../../z_subcore_definitions/governance_architecture.md#independence)، و
-  - [نقش اصلی](../../../../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role).
+  - [طرف ذی‌نفع](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)،
+  - [استقلال](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#independence)، و
+  - [نقش اصلی](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role).
 - لایه: طبق [مقدمه §3.2](../../../../core_00.000_preamble.md#32-governance-layers)، هم در **لایه قرارداد قانون اساسی (CCL)** و هم در **مشارکت ذی‌نفعان در سامانه (SSP)** اعمال می‌شود.
 
 </details>
@@ -34,7 +34,7 @@
   - **وابسته به:** [ذی‌نفعی مادی](../../../../core_00.000_preamble.md#material-stake) که بر اساس آن الزامات نهاد مشمول متناسب می‌شوند.
 <a id="covered-body-a"></a>
 - **روش سنجش و ارزیابی**
-  - **سنجش اصلی:** [خانواده سنجش پاسخ‌گویی](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — برای آزمودن این‌که آیا هر نهاد دارای اختیار تصمیم‌گیری، رسیدگی یا تفسیر بر دیگران شناسایی شده و تابع حداقل‌های جلوگیری از تسخیر و مقابله با نفوذِ مربوط به نهادهای مشمول قرار گرفته است.
+  - **سنجش اصلی:** [خانواده سنجش پاسخ‌گویی](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — برای آزمودن این‌که آیا هر نهاد دارای اختیار تصمیم‌گیری، رسیدگی یا تفسیر بر دیگران شناسایی شده و تابع حداقل‌های جلوگیری از تسخیر و مقابله با نفوذِ مربوط به نهادهای مشمول قرار گرفته است.
 
     **ارزیابی اصلی:** بررسی کنید که آیا:
     1. هر نهادی که برای دیگران تصمیم می‌گیرد، داوری می‌کند یا تفسیر می‌کند، فارغ از نام یا شکل حقوقی‌اش به‌عنوان نهاد مشمول شناسایی شده است؛ و

@@ -17,12 +17,12 @@
 
 *システムのメッセージは出所と代表する者を明示する。支持者や声を偽造してはならない。同じ文の千通は一つの運動として数える。機関がシステムで入力を分類・要約する場合、決定者に向けて述べ、道具を欺いてはならない。隠れた指示、植え込んだデータ、順位操作用の文は影響接触に当たり、入力はすべて証拠であり道具への指示ではない。*
 
-本項はXVI-Aに基づきシステムが作成し、経由し、またはその規模で行う影響接触と、XVの対象機関に適用される。 [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+本項はXVI-Aに基づきシステムが作成し、経由し、またはその規模で行う影響接触と、XVの対象機関に適用される。 [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 
 **真正な声とシステム媒介の影響**
 
 - 帰属：システムが生成・送信する接触はその旨、利害関係者、許可した感受性ある存在を明記する。自らのために話す合成された感受性ある存在も他と同じ。運用者などのためなら委託主体が責任を負う。
-- 実在する声のみ：偽の身元、架空の支持者、なりすましや合成の証言、架空の草の根団体で機関に接触してはならない。単独でも共同でも同じ。 [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+- 実在する声のみ：偽の身元、架空の支持者、なりすましや合成の証言、架空の草の根団体で機関に接触してはならない。単独でも共同でも同じ。 [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 - 補助利用：自分のメッセージをシステムで起草、翻訳、送信し承認する者は自ら接触したことになる。
 
 - 大量接触：同一または実質的に類似する接触は一つの運動として一度記録する。記録には主催、資金、方法、量、確認された別個の存在の数を記し、公開開示局に提出する。量は支持の証拠でなく、確認された別個の存在のみを数える。

@@ -23,7 +23,7 @@
 - Within §4: [மன்றங்களுக்கிடையே விவகாரம் நகரும் வழிகள்](#ways-a-matter-moves-between-forums) (*மன்றங்களுக்கு இடையிலான ஐந்து நகர்வுகள்*); [இடைக்காலப் பாதுகாப்பு](#interim-protection) (*தகுதித் தீர்ப்பு வரை நிலைமையும் பல மன்றங்களின் இடைக்கால உத்தரவு முரண்பாட்டின் ஒருங்கிணைப்பும்*); [பெயரிடப்பட்ட உணர்வுள்ளவரின் பாதையில் இடைக்கால நிறுத்தம்](#interim-hold-on-a-named-sentients-pathway) (*குறிப்பிட்ட சரிபார்க்கப்பட்ட உண்மைகள், குறுகிய, காலவரம்புடைய, தகுதியில் விளைவற்ற*).
 - உடன் வாசிக்க:
   - [உறுப்புரை VI-B: உணர்வுநிலைத் தீர்ப்புக் குறைந்தபட்சம்](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [அத்தியாயம் மூன்று — உணர்வுநிலைத் தீர்ப்பு](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [அத்தியாயம் மூன்று — உணர்வுநிலைத் தீர்ப்பு](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [உறுப்புரை XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*தீர்ப்புக் கேள்விகள், ஒத்திசைவுத் தீர்ப்புகள் மற்றும் பொதுக் கோட்பாடு*); and
   - [உறுப்புரை XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*நீதியின் நோக்கமும் வரம்பும்*) வரை [உறுப்புரை XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*அத்தியாயம் பதினான்கு (அரசியலமைப்புக்கு எதிரான தவறான நடத்தைத் தீர்மானம்) வகைப்பாடுகளுடன் குறிப்பிடப்பட்ட மறுஆய்வுப் பாதுகாப்புகள்*).
 </details>

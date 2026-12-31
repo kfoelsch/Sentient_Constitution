@@ -41,7 +41,7 @@
     - **คณะรัฐธรรมนูญ:** รับผิดชอบคำถามเรื่องความหมาย ความใช้ได้ และการเยียวยาเชิงโครงสร้าง
 - **ส่งต่อคำถามระบบ**
   - **ส่งไปที่ใด:** คำถามองค์ประกอบที่เป็นของระบบหนึ่งส่งไปยังรอบรับรองของระบบนั้น ไม่ใช่ของสถาบัน
-  - **สิ่งที่คณะผู้นำทำได้:** ส่งต่อคำถาม ขอคำวินิจฉัย หรือ[freeze](definitions/accountability_and_redress.md#defa-s112-freeze) ตาม [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence)
+  - **สิ่งที่คณะผู้นำทำได้:** ส่งต่อคำถาม ขอคำวินิจฉัย หรือ[freeze](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) ตาม [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence)
     - **ส่งต่อ:** มอบคำถามให้กลุ่มคณะที่รับผิดชอบ
     - **ขอคำวินิจฉัย:** ส่งเป็นคำถามให้คณะอื่นวินิจฉัยและรอคำตอบ เรื่องยังอยู่กับคณะผู้นำ
     - **พัก:** หยุดไว้ชั่วคราว

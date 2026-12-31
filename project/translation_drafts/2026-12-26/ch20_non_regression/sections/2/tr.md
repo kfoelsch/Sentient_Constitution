@@ -16,8 +16,8 @@ Koruma çoğunlukla yürürlükten kaldırmayla değil küçük adımlarla kaybo
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu bölümün taşıdığı ayaklar:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): güvenceyi zayıflatan her değişiklik saptanır ve gerekçelendirilir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): her değişiklik Anayasanın güvenceleriyle karşılaştırılır;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): güvenceyi zayıflatan her değişiklik saptanır ve gerekçelendirilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): her değişiklik Anayasanın güvenceleriyle karşılaştırılır;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu bölümün hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlıkların dayandığı korumalar sessizce kaldırılamaz;
     - [Süreklilik](core_00.000_preamble.md#continuity): güvenceler zaman ve iktidar değişimleri boyunca sürer;

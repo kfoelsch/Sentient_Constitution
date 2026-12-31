@@ -6,13 +6,13 @@
 <summary><strong>Трассировка</strong></summary>
 
 - Канонический источник: [Глава Шестнадцатая §5 Своевременное разрешение, уровни существенности и дисциплина против задержек](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window) (16.000 §5) (*окно исправления класса*).
-- Предпосылки: [Своевременность](../definitions/apex_timeliness_leg.md#timeliness-constitutional) (*применяет компонент своевременности к исправлению конституционных процессов*); **Статья XXX-C** (*Минимальное требование своевременного разрешения и запрета задержек*).
+- Предпосылки: [Своевременность](../definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional) (*применяет компонент своевременности к исправлению конституционных процессов*); **Статья XXX-C** (*Минимальное требование своевременного разрешения и запрета задержек*).
 - Компонент кластера: отсутствует.
 - Читать вместе с:
-  - [Своевременное разрешение](../definitions/accountability_and_redress.md#defa-s121-timely-resolution),
-  - [Уровень существенности](../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier),
-  - [Целевой срок приема](../definitions/timing_and_urgency.md#defc-i24-intake-target), и
-  - [Карта ролей Хартии](../definitions/systems_institutions_charters.md#defc-s92-charter-role-map).
+  - [Своевременное разрешение](../definitions/subcore_03.accountability_accountability_and_redress.md#defa-s121-timely-resolution),
+  - [Уровень существенности](../definitions/subcore_03.oversight_materiality_and_scrutiny.md#defc-i27-materiality-tier),
+  - [Целевой срок приема](../definitions/subcore_03.continuity_timing_and_urgency.md#defc-i24-intake-target), и
+  - [Карта ролей Хартии](../definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map).
 
 </details>
 
@@ -30,12 +30,12 @@
     - сбой, для которого более конкретное правило устанавливает собственный срок; или
     - сами числовые значения, установленные [Подкорпусом 16-B §3 Целевые сроки этапов и внешние пределы](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), — они относятся к своим отдельным определениям.
   - **Зависит от:**
-    - [Своевременное разрешение](../definitions/accountability_and_redress.md#defa-s121-timely-resolution)
-    - [Уровень существенности](../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier)
+    - [Своевременное разрешение](../definitions/subcore_03.accountability_accountability_and_redress.md#defa-s121-timely-resolution)
+    - [Уровень существенности](../definitions/subcore_03.oversight_materiality_and_scrutiny.md#defc-i27-materiality-tier)
   - Правило изложено в [Главе Семнадцатой §5 Своевременное разрешение, уровни существенности и дисциплина против задержек](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window); эта запись определяет только значение понятия в Главе Третьей.
 <a id="class-repair-window-a"></a>
 - **Как измерять и оценивать**
-  - **Основная мера:** [Семейство измерений своевременности](../definitions/apex_timeliness_leg.md#measuring-timeliness) — проверяет, продвигается ли вопрос к разрешению и принимается ли решение в сроки, требуемые его важностью и срочностью.
+  - **Основная мера:** [Семейство измерений своевременности](../definitions/subcore_03.apex_timeliness_leg.md#measuring-timeliness) — проверяет, продвигается ли вопрос к разрешению и принимается ли решение в сроки, требуемые его важностью и срочностью.
 
     **Основная оценка:** проверьте, что:
     1. каждый сбой зарегистрирован, на него дан ответ и на время его устранения назначено замещающее лицо в пределах срока ответа для класса стороны; и

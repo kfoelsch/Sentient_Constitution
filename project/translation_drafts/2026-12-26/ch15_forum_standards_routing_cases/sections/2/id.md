@@ -16,10 +16,10 @@ Hak yang tidak dapat dibawa kepada pihak independen hanyalah harapan. Sengketa j
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): keempat unsur bertemu dalam satu forum:
-    - [partisipasi](definitions/apex_participation_leg.md#participation): makhluk berperasaan yang terdampak harus didengar;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): seseorang harus bertanggung jawab atas keputusan;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): badan independen memeriksa apa yang dilakukan;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): pemulihan yang terlambat bukan pemulihan;
+    - [partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): makhluk berperasaan yang terdampak harus didengar;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): seseorang harus bertanggung jawab atas keputusan;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): badan independen memeriksa apa yang dilakukan;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): pemulihan yang terlambat bukan pemulihan;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): [Keberlanjutan](core_00.000_preamble.md#continuity), karena sengketa yang dibiarkan terbuka mengikis sistem bersama yang diandalkan makhluk berperasaan;
 - Prinsip Bab Dua:
   - [§3.1 Keadilan](core_02.000_values_principles.md#31-fairness): terutama, forum harus adil, atau semua ini tidak berlaku;

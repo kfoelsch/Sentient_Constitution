@@ -12,7 +12,7 @@
 
 - يجوز لأي أسرة مختصة إصدار انتصاف مؤقت لازم لـ:
   - منع ضرر وشيك لا يُعكس؛
-  - حفظ الدليل تحت [حفظ الدليل](definitions/transparency_and_audit.md#defo13-evidence-preservation)؛
+  - حفظ الدليل تحت [حفظ الدليل](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)؛
   - إبقاء **قدرة الاستعادة البيئية**؛
   - وقف تصعيد مادي بينما **يُكمَل** التوجيه أو التصديق أو المراجعة التقنية؛ أو
   - حفظ **الوضع القائم** ريثما **الموضوع**.

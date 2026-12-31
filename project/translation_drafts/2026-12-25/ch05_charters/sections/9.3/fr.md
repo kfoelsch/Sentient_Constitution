@@ -10,13 +10,13 @@
 La Partie titulaire d’une charte révise sa Charte de système ou sa Charte institutionnelle selon un calendrier et sans attendre si un problème survient :
 - **Fréquence :** selon la cadence fixée par sa classe dans [Chapitre 16 §5](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Cadence d’examen*).
 - **Révision anticipée en cas de :**
-  - incident matériel, c’est-à-dire événement, ou série d’événements liés, dont le préjudice réel ou probable est assez important pour modifier les obligations applicables ([Matérialité](definitions/materiality_and_scrutiny.md#defo-s16-materiality)) ;
+  - incident matériel, c’est-à-dire événement, ou série d’événements liés, dont le préjudice réel ou probable est assez important pour modifier les obligations applicables ([Matérialité](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality)) ;
   - croissance des dépendances ;
   - changement de classe ;
   - contestation crédible ;
   - constat d’activités hors de la portée déclarée.
 - **Vérifications à chaque révision :**
-  - l’objet et les limites déclarés correspondent-ils encore aux activités réelles de la Partie titulaire d’une charte et à ses [limites du système](definitions/systems_institutions_charters.md#defc-s99-system-boundaries) ?
+  - l’objet et les limites déclarés correspondent-ils encore aux activités réelles de la Partie titulaire d’une charte et à ses [limites du système](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s99-system-boundaries) ?
   - les hypothèses de classification sont-elles sincères ?
   - les voies de modification et de contestation fonctionnent-elles en pratique ?
   - chaque Renvoi de Charte mène-t-il toujours à un document ?
@@ -28,4 +28,4 @@ La Partie titulaire d’une charte révise sa Charte de système ou sa Charte in
   - chaque poste visé est toujours occupé par le sentient nommé dans la déclaration ;
   - les sentients qui peuvent donner des instructions au titulaire, le financer, le remplacer ou le récompenser sont toujours ceux qui y sont décrits ;
   - la rémunération et les autres avantages de chaque titulaire correspondent toujours à ce qui y est décrit ;
-- chaque titulaire dispose toujours d'un moyen pratique de refuser une instruction illégale ou inconstitutionnelle ([Chapitre 2 §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) et de faire un rapport protégé sur un soupçon raisonnable de non-conformité constitutionnelle, de préjudice matériel, d'échec en matière de sécurité ou de vérité, de corruption, de capture, d'abus, de représailles ou d'entrave à l'examen requis ([Rapport protégé (Dénonciation)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)).
+- chaque titulaire dispose toujours d'un moyen pratique de refuser une instruction illégale ou inconstitutionnelle ([Chapitre 2 §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) et de faire un rapport protégé sur un soupçon raisonnable de non-conformité constitutionnelle, de préjudice matériel, d'échec en matière de sécurité ou de vérité, de corruption, de capture, d'abus, de représailles ou d'entrave à l'examen requis ([Rapport protégé (Dénonciation)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)).

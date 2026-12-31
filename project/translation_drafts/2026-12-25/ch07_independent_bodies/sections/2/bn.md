@@ -15,8 +15,8 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad) — এই অধ্যায়ের সংশ্লিষ্ট দিকগুলো:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): স্বাধীন সংস্থার কর্মকর্তারাও পদের ব্যবহারের জন্য জবাবদিহি করেন;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): চাপমুক্ত সংস্থা ক্ষমতাধরদের পরীক্ষা করতে পারে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): স্বাধীন সংস্থার কর্মকর্তারাও পদের ব্যবহারের জন্য জবাবদিহি করেন;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): চাপমুক্ত সংস্থা ক্ষমতাধরদের পরীক্ষা করতে পারে;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims) — এই অধ্যায় যে দুটি লক্ষ্য পূরণ করে:
     - [সমুন্নতি](core_00.000_preamble.md#flourishing): সত্তারা নির্ভরযোগ্য সৎ ফল ও সুস্থ অর্থ পায়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): ক্ষমতা বদলালেও স্বাধীনতা জনকার্য সচল রাখে;

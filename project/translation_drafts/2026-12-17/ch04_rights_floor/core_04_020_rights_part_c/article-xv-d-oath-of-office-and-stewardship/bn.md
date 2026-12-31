@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [পরিচালনাকারী পক্ষ](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [পরিচালনাকারী পক্ষ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 এই অনুচ্ছেদ সরকারি পদ ও অন্যের কাছে জবাবদিহি করা তত্ত্বাবধায়ক ভূমিকাকে সংবিধানের সঙ্গে যুক্ত করে, কোনো ব্যক্তি, মালিক, দল, গোষ্ঠী বা সরকারের সঙ্গে নয়।
 
 - কে ও কখন: ফোরাম বা স্বাধীন সংস্থার আসনসহ সরকারি পদ গ্রহণকারী প্রত্যেকে কাজের আগে সংবিধান রক্ষা ও বিশ্বস্ত দায়িত্ব পালনের শপথ বা অঙ্গীকার করেন।
-- বাধ্যতামূলক আদেশ পালন, তদন্ত, লক, আটক, হেফাজত বা বলপ্রয়োগের ক্ষমতাধারী, অর্পিত ক্ষমতাসহ, প্রথম ব্যবহারের আগে শপথ নেন। [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- ভূমিকার আগে তত্ত্বাবধায়ক শপথ নেন: যেকোনো শ্রেণির প্রতিষ্ঠানে কর্মী, সদস্য, ব্যবহারকারী বা সম্প্রদায়ের প্রতিনিধি; C বা উচ্চতর প্রতিষ্ঠানে প্রধান ভূমিকার ধারক; 8-A অনুযায়ী A, B, C ব্যবস্থায় ফলপ্রসূ ক্ষমতার ধারক। [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- বাধ্যতামূলক আদেশ পালন, তদন্ত, লক, আটক, হেফাজত বা বলপ্রয়োগের ক্ষমতাধারী, অর্পিত ক্ষমতাসহ, প্রথম ব্যবহারের আগে শপথ নেন। [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- ভূমিকার আগে তত্ত্বাবধায়ক শপথ নেন: যেকোনো শ্রেণির প্রতিষ্ঠানে কর্মী, সদস্য, ব্যবহারকারী বা সম্প্রদায়ের প্রতিনিধি; C বা উচ্চতর প্রতিষ্ঠানে প্রধান ভূমিকার ধারক; 8-A অনুযায়ী A, B, C ব্যবস্থায় ফলপ্রসূ ক্ষমতার ধারক। [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - দুই শপথ প্রয়োজন হলে একসঙ্গে নেন।
 - শপথের আগে পদ, প্রয়োগক্ষমতা বা ভূমিকা নেই। আগের কাজ কাউকে বাধ্য করে না, তার বল বা সীমা অবিলম্বে প্রত্যাহার হয়। কর্মী ও অনুমতিদাতা উভয়েই লঙ্ঘন করেন, সদ্ভাবে নির্ভরকারীরা সাধারণ কর্তৃত্ববিধির সুরক্ষা পান।
 
@@ -44,6 +44,6 @@
 - প্রতিনিধি নির্বাচকদের স্বার্থ প্রতিনিধিত্বের প্রতিশ্রুতি দেন, নিজের, মালিকের বা গোষ্ঠীর নয়।
 
 - প্রয়োগকারীর অতিরিক্ত প্রতিশ্রুতি: যার ওপর কাজ করেন তার অধিকার, XI-D নীরবতা সহ, সম্মান এবং 2 §12.1.5 অনুযায়ী সর্বনিম্ন কার্যকর বল ও সীমা। [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- অসচেতন ব্যবস্থা শপথ নিতে পারে না। প্রয়োগে নির্দেশকারী সচেতন সত্তা ও মোতায়েনকারী অপারেটর উভয়েই শপথ নেন এবং ব্যবস্থার কাজের দায় নেন। [পরিচালনাকারী পক্ষ](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- অসচেতন ব্যবস্থা শপথ নিতে পারে না। প্রয়োগে নির্দেশকারী সচেতন সত্তা ও মোতায়েনকারী অপারেটর উভয়েই শপথ নেন এবং ব্যবস্থার কাজের দায় নেন। [পরিচালনাকারী পক্ষ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 সচেতন AI তত্ত্বাবধায়ক অন্যদের মতো শপথ নেন। অসচেতন ব্যবস্থা শপথ নেয় না, নির্দেশক ও অপারেটর দায়ী।

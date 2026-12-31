@@ -17,9 +17,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [인정된 Sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-- [무국적 방지](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-- [Sentience 비배제](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
+- [인정된 Sentient](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-c)
+- [무국적 방지](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Sentience 비배제](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-c)
 
 </details>
 
@@ -27,7 +27,7 @@
 
 *쉽게 말해, 공동체가 이 헌법을 채택하고 sentient를 인정하기 위해 토지를 지배할 필요는 없다. 물리적으로 어디에 살든, 어떤 기반에서 실행되든, 지리가 문을 막지 않는 인정·참여·기여·지위 형성·공정한 구제의 실질적 경로가 있어야 한다.*
 
-[인정된 Sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)는 영토형, 가상형 또는 연방형을 포함한 채택 체제가 물리적 위치나 기반과 무관하게 이 헌법에 따라 기본 권리 최저선 보호, 지위 심사, 구제 경로를 인정한 sentient다.
+[인정된 Sentient](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient)는 영토형, 가상형 또는 연방형을 포함한 채택 체제가 물리적 위치나 기반과 무관하게 이 헌법에 따라 기본 권리 최저선 보호, 지위 심사, 구제 경로를 인정한 sentient다.
 
 **가상 및 지리 독립 참여:**
 
@@ -35,7 +35,7 @@
 - **어디서나 참여하고 기여:** 인정된 sentient는 지리와 무관하게 실질적으로 다음을 할 수 있다.
   - 비영토 공동체 생활, 심의, 자발적 결사에 참여한다.
   - **제XXVIII조** (*지위 및 참여 상태*)에 따라 노동, 연구, 관리, 전문성을 제공하고 기여 지위와 역량 인가를 얻는다.
-  - 독립 포럼과 [구제 및 시정](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)을 이용한다.
+  - 독립 포럼과 [구제 및 시정](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)을 이용한다.
 
   물리적 국경, 외국 국적, 실제 거주 부재, 기반을 이유로 가상 또는 비영토 채택 공동체에서 인정 신청, 참여, 기여를 막을 수 없다.
 - **비영토 참여와 지역 영토 참정권의 구별:** 인정은 기본 권리 최저선의 지위, 기여 경로, 비영토 공동체 참여를 보장한다. 채택 체제가 토지, 지역 기반시설 또는 물리적 거주 같은 영토도 다스리는 경우, **제X-B조** (*거버넌스 참여와 투표 자격*) 및 [하위핵심 19-C 투표 자격](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement)에 따라 순수한 지역 투표권이나 물리적 수용을 지역 이해관계 또는 거주와 연결할 수 있다. 다만 인정된 sentient의 기본 권리, 기여 인정, 비영토 참여를 줄일 수 없다.

@@ -11,19 +11,19 @@
 <summary><strong><span style="color: #2563eb;">مسار الإحالات</span></strong></summary>
 
 - المراجع السابقة:
-  - [**المتن الجامع**](definitions/corpus_and_authority.md#defi13-corpus) (*تعداد متن التنفيذ وإطار الحيازة*);
-  - [**الأهمية المادية**](definitions/materiality_and_scrutiny.md#defo-s16-materiality) و
-  - [**الأثر المادي**](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) in
+  - [**المتن الجامع**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*تعداد متن التنفيذ وإطار الحيازة*);
+  - [**الأهمية المادية**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) و
+  - [**الأثر المادي**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) in
   - [الفصل الثالث](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*المشار إليه في §3*);
   - [الفصل الثاني](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (
-  - [**السلامة (قيد دستوري)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [**الحقيقة (قيد دستوري)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), التناسب والضرورة والتقييم المنهجي).
+  - [**السلامة (قيد دستوري)**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [**الحقيقة (قيد دستوري)**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), التناسب والضرورة والتقييم المنهجي).
 - المراجع اللاحقة: [§3 الحيازة والطبعات والأثر النافذ](#3-custody-editions-and-operative-effect) (*ما ينفذ وأي طبعة تثبت ومن يحفظها*); [§4 الضمانات](#4-safeguards) (*قواعد منع الانحراف والتحايل*); [§5 إطار الاعتماد ونطاق السلطة](#5-adoption-framing-and-scope-of-authority) (*كيفية وصف الاعتماد والولاية*).
 - يُقرأ مع:
   - [الفصل الرابع](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*حدود تفسير الحد الأدنى للحقوق*);
-  - [تسلسل السلطة والتدرج الداخلي](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [الثقة](definitions/stewardship_and_trust.md#defc41-trust), و
-  - [الجدارة بالثقة](definitions/stewardship_and_trust.md#defc43-trustworthiness) in
+  - [تسلسل السلطة والتدرج الداخلي](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [الثقة](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust), و
+  - [الجدارة بالثقة](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) in
   - [الفصل الثالث](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000);
   - [الفصل الثاني §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*إجراءات تعارض — لا يعاد بيانه هنا*);
   - [المتن الفرعي 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) و
@@ -42,11 +42,11 @@
 
 **الدور:** هذا الفصل هو ما يجعل ملفات التنفيذ معتبرة. حيث يكون الاعتماد صحيحًا:
 
-- ملفات **نص التنفيذ** المحددة والمدرجة في مدخل [**المتن الجامع**](definitions/corpus_and_authority.md#defi13-corpus) في [الفصل الثالث](core_03.000_definitions_home.md#chapter-three-foundational-definitions) ملزمة بوصفها **نص تنفيذ مرجعيًا** للالتزامات التي تغطيها.
+- ملفات **نص التنفيذ** المحددة والمدرجة في مدخل [**المتن الجامع**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) في [الفصل الثالث](core_03.000_definitions_home.md#chapter-three-foundational-definitions) ملزمة بوصفها **نص تنفيذ مرجعيًا** للالتزامات التي تغطيها.
 - توفر تلك الملفات تفاصيل تنفيذ الدستور. تُقرأ بموجب **الفصل الثاني** ولا تحل محل الدستور.
 - جمع الملفات في وثيقة واحدة لأغراض التغليف **لا** يغير وضعها ما دامت في تلك القائمة.
 - الإشارة إلى **الفصل الثالث والعشرين** أو ملف مدمج في أي موضع من هذه المجلدات تستدعي الالتزامات **المعتمدة** المطابقة، ولكن فقط **حيث تنطبق** و**ضمن نطاق الاعتماد المعلن** فقط.
-- [المتن الفرعي](definitions/corpus_and_authority.md#subcore) **ليس** نص تنفيذ. هو جزء من الدستور، ويلزم كل معتمد دون إدماج منفصل، وتثبته الطبعة نفسها للفصول التي ينتمي إليها.
+- [المتن الفرعي](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) **ليس** نص تنفيذ. هو جزء من الدستور، ويلزم كل معتمد دون إدماج منفصل، وتثبته الطبعة نفسها للفصول التي ينتمي إليها.
 
 **نطاق الفصل:** يشمل الفصل:
 

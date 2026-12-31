@@ -14,17 +14,17 @@
   - 规则、行为或变更是否依本宪法有效；
   - 审查、公布、监督等宪法程序如何实际运行；
 - **底线与质疑：**
-  - **第四章**权利底线或其他[宪法约束](definitions/corpus_and_authority.md#defi12-constitutional-constraint)；
-  - [可质疑性](definitions/accountability_and_redress.md#defa-s17-contestability)；
+  - **第四章**权利底线或其他[宪法约束](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint)；
+  - [可质疑性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)；
 - **救济、记录与武力：**
-  - 救济访问（[救济系统](definitions/accountability_and_redress.md#remedy-system)）；
-  - [记录完整性](definitions/accountability_and_redress.md#defa-s118-record-integrity)或[证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)；或
-  - 针对宪法权威的[使用武力](definitions/force_and_coercion.md#defa45-use-of-force)或[胁迫与操纵](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)。
+  - 救济访问（[救济系统](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system)）；
+  - [记录完整性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity)或[证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)；或
+  - 针对宪法权威的[使用武力](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force)或[胁迫与操纵](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation)。
 
 此时以下全部适用。
 
 - 将事项转入反宪法不当行为审查。
-- [证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)义务适用。
+- [证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)义务适用。
 - 受保护举报的保障适用。
 - 为防止持续损害，有必要时采取临时遏制。
 

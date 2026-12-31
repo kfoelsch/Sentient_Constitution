@@ -26,9 +26,9 @@
 
 - تمہید:
   - [آئینی چار اصول](core_00.000_preamble.md#constitutional-tetrad): اس فائل کی بنیادیں:
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): پالیسی کے وعدہ شدہ اثرات لکھ کر اصل واقعات سے جانچے جاتے ہیں؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): جائزہ تجویز اور فیصلہ کرنے والے ادارے سے باہر ہوتا ہے؛
-    - [شرکت](definitions/apex_participation_leg.md#participation): متاثرہ صاحب شعور ہستیاں فیصلے سے پہلے جائزہ پڑھ سکتی ہیں؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): پالیسی کے وعدہ شدہ اثرات لکھ کر اصل واقعات سے جانچے جاتے ہیں؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): جائزہ تجویز اور فیصلہ کرنے والے ادارے سے باہر ہوتا ہے؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): متاثرہ صاحب شعور ہستیاں فیصلے سے پہلے جائزہ پڑھ سکتی ہیں؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد:
     - [خوش حالی](core_00.000_preamble.md#flourishing): پالیسی کو فلاح پر اس کے اثر سے پرکھا جاتا ہے، دعوے سے نہیں؛
     - [تسلسل](core_00.000_preamble.md#continuity): ناکام پالیسیاں تلاش اور درست کی جاتی ہیں؛

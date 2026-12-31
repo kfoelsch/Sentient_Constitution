@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">حوالہ جاتی سلسلہ</span></strong></summary>
 
 - سابقہ حوالہ: [ذیلی باب 8-B نظام کی مطابقت کی تصدیق کا جائزہ](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- اس کے ساتھ پڑھیں: [نظام کی درجہ بندی کا ریکارڈ](definitions/system_certification.md#defc-s83-system-classification-record).
+- اس کے ساتھ پڑھیں: [نظام کی درجہ بندی کا ریکارڈ](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@
 انحصار کی قسم یوں معلوم کریں اور درج کریں:
 
 - **سب سے مضبوط انحصار کو بنیاد بنائیں:** معمول، زوال پذیر اور مخالفانہ حالات دیکھیں۔ انحصار کی زنجیروں سے آنے والا، نظاموں کے مل کر کام کرنے سے پیدا ہونے والا یا بہت سے نظاموں میں جمع ہونے والا انحصار شامل کریں۔
-- **اسے نظام کی جماعت کے ساتھ درج کریں:** [نظام کی درجہ بندی کا ریکارڈ](definitions/system_certification.md#defc-s83-system-classification-record) میں دونوں درج ہونے چاہییں۔ حروف اکثر ملتے ہیں مگر ایک نتیجہ دوسرے کی جگہ نہیں لیتا۔ مثلاً ایک بہت بڑا صنعت کار صرف اپنے خطرے کی بنا پر جماعت A میں ہو سکتا ہے جبکہ خریدار صرف Dep-L کی سطح پر اس پر انحصار کریں۔
+- **اسے نظام کی جماعت کے ساتھ درج کریں:** [نظام کی درجہ بندی کا ریکارڈ](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) میں دونوں درج ہونے چاہییں۔ حروف اکثر ملتے ہیں مگر ایک نتیجہ دوسرے کی جگہ نہیں لیتا۔ مثلاً ایک بہت بڑا صنعت کار صرف اپنے خطرے کی بنا پر جماعت A میں ہو سکتا ہے جبکہ خریدار صرف Dep-L کی سطح پر اس پر انحصار کریں۔
 - **اس کا استعمال:** انحصار کی قسم یہ طے کرنے میں مدد دیتی ہے کہ اہم نظام کا امین کون ہے ([ذیلی باب 9-A §6 امین کے طور پر درجہ بندی](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) اور کسی جزو پر ہلکے فرائض عائد کیے جا سکتے ہیں یا نہیں ([CS-8.305 §7 درجہ بندی کی حکمرانی، افشا اور چیلنج](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge))۔

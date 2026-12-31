@@ -16,9 +16,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই অধ্যায়ের বহন করা স্তম্ভগুলি:
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): সবাই জানতে পারেন গ্রহণকারী কোন পাঠে বাধ্য;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): গ্রহণকারী ঠিক যে পাঠ গ্রহণ করেছেন তার জন্য জবাব দেন;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): গৃহীত পাঠ প্রকাশিত হয় এবং এটির সঙ্গে তুলনা করা যায়;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): সবাই জানতে পারেন গ্রহণকারী কোন পাঠে বাধ্য;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): গ্রহণকারী ঠিক যে পাঠ গ্রহণ করেছেন তার জন্য জবাব দেন;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): গৃহীত পাঠ প্রকাশিত হয় এবং এটির সঙ্গে তুলনা করা যায়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই অধ্যায় যে দুই লক্ষ্য পূরণ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সংবেদী জীবরা জানেন কোন সুরক্ষা তাঁদের জন্য প্রযোজ্য;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): গ্রহণের স্পষ্ট নথি সময়ের সঙ্গে পাঠ স্থিতিশীল রাখে;

@@ -26,9 +26,9 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलचे आधार:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): धोरणाचे वचन दिलेले परिणाम नोंदून प्रत्यक्ष घडलेल्याशी तपासले जातात;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): मूल्यमापन प्रस्ताव व निर्णय करणाऱ्या संस्थेबाहेर होते;
-    - [सहभाग](definitions/apex_participation_leg.md#participation): प्रभावित चेतन जीव निर्णयापूर्वी मूल्यमापन वाचू शकतात;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): धोरणाचे वचन दिलेले परिणाम नोंदून प्रत्यक्ष घडलेल्याशी तपासले जातात;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): मूल्यमापन प्रस्ताव व निर्णय करणाऱ्या संस्थेबाहेर होते;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): प्रभावित चेतन जीव निर्णयापूर्वी मूल्यमापन वाचू शकतात;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): दोन्ही उद्दिष्टे:
     - [समृद्धी](core_00.000_preamble.md#flourishing): धोरणाचे मूल्यमापन कल्याणावरील परिणामाने होते, दाव्याने नव्हे;
     - [सातत्य](core_00.000_preamble.md#continuity): अयशस्वी धोरणे शोधून सुधारली जातात;

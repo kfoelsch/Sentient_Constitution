@@ -18,9 +18,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Yenilik Ödülü ve Çevrelemeye Karşı Koruma](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [Eşdeğer Yaşam Birimleri](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
-- [Adil Karşılık](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
+- [Yenilik Ödülü ve Çevrelemeye Karşı Koruma](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [Eşdeğer Yaşam Birimleri](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
+- [Adil Karşılık](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-c)
 
 </details>
 
@@ -28,12 +28,12 @@
 
 *Açık lisanslama aşamasında ücret, buluşun kazandırdığı zaman veya sağladığı yarar için adil ücret üzerinden hesaplanır. Verimliliği artıran buluşlar daha çok kazandırır. Ücret doğrulanmış kazancın en fazla yarısını alabilir ve kullanım yaygınlaştıkça payı düşer. Mucit daha azını seçmedikçe veya ücretten vazgeçmedikçe pay %1’in altına inmez. Piyasanın ödemeye razı olduğu tutara bağlı değildir. Bir benimseyen yarıdan daha düşük bir üst sınır koyabilir. %1 tabanı ücret alındığında geçerlidir ve mucidin seçimine tabidir.*
 
-XXIII-F Maddesindeki açık lisanslama aşamasında ücret, buluşun sağladığı doğrulanmış anayasal yararla orantılı olmalıdır. Yarar, [Birleşik Orantılı LEQU Ölçeği — Katkı ve İhlal Eksenleri](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) uyarınca Katkı Ekseninde [Eşdeğer Yaşam Birimleri](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) ile ölçülür.
+XXIII-F Maddesindeki açık lisanslama aşamasında ücret, buluşun sağladığı doğrulanmış anayasal yararla orantılı olmalıdır. Yarar, [Birleşik Orantılı LEQU Ölçeği — Katkı ve İhlal Eksenleri](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) uyarınca Katkı Ekseninde [Eşdeğer Yaşam Birimleri](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) ile ölçülür.
 
 - **Zaman için adil ücret. Doğrulanmış yarar, duyarlı varlıkların zamanı olarak adil bir ücretle değerlendirilerek ücrete çevrilir.**
   - Verimlilik kazançlarında buluşun kullanıcılar için tasarruf ettirdiği çalışma zamanı veya eklediği üretken zaman sayılır.
   - Diğer yararlarda LEQU ölçüsünün verdiği yaşam eşdeğeri zaman sayılır.
-  - Bu zaman [Adil Karşılık](definitions/labor_and_economic_floor.md#defc13-fair-compensation) ölçütünü karşılayan bir ücretle değerlendirilir.
+  - Bu zaman [Adil Karşılık](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) ölçütünü karşılayan bir ücretle değerlendirilir.
 
   Buluş verimliliği veya esenliği doğrulanabilir biçimde ne kadar artırırsa ödül o kadar büyür.
 

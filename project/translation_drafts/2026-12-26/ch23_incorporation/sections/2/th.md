@@ -16,9 +16,9 @@
 
 - อารัมภบท:
   - [หลักสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่บทนี้รับผิดชอบ:
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ทุกคนระบุได้ว่าข้อความใดผูกพันผู้รับรอง;
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): ผู้รับรองรับผิดชอบเฉพาะข้อความที่รับรอง;
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): ข้อความที่รับรองเผยแพร่และเปรียบเทียบกับข้อความนี้ได้;
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): ทุกคนระบุได้ว่าข้อความใดผูกพันผู้รับรอง;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): ผู้รับรองรับผิดชอบเฉพาะข้อความที่รับรอง;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): ข้อความที่รับรองเผยแพร่และเปรียบเทียบกับข้อความนี้ได้;
   - [เป้าหมายสองประการตามรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims) ที่บทนี้รับใช้:
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing): ผู้มีความรู้สึกรู้ว่าการคุ้มครองใดใช้กับตน;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): บันทึกรับรองที่ชัดเจนทำให้ข้อความคงที่ตามเวลา;

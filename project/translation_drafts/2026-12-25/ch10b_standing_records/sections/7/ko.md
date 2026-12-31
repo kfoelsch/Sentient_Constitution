@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*포럼은 개시, 갱신, 정정, 보류 가능*);
   - **정의와 증거:**
     - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*기록, 검증과 추적성*);
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*증거 보관 연쇄*).
+    - [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*증거 보관 연쇄*).
 - - 사중 요소: **책임성**(각 기입의 지정 책임자), **감독**(자기 주장을 스스로 검증하지 않음). 주목표: **번영**과 **연속성**.
 - 함께 읽기:
   - **시스템 및 기관 헌장:**
-    - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) and
-    - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*역할 지도가 해당 범위의 개시 권한자와 보관자를 명시하는 공표 범위 문서*);
+    - [*System Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) and
+    - [*Institutional Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*역할 지도가 해당 범위의 개시 권한자와 보관자를 명시하는 공표 범위 문서*);
     - [장 5 §6 헌장 역할 지도와 궤적 기록 보관](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6**(*시스템 및 기관 헌장 내용, 검토, 형성 양식*) — 지위 기록 보관 필드;
   - **자리와 역할 지도:**

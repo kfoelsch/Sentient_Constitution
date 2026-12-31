@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*فورم کی تشکیل، فورم کی ساخت کا نقشہ اور شعبوں کی ساخت*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*سالمیت کے تحفظات، قبضہ روکنے کے کام اور اپنے معاملے کے فیصلے کی ممانعت میں معاونت*) ہم آہنگی کے فیصلے;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*ادارہ جاتی ڈیزائن، اختیارات کی علیحدگی اور اختیار کی تحویل*) ادارے کے فرائض اور ادارہ جاتی خاندان میں منعکس نگرانی کے دائرے کی زبان کے لیے;
-  - [باب سوم — مجموعہ](definitions/corpus_and_authority.md#defi13-corpus) (*شامل ادارہ جاتی قواعد کے لیے نفاذی فائل کی تعیین اور تحویل کی شرائط*).
+  - [باب سوم — مجموعہ](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*شامل ادارہ جاتی قواعد کے لیے نفاذی فائل کی تعیین اور تحویل کی شرائط*).
 - §3 میں:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

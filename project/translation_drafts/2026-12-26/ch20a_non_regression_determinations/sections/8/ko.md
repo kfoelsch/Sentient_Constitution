@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">참조</span></strong></summary>
 
-- 상위 참조: [권한 체계와 내부 위계](definitions/corpus_and_authority.md#owner-non-relocation).
+- 상위 참조: [권한 체계와 내부 위계](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 - 함께 읽기: [제1장 — 헌법상 소관 등록부](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -19,7 +19,7 @@
 
 *제20장은 위반을 분류하거나 지위를 채점하거나 제재를 정하지 않는다. 지위의 수치 측정은 하위 핵심 10-D 제8절 통합 비례 LEQU 척도에 속하며 제14장은 적격 위반 축 슬롯 7~9에 해당 반헌법적 비위 지정만 추가한다.*
 
-[권한 체계와 내부 위계](definitions/corpus_and_authority.md#owner-non-relocation)에 따라 제20장과 이 파일은 다른 헌법 소관 층위의 의무를 흡수, 재진술 또는 이전해서는 안 된다. 여기에는 다음이 포함된다.
+[권한 체계와 내부 위계](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation)에 따라 제20장과 이 파일은 다른 헌법 소관 층위의 의무를 흡수, 재진술 또는 이전해서는 안 된다. 여기에는 다음이 포함된다.
 
 - **분류와 제재:**
   - **최종 위반 분류:**
@@ -41,7 +41,7 @@
   - 규범적 효력을 부여한 독자 안내 또는
   - 심사 발동 표현에서의 추론.
 
-향후 위반, 제재 또는 분류 관련 추가에는 [제1장 — 헌법상 소관 등록부](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)의 정식 소관을 가리키는 명시적 비이전 참조가 있어야 하며 [권한 체계와 내부 위계](definitions/corpus_and_authority.md#owner-non-relocation)와 함께 읽는다.
+향후 위반, 제재 또는 분류 관련 추가에는 [제1장 — 헌법상 소관 등록부](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)의 정식 소관을 가리키는 명시적 비이전 참조가 있어야 하며 [권한 체계와 내부 위계](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation)와 함께 읽는다.
 
 <details>
 <summary><strong><span style="color: #2563eb;">독자 안내(비규범적): 제20장 층위 소관 색인</span></strong></summary>

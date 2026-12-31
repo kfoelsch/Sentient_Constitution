@@ -11,6 +11,6 @@ Algumas partes de uma Carta do Sistema ou Carta Institucional variam conforme a 
 
 - **O que varia:** o nível de detalhe da Carta do Sistema ou Carta Institucional, a frequência de revisão e a independência da revisão aumentam conforme a classe e o [interesse material](core_00.000_preamble.md#material-stake).
 
-- **Classe L:** uma Carta do Sistema ou Carta Institucional de um sistema ou instituição de Classe L pode ser breve e manter registros mais simples, quando a [Governança ajustada à classificação](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) permitir. Ainda assim, precisa abranger todos os itens obrigatórios.
+- **Classe L:** uma Carta do Sistema ou Carta Institucional de um sistema ou instituição de Classe L pode ser breve e manter registros mais simples, quando a [Governança ajustada à classificação](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) permitir. Ainda assim, precisa abranger todos os itens obrigatórios.
 
 - **Frequência de revisão:** uma Carta do Sistema ou Carta Institucional não decide com que frequência será revisada. Isso é determinado pela classe.

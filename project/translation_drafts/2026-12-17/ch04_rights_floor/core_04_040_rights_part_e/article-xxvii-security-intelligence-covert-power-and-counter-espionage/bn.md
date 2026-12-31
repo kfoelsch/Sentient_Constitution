@@ -29,9 +29,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা (O · M · A · C)</span></strong></summary>
 
-- [প্রয়োজনীয়তা](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [আনুপাতিকতা](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Protected Internal-State Boundary](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary) · [O](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary) · [M](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [A](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [C](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-c)
+- [প্রয়োজনীয়তা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [আনুপাতিকতা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Protected Internal-State Boundary](definitions/subcore_03.continuity_privacy_and_information.md#defc23-protected-internal-state-boundary) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc23-protected-internal-state-boundary) · [M](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-c)
 
 </details>
 
@@ -62,4 +62,4 @@
 
 **এই অনুচ্ছেদের বাইরে:**
 
-শাস্তি হিসেবে হত্যা নিষিদ্ধ। XXVI-এর মতো এই অনুচ্ছেদও তা অনুমোদন, ন্যায্যতা প্রদান বা প্রসারিত করে না। XXIX-B ও এই সংজ্ঞায় তা সম্পূর্ণ নিষিদ্ধ [অপরিবর্তনীয় বঞ্চনা](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure).
+শাস্তি হিসেবে হত্যা নিষিদ্ধ। XXVI-এর মতো এই অনুচ্ছেদও তা অনুমোদন, ন্যায্যতা প্রদান বা প্রসারিত করে না। XXIX-B ও এই সংজ্ঞায় তা সম্পূর্ণ নিষিদ্ধ [অপরিবর্তনীয় বঞ্চনা](definitions/subcore_03.accountability_force_and_coercion.md#defa44-irreversible-deprivation-measure).

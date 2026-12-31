@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
 - மூல விதி: [உறுப்புரை XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), [உறுப்புரை XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), and [உறுப்புரை XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
-- இணைந்து படிக்கவும்: [§11 உரிமைக் குறைந்தபட்ச அடைவுப் பதிவு](#11-rights-floor-attainment-ledger) and [கட்டுப்பாட்டுப் பதிவு](definitions/adoption_and_transition.md#defc-i45-restraint-record).
+- இணைந்து படிக்கவும்: [§11 உரிமைக் குறைந்தபட்ச அடைவுப் பதிவு](#11-rights-floor-attainment-ledger) and [கட்டுப்பாட்டுப் பதிவு](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record).
 
 </details>
 

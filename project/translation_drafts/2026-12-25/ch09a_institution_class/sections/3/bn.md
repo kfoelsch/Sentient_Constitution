@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">অনুসরণসূত্র</span></strong></summary>
 
 - ঊর্ধ্বসূত্র: [উপ-অধ্যায় 9-B §3.1 প্রতিষ্ঠানের শ্রেণি](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class); [উপ-অধ্যায় 8-A সিস্টেম শ্রেণিবিন্যাস](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
-- সঙ্গে পড়ুন: [ক্ষেত্রনির্দিষ্ট গুরুত্ব](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [উপ-অধ্যায় 9-F §4.2 পুনরায় খোলার সূচক](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers).
+- সঙ্গে পড়ুন: [ক্ষেত্রনির্দিষ্ট গুরুত্ব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [উপ-অধ্যায় 9-F §4.2 পুনরায় খোলার সূচক](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers).
 
 </details>
 
@@ -27,7 +27,7 @@
      - অন্য সচেতন সত্তাদের বেঁচে থাকার অপরিহার্য উপকরণ, শিক্ষা, নিরাপত্তা, জীবিকা, অধিকার বা মর্যাদায় প্রবেশ সম্পর্কে তার সিদ্ধান্ত এবং
      - তার ধারণকৃত অর্থ, নথি, সদস্যপদ, মর্যাদার নথির হেফাজত অথবা ফোরাম, প্রত্যয়নকারী বা নথি দপ্তরের কাজ।
    - **তা গুরুত্বপূর্ণ কি না:**
-     - [ক্ষেত্রনির্দিষ্ট গুরুত্ব](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)-এর কোনো ক্ষেত্রে তার নিজস্ব কার্যক্রম গুরুত্বপূর্ণ কি না, যার মধ্যে রয়েছে অন্যদের মানতে হয় বা স্থির বলে নির্ভর করতে পারে এমন [গুরুত্বপূর্ণভাবে বাধ্যতামূলক কাজ](definitions/governance_architecture.md#defa-s33-materially-binding-act) করা;
+     - [ক্ষেত্রনির্দিষ্ট গুরুত্ব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)-এর কোনো ক্ষেত্রে তার নিজস্ব কার্যক্রম গুরুত্বপূর্ণ কি না, যার মধ্যে রয়েছে অন্যদের মানতে হয় বা স্থির বলে নির্ভর করতে পারে এমন [গুরুত্বপূর্ণভাবে বাধ্যতামূলক কাজ](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) করা;
      - যেকোনো একটি ক্ষেত্রে গুরুত্বপূর্ণ প্রতিষ্ঠান **CS-8.305** (*সিস্টেম শ্রেণিবিন্যাসের পদ্ধতি*) ও **উপ-অধ্যায় 8-A** (*সিস্টেম শ্রেণিবিন্যাস*) অনুযায়ী অন্তত L শ্রেণির; এবং
      - সাহায্য, পণ্য, শ্রম বা সেবা দেওয়া যা অন্যরা স্বাধীনভাবে নিতে বা ছাড়তে পারে এবং যা কারও প্রয়োজনীয় জিনিস পাওয়া নিয়ন্ত্রণ করে না, কাউকে বাধ্য করে না। এটি আচরণ, গুরুত্বপূর্ণভাবে বাধ্যতামূলক কাজ নয় এবং কেবল অন্য উপাদানের মাধ্যমে গণ্য হয়।
    - **কতটা নির্ভরতা আছে:**
@@ -35,5 +35,5 @@
      - গুরুত্বপূর্ণ নিয়ন্ত্রণরেখার অর্থে তার কর্তৃত্ব কতটা কেন্দ্রীভূত; এবং
      - তার সিদ্ধান্ত কতটা ফিরিয়ে নেওয়া যায়।
    - **অন্যদের ওপর কতটা ঝুঁকি দেয়:** [উপ-অধ্যায় 8-A §4.1 ঝুঁকির রেখা](subcore_08.010_system_classification.md#risk-line) প্রতিষ্ঠানের নিজস্ব প্রক্রিয়ায় সিস্টেমের মতো প্রযোজ্য, যা [উপ-অধ্যায় 2-A §3 প্রক্রিয়ার ঝুঁকি পরিমাপ](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) অনুযায়ী পরিমাপ করা হয়।
-3. **সাধারণ নিয়ন্ত্রণ:** [ক্ষেত্রনির্দিষ্ট গুরুত্ব](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)-এর সমষ্টিকরণ নিয়মে এক কার্যক্রম হিসেবে গণ্য পরিচালনাকারী পক্ষগুলো বাস্তবে এক প্রতিষ্ঠান হিসেবে কাজ করলে একসঙ্গে শ্রেণিবদ্ধ হয়। এটি [গুরুত্বপূর্ণ নিয়ন্ত্রণরেখা](definitions/governance_architecture.md#defa-s48-material-control-line)-এর মধ্যে সাধারণ বাস্তব নিয়ন্ত্রণ, শুধু অর্থায়ন নয়। কোনো অংশ যেন L শ্রেণিতে না পৌঁছায় সেভাবে পরিচালনাকারী পক্ষ, তার পোর্টফোলিও বা কর্তৃত্ব ভাগ করা [উপ-অধ্যায় 3-B §4.1 সাধারণ এড়ানোর ধরন](subcore_03.020_definition_integrity.md#41-common-evasion-patterns) অনুযায়ী পরিসর ও সীমানা এড়ানোর কৌশল।
+3. **সাধারণ নিয়ন্ত্রণ:** [ক্ষেত্রনির্দিষ্ট গুরুত্ব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)-এর সমষ্টিকরণ নিয়মে এক কার্যক্রম হিসেবে গণ্য পরিচালনাকারী পক্ষগুলো বাস্তবে এক প্রতিষ্ঠান হিসেবে কাজ করলে একসঙ্গে শ্রেণিবদ্ধ হয়। এটি [গুরুত্বপূর্ণ নিয়ন্ত্রণরেখা](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)-এর মধ্যে সাধারণ বাস্তব নিয়ন্ত্রণ, শুধু অর্থায়ন নয়। কোনো অংশ যেন L শ্রেণিতে না পৌঁছায় সেভাবে পরিচালনাকারী পক্ষ, তার পোর্টফোলিও বা কর্তৃত্ব ভাগ করা [উপ-অধ্যায় 3-B §4.1 সাধারণ এড়ানোর ধরন](subcore_03.020_definition_integrity.md#41-common-evasion-patterns) অনুযায়ী পরিসর ও সীমানা এড়ানোর কৌশল।
 4. **পুনঃশ্রেণিবিন্যাস:** [উপ-অধ্যায় 9-F §4.2 পুনরায় খোলার সূচক](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)-এর সূচকে শ্রেণি পুনর্মূল্যায়ন করা হয়। কারণসহ শ্রেণিবিন্যাস প্রাতিষ্ঠানিক প্রত্যয়ন নথিতে বলা হয়।

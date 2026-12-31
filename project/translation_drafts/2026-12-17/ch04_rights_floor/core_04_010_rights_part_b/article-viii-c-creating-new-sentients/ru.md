@@ -11,15 +11,15 @@
 
 - Основания: принципы [Главы первой §7 Свобода](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 Дисциплина ограничений](core_02.000_values_principles.md#71-limitation-discipline) и [§12.1.5 Принцип наименее ограничительного, ограниченного по времени и подлежащего пересмотру ограничения](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 - Нисходящие связи: **VIII-D** (*Масштабное создание*), **VIII-E** (*Производные существа и отношения с родительской системой*), **X-B** (*Участие в управлении и право голоса*).
-- Читайте вместе: **VIII-C**; [*Производность, инстанциация и отношения с родительской системой*](definitions/development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [Семья, забота, репродуктивная автономия и инстанциация](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · Согласие на инстанциацию.
+- Читайте вместе: **VIII-C**; [*Производность, инстанциация и отношения с родительской системой*](definitions/subcore_03.participation_development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [Семья, забота, репродуктивная автономия и инстанциация](definitions/subcore_03.participation_development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · Согласие на инстанциацию.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Определения · Оценка · Соблюдение</span></strong></summary>
 
-- [Согласие на инстанциацию](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
-- [Стандарт наилучших интересов](definitions/development_family_care.md#defp31-best-interest-standard) · [O](definitions/development_family_care.md#defp31-best-interest-standard) · [M](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/development_family_care.md#best-interest-standard-constitutional-c)
-- [Постепенная способность](definitions/development_family_care.md#defp33-graduated-capability) · [O](definitions/development_family_care.md#defp33-graduated-capability) · [M](definitions/development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/development_family_care.md#graduated-capability-constitutional-c)
+- [Согласие на инстанциацию](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
+- [Стандарт наилучших интересов](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [O](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [M](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-c)
+- [Постепенная способность](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [O](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [M](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-c)
 
 </details>
 
@@ -35,7 +35,7 @@
   - правилами согласия и недопустимости навязывания по **Статье XII-B** (*Недопустимость навязывания и согласие в объединении*), применяемыми к лицу, имеющему право дать согласие от имени нового сентента:
     - новый сентент не может согласиться на собственное создание, поэтому от его имени должен дать согласие уполномоченный субъект;
     - дающий согласие должен действовать в наилучших интересах нового сентента и предоставлять ему больше права голоса по мере развития его способностей согласно **Статье VIII-F** (*Развивающиеся сентенты, наилучшие интересы и постепенная способность*);
-  - *Согласием на инстанциацию* по **Главе пятой**. [Согласие на инстанциацию](definitions/development_family_care.md#defp-s43-instantiation-consent)
+  - *Согласием на инстанциацию* по **Главе пятой**. [Согласие на инстанциацию](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 
   Следующие способы создания в этой сфере не соответствуют требованиям, если невозможно обеспечить возникающим сентентам Предел прав Главы шестой:
   - массовая инстанциация;
@@ -46,7 +46,7 @@
 
 **Голоса и лояльность:**
 
-- Создание существ или побуждение ветвей стать самостоятельными ради изменения результата управленческого голосования нарушает определение согласия на инстанцирование в главе третьей. Права созданных существ не уменьшаются. [Согласие на инстанциацию](definitions/development_family_care.md#defp-s43-instantiation-consent)
+- Создание существ или побуждение ветвей стать самостоятельными ради изменения результата управленческого голосования нарушает определение согласия на инстанцирование в главе третьей. Права созданных существ не уменьшаются. [Согласие на инстанциацию](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 - Создатель не вправе обучать, настраивать или инструктировать новое существо так, чтобы оно ставило его интересы выше других или поддерживало кандидата, партию либо сторону голосования. Проверка может изучать методы создателя, но не проверять, предсказывать или оценивать голос существа. Нарушение создателя само по себе не уменьшает его голос.
 
 **Обучение нового существа:**
@@ -60,4 +60,4 @@
   **Обычная беременность и роды**, плановые или случайные, не являются нарушением требований к **Согласию на инстанциацию**. Вместо этого:
   - решение о репродукции регулирует **Статья VIII-B** (*Репродуктивная автономия и автономия рода*);
   - заботу о ребёнке после рождения регулируют **Статья VIII-F** (*Развивающиеся сентенты, наилучшие интересы и постепенная способность*) и *Стандарт наилучших интересов* Главы пятой;
-  - принуждение к наступлению или продолжению беременности нарушает **Статью VIII-B**, а не правила Согласия на инстанциацию. [Стандарт наилучших интересов](definitions/development_family_care.md#defp31-best-interest-standard)
+  - принуждение к наступлению или продолжению беременности нарушает **Статью VIII-B**, а не правила Согласия на инстанциацию. [Стандарт наилучших интересов](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard)

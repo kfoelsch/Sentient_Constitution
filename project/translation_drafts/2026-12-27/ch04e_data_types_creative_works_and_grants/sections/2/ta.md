@@ -26,9 +26,9 @@
 
 - முகவுரை:
   - [பங்கேற்பு](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு ஆதரிக்கும் தூண்கள்:
-    - [பொறுப்புக்கூறல்](definitions/apex_participation_leg.md#participation): படைப்பாளர்கள் படைப்பு வெளியிடப்படுமா, எவ்வாறு, யாருக்கு என முடிவுசெய்கிறார்கள்.
-    - [மேற்பார்வை](definitions/apex_accountability_leg.md#accountability): ஒவ்வோர் உரிமமும் பதிவாகிறது, அதன் நிபந்தனைகளைச் செயல்படுத்தலாம்.
-    - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](definitions/apex_oversight_leg.md#oversight): உரிமப் பதிவுகளைச் சரிபார்க்கலாம்.
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_participation_leg.md#participation): படைப்பாளர்கள் படைப்பு வெளியிடப்படுமா, எவ்வாறு, யாருக்கு என முடிவுசெய்கிறார்கள்.
+    - [மேற்பார்வை](definitions/subcore_03.apex_accountability_leg.md#accountability): ஒவ்வோர் உரிமமும் பதிவாகிறது, அதன் நிபந்தனைகளைச் செயல்படுத்தலாம்.
+    - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](definitions/subcore_03.apex_oversight_leg.md#oversight): உரிமப் பதிவுகளைச் சரிபார்க்கலாம்.
   - [செழிப்பு](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு ஆதரிக்கும் இரு நோக்கங்கள்:
     - [தொடர்ச்சி](core_00.000_preamble.md#flourishing): உயிர்கள் சுதந்திரமாகப் படைத்து அவற்றின் வருவாயில் பங்குபெறுகின்றன.
     - [அத்தியாயம் இரண்டு §12.2.3 தனியுரிமையும் தகவல் சுயநிர்ணயமும்](core_00.000_preamble.md#continuity): பொறுப்பாளர் செயலிழந்தாலும் படைப்புகள் கிடைக்கும், மறைந்துவிடாது.

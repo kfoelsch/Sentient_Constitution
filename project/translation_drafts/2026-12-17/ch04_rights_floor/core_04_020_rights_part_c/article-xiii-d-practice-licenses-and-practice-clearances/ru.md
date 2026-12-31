@@ -27,10 +27,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Определения · Оценка · Соблюдение</span></strong></summary>
 
-- [Недопустимость исключения чувствующих существ](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [Необходимость](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Соразмерность](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Коммерческое соответствие](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/collective_choice_and_association.md#commercial-compliance-c)
+- [Недопустимость исключения чувствующих существ](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [Необходимость](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Соразмерность](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Коммерческое соответствие](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-c)
 
 </details>
 
@@ -44,9 +44,9 @@
 
 **Что это такое:**
 
-- От конкретного чувствующего субъекта может требоваться Допуск компетентности перед выполнением названного действия для других. [Допуск компетентности](definitions/standing.md#defa33-competency-clearance)
+- От конкретного чувствующего субъекта может требоваться Допуск компетентности перед выполнением названного действия для других. [Допуск компетентности](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance)
 - Высший уровень — лицензия на практику, низший — допуск к практике.
-- Оба являются случаями Коммерческого соответствия. [Коммерческое соответствие](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)
+- Оба являются случаями Коммерческого соответствия. [Коммерческое соответствие](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)
 - К кому относятся: каждое требование относится к субъекту, выполняющему действие, независимо от класса Операционной стороны. Оно не препятствует созданию, управлению, вступлению или получению услуг стороны и не мешает ей работать.
 
 **Они могут требоваться лишь при выполнении всех условий:**

@@ -57,8 +57,8 @@ ACMD तब लागू होता है जब निम्न दोनो
 
 अंतिम ACMD के लिए आवश्यक हैं।
 
-- [सर्वोच्च जाँच](definitions/materiality_and_scrutiny.md#highest-scrutiny) के अंतर्गत समीक्षा;
-- [साक्ष्य संरक्षण](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- [सर्वोच्च जाँच](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny) के अंतर्गत समीक्षा;
+- [साक्ष्य संरक्षण](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - प्रकाशित सुधार नियंत्रण;
 - पुष्टि होने पर आनुपातिक प्रतिबंध या सुधार; और
 - अध्याय दस के संबंधित स्थिति परिणाम।

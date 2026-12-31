@@ -16,9 +16,9 @@ El texto de implementación sigue mejorando y los adoptantes lo adoptan en disti
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los pilares que sostiene este capítulo:
-    - [Participación](definitions/apex_participation_leg.md#participation): todos pueden saber a qué texto está vinculado un adoptante;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): el adoptante responde exactamente por el texto adoptado;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): el texto adoptado se publica y puede compararse con este;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): todos pueden saber a qué texto está vinculado un adoptante;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): el adoptante responde exactamente por el texto adoptado;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): el texto adoptado se publica y puede compararse con este;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este capítulo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): los seres sintientes conocen las protecciones que les corresponden;
     - [Continuidad](core_00.000_preamble.md#continuity): un registro claro de adopción mantiene estable el texto a lo largo del tiempo;

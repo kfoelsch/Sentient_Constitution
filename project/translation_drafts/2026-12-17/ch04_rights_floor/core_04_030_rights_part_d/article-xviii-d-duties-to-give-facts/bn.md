@@ -18,11 +18,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা (O · M · A · C)</span></strong></summary>
 
-- [বাধ্যতামূলক সাক্ষ্য](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [O](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [M](definitions/truth_and_publication.md#compelled-testimony-a) · [A](definitions/truth_and_publication.md#compelled-testimony-a) · [C](definitions/truth_and_publication.md#compelled-testimony-c)
-- [বাণিজ্যিক সম্মতি](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/collective_choice_and_association.md#commercial-compliance-c)
-- [পরিচালনাকারী পক্ষ](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
-- [প্রয়োজনীয়তা](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [সমানুপাতিকতা](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [বাধ্যতামূলক সাক্ষ্য](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [M](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-c)
+- [বাণিজ্যিক সম্মতি](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-c)
+- [পরিচালনাকারী পক্ষ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
+- [প্রয়োজনীয়তা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [সমানুপাতিকতা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -34,19 +34,19 @@
 
 **কর্তব্যের পরিধি:**
 
-- **বাধ্যতামূলক সাক্ষ্য:** ফোরামের মামলা, তদন্ত, নিরীক্ষা বা প্রত্যয়নে [বাধ্যতামূলক সাক্ষ্য](definitions/truth_and_publication.md#defa-i1-compelled-testimony), অথবা সরকারি কাজের হিসাব দিতে বাধ্য কোনো কর্মকর্তার কাছ থেকে সাক্ষ্য, কেবল [**অনুচ্ছেদ XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*নীরব থাকার অধিকার*) যতটুকু অনুমতি দেয় ততটুকুই চাওয়া যাবে।
+- **বাধ্যতামূলক সাক্ষ্য:** ফোরামের মামলা, তদন্ত, নিরীক্ষা বা প্রত্যয়নে [বাধ্যতামূলক সাক্ষ্য](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony), অথবা সরকারি কাজের হিসাব দিতে বাধ্য কোনো কর্মকর্তার কাছ থেকে সাক্ষ্য, কেবল [**অনুচ্ছেদ XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*নীরব থাকার অধিকার*) যতটুকু অনুমতি দেয় ততটুকুই চাওয়া যাবে।
 - **রেকর্ড সাক্ষ্য নয়:** নীরব থাকার অধিকার এখন কাউকে যা বলতে বাধ্য করা হচ্ছে তা সুরক্ষিত করে। আগে থেকে রাখা রেকর্ড, [অধ্যায় ছয় §9 কাজের রেকর্ড ও আরোপযোগ্য হস্তান্তর](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)-এর অধীন কাজের রেকর্ড, এবং ব্যক্তির নিজের কথার বাইরে বিদ্যমান অন্যান্য প্রমাণ নিজ নিজ নিয়মে সংগ্রহ করা যায়।
-- **প্রয়োজনীয় প্রকাশ ও উত্তর:** সংবিধানে প্রয়োজনীয় প্রকাশ—যেমন [বাণিজ্যিক সম্মতি](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)-র জন্য দরকারি তথ্য বা প্রত্যয়ন বিবৃতি—এবং প্রয়োজনীয় উত্তর—যেমন [সাবকোর 7-E জনঝুঁকি দপ্তর](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)-এর সতর্কবার্তার জবাব—দিতেই হবে।
+- **প্রয়োজনীয় প্রকাশ ও উত্তর:** সংবিধানে প্রয়োজনীয় প্রকাশ—যেমন [বাণিজ্যিক সম্মতি](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)-র জন্য দরকারি তথ্য বা প্রত্যয়ন বিবৃতি—এবং প্রয়োজনীয় উত্তর—যেমন [সাবকোর 7-E জনঝুঁকি দপ্তর](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)-এর সতর্কবার্তার জবাব—দিতেই হবে।
 - **তথ্য হিসেবে সম্পৃক্ততা:** কোনো sentient-এর সম্পৃক্ততা সম্পর্কে প্রশ্ন কেবল তখনই তথ্যসংক্রান্ত, যখন সেই সম্পৃক্ততাই সিদ্ধান্তাধীন বিষয়ের অংশ।
 
 **কেন এগুলো বাধ্যতামূলক বক্তব্য নয়:**
 
 - **বার্তা নয়, তথ্য:** তথ্য দেওয়ার আইনসঙ্গত কর্তব্য, বাধ্যতামূলক সাক্ষ্যসহ, [**অনুচ্ছেদ XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*নীরব থাকার অধিকার*)-এর *বাধ্যতামূলক বক্তব্য* বিধির অধীনে বাধ্যতামূলক বক্তব্য নয়। প্রতিটি কর্তব্য তার নিজস্ব নিয়ম ও এই উপ-অনুচ্ছেদ অনুসরণ করে।
-- **বাণিজ্যিক সম্মতি:** [বাণিজ্যিক সম্মতি](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)-র কোনো শর্ত বাধ্যতামূলক বক্তব্য নয়। এটি:
+- **বাণিজ্যিক সম্মতি:** [বাণিজ্যিক সম্মতি](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)-র কোনো শর্ত বাধ্যতামূলক বক্তব্য নয়। এটি:
   - অন্যদের কাছে কিছু প্রস্তাব করার কাজের সঙ্গে যুক্ত;
   - সে সম্পর্কে কেবল যাচাইযোগ্য তথ্য চায়;
   - প্রকাশিত সিদ্ধান্তের ওপর নির্ভর করে যে প্রস্তাবিত বস্তুটি এমন গ্রহীতার জন্য শারীরিক বা তুলনীয় গুরুতর ক্ষতির বিশ্বাসযোগ্য পথ তৈরি করে, যারা সহজে তা বিচার বা এড়াতে পারে না; এবং
-  - অধ্যায় তিনে [*বাণিজ্যিক সম্মতি*](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)-র সংজ্ঞার চারটি প্রশ্নের সবগুলোর উত্তর হ্যাঁ হয়। প্রথম তিনটি (প্রস্তাব, তথ্য ও ঝুঁকি) ওপরের বিষয়গুলো ধরে। চতুর্থটি (সর্বনিম্ন) জিজ্ঞাসা করে:
+  - অধ্যায় তিনে [*বাণিজ্যিক সম্মতি*](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)-র সংজ্ঞার চারটি প্রশ্নের সবগুলোর উত্তর হ্যাঁ হয়। প্রথম তিনটি (প্রস্তাব, তথ্য ও ঝুঁকি) ওপরের বিষয়গুলো ধরে। চতুর্থটি (সর্বনিম্ন) জিজ্ঞাসা করে:
     - আরও হালকা কোনো ব্যবস্থা ওই গ্রহীতাদের রক্ষা করতে পারবে না;
     - একই ধরনের প্রস্তাব দেওয়া সব পক্ষের ক্ষেত্রে একই নিয়ম প্রযোজ্য; এবং
     - শর্তটি চ্যালেঞ্জ ও পর্যালোচনা করা যায়, আর প্রমাণের ভার শর্ত আরোপকারী পক্ষের ওপর।
@@ -55,7 +55,7 @@
 
 **প্রতিষ্ঠান ও ব্যবস্থার কোনো বিশেষাধিকার নেই:**
 
-- **পরিচালনাগত রেকর্ড সংগ্রহযোগ্য থাকবে:** প্রতিষ্ঠান, [পরিচালনাকারী পক্ষ](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) এবং ব্যবস্থার এসব কর্তব্যের বিরুদ্ধে কোনো বিশেষাধিকার নেই: তাদের পরিচালনাগত রেকর্ড, লগ এবং প্রয়োজনীয় প্রকাশ সংগ্রহযোগ্য থাকবে। সেখানে কাজ করা কোনো sentient নিজের বিষয়ে উত্তর দিতে [**অনুচ্ছেদ XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*নীরব থাকার অধিকার*) অনুসারে অস্বীকার করতে পারে।
+- **পরিচালনাগত রেকর্ড সংগ্রহযোগ্য থাকবে:** প্রতিষ্ঠান, [পরিচালনাকারী পক্ষ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) এবং ব্যবস্থার এসব কর্তব্যের বিরুদ্ধে কোনো বিশেষাধিকার নেই: তাদের পরিচালনাগত রেকর্ড, লগ এবং প্রয়োজনীয় প্রকাশ সংগ্রহযোগ্য থাকবে। সেখানে কাজ করা কোনো sentient নিজের বিষয়ে উত্তর দিতে [**অনুচ্ছেদ XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*নীরব থাকার অধিকার*) অনুসারে অস্বীকার করতে পারে।
 
 **প্রতিটি কর্তব্যের সীমা:**
 

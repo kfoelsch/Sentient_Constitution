@@ -30,9 +30,9 @@ Anayasa, yalnızca metninin vaat ettiklerine göre değil, dünyada olup bitenle
 
 - Önsöz:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad):
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): sayılar, çalışmaları anlatılanların denetimi dışında üretilir;
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): yöntemler ve düzeltmeler denetlenebilir;
-    - [Katılım](definitions/apex_participation_leg.md#participation): hissedebilen varlıklar aynı kamusal kanıtlara erişebilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): sayılar, çalışmaları anlatılanların denetimi dışında üretilir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): yöntemler ve düzeltmeler denetlenebilir;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): hissedebilen varlıklar aynı kamusal kanıtlara erişebilir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): koşullar ve değişim hakkındaki kanıtlar, hissedebilen varlıkların gelişip serpilme ve süreklilik arayışına yardımcı olur;
 - Dördüncü Bölümün Maddeleri:
   - [Madde II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Veri İşleme ve Ağ Bağımlılığı*);

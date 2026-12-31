@@ -25,9 +25,9 @@ La rapidez con que disminuye el peso de la contribución y la fijación del umbr
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad): los componentes que recoge este archivo:
-    - [Participación](definitions/apex_participation_leg.md#participation): el trabajo informal y no remunerado cumple los umbrales con el mismo criterio que las credenciales formales;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): cada peso y resultado de autorización muestra su fundamento y quién puede impugnarlo;
-    - [Oportunidad](definitions/apex_timeliness_leg.md#timeliness): los pesos se calculan automáticamente, sin esperar aprobación manual;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): el trabajo informal y no remunerado cumple los umbrales con el mismo criterio que las credenciales formales;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): cada peso y resultado de autorización muestra su fundamento y quién puede impugnarlo;
+    - [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): los pesos se calculan automáticamente, sin esperar aprobación manual;
   - [Dos Fines Constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines, a los que sirve este archivo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): los sintientes acceden a roles para los que están preparados sin barreras innecesarias;
     - [Continuidad](core_00.000_preamble.md#continuity): los roles de los que dependen otros están en manos de sintientes preparados para ellos;

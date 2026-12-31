@@ -29,7 +29,7 @@
   - การเกิดซ้ำ
   - ความประมาท
   - หน้าที่
-  - [หน้าที่ต่อต้าน](definitions/capture_and_resistance.md#defa-i2-duty-to-resist) หรือ
+  - [หน้าที่ต่อต้าน](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist) หรือ
   - การหลบเลี่ยง
 - **สิ่งที่ลักษณะทำได้**
   - อาจกำหนดขอบเขต การตรวจสอบ มาตรการคุ้มครอง และการทบทวนได้ต่อเมื่อยืนยันลักษณะนั้นแยกต่างหาก

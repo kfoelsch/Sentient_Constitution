@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
-- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
+- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
 </details>
 
 <br>
@@ -35,7 +35,7 @@ Este artigo estabelece garantias de independência dos órgãos decisores segund
 - Responsabilidade: membros e autoridades nomeadoras respondem por captura, manipulação e remoção pretextual.
 - Tempestividade: divulgação e afastamento antes da decisão e reparação quando contestados.
 
-- Âmbito: todos os órgãos com autoridade decisória, adjudicativa ou interpretativa sobre outros, famílias de fóruns do Capítulo XVI, órgãos de participação de XIV e autoridades e instituições que os desenham, nomeiam, alternam e removem. [covered body](definitions/governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
+- Âmbito: todos os órgãos com autoridade decisória, adjudicativa ou interpretativa sobre outros, famílias de fóruns do Capítulo XVI, órgãos de participação de XIV e autoridades e instituições que os desenham, nomeiam, alternam e removem. [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
 - XVI protege os mesmos órgãos de pressão externa. XV-D também abrange titulares públicos, agentes de execução e guardiões indicados, inclusive em instituições e sistemas privados. [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [XV-D](#article-xv-d-oath-of-office-and-stewardship)
 - Os requisitos variam com o interesse material e a dependência. Divulgação, afastamento, manipulação e remoção pretextual têm pisos universais. Fóruns constitucionais seguem as garantias mais estritas de XXXI-C e XXXI-D. [material stake](core_00.000_preamble.md#material-stake) · [XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) · [XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment)
 

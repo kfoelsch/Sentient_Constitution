@@ -16,16 +16,16 @@
   - [§7.1](core_02.000_values_principles.md#71-limitation-discipline)
   - [§12.1.1](core_02.020_interaction_interpretation.md#1211-necessity)
 - 下流: 条 XII-B · 条 III-C · 条 XXVII-E · 条 XIV · 条 XXVIII
-- 併せて読む: 集会 · [公共・共有空間](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
+- 併せて読む: 集会 · [公共・共有空間](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [集会](definitions/collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/collective_choice_and_association.md#assembly-constitutional-c)
-- [公共・共有空間](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/collective_choice_and_association.md#public-and-shared-spaces-c)
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [集会](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-c)
+- [公共・共有空間](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-c)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -44,7 +44,7 @@
     - **条 XII-B**  に沿って協調行動を行うこと。
   - 基盤の種類を理由とする集会の拒否、または配分やランタイム制御の仕組みを通じた実質的な代理拒否は、本条に適合しない。
 
-権利は公共・共有空間、開放的または依存を生じる空間、私的または閉鎖空間で、公共・共有空間の規定に従い行使される。 [公共・共有空間](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
+権利は公共・共有空間、開放的または依存を生じる空間、私的または閉鎖空間で、公共・共有空間の規定に従い行使される。 [公共・共有空間](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**異議および平和的抗議の最低保障：**すべてのセンティエントは、単独または共同で、物理空間、デジタルおよびネットワーク空間、共有計算環境およびランタイム環境において、異議を唱え平和的に抗議する権利を有する。 **自由（境界づけられた行為主体性）** [第2章 §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
   - <a id="xi-d-what-dissent-includes"></a>異議には、機関、権限、運営者や管理者、政策、決定、システム、フォーラムの裁定、憲法自体への不同意、批判、異議、組織的反対、変更運動を含み、第二十一章による改正提案も含む。

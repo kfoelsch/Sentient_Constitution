@@ -14,7 +14,7 @@
 - **被排除保管者与保管：**
   - **被排除保管者。** 其须进行以下事项。
     - **记日志。** 依下文*归属录入*记录请求和冲突。
-    - **保全。** 依 [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) 保持记录及证据不变。
+    - **保全。** 依 [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) 保持记录及证据不变。
     - **保持开放。** 公布的质疑途径。
     - **不录入。** 冲突期间的任何新版本。
   - **保管去向。** 该记录连同完整审计轨迹移交以下各方。

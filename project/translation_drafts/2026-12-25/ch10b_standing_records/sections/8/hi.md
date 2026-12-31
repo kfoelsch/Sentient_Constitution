@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*न्यूनतम सामग्री; समीक्षा स्थिति*);
     - [§6.4](#64-versioning) (*संस्करण प्रबंधन*);
   - **साक्ष्य:**
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*साक्ष्य की अभिरक्षा शृंखला*).
+    - [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*साक्ष्य की अभिरक्षा शृंखला*).
 - चतुष्टय के अंग: **जवाबदेही** (हर प्रविष्टि का नामित उत्तरदायी); **निगरानी** (कोई पक्ष अपना दावा सत्यापित नहीं करता)। मुख्य लक्ष्य: **समृद्धि** और **निरंतरता**।
 - साथ पढ़ें:
   - **साक्ष्य और सद्भाव:**
     - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*अभिलेखक और पक्ष के कथनों पर सत्यापन सीट का साक्ष्य मानक*);
-    - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) (*स्पष्टवादिता की धारणा, सटीकता की नहीं*);
+    - [Good Faith](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*स्पष्टवादिता की धारणा, सटीकता की नहीं*);
   - **चुनौती:**
-    - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) और
+    - [Contestability](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) और
     - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*प्रस्थिति अभिलेख पर उठी चुनौती किसी दाखिले से पहले दर्ज और प्रेषित होती है*);
     - [Chapter Fifteen §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*मंच पहुँचने पर प्रस्थिति अभिलेखों के विवाद*);
   - **समय और प्रतियाँ:**

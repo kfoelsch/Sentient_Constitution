@@ -10,9 +10,9 @@
 
 *En términos sencillos: una brecha creciente entre bloqueos emitidos y reparaciones entregadas es una señal de advertencia, no un dato neutral.*
 
-La razón entre bloqueos emitidos y reparaciones iniciadas y restauraciones decididas es un indicador de desempeño constitucional según la familia de medición de [familia de medición del desempeño constitucional](definitions/apex_constitutional_performance.md#measuring-constitutional-performance). Una razón que se amplía en períodos sucesivos demuestra:
+La razón entre bloqueos emitidos y reparaciones iniciadas y restauraciones decididas es un indicador de desempeño constitucional según la familia de medición de [familia de medición del desempeño constitucional](definitions/subcore_03.apex_constitutional_performance.md#measuring-constitutional-performance). Una razón que se amplía en períodos sucesivos demuestra:
 
-- [Carga Evitable](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) del lado de las infracciones; y
+- [Carga Evitable](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) del lado de las infracciones; y
 - un fallo de vía meramente documental de [§5 Realismo de la aplicación y sistemas de reparación](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) del lado de la reparación.
 
 La razón no es una métrica operativa neutral.

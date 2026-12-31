@@ -25,8 +25,8 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): इस फाइल के अंतर्गत आने वाले पक्ष:
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): परिवर्तन संरक्षण को कमजोर करता है या नहीं, यह उस निकाय के बाहर तय होता है जो इसे प्रस्तावित करता है या इससे हानि उठाएगा;
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): हर निर्धारण कारणों सहित प्रकाशित होता है और समीक्षा के लिए खुला है;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): परिवर्तन संरक्षण को कमजोर करता है या नहीं, यह उस निकाय के बाहर तय होता है जो इसे प्रस्तावित करता है या इससे हानि उठाएगा;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): हर निर्धारण कारणों सहित प्रकाशित होता है और समीक्षा के लिए खुला है;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य:
     - [समृद्धि](core_00.000_preamble.md#flourishing): जिन संरक्षणों पर सचेतन प्राणी निर्भर हैं, उन्हें कमजोर वर्ग की कीमत पर नहीं छोड़ा जाता;
     - [निरंतरता](core_00.000_preamble.md#continuity): सत्ता के बदलावों में न्यूनतम स्तर बना रहता है;

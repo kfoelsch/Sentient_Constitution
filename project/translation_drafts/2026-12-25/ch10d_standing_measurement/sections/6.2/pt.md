@@ -49,9 +49,9 @@ Não conte esse perigo como dano já ocorrido (perda LEQU). Ele conta como **LEQ
 
 - **O que mede:** perigo a outros criado por conduta verificada ou não controlado quando havia dever de controlá-lo. Uma tentativa de violência sem dano é medida da mesma forma.
 - **Quanto é:** probabilidade do dano multiplicada pelo número de afetados e pelo LEQU que cada um perderia. Julga-se pelo que se sabia ou deveria saber na época, indicando a incerteza.
-- **Resultados irreversíveis ou catastróficos:** se a conduta foi consciente ou temerária e um resultado realista, além do meramente concebível, era [Dano irreversível](definitions/harm_and_proportionality.md#defa16-irreversible-harm) ou dano catastrófico, o LEQU em risco não é menor que o LEQU perdido no pior resultado desse tipo. A negligência comum é medida apenas pela perda esperada.
+- **Resultados irreversíveis ou catastróficos:** se a conduta foi consciente ou temerária e um resultado realista, além do meramente concebível, era [Dano irreversível](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) ou dano catastrófico, o LEQU em risco não é menor que o LEQU perdido no pior resultado desse tipo. A negligência comum é medida apenas pela perda esperada.
 - **Para um processo:** o **LEQU anual em risco** é o mesmo produto para cada modo de falha ou de causar dano, calculado por ano e somado entre esses modos.
-  - **Pior resultado:** se um resultado realista do processo é [Dano irreversível](definitions/harm_and_proportionality.md#defa16-irreversible-harm) ou dano catastrófico, não é menor que o LEQU perdido no pior resultado desse tipo.
+  - **Pior resultado:** se um resultado realista do processo é [Dano irreversível](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) ou dano catastrófico, não é menor que o LEQU perdido no pior resultado desse tipo.
   - **Onde se aplica:** [Subnúcleo 2-A §3 Medição do risco de um processo](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) o aplica e indica suas duas exceções, para vias causais existenciais compartilhadas e estresse ambiental.
 
 **Como conta:**

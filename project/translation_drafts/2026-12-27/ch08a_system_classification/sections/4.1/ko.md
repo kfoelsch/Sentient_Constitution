@@ -20,7 +20,7 @@
 
 **환경 스트레스:** 각각은 작은 다수의 원천도 함께 존재가 의존하는 생명 시스템을 약화시킬 수 있다. 온실가스는 그 결합 부담의 일부다([제I-D조](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*존립 위험과 생태 회복 역량*)). 환경 스트레스와 여러 원천에서 누적되는 다른 위험에는 다음을 적용한다.
 
-- **산입 대상:** 시스템은 [환경 스트레스 몫](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) 또는 다른 위험의 해당 몫을 [하위 핵심 2-A §3.3 환경 스트레스](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)에 따라 산입한다. 그 수치를 다른 연간 위험 LEQU에 더하고 합계로 위 구간의 위치를 정한다.
+- **산입 대상:** 시스템은 [환경 스트레스 몫](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share) 또는 다른 위험의 해당 몫을 [하위 핵심 2-A §3.3 환경 스트레스](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)에 따라 산입한다. 그 수치를 다른 연간 위험 LEQU에 더하고 합계로 위 구간의 위치를 정한다.
 - **작고 큰 원천:** 합계가 L등급 구간 미만이면 다른 시험에서 더 높게 정하지 않는 한 P등급으로 남을 수 있다. 더 높은 구간에 도달하면 최소한 그 등급이며 최대 A등급이다.
 - **존립 위험 경로의 적용:** 환경 스트레스에 더하는 것만으로는 [§5 시스템 등급 시험](#5-the-system-class-tests)의 존립 위험 경로에서 중대한 기여가 아니다. 시스템 자체의 양만으로 결과를 일으키거나 전환점을 넘을 수 있을 때만 해당 경로가 적용된다.
 

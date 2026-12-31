@@ -15,21 +15,21 @@
   - [5.1](#51-stewardship-direction),
   - [5.2](#52-ecosystem-value-orientation), dan
   - [5.3](#53-public-institutions-supporting-stewardship); definisi kanonis persyaratan penatalayanan dalam
-  - [Kewajiban Penatalayanan Strategis](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
-  - [Kewajiban Peninjauan dan Koreksi](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty),
-  - [Kewajiban Pengurangan Beban](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), dan
-  - [Kegagalan Penatalayanan](definitions/stewardship_and_trust.md#defc37-stewardship-failure), dibaca melalui
-  - [**Def.C3** klaster majemuk penatalayanan, tata kelola, dan kapasitas sistem bersama](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), termasuk rujukan silang ke
+  - [Kewajiban Penatalayanan Strategis](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
+  - [Kewajiban Peninjauan dan Koreksi](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty),
+  - [Kewajiban Pengurangan Beban](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), dan
+  - [Kegagalan Penatalayanan](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure), dibaca melalui
+  - [**Def.C3** klaster majemuk penatalayanan, tata kelola, dan kapasitas sistem bersama](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), termasuk rujukan silang ke
   - [Bab Dua §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) dan (
-  - [Beban yang Dapat Dihindari](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
-  - [Kapasitas Produktif](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity);
-  - [Efisiensi Konstitusional](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency))) bila berlaku.
+  - [Beban yang Dapat Dihindari](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
+  - [Kapasitas Produktif](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity);
+  - [Efisiensi Konstitusional](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency))) bila berlaku.
 - Baca bersama:
   - Landasan Hak [Bab Empat](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000);
   - [Bab Tiga](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) untuk
-  - [Kapasitas Produktif](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity),
-  - [Efisiensi Konstitusional](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
-  - [Beban yang Dapat Dihindari](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden), dan definisi kewajiban penatalayanan yang disebut dalam teks.
+  - [Kapasitas Produktif](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity),
+  - [Efisiensi Konstitusional](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
+  - [Beban yang Dapat Dihindari](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden), dan definisi kewajiban penatalayanan yang disebut dalam teks.
 </details>
 
 <br>
@@ -42,9 +42,9 @@ Komitmen itu mencakup **Tujuan Dasar: Kesejahteraan** (Bab Dua, bagian 3 — Tuj
 
 Penyelarasan itu berlaku lintas waktu, tingkat klasifikasi, dan batas federatif, **dalam lingkup pembuatan aturan yang diotorisasi** menurut bagian 3 bab ini.
 
-Persyaratan penatalayanan bagian ini tercantum dalam **Bab Tiga** dengan judul berikut dan mengikat para pengelola dalam lingkup otorisasi tersebut. **Kewajiban Penatalayanan Strategis** dan **Kegagalan Penatalayanan** dibaca bersama melalui klaster majemuk [Penatalayanan, Disiplin Tata Kelola, dan Kapasitas Sistem Bersama](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity).
+Persyaratan penatalayanan bagian ini tercantum dalam **Bab Tiga** dengan judul berikut dan mengikat para pengelola dalam lingkup otorisasi tersebut. **Kewajiban Penatalayanan Strategis** dan **Kegagalan Penatalayanan** dibaca bersama melalui klaster majemuk [Penatalayanan, Disiplin Tata Kelola, dan Kapasitas Sistem Bersama](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity).
 
-- [**Kewajiban Penatalayanan Strategis**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-- [**Kewajiban Peninjauan dan Koreksi**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-- [**Kewajiban Pengurangan Beban**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
-- [**Kegagalan Penatalayanan**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [**Kewajiban Penatalayanan Strategis**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**Kewajiban Peninjauan dan Koreksi**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**Kewajiban Pengurangan Beban**](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**Kegagalan Penatalayanan**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)

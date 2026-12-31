@@ -15,8 +15,8 @@ Les systèmes de Classe L fournissent généralement des biens locaux modestes, 
 **Classe L — seuil** (au moins Classe L par l’une ou l’autre voie)
 - **Voie du risque :** le LEQU annuel à risque atteint la bande de Classe L de [§4.1 Ligne de risque](#41-risk-line)
 - **Voie des effets externes** (toutes les conditions sont requises) :
-  - Les effets externes dépassent une seule unité privée (selon [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit)) et sont substantiels, ce qui signifie l’un des cas suivants :
-    - l’activité propre de la Partie opératrice franchit une ligne de [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (par exemple, elle peut accomplir des [Actes substantiellement contraignants](definitions/governance_architecture.md#defa-s33-materially-binding-act) qui lient autrui) ; ou
+  - Les effets externes dépassent une seule unité privée (selon [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#domain-specific-materiality-private-unit)) et sont substantiels, ce qui signifie l’un des cas suivants :
+    - l’activité propre de la Partie opératrice franchit une ligne de [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (par exemple, elle peut accomplir des [Actes substantiellement contraignants](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) qui lient autrui) ; ou
     - ses effets externalisent substantiellement le dommage, le risque, la dépendance ou la charge constitutionnelle. L’activité communautaire ordinaire sous chaque ligne reste en Classe P
   - Les effets restent locaux, délimités, non systémiques et raisonnablement maîtrisables
   - Aucune forte dépendance de grandes populations, fonctions critiques ou systèmes fondamentaux
@@ -24,7 +24,7 @@ Les systèmes de Classe L fournissent généralement des biens locaux modestes, 
 **La Classe L comprend** les systèmes qui :
 
 - **Ce que cela couvre :**
-  - **opèrent au-delà** d’un seul être sensible, foyer ou unité privée strictement délimitée à plusieurs participants, et ne sont pas une activité communautaire ordinaire sous toute ligne de [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - **opèrent au-delà** d’un seul être sensible, foyer ou unité privée strictement délimitée à plusieurs participants, et ne sont pas une activité communautaire ordinaire sous toute ligne de [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
   - produisent des effets externes **limités** en portée, échelle, gravité et impact cumulé
 - **Ce que ce n’est pas :**
   - ne sont **pas des préalables opérationnels** aux infrastructures critiques, services essentiels, coordination à grande échelle ou stabilité sociale
@@ -43,4 +43,4 @@ Les systèmes de Classe L fournissent généralement des biens locaux modestes, 
 - il façonne substantiellement la coordination au-delà d’un contexte délimité et remplaçable, ses effets substantiels touchent de nombreuses communautés, ou de grandes populations, organisations ou systèmes en dépendent de façon étendue, durable et difficile à remplacer → **C** ou plus
 - il régit l’accès aux infrastructures critiques, services essentiels ou systèmes fondamentaux, ou sa défaillance ou son mésusage pourrait les perturber substantiellement → **C** ou plus. S’y connecter ou les utiliser ne suffit pas à lui seul
 - il influence substantiellement la coordination publique à grande échelle, la gouvernance ou l’accès aux ressources essentielles → **C** ou plus
-- le risque est inférieur à la Classe L et les effets restent dans une unité privée ou touchent autrui uniquement par une activité communautaire ordinaire sous toute ligne de [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → **P**
+- le risque est inférieur à la Classe L et les effets restent dans une unité privée ou touchent autrui uniquement par une activité communautaire ordinaire sous toute ligne de [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → **P**

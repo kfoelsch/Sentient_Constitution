@@ -31,27 +31,27 @@
 - **การอ่าน:**
   - อ่านประกอบ:
     - **การพึ่งพาและผลต่อเนื่อง:**
-      - [การพึ่งพา](definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
-      - [ความล้มเหลวต่อเนื่อง](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure),
+      - [การพึ่งพา](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency),
+      - [ความล้มเหลวต่อเนื่อง](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure),
     - **ความปลอดภัยและการย้อนกลับ:**
-      - [ความปลอดภัย (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-      - [การย้อนกลับได้](definitions/safety_resilience_emergency.md#defc-s64-reversibility),
+      - [ความปลอดภัย (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+      - [การย้อนกลับได้](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility),
     - **ความเสียหาย สาระสำคัญ และการครอบงำ:**
-      - [ความเสียหาย](definitions/harm_and_proportionality.md#defa15-harm),
-      - [สาระสำคัญ](definitions/materiality_and_scrutiny.md#defo-s16-materiality),
-      - [การครอบงำระบบ](definitions/capture_and_resistance.md#defc-s102-system-capture).
+      - [ความเสียหาย](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm),
+      - [สาระสำคัญ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality),
+      - [การครอบงำระบบ](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ (O · M · A · C)</span></strong></summary>
 
-- [การพึ่งพา](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [ความล้มเหลวต่อเนื่อง](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](definitions/safety_resilience_emergency.md#cascading-failure-a) · [A](definitions/safety_resilience_emergency.md#cascading-failure-a) · [C](definitions/safety_resilience_emergency.md#cascading-failure-c)
-- [ความปลอดภัย (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/safety_resilience_emergency.md#safety-constraint-c)
-- [การย้อนกลับได้](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
-- [ความเสียหาย](definitions/harm_and_proportionality.md#defa15-harm) · [O](definitions/harm_and_proportionality.md#defa15-harm) · [M](definitions/harm_and_proportionality.md#harm-a) · [A](definitions/harm_and_proportionality.md#harm-a) · [C](definitions/harm_and_proportionality.md#harm-c)
-- [การครอบงำระบบ](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [การพึ่งพา](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [ความล้มเหลวต่อเนื่อง](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-c)
+- [ความปลอดภัย (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-c)
+- [การย้อนกลับได้](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
+- [ความเสียหาย](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-c)
+- [การครอบงำระบบ](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 
@@ -201,7 +201,7 @@
   - **ความปลอดภัย**;
 - **การย้อนกลับ หลักฐาน และฟื้นฟู:**
   - **การย้อนกลับได้** เมื่อทำได้;
-  - [การรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation) และ
+  - [การรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) และ
   - ช่องทางฟื้นฟูหรือทบทวนทันเวลา
 
 ห้ามใช้ความมั่นคง บำรุงรักษา ความเป็นเจ้าของ งบประมาณ หรือเหตุฉุกเฉินเป็นข้ออ้างต่อสิ่งต่อไปนี้

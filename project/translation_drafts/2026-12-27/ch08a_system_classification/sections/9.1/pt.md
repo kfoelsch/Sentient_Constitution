@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 Para onde vai uma contestação
 
-Uma decisão de classificação baseada em [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) é contestada pela via existente, sem acrescentar escritório, fórum ou taxa:
+Uma decisão de classificação baseada em [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) é contestada pela via existente, sem acrescentar escritório, fórum ou taxa:
 
 - **Para um sistema:** [CS-8.305 §7.4 Contestar o registro de classificação do sistema](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **Para uma instituição:**

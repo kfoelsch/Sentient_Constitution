@@ -16,8 +16,8 @@ Une violation peut être grave en elle-même et attaquer aussi le système de pr
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers portés par ce chapitre :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability): ceux qui attaquent les protections dont tous dépendent doivent en répondre;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight): la qualification de manquement anticonstitutionnel est étroite et comporte des garanties supplémentaires contre les abus;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability): ceux qui attaquent les protections dont tous dépendent doivent en répondre;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight): la qualification de manquement anticonstitutionnel est étroite et comporte des garanties supplémentaires contre les abus;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : les deux buts servis par ce chapitre :
     - [Épanouissement](core_00.000_preamble.md#flourishing): les protections dont dépend tout être sensible sont défendues;
     - [Continuité](core_00.000_preamble.md#continuity): nommer le préjudice le plus grave protège l’ordre constitutionnel dans la durée;

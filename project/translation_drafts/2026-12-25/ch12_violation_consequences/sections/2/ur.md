@@ -16,8 +16,8 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس باب کے متعلقہ پہلو:
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): تصدیق شدہ نقصان کا سبب بننے والا اسے درست کرے؛
-    - [بروقت ہونا](definitions/apex_timeliness_leg.md#timeliness): نقصان پھیلنے سے پہلے مرمت اور روک تھام مقدم ہیں؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): تصدیق شدہ نقصان کا سبب بننے والا اسے درست کرے؛
+    - [بروقت ہونا](definitions/subcore_03.apex_timeliness_leg.md#timeliness): نقصان پھیلنے سے پہلے مرمت اور روک تھام مقدم ہیں؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): متاثرین کی جہاں ممکن ہو تلافی کی جاتی ہے؛
     - [تسلسل](core_00.000_preamble.md#continuity): نقصان کی تکرار روکنا مشترک نظاموں کا تحفظ کرتا ہے؛

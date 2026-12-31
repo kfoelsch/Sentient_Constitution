@@ -25,9 +25,9 @@
 
 - 前文：
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本ファイルが担う柱：
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：各結果は根拠となる地位記録と規則を示す。
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：審査者は障害中の手動手順を含め全手順を検査できる。
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness)：確定手順は自動実行され、障害でも期限は止まらない。
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：各結果は根拠となる地位記録と規則を示す。
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：審査者は障害中の手動手順を含め全手順を検査できる。
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：確定手順は自動実行され、障害でも期限は止まらない。
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが担う二つの目的：
     - [Flourishing](core_00.000_preamble.md#flourishing)：知覚主体は制約付き経路が開閉する理由を正確に確認できる。
     - [Continuity](core_00.000_preamble.md#continuity)：技術が故障しても同じ方法で決定が続く。

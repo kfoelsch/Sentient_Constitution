@@ -32,7 +32,7 @@
     - меняет собственную структуру вознаграждений, если она вызвала выявленную проблему;
     - заменяет или раскрывает должностное лицо, признанное ненастоящим (например, прикрывающее нераскрытого контролера), согласно [Подкорпус 9-B §4 Оценка сертификации всего института](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (пункт 7);
   - **Места, Хартия института и системы:**
-    - восстанавливает независимое размещение мест в своей [Карта должностей Хартии](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+    - восстанавливает независимое размещение мест в своей [Карта должностей Хартии](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map);
     - исправляет Хартию института или свой портфель систем; и
     - отвечает за любую систему, причина несогласованности которой восходит к институту ([Подглава 9-F §4.5 Распространение выводов сертификации систем](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **Способность:** помимо факторов из [Подкорпус 8-D §4.3.2 Способность](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), форумы проверяют:

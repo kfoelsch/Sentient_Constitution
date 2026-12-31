@@ -23,7 +23,7 @@
 
 **مقصد:** ذیلی باب 10-F حیثیت کے عمل کے سوال ۳ کا جواب دیتا ہے کہ تصدیق شدہ ریکارڈ سے آگے کیا ہوتا ہے۔ [ذیلی باب 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) طے کرتا ہے کہ کیا ہوا (سوال ۱)۔ [ذیلی باب 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) اس کی اچھائی یا برائی ناپتا ہے (سوال ۲)۔ یہ فائل دونوں کو مقررہ مان کر [آئینی چوکڑی](core_00.000_preamble.md#constitutional-tetrad) اور [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims) لاگو کرتے ہوئے تصدیق شدہ ریکارڈ کو نتائج میں بدلتی ہے۔
 
-**[مشروط راستہ](definitions/standing.md#defa35-gated-pathway)** مخصوص کردار، مراعت یا رسائی کی قسم ہے جسے حیثیت کا اثر کھول، محدود یا بند کر سکتا ہے، جیسے حکمرانی پر ووٹ دینا، ادارے میں اختیار رکھنا یا فورم میں خدمت۔ [بارھواں باب §3.2 روک تھام — عمومی حیثیتی قفل](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) اس کی اقسام درج کرتا ہے۔
+**[مشروط راستہ](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)** مخصوص کردار، مراعت یا رسائی کی قسم ہے جسے حیثیت کا اثر کھول، محدود یا بند کر سکتا ہے، جیسے حکمرانی پر ووٹ دینا، ادارے میں اختیار رکھنا یا فورم میں خدمت۔ [بارھواں باب §3.2 روک تھام — عمومی حیثیتی قفل](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) اس کی اقسام درج کرتا ہے۔
 
 **کردار:** اس فائل کا مقام:
 

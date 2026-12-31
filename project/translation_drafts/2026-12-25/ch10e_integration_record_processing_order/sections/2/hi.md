@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल में शामिल अंग:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): हर परिणाम अपने आधार अभिलेख और नियम बताता है;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): समीक्षक बाधा के समय हाथ से किए गए चरणों सहित हर चरण जाँच सकते हैं;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): तय चरण स्वचालित चलते हैं और बाधा समय सीमाएँ नहीं रोकती;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): हर परिणाम अपने आधार अभिलेख और नियम बताता है;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): समीक्षक बाधा के समय हाथ से किए गए चरणों सहित हर चरण जाँच सकते हैं;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): तय चरण स्वचालित चलते हैं और बाधा समय सीमाएँ नहीं रोकती;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): इस फ़ाइल के दोनों उद्देश्य:
     - [Flourishing](core_00.000_preamble.md#flourishing): प्राणी ठीक से देख सकता है कि सीमित मार्ग क्यों खुला या बंद है;
     - [Continuity](core_00.000_preamble.md#continuity): तकनीक विफल होने पर भी निर्णय समान ढंग से चलते हैं;

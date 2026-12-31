@@ -14,7 +14,7 @@
 - Hulu:
   - [Bab Dua §17.9 Peran Utama Privat](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [Bab Dua §17.7 Pengungkapan dan Pengunduran Diri](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7).
-- Baca bersama: [Bab Dua §11.1 Mekanisme Ambang Konsentrasi Pasar (Dapat Disesuaikan Pengadopsi)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Peran Utama](definitions/governance_architecture.md#defa-s35-primary-role); [Garis Kendali Material](definitions/governance_architecture.md#defa-s48-material-control-line).
+- Baca bersama: [Bab Dua §11.1 Mekanisme Ambang Konsentrasi Pasar (Dapat Disesuaikan Pengadopsi)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Peran Utama](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role); [Garis Kendali Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
 </details>
 
 <br>

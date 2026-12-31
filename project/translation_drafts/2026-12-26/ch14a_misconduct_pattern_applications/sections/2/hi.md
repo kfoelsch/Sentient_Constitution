@@ -25,8 +25,8 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल से जुड़े अंग:
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): बार-बार होने वाले हमलों का एकसमान उत्तर दिया जाता है;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): समीक्षक एक ही प्रतिरूप को एक ही तरह पहचानते हैं;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): बार-बार होने वाले हमलों का एकसमान उत्तर दिया जाता है;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): समीक्षक एक ही प्रतिरूप को एक ही तरह पहचानते हैं;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह फ़ाइल सेवा करती है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): संवेदनशील प्राणी उन युक्तियों से सुरक्षित रहते हैं जो अन्यथा दोहराई जातीं;
     - [निरंतरता](core_00.000_preamble.md#continuity): प्रतिरूप जल्दी पहचानने से वे सुरक्षाओं को कमजोर नहीं कर पाते।

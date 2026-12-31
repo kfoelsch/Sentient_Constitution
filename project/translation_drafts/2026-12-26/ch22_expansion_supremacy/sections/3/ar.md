@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">مسار الإحالات</span></strong></summary>
 
 - سابقًا: [الفصل الثاني والعشرون](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) إطار الفصل؛ [الفصل العشرون](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) عدم التراجع (يجب ألا ينتهك التوسع الاختبار الموضوعي 1).
-- لاحقًا: [الفصل الحادي والعشرون §١٠.١ استمرار السمو وحقوق الاعتراض أثناء التعديل](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) الاستمرار أثناء التغيير؛ [تسلسل السلطة والتدرج الداخلي](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*بما يشمل فحوص الاتساق مع الفصلين الثاني والثالث في النص النافذ*).
+- لاحقًا: [الفصل الحادي والعشرون §١٠.١ استمرار السمو وحقوق الاعتراض أثناء التعديل](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) الاستمرار أثناء التغيير؛ [تسلسل السلطة والتدرج الداخلي](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*بما يشمل فحوص الاتساق مع الفصلين الثاني والثالث في النص النافذ*).
 - يُقرأ مع: [الفصل الرابع](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) حين تتعلق الإضافات بحقوق أو فئات جديدة.
 </details>
 

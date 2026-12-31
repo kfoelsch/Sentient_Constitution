@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Hulu: [Pasal XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Kewajiban Menahan Diri, Kewajiban Penyampaian, dan Kesiapan Penegakan*).
-- Baca bersama: [Mulai Operasi](definitions/system_certification.md#defc-i18-go-live).
+- Baca bersama: [Mulai Operasi](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
 
 </details>
 

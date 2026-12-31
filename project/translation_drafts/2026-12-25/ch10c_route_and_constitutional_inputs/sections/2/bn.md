@@ -25,8 +25,8 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইল যে স্তম্ভগুলো বহন করে:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিটি পরিমাপ পথ ও নির্ভরযোগ্য উৎসের নাম জানায়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): পর্যালোচকেরা সর্বত্র একই সারণিতে পরিমাপ পরীক্ষা করতে পারেন;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিটি পরিমাপ পথ ও নির্ভরযোগ্য উৎসের নাম জানায়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): পর্যালোচকেরা সর্বত্র একই সারণিতে পরিমাপ পরীক্ষা করতে পারেন;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইলের সেবিত দুটি লক্ষ্য:
     - [বিকাশ](core_00.000_preamble.md#flourishing): যত্ন, মেরামত, শিক্ষা ও সক্রিয় ক্ষমতাকে উপকারের পথ বলা হয়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): বাস্তুবিদ্যা ও অধ্যবসায় দুই অক্ষেই স্বতন্ত্র ক্ষেত্র;

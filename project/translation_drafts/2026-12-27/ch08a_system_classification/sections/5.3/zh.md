@@ -20,7 +20,7 @@ C类系统影响广泛，但关键功能无需它们也能继续。典型模式�
 **C类 — 阈值** (任一路径达到至少C类)
 - **风险路径** (任一即可):
   - **年度风险:** 每年处于风险中的LEQU达到以下C类区间 [§4.1 风险线](#41-risk-line)
-  - **系统性风险：** 其分布式或协调使用产生系统性[风险](definitions/safety_resilience_emergency.md#defc-s65-risk)，依据[§4 本地“系统性”](#cs-local-systemic-classification-language)的立场
+  - **系统性风险：** 其分布式或协调使用产生系统性[风险](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk)，依据[§4 本地“系统性”](#cs-local-systemic-classification-language)的立场
 - **协调路径:** 它在不同人口群体或机构间**实质性地塑造协调结果**（不限地域）
 - **依赖路径:** 较大人口群体、组织或系统以**广泛、持久且难以替代**的方式依赖它
 - **广泛影响路径** (两者均须成立):
@@ -31,7 +31,7 @@ C类系统影响广泛，但关键功能无需它们也能继续。典型模式�
 
 - **风险路径:**
   - **年度风险:** 无论系统生产或做什么，该数值本身即可决定
-  - **系统性风险：** 分布式或协调使用使其具备跨领域[级联故障](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure)能力的系统，即使故障无法控制也**至少属C类**。确定为C类前应应用[§5.2 B类](#52-class-b-critical-high-dependency-systemically-significant-systems)检验
+  - **系统性风险：** 分布式或协调使用使其具备跨领域[级联故障](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure)能力的系统，即使故障无法控制也**至少属C类**。确定为C类前应应用[§5.2 B类](#52-class-b-critical-high-dependency-systemically-significant-systems)检验
 - **协调路径:** 系统在**有限、可替代**的情境之外组织、调解或塑造他人的协调、交换或信息观察方式。以下任一均计入:
   - **大规模**影响决策、可见性或互动模式
   - 在有限本地情境**之外**创造共享协调规范、预期或依赖

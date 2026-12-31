@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
-- Referencias anteriores: [Capítulo Veintiuno §10.1 Continuidad de la supremacía y los derechos de impugnación durante la reforma](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) continuidad de la supremacía durante la reforma; [Capítulo Tres *Pila de autoridad y jerarquía interna*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- Referencias anteriores: [Capítulo Veintiuno §10.1 Continuidad de la supremacía y los derechos de impugnación durante la reforma](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) continuidad de la supremacía durante la reforma; [Capítulo Tres *Pila de autoridad y jerarquía interna*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 - Subsecciones: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - Referencias posteriores: [§6](#6-disputes-involving-external-legal-orders) tribunales externos y vías de revisión interna preservadas; [Capítulo Veinte](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) no regresión ante maniobras de jerarquía interna.
-- Leer con: [Capítulo Tres *Pila de autoridad y jerarquía interna*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) según la referencia cruzada del texto operativo de §4.1.
+- Leer con: [Capítulo Tres *Pila de autoridad y jerarquía interna*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) según la referencia cruzada del texto operativo de §4.1.
 </details>
 
 <br>

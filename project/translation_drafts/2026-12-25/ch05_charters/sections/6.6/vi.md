@@ -7,4 +7,4 @@
 
 #### 6.6 Quyền giám hộ theo hồ sơ thường trực
 
-Bản đồ phải nói gì tùy thuộc vào loại [Kỷ lục thường trực](definitions/standing.md#defa312-standing-record), bởi vì hai loại phải đối mặt với những xung đột lợi ích khác nhau (10-B §7 Quyền lưu giữ và mở hồ sơ, *Hai loại kỷ lục đứng theo chủ đề*). Chương Mười áp dụng sàn bốn chỗ cho chính hồ sơ. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)
+Bản đồ phải nói gì tùy thuộc vào loại [Kỷ lục thường trực](definitions/subcore_03.accountability_standing.md#defa312-standing-record), bởi vì hai loại phải đối mặt với những xung đột lợi ích khác nhau (10-B §7 Quyền lưu giữ và mở hồ sơ, *Hai loại kỷ lục đứng theo chủ đề*). Chương Mười áp dụng sàn bốn chỗ cho chính hồ sơ. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)

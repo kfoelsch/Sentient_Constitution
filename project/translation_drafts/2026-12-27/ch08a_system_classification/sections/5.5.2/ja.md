@@ -21,9 +21,9 @@
       - 利用が通常で混乱を起こさない
       - 無視できない外部リスク、負担、依存を導入しない
       - 私的境界を重大な形で越えない
-- **通常の地域活動の型：** 与える、作る、教える、世話をする、もてなす、分かち合う集団で、誰も受け取りを義務づけられず、必要なものへのアクセスを左右せず、活動が[領域固有の重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)のすべての線を下回るもの（新たに到着した難民にキルトを贈るキルト作りの集まり）
+- **通常の地域活動の型：** 与える、作る、教える、世話をする、もてなす、分かち合う集団で、誰も受け取りを義務づけられず、必要なものへのアクセスを左右せず、活動が[領域固有の重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)のすべての線を下回るもの（新たに到着した難民にキルトを贈るキルト作りの集まり）
 
 封じ込めの範囲は型による：
 
 - **私的単位：** 封じ込めには情報と行動の側面も含み、出力、データ、影響が広いシステムへ間接的に伝播しないようにする
-- **通常の地域活動：** [領域固有の重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)のすべての線を下回る活動には、その封じ込め試験を適用しない
+- **通常の地域活動：** [領域固有の重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)のすべての線を下回る活動には、その封じ込め試験を適用しない

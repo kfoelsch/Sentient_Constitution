@@ -15,8 +15,8 @@ Si un appel peut annuler une décision, le public obtient celle que veut l’app
 
 - Préambule:
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) — Les aspects traités par ce chapitre:
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability): Les responsables d’un organisme indépendant répondent de leur usage de la fonction;
-    - [Supervision](definitions/apex_oversight_leg.md#oversight): Les organismes libres de pression peuvent contrôler les détenteurs du pouvoir;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability): Les responsables d’un organisme indépendant répondent de leur usage de la fonction;
+    - [Supervision](definitions/subcore_03.apex_oversight_leg.md#oversight): Les organismes libres de pression peuvent contrôler les détenteurs du pouvoir;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) — Les deux buts servis par ce chapitre:
     - [Épanouissement](core_00.000_preamble.md#flourishing): Les êtres sensibles reçoivent des constats honnêtes et une monnaie solide;
     - [Continuité](core_00.000_preamble.md#continuity): L’indépendance maintient les fonctions publiques lors des changements de pouvoir;

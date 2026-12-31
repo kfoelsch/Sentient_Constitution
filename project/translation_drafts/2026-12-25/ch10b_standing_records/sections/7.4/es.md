@@ -13,7 +13,7 @@ No pueden actuar como autoridad de apertura ni custodio de un Registro:
 
 - el sujeto del Registro;
 - una parte que reclama la contribución o alega la infracción del Registro; y
-- cualquier oficina de la [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line) que controle materialmente a esas partes o esté bajo su control material.
+- cualquier oficina de la [Línea de Control Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) que controle materialmente a esas partes o esté bajo su control material.
 
 Además de esa exclusión:
 

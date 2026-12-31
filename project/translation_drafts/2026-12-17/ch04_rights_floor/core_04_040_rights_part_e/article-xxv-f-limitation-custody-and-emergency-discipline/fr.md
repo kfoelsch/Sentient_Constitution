@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Proportionnalité](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [Proportionnalité](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Absence d’apatridie](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [Absence d’apatridie](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Proportionnalité](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [Proportionnalité](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Absence d’apatridie](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [Absence d’apatridie](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@ Les restrictions de circulation, migration ou refuge respectent au chapitre deux
 
 - **Urgence :** Le chapitre seize §5.1 impose durée limitée, fondement individuel, examen proportionné et restauration. Des motifs généraux de sécurité frontalière ou de capacité ne justifient pas une restriction durable. Nécessité et proportionnalité doivent être démontrées et consignées indépendamment.
 
-- **Aucun refus indirect :** Les mécanismes bureaucratiques, administratifs ou d’allocation sont jugés sur leurs effets réels. Sont contraires les délais visant à épuiser, l’exclusion par titres contraire à la non-exclusion des êtres sensibles et l’orientation vers des services non équivalents. [Non-exclusion des êtres sensibles](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **Aucun refus indirect :** Les mécanismes bureaucratiques, administratifs ou d’allocation sont jugés sur leurs effets réels. Sont contraires les délais visant à épuiser, l’exclusion par titres contraire à la non-exclusion des êtres sensibles et l’orientation vers des services non équivalents. [Non-exclusion des êtres sensibles](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

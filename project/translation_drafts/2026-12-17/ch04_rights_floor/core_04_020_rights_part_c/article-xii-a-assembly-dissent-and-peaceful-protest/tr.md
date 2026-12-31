@@ -16,16 +16,16 @@
   - [§7.1](core_02.000_values_principles.md#71-limitation-discipline)
   - [§12.1.1](core_02.020_interaction_interpretation.md#1211-necessity)
 - Sonraki bağlantılar: Madde XII-B · Madde III-C · Madde XXVII-E · Madde XIV · Madde XXVIII
-- Birlikte okuyun: Toplanma · [Kamusal ve Paylaşılan Alanlar](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
+- Birlikte okuyun: Toplanma · [Kamusal ve Paylaşılan Alanlar](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Toplanma](definitions/collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/collective_choice_and_association.md#assembly-constitutional-c)
-- [Kamusal ve Paylaşılan Alanlar](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/collective_choice_and_association.md#public-and-shared-spaces-c)
-- [Gereklilik](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Orantılılık](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Toplanma](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-c)
+- [Kamusal ve Paylaşılan Alanlar](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-c)
+- [Gereklilik](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Orantılılık](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -44,7 +44,7 @@ Bu Madde, toplanma, muhalefet ve barışçıl protesto tabanlarını ve bunları
     - **Madde XII-B**  ile uyumlu eşgüdümlü eylem.
   - Altyapı türü gerekçesiyle toplanmayı reddetmek veya tahsis ya da çalışma ortamına erişim denetimlerini dolaylı ret işlevi görecek biçimde kullanmak uyumsuzdur.
 
-Hak, Kamusal ve Paylaşılan Alanlar uyarınca kamusal ve ortak, açık ve bağımlılık yaratan, özel ve kapalı alanlarda kullanılır. [Kamusal ve Paylaşılan Alanlar](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
+Hak, Kamusal ve Paylaşılan Alanlar uyarınca kamusal ve ortak, açık ve bağımlılık yaratan, özel ve kapalı alanlarda kullanılır. [Kamusal ve Paylaşılan Alanlar](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**Muhalefet ve barışçıl protesto tabanı:** Tüm algılayanlar, tek başına veya birlikte; fiziksel, dijital ve ağ bağlantılı alanlarda ve ortak hesaplama ve çalışma ortamlarında muhalefet etme ve barışçıl protesto hakkına sahiptir. **Özgürlük (Sınırlı Özerklik)** [İkinci Bölüm §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
   - <a id="xi-d-what-dissent-includes"></a>Muhalefet; kurum, otorite, işletici veya yöneticiye, politika, karar, sistem veya forum kararına ya da anayasanın kendisine karşı çıkmayı, eleştirmeyi, örgütlenmeyi ve değişim için kampanya yürütmeyi kapsar. Bölüm Yirmi bir uyarınca değişiklik savunusu da dahildir.

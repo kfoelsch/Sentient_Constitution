@@ -34,7 +34,7 @@
 
 Vai trò [Bên quản thủ Hệ thống Trọng yếu](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) xác định ai được tính là bên quản thủ. Phần này bổ sung các phép kiểm tra cấp hệ thống làm rõ vai trò đó. [§7 Các cấp độ trọng yếu của quản thủ](#7-stewardship-criticality-levels) xác định mức độ đòi hỏi của nghĩa vụ.
 
-Các phép kiểm tra dùng [Hồ sơ Phân loại Hệ thống](definitions/system_certification.md#defc-s83-system-classification-record) của hệ thống bị ảnh hưởng, **hạng tác động** của nó ([Tiểu lõi 8-A §4 Xác định Hạng Hệ thống](subcore_08.010_system_classification.md#4-finding-the-system-class)) và **các loại phụ thuộc** ([Tiểu lõi 8-A §6 Các loại phụ thuộc](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). Chúng không tạo thang hạng hệ thống riêng. Quy tắc về sở hữu và chuỗi nằm trong [CS-19.305 §13 Quan hệ với các hạng hệ thống](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
+Các phép kiểm tra dùng [Hồ sơ Phân loại Hệ thống](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) của hệ thống bị ảnh hưởng, **hạng tác động** của nó ([Tiểu lõi 8-A §4 Xác định Hạng Hệ thống](subcore_08.010_system_classification.md#4-finding-the-system-class)) và **các loại phụ thuộc** ([Tiểu lõi 8-A §6 Các loại phụ thuộc](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). Chúng không tạo thang hạng hệ thống riêng. Quy tắc về sở hữu và chuỗi nằm trong [CS-19.305 §13 Quan hệ với các hạng hệ thống](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 
 Một tổ chức là **Bên quản thủ Hệ thống Trọng yếu** nếu bất kỳ điều nào sau đây đúng:
 

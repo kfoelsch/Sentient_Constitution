@@ -13,7 +13,7 @@
 - 上游为[第7节](#7-procedural-test-3--authority-chain-and-custody-validity) 保管有效性及[第二十二章第5.1节](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters)（22.000 §5.1）采纳者内部层级。
 - 小节为[§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties)。
 - 下游为[第3节](#3-amendment-procedure-requirements) 通知与记录在案的生效。
-- 参阅**[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)（*系统分类机制*）及[子核心8-A——系统分类](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**中§12.1引用的分类，以及[第三章 *文献集*](definitions/corpus_and_authority.md#defi13-corpus)。
+- 参阅**[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)（*系统分类机制*）及[子核心8-A——系统分类](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**中§12.1引用的分类，以及[第三章 *文献集*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)。
 </details>
 
 <br>

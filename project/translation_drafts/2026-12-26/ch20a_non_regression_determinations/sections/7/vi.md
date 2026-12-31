@@ -23,7 +23,7 @@ Khi hiệu lực thay đổi còn đáng ngờ, [Chương Hai mươi](core_19.00
 
 - xem xét nghiêm ngặt;
 - đình chỉ tạm thời khi thực sự cần;
-- [Bảo quản chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation); và
+- [Bảo quản chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); và
 - công bố khắc phục.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

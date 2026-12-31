@@ -20,7 +20,7 @@
 
 *Sade bir ifadeyle: meclis vergiyi çıkarmadan veya sürdürmeden önce bu soruların her birine yazılı olarak evet diyebilmelidir.*
 
-Her vergi ve vergi değişikliği bu sınamaları geçmelidir. Meclis [İşlem Kaydı](definitions/governance_architecture.md#act-record) içinde her birinin nasıl karşılandığını belirtir:
+Her vergi ve vergi değişikliği bu sınamaları geçmelidir. Meclis [İşlem Kaydı](definitions/subcore_03.accountability_governance_architecture.md#act-record) içinde her birinin nasıl karşılandığını belirtir:
 
 - **Adil ve açık:**
   - **Hukuka uygun ve açık:**

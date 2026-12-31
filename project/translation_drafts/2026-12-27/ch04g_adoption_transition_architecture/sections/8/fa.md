@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">فصل سیزدهم §5.4</span></strong></summary>
 
 - ردپا: [ماده XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*وظایف خویشتن‌داری، ارائه خدمات و آمادگی اجرا*).
-- بالادست: [آغاز بهره‌برداری](definitions/system_certification.md#defc-i18-go-live).
+- بالادست: [آغاز بهره‌برداری](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
 
 </details>
 

@@ -10,6 +10,6 @@
 
 سابقه گذار پذیرش در دوران گذار نگهداری می‌شود:
 
-- **زمان:** از روز اثر سند پذیرش تا آغاز مرحله پایدار، پذیرنده [سابقه گذار پذیرش](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) را با محتوای لازم طبق [اصل XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*پذیرش مرحله‌ای و تداوم کف حقوق*) نگه می‌دارد و منتشر می‌کند.
+- **زمان:** از روز اثر سند پذیرش تا آغاز مرحله پایدار، پذیرنده [سابقه گذار پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) را با محتوای لازم طبق [اصل XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*پذیرش مرحله‌ای و تداوم کف حقوق*) نگه می‌دارد و منتشر می‌کند.
 - **مدخل‌های موقت:** تعیین اختیار مجمع، متولی سابقه، تماس در سطح دفتر برای بررسی‌های نگهبانی و سطوح اعتمادی را که پذیرنده اعطا می‌کند با برچسب موقت ثبت می‌کند.
 - **اعتماد به مجمع نیاز دارد:** پذیرنده‌ای که سطح اعتمادی بالاتر از سطح عمومی می‌دهد باید دست‌کم تعیین موقت اختیار مجمع داشته باشد.

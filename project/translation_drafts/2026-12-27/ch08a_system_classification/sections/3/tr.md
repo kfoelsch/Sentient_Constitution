@@ -13,10 +13,10 @@
 
 - Üst kaynak: [Alt Bölüm 8-B Sistem Uyumu Sertifikasyonu Değerlendirmesi](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - Birlikte okuyun:
-  - [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [Basamaklı Arıza](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [Maddi Etki](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); ve
-  - [Bağımlılık](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [Risk](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [Basamaklı Arıza](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [Maddi Etki](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); ve
+  - [Bağımlılık](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 

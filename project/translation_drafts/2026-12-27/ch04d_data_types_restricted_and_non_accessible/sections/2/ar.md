@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
 - المصدر الأعلى: [المادة VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*ملكية العقل الذاتية*).
-- اقرأ مع: [**Def.C2** (*الخصوصية المعلوماتية* — رأس العنقود النظير)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- اقرأ مع: [**Def.C2** (*الخصوصية المعلوماتية* — رأس العنقود النظير)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -26,9 +26,9 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الركائز التي يخدمها هذا الملف:
-    - [المشاركة](definitions/apex_participation_leg.md#participation): المشاركة.
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يمكن إسناد كل استخدام للبيانات إلى فاعل محدد.
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): القيود محددة المدة وقابلة للتدقيق.
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): المشاركة.
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يمكن إسناد كل استخدام للبيانات إلى فاعل محدد.
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): القيود محددة المدة وقابلة للتدقيق.
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): تظل للكائنات السيطرة على هويتها وبياناتها.
     - [الاستمرارية](core_00.000_preamble.md#continuity): تبقى البيانات الحاسمة للاستمرارية بعد انتهاء الخدمة أو تغيرها.

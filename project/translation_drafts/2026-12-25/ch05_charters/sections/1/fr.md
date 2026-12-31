@@ -26,7 +26,7 @@
 
 Trois chapitres forment une seule chaîne:
 
-- indique ce qu’une partie constituée affirme faire et qui peut occuper chaque siège lorsqu’elle agit ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- indique ce qu’une partie constituée affirme faire et qui peut occuper chaque siège lorsqu’elle agit ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - indique comment ces sièges doivent rester séparés ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - certifie un système et, séparément, une institution, chacun constituant un acte contraignant utilisant les sièges. Il renvoie ses constatations à la charte de système ou institutionnelle. ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

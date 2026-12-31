@@ -16,9 +16,9 @@
 <details>
 <summary><strong>संदर्भ</strong></summary>
 
-- [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
-- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) · [O](definitions/forums_and_routing.md#defa24-essential-record) · [M](definitions/forums_and_routing.md#essential-record-a) · [A](definitions/forums_and_routing.md#essential-record-a) · [C](definitions/forums_and_routing.md#essential-record-c)
-- [लेखापरीक्षणक्षमता](definitions/transparency_and_audit.md#defo11-auditability) · [लेखापरीक्षणक्षमता](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
+- [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [M](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-c)
+- [लेखापरीक्षणक्षमता](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [लेखापरीक्षणक्षमता](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *सुरक्षा, गुप्तवार्ता, प्रतिहेरगिरी, बल किंवा स्वायत्त सक्तीच्या प्रत्येक वापराचा अधिकृत कृती अभिलेख काय झाले, कोणी मंजूर केले, आव्हान कसे द्यावे आणि मुदत कधी संपते हे दाखवतो. आवश्यक अभिलेखांच्या अनेक प्रदेशांत प्रती असतात. आणीबाणी क्रम बदलते, गोपनीयता प्रवेश मर्यादित करते आणि कर्त्याच्या नोंदी अभिलेखाची जागा घेत नाहीत.*
 
-XXVI व XXVII मधील अपवादात्मक अधिकारांचा वापर मंजूर करणे, करणे, वाढवणे किंवा थांबवणे यावरील प्रत्येक निर्णय भौतिकदृष्ट्या बंधनकारक कृती आहे. पाळत किंवा गुप्त संकलन आदेश, प्रतिहेरगिरी तपास सुरू करणे किंवा वाढवणे, तैनाती किंवा बलप्रयोग आणि स्वायत्त प्राणघातक प्रणाली वा सक्तीची साधने वापरणे यात येते. प्रत्येक अभिलेख अध्याय सहा §9 ची किमान अट पूर्ण करून दाखवेल: [कृती अभिलेख](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
+XXVI व XXVII मधील अपवादात्मक अधिकारांचा वापर मंजूर करणे, करणे, वाढवणे किंवा थांबवणे यावरील प्रत्येक निर्णय भौतिकदृष्ट्या बंधनकारक कृती आहे. पाळत किंवा गुप्त संकलन आदेश, प्रतिहेरगिरी तपास सुरू करणे किंवा वाढवणे, तैनाती किंवा बलप्रयोग आणि स्वायत्त प्राणघातक प्रणाली वा सक्तीची साधने वापरणे यात येते. प्रत्येक अभिलेख अध्याय सहा §9 ची किमान अट पूर्ण करून दाखवेल: [कृती अभिलेख](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 
 - काय केले, त्याची व्याप्ती आणि परवानगीचा अधिकार;
 - कोणी मागणी केली, कोणी स्वतंत्रपणे कोणत्या आधारावर मंजुरी दिली आणि अभिलेख कोण राखतो;
@@ -35,7 +35,7 @@ XXVI व XXVII मधील अपवादात्मक अधिकारा
 
 विद्यमान अधिकृत अभिलेखात सर्व असल्यास वेगळी प्रत आवश्यक नाही.
 
-आवश्यक अभिलेख: स्वतंत्र रक्षकांकडे वेगवेगळ्या प्रदेशांत भौतिक प्रती असाव्यात, जेणेकरून एक आपत्ती, जप्ती, कायदेशीर आदेश किंवा ताबा तो मिटवू शकणार नाही. गोपनीयता व प्रवेशमर्यादा पाळाव्यात. [आवश्यक अभिलेख](definitions/forums_and_routing.md#defa24-essential-record)
+आवश्यक अभिलेख: स्वतंत्र रक्षकांकडे वेगवेगळ्या प्रदेशांत भौतिक प्रती असाव्यात, जेणेकरून एक आपत्ती, जप्ती, कायदेशीर आदेश किंवा ताबा तो मिटवू शकणार नाही. गोपनीयता व प्रवेशमर्यादा पाळाव्यात. [आवश्यक अभिलेख](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
 
 आणीबाणी क्रम बदलते: अध्याय सहा §8 व अध्याय सोळा §5.1 नुसार मंजुरीपूर्वी कृती झाल्यास कारण, व्याप्ती, सुरुवात व समाप्ती तात्काळ किंवा भौतिकदृष्ट्या शक्य होताच नोंदवावी. पुढे चालू ठेवण्याची स्वतंत्र मंजुरीही नोंदवावी. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 

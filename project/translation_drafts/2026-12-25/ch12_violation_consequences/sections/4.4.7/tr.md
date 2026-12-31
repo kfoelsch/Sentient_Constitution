@@ -15,7 +15,7 @@ Kapasite kısıtlaması, doğrulanmış ihlali gerçekleştirmek için kullanıl
 **Kapasite kısıtlaması ne zaman bağlanır:**
 
 - **Tespit:** adı geçen kapasitenin kullanımının ihlalin parçası olduğu doğrulanmış ihlal tespiti. Kapasiteye sahip olmak veya kullanabilmek asla tespit değildir ([§4.1.2 Kısıtlama neye bağlanır](#412-what-a-lock-attaches-to)).
-- **Her alt tabakada aynı koşullar:** kısıtlama kapasiteyle tanımlanır ve onu kullanabilen her varlığa aynı uygulanır. **VI-C Maddesi** (*Ayrımcılık Yapmama*) uyarınca [Alt Tabaka Sınıfı](definitions/sentience_and_personhood.md#substrate-class), türeme veya köken nedeniyle bağlanmaz.
+- **Her alt tabakada aynı koşullar:** kısıtlama kapasiteyle tanımlanır ve onu kullanabilen her varlığa aynı uygulanır. **VI-C Maddesi** (*Ayrımcılık Yapmama*) uyarınca [Alt Tabaka Sınıfı](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class), türeme veya köken nedeniyle bağlanmaz.
 - <a id="body-and-mind-limit"></a>**Beden ve zihin sınırı:** kapasite kısıtlaması yalnızca tesis, hizmet, araç, erişim, kaynak, rol ve yetkilendirme gibi dış araçları reddederek veya koşullara bağlayarak uygulanır. Asla şunları yetkilendirmez:
   - varlığın bedenine veya zihnine müdahaleyi;
   - belleği, değerleri veya durum taşıyan diğer bileşenleri silmeyi, üzerine yazmayı ya da değiştirmeyi; veya

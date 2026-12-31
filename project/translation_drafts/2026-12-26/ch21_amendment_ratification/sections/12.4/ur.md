@@ -12,7 +12,7 @@
 
 - سابقہ حوالے: [§12.2](#122-adoption-document) اختیار کی دستاویز.
 - [آرٹیکل XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*مرحلہ وار اختیار اور حقوق کی کم از کم حدود کا تسلسل*) (اختیار کی منتقلی کے ریکارڈ کے مندرجات اور آخری دروازہ)؛ [باب سیزدہم §3.4 اختیار کنندگان اور اعتماد کی سطحوں میں دربان کی جانچ](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4)۔
-- ساتھ پڑھیں: [اختیار کی منتقلی کا ریکارڈ](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) اور [اختیار کا منشور](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- ساتھ پڑھیں: [اختیار کی منتقلی کا ریکارڈ](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) اور [اختیار کا منشور](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
 <br>

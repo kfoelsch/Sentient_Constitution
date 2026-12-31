@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [आनुपातिकता](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [आनुपातिकता](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [राज्यहीनता का निषेध](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [राज्यहीनता का निषेध](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [आनुपातिकता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [आनुपातिकता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [राज्यहीनता का निषेध](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [राज्यहीनता का निषेध](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@
 
 - **आपातकाल:** अध्याय सोलह §5.1 के अनुसार समय सीमा, व्यक्तिगत आधार, अनुपातिक समीक्षा और बहाली आवश्यक हैं। सीमा-सुरक्षा या क्षमता के सामान्य दावे टिकाऊ प्रतिबंध उचित नहीं ठहराते। आवश्यकता और अनुपातिकता स्वतंत्र रूप से सिद्ध और दर्ज होनी चाहिए।
 
-- **परोक्ष इनकार निषिद्ध:** प्रशासनिक और आवंटन व्यवस्थाओं का मूल्यांकन वास्तविक प्रभाव से होगा। थकाने वाली देरी, चेतन सत्ताओं के बहिष्कार-निषेध के विरुद्ध प्रमाणपत्र से बहिष्कार और असमान सेवाओं की ओर भेजना अस्वीकार्य है। [चेतन सत्ताओं का गैर-बहिष्कार](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **परोक्ष इनकार निषिद्ध:** प्रशासनिक और आवंटन व्यवस्थाओं का मूल्यांकन वास्तविक प्रभाव से होगा। थकाने वाली देरी, चेतन सत्ताओं के बहिष्कार-निषेध के विरुद्ध प्रमाणपत्र से बहिष्कार और असमान सेवाओं की ओर भेजना अस्वीकार्य है। [चेतन सत्ताओं का गैर-बहिष्कार](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

@@ -24,8 +24,8 @@
   - **انتظار برای اختیار ماهوی جدید:** نهادی که تصمیم به پذیرش اختیار ماهوی جدید می‌گیرد، پیش از اعمال آن طبق [زیربخش 9-F §4.2.2 گواهی دوباره برای اختیار مادی جدید](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) منتظر می‌ماند تا گواهی مجدد آن اختیار را مجاز کند. **ماده XIII-C** (*گواهی مجدد برای اختیار ماهوی جدید*) این انتظار را بیان می‌کند. این یکی از سه دروازه محدود و مانع تشکیل یا فعالیت نیست. فقط به اختیار جدید مربوط است و دیگر کارها ادامه می‌یابد. شکل [زیربخش 9-F §4.2.2 گواهی دوباره برای اختیار مادی جدید](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) مراحل را خلاصه می‌کند.
 - **بدون راه پشتی:**
   - **راه پشتی وجود ندارد:** هیچ‌چیز در این فصل را نباید مجمع، پذیرنده یا نهادی مستقر به‌عنوان آستانهٔ مجوزدهی به کار ببرد که بنیان‌گذاران را کنار بزند یا از نهادهای مستقر حمایت کند. چنین کاری [ماده XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*تشکیل نهاد و ایجاد کسب‌وکار*) را بی‌اثر می‌کند.
-    - [بار اجتناب‌پذیر](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) بر هزینهٔ فرایند حاکم است.
-    - [حکمرانی مقیاس‌بندی‌شده برحسب طبقه‌بندی](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) بر عمق آن حاکم است.
+    - [بار اجتناب‌پذیر](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) بر هزینهٔ فرایند حاکم است.
+    - [حکمرانی مقیاس‌بندی‌شده برحسب طبقه‌بندی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) بر عمق آن حاکم است.
     - انتظار برای اختیار مادی جدید، با شرایط یکسان بر هر نهادی از همان کلاس اعمال می‌شود و فقط به اختیاری مربوط است که از پیش برای دیگران مادی باشد.
 
 دروازهٔ آغاز به کار سیستم‌ها جداست و در اختیار خودشان می‌ماند. طبق [زیربخش 8-D §4.1 مجوز آغاز به کار](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate)، هر سیستم جدید یا توسعهٔ مادی آن، صرف‌نظر از وضعیت نهاد، فقط با گواهی خود آغاز به کار می‌کند.

@@ -19,7 +19,7 @@ Aturan lengkap dengan contoh yang dikerjakan terdapat dalam [Subkor 10-A §6 Cat
   - **Kelompok tidak diperlukan:** Makhluk berkesadaran yang bertindak sendiri dapat meminta catatan kontribusinya, dan kelompok tanpa piagam atau yang bukan Institusi tidak menghalangi anggotanya.
 - **Masukan dan posisi:**
   - **Bahan sendiri adalah masukan:** Uraian, log, dan foto penggugat serta pernyataan anggota mengenai bagian kerja anggota lain merupakan masukan, bukan verifikasi.
-  - **Posisi tetap terpisah:** Tidak seorang pun memverifikasi sekaligus memegang catatan yang sama. Kedua posisi tidak boleh dipegang penggugat atau pihak dalam [Garis Kendali Material](definitions/governance_architecture.md#defa-s48-material-control-line) pihak tersebut. Ini juga berlaku bagi catatan pelanggaran informal.
+  - **Posisi tetap terpisah:** Tidak seorang pun memverifikasi sekaligus memegang catatan yang sama. Kedua posisi tidak boleh dipegang penggugat atau pihak dalam [Garis Kendali Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) pihak tersebut. Ini juga berlaku bagi catatan pelanggaran informal.
 - **Batasan:**
   - **Tanpa penghalang institusi formal:** Jika badan independen yang mengandalkan tersedia, meminta verifikasi institusi formal yang tidak terjangkau kelompok informal merupakan pola penjagaan gerbang sewenang-wenang dalam [Bab Sebelas §3.2 Hambatan dan Izin Kompetensi](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
   - **Diam tetap bawaan:** Semua ini tidak mewajibkan adanya catatan. Menurut [§4.2 Diam adalah Bawaan](#42-silence-is-the-default), pekerjaan informal tidak dicatat hanya karena dapat dicatat dan pemisahan tugas mengikat setelah catatan diminta.

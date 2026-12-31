@@ -50,8 +50,8 @@
 - **प्रवर्तन और संरक्षण:**
   - नागरिक प्रवर्तन;
   - सुरक्षात्मक कार्रवाई;
-  - [साक्ष्य संरक्षण](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [साक्ष्य संरक्षण](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **उपचार, ताले और समकक्ष:**
-  - उपचार की तलाश, प्रदान करना या प्रवर्तन ([प्रतिकार प्रणाली](definitions/accountability_and_redress.md#remedy-system));
-  - [स्थिति अवरोध](definitions/standing.md#defa311-standing-lock) का संलग्नकरण या प्रवर्तन; या
+  - उपचार की तलाश, प्रदान करना या प्रवर्तन ([प्रतिकार प्रणाली](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [स्थिति अवरोध](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) का संलग्नकरण या प्रवर्तन; या
   - तुलनीय जवाबदेही कार्रवाई।

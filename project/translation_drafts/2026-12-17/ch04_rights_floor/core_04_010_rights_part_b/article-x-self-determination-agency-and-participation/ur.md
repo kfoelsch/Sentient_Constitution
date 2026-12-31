@@ -15,7 +15,7 @@
   - **VII-B:** ذہن پر خود اختیاری
 - **ضمیر، اظہار اور انجمن:** یہ دفعات مل کر اختیار کو بیرونی صورت دیتی ہیں — **XI** (*ضمیر، اظہار، خاموشی اور صحافت*), **XII** (*اجتماع، انجمن اور تعاونی تعامل*), **XIII** (*ادارہ سازی، اختیار اور عمل*).
 - **فریقِ متاثرہ اور ووٹ کے حقوق:** **آرٹیکل XII** (*نظامی شرکت، نمائندگی اور منصفانہ عمل میں فریقِ متاثرہ کی شرکت*) شعبہ جاتی حکمرانی کے لیے اس آرٹیکل میں فریقِ متاثرہ کی شرکت اور بنیادی ووٹ کی بنیادوں کو آگے بڑھاتا ہے، اجازت کی سطح پر مساوی وزن کے اصولوں کی جگہ لیے بغیر۔
-- **باب سوم کی تعریفیں:** [خود ارادیت](definitions/agency_consent_expression.md#defp44-self-determination) اور [نگرانی کی حد](definitions/privacy_and_information.md#defc24-surveillance-boundary) باب سوم میں متعین ہیں۔
+- **باب سوم کی تعریفیں:** [خود ارادیت](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) اور [نگرانی کی حد](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) باب سوم میں متعین ہیں۔
 
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
@@ -26,10 +26,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · جائزہ · تعمیل</span></strong></summary>
 
-- [خود ارادیت](definitions/agency_consent_expression.md#defp44-self-determination) · [O](definitions/agency_consent_expression.md#defp44-self-determination) · [M](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/agency_consent_expression.md#self-determination-constitutional-c)
-- [نگرانی کی حد](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/privacy_and_information.md#surveillance-boundary-a) · [A](definitions/privacy_and_information.md#surveillance-boundary-a) · [C](definitions/privacy_and_information.md#surveillance-boundary-c)
-- [حفاظت (آئینی پابندی)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/safety_resilience_emergency.md#safety-constraint-c)
-- [علمی سالمیت](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [خود ارادیت](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [M](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-c)
+- [نگرانی کی حد](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-c)
+- [حفاظت (آئینی پابندی)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-c)
+- [علمی سالمیت](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 </details>
 
 <br>

@@ -13,9 +13,9 @@
 
 - في المنبع: [الفصل الثامن اعتماد مواءمة النظام](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000)؛ [القسم الفرعي 8-B تقييم اعتماد مواءمة النظام](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - يُقرأ مع:
-  - [المخاطر](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [الأثر الجوهري](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [الاعتماد](definitions/efficiency_capacity_dependency.md#defc-s32-dependency)؛ و
+  - [المخاطر](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [الأثر الجوهري](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [الاعتماد](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency)؛ و
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*آلية تصنيف الأنظمة*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - يطبق [الفصل الثامن اعتماد مواءمة النظام](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) و[القسم الفرعي 8-B — اعتماد مواءمة النظام — التقييم](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) تصنيف الأنظمة على الاعتماد والمراجعة.
 - يختص [التعريفات الأساسية للفصل الثالث](core_03.000_definitions_home.md#chapter-three-foundational-definitions) بالتعريفات المعتمدة لـ*المخاطر* و*الأثر الجوهري* و*الاعتماد*، ويختص هذا القسم الفرعي بكيفية تصنيف الأنظمة باستخدام تلك المعاني.
-- يختص [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*آلية تصنيف الأنظمة*) بإجراءات تسجيل التصنيف والإفصاح عنه وتدقيقه والطعن فيه. ويحدد §9 (*إجراء الطعن المبسط في التصنيف*) كيفية سير الطعن بشأن [الأهمية الخاصة بالمجال](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) في هذا المسار.
+- يختص [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*آلية تصنيف الأنظمة*) بإجراءات تسجيل التصنيف والإفصاح عنه وتدقيقه والطعن فيه. ويحدد §9 (*إجراء الطعن المبسط في التصنيف*) كيفية سير الطعن بشأن [الأهمية الخاصة بالمجال](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) في هذا المسار.
 - يختص [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*رعاية الأنظمة الحرجة*) بالتزامات الأمناء. ويقرر [القسم الفرعي 9-A §6 التصنيف بصفة أمين](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) من يكون أمينًا.
 
 **نطاق القسم الفرعي:** يشمل هذا القسم:

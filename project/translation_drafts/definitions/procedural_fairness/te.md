@@ -12,15 +12,15 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
 
 - ఎగువ ఆధారాలు: [రెండవ అధ్యాయం §3.1 న్యాయం](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — [రెండవ అధ్యాయం §3.1.3 న్యాయమైన వ్యవహారం](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
 - దిగువ సంబంధాలు: [12. రాజ్యాంగ విరోధ పరిష్కార ప్రక్రియ](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) మరియు [రెండవ అధ్యాయం §12.1.5 హక్కుల విరోధ నిర్ణయ పరీక్ష](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) — ప్రక్రియ, కారణాలు, సమీక్ష హక్కుల విరోధ పరిష్కార సమగ్రతను కాపాడతాయి.
-- గుంపు భాగం: [ఆధారిత సమూహం సారభూత, ప్రక్రియాత్మక న్యాయం](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- గుంపు భాగం: [ఆధారిత సమూహం సారభూత, ప్రక్రియాత్మక న్యాయం](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - కలిపి చదవండి:
-  - [తగిన ప్రక్రియ](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process),
-  - [సవాలు చేయగలగడం](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [జవాబుదారీతనం](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
-  - [తనిఖీ చేయగలగడం](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [తీర్పు మరియు వివాద పరిష్కారం](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [పరిహారం, సవరణ](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation), మరియు
-  - [సారభూత న్యాయం](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness).
+  - [తగిన ప్రక్రియ](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s18-due-process),
+  - [సవాలు చేయగలగడం](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [జవాబుదారీతనం](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability),
+  - [తనిఖీ చేయగలగడం](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [తీర్పు మరియు వివాద పరిష్కారం](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
+  - [పరిహారం, సవరణ](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation), మరియు
+  - [సారభూత న్యాయం](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness).
 
 </details>
 
@@ -35,21 +35,21 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
     - **నియమం:** సందర్భంలో హక్కులను గణనీయంగా ప్రభావితం చేసే నిర్ణయాలకు అవసరమైన ప్రక్రియను అమలు చేయండి.
     - **రక్షణ వాదం కాదు:** అవసరమైన రక్షణలు విఫలమైతే అధికారికంగా నమోదైన ప్రక్రియ న్యాయాన్ని నిరూపించదు.
   - **పరిధి వెలుపల:**
-    - ఫలితాల పోలిక మాత్రమే అయిన [సారభూత న్యాయం](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness); లేదా
+    - ఫలితాల పోలిక మాత్రమే అయిన [సారభూత న్యాయం](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness); లేదా
     - హక్కులను గణనీయంగా ప్రభావితం చేసే నిర్ణయం వెలుపల సాధారణ మర్యాద సంభాషణ.
 
 <a id="procedural-fairness-constitutional-a"></a>
 
 - **ప్రధాన కొలత**
-  - **పాల్గొనడం కొలత కుటుంబం:** [పాల్గొనడం కొలత కుటుంబం](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — ప్రభావిత చైతన్య జీవులు స్వరం, ప్రాప్యత, నిజాయితీ చర్చ, నేర్చుకోవడం, గోప్యత ద్వారా న్యాయంగా పాల్గొనగలరా? ఆచరణలో నిర్ణయం అర్థం చేసుకుని, సవాలు చేసి, సమీక్ష పొందగలరా చూడండి.
+  - **పాల్గొనడం కొలత కుటుంబం:** [పాల్గొనడం కొలత కుటుంబం](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) — ప్రభావిత చైతన్య జీవులు స్వరం, ప్రాప్యత, నిజాయితీ చర్చ, నేర్చుకోవడం, గోప్యత ద్వారా న్యాయంగా పాల్గొనగలరా? ఆచరణలో నిర్ణయం అర్థం చేసుకుని, సవాలు చేసి, సమీక్ష పొందగలరా చూడండి.
 
     **ప్రధాన అంచనా:** ఆ నిర్ణయంలో ఆ సామర్థ్యాలు ఆచరణలో ఉన్నాయా అంచనా వేయండి.
 
   - **ద్వితీయ కొలత:** అధికారిక దశలు ఉన్నా ఈ అంశాలు న్యాయమైన ప్రక్రియను దెబ్బతీయగలవు.
-    - [సారభూత న్యాయం](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness)
-    - [సవాలు చేయగలగడం](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)
-    - [తగిన ప్రక్రియ](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process)
-    - [తనిఖీ చేయగలగడం](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability)
+    - [సారభూత న్యాయం](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)
+    - [సవాలు చేయగలగడం](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)
+    - [తగిన ప్రక్రియ](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s18-due-process)
+    - [తనిఖీ చేయగలగడం](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability)
 
     **ద్వితీయ అంచనా:** గణనీయ ప్రభావం, అత్యవసరం, ఆధారపడటం, ప్రమాదం, తిరగదోడగలగడం మేరకు ప్రక్రియను సర్దండి. అత్యవసర లేదా సాధ్యత పరిమితులు సమర్థిత మేరకే సమయం లేదా రూపం మార్చగలవు. అవసరమైన తదుపరి సమీక్ష, కారణాలు, పునరుద్ధరణను నిలపండి.
 

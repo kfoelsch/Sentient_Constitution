@@ -28,11 +28,11 @@
   - **سحب يستطيع الجميع فحصه:** يدير مكتب الانتخابات السحب وفق [Subcore 7-A §8 Public Draws](subcore_07.010_electoral_office.md#8-public-draws) بمصدر عشوائية عام. وتنشر الطريقة والمدخلات قبل السحب ليتمكن أي شخص من إعادة إنتاج النتيجة.
 - **المساءلة والتمثيل:**
   - **المساءلة عن الولاية:** لا يواجه الأعضاء المختارون بالقرعة إعادة انتخاب للهيئة الأوسع، لذا توفر الآلية كل ما يلي:
-    - يسجل صوت كل عضو على كل [materially binding act](definitions/governance_architecture.md#defa-s33-materially-binding-act) في سجل فعله؛
+    - يسجل صوت كل عضو على كل [materially binding act](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) في سجل فعله؛
     - تراجع أفعال كل عضو في نهاية الولاية جهة مستقلة عن الهيئة الأوسع، وتنشر المراجعة؛ و
     - يتاح العزل لسبب وفق [Subcore 18-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
   - **الفئات المتأثرة:** إذا ترك السحب فئة متأثرة جوهريًا بلا مسار التمثيل الذي تتطلبه [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*مشاركة أصحاب المصلحة في النظام وتمثيلهم*) لقرار عالي الأثر، تضيف الآلية مسارًا بطبقة أخرى أو مقاعد محجوزة أو مسار منشور آخر.
-  - **الاتصال في جمعية دائمة:** إذا جلست الهيئة الأوسع كجمعية دائمة، ينطبق حظر الاتصال الخاص في [§4 Published Integrity Rules](#4-published-integrity-rules) على اتصال [**interested party**](definitions/governance_architecture.md#defa-s46-interested-party). يجوز لعضو المجتمع المفوض الاتصال بعضو مختار بصفته الخاصة، ويسجل الاتصال في سجل الإحاطة المفتوح. وتطبق كل أرضية أخرى في [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*حدود الاتصال المؤثر والضغط على المسؤولين*) بأشد صورها.
+  - **الاتصال في جمعية دائمة:** إذا جلست الهيئة الأوسع كجمعية دائمة، ينطبق حظر الاتصال الخاص في [§4 Published Integrity Rules](#4-published-integrity-rules) على اتصال [**interested party**](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party). يجوز لعضو المجتمع المفوض الاتصال بعضو مختار بصفته الخاصة، ويسجل الاتصال في سجل الإحاطة المفتوح. وتطبق كل أرضية أخرى في [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*حدود الاتصال المؤثر والضغط على المسؤولين*) بأشد صورها.
 
 ---
 

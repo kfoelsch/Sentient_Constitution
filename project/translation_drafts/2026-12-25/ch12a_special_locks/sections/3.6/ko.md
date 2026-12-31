@@ -35,7 +35,7 @@
 - **제한 대상 경로:**
   - 해산된 인가 당사자를 어떤 이름이나 형태로든 재구성·부활·재등록·운영하는 것,
   - 그 후계자·통제 법인 및 같은 권력 중심 아래 동일 활동을 이어가는 명의인·위장·대리 보유 법인, 그리고
-  - [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 공통 통제 검증에 따라 이들 중 하나와 단일 운영인 운영 당사자. 이는 해산된 운영의 지속으로, 다음 중 하나로 입증된다.
+  - [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 공통 통제 검증에 따라 이들 중 하나와 단일 운영인 운영 당사자. 이는 해산된 운영의 지속으로, 다음 중 하나로 입증된다.
     - 동일 지성체·직위·운영 당사자가 새 운영을 지휘하거나 번복할 수 있고 해산된 운영도 지휘하거나 번복할 수 있었던 경우, 또는
     - 새 운영이 해산된 운영과 같은 활동을 하나의 서비스 일부로 수행하는 경우.
   - 제한은 명칭이 아닌 활동과 통제를 따른다. 이름·형태·소재지·보유자를 바꾸어도 법인은 제한에서 벗어나지 않는다([제13장 §5.4 회피 방지와 실질 권한](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).

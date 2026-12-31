@@ -18,9 +18,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義（O・M・A・C）</span></strong></summary>
 
-- [争訟可能性](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [凍結](definitions/accountability_and_redress.md#defa-s112-freeze) · [O](definitions/accountability_and_redress.md#defa-s112-freeze) · [M](definitions/accountability_and_redress.md#freeze-a) · [A](definitions/accountability_and_redress.md#freeze-a) · [C](definitions/accountability_and_redress.md#freeze-c)
-- [暫定保留](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
+- [争訟可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [凍結](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#freeze-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#freeze-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#freeze-c)
+- [暫定保留](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-c)
 
 </details>
 
@@ -33,8 +33,8 @@
 - **フォーラムによる監督と記録への異議申立て：** 監督を担う[第十五章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)のフォーラムは、[サブコア10-B §4.7 フォーラム境界](subcore_10.020_standing_assessment.md#47-forum-boundary)が定める規則により、次を行える。
   - サブコア3-Aから3-Cに基づき事実が検証されたとき、[サブコア10-B §6.1 最低限の記録内容](subcore_10.020_standing_assessment.md#61-minimum-record-contents)に従って地位記録を**開設、更新、訂正**する。
   - 異議申立てを受けた不適切な記録を**無効化**する。
-  - 重大な不正確さを示す実質的証拠がある争訟中の地位記録について、[第十五章§5.5 地位記録への異議](core_15.000_forum.md#55-contests-of-standing-records)および[凍結](definitions/accountability_and_redress.md#defa-s112-freeze)に基づく審査結果が出るまで、依拠を**凍結（一時停止）**する。
-  - 事件が係属中で安全、完全性、公正な手続のために必要な場合、[第十六章§4 指定sentientの経路に対する暫定保留](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)に基づき、制限付き経路の[暫定保留](definitions/accountability_and_redress.md#defa-s113-interim-hold)を命じる。
+  - 重大な不正確さを示す実質的証拠がある争訟中の地位記録について、[第十五章§5.5 地位記録への異議](core_15.000_forum.md#55-contests-of-standing-records)および[凍結](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze)に基づく審査結果が出るまで、依拠を**凍結（一時停止）**する。
+  - 事件が係属中で安全、完全性、公正な手続のために必要な場合、[第十六章§4 指定sentientの経路に対する暫定保留](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)に基づき、制限付き経路の[暫定保留](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)を命じる。
   - 地位記録を検証するために必要な主要事実について、独立した調査経路を通じて調査を**指示**する。
   - 事件の証拠開示により制度的または組織的な不遵守の信頼できる根拠が判明した場合、システムまたは機関への調査を**開始**する。
   - 専門的な技術検証が必要なとき、技術上の論点を[技術フォーラム](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)に**委任**する。

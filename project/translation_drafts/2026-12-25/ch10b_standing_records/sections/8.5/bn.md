@@ -11,9 +11,9 @@
 
 অবস্থান নথি প্রথমে তা রাখা ব্যবস্থার চেয়ে বেশি দিন থাকে এবং যে সত্তাকে নিয়ে নথি তাঁর নিজের কাছে তা রাখার স্বার্থ আছে।
 
-- **উচ্চ স্তরের অবস্থান নথি অপরিহার্য নথি:** অবদান বা লঙ্ঘন অক্ষে স্তর 5 বা তার ওপরে থাকা নথি ([উপমূল 10-D §6.1 সারণি 1 — স্তরের প্রদর্শন লেবেল](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) একটি [Essential Record](definitions/forums_and_routing.md#defa24-essential-record)।
+- **উচ্চ স্তরের অবস্থান নথি অপরিহার্য নথি:** অবদান বা লঙ্ঘন অক্ষে স্তর 5 বা তার ওপরে থাকা নথি ([উপমূল 10-D §6.1 সারণি 1 — স্তরের প্রদর্শন লেবেল](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) একটি [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)।
   - **কখন:** স্তর 5 বা তার ওপরে থাকা প্রতিটি সংস্করণের ভৌত ব্যাকআপ হেফাজতকারী ব্যবস্থা করেন, প্রথম স্তর নির্ধারণকারী সংস্করণ থেকে ([§6.4 সংস্করণ ব্যবস্থাপনা](#64-versioning))। নিয়ম অনুসারে ব্যবস্থা তা করে, পৃথক অনুরোধ লাগে না।
-  - **কোথায়:** [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) অনুসারে অপরিহার্য নথির ভৌত ব্যাকআপ ভিন্ন অঞ্চলে অন্তত তিনটি পৃথক স্থানে পৃথক হেফাজতকারীর কাছে থাকে। নথির হেফাজতকারী বা বিষয় বা হেফাজতকারীর [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)-এর কেউ তা রাখেন না ([§7.4 নিজের নথির হেফাজত নয়](#74-no-self-custody))।
+  - **কোথায়:** [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) অনুসারে অপরিহার্য নথির ভৌত ব্যাকআপ ভিন্ন অঞ্চলে অন্তত তিনটি পৃথক স্থানে পৃথক হেফাজতকারীর কাছে থাকে। নথির হেফাজতকারী বা বিষয় বা হেফাজতকারীর [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)-এর কেউ তা রাখেন না ([§7.4 নিজের নথির হেফাজত নয়](#74-no-self-custody))।
   - **যা অপরিবর্তিত:** [§7.3 নথির হেফাজতকারী](#73-record-custodian) অনুসারে হেফাজতকারী কার্যকর নথি রাখেন। শুধু ব্যাকআপ অন্যত্র থাকে।
 - **অনুরোধে প্রত্যয়িত অনুলিপি:** যেকোনো সত্তা যেকোনো স্তরে নিজের প্রতিটি অবস্থান নথির প্রত্যয়িত ভৌত অনুলিপি চাইতে পারেন।
   - **অনুলিপি ও ব্যয়:**

@@ -25,9 +25,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলের সংশ্লিষ্ট স্তম্ভগুলো
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিটি বিধিনিষেধ কেবল যাচাইকৃত লঙ্ঘনের অনুসন্ধানে যুক্ত হয় এবং কীসে তা ওঠে বলে;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): প্রতিটি বিধিনিষেধ যে সংস্থার অখণ্ডতা রক্ষা করে তার বাইরে পর্যালোচিত হয়;
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): কোনো বিধিনিষেধ বক্তব্য, শুনানি বা আপত্তি ও প্রতিকারের পথ বন্ধ করে না;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিটি বিধিনিষেধ কেবল যাচাইকৃত লঙ্ঘনের অনুসন্ধানে যুক্ত হয় এবং কীসে তা ওঠে বলে;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): প্রতিটি বিধিনিষেধ যে সংস্থার অখণ্ডতা রক্ষা করে তার বাইরে পর্যালোচিত হয়;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): কোনো বিধিনিষেধ বক্তব্য, শুনানি বা আপত্তি ও প্রতিকারের পথ বন্ধ করে না;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইলের সেবাধীন দুটি লক্ষ্য
     - [বিকাশ](core_00.000_preamble.md#flourishing): একই ক্ষতির পুনরাবৃত্তি থেকে নির্ভরশীল, অংশীজন ও জনসাধারণের সুরক্ষা;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): নাম বদল বা প্রতিনিধির মাধ্যমে ফোরাম, সনদ ও বিলুপ্তির আদেশ ব্যর্থ করা যায় না;

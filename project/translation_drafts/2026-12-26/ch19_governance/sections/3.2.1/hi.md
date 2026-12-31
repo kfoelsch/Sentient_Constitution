@@ -10,7 +10,7 @@
 
 [§3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](#323-contested-selection-opposition-protection-and-peaceful-succession) की लोकतांत्रिक संस्थागत न्यूनतम जाँच हर प्राधिकरण और रचना पर लागू है:
 
-- ये जाँच [**Foundational Constitutional Choice**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (अध्याय तीन (मूलभूत परिभाषाएँ)) और विधि के दायरे के हर अन्य प्राधिकरण कार्य पर लागू हैं।
+- ये जाँच [**Foundational Constitutional Choice**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (अध्याय तीन (मूलभूत परिभाषाएँ)) और विधि के दायरे के हर अन्य प्राधिकरण कार्य पर लागू हैं।
 - ये जाँच **विधि-तटस्थ** हैं, किसी एक शासन प्रकार को अनिवार्य नहीं करतीं और प्रतिनिधि, लॉट, संघीय अनुमोदन, **संधि, समझौता या संवैधानिक चार्टर** तथा मिश्रित रचनाओं पर लागू हैं।
 - सत्ता में बैठे लोगों से असहमति या शांतिपूर्ण विरोध, जिसे **अनुच्छेद XII-A** (*सभा, असहमति और शांतिपूर्ण विरोध*) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) बचाता है, किसी की शासन भागीदारी न छीने। इससे:
     - शासन में मतदान, पद के लिए खड़े होने, पद रखने, मंच पर सेवा या वापसी मतदान में भाग लेने का अधिकार घटाए; या

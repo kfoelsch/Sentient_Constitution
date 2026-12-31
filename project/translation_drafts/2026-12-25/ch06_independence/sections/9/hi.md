@@ -14,17 +14,17 @@
 
 - पूर्ववर्ती:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [वस्तुतः बाध्यकारी अधिनियम अभिलेख](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [उत्तरदायी कार्रवाई](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [आरोपण अखंडता](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [अभिलेख की अखंडता](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [वस्तुतः बाध्यकारी अधिनियम अभिलेख](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [उत्तरदायी कार्रवाई](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [आरोपण अखंडता](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [अभिलेख की अखंडता](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - परवर्ती: [CS-19.305 §10 निरीक्षण योग्य उत्तरदायी कार्रवाई](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — साझा पद नियम](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*मशीन से जाँचा जा सकने वाला मूल रूप, प्रक्रिया का सहायक, दूसरी परिभाषा नहीं*).
 - साथ पढ़ें: [§5 गलत-आसन मार्ग-निर्देशन](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *सरल शब्दों में: हर वस्तुतः बाध्यकारी अधिनियम का अधिनियम अभिलेख दिखाए कि क्या हुआ, हर आसन पर कौन था, क्या निर्णय लिया गया और चुनौती कहाँ भेजी जाए।*
 
-हर भौतिक रूप से बाध्यकारी कार्य के लिए पहचान योग्य [भौतिक रूप से बाध्यकारी कार्य का अभिलेख](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) (**कार्य अभिलेख**) होना आवश्यक है। कार्य अभिलेख एक लागू प्रक्रिया-विशिष्ट आधिकारिक अभिलेख में या आरोपण योग्य और अखंडता-संरक्षित परस्पर जुड़े आधिकारिक अभिलेखों के समूह में हो सकता है। यदि मौजूदा आधिकारिक अभिलेख या लिंक्ड समूह सभी आवश्यक तत्वों को स्पष्ट रूप से पहचानता है, उनके लिंक और संस्करण इतिहास सुरक्षित रखता है, और अधिकृत आधिकारिक अभिलेख-पथ से उपलब्ध रहता है, तो अलग डुप्लिकेट दस्तावेज़ आवश्यक नहीं है।
+हर भौतिक रूप से बाध्यकारी कार्य के लिए पहचान योग्य [भौतिक रूप से बाध्यकारी कार्य का अभिलेख](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) (**कार्य अभिलेख**) होना आवश्यक है। कार्य अभिलेख एक लागू प्रक्रिया-विशिष्ट आधिकारिक अभिलेख में या आरोपण योग्य और अखंडता-संरक्षित परस्पर जुड़े आधिकारिक अभिलेखों के समूह में हो सकता है। यदि मौजूदा आधिकारिक अभिलेख या लिंक्ड समूह सभी आवश्यक तत्वों को स्पष्ट रूप से पहचानता है, उनके लिंक और संस्करण इतिहास सुरक्षित रखता है, और अधिकृत आधिकारिक अभिलेख-पथ से उपलब्ध रहता है, तो अलग डुप्लिकेट दस्तावेज़ आवश्यक नहीं है।
 
 अधिनियम अभिलेख में कम-से-कम यह पहचानना होगा:
 

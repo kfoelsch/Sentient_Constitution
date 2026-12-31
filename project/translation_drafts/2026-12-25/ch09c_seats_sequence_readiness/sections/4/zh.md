@@ -41,7 +41,7 @@
     - **宪法论坛:** 负责含义、有效性和结构性救济问题。
 - **系统问题转交处理**
   - **转交去向:** 属于某一系统的组成部分问题交由该系统自身认证轮次处理，交由机构处理则不适用。
-  - **牵头论坛可做什么:** 可依[Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence)转交问题、送请裁决或[freeze](definitions/accountability_and_redress.md#defa-s112-freeze)该问题。
+  - **牵头论坛可做什么:** 可依[Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence)转交问题、送请裁决或[freeze](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze)该问题。
     - **转交:** 将问题交给负责该问题的论坛类别。
     - **送请裁决:** 将问题送另一论坛裁决并等待答复。事项仍由牵头论坛负责。
     - **暂停:** 暂时中止。

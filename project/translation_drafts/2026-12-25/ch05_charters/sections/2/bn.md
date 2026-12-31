@@ -15,9 +15,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad):
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): প্রভাবিত সত্তারা নির্ভর করার আগে সীমা পড়তে পারে।
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিটি ভূমিকায় নামকৃত পদধারী জবাব দেন।
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): পর্যালোচকেরা কাজের সঙ্গে প্রতিশ্রুতির তুলনা করেন।
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): প্রভাবিত সত্তারা নির্ভর করার আগে সীমা পড়তে পারে।
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিটি ভূমিকায় নামকৃত পদধারী জবাব দেন।
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): পর্যালোচকেরা কাজের সঙ্গে প্রতিশ্রুতির তুলনা করেন।
   - [দুই সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims):
     - [সমৃদ্ধি](core_00.000_preamble.md#flourishing): সত্তারা প্রকাশিত সীমা মানা ব্যবস্থা ও প্রতিষ্ঠানের ওপর নির্ভর করতে পারে।
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): লিখিত সীমা বৃদ্ধির সময়ও ব্যবস্থা বা প্রতিষ্ঠানকে সীমায় রাখে।

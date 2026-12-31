@@ -21,7 +21,7 @@
 
   - 测试目标是由不受记录对象、主张人或异议人施压且不偏袒他们的机构任职，确保记录安全并可受质疑。
 
-  - 该机构须在他们的实质控制线之外，不得为同一记录担任两席或作相互、循环兼任，须保全记录及审计轨迹，当日转送异议，不收费并披露资助者和管理者。 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)
+  - 该机构须在他们的实质控制线之外，不得为同一记录担任两席或作相互、循环兼任，须保全记录及审计轨迹，当日转送异议，不收费并披露资助者和管理者。 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 
   - **空席：**确实空缺的席位依照[§6.7](#67-gaps-in-the-map-for-operator-standing-records)处理，而非适用本项。
 

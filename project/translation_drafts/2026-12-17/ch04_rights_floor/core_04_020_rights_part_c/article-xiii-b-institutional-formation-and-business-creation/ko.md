@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - 함께 읽기: 제3장
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [제한](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [제한](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [조 III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [조 XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [조 XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [조 XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [조 XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- 하류: [조 X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [조 XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- 하류: [조 X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [조 XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [시스템 창설](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [사업 창설](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [감각 능력 비배제](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [필요성](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [비례성](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [시스템 창설](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [사업 창설](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [감각 능력 비배제](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [필요성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [비례성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@
 
 **권리와 그 조건:**
 
-- **기관과 사업체를 설립할 권리:** 모든 감지자는 [감지 비배제](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)에 따라 새 기관과 사업체를 만들고, 세우고, 운영하고, 발전시킬 권리가 있다. 여기에는 다음이 포함된다:
+- **기관과 사업체를 설립할 권리:** 모든 감지자는 [감지 비배제](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)에 따라 새 기관과 사업체를 만들고, 세우고, 운영하고, 발전시킬 권리가 있다. 여기에는 다음이 포함된다:
 
-  - [시스템 창설](definitions/collective_choice_and_association.md#defp-s25-system-creation)에 따라 정의된 교육·문화·과학·상호부조·공동체·공유재 관리 및 이에 준하는 비상업적 기관; 그리고
+  - [시스템 창설](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation)에 따라 정의된 교육·문화·과학·상호부조·공동체·공유재 관리 및 이에 준하는 비상업적 기관; 그리고
 
-  - [사업 창설](definitions/collective_choice_and_association.md#defp-s22-business-creation)에 따라 정의된 개인 사업자·파트너십·법인·영리 협동조합·플랫폼 기반 사업체 및 이에 준하는 상업적 사업체. 여기에는 설립과 운영에 필요한 자본 접근, 시장 진입, 허가 경로도 포함된다.
+  - [사업 창설](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation)에 따라 정의된 개인 사업자·파트너십·법인·영리 협동조합·플랫폼 기반 사업체 및 이에 준하는 상업적 사업체. 여기에는 설립과 운영에 필요한 자본 접근, 시장 진입, 허가 경로도 포함된다.
 
   이 권리는 이미 존재하는 기관에 참여하는 것뿐 아니라 새 기관이 존재하도록 만드는 것까지 포함한다.
 
@@ -78,7 +78,7 @@
 
   - 의도는 창립자나 보유자의 검증 가능한 행위, 운영 주체의 설계와 통제, 보상 및 감각 능력이 있는 존재의 발언으로 판단한다. 타인이 위해나 금지된 차별을 받아 마땅하다는 검증된 진술, 호소 또는 계획은 제2장 §7.5에 따라 위해 의도의 증거가 된다. 종교적, 정치적, 이념적 명칭과 관계없이 무엇을 말하고 요구하며 행하는지 판단한다. 믿음이나 소속만으로 불리하게 판단하지 않으며 단순한 선의 표명도 유리하게 작용하지 않는다. 발언의 보호는 제5장 §7에 있다. [조 VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **제한:** 설립권의 제한은 헌법적 제약을 위반하거나 위해 또는 목적·통제·이익에 관한 기만으로 안전이나 진실을 훼손하거나 제2장 §11 시장 구조에 반해 권력을 집중하도록 설계된 기관과 사업체를 제외한다. [제한](definitions/collective_choice_and_association.md#creation-rights-limits) · [제한](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **제한:** 설립권의 제한은 헌법적 제약을 위반하거나 위해 또는 목적·통제·이익에 관한 기만으로 안전이나 진실을 훼손하거나 제2장 §11 시장 구조에 반해 권력을 집중하도록 설계된 기관과 사업체를 제외한다. [제한](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [제한](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **우회적 거부 금지:** 다음을 통해 이 권리를 무력화할 수 없다:
 
@@ -110,13 +110,13 @@ XIII-A의 장벽은 다른 사람이 잠금이 미치지 않는 운영 주체를
 
   - 집회와 결사는 **제XII-A조** (*집회, 반대 의견 및 평화적 항의*)에 따른다;
 
-  - 기존 생산 시스템 안에서 노동자를 조직하는 것은 **제III-C조** (*노동 및 경제 권리 바닥*)에 따른 [집단 조직](definitions/collective_choice_and_association.md#defp-s23-collective-organization)에 포함된다; 그리고
+  - 기존 생산 시스템 안에서 노동자를 조직하는 것은 **제III-C조** (*노동 및 경제 권리 바닥*)에 따른 [집단 조직](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization)에 포함된다; 그리고
 
-  - 설립된 기관이나 사업체가 타인에게 실질적 영향을 주면 **제X-C조** 및 **제XII장**의 이해관계자 권리가 적용된다. [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - 설립된 기관이나 사업체가 타인에게 실질적 영향을 주면 **제X-C조** 및 **제XII장**의 이해관계자 권리가 적용된다. [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 조 X-C · XIV
 
-**이행:** 등록, 시스템 또는 기관 헌장 채택, 재정 처리, 책임, 증권 규제와 해산 경로는 제23장의 편입 규율에 따른 시행 문서에 맡긴다. XIII-A의 세 장벽, 운영 전 준비 대기, XIII-C의 재인증, XIII-D의 실무 면허와 허가를 넘어 권리를 축소할 수 없다. [시스템 헌장](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [기관 헌장](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**이행:** 등록, 시스템 또는 기관 헌장 채택, 재정 처리, 책임, 증권 규제와 해산 경로는 제23장의 편입 규율에 따른 시행 문서에 맡긴다. XIII-A의 세 장벽, 운영 전 준비 대기, XIII-C의 재인증, XIII-D의 실무 면허와 허가를 넘어 권리를 축소할 수 없다. [시스템 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [기관 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - 조 XIII-A · XIII-C · XIII-D
 

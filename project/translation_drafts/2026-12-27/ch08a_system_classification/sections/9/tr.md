@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Kaynaklar</span></strong></summary>
 
-- Üst kaynak: [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Beşinci Bölüm §3 Sistem ve Kurum Şartları Ne Zaman Gerekir](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- Üst kaynak: [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Beşinci Bölüm §3 Sistem ve Kurum Şartları Ne Zaman Gerekir](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - Birlikte okuyun: [CS-8.305 §7.4 Sistem Sınıflandırma Kaydına İtiraz](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record); [Altçekirdek 9-F §5 Sertifikasyona İtiraz](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
 
 </details>

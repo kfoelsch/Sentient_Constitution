@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - आधीचे संदर्भ: [उपप्रकरण 10-F स्थान एकत्रीकरण](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
-- सोबत वाचा: [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- सोबत वाचा: [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 
 </details>
 

@@ -25,7 +25,7 @@
 **مبانی:**
 
 - دیباچه:
-  - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): [پاسخگویی](definitions/apex_accountability_leg.md#accountability) and [نظارت](definitions/apex_oversight_leg.md#oversight), زیرا وضعیت دارایی، هزینه و برداشت ذخیره منتشر و حسابرسی می‌شود;
+  - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability) and [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight), زیرا وضعیت دارایی، هزینه و برداشت ذخیره منتشر و حسابرسی می‌شود;
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): [تداوم](core_00.000_preamble.md#continuity) and [شکوفایی](core_00.000_preamble.md#flourishing), زیرا زیرساخت مشترک نگهداری و در رکود ظرفیت تولیدی پایدار ساخته می‌شود;
 - فصل دوم:
   - [فصل دوم §9.1 ظرفیت تولید](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

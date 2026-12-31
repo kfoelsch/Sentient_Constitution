@@ -26,9 +26,9 @@ L’impôt est le moyen le plus courant par lequel une entité politique prend q
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les composantes que porte ce fichier :
-    - [Participation](definitions/apex_participation_leg.md#participation) : les assemblées choisies par la communauté fixent publiquement les impôts et chaque contribuable peut comprendre et contester ce qui lui est demandé ;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : chaque impôt et avantage fiscal est adopté, consigné, chiffré et justifié ;
-    - [Contrôle](definitions/apex_oversight_leg.md#oversight) : la perception est auditée, l’application est examinable et les résultats sont mesurés et publiés ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : les assemblées choisies par la communauté fixent publiquement les impôts et chaque contribuable peut comprendre et contester ce qui lui est demandé ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : chaque impôt et avantage fiscal est adopté, consigné, chiffré et justifié ;
+    - [Contrôle](definitions/subcore_03.apex_oversight_leg.md#oversight) : la perception est auditée, l’application est examinable et les résultats sont mesurés et publiés ;
   - [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux finalités que sert ce fichier :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les impôts ne touchent jamais ce qui est nécessaire à la survie et le coût de conformité reste faible ;
     - [Continuité](core_00.000_preamble.md#continuity) : des recettes stables, suffisantes et largement partagées font fonctionner les institutions publiques ;

@@ -40,4 +40,4 @@
   - «بازآرایی غیرماهوی»؛ یا
   - «فشرده‌سازی ویرایشی».
 
-  **قاعده** منع دور زدن در **[فصل بیستم، بخش ۵](core_20.000_non_regression.md#5-anti-evasion-clause)** اعمال می‌شود. اگر متن کاری پذیرنده بدون اصلاح معتبر از نسخه پذیرفته‌شده منحرف شده باشد، **مبنای آشکارا پذیرفته‌شده** با [بیشترین اثر حفاظتی](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) طبق **[فصل دوم §14.4.3 لایه ادغام](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** تا اصلاح سابقه رسمی طبق **فصل‌های بیستم و بیست و یکم** حاکم است.
+  **قاعده** منع دور زدن در **[فصل بیستم، بخش ۵](core_20.000_non_regression.md#5-anti-evasion-clause)** اعمال می‌شود. اگر متن کاری پذیرنده بدون اصلاح معتبر از نسخه پذیرفته‌شده منحرف شده باشد، **مبنای آشکارا پذیرفته‌شده** با [بیشترین اثر حفاظتی](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) طبق **[فصل دوم §14.4.3 لایه ادغام](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** تا اصلاح سابقه رسمی طبق **فصل‌های بیستم و بیست و یکم** حاکم است.

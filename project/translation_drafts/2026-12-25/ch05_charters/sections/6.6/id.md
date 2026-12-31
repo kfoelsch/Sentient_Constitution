@@ -7,4 +7,4 @@
 
 #### 6.6 Penitipan catatan status
 
-Apa yang harus dinyatakan peta bergantung pada jenis [Catatan Status](definitions/standing.md#defa312-standing-record), karena kedua jenis menghadapi konflik kepentingan yang berbeda (../../10-B §7 Penitipan catatan dan kewenangan pembukaan, *Dua jenis catatan status menurut subjek*). Bab Sebelas menerapkan Persyaratan Empat Kursi pada catatan status itu sendiri. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)
+Apa yang harus dinyatakan peta bergantung pada jenis [Catatan Status](definitions/subcore_03.accountability_standing.md#defa312-standing-record), karena kedua jenis menghadapi konflik kepentingan yang berbeda (../../10-B §7 Penitipan catatan dan kewenangan pembukaan, *Dua jenis catatan status menurut subjek*). Bab Sebelas menerapkan Persyaratan Empat Kursi pada catatan status itu sendiri. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)

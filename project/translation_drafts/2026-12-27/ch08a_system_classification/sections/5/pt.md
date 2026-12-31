@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*Continuidade: termos de degradação gradual e integridade dos modos de falha*),
       - **CJS-3.130 §21** (*Continuidade: termos de robustez adversarial e resistência ao abuso*).
   - [CS-19.305 §11 Governança integrada de risco (Classe A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*honestidade material do registro de classificação*).
-  - [Risco existencial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [Falha em cascata](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 «sistêmico» local](#cs-local-systemic-classification-language).
+  - [Risco existencial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [Falha em cascata](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 «sistêmico» local](#cs-local-systemic-classification-language).
 
 </details>
 

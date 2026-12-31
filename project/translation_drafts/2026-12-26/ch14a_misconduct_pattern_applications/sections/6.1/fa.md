@@ -29,14 +29,14 @@
   - [§8](#8-obstruction-of-accountability-criteria-interaction) برای تعامل کلی **مانع‌تراشی در پاسخ‌گویی** تعامل معیارها.
 - همراه بخوانید:
   - **پاسخ‌گویی و حسابرسی:**
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability),
-    - [ممیزی‌پذیری](definitions/transparency_and_audit.md#defo11-auditability),
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [ممیزی‌پذیری](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **مشوق‌ها و گزارش‌دهی:**
-    - [هم‌راستایی مشوق‌ها](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [تلافی علیه گزارش‌دهی حفاظت‌شده و اختلال در دسترسی](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference),
+    - [هم‌راستایی مشوق‌ها](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [تلافی علیه گزارش‌دهی حفاظت‌شده و اختلال در دسترسی](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference),
   - **تسخیر و حقیقت:**
-    - [تصرف سامانه](definitions/capture_and_resistance.md#defc-s102-system-capture), و
-    - [حقیقت (قید قانون اساسی)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint);
+    - [تصرف سامانه](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture), و
+    - [حقیقت (قید قانون اساسی)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint);
   - **پاداش‌های ناهمسو:**
     - [فصل دوازدهم §۴.۴.۲ پاداش‌های ناهمسو](core_12.000_violation_consequences.md#442-misaligned-rewards) (12.000 §4.4.2), مشروط به
     - [ماده XXXIII-A](core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) (*پذیرش مرحله‌ای و تداوم کف حقوق*) استثنای گذار پذیرش برای همسویی مشوق‌ها در دوره گذار پذیرش.
@@ -46,12 +46,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
 
-- [پاسخگویی](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [ممیزی‌پذیری](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [هم‌راستایی مشوق‌ها](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [تلافی علیه گزارش‌دهی حفاظت‌شده و اختلال در دسترسی](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [O](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [M](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
-- [تصرف سامانه](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
-- [حقیقت (قید قانون اساسی)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [ممیزی‌پذیری](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [هم‌راستایی مشوق‌ها](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [تلافی علیه گزارش‌دهی حفاظت‌شده و اختلال در دسترسی](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
+- [تصرف سامانه](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
+- [حقیقت (قید قانون اساسی)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

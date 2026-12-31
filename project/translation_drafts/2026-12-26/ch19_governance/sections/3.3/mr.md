@@ -32,7 +32,7 @@
         - मूलतः विसंगत किंवा ताब्यात घेतलेला अधिकार;
         - शांततापूर्ण उत्तराधिकाराचा मार्ग नाकारणे, किंवा
         - **अधिकारांच्या किमान मर्यादेला** धोका, जो **चौथ्या अध्यायानुसार** आणि स्वीकारलेल्या अंमलबजावणी प्रक्रियेनुसार हाताळला जातो.
-    - **टप्प्याटप्प्याच्या आवश्यकता:** नियुक्त अंमलबजावणी मजकूर कार्यकाळ पुढे जाताना कमी होणाऱ्या आवश्यकता ठरवू शकतो, जर त्या **दुसरा अध्याय** आणि **त्याच्या उपविभागासह तिसरा अध्याय** यांनुसार [**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity) आणि [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) पूर्ण करत असतील.
+    - **टप्प्याटप्प्याच्या आवश्यकता:** नियुक्त अंमलबजावणी मजकूर कार्यकाळ पुढे जाताना कमी होणाऱ्या आवश्यकता ठरवू शकतो, जर त्या **दुसरा अध्याय** आणि **त्याच्या उपविभागासह तिसरा अध्याय** यांनुसार [**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) आणि [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) पूर्ण करत असतील.
 - **प्रक्रियात्मक निष्पक्षता:** परतबोलावण्याच्या प्रक्रियांनी हे पूर्ण करावे:
     - **अनुच्छेद चौदा** कुटुंबाच्या लागू **चौथ्या अध्यायातील** आवश्यकता (*हितधारकांचा प्रणाली सहभाग, प्रतिनिधित्व आणि योग्य प्रक्रिया*); आणि
     - अंतर्गत भूमिका प्रक्रिया लागू असेल तेथे **अनुच्छेद चौदा-सी** (*अंतर्गत भूमिका, उत्तरदायित्व आणि योग्य प्रक्रियेच्या आवश्यकता*).

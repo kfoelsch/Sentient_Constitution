@@ -13,7 +13,7 @@
 Com capacidade insuficiente, os foros devem priorizar:
 
 - assuntos de perda de vida iminente ou dano irreversível;
-- necessidades de [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation) que se tornariam impossíveis com atraso;
+- necessidades de [Preservação de provas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) que se tornariam impossíveis com atraso;
 - detenção, apreensão, exclusão ou medidas coercitivas comparáveis que exigem revisão na **janela de revisão pronta** ([Capítulo Dezesseis §5 Resolução em tempo hábil, níveis de materialidade e disciplina contra atrasos](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Revisão pronta*));
 - casos de impossibilidade de formação e autojulgamento que bloqueiem mérito legal;
 - assuntos em que o atraso previsivelmente extinguiria a reparação prática.

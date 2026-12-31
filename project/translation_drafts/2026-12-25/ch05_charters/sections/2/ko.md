@@ -15,9 +15,9 @@
 
 - 전문:
   - [헌법의 네 의무](core_00.000_preamble.md#constitutional-tetrad):
-    - [참여](definitions/apex_participation_leg.md#participation): 영향받는 존재는 의존하기 전에 한계를 읽을 수 있다.
-    - [책임](definitions/apex_accountability_leg.md#accountability): 각 역할은 책임지는 명시된 직위자가 맡는다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 심사자는 행위와 약속을 비교할 수 있다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 영향받는 존재는 의존하기 전에 한계를 읽을 수 있다.
+    - [책임](definitions/subcore_03.apex_accountability_leg.md#accountability): 각 역할은 책임지는 명시된 직위자가 맡는다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 심사자는 행위와 약속을 비교할 수 있다.
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims):
     - [번영](core_00.000_preamble.md#flourishing): 존재는 공개된 한계를 지키는 시스템과 기관에 의존할 수 있다.
     - [지속성](core_00.000_preamble.md#continuity): 문서화된 한계는 성장하는 시스템이나 기관이 범위를 지키게 한다.

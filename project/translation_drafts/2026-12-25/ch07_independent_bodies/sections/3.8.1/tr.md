@@ -9,5 +9,5 @@
 
 Benimseyenler bir organı paylaşır veya başkasının organını kullanırsa her birinin duyarlı varlıkları korumalarını korur.
 
-- Paylaşılan veya ödünç organlar: kayıtlara erişim, itiraz yolları ve gerekli denetimler dahil görevler ve korumalar her benimseyen ve varlıkları için sürer. Her biri [22 §12.4.2](core_20.000_amendment_ratification.md#1242-adoption-charter) uyarınca [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) kurum listesine organı ve yayımlanmış anlaşma bağlantısını yazar;
+- Paylaşılan veya ödünç organlar: kayıtlara erişim, itiraz yolları ve gerekli denetimler dahil görevler ve korumalar her benimseyen ve varlıkları için sürer. Her biri [22 §12.4.2](core_20.000_amendment_ratification.md#1242-adoption-charter) uyarınca [Adoption Charter](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) kurum listesine organı ve yayımlanmış anlaşma bağlantısını yazar;
 - Başkasının organını kullanma: yayımlanmış anlaşma her varlığın itiraz ve mahremiyetini korur, kullanıcının taban ve rezerve katkısını belirtir.

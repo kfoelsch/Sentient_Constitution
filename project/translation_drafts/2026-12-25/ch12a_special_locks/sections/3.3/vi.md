@@ -32,7 +32,7 @@
       - vượt kiểm tra thành lập hay chứng nhận;
   - trả đũa bằng bất kỳ cách nào người báo cáo được bảo vệ hay chủ thể từ chối chỉ thị trái luật hoặc phản hiến pháp khi báo cáo hoặc từ chối liên quan thể chế hay doanh nghiệp đó.
 - **Dập báo cáo và phần thưởng:**
-  - dập, chôn vùi hoặc từ chối nhận báo cáo [Báo cáo được bảo vệ](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) qua thể chế hay doanh nghiệp, gồm báo cáo nội bộ về vượt ngưỡng [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); hoặc
+  - dập, chôn vùi hoặc từ chối nhận báo cáo [Báo cáo được bảo vệ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) qua thể chế hay doanh nghiệp, gồm báo cáo nội bộ về vượt ngưỡng [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); hoặc
   - biết rõ mà giữ phần thưởng không phù hợp nhận qua thể chế hay doanh nghiệp sau thông báo theo [Chương Mười Hai §4.4.2 Phần thưởng không phù hợp](core_12.000_violation_consequences.md#442-misaligned-rewards).
 
 **Những gì khóa chặn:**
@@ -47,7 +47,7 @@
 - **Tự nó không hạn chế:**
   - **Thể chế khác và tư cách bên liên quan:**
     - lập hay lãnh đạo thể chế hoặc doanh nghiệp ngoài con đường bị hạn chế;
-    - gia nhập, làm việc, được phục vụ hay là [Bên liên quan](definitions/collective_choice_and_association.md#defp-s61-stakeholder) của bất kỳ thể chế hay doanh nghiệp nào, kể cả nơi liên quan, trong vai trò không có quyền quản trị, kiểm soát hay sở hữu;
+    - gia nhập, làm việc, được phục vụ hay là [Bên liên quan](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) của bất kỳ thể chế hay doanh nghiệp nào, kể cả nơi liên quan, trong vai trò không có quyền quản trị, kiểm soát hay sở hữu;
   - **Thể chế, tài sản nắm giữ và mức sàn:**
     - sự tồn tại hay hoạt động của chính thể chế hoặc doanh nghiệp, do người nắm quyền hợp pháp khác có thể lãnh đạo;
     - tài sản thụ động không có quyền kiểm soát, bỏ phiếu hay tiếng nói trong bổ nhiệm, dù vẫn có thể thu khoản khắc phục phải trả từ đó; hoặc

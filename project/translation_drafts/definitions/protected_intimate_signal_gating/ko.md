@@ -18,16 +18,16 @@
     - [제VI-C조: 차별 금지](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - 친밀한 추론이 신체의 온전함에 관계될 때 [제VII-A조: 신체 자기 소유](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)
     - 친밀 신호 처리에 관련된 증거 및 관찰 가능성 경로에 대한 [제XVIII-A조: 감사 가능성과 관찰 가능한 증거](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence).
-- 군집 구성요소: [차별 금지, 보호 특성, 존엄, 친밀 신호 제한 및 제VII-E조 지위의 종속 군집](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- 군집 구성요소: [차별 금지, 보호 특성, 존엄, 친밀 신호 제한 및 제VII-E조 지위의 종속 군집](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - 함께 읽기:
-  - [보호 특성](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-  - [보호 특성의 대리 지표와 불평등한 영향](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
-  - [동의](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent),
-  - [성적 동의](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual),
-  - [강요와 조작](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-  - [존엄과 동등한 도덕적 지위](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [실질적 공정성](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), 및
-  - [보호 내부 상태의 경계와 유형 N 우회 금지](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+  - [보호 특성](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics),
+  - [보호 특성의 대리 지표와 불평등한 영향](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
+  - [동의](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent),
+  - [성적 동의](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s13-consent-sexual),
+  - [강요와 조작](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+  - [존엄과 동등한 도덕적 지위](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [실질적 공정성](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), 및
+  - [보호 내부 상태의 경계와 유형 N 우회 금지](../../../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 </details>
 
 <br>
@@ -60,7 +60,7 @@
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **측정과 평가 방법**
-  - **주요 측정:** [참여 측정 계열](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — 영향을 받는 감각 주체는 발언, 접근, 정직한 숙의, 학습, 사생활을 보장받으며 공정하게 참여할 수 있는가? 필요한 제한적 정당화나 전제 없이 다음이 일어나는지 묻는다.
+  - **주요 측정:** [참여 측정 계열](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) — 영향을 받는 감각 주체는 발언, 접근, 정직한 숙의, 학습, 사생활을 보장받으며 공정하게 참여할 수 있는가? 필요한 제한적 정당화나 전제 없이 다음이 일어나는지 묻는다.
     - 친밀한 매체, 성적 이력 신호, 유사한 추론 또는 상업적 성 서비스의 실제 또는 인식된 지위를 다음의 심사에 사용하는 것:
       - 고용,
       - 주거,
@@ -71,13 +71,13 @@
       - 유사한 접근, 또는
     - 제VII-E조가 보호하는 행위에 주로 부담을 주는 “중립적” 규칙.
 
-    **주요 평가:** 친밀한 매체나 성적 이력 신호를 수집, 색인, 추론 또는 점수화하는 절차는 고용, 지위, 평판이나 유사 심사에 쓰이는 경우를 포함해 차별과 정보 오용 피해의 고위험 용도로 본다. [필요성](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity)과 [비례성](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality)에 따른 제한적 정당화가 필요하다. 절차는 다음과 일치해야 한다.
+    **주요 평가:** 친밀한 매체나 성적 이력 신호를 수집, 색인, 추론 또는 점수화하는 절차는 고용, 지위, 평판이나 유사 심사에 쓰이는 경우를 포함해 차별과 정보 오용 피해의 고위험 용도로 본다. [필요성](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)과 [비례성](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)에 따른 제한적 정당화가 필요하다. 절차는 다음과 일치해야 한다.
     - 제VII-A조(신체 자기 소유),
     - 제XVIII-A조(감사 가능성과 관찰 가능한 증거),
     - [하위 핵심 4-A — 데이터 유형](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types)과 [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)(정보 유형과 처리),
-    - [존엄과 동등한 도덕적 지위](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-    - [이의 제기 가능성](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [투명성](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency), 및
+    - [존엄과 동등한 도덕적 지위](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+    - [이의 제기 가능성](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [투명성](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency), 및
     - 제VI-C조(차별 금지).
 
     제VII-E조 범위의 상업적 성 서비스 노동에 관한 실제 또는 인식된 지위가 다음 접근을 결정할 때 특별히 주의한다.

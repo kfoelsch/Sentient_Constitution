@@ -13,9 +13,9 @@
 
 - Nguồn: [Chương Tám Chứng nhận sự phù hợp hệ thống](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [Tiểu mục 8-B Đánh giá chứng nhận sự phù hợp hệ thống](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - Đọc cùng:
-  - [Rủi ro](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [Tác động trọng yếu](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [Sự phụ thuộc](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); và
+  - [Rủi ro](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [Tác động trọng yếu](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [Sự phụ thuộc](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); và
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Cơ chế phân loại hệ thống*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [Chương Tám Chứng nhận sự phù hợp hệ thống](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) và [Tiểu mục 8-B — Chứng nhận sự phù hợp hệ thống — Đánh giá](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) áp dụng phân loại hệ thống vào chứng nhận và xem xét.
 - [Chương Ba Định nghĩa nền tảng](core_03.000_definitions_home.md#chapter-three-foundational-definitions) quy định định nghĩa chuẩn của *Rủi ro*, *Tác động trọng yếu*, và *Sự phụ thuộc*; Tiểu mục này quy định cách phân loại hệ thống theo các nghĩa đó.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Cơ chế phân loại hệ thống*) quy định thủ tục ghi nhận, tiết lộ, kiểm toán và khiếu nại phân loại. §9 (*Thủ tục khiếu nại phân loại nhẹ*) quy định cách xử lý khiếu nại về [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) theo tuyến đó.
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Cơ chế phân loại hệ thống*) quy định thủ tục ghi nhận, tiết lộ, kiểm toán và khiếu nại phân loại. §9 (*Thủ tục khiếu nại phân loại nhẹ*) quy định cách xử lý khiếu nại về [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) theo tuyến đó.
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Quản stewardship hệ thống thiết yếu*) quy định nghĩa vụ người quản trị. [Tiểu mục 9-A §6 Phân loại với tư cách người quản lý](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) quyết định ai là người quản trị.
 
 **Phạm vi Tiểu mục:** Tiểu mục này bao gồm:

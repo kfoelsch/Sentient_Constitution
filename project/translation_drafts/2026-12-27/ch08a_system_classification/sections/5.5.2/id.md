@@ -21,9 +21,9 @@ Sistem Kelas P memiliki dua pola umum, unit privat dan kegiatan komunitas biasa:
       - penggunaan tetap biasa dan tidak mengganggu
       - tidak menimbulkan risiko, beban, atau ketergantungan eksternal yang berarti
       - tidak melampaui batas privat secara material
-- **Pola komunitas biasa:** kelompok yang memberi, membuat, mengajar, merawat, menjamu, atau berbagi, di mana tak seorang pun wajib menerima pemberiannya, kelompok tidak mengatur akses siapa pun ke hal yang dibutuhkan, dan kegiatannya di bawah setiap garis [Materialitas Spesifik Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (kelompok penjahit selimut yang memberikan selimut kepada pengungsi yang baru tiba)
+- **Pola komunitas biasa:** kelompok yang memberi, membuat, mengajar, merawat, menjamu, atau berbagi, di mana tak seorang pun wajib menerima pemberiannya, kelompok tidak mengatur akses siapa pun ke hal yang dibutuhkan, dan kegiatannya di bawah setiap garis [Materialitas Spesifik Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (kelompok penjahit selimut yang memberikan selimut kepada pengungsi yang baru tiba)
 
 Sejauh mana pembatasan berlaku bergantung pada polanya:
 
 - **Unit privat:** pembatasan mencakup dimensi informasi dan perilaku agar keluaran, data, atau dampak tidak merambat secara tidak langsung ke sistem lebih luas
-- **Kegiatan komunitas biasa:** kegiatan di bawah setiap garis [Materialitas Spesifik Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) tidak dikenai uji pembatasan tersebut
+- **Kegiatan komunitas biasa:** kegiatan di bawah setiap garis [Materialitas Spesifik Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) tidak dikenai uji pembatasan tersebut

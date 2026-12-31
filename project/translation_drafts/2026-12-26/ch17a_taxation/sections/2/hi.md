@@ -26,9 +26,9 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल के आधार:
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): समुदाय द्वारा चुनी सभाएँ खुले में कर तय करती हैं और हर करदाता माँग को समझ और चुनौती दे सकता है;
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): हर कर और कर छूट का अधिनियमन, अभिलेखन, लागत आकलन और जवाबदेही होती है;
-    - [निरीक्षण](definitions/apex_oversight_leg.md#oversight): वसूली का लेखापरीक्षण होता है, प्रवर्तन समीक्षायोग्य है और परिणाम मापकर प्रकाशित होते हैं;
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): समुदाय द्वारा चुनी सभाएँ खुले में कर तय करती हैं और हर करदाता माँग को समझ और चुनौती दे सकता है;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): हर कर और कर छूट का अधिनियमन, अभिलेखन, लागत आकलन और जवाबदेही होती है;
+    - [निरीक्षण](definitions/subcore_03.apex_oversight_leg.md#oversight): वसूली का लेखापरीक्षण होता है, प्रवर्तन समीक्षायोग्य है और परिणाम मापकर प्रकाशित होते हैं;
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य जिनकी यह फ़ाइल सेवा करती है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): कर कभी उस पर नहीं लगता जो संवेदनशील प्राणियों को जीवित रहने के लिए चाहिए और अनुपालन की लागत कम रखी जाती है;
     - [निरंतरता](core_00.000_preamble.md#continuity): स्थिर, पर्याप्त और व्यापक रूप से साझा राजस्व सार्वजनिक संस्थाओं को चलाता है;

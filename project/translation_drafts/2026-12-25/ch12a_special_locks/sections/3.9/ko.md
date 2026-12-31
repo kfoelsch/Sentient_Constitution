@@ -14,7 +14,7 @@
 **발동 조건:** 다음이 모두 참이어야 한다.
 
 - 위반 판단이 검증되었다.
-- 판단이 [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 따라 중대한 타인에 대한 위험을 다루는 데 다음 중 하나 이상의 실패를 보여 준다.
+- 판단이 [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 따라 중대한 타인에 대한 위험을 다루는 데 다음 중 하나 이상의 실패를 보여 준다.
 - 실패로 타인이 실질적 피해를 입거나 중대한 위험에 놓였다. 그리고
 - 위반 판단이 아직 열려 있거나 피해가 실질적으로 시정되지 않았거나 제한 기간이 지나지 않았다.
 
@@ -31,7 +31,7 @@
 
 **제한으로 차단되는 것:**
 
-- **규모:** [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 따라 타인에게 중대하고 이를 수반하는 것이 C급 이상이거나 누구에게든 [비가역적 피해](definitions/harm_and_proportionality.md#defa16-irreversible-harm)을 일으킬 수 있으면 위험은 대규모다.
+- **규모:** [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 따라 타인에게 중대하고 이를 수반하는 것이 C급 이상이거나 누구에게든 [비가역적 피해](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)을 일으킬 수 있으면 위험은 대규모다.
 - **제한 대상 경로:**
   - **직위:** 어느 분야에서든 타인에 대한 규모 있는 중대 위험의 감수·관리를 결정·승인·지휘·조건 설정·자문·감사하거나 그 밖에 영향 줄 수 있는 모든 직책·자리·역할·계약·약정,
   - **확장:** 새 권한을 맡거나 그러한 운영 당사자를 설립·지도·통제·소유하거나 도달 범위·이용자·자동화·속도·레버리지를 늘려 어느 분야에서든 규모 있는 중대 위험 감수를 시작·확대하는 것,

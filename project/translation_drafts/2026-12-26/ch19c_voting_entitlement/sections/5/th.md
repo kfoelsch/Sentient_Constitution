@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">การสืบย้อน</span></strong></summary>
 
 - ต้นทาง [มาตรา X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*การมีส่วนร่วมในการกำกับดูแลและสิทธิลงคะแนน*)
-- อ่านร่วมกับ [การไม่กีดกันเพราะความรู้สึก](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- อ่านร่วมกับ [การไม่กีดกันเพราะความรู้สึก](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
 
 </details>
 
@@ -23,7 +23,7 @@
 
 - **ไม่มีข้อกีดกันอายุ:** **อายุตามปฏิทินหรือช่วงชีวิตเพียงอย่างเดียว** ห้ามตัดคุณสมบัติ
 - **การพำนักไม่ใช่กฎอายุ:** ระยะพำนักใน [§6 เข้าสู่กลุ่มผู้เลือกตั้ง](#6-joining-the-electorate) ใช้เท่ากันทุกตน
-- **ข้อกำหนดสมรรถนะ:** สมรรถนะ ความสามารถ หรือความเหมาะสมกับบทบาทต้องผ่าน **บทที่สามรวมแกนย่อย** ([**ความเป็นธรรมเชิงสาระ**](definitions/community_and_fairness.md#defp-s35-substantive-fairness) [**ความได้สัดส่วน**](definitions/harm_and_proportionality.md#defa-i7-proportionality) และ [**ความจำเป็น**](definitions/harm_and_proportionality.md#defa-i6-necessity)) และไม่เป็น **การเลือกปฏิบัติทางอายุแฝง**
+- **ข้อกำหนดสมรรถนะ:** สมรรถนะ ความสามารถ หรือความเหมาะสมกับบทบาทต้องผ่าน **บทที่สามรวมแกนย่อย** ([**ความเป็นธรรมเชิงสาระ**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) [**ความได้สัดส่วน**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) และ [**ความจำเป็น**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)) และไม่เป็น **การเลือกปฏิบัติทางอายุแฝง**
 - **พักและคืน:** การพักและคืนการมีส่วนร่วมนี้ **ตามการติดและปลดการล็อกสถานะที่ใช้บังคับ** ภายใต้เกณฑ์รัฐธรรมนูญและเกณฑ์ที่รวมไว้เดียวกัน
 
 <a id="6-joining-the-electorate"></a>

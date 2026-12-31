@@ -10,7 +10,7 @@
 
 [§3.2.3 競争的選出、反対派の保護、平和的継承](#323-contested-selection-opposition-protection-and-peaceful-succession)の民主的機関の最低審査は、全ての授権と設計に及ぶ。
 
-- この最低審査は[**基礎的憲法選択**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)（第三章 (基本定義)）と仕組みの範囲内の他の授権行為に適用する。
+- この最低審査は[**基礎的憲法選択**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)（第三章 (基本定義)）と仕組みの範囲内の他の授権行為に適用する。
 - 最低審査は**仕組みに中立**であり、単一の政体を義務づけない。代表、抽選、連邦批准、**条約、協定、憲法憲章**、混合設計に同様に適用する。
 - **第XII-A条**（*集会、異論、平和的抗議*）（[*異論と平和的抗議の最低基準*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)）が保護する、権力者への異論や平和的抗議によって、誰も統治への参加を失ってはならない。次のことをしてはならない。
     - 統治の投票、立候補、就任、フォーラムへの参加、リコール参加の権利を減らすこと。

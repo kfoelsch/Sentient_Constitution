@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">مسار الإحالات</span></strong></summary>
 
 - المراجع السابقة: [§11.1](#111-effect-of-an-invalidity-finding) أثر الحكم.
-- المراجع اللاحقة: [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation); [اعتراض‌پذیری](definitions/accountability_and_redress.md#defa-s17-contestability) مسارات المعالجة.
+- المراجع اللاحقة: [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); [اعتراض‌پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) مسارات المعالجة.
 </details>
 
 <br>
@@ -20,5 +20,5 @@
 
 عند الحكم بالبطلان، يجب على المعتمدين نشر خطة معالجة محددة المدة تقوم بما يلي:
 - تعيد الحمايات السابقة الحاكمة أو حمايات قانونية أشد
-- تحفظ الأدلة بموجب [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation) ومسارات التدقيق
+- تحفظ الأدلة بموجب [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ومسارات التدقيق
 - توفر مسارات معالجة قابلة للطعن تتناسب مع الأثر والاعتماد

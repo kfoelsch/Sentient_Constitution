@@ -13,5 +13,5 @@
 局の情報源は三つある。
 
 - **独自のアクセス:** [第7章§6.2 情報へのアクセス](core_07.000_independent_bodies.md#62-access-to-information)に基づき、公共機関および他者へのリスクを評価している機関から、職務に必要な情報を得られる。
-- **保護された報告:** 誰もが局にリスクを報告できる。報告者は [保護された報告（内部告発）](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) に従い保護され、本人が開示に同意しない限り局は身元を伏せる。
+- **保護された報告:** 誰もが局にリスクを報告できる。報告者は [保護された報告（内部告発）](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) に従い保護され、本人が開示に同意しない限り局は身元を伏せる。
 - **公共統計:** 公共情報局の公表統計を使い、統計がリスクを捉えているかを公開で問うことができる。

@@ -30,9 +30,9 @@
 
 - 前文:
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad):
-    - [監督](definitions/apex_oversight_leg.md#oversight): 数字は、その数字が記述する仕事の当事者の統制外で作成される。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): 方法と訂正は検証できる。
-    - [参加](definitions/apex_participation_leg.md#participation): 意識ある存在は同じ公開証拠を利用できる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): 数字は、その数字が記述する仕事の当事者の統制外で作成される。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): 方法と訂正は検証できる。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation): 意識ある存在は同じ公開証拠を利用できる。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims): 状況と変化の証拠は、意識ある存在が繁栄と継続を追求する助けとなる。
 - 第4章の各条:
   - [第II-E条](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency)（*データの取扱いとネットワーク依存*）。

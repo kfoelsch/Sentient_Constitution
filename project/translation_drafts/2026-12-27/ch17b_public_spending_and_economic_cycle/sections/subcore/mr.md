@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संग्रहातील स्थान (अनिवार्य नसलेले): फाइलची रचना आणि वाचनाचे नियम</span></strong></summary>
 
-> ही फाइल संवेदनशील सत्तांच्या संविधानाचा भाग आहे. ती [अध्याय सतरा सभा](core_17.000_assemblies.md#chapter-seventeen-assemblies) शी जोडलेले [उपमूल](definitions/corpus_and_authority.md#subcore) आहे आणि त्या अध्यायाइतकेच बळ तिला आहे. मूलपाठ आणि उर्वरित उपमूल यांच्यासह एकच पाठ म्हणून वाचल्यासच ती बंधनकारक आहे. हे 17-A नंतरचे उपमूल 17-B असून ते २७ डिसेंबर २०२६ रोजी जोडले गेले.
+> ही फाइल संवेदनशील सत्तांच्या संविधानाचा भाग आहे. ती [अध्याय सतरा सभा](core_17.000_assemblies.md#chapter-seventeen-assemblies) शी जोडलेले [उपमूल](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) आहे आणि त्या अध्यायाइतकेच बळ तिला आहे. मूलपाठ आणि उर्वरित उपमूल यांच्यासह एकच पाठ म्हणून वाचल्यासच ती बंधनकारक आहे. हे 17-A नंतरचे उपमूल 17-B असून ते २७ डिसेंबर २०२६ रोजी जोडले गेले.
 >
 > **पूर्वसंदर्भ:** [अध्याय सतरा §3 सभा काय ठरवतात](core_17.000_assemblies.md#3-what-assemblies-decide) (*अर्थसंकल्प स्वीकारते*); [अनुच्छेद III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*अस्तित्व*).
 >

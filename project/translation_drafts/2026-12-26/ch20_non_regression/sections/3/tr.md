@@ -12,12 +12,12 @@
 
 - Önceki bağlantılar:
   - Alt sınır kaynakları: [Bölüm İki](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000) kısıtları, [Alt Çekirdekler 3-A ile 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [Bölüm Dört](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) ve [Bölüm On dokuz](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); bütünleşik tanımlar —
-  - [Güvenlik (Anayasal Kısıt)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [Doğruluk (Anayasal Kısıt)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [Epistemik Dürüstlük](definitions/truth_and_publication.md#defo21-epistemic-integrity) (aşağıdaki altında kanonik O/M/A/C)
-  - [Doğruluk ve Epistemik Dürüstlük](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
-  - [Onur ve Eşit Ahlaki Konum](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [Anlamlı Eyleyicilik](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) ve işlerlik taşıyan metinde belirtilen ilgili alt sınırlar (
+  - [Güvenlik (Anayasal Kısıt)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [Doğruluk (Anayasal Kısıt)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [Epistemik Dürüstlük](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) (aşağıdaki altında kanonik O/M/A/C)
+  - [Doğruluk ve Epistemik Dürüstlük](definitions/subcore_03.oversight_truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [Onur ve Eşit Ahlaki Konum](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Anlamlı Eyleyicilik](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) ve işlerlik taşıyan metinde belirtilen ilgili alt sınırlar (
   - [Bölüm Üç tanımları](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - Sonraki bağlantılar: Maddi Test 1 listesi [§4](#4-substantive-test-1--substantive-non-regression-validity); dolanmayı önleme [§5](#5-anti-evasion-clause).
 - Birlikte okuyun: Haklar Alt Sınırının ayrıntıları için [Bölüm Dört](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), dolaylı daraltma yolları olabilecek doğrulama, konum eşikleri ve gözlemlenebilirlik için [Alt Çekirdekler 3-A ile 3-C](subcore_03.010_definition_structure.md).

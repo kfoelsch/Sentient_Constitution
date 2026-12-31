@@ -23,7 +23,7 @@
 - Within §4: [راه‌های انتقال موضوع میان مجمع‌ها](#ways-a-matter-moves-between-forums) (*پنج جابه‌جایی میان مجمع‌ها*); [حفاظت موقت](#interim-protection) (*وضع موجود تا رسیدگی ماهوی و هماهنگی تعارض احکام موقت چند مجمع*); [تعلیق موقت مسیر یک حس‌مند مشخص](#interim-hold-on-a-named-sentients-pathway) (*واقعیت‌های مشخص تأییدشده، محدود، زمان‌دار، بدون اثر بر احراز جایگاه*).
 - همراه بخوانید:
   - [اصل VI-B: کف داوری وضعیت حس‌مندی](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [فصل سوم — داوری وضعیت حس‌مندی](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [فصل سوم — داوری وضعیت حس‌مندی](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [اصل XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*پرسش‌های رأی، احکام هم‌راستایی و آموزهٔ عام*); and
   - [اصل XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*هدف و دامنهٔ عدالت*) تا [اصل XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*تدابیر بازبینی همراه با تعیین‌های فصل چهاردهم (تعیین سوءرفتار ضد قانون اساسی)*).
 </details>

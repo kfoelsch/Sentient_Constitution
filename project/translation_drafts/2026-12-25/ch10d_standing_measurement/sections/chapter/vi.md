@@ -38,7 +38,7 @@
   - Các mục con trong tệp:
     - [Tiểu lõi 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*tác động và tích hợp Câu hỏi 3*);
     - [Chương Mười Bốn](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*chỉ định danh — không mở lại phép đo Câu hỏi 2*).
-  - Đọc cùng: [*Trạng thái Địa vị, Đóng góp và Vi phạm*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*dẫn đến định nghĩa chuẩn*).
+  - Đọc cùng: [*Trạng thái Địa vị, Đóng góp và Vi phạm*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*dẫn đến định nghĩa chuẩn*).
   - Ví dụ đã giải (không thêm quy tắc), trong [CJS-14.105 Tình huống áp dụng](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (xem [§10 Minh họa Phép đo](#10-measurement-illustrations)):
     - [CJS-14.105 §8 Phục hồi Ven sông Hợp tác (Đo Đóng góp)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) đo đóng góp đã xác minh, và
     - [CJS-14.105 §9 Sao nhãng của Người Quản lý Lưu vực và Kết quả Kiểm tra Bị giấu (Đo Vi phạm)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) đo vi phạm đã xác minh.

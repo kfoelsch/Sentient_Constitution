@@ -25,9 +25,9 @@
 
 - 序言
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本文件体现的支柱
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：每份地位记录指明核实者和保管者，任何人均不得保管自己的记录。
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：每份地位记录列明可供审查的材料及异议途径。
-    - [Participation](definitions/apex_participation_leg.md#participation)：无偿和非正式工作无须团体、系统章程、机构章程或正式机构即可获得认可。
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：每份地位记录指明核实者和保管者，任何人均不得保管自己的记录。
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：每份地位记录列明可供审查的材料及异议途径。
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation)：无偿和非正式工作无须团体、系统章程、机构章程或正式机构即可获得认可。
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两项目标
     - [Flourishing](core_00.000_preamble.md#flourishing)：照护、教学、维修和互助按同等标准认可。
     - [Continuity](core_00.000_preamble.md#continuity)：生态和基础设施方面的帮助与损害列入事件类型。

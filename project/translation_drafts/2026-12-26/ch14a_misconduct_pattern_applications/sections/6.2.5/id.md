@@ -12,7 +12,7 @@
 Keputusan yang disengketakan untuk tidak menuntut atau menegakkan menurut [§6.2 Penolakan Penegakan, Penekanan, atau Tidak Menuntut](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) tidak dapat secara konstitusional menutup salah satu hal berikut:
 - **Penyelidikan dan bukti:**
   - penyelidikan independen;
-  - [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - pelaporan terlindungi;
 - **Audit dan kedudukan:**
   - audit;

@@ -25,9 +25,9 @@ Konstitusi ini memberi banyak institusi tenggat untuk bertindak dan menyatakan b
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad):
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): fungsi terus berjalan ketika badan pemiliknya tidak mampu;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): institusi pemilik pekerjaan membayar dan bertanggung jawab atas pengalihan;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): tidak ada pihak memilih penerima, dan penerima tidak menerima arahan;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): fungsi terus berjalan ketika badan pemiliknya tidak mampu;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): institusi pemilik pekerjaan membayar dan bertanggung jawab atas pengalihan;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): tidak ada pihak memilih penerima, dan penerima tidak menerima arahan;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): [Kesinambungan](core_00.000_preamble.md#continuity), karena fungsi publik bertahan ketika badan pemiliknya gagal;
 - Prinsip Bab Dua:
   - [§15.7 Eskalasi atas Tenggat yang Terlewat](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);

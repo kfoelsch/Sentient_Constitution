@@ -9,7 +9,7 @@
 
 #### 5.6 اعتراض به سوابق گذار پذیرش
 
-اعتراض به [رکورد گذار پذیرش](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) یک [پرونده بازبینی](definitions/forums_and_routing.md#defa215-review-case) است. قواعد کامل در [زیرمتن 15-B §7 اعتراض به سوابق گذار پذیرش](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) آمده‌اند. تضمین‌ها چنین‌اند:
+اعتراض به [رکورد گذار پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) یک [پرونده بازبینی](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case) است. قواعد کامل در [زیرمتن 15-B §7 اعتراض به سوابق گذار پذیرش](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) آمده‌اند. تضمین‌ها چنین‌اند:
 
 - **چه چیزی قابل اعتراض است:** موجود، نهاد، جامعه یا نهاد ناظر متأثر می‌تواند به تصمیم دروازه، اعلام آمادگی اجرا، مدخل غیرقابل راستی‌آزمایی دفتر، اختیار موقت فراتر از حدود یا مدخل موقتی که قطعی معرفی شده اعتراض کند.
 - **رسیدگی مستقل:** هیچ دفتر در خط خود پذیرنده، مالک دفتر کل، مقام گذار پذیرش یا طرف صادرکننده تصمیم مورد اعتراض در بازبینی کرسی ندارد.

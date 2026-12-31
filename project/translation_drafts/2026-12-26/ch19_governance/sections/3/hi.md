@@ -31,4 +31,4 @@
 
 <br>
 
-**शासन अधिकार** इस संविधान के तहत संवेदनशील प्राणियों पर महत्वपूर्ण प्रभाव डालने वाले निर्णय लेने या लागू करने की शक्ति है। इसे अंगीकार करने वाले द्वारा चुनी और प्रकाशित [**documented legitimacy mechanism**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) पर आधारित होना चाहिए।
+**शासन अधिकार** इस संविधान के तहत संवेदनशील प्राणियों पर महत्वपूर्ण प्रभाव डालने वाले निर्णय लेने या लागू करने की शक्ति है। इसे अंगीकार करने वाले द्वारा चुनी और प्रकाशित [**documented legitimacy mechanism**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) पर आधारित होना चाहिए।

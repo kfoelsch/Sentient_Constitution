@@ -23,8 +23,8 @@ Ces exemples ne prouvent la perfection d’aucun système. Ils montrent que l’
 
 - Préambule:
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) — Les composantes portées par ce chapitre:
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability): chaque étape relève d’un siège qui en répond;
-    - [Supervision](definitions/apex_oversight_leg.md#oversight): aucune partie ne peut lancer, approuver, consigner et juger le même acte.
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability): chaque étape relève d’un siège qui en répond;
+    - [Supervision](definitions/subcore_03.apex_oversight_leg.md#oversight): aucune partie ne peut lancer, approuver, consigner et juger le même acte.
   - [Deux objectifs constitutionnels](core_00.000_preamble.md#two-constitutional-aims) — Les deux finalités servies par ce chapitre:
     - [Épanouissement](core_00.000_preamble.md#flourishing): les erreurs et mensonges sont décelés avant de nuire aux êtres sentients;
     - [Continuité](core_00.000_preamble.md#continuity): des tâches séparées rendent la captation et la dégradation lente plus difficiles.

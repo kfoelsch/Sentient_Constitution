@@ -31,4 +31,4 @@
 
 <br>
 
-**పాలనా అధికారం** అంటే ఈ రాజ్యాంగం కింద చైతన్యజీవులపై గణనీయ ప్రభావం చూపే నిర్ణయాలు చేయడం లేదా అమలు చేయడం. స్వీకర్త ఎంచుకుని ప్రచురించిన [**documented legitimacy mechanism**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) పై అది ఆధారపడాలి.
+**పాలనా అధికారం** అంటే ఈ రాజ్యాంగం కింద చైతన్యజీవులపై గణనీయ ప్రభావం చూపే నిర్ణయాలు చేయడం లేదా అమలు చేయడం. స్వీకర్త ఎంచుకుని ప్రచురించిన [**documented legitimacy mechanism**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) పై అది ఆధారపడాలి.

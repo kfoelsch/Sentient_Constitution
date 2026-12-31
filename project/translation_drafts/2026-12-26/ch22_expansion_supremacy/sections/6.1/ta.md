@@ -12,7 +12,7 @@
 
 - முந்தைய மேற்கோள்கள்: [§6](#6-disputes-involving-external-legal-orders) வெளித் தகராறு சட்டகம்.
 - பிந்தைய: [§6.2](#62-preserved-internal-review-pathways) வெளிச் செயல்முறை மெதுவாகவோ போதாமலோ இருக்கும்போது.
-- இவற்றுடன் படிக்கவும்: பதிவுப் பாதுகாப்பிற்குப் பொருந்துமிடத்தில் [துணைப்பகுதிகள் 3-A முதல் 3-C வரை](subcore_03.010_definition_structure.md), [சான்றுப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation), [அத்தியாயம் நான்கு](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) இல் உண்மை மற்றும் தணிக்கைத்தகுதி கடமைகள்.
+- இவற்றுடன் படிக்கவும்: பதிவுப் பாதுகாப்பிற்குப் பொருந்துமிடத்தில் [துணைப்பகுதிகள் 3-A முதல் 3-C வரை](subcore_03.010_definition_structure.md), [சான்றுப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), [அத்தியாயம் நான்கு](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) இல் உண்மை மற்றும் தணிக்கைத்தகுதி கடமைகள்.
 </details>
 
 <br>

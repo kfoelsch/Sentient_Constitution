@@ -16,8 +16,8 @@
 
 - 전문:
   - [헌법적 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 장이 담당하는 기둥:
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 검증된 피해를 일으킨 자가 복구해야 한다;
-    - [적시성](definitions/apex_timeliness_leg.md#timeliness): 피해가 확산되기 전 복구와 예방이 우선한다;
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 검증된 피해를 일으킨 자가 복구해야 한다;
+    - [적시성](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 피해가 확산되기 전 복구와 예방이 우선한다;
   - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims): 이 장이 기여하는 두 목표:
     - [번영](core_00.000_preamble.md#flourishing): 가능한 경우 피해를 본 이들의 손실을 회복한다;
     - [연속성](core_00.000_preamble.md#continuity): 피해 재발 방지가 공동 시스템을 보호한다.

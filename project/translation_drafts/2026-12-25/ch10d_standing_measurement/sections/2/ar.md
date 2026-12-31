@@ -26,8 +26,8 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الأركان التي يحملها هذا الملف:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يقاس النفع والضرر بالطريقة نفسها للجميع؛
-    - [الإشراف](definitions/apex_oversight_leg.md#oversight): يتيح المقياس المشترك للجميع رؤية ما إذا طبق القياس بعدل؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يقاس النفع والضرر بالطريقة نفسها للجميع؛
+    - [الإشراف](definitions/subcore_03.apex_oversight_leg.md#oversight): يتيح المقياس المشترك للجميع رؤية ما إذا طبق القياس بعدل؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما هذا الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): تنال الحالات المتشابهة قياسات متشابهة، أساس المعاملة العادلة؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): يبقي المقياس المستقر القياسات قابلة للمقارنة عبر السنين؛

@@ -23,7 +23,7 @@
 
 **But :** Le Sous-noyau 10-F répond à la Question 3 du processus de statut : que découle-t-il des Registres vérifiés ? [Sous-noyau 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) établit ce qui s’est passé (Question 1). [Sous-noyau 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) mesure l’importance positive ou négative (Question 2). Ce fichier tient les deux pour fixes. Il convertit les registres vérifiés en conséquences en appliquant la [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) et les [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims).
 
-Une **[voie à accès conditionnel](definitions/standing.md#defa35-gated-pathway)** est un rôle, privilège ou type d’accès précis qu’un effet de statut peut ouvrir, limiter ou fermer, comme voter sur la gouvernance, détenir une autorité institutionnelle ou siéger dans un forum. [Chapitre Douze §3.2 Prévention — Verrous généraux de statut](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) en énumère les types.
+Une **[voie à accès conditionnel](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)** est un rôle, privilège ou type d’accès précis qu’un effet de statut peut ouvrir, limiter ou fermer, comme voter sur la gouvernance, détenir une autorité institutionnelle ou siéger dans un forum. [Chapitre Douze §3.2 Prévention — Verrous généraux de statut](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) en énumère les types.
 
 **Rôle :** Place de ce fichier
 

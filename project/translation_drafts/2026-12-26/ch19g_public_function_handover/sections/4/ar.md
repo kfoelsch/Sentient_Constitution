@@ -24,7 +24,7 @@
 **متى يبدأ التسليم:** يبدأ تلقائياً بحكم القاعدة حين:
 
 - **تفوت مهلة:** تمضي مهلة وفق [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) دون إنجاز العمل؛
-- **تتجاوز السعة:** تتخطى [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) المنشورة ولا يستعيد احتياطها أو الموظفون المعارون بموجب *مساعدة مكتب الدعم أولاً* أدناه سعتها في الوقت المناسب؛
+- **تتجاوز السعة:** تتخطى [capacity threshold](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) المنشورة ولا يستعيد احتياطها أو الموظفون المعارون بموجب *مساعدة مكتب الدعم أولاً* أدناه سعتها في الوقت المناسب؛
 - **تعجز عن الإنصاف:** التنحي أو التعارض أو ادعاء الاستحواذ ذي المصداقية يترك المؤسسة بلا من يجوز له العمل في القضية؛ أو
 - **تتوقف:** تُحل أو تعلق أو تفقد متبنيها بالانسحاب أو الخروج من اتحاد قبل إنجاز عملها.
 

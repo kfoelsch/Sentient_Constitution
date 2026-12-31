@@ -10,7 +10,7 @@
 
 *通俗地说，前面的章节决定发生了什么及其后果，论坛章节规定谁裁决争议。本章确保每项命令都有人按时执行，且无法逃避。*
 
-**目的：**第十八章（执行）规定如何执行地位认定流程、论坛审查和认证过程产生的[有约束力的命令](definitions/accountability_and_redress.md#defa-s14-binding-order)，只有实际履行才算执行。
+**目的：**第十八章（执行）规定如何执行地位认定流程、论坛审查和认证过程产生的[有约束力的命令](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)，只有实际履行才算执行。
 
 **作用：**本章的位置如下
 

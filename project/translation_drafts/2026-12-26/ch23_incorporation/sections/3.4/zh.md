@@ -8,7 +8,7 @@
 <a id="34-process-layer-alignment"></a>
 #### 3.4 程序层衔接
 
-**感知能力地位裁定记录：** 本版将[`corpus_forum/cf_15.475_sentience_status_record.md`](corpus_forum/cf_15.475_sentience_status_record.md)和[`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json)列为专用的[感知能力地位裁定记录](definitions/sentience_and_personhood.md#defp16-sentience-status-adjudication-record)格式。它们实施且**不**缩减[第VI-B条](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor)（*感知能力地位裁定底线*）和[第十六章 §4 上报与裁定问题](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)（*感知能力地位裁定*）接口。该模式是机器可核查的形式，**不**决定谁被计入。
+**感知能力地位裁定记录：** 本版将[`corpus_forum/cf_15.475_sentience_status_record.md`](corpus_forum/cf_15.475_sentience_status_record.md)和[`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json)列为专用的[感知能力地位裁定记录](definitions/subcore_03.participation_sentience_and_personhood.md#defp16-sentience-status-adjudication-record)格式。它们实施且**不**缩减[第VI-B条](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor)（*感知能力地位裁定底线*）和[第十六章 §4 上报与裁定问题](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)（*感知能力地位裁定*）接口。该模式是机器可核查的形式，**不**决定谁被计入。
 
 以下材料**支持**保管及采纳框架的核验：
 

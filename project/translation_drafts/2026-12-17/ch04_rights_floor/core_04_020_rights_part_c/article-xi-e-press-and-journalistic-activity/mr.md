@@ -16,10 +16,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यांकन · अनुपालन</span></strong></summary>
 
-- [प्रेस आणि पत्रकारितेची क्रिया](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [O](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [M](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [A](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [C](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-c)
-- [वर्धित छाननी](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
-- [आवश्यकता](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [प्रमाणबद्धता](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [प्रेस आणि पत्रकारितेची क्रिया](definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [M](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-c)
+- [वर्धित छाननी](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-c)
+- [आवश्यकता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [प्रमाणबद्धता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -28,7 +28,7 @@
 
 हा अनुच्छेद पत्रकारितेच्या क्रियेसाठी अधिक संरक्षण आणि टीकात्मक वृत्तांकनाचा किमान अधिकार-तळ निश्चित करतो:
 
-- **प्रेस आणि पत्रकारितेची क्रिया (अधिक कठोर तपासणी):** पत्रकारितेच्या क्रियेला — बातम्या गोळा करणे, स्रोतांचे संरक्षण, तपास आणि पत्रकारितेचे कार्य करणारे प्रकाशन — लक्ष्य करणाऱ्या राज्य किंवा ऑपरेटरच्या कृतींवर [Heightened Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) लागू होते.
+- **प्रेस आणि पत्रकारितेची क्रिया (अधिक कठोर तपासणी):** पत्रकारितेच्या क्रियेला — बातम्या गोळा करणे, स्रोतांचे संरक्षण, तपास आणि पत्रकारितेचे कार्य करणारे प्रकाशन — लक्ष्य करणाऱ्या राज्य किंवा ऑपरेटरच्या कृतींवर [Heightened Scrutiny](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) लागू होते.
   - ही तरतूद पत्रकार म्हणून ओळखल्या गेलेल्या संज्ञ प्राण्यांसाठी स्वतंत्र अधिकार-तळ निर्माण करत नाही.
   - एखाद्या कृतीचे कार्य पत्रकारितेच्या क्रियेला बाधा आणणे असेल तर:
     - **Necessity** आणि **Proportionality** चे परीक्षण अधिक कठोर होते;

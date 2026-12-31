@@ -31,27 +31,27 @@
 - **পাঠ:**
   - সঙ্গে পড়ুন:
     - **নির্ভরতা ও ধারাবাহিক ব্যর্থতা:**
-      - [নির্ভরতা](definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
-      - [ধারাবাহিক ব্যর্থতা](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure),
+      - [নির্ভরতা](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency),
+      - [ধারাবাহিক ব্যর্থতা](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure),
     - **নিরাপত্তা ও পূর্বাবস্থায় ফেরানো:**
-      - [নিরাপত্তা (সাংবিধানিক সীমা)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-      - [পূর্বাবস্থায় ফেরানোর ক্ষমতা](definitions/safety_resilience_emergency.md#defc-s64-reversibility),
+      - [নিরাপত্তা (সাংবিধানিক সীমা)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+      - [পূর্বাবস্থায় ফেরানোর ক্ষমতা](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility),
     - **ক্ষতি, গুরুত্ব ও দখল:**
-      - [ক্ষতি](definitions/harm_and_proportionality.md#defa15-harm),
-      - [গুরুত্ব](definitions/materiality_and_scrutiny.md#defo-s16-materiality), and
-      - [ব্যবস্থার দখল](definitions/capture_and_resistance.md#defc-s102-system-capture).
+      - [ক্ষতি](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm),
+      - [গুরুত্ব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality), and
+      - [ব্যবস্থার দখল](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞাসমূহ (O · M · A · C)</span></strong></summary>
 
-- [নির্ভরতা](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [ধারাবাহিক ব্যর্থতা](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](definitions/safety_resilience_emergency.md#cascading-failure-a) · [A](definitions/safety_resilience_emergency.md#cascading-failure-a) · [C](definitions/safety_resilience_emergency.md#cascading-failure-c)
-- [নিরাপত্তা (সাংবিধানিক সীমা)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/safety_resilience_emergency.md#safety-constraint-c)
-- [পূর্বাবস্থায় ফেরানোর ক্ষমতা](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
-- [ক্ষতি](definitions/harm_and_proportionality.md#defa15-harm) · [O](definitions/harm_and_proportionality.md#defa15-harm) · [M](definitions/harm_and_proportionality.md#harm-a) · [A](definitions/harm_and_proportionality.md#harm-a) · [C](definitions/harm_and_proportionality.md#harm-c)
-- [ব্যবস্থার দখল](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [নির্ভরতা](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [ধারাবাহিক ব্যর্থতা](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-c)
+- [নিরাপত্তা (সাংবিধানিক সীমা)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-c)
+- [পূর্বাবস্থায় ফেরানোর ক্ষমতা](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
+- [ক্ষতি](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-c)
+- [ব্যবস্থার দখল](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 
@@ -201,7 +201,7 @@
   - **নিরাপত্তা**;
 - **পূর্বাবস্থায় ফেরানো, প্রমাণ ও পুনরুদ্ধার:**
   - সম্ভব হলে **পূর্বাবস্থায় ফেরানোর ক্ষমতা**;
-  - [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation); এবং
+  - [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); এবং
   - সময়োচিত পুনরুদ্ধার বা পর্যালোচনার পথ।
 
 নিরাপত্তা, রক্ষণাবেক্ষণ, মালিকানা, বাজেট বা জরুরি অবস্থার নাম নিচের কোনো কাজের অজুহাত হিসেবে ব্যবহার করা যাবে না

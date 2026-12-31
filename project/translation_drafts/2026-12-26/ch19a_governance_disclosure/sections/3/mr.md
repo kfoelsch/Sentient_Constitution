@@ -12,7 +12,7 @@
 
 - पूर्वसंदर्भ: [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship).
 - सोबत वाचा:
-  - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
+  - [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions); आणि
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*पारदर्शकता, सहभाग आणि सुलभ आव्हान व सेवा मार्ग*).
 
@@ -36,7 +36,7 @@
   - बाह्य खात्री परीक्षणाचे निष्कर्ष; आणि
   - निर्बंध आणि देखरेखीच्या कृती.
 
-**प्रकाशन स्थिती (Type O):** **वर्ग A**, **वर्ग B** आणि **वर्ग C** संस्थांसाठी शासन प्रकटीकरण अहवाल [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) चा भाग आहे.
+**प्रकाशन स्थिती (Type O):** **वर्ग A**, **वर्ग B** आणि **वर्ग C** संस्थांसाठी शासन प्रकटीकरण अहवाल [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) चा भाग आहे.
 
 - **Type O प्रकाशन:** [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) आणि [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) नुसार ते **Type O** माहिती म्हणून प्रकाशित होते आणि कायदेशीर प्रकाशन सुविधा असेल तिथे विनामूल्य ऑनलाइन उपलब्ध असते;
 - **कायदेशीर पर्याय:** संरक्षित किंवा अबेसलाइन कच्च्या नोंदी प्रतिबंधित असतील तर संस्था शक्य तितका सक्षम कायदेशीर **Type O** पर्याय प्रकाशित करते; आणि

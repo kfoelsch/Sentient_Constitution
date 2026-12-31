@@ -15,8 +15,8 @@
 
 - บทนำ:
   - [องค์ประกอบสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) — ด้านที่บทนี้ครอบคลุม:
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability): เจ้าหน้าที่หน่วยอิสระยังรับผิดชอบการใช้ตำแหน่ง;
-    - [การกำกับดูแลตรวจสอบ](definitions/apex_oversight_leg.md#oversight): หน่วยที่ไร้แรงกดดันตรวจสอบผู้มีอำนาจได้;
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): เจ้าหน้าที่หน่วยอิสระยังรับผิดชอบการใช้ตำแหน่ง;
+    - [การกำกับดูแลตรวจสอบ](definitions/subcore_03.apex_oversight_leg.md#oversight): หน่วยที่ไร้แรงกดดันตรวจสอบผู้มีอำนาจได้;
   - [เป้าหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims) — เป้าหมายทั้งสองที่บทนี้สนับสนุน:
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing): สิ่งมีความรู้สึกได้รับผลที่ซื่อตรงและเงินที่มั่นคง;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): ความเป็นอิสระทำให้หน้าที่สาธารณะต่อเนื่องเมื่ออำนาจเปลี่ยน;

@@ -16,8 +16,8 @@ Una infracción puede ser grave por sí misma y además atacar el sistema de pro
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad): los pilares que recoge este capítulo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): quienes atacan las protecciones de las que todos dependen deben responder por ello;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): la designación de conducta indebida anticonstitucional es limitada y conlleva salvaguardias adicionales contra el abuso;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): quienes atacan las protecciones de las que todos dependen deben responder por ello;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): la designación de conducta indebida anticonstitucional es limitada y conlleva salvaguardias adicionales contra el abuso;
   - [Dos Fines Constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines que sirve este capítulo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): se defienden las protecciones de las que depende todo sintiente;
     - [Continuidad](core_00.000_preamble.md#continuity): nombrar el daño más grave protege el orden constitucional a lo largo del tiempo;

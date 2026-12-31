@@ -7,4 +7,4 @@
 
 #### 6.6 Custódia de registros de posição
 
-O que o mapa deve declarar depende do tipo de [Registro de Posição](definitions/standing.md#defa312-standing-record), pois os dois tipos envolvem conflitos de interesse distintos (10-B §7 Custódia de registros e autoridade de abertura, *Dois tipos de registro de posição conforme o sujeito*). O Capítulo Dez aplica o piso de quatro assentos aos próprios registros. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)
+O que o mapa deve declarar depende do tipo de [Registro de Posição](definitions/subcore_03.accountability_standing.md#defa312-standing-record), pois os dois tipos envolvem conflitos de interesse distintos (10-B §7 Custódia de registros e autoridade de abertura, *Dois tipos de registro de posição conforme o sujeito*). O Capítulo Dez aplica o piso de quatro assentos aos próprios registros. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)

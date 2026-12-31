@@ -9,7 +9,7 @@
 
 #### 5.6 採用移行記録への異議
 
-[採用移行記録](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)への異議は[審査事件](definitions/forums_and_routing.md#defa215-review-case)である。全規則は[副中核15-B §7 採用移行記録への異議](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests)にある。保障は次のとおり。
+[採用移行記録](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record)への異議は[審査事件](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)である。全規則は[副中核15-B §7 採用移行記録への異議](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests)にある。保障は次のとおり。
 
 - **争えるもの。**影響を受ける感覚主体、機関、共同体、監督機関は、審査段階の決定、執行準備宣言、検証不能な台帳記載、限界を超える暫定権限、確定とされた暫定記載を争える。
 - **独立した審理。**採用者の指揮系統内の部署、台帳管理者、採用移行権限機関、争われた決定をした当事者は審査の席を占めない。

@@ -30,9 +30,9 @@
 
 - บทนำ:
   - [องค์ประกอบสี่ประการของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad):
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): ตัวเลขจัดทำโดยอยู่นอกการควบคุมของผู้ที่งานของตนถูกอธิบายด้วยตัวเลขนั้น
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability): ตรวจสอบวิธีการและการแก้ไขได้
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ผู้มีความรู้สึกนึกคิดเข้าถึงหลักฐานสาธารณะชุดเดียวกัน
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): ตัวเลขจัดทำโดยอยู่นอกการควบคุมของผู้ที่งานของตนถูกอธิบายด้วยตัวเลขนั้น
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): ตรวจสอบวิธีการและการแก้ไขได้
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): ผู้มีความรู้สึกนึกคิดเข้าถึงหลักฐานสาธารณะชุดเดียวกัน
   - [เป้าหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): หลักฐานเกี่ยวกับสภาพและการเปลี่ยนแปลงช่วยให้ผู้มีความรู้สึกนึกคิดมุ่งสู่ความเจริญรุ่งเรืองและความต่อเนื่อง
 - มาตราในหมวดสี่:
   - [มาตรา II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*การจัดการข้อมูลและการพึ่งพาเครือข่าย*)

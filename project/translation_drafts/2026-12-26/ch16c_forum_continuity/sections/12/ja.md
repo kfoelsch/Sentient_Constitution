@@ -14,7 +14,7 @@
 
 - 再承認のない無期限の緊急の場モード、
 - 恒久的支配を集中させる緊急定足数の使用、
-- [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)に基づく事件簿の同一性または保管連鎖の喪失、
+- [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)に基づく事件簿の同一性または保管連鎖の喪失、
 - 後の審査経路のない緊急命令、
 - 回避、自己審判防止または公開義務を迂回する継続発動、
  - 置換または侵害された類型が支配する類型取り込みからの復元、

@@ -25,9 +25,9 @@
 
 - الديباجة:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): الجوانب التي يحملها هذا الملف:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): يُبلغ عن الحوادث والتعارضات والعقوبات على المؤسسة التي تخصها؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): تُنشر نتائج التحقق الخارجي والإجراءات الإشرافية ولا تبقى داخلية؛
-    - [Participation](definitions/apex_participation_leg.md#participation): يستطيع الكائنون الواعيون قراءة ما فعلته المؤسسة قبل الاعتماد عليها أو الطعن فيها؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): يُبلغ عن الحوادث والتعارضات والعقوبات على المؤسسة التي تخصها؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): تُنشر نتائج التحقق الخارجي والإجراءات الإشرافية ولا تبقى داخلية؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): يستطيع الكائنون الواعيون قراءة ما فعلته المؤسسة قبل الاعتماد عليها أو الطعن فيها؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): الهدفان اللذان يخدمهما هذا الملف:
     - [Flourishing](core_00.000_preamble.md#flourishing): يرى الكائنون الواعيون هل تخدمهم المؤسسة؛
     - [Continuity](core_00.000_preamble.md#continuity): تبين التقارير بمرور الزمن هل تصلح المشكلات أم تترك لتنمو؛

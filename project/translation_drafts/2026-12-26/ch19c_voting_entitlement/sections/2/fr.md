@@ -27,9 +27,9 @@ La seule partie ajustable est [§7.2 Second Vote after Fast Growth (Adopter-Tuna
 
 - Préambule :
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) : éléments portés par ce fichier :
-    - [Accountability](definitions/apex_accountability_leg.md#accountability) : une faute grave peut suspendre la voix fondatrice jusqu’à la restitution,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight) : toute restriction de voix est individualisée et révisable,
-    - [Participation](definitions/apex_participation_leg.md#participation) : chaque être résident vote à poids égal sur les questions fondatrices,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability) : une faute grave peut suspendre la voix fondatrice jusqu’à la restitution,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight) : toute restriction de voix est individualisée et révisable,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : chaque être résident vote à poids égal sur les questions fondatrices,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) : les deux objectifs :
     - [Flourishing](core_00.000_preamble.md#flourishing) : les êtres sensibles ont réellement voix aux règles qui les régissent,
     - [Continuity](core_00.000_preamble.md#continuity) : l’électorat ne peut être remodelé pour maintenir les gouvernants,

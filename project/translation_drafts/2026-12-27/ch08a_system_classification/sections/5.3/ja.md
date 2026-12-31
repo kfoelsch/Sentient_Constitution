@@ -20,7 +20,7 @@
 **クラスC — 閾値** (いずれか一つの経路で少なくともクラスC)
 - **リスク経路** (いずれかで十分):
   - **年間リスク:** 年間リスク下のLEQUが次のクラスC帯に達する [§4.1 リスク線](#41-risk-line)
-  - **システム的リスク：** 分散・協調利用がシステム的[リスク](definitions/safety_resilience_emergency.md#defc-s65-risk)を生み、その立場は[§4 本節の「システム的」](#cs-local-systemic-classification-language)による
+  - **システム的リスク：** 分散・協調利用がシステム的[リスク](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk)を生み、その立場は[§4 本節の「システム的」](#cs-local-systemic-classification-language)による
 - **調整経路:** 人口集団や機関をまたいで**調整結果を実質的に形成する**（地理を問わない）
 - **依拠経路:** 大規模な人口集団、組織、システムが、**広範で持続的かつ代替困難な**形で依存する
 - **広域影響経路** (両方が成立する必要がある):
@@ -31,7 +31,7 @@
 
 - **リスク経路:**
   - **年間リスク:** システムが何を作り何をするかにかかわらず、数値だけで決まる
-  - **システム的リスク：** 分散または協調利用により領域横断的な[連鎖故障](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure)の能力を持つシステムは、故障が封じ込められない場合でも**少なくともクラスC**である。クラスCと確定する前に[§5.2 クラスB](#52-class-b-critical-high-dependency-systemically-significant-systems)の試験を適用する
+  - **システム的リスク：** 分散または協調利用により領域横断的な[連鎖故障](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure)の能力を持つシステムは、故障が封じ込められない場合でも**少なくともクラスC**である。クラスCと確定する前に[§5.2 クラスB](#52-class-b-critical-high-dependency-systemically-significant-systems)の試験を適用する
 - **調整経路:** システムが、**限定的で代替可能な**文脈を越えて他者の調整、交換、情報の見方を組織、仲介、形成する。次のいずれかを算入する:
   - **大規模に**意思決定、可視性、相互作用の型に影響する
   - 限定された地域的文脈を**越えて**共有の調整規範、期待、依存を生む

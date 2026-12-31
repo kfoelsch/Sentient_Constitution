@@ -16,9 +16,9 @@
 <details>
 <summary><strong>关联</strong></summary>
 
-- [行为记录](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [行为记录](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
-- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) · [O](definitions/forums_and_routing.md#defa24-essential-record) · [M](definitions/forums_and_routing.md#essential-record-a) · [A](definitions/forums_and_routing.md#essential-record-a) · [C](definitions/forums_and_routing.md#essential-record-c)
-- [可审计性](definitions/transparency_and_audit.md#defo11-auditability) · [可审计性](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [行为记录](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [行为记录](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
+- [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [M](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-c)
+- [可审计性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [可审计性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *每次使用安全、情报、反间谍、武力或自主强制权力，都须留下正式行为记录，说明所为、批准者、质疑途径和期限。每份必要记录须在多个地区备份，防止灾难、扣押或俘获将其抹除。紧急情况改变顺序，保密限制访问，行为者自身日志不能取代记录。*
 
-批准、执行、延长或终止第二十六条与第二十七条所辖特别权力使用的每项决定均为实质约束行为。包括监视或秘密收集命令、启动或延长反间谍调查、部署或使用武力，以及启用自主致命系统或强制工具。每项记录须至少满足第六章§9并载明 [行为记录](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
+批准、执行、延长或终止第二十六条与第二十七条所辖特别权力使用的每项决定均为实质约束行为。包括监视或秘密收集命令、启动或延长反间谍调查、部署或使用武力，以及启用自主致命系统或强制工具。每项记录须至少满足第六章§9并载明 [行为记录](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 
 - 做了什么、范围及授权依据；
 - 谁提出请求、谁基于何种理由独立批准、谁保管记录；
@@ -35,7 +35,7 @@
 
 现有正式记录包含全部内容即可使用，无须另行复制。
 
-必要记录：每份记录须由独立保管者在不同地区保存实体备份，防止单一灾难、扣押、法律命令或俘获将其抹除，同时维持保密和访问限制。 [必要记录](definitions/forums_and_routing.md#defa24-essential-record)
+必要记录：每份记录须由独立保管者在不同地区保存实体备份，防止单一灾难、扣押、法律命令或俘获将其抹除，同时维持保密和访问限制。 [必要记录](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
 
 紧急情况改变顺序：依第六章§8和第十六章§5.1先行动后批准时，须立即或在物理上可行时记录原因、范围、开始和到期时间。继续行动须经独立批准并记录该批准。 [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">संदर्भ-क्रम</span></strong></summary>
 
 - पूर्व संदर्भ: [अध्याय बाईस](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) अध्याय का ढाँचा; [अध्याय बीस](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) अप्रतिगमन (विस्तार सारभूत परीक्षण 1 का उल्लंघन न करे)।
-- आगामी: [अध्याय इक्कीस §10.1 संशोधन के दौरान सर्वोच्चता और चुनौती के अधिकारों की निरंतरता](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) परिवर्तन के दौरान निरंतरता; [अधिकारों का क्रम और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*प्रवर्तक पाठ में अध्याय दो और तीन से संगति की जाँच सहित*)।
+- आगामी: [अध्याय इक्कीस §10.1 संशोधन के दौरान सर्वोच्चता और चुनौती के अधिकारों की निरंतरता](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) परिवर्तन के दौरान निरंतरता; [अधिकारों का क्रम और आंतरिक पदानुक्रम](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*प्रवर्तक पाठ में अध्याय दो और तीन से संगति की जाँच सहित*)।
 - साथ पढ़ें: [अध्याय चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) जब जोड़ नए अधिकारों या वर्गों से जुड़े हों।
 </details>
 

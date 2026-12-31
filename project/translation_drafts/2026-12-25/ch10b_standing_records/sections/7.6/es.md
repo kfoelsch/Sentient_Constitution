@@ -14,7 +14,7 @@ A veces el custodio nombrado queda excluido por *Sin autocustodia* de un Registr
 - **El custodio excluido y la custodia:**
   - **Custodio excluido:** El custodio:
     - **Registra:** la solicitud y el conflicto según *Entrada atribuida*.
-    - **Preserva:** el Registro y sus pruebas sin cambios según [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+    - **Preserva:** el Registro y sus pruebas sin cambios según [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
     - **Mantiene abierta:** la vía de impugnación publicada.
     - **No registra:** nuevas versiones mientras dure el conflicto.
   - **Destino de custodia:** La custodia pasa con toda su pista a:

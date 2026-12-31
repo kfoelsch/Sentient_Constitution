@@ -15,8 +15,8 @@ Se uma ligação pode anular a decisão de um funcionário, o público recebe a 
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad) — Os aspectos tratados neste capítulo:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): Os responsáveis por um órgão independente respondem pelo uso do cargo;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): Órgãos livres de pressão podem examinar quem detém poder;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): Os responsáveis por um órgão independente respondem pelo uso do cargo;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): Órgãos livres de pressão podem examinar quem detém poder;
   - [Dois Fins Constitucionais](core_00.000_preamble.md#two-constitutional-aims) — Os dois fins a que este capítulo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): Seres sencientes recebem conclusões honestas e moeda sólida em que confiar;
     - [Continuidade](core_00.000_preamble.md#continuity): A independência mantém funções públicas nas mudanças de poder;

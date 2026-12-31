@@ -29,7 +29,7 @@ Hạn chế được gắn như sau
   - tái diễn;
   - sơ suất;
   - nghĩa vụ;
-  - [nghĩa vụ chống lại](definitions/capture_and_resistance.md#defa-i2-duty-to-resist); hoặc
+  - [nghĩa vụ chống lại](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist); hoặc
   - né tránh.
 - **Tính chất có thể làm gì**
   - Nó có thể định hình phạm vi, giám sát, biện pháp bảo đảm và xem xét, nhưng chỉ khi được xác minh riêng.

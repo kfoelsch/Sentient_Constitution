@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dẫn chiếu</span></strong></summary>
 
 - Nguồn: [Điều XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Quản trị Chuyển tiếp Tiếp nhận, Tính liên tục và Xác lập lại Cơ sở*).
-- Đọc cùng: [Chuyển tiếp Tiếp nhận](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- Đọc cùng: [Chuyển tiếp Tiếp nhận](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@ Coi Chuyển tiếp Tiếp nhận là một danh sách tuyến tính sẽ thất
 **Cơ sở:**
 
 - Lời nói đầu:
-  - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims) — [Phồn vinh](definitions/apex_flourishing_aim.md#flourishing-constitutional) và [Tính liên tục](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims) — [Phồn vinh](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) và [Tính liên tục](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [Bộ tứ Hiến định](core_00.000_preamble.md#constitutional-tetrad) — Tham gia, Giám sát, Trách nhiệm giải trình và Kịp thời;
 - Nguyên tắc Chương Hai:
   - [§3 Mục tiêu Nền tảng: An sinh](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); và

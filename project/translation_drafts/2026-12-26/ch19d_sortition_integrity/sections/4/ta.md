@@ -41,4 +41,4 @@
     - கைப்பற்றல்; அல்லது
     - நடைமுறைத் திரிப்பு.
 
-**அரசியலமைப்பு விவாதத்தில் இளைஞர் இடம்:** அரசியலமைப்புத் திருத்தம் அல்லது [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) குறித்து விவாதிக்கக் குலுக்கலில் தேர்ந்த அமைப்பு குறைந்தது ஒரு [Youth Seat](definitions/development_family_care.md#defp34-youth-seat) வைத்திருக்கும், ஏனெனில் அரசியலமைப்பு மாற்றம் இளைஞர்களை மிக நீண்டகாலம் கட்டுப்படுத்தும். மற்ற குலுக்கலின் அதே வெளியிடப்பட்ட விதிகளின்படி தகுதியுள்ளவர்களிடமிருந்து தனிக் குலுக்கலில் இடம் நிரப்பப்படும்.
+**அரசியலமைப்பு விவாதத்தில் இளைஞர் இடம்:** அரசியலமைப்புத் திருத்தம் அல்லது [Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) குறித்து விவாதிக்கக் குலுக்கலில் தேர்ந்த அமைப்பு குறைந்தது ஒரு [Youth Seat](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat) வைத்திருக்கும், ஏனெனில் அரசியலமைப்பு மாற்றம் இளைஞர்களை மிக நீண்டகாலம் கட்டுப்படுத்தும். மற்ற குலுக்கலின் அதே வெளியிடப்பட்ட விதிகளின்படி தகுதியுள்ளவர்களிடமிருந்து தனிக் குலுக்கலில் இடம் நிரப்பப்படும்.

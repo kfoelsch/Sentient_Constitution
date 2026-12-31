@@ -7,4 +7,4 @@
 
 #### 5.2 Ponteiros da Carta
 
-Uma Carta do Sistema ou Carta Institucional pode apontar para outro documento ou dispositivo publicado (um conjunto de regras, o Mapa de Funções da Carta ou uma Carta do Sistema) em vez de copiá-lo. Cada referência desse tipo é um [Ponteiro da Carta](definitions/systems_institutions_charters.md#defc-s91-charter-pointer). Deve resolver para um documento publicado, vigente e atualizado. Um Ponteiro da Carta quebrado ou desatualizado equivale à ausência de um item obrigatório.
+Uma Carta do Sistema ou Carta Institucional pode apontar para outro documento ou dispositivo publicado (um conjunto de regras, o Mapa de Funções da Carta ou uma Carta do Sistema) em vez de copiá-lo. Cada referência desse tipo é um [Ponteiro da Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer). Deve resolver para um documento publicado, vigente e atualizado. Um Ponteiro da Carta quebrado ou desatualizado equivale à ausência de um item obrigatório.

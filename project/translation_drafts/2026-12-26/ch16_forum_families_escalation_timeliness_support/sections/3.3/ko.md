@@ -20,7 +20,7 @@
 **예시 일.** 이 가족은 다음에 대한 다툼을 포함합니다:
 - 제도 위임, 허용된 행위, 또는 맡은 기능;
 - 감독 범위의 경계와 채택 문서에 따른 분류,
-- [기관 헌장](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) 범위, 기관 헌장 개정 권한, 기관 헌장과 행동의 불일치 또는 헌장 범위 밖의 운영,
+- [기관 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) 범위, 기관 헌장 개정 권한, 기관 헌장과 행동의 불일치 또는 헌장 범위 밖의 운영,
 - **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)**(*기관 설계, 권력 분립 및 권한 관리*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)**(*분류 연계 기관 의무*) 및 관련 층위에 따른 기관 의무 준수와 이행,
 - 공유 관할 사이 또는 제도 사이 표준의 현지 집행;
  한 채택자가 다른 채택자에게 부여하는 신뢰 수준에 대해 그 채택자의 권한 아래 있는 감응 주체가 제기하는 이의이며 다른 채택자가 제기하는 것은 아님([제13장 §3.4 채택자 간 및 신뢰 수준별 관문 점검](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)),

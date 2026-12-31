@@ -20,14 +20,14 @@
     - [அத்தியாயம் 16 §3.3 நிறுவன மன்றங்கள்](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3);
     - [அத்தியாயம் 15 §6 மாற்றம், ஒருங்கிணைப்பு மற்றும் சுய தீர்ப்புத் தடை](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (20.000 §6) (*மன்றங்களுக்கு இடையிலான சுய தீர்ப்புத் தடை விதி*);
   - **செயல் பதிவுகள்:**
-    - [பொருண்மையாகப் பிணைக்கும் செயல் பதிவு](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+    - [பொருண்மையாகப் பிணைக்கும் செயல் பதிவு](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record).
 - பிந்தைய தொடர்புகள்:
   - [§4](#4-certification-outcomes);
   - [துணைப்பிரிவு 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [துணைப்பிரிவு 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
   - [அத்தியாயம் 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (20.000).
 - உடன் படிக்கவும்:
-  - [சாசனப் பங்கு வரைபடம்](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+  - [சாசனப் பங்கு வரைபடம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map);
   - **CF-15.415** (*வழிமாற்றம், மாற்றம், தீர்ப்புக் கேள்விகள் மற்றும் பிரதிநிதிகளைக் கையாளுதல்*);
   - **CF-15.425** (*ஒருமைப்பாட்டுப் பாதுகாப்புகள், கைப்பற்றல் தடுப்பு மற்றும் சுய தீர்ப்புத் தடை ஆதரவு*);
   - [துணைப்பிரிவு 6-A §8 சுய விசாரணை இல்லை](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).

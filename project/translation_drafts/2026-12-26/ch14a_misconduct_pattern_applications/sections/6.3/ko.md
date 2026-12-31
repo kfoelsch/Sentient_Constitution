@@ -18,20 +18,20 @@
   - **CF-15.410**(*패널 구성, 공개, 회피 및 적법한 재판부 구성*).
 - 심의기관 분류는 [제15장 §4](core_15.000_forum.md#4-default-venue-and-primary-stakes)(15.000 §4)(*청렴성 기본 주관*), [제15장 §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)(15.000 §6)(*심의기관 간 자기 심판 방지 규칙*)을 따른다.
 - 함께 읽을 항목:
-  - [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
-  - [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [체계 장악](definitions/capture_and_resistance.md#defc-s102-system-capture) 및
-  - [심의기관 계열, 헌법](definitions/forums_and_routing.md#defa26-forum-family-constitutional).
+  - [절차적 공정성](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness),
+  - [다툴 수 있음](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [체계 장악](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) 및
+  - [심의기관 계열, 헌법](definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [체계 장악](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
-- [심의기관 계열, 헌법](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
+- [절차적 공정성](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [다툴 수 있음](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [체계 장악](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
+- [심의기관 계열, 헌법](definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/subcore_03.accountability_forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#forum-family-constitutional-c)
 
 </details>
 

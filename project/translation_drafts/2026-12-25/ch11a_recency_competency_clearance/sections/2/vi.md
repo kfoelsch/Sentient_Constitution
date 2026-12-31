@@ -25,9 +25,9 @@ Tốc độ giảm trọng số đóng góp và cách đặt ngưỡng quyết �
 
 - Lời nói đầu
   - [Bộ bốn hiến pháp](core_00.000_preamble.md#constitutional-tetrad): các thành tố tệp này thể hiện
-    - [Tham gia](definitions/apex_participation_leg.md#participation): công việc phi chính thức và không lương đạt ngưỡng theo cùng tiêu chuẩn với chứng chỉ chính thức;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mỗi trọng số và kết quả xác nhận nêu căn cứ và ai có thể tranh chấp;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): trọng số được tính tự động, không chờ phê duyệt thủ công;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): công việc phi chính thức và không lương đạt ngưỡng theo cùng tiêu chuẩn với chứng chỉ chính thức;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mỗi trọng số và kết quả xác nhận nêu căn cứ và ai có thể tranh chấp;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): trọng số được tính tự động, không chờ phê duyệt thủ công;
   - [Hai mục tiêu hiến pháp](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà tệp này phục vụ
     - [Phát triển hưng thịnh](core_00.000_preamble.md#flourishing): thực thể có cảm nhận đạt vai trò mình sẵn sàng đảm nhiệm mà không gặp rào cản không cần thiết;
     - [Tính liên tục](core_00.000_preamble.md#continuity): vai trò mà người khác dựa vào do thực thể có cảm nhận sẵn sàng đảm nhiệm;

@@ -19,7 +19,7 @@ Nenhuma assembleia, executivo ou escritório arrecadador pode:
 - **Atingir o protegido:**
   - **Tributar a sobrevivência:** cobrar de modo que um ser senciente fique abaixo do piso de [Artigo III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Sobrevivência*).
   - **Tributar direito:** tributar votar, candidatar-se, peticionar, culto, fala, reunião pacífica ou levar caso a fórum, ou condicioná-los a pagamento de tributo.
-  - **Tributar por identidade:** fixar tributo, alíquota ou benefício por característica protegida em [Artigo VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Não discriminação*), inclusive [Classe de substrato](definitions/sentience_and_personhood.md#substrate-class), ou por opinião ou filiação política.
+  - **Tributar por identidade:** fixar tributo, alíquota ou benefício por característica protegida em [Artigo VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Não discriminação*), inclusive [Classe de substrato](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class), ou por opinião ou filiação política.
   - **Criar salto acima de cem por cento:** desenhar tributos e retiradas de benefícios de modo que ganhar uma unidade a mais deixe o ser pior.
 - **Ocultar ou distorcer o sistema:**
   - **Tributos e acordos ocultos:**

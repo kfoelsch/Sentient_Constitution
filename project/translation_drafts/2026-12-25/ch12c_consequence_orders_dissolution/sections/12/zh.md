@@ -15,7 +15,7 @@
 - **独立复审：** 章程方控制链及发令小组之外的论坛，如同临时暂停，在**迅速审查期**内开始复审每项命令（[第十六章§5 及时解决、重大性等级与防拖延纪律](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) *迅速审查*）。
 - **通知、理由、记录：** 章程方及受影响利益相关者可查看行动依据、证据和理由，仅受狭窄合法限制（[第XXIX-B条](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) *限制底线*，升级与复审）。
 - **观点中立：** 任何级别均不得基于信念、意识形态、宗教、党派或群体成员身份、受保护异议、举报或组织活动。追随特定观点或政治目标的命令模式是**诚信**审查的证据。
-- **命令有误时：** 撤销的命令或未有事前认定而失效的命令须如实记录，不产生不利推断，并使章程方及受影响感知主体有权就期间损失获得[赔偿与补救](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)。撤销解散命令也解除其设立的重组锁。错误命令模式启动**诚信**审查。
+- **命令有误时：** 撤销的命令或未有事前认定而失效的命令须如实记录，不产生不利推断，并使章程方及受影响感知主体有权就期间损失获得[赔偿与补救](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)。撤销解散命令也解除其设立的重组锁。错误命令模式启动**诚信**审查。
 - **论坛独立：** 主责论坛本身为对象、资助者或章程方竞争者时，适用[第十六章§4 防自行裁判规则下的备用路由](core_15.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule)的备用分流。
 
 **执行：**

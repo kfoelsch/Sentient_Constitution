@@ -20,7 +20,7 @@
     - [サブコア3-B第3節 — 定義の完全性と回避防止の制約](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [サブコア3-C第3節 — 排他的執行と負担配分](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [サブコア3-C第7節 — 遵守証拠基準](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- 併読: [サブコア3-N — 予見可能性と合理的に予見可能なこと](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — サブコア3-Aから3-Cの各「合理的に予見可能」の運用上の意味.
+- 併読: [サブコア3-N — 予見可能性と合理的に予見可能なこと](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — サブコア3-Aから3-Cの各「合理的に予見可能」の運用上の意味.
 
 </details>
 

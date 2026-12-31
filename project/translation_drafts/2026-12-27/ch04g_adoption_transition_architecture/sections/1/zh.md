@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 上游：[第XXXIII条](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（*采纳过渡治理、连续性与重新设定基准*）。
-- 参照阅读：[采纳过渡](definitions/adoption_and_transition.md#defc-i2-adoption-transition)。
+- 参照阅读：[采纳过渡](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition)。
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 工作5：从首日起使新机构和系统一致](#8-push-5-align-new-institutions-and-systems-from-day-one)：从一开始保持新机构和系统一致；
 - **保障工作诚实性的事项：**
   - [§9 跨领域能力、劳动力与公民准备](#9-cross-cutting-capability-workforce-and-civic-readiness)：宣布交付义务可执行前所需的培训、认知与实际可用性底线；
-  - [§10 经核实的关口、退出路径与稳态交接](#10-verified-gates-off-ramps-and-steady-state-handoff)：五项工作如何支持经核实的阶段决定、在停滞时启动退出路径，并交接至[采纳章程](definitions/adoption_and_transition.md#defc-i1-adoption-charter)；
+  - [§10 经核实的关口、退出路径与稳态交接](#10-verified-gates-off-ramps-and-steady-state-handoff)：五项工作如何支持经核实的阶段决定、在停滞时启动退出路径，并交接至[采纳章程](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)；
   - [§11 权利底线达成台账](#11-rights-floor-attainment-ledger)：每份达成台账遵循的规则，包括测量内容、核实方法、领域何时失败以及如何公布；以及
   - [§12 执行准备与临时保护](#12-enforcement-readiness-and-interim-protection)：如何宣布权利底线可执行，以及此前如何保护有感知主体。

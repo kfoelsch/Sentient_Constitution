@@ -8,7 +8,7 @@
 <a id="32-when-it-is-unclear"></a>
 #### 3.2 స్పష్టత లేనప్పుడు
 
-ఒకటి కంటే ఎక్కువ రకాలు వర్తించగలిగితే, వాటిలో **ఎక్కువ రక్షణ ఇచ్చే** నిబంధనలు వర్తిస్తాయి. ఇంకా వర్తించగల అత్యంత రక్షణాత్మక రకాన్ని ఉపయోగించి, [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact), [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) కు అనుగుణంగా రక్షణను నిర్ణయించాలి.
+ఒకటి కంటే ఎక్కువ రకాలు వర్తించగలిగితే, వాటిలో **ఎక్కువ రక్షణ ఇచ్చే** నిబంధనలు వర్తిస్తాయి. ఇంకా వర్తించగల అత్యంత రక్షణాత్మక రకాన్ని ఉపయోగించి, [Material Impact](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact), [Proportionality](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) కు అనుగుణంగా రక్షణను నిర్ణయించాలి.
 
 **సమర్థిత, నమోదుచేసిన మినహాయింపు** కింద మాత్రమే బలహీన రక్షణకు అనుమతి ఉంటుంది. ఇందుకు **CJS-3.125 §12** (*సమర్థన భారం, పరిమితుల నిబంధనలు*) వర్తిస్తుంది. లేకపోతే నిషిద్ధమైన ప్రాప్యత, ప్రాసెసింగ్ లేదా వెల్లడి కోసం తక్కువ పరిమితి వర్గాలను ఎంచుకుని వర్తింపజేయరాదు.
 

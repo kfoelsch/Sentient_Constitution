@@ -7,7 +7,7 @@
 
 #### 3.5 Quando vence o prazo para a Carta do Sistema ou Carta Institucional
 
-Um Sistema ou Instituição abrangido publica sua [Carta do Sistema](definitions/systems_institutions_charters.md#defc-s911-system-charter) ou [Carta Institucional](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) conforme este cronograma:
+Um Sistema ou Instituição abrangido publica sua [Carta do Sistema](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) ou [Carta Institucional](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) conforme este cronograma:
 
 - **Sistema ou Instituição novos:** antes de entrar em operação ou começar a exercer autoridade sobre terceiros.
 - **Quem já está em operação:** na próxima revisão de classificação ou certificação, ou dentro do prazo de resolução após solicitação feita nos termos de [§3.6 Quando falta uma Carta do Sistema ou Carta Institucional](#36-if-a-system-charter-or-institutional-charter-is-missing), o que ocorrer primeiro. Até publicar, está em descumprimento.

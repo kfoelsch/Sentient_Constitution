@@ -29,9 +29,9 @@
 
 - 전문:
   - [헌법의 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담당하는 요소:
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 동결, 압류 또는 물리력은 엄격하고 검토 가능한 규칙에 따라서만 사용한다;
-    - [감독](definitions/apex_oversight_leg.md#oversight): 강력한 조치이므로 면밀히 감시한다;
-    - [적시성](definitions/apex_timeliness_leg.md#timeliness): 필요한 기간에만 사용한다;
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 동결, 압류 또는 물리력은 엄격하고 검토 가능한 규칙에 따라서만 사용한다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 강력한 조치이므로 면밀히 감시한다;
+    - [적시성](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 필요한 기간에만 사용한다;
   - [헌법의 두 목적](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 여전히 위험한 자로부터 감응 존재를 보호한다;
     - [연속성](core_00.000_preamble.md#continuity): 받을 것을 회수하여 피해를 복구할 수 있다;

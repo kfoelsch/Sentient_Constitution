@@ -16,8 +16,8 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या प्रकरणाशी संबंधित आधार:
-    - [सहभाग](definitions/apex_participation_leg.md#participation): योगदान देणाऱ्या संवेदनक्षम जीवांना त्यांच्या चांगल्या कामाचे महत्त्व दिसते;
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): योगदान पडताळल्यावरच त्याचे श्रेय दिले जाते;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): योगदान देणाऱ्या संवेदनक्षम जीवांना त्यांच्या चांगल्या कामाचे महत्त्व दिसते;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): योगदान पडताळल्यावरच त्याचे श्रेय दिले जाते;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): या प्रकरणातून साधली जाणारी दोन्ही उद्दिष्टे:
     - [भरभराट](core_00.000_preamble.md#flourishing): चांगल्या कामाला प्रोत्साहन मिळते पण त्यातून मागील हानी विकत घेता येत नाही;
     - [सातत्य](core_00.000_preamble.md#continuity): पडताळलेल्या योगदानाचे बक्षीस सर्वांना आवश्यक असलेल्या सामायिक व्यवस्था घडवते;

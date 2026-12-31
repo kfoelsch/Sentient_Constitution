@@ -20,14 +20,14 @@
     - [Bölüm On altı §3.3 Kurumsal forumlar](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3);
     - [Bölüm On beş §6 Aktarım, birleştirme ve kendi kendini yargılamayı önleme](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (20.000 §6) (*forumlar arası kendi kendini yargılamayı önleme kuralı*);
   - **İşlem kayıtları:**
-    - [Maddi olarak bağlayıcı işlem kaydı](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+    - [Maddi olarak bağlayıcı işlem kaydı](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record).
 - Sonraki bağlantılar:
   - [§4](#4-certification-outcomes);
   - [Alt çekirdek 9-F §3 Kurumsal Sertifikasyon Kaydı](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [Alt öz 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
   - [Bölüm On beş](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (20.000).
 - Birlikte okuyun:
-  - [Şartın görev haritası](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+  - [Şartın görev haritası](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map);
   - **CF-15.415** (*Yönlendirme, aktarım, karar soruları ve temsili işlem*);
   - **CF-15.425** (*Bütünlük güvenceleri, ele geçirmeyi önleme ve kendi kendini yargılamaya karşı destek*);
   - [Alt öz 6-A §8 Kendi kendini soruşturma yok](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).

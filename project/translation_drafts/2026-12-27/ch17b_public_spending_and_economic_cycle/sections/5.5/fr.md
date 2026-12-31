@@ -10,5 +10,5 @@
 
 Les dépenses ajustables suivent les indicateurs sauf si l’assemblée décide autrement pour une ligne précise.
 
-- **Par vote public :** l’assemblée décide par un vote publié qui donne ses raisons, le coût et une date de fin au plus tard à la clôture du [cycle de financement](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle).
+- **Par vote public :** l’assemblée décide par un vote publié qui donne ses raisons, le coût et une date de fin au plus tard à la clôture du [cycle de financement](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle).
 - **Jamais les besoins essentiels :** aucun vote selon ce paragraphe ne déplace un besoin essentiel vers un autre groupe.

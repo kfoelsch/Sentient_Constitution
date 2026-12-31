@@ -26,9 +26,9 @@
 
 - 전문:
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): 이 문서가 담당하는 요소:
-    - [참여](definitions/apex_participation_leg.md#participation): 창작자는 작품을 공개할지, 어떻게 누구에게 공개할지 결정한다;
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 모든 상업적 권리 부여를 기록하고 조건을 집행할 수 있다;
-    - [감독](definitions/apex_oversight_leg.md#oversight): 권리 부여 기록을 점검할 수 있다;
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 창작자는 작품을 공개할지, 어떻게 누구에게 공개할지 결정한다;
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 모든 상업적 권리 부여를 기록하고 조건을 집행할 수 있다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 권리 부여 기록을 점검할 수 있다;
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims): 이 문서가 담당하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 개인은 자유롭게 창작하고 작품의 수익을 나눈다;
     - [연속성](core_00.000_preamble.md#continuity): 보유자가 실패해도 작품은 이용 가능하며 사라지지 않는다;

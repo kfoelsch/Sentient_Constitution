@@ -25,8 +25,8 @@
 
 - مقدمه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این پرونده حمل می‌کند.
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): شکل‌های تکراری حمله به‌طور یکسان پاسخ می‌گیرند;
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): بازبینان الگوی یکسان را به یک شیوه می‌شناسند;
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): شکل‌های تکراری حمله به‌طور یکسان پاسخ می‌گیرند;
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): بازبینان الگوی یکسان را به یک شیوه می‌شناسند;
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این پرونده در خدمت آن‌هاست.
     - [شکوفایی](core_00.000_preamble.md#flourishing): حس‌مندان از تاکتیک‌هایی که در غیر این صورت تکرار می‌شوند محافظت می‌شوند;
     - [تداوم](core_00.000_preamble.md#continuity): شناخت زودهنگام الگوها مانع فرسایش حمایت‌ها می‌شود;

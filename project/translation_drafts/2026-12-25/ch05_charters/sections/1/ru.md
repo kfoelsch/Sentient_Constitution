@@ -26,7 +26,7 @@
 
 Три главы образуют единую цепочку:
 
-- указывает, что сформированная сторона заявляет о своих действиях и кто может занимать каждую должность при ее действиях ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- указывает, что сформированная сторона заявляет о своих действиях и кто может занимать каждую должность при ее действиях ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - указывает, как эти должности должны быть разделены ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - сертифицирует систему и отдельно организацию, каждый раз как одно обязательное действие с использованием должностей. Возвращает результаты системному или институциональному уставу. ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

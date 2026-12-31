@@ -25,9 +25,9 @@
 
 - دیباچہ:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): اس فائل میں شامل پہلو:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): واقعات، ٹکراؤ اور پابندیاں متعلقہ ادارے کے کھاتے میں رپورٹ ہوتی ہیں؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): بیرونی جانچ کے نتائج اور نگرانی کے اقدامات شائع ہوتے ہیں؛
-    - [Participation](definitions/apex_participation_leg.md#participation): باشعور افراد ادارے پر بھروسا یا اعتراض کرنے سے پہلے اس کے اعمال پڑھ سکتے ہیں؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): واقعات، ٹکراؤ اور پابندیاں متعلقہ ادارے کے کھاتے میں رپورٹ ہوتی ہیں؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): بیرونی جانچ کے نتائج اور نگرانی کے اقدامات شائع ہوتے ہیں؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): باشعور افراد ادارے پر بھروسا یا اعتراض کرنے سے پہلے اس کے اعمال پڑھ سکتے ہیں؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [Flourishing](core_00.000_preamble.md#flourishing): باشعور افراد دیکھ سکتے ہیں کہ ادارہ ان کی خدمت کرتا ہے یا نہیں؛
     - [Continuity](core_00.000_preamble.md#continuity): وقت کے ساتھ رپورٹیں دکھاتی ہیں کہ مسائل حل ہوتے ہیں یا بڑھنے دیے جاتے ہیں؛

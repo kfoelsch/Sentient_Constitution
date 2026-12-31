@@ -7,7 +7,7 @@
 
 #### 3.5 Khi đến hạn Điều lệ hệ thống hoặc Điều lệ tổ chức
 
-Một Hệ thống hoặc Tổ chức được bảo vệ sẽ xuất bản [Điều lệ hệ thống](definitions/systems_institutions_charters.md#defc-s911-system-charter) hoặc [Điều lệ tổ chức](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) theo lịch trình này:
+Một Hệ thống hoặc Tổ chức được bảo vệ sẽ xuất bản [Điều lệ hệ thống](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) hoặc [Điều lệ tổ chức](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) theo lịch trình này:
 
 - **Một hệ thống hoặc tổ chức mới:** trước khi nó đi vào hoạt động hoặc bắt đầu thực thi quyền lực đối với người khác.
 - **Một cái đã hoạt động:** tại lần đánh giá hoặc chứng nhận phân loại tiếp theo hoặc trong thời gian giải quyết sau khi có yêu cầu theo [§3.6 Nếu thiếu Điều lệ hệ thống hoặc Điều lệ tổ chức](#36-if-a-system-charter-or-institutional-charter-is-missing), tùy điều kiện nào đến trước. Nó được mặc định cho đến khi nó thực hiện được.

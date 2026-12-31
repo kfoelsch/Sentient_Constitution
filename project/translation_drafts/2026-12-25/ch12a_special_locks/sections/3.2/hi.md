@@ -19,9 +19,9 @@
   - हिस्सेदारी के भार पर आधारित मतदान;
   - बाध्यकारी हितधारक चयन में भागीदारी;
   - हितधारक प्रतिनिधित्व का अधिकार; और
-  - [हितधारक का भार](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) और [बाध्यकारी हितधारक चुनाव](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) के अंतर्गत प्रभावित प्रणाली, संस्था या सीमित निर्णय क्षेत्र में तुलनीय हितधारक प्रणाली भागीदारी के मार्ग।
+  - [हितधारक का भार](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) और [बाध्यकारी हितधारक चुनाव](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice) के अंतर्गत प्रभावित प्रणाली, संस्था या सीमित निर्णय क्षेत्र में तुलनीय हितधारक प्रणाली भागीदारी के मार्ग।
 - **अपने आप प्रतिबंधित नहीं करता:**
-  - [हितधारक](definitions/collective_choice_and_association.md#defp-s61-stakeholder) का दर्जा या यह मान्यता कि व्यक्ति पर महत्वपूर्ण प्रभाव पड़ता है;
+  - [हितधारक](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) का दर्जा या यह मान्यता कि व्यक्ति पर महत्वपूर्ण प्रभाव पड़ता है;
   - [अध्याय उन्नीस §6.1 अधिकार और पात्रता](core_18.000_governance.md#61-entitlement-and-eligibility) के अंतर्गत **शासन-मतदान** का मार्ग, **मूल संवैधानिक चयन**, या तुलनीय वैधता तंत्र का बाध्यकारी सामूहिक चयन;
   - अधिकार-न्यूनतम, जीवनरक्षा के लिए आवश्यक पहुँच, या संवैधानिक रूप से आवश्यक लेखापरीक्षा, चुनौती और उपचार के मार्ग।
 

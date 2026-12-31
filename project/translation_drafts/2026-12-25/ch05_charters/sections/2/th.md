@@ -15,9 +15,9 @@
 
 - อารัมภบท:
   - [หน้าที่รัฐธรรมนูญทั้งสี่](core_00.000_preamble.md#constitutional-tetrad):
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ผู้ได้รับผลอ่านขอบเขตก่อนพึ่งพาได้
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): แต่ละบทบาทมีผู้ดำรงตำแหน่งที่ระบุชื่อและรับผิด
-    - [การกำกับ](definitions/apex_oversight_leg.md#oversight): ผู้ทบทวนเปรียบเทียบการกระทำกับคำสัญญาได้
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): ผู้ได้รับผลอ่านขอบเขตก่อนพึ่งพาได้
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): แต่ละบทบาทมีผู้ดำรงตำแหน่งที่ระบุชื่อและรับผิด
+    - [การกำกับ](definitions/subcore_03.apex_oversight_leg.md#oversight): ผู้ทบทวนเปรียบเทียบการกระทำกับคำสัญญาได้
   - [เป้าหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims):
     - [ความผาสุก](core_00.000_preamble.md#flourishing): สิ่งมีความรู้สึกพึ่งพาระบบและสถาบันที่รักษาขอบเขตเผยแพร่ได้
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): ขอบเขตที่เขียนไว้รักษาระบบหรือสถาบันที่เติบโตให้อยู่ในวงจำกัด

@@ -20,9 +20,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
-- Thượng nguồn: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [Minh bạch](definitions/transparency_and_audit.md#defo17-transparency); [Khả năng Kiểm toán](definitions/transparency_and_audit.md#defo11-auditability).
+- Thượng nguồn: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [Minh bạch](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); [Khả năng Kiểm toán](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability).
 - Hạ nguồn: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Phân tách chức năng và bố trí vị trí*); [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*Vai trò được phép và chuỗi trách nhiệm*); hồ sơ Chương Tám và Mười bốn.
-- Đọc cùng: [Điều lệ hệ thống](definitions/systems_institutions_charters.md#defc-s911-system-charter); [Điều lệ tổ chức](definitions/systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 Bản đồ vai trò điều lệ và hồ sơ lưu giữ thường trực](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
+- Đọc cùng: [Điều lệ hệ thống](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter); [Điều lệ tổ chức](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 Bản đồ vai trò điều lệ và hồ sơ lưu giữ thường trực](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
 
 </details>
 

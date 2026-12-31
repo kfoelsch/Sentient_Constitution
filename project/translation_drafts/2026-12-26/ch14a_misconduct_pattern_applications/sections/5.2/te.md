@@ -22,26 +22,26 @@
 - సమగ్రత, పాలన సందర్భం: పద్నాలుగో అధ్యాయం తుది నిర్ధారణ ప్రధాన అంశమైతే సమగ్రత కుటుంబ మార్గనిర్దేశానికి [పదిహేనో అధ్యాయం](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000); పాలన అధికారం, సంరక్షణ లేదా పాత్ర చెల్లుబాటు గణనీయంగా వక్రీకృతమైతే [ఇరవయ్యో అధ్యాయం](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); చట్టవిరుద్ధ లేదా రాజ్యాంగవిరుద్ధ ఆదేశం రక్షిత హక్కులు, సవాలు, సమీక్ష లేదా పరిహారాన్ని ప్రభావితం చేస్తే [నాలుగో అధ్యాయం](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) హక్కుల కనీస స్థాయి.
 - వీటితో చదవండి:
   - **జవాబుదారీతనం:**
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability),
-    - [సామూహిక జవాబుదారీతన వైఫల్యం](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure),
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [సామూహిక జవాబుదారీతన వైఫల్యం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure),
   - **బలవంతం, సవాలు:**
-    - [బలవంతం, తారుమారు](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-    - [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s17-contestability),
+    - [బలవంతం, తారుమారు](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+    - [సవాలు చేయగలగడం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
   - **న్యాయం, నివేదన:**
-    - [ప్రక్రియ న్యాయం](definitions/community_and_fairness.md#defp-s31-procedural-fairness), మరియు
-    - [రక్షిత నివేదన (అక్రమాల వెల్లడి)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+    - [ప్రక్రియ న్యాయం](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), మరియు
+    - [రక్షిత నివేదన (అక్రమాల వెల్లడి)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [సామూహిక జవాబుదారీతన వైఫల్యం](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [బలవంతం, తారుమారు](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [ప్రక్రియ న్యాయం](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [రక్షిత నివేదన (అక్రమాల వెల్లడి)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [సామూహిక జవాబుదారీతన వైఫల్యం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [బలవంతం, తారుమారు](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [సవాలు చేయగలగడం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [ప్రక్రియ న్యాయం](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [రక్షిత నివేదన (అక్రమాల వెల్లడి)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@
 కింది గణనీయ ప్రభావాల్లో ఒకటి ఉన్నప్పుడే పరిధిలోకి వస్తుంది.
 
 - **హక్కులు, సంరక్షణ:**
-  - **నాలుగో అధ్యాయం** హక్కుల కనీస స్థాయి, [రాజ్యాంగ పరిమితులు](definitions/corpus_and_authority.md#defi12-constitutional-constraint), బద్ధమైన పరిహారాలు లేదా రక్షిత నివేదన, సవాలు మార్గాల ఉల్లంఘనను ఆదేశించడం లేదా ప్రేరేపించడం.
-  - రాజ్యాంగ సంరక్షణ, ధృవీకరణ, ప్రచురణ, తనిఖీ, వెల్లడి, [ఆధారాల పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation) లేదా రికార్డు సమగ్రతను వక్రీకరించడం, దాటవేయడం లేదా అణచడం.
+  - **నాలుగో అధ్యాయం** హక్కుల కనీస స్థాయి, [రాజ్యాంగ పరిమితులు](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint), బద్ధమైన పరిహారాలు లేదా రక్షిత నివేదన, సవాలు మార్గాల ఉల్లంఘనను ఆదేశించడం లేదా ప్రేరేపించడం.
+  - రాజ్యాంగ సంరక్షణ, ధృవీకరణ, ప్రచురణ, తనిఖీ, వెల్లడి, [ఆధారాల పరిరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) లేదా రికార్డు సమగ్రతను వక్రీకరించడం, దాటవేయడం లేదా అణచడం.
 - **సవాలు, వెనుకడుగు:**
   - సవాలు సామర్థ్యం, పర్యవేక్షణ, సమీక్ష, అమలు లేదా పరిహార మార్గాలను అడ్డుకోవడం, నిరుత్సాహపరచడం, ఆలస్యం చేయడం లేదా ఎంపికగా బలహీనపరచడం.
   - హక్కుల కనీస స్థాయి క్షీణత, గణనీయ వెనుకడుగు, వ్యవస్థ స్వాధీనం లేదా సమాన నిర్మాణ చుట్టుమార్గం కలిగించడం.

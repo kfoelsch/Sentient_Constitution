@@ -15,14 +15,14 @@
 - Контекст целостности и управления: [Глава Пятнадцатая](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) для направления в семейство целостности, когда окончательная квалификация главы четырнадцатой — главный предмет; [Глава Девятнадцать](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000), когда существенно искажены власть, отбор или легитимность попечительства.
 - Читайте вместе с:
   - **Подотчетность и аудит:**
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability),
-    - [Проверяемость аудитом](definitions/transparency_and_audit.md#defo11-auditability), контроль конфликтов,
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [Проверяемость аудитом](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), контроль конфликтов,
   - **Стимулы и надзор:**
-    - [Согласование стимулов](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [Надзор](definitions/apex_oversight_leg.md#oversight-constitutional),
+    - [Согласование стимулов](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional),
   - **Справедливость и захват:**
-    - [Процедурная справедливость](definitions/community_and_fairness.md#defp-s31-procedural-fairness), и
-    - [Захват системы](definitions/capture_and_resistance.md#defc-s102-system-capture).
+    - [Процедурная справедливость](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), и
+    - [Захват системы](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 - Контекст реализации: принятые меры аудируемости против коррупции и неправомерного влияния по [CJS-3.110 §6 — обеспечение целостности и операции устойчивости](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) и меры управления стимулами и финансированием по **[CS-19.305 — Попечительство критических систем](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** и **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Распределение ресурсов и управление финансированием*) при существенной применимости.
 
 </details>
@@ -30,12 +30,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Определения (O · M · A · C)</span></strong></summary>
 
-- [Подотчетность](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Проверяемость аудитом](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Согласование стимулов](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [Надзор](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [Процедурная справедливость](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Захват системы](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Проверяемость аудитом](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Согласование стимулов](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [Процедурная справедливость](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Захват системы](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

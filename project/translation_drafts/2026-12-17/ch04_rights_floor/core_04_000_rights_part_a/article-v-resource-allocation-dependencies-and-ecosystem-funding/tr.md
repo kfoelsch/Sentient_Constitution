@@ -39,7 +39,7 @@ O gerekler, paylaşılan altyapıyı ve ona bel bağlayan sistemleri gizli çık
 
 **Ortak kaynak sistemlerinin sertifikasyonu:**
 
-- Maddi etkili sistemler diğer sistemlerin ya da algılayanların bel bağladığı paylaşılan altyapıdan ya da kurucu bağımlılıklardan tahsis ettiğinde, yönlendirdiğinde, finanse ettiğinde ya da çıkardığında, [Sistem hizalama belgelendirmesi](definitions/system_certification.md#defc-s81-system-alignment-certification) [Alt çekirdek 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) altında uygulanır.
+- Maddi etkili sistemler diğer sistemlerin ya da algılayanların bel bağladığı paylaşılan altyapıdan ya da kurucu bağımlılıklardan tahsis ettiğinde, yönlendirdiğinde, finanse ettiğinde ya da çıkardığında, [Sistem hizalama belgelendirmesi](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) [Alt çekirdek 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) altında uygulanır.
   - **Sınıf inceleme derinliğini belirler:** İnceleme [Alt çekirdek 8-B — sistem sınıfı](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) ile belirlenir. Sınıfı işletmecinin adı değil gerçek işlev, bağımlılık ve risk belirler.
   - **Yüksek sınıf, güçlü kanıt:** Sınıf yükseldikçe [Alt çekirdek 8-B — adil payını geri verir](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) konusunda daha güçlü kanıt ve daha sık inceleme gerekir.
   - **Büyüme yeniden sınıflandırma gerektirir:** Başkalarının bağımlılığı artarsa sistem üst sınıfta yeniden sınıflandırılıp sertifikalandırılmalıdır.

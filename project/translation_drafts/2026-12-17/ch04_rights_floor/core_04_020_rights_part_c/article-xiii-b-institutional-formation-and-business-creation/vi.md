@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - Đọc cùng: Chương Ba
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [Giới hạn](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [Giới hạn](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [Điều III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [Điều XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [Điều XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [Điều XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [Điều XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- Hạ nguồn: [Điều X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [Điều XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- Hạ nguồn: [Điều X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [Điều XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Tạo lập hệ thống](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [Tạo lập doanh nghiệp](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [Không loại trừ cảm nhận](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [Sự cần thiết](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Tính tương xứng](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Tạo lập hệ thống](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [Tạo lập doanh nghiệp](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [Không loại trừ cảm nhận](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [Sự cần thiết](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Tính tương xứng](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@
 
 **Quyền và điều kiện:**
 
-- **Quyền thành lập thể chế và doanh nghiệp:** Mọi hữu tri có quyền tạo lập, thành lập, điều hành và phát triển thể chế, doanh nghiệp mới theo nguyên tắc [Không loại trừ khỏi tư cách hữu tri](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion). Quyền này bao gồm:
+- **Quyền thành lập thể chế và doanh nghiệp:** Mọi hữu tri có quyền tạo lập, thành lập, điều hành và phát triển thể chế, doanh nghiệp mới theo nguyên tắc [Không loại trừ khỏi tư cách hữu tri](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion). Quyền này bao gồm:
 
-  - thể chế phi thương mại — giáo dục, văn hóa, khoa học, tương trợ, cộng đồng, quản trị tài sản chung và các hình thức tương tự — theo định nghĩa [Tạo lập hệ thống](definitions/collective_choice_and_association.md#defp-s25-system-creation); và
+  - thể chế phi thương mại — giáo dục, văn hóa, khoa học, tương trợ, cộng đồng, quản trị tài sản chung và các hình thức tương tự — theo định nghĩa [Tạo lập hệ thống](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation); và
 
-  - doanh nghiệp thương mại — doanh nghiệp tư nhân, công ty hợp danh, công ty cổ phần, hợp tác xã thương mại, doanh nghiệp dựa trên nền tảng và hình thức tương tự — theo định nghĩa [Tạo lập doanh nghiệp](definitions/collective_choice_and_association.md#defp-s22-business-creation), bao gồm các con đường tiếp cận vốn, gia nhập thị trường và cấp phép cần thiết để thành lập và vận hành.
+  - doanh nghiệp thương mại — doanh nghiệp tư nhân, công ty hợp danh, công ty cổ phần, hợp tác xã thương mại, doanh nghiệp dựa trên nền tảng và hình thức tương tự — theo định nghĩa [Tạo lập doanh nghiệp](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation), bao gồm các con đường tiếp cận vốn, gia nhập thị trường và cấp phép cần thiết để thành lập và vận hành.
 
   Quyền này bao gồm việc đưa thể chế mới vào hoạt động, chứ không chỉ tham gia những thể chế đã tồn tại.
 
@@ -78,7 +78,7 @@ Thành lập và vận hành phải thực sự phù hợp với mục đích đ
 
   - Ý định được xác định từ hành vi có thể kiểm chứng của người sáng lập hoặc người nắm quyền, thiết kế và kiểm soát Bên Vận hành, phần thưởng và lời nói của chủ thể có cảm nhận. Tuyên bố, lời kêu gọi hoặc kế hoạch đã xác minh rằng người khác đáng bị hại hoặc phân biệt đối xử bị cấm là bằng chứng về ý định gây hại theo Chương Hai §7.5. Điều được xét là lời nói nêu, đòi hỏi hoặc thực hiện gì, bất kể nhãn tôn giáo, chính trị hay tư tưởng. Chỉ niềm tin hay tư cách thành viên không gây bất lợi và lời tự nhận thiện chí suông không có lợi. Các bảo đảm về lời nói ở Chương Năm §7. [Điều VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **Giới hạn:** Giới hạn quyền tạo lập loại trừ thiết chế hoặc doanh nghiệp được thiết kế để vi phạm ràng buộc hiến pháp, phá hoại An toàn hoặc Sự thật bằng gây hại hay lừa dối về mục đích, kiểm soát hoặc lợi ích, hoặc tập trung quyền lực trái cấu trúc thị trường Chương Hai §11. [Giới hạn](definitions/collective_choice_and_association.md#creation-rights-limits) · [Giới hạn](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **Giới hạn:** Giới hạn quyền tạo lập loại trừ thiết chế hoặc doanh nghiệp được thiết kế để vi phạm ràng buộc hiến pháp, phá hoại An toàn hoặc Sự thật bằng gây hại hay lừa dối về mục đích, kiểm soát hoặc lợi ích, hoặc tập trung quyền lực trái cấu trúc thị trường Chương Hai §11. [Giới hạn](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [Giới hạn](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **Không được phủ nhận bằng cách vòng vo:** Không được làm vô hiệu quyền này thông qua:
 
@@ -110,13 +110,13 @@ Các rào cản XIII-A không ngăn người khác lập, vận hành, gia nhậ
 
   - hội họp và hiệp hội thuộc phạm vi **Điều XII-A** (*Hội họp, Bất đồng và Phản đối Ôn hòa*);
 
-  - tổ chức người lao động trong các hệ thống sản xuất hiện hữu thuộc phạm vi [Tổ chức tập thể](definitions/collective_choice_and_association.md#defp-s23-collective-organization) theo **Điều III-C** (*Mức sàn Lao động và Kinh tế*); và
+  - tổ chức người lao động trong các hệ thống sản xuất hiện hữu thuộc phạm vi [Tổ chức tập thể](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization) theo **Điều III-C** (*Mức sàn Lao động và Kinh tế*); và
 
-  - khi thể chế hoặc doanh nghiệp được thành lập tác động đáng kể đến người khác, các quyền của bên liên quan theo **Điều X-C** và **XIV** áp dụng. [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - khi thể chế hoặc doanh nghiệp được thành lập tác động đáng kể đến người khác, các quyền của bên liên quan theo **Điều X-C** và **XIV** áp dụng. [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 Điều X-C · XIV
 
-**Thực thi:** Đăng ký, thông qua Hiến chương Hệ thống hoặc Thiết chế, xử lý tài khóa, trách nhiệm, quản lý chứng khoán và lộ trình giải thể được giao cho văn bản thực thi theo kỷ luật đưa vào Chương Hai mươi ba. Chúng không được thu hẹp quyền vượt ba rào cản XIII-A, chờ sẵn sàng, tái chứng nhận XIII-C và giấy phép cùng chấp thuận XIII-D. [Hiến chương Hệ thống](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [Hiến chương Thiết chế](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**Thực thi:** Đăng ký, thông qua Hiến chương Hệ thống hoặc Thiết chế, xử lý tài khóa, trách nhiệm, quản lý chứng khoán và lộ trình giải thể được giao cho văn bản thực thi theo kỷ luật đưa vào Chương Hai mươi ba. Chúng không được thu hẹp quyền vượt ba rào cản XIII-A, chờ sẵn sàng, tái chứng nhận XIII-C và giấy phép cùng chấp thuận XIII-D. [Hiến chương Hệ thống](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [Hiến chương Thiết chế](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - Điều XIII-A · XIII-C · XIII-D
 

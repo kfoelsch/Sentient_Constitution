@@ -18,4 +18,4 @@
 
 [§3.3 违规认定公示](#33-public-notice-of-violation-findings)下的公开公告在其违规地位记录归档时撤下。
 
-归档并非删除。[证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)继续适用。论坛以书面证明归档记录涉及正在处理事项的复发风险时仍可调取记录。归档须依[副编10-B §6.4 版本管理](subcore_10.020_standing_assessment.md#64-versioning)记入版本历史。归档记录不产生受控途径影响，不向该途径守门人披露，也不作为能力门槛的输入，但特定高敏感受控途径的公开门槛规定更长回溯期且该规定本身符合[必要性](definitions/harm_and_proportionality.md#defa-i6-necessity)和[比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality)时除外。
+归档并非删除。[证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)继续适用。论坛以书面证明归档记录涉及正在处理事项的复发风险时仍可调取记录。归档须依[副编10-B §6.4 版本管理](subcore_10.020_standing_assessment.md#64-versioning)记入版本历史。归档记录不产生受控途径影响，不向该途径守门人披露，也不作为能力门槛的输入，但特定高敏感受控途径的公开门槛规定更长回溯期且该规定本身符合[必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)和[比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)时除外。

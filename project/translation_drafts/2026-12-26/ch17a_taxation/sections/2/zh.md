@@ -26,9 +26,9 @@
 
 - 序言：
   - [宪法四支柱](core_00.000_preamble.md#constitutional-tetrad)：本文件承载的支柱：
-    - [参与](definitions/apex_participation_leg.md#participation)：社区选出的议会公开设税，每位纳税人均可理解并质疑所要求的事项；
-    - [问责](definitions/apex_accountability_leg.md#accountability)：每项税及税收减免均须制定、记录、核算成本并负责；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：征收受审计，执法可审查，结果经测量并公布；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：社区选出的议会公开设税，每位纳税人均可理解并质疑所要求的事项；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：每项税及税收减免均须制定、记录、核算成本并负责；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：征收受审计，执法可审查，结果经测量并公布；
   - [宪法的两个目标](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两个目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：绝不对感知者生存所需征税，并保持较低的合规成本；
     - [连续性](core_00.000_preamble.md#continuity)：稳定、充足且广泛分担的收入维持公共机构运转；

@@ -9,5 +9,5 @@
 
 ##### 4.7.1 मंच मामला अभिलेख
 
-खुले विवाद पर मंच की अपनी फ़ाइल [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record) है, जिसकी परिभाषा [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) में है। यह प्रस्थिति अभिलेख **नहीं** है।
+खुले विवाद पर मंच की अपनी फ़ाइल [**forum case record**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) है, जिसकी परिभाषा [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) में है। यह प्रस्थिति अभिलेख **नहीं** है।
 

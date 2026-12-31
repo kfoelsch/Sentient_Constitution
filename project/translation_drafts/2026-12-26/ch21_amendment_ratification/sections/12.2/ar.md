@@ -12,7 +12,7 @@
 
 - المراجع السابقة: [§12.1](#121-deliberate-adoption) متطلب الاعتماد المتعمد.
 - المراجع اللاحقة: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) الاختبار الإجرائي 3 فحوص السلسلة بمقارنة محتوى الوثيقة.
-- يُقرأ مع: [README.md](README.md) و [الفصل الثالث (التعريفات الأساسية) *المتن الجامع*](definitions/corpus_and_authority.md#defi13-corpus) (توقعات المتن المعتمد ومعرف الطبعة).
+- يُقرأ مع: [README.md](README.md) و [الفصل الثالث (التعريفات الأساسية) *المتن الجامع*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (توقعات المتن المعتمد ومعرف الطبعة).
 </details>
 
 <br>
@@ -22,7 +22,7 @@
 يجب على المعتمدين حفظ وثيقة اعتماد قابلة للتعيين. ومن أمثلتها **انضمام** أطراف إضافية (بموافقة مسجلة)، أو تصديق معاهدة أو ميثاق، أو قرار مؤسسي أو حكومي مشترك، أو إدخال في سجل اتحادي، أو ما يعادل ذلك. ويجب أن تحدد الوثيقة الكيان المعتمد ونطاق الاعتماد وتاريخ النفاذ. ويجب أن:
 
 - تحدد أمين الطبعة المعتمدة من هذا الدستور وملفات تنفيذه المدمجة.
-- تتسق مع توقعات ضبط الوثائق في [README.md](README.md) وتعريف الفصل الثالث لـ [*المتن الجامع*](definitions/corpus_and_authority.md#defi13-corpus) (المتن المعتمد ومعرف الطبعة وسلسلة الحيازة).
-- تتسق مع **المتن الجامع** في الفصل الثالث ([core_03.000_definitions_home.md](definitions/corpus_and_authority.md#defi13-corpus)).
+- تتسق مع توقعات ضبط الوثائق في [README.md](README.md) وتعريف الفصل الثالث لـ [*المتن الجامع*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (المتن المعتمد ومعرف الطبعة وسلسلة الحيازة).
+- تتسق مع **المتن الجامع** في الفصل الثالث ([core_03.000_definitions_home.md](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)).
 - إذا كانت [المادة I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*القدرة على التعافي البيئي والمخاطر الوجودية*) ضمن نطاق الاعتماد، فتسمى تدابير الخفض أو الحد أو الانقطاع التي تتطلبها المادة في وثيقة الاعتماد أو التنفيذ المدمج الذي تحيل إليه، لا هدفًا رقميًا يختاره المتن الأساسي.
-- تشير إلى [سجل انتقال الاعتماد](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) المنشور للمعتمد، وإلى [ميثاق الاعتماد](definitions/adoption_and_transition.md#defc-i1-adoption-charter) الخاص به بعد نشره، ليتمكن القارئ من العثور عليهما ([§١٢.٤ سجل انتقال الاعتماد وميثاق الاعتماد](#124-adoption-transition-record-and-adoption-charter)).
+- تشير إلى [سجل انتقال الاعتماد](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) المنشور للمعتمد، وإلى [ميثاق الاعتماد](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) الخاص به بعد نشره، ليتمكن القارئ من العثور عليهما ([§١٢.٤ سجل انتقال الاعتماد وميثاق الاعتماد](#124-adoption-transition-record-and-adoption-charter)).

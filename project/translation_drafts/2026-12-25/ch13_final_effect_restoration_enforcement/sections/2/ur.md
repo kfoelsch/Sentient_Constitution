@@ -16,8 +16,8 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس باب کے متعلقہ اجزا:
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): ہر نتیجہ ظاہر ہے اور اس کی واپسی کی راہ بیان کردہ ہے؛
-    - [بروقت ہونا](definitions/apex_timeliness_leg.md#timeliness): بحالی کا راستہ واضح ہے، پوشیدہ مستقل نشان نہیں؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر نتیجہ ظاہر ہے اور اس کی واپسی کی راہ بیان کردہ ہے؛
+    - [بروقت ہونا](definitions/subcore_03.apex_timeliness_leg.md#timeliness): بحالی کا راستہ واضح ہے، پوشیدہ مستقل نشان نہیں؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): ہستی ہمیشہ دیکھ سکتی ہے کہ اس کے لیے کیا کھلا اور بند ہے؛
     - [تسلسل](core_00.000_preamble.md#continuity): حیثیت کی بحالی ہستیوں کو مشترک زندگی میں مکمل شرکت لوٹاتی ہے؛

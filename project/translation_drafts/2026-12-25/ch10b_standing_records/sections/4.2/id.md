@@ -28,5 +28,5 @@ Hambatan kompetensi yang diterbitkan bagi jalur bersyarat tertentu yang peka ter
     - Penjaga jalur bersyarat boleh bertanya kepada kustodian apakah dampak berlaku bagi jalur itu. Ia hanya menerima jawaban tentang jalur tersebut dan tidak boleh meneruskannya.
     - Perekrutan atau pengangkatan ke peran yang bukan jalur bersyarat tidak memberi hak atas jawaban.
 - **Pemberitahuan:**
-  - Ketika Catatan Status tentang subjek dibuka, subjek harus diberi tahu menurut **bagian 6**. Pemberitahuan hanya boleh ditunda bila kebutuhan [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation) atau Keselamatan yang terdokumentasi membenarkannya, dan hanya selama jangka terbatas yang ditetapkan. Pemberitahuan membuat catatan dapat digugat. Subjek yang tidak tahu catatan itu ada tidak dapat menggugat atau mengoreksinya.
+  - Ketika Catatan Status tentang subjek dibuka, subjek harus diberi tahu menurut **bagian 6**. Pemberitahuan hanya boleh ditunda bila kebutuhan [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) atau Keselamatan yang terdokumentasi membenarkannya, dan hanya selama jangka terbatas yang ditetapkan. Pemberitahuan membuat catatan dapat digugat. Subjek yang tidak tahu catatan itu ada tidak dapat menggugat atau mengoreksinya.
 

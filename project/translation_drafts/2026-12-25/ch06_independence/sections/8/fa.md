@@ -15,9 +15,9 @@
 - پیشینه: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [فصل 16 §5.1 — اقدامات اضطراری و بار اثبات تداوم](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [موضع موقت پیش‌فرض](core_02.020_interaction_interpretation.md#default-interim-posture).
 - پایین‌دست: فرایندهای رخداد، مهار، انتشار، ادامه و بازبینی پس از رخداد در متن اجراییِ تعیین‌شده.
 - همراه بخوانید:
-  - [به‌موقع‌بودن](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [اختیار تداوم موقت](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [به‌موقع‌بودن](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [حفظ شواهد](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [اختیار تداوم موقت](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — تداوم حکمرانی هنگام به خطر افتادن نهادهای حکمرانی](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*به خطر افتادن در مقیاس گسترده و امین آخرین پناه*);
   - [S6-A §6 — فهرست جایگاه‌ها — الگوهای نقش فرایندی و حدود عملیاتی](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

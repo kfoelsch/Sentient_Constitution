@@ -12,7 +12,7 @@
 
 - ต้นทาง
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) การตรวจสอบระดับสูง;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) การทดสอบเชิงกระบวนการ 2 และ [ความสมบูรณ์ของการเผยแพร่ข้อเสนอ](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) การทดสอบเชิงกระบวนการ 2 และ [ความสมบูรณ์ของการเผยแพร่ข้อเสนอ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [บทที่ 2 §16.7 หน้าที่เป็นตัวแทนผลประโยชน์ผู้มีส่วนได้เสีย](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (หน้าที่ของผู้ดูแลต่อผู้ได้รับผลกระทบจากระบบ);
   - [บทที่ 20 §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) การทดสอบเชิงสาระ 1 และผู้ตัดสิน;
 - ขั้นต่อไป [§10](#10-provisional-effect-rule) ผลชั่วคราว และ [§3.3](#33-recorded-effectiveness) การมีผลที่บันทึกไว้

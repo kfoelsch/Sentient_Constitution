@@ -26,8 +26,8 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): वे आधार जिन्हें यह फ़ाइल लागू करती है:
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): जहाँ विफलता से सबसे अधिक हानि हो, वहाँ सबसे भारी कर्तव्य होते हैं;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): प्रणाली की श्रेणी तय करती है कि उसकी कितनी बारीकी से समीक्षा होगी;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): जहाँ विफलता से सबसे अधिक हानि हो, वहाँ सबसे भारी कर्तव्य होते हैं;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): प्रणाली की श्रेणी तय करती है कि उसकी कितनी बारीकी से समीक्षा होगी;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी पूर्ति यह फ़ाइल करती है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): जहाँ निर्भरता सबसे अधिक है वहाँ संवेदनशील प्राणियों को सबसे अधिक संरक्षण मिलता है;
     - [निरंतरता](core_00.000_preamble.md#continuity): अत्यावश्यक साझा प्रणालियों को सबसे अधिक देखभाल मिलती है;

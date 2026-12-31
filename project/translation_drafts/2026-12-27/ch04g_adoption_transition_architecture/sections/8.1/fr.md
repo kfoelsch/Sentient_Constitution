@@ -8,4 +8,4 @@
 <a id="81-born-compliant-design"></a>
 #### 8.1 Conception conforme dès la création
 
-Toute nouvelle institution, tout système ou toute extension importante lancée après l'entrée en vigueur du document d'adoption doit satisfaire à sa Charte de Système ou Institutionnelle, au seuil des droits et aux exigences de certification avant [Mise en service](definitions/system_certification.md#defc-i18-go-live).
+Toute nouvelle institution, tout système ou toute extension importante lancée après l'entrée en vigueur du document d'adoption doit satisfaire à sa Charte de Système ou Institutionnelle, au seuil des droits et aux exigences de certification avant [Mise en service](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).

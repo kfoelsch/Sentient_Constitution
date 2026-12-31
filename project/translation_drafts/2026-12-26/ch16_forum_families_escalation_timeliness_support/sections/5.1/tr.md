@@ -10,7 +10,7 @@
 
 Her uyuşmazlığa süreleri başlamadan önce bir aciliyet düzeyi ve zaman ölçeği verilir:
 
-- **Önem düzeyleri:** Benimseyenler her maddi uyuşmazlığı [Maddilik belirlemesi](definitions/materiality_and_scrutiny.md#defo-s16-materiality) uyarınca beş düzeyden (A/B/C/L/P) birine sınıflandırmalı, **CS-8.305** (*Sistem sınıflandırma düzeneği*) ve **Alt çekirdek 8-A** (*Sistem Sınıflandırması*) sistem sınıflandırma alfabesini izlemeli ve **Hak Tabanı** aciliyeti daha kısa süre gerektirmedikçe veya [§6 Acil Önlemler ve Sürdürme Yükü](#6-emergency-measures-and-continuation-burden) (*Sürdürme disiplini*) uyarınca belgeli uzatmaya izin verilmedikçe aşağıdaki varsayılan süreleri uygulamalıdır:
+- **Önem düzeyleri:** Benimseyenler her maddi uyuşmazlığı [Maddilik belirlemesi](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) uyarınca beş düzeyden (A/B/C/L/P) birine sınıflandırmalı, **CS-8.305** (*Sistem sınıflandırma düzeneği*) ve **Alt çekirdek 8-A** (*Sistem Sınıflandırması*) sistem sınıflandırma alfabesini izlemeli ve **Hak Tabanı** aciliyeti daha kısa süre gerektirmedikçe veya [§6 Acil Önlemler ve Sürdürme Yükü](#6-emergency-measures-and-continuation-burden) (*Sürdürme disiplini*) uyarınca belgeli uzatmaya izin verilmedikçe aşağıdaki varsayılan süreleri uygulamalıdır:
   - **A düzeyi — yakın veya bağımlılık nedeniyle kırılgan süregelen zarar ya da yüksek etkili son inceleme**
     - Zarar kapsamı:
       - gecikmenin hasarı artırdığı akut veya süregelen yaralanma;
@@ -22,7 +22,7 @@ Her uyuşmazlığa süreleri başlamadan önce bir aciliyet düzeyi ve zaman öl
       - asimetrik bağımlılık ortamlarında katılım engeli zararı;
       - Onuncu Bölüm **İhlal Ekseni 7, 8 veya 9** değerinin son etki incelemesi veya
       - uygulanabildiğinde karşılık gelen **On Dördüncü Bölüm** sınıflandırması.
-    - Beklenti: hukuka uygun **geçici koruma** esas kararını beklemeden sağlanabilmeli, giriş, alındı bildirimi ve kanıt koruma, [Mücbir sebep](definitions/accountability_and_redress.md#defa-s110-force-majeure) veya belgeli güvenlik kısıtı engellemedikçe haftalar değil **günler içinde** başlamalıdır.
+    - Beklenti: hukuka uygun **geçici koruma** esas kararını beklemeden sağlanabilmeli, giriş, alındı bildirimi ve kanıt koruma, [Mücbir sebep](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s110-force-majeure) veya belgeli güvenlik kısıtı engellemedikçe haftalar değil **günler içinde** başlamalıdır.
   - **B düzeyi — yakın olmayan maddi hak etkisi**
     - Zarar kapsamı: şimdi önemli olan, ancak henüz A aciliyetindeki akut süregelen zarar olmayan maddi hak, ehliyet veya kurum zararı.
     - Örnekler:
@@ -57,7 +57,7 @@ Her uyuşmazlığa süreleri başlamadan önce bir aciliyet düzeyi ve zaman öl
 - **Aciliyet sınıflandırması ve zaman ölçeği:** A/B/C/L/P etiketi uyuşmazlığın aciliyet ve önem kararıdır.
   - [§4 Üst Mercie Aktarma ve Karara Bağlanacak Sorular](#4-escalation-and-questions-for-ruling) uyarınca aileler arası aktarma, ek taraflar, sınır ötesi eşgüdüm veya On Dördüncü Bölüm dosyası konuyu tek başına başka bir aciliyet düzeyine **taşımaz**. Giriş, kanıt koruma ve gereken **geçici koruma** sınıflandırılan düzeyin tabanında kalmak koşuluyla bu olgular sonraki aşamaların (**Soru 1** ile bütünleşik çözüm arası) sürelerini yayımlanmış daha uzun ölçekte uzatabilir.
   - Bu aciliyet ve önem kararının yerine daha yavaş düzeyin sürelerini kullanmak uyumsuzdur.
-  - Aciliyet etiketinin kendisi değişmeden önce yeni bir [Maddilik belirlemesi](definitions/materiality_and_scrutiny.md#defo-s16-materiality) kararı gerekir. Zarar yakınlaştığında veya Onuncu Bölüm **İhlal Ekseni 7, 8 veya 9** son incelemesi ya da karşılık gelen **On Dördüncü Bölüm** sınıflandırması söz konusu olduğunda genellikle **A Düzeyine** yükseltilir.
+  - Aciliyet etiketinin kendisi değişmeden önce yeni bir [Maddilik belirlemesi](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) kararı gerekir. Zarar yakınlaştığında veya Onuncu Bölüm **İhlal Ekseni 7, 8 veya 9** son incelemesi ya da karşılık gelen **On Dördüncü Bölüm** sınıflandırması söz konusu olduğunda genellikle **A Düzeyine** yükseltilir.
 <a id="time-scale-settings"></a>
 - **Zaman ölçeği ayarları:** Yönlendirme organı ölçeği yönlendirmede bir kez belirler ve süreleriyle yayımlar. Konuyu görecek heyet belirlemez. Taraf yönlendirmede inceleme isteyebilir. Aşağıdaki ayarlardan biri uygulanmadıkça düzeyin kendi sütunu geçerlidir. Ayar aciliyet etiketini, düzeyin belgelendirme sınıfını veya tarafa yanıt için verilen süreyi değiştirmez. Düzeye, ayara veya sınıfa itiraz süreyi durdurmaz ve karara dek daha acil yorum geçerlidir.
   - **Karmaşıklık nedeniyle yavaşlama (yalnız A ve B düzeyleri):** Çok taraflı, sınır ötesi veya birleşik olgu geliştirme gerektiren konu sonraki aşamalarda bir sonraki yavaş sütunu kullanabilir. Bunlardan iki veya daha fazlası ya da uzman adli inceleme gerekirse iki adım yavaş sütunu kullanabilir. Her adım [§6 Acil Önlemler ve Sürdürme Yükü](#6-emergency-measures-and-continuation-burden) kapsamındaki **Sürdürme disiplini** gösterimini gerektirir ve ikinci adımda yenilenir. Daha fazla süre isteyen tarafın yarattığı karmaşıklık veya mercinin kendi gecikmesi uzatma sağlamaz. Gereksinim bittiğinde ayar geri düşer.

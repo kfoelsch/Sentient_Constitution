@@ -16,10 +16,10 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই অধ্যায় যে ভিত্তিগুলো বহন করে:
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): শাসিতদের কে ও কীভাবে শাসন করবে সে বিষয়ে তাদের মত দেওয়ার অধিকার আছে;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): শাসনক্ষমতা অর্জন ও বজায় রাখতে হয় এবং তার জবাব দিতে হয়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): বৈধতা পর্যালোচনাযোগ্য, শুধু দাবি করলেই চলে না;
-    - [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness): কর্তৃত্বের মেয়াদ শেষ হয় বা সময়মতো নবায়িত হয়, চিরকাল রাখা হয় না;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): শাসিতদের কে ও কীভাবে শাসন করবে সে বিষয়ে তাদের মত দেওয়ার অধিকার আছে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): শাসনক্ষমতা অর্জন ও বজায় রাখতে হয় এবং তার জবাব দিতে হয়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): বৈধতা পর্যালোচনাযোগ্য, শুধু দাবি করলেই চলে না;
+    - [সময়ানুবর্তিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness): কর্তৃত্বের মেয়াদ শেষ হয় বা সময়মতো নবায়িত হয়, চিরকাল রাখা হয় না;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই অধ্যায় উভয় লক্ষ্য পূরণে কাজ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): শাসনক্ষমতা সংবেদনশীল সত্তাদের জন্য ব্যবহৃত হয়, তাদের ওপর নয়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): বৈধ শাসন প্রজন্মজুড়ে যৌথ ব্যবস্থা স্থিতিশীল রাখে;

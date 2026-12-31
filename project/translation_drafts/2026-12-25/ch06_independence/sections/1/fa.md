@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- پیشینه: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [نظارت](definitions/apex_oversight_leg.md#oversight-constitutional); [پاسخ‌گویی](definitions/apex_accountability_leg.md#accountability).
+- پیشینه: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional); [پاسخ‌گویی](definitions/subcore_03.apex_accountability_leg.md#accountability).
 - پیامدها: [§3](#3-four-seat-constitutional-requirement) – [§10](#10-relationship-to-later-processes).
 - همراه بخوانید:
   - [S3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification);
@@ -21,17 +21,17 @@
 
 <br>
 
-*به زبان ساده: پیش از آنکه بتوان به یک فرایند قانون اساسی — یا تصمیمی در سطح ذی‌نفع درون یک سامانه، نهاد یا حوزهٔ تصمیم‌گیری محدود و ازپیش‌مجاز — اعتماد کرد، کارهای درون آن باید از هم جدا باشند. این کف هم بر [لایهٔ قرارداد قانون اساسی](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) و هم بر [مشارکت ذی‌نفع در سامانه](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) اعمال می‌شود. یک سِنتینت، مقام، سامانهٔ هوش مصنوعی، بدنهٔ ذی‌نفعان یا نماینده‌ای که در پی نتیجه است نمی‌تواند هم‌زمان بررسیِ ظاهراً مستقل را فراهم کند، سابقهٔ رسمی آن بررسی را کنترل کند یا اعتراض به آن را تصمیم‌گیری کند.*
+*به زبان ساده: پیش از آنکه بتوان به یک فرایند قانون اساسی — یا تصمیمی در سطح ذی‌نفع درون یک سامانه، نهاد یا حوزهٔ تصمیم‌گیری محدود و ازپیش‌مجاز — اعتماد کرد، کارهای درون آن باید از هم جدا باشند. این کف هم بر [لایهٔ قرارداد قانون اساسی](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) و هم بر [مشارکت ذی‌نفع در سامانه](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) اعمال می‌شود. یک سِنتینت، مقام، سامانهٔ هوش مصنوعی، بدنهٔ ذی‌نفعان یا نماینده‌ای که در پی نتیجه است نمی‌تواند هم‌زمان بررسیِ ظاهراً مستقل را فراهم کند، سابقهٔ رسمی آن بررسی را کنترل کند یا اعتراض به آن را تصمیم‌گیری کند.*
 
 **هدف:** فصل شش وظایف یک عمل الزام‌آور مادی را در چهار کرسی جدا می‌کند، درخواست یا اقدام، بررسی، نگهداری سابقه رسمی و رسیدگی به اعتراض.
 
 **نقش:**
 
-- این فصل هم بر لایه قرارداد قانون اساسی و هم بر مشارکت ذی‌نفعان در سیستم اعمال می‌شود. [لایهٔ قرارداد قانون اساسی](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [مشارکت ذی‌نفع در سامانه](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
+- این فصل هم بر لایه قرارداد قانون اساسی و هم بر مشارکت ذی‌نفعان در سیستم اعمال می‌شود. [لایهٔ قرارداد قانون اساسی](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [مشارکت ذی‌نفع در سامانه](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
 - [فصل سه](core_03.000_definitions_home.md#chapter-three-foundational-definitions) اصطلاحات از جمله عمل الزام‌آور مادی را تعریف می‌کند.
 - هر فرایند قانون اساسی بعدی باید توضیح دهد چگونه هر چهار جایگاه را تخصیص می‌دهد و به کار می‌گیرد. فصل بعدی می‌تواند الزامات سخت‌گیرانه‌تری برای جداسازی، کناره‌گیری، نگهداری، هیئت یا بازبینی بیفزاید و طبق §10 نمی‌تواند این فصل را محدود کند.
 
-**دامنه فصل:** این فصل بر هر [عمل الزام‌آور مادی](definitions/governance_architecture.md#defa-s33-materially-binding-act) طبق تعریف فصل سه اعمال می‌شود، از جمله
+**دامنه فصل:** این فصل بر هر [عمل الزام‌آور مادی](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) طبق تعریف فصل سه اعمال می‌شود، از جمله
 
 - یک تصمیم؛
 - یک مجوز یا گواهی؛
@@ -57,4 +57,4 @@
 
 الزامات عمومی استقلال برای نهادی که نهاد مستقل نامیده می‌شود در اینجا آمده است [فصل هفت](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
 
-**خارج از دامنه:** این فصل شامل طرف بهره‌بردار رده P نمی‌شود. اعمال او در [واحد خصوصی](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit)، یک موجود حساس، خانوار یا حلقه خصوصی محدود با عضویت داوطلبانه همه اعضا می‌ماند. طرفی که دیگران باید از اعمالش پیروی کنند یا می‌توانند آن‌ها را قطعی بدانند، طبق CS-8.305 و Subcore 8-A دست‌کم رده L است. یک موجود حساس با رایانه به دارنده کرسی دوم نیاز ندارد. شرط از روز انجام عمل الزام‌آور مادی برقرار است.
+**خارج از دامنه:** این فصل شامل طرف بهره‌بردار رده P نمی‌شود. اعمال او در [واحد خصوصی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#domain-specific-materiality-private-unit)، یک موجود حساس، خانوار یا حلقه خصوصی محدود با عضویت داوطلبانه همه اعضا می‌ماند. طرفی که دیگران باید از اعمالش پیروی کنند یا می‌توانند آن‌ها را قطعی بدانند، طبق CS-8.305 و Subcore 8-A دست‌کم رده L است. یک موجود حساس با رایانه به دارنده کرسی دوم نیاز ندارد. شرط از روز انجام عمل الزام‌آور مادی برقرار است.

@@ -8,7 +8,7 @@
 <a id="51-role-to-qualification-crosswalk"></a>
 #### 5.1 Pemetaan Peran ke Kualifikasi
 
-Pengadopsi memetakan lisensi, sertifikasi profesi, kredensial yudisial atau administratif, serta pengalaman praktis terdokumentasi ke peran konstitusional dan jalur bersyarat tertentu yang memerlukan [Klirens Kompetensi](definitions/standing.md#defa33-competency-clearance). Mulailah dengan peran pendukung:
+Pengadopsi memetakan lisensi, sertifikasi profesi, kredensial yudisial atau administratif, serta pengalaman praktis terdokumentasi ke peran konstitusional dan jalur bersyarat tertentu yang memerlukan [Klirens Kompetensi](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance). Mulailah dengan peran pendukung:
 
 - anggota panel forum dan staf kantor Bab Tujuh;
 - penilai sertifikasi dan auditor; dan

@@ -12,17 +12,17 @@
 
 - Références en amont : [§1](#1-purpose-role-and-scope) *Objet*.
 - Références en aval : [§3.2](#32-proposal-hearing-and-comment-window) proposition, audience et délai de commentaires.
-- À lire avec : [Chapitre Trois *Corpus*](definitions/corpus_and_authority.md#defi13-corpus) et [*Sous-cœur*](definitions/corpus_and_authority.md#subcore).
+- À lire avec : [Chapitre Trois *Corpus*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) et [*Sous-cœur*](definitions/subcore_03.integrative_corpus_and_authority.md#subcore).
 </details>
 
 <br>
 
 *En termes simples : une procédure modifie les fichiers du cœur, du sous-cœur et de mise en œuvre. Le cœur ne peut être changé par une modification de mise en œuvre.*
 
-Cette procédure modifie chaque niveau de cette Constitution et son [Corpus](definitions/corpus_and_authority.md#defi13-corpus) :
+Cette procédure modifie chaque niveau de cette Constitution et son [Corpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) :
 
 - **Fichiers du cœur :** changer le cœur modifie cette Constitution.
-- **Fichiers du sous-cœur :** changer un fichier de [sous-cœur](definitions/corpus_and_authority.md#subcore) modifie cette Constitution.
+- **Fichiers du sous-cœur :** changer un fichier de [sous-cœur](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) modifie cette Constitution.
 - **Texte de mise en œuvre :** un fichier de mise en œuvre répertorié dans le corpus est modifié par la même procédure.
 
 Tout changement suit intégralement ce chapitre, y compris l’examen approfondi de la **section 4** s’il touche les droits. Le cœur ou sous-cœur ne peut être changé par une édition du texte de mise en œuvre.

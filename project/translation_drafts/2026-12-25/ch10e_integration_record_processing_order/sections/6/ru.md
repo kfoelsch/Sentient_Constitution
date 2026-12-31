@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Выше по цепочке: [Подкорпус 10-F Интеграция статуса](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
-- Читать вместе с: [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- Читать вместе с: [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 
 </details>
 

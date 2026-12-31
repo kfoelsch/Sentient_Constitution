@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*การจัดตั้งเวที การทำแผนผังโครงสร้าง และโครงสร้างคณะ*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*มาตรการคุ้มครองความสุจริต การปฏิบัติป้องกันการครอบงำ และการสนับสนุนป้องกันการตัดสินเรื่องตนเอง*) คำวินิจฉัยความสอดคล้อง;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*การออกแบบสถาบัน การแบ่งแยกอำนาจ และการดูแลอำนาจหน้าที่*) สำหรับหน้าที่สถาบันและถ้อยคำขอบเขตภายใต้การกำกับที่สะท้อนในกลุ่มสถาบัน;
-  - [บทที่สาม — คลัง](definitions/corpus_and_authority.md#defi13-corpus) (*การกำหนดแฟ้มการดำเนินงานและคำการดูแลสำหรับกฎสถาบันที่ผนวก*).
+  - [บทที่สาม — คลัง](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*การกำหนดแฟ้มการดำเนินงานและคำการดูแลสำหรับกฎสถาบันที่ผนวก*).
 - ภายในส่วนที่ 3:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

@@ -13,4 +13,4 @@
 두 통제 경로는 서로 다르다.
 
 - **거버넌스 투표**는 [제19장 §6.1 권리와 적격성](core_18.000_governance.md#61-entitlement-and-eligibility)에 따른 거버넌스 투표와 이에 준하는 정당성 장치의 구속력 있는 집단 선택 참여를 포함하며 **기초 헌법적 선택**도 포함한다. 이미 승인된 체계, 기관 또는 한정된 결정 영역 내의 이해관계 가중 발언권은 포함하지 않는다.
-- **이해관계자 참여**는 [이해관계자 가중치](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) 및 [구속력 있는 이해관계자 선택](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice)에 따른 이해관계 가중 투표, 구속력 있는 이해관계자 선택, 유사한 체계 참여 경로를 포함한다. [이해관계자](definitions/collective_choice_and_association.md#defp-s61-stakeholder) 지위 자체를 없애지 않으며 **거버넌스 투표** 제한을 대신하지 않는다.
+- **이해관계자 참여**는 [이해관계자 가중치](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) 및 [구속력 있는 이해관계자 선택](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice)에 따른 이해관계 가중 투표, 구속력 있는 이해관계자 선택, 유사한 체계 참여 경로를 포함한다. [이해관계자](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) 지위 자체를 없애지 않으며 **거버넌스 투표** 제한을 대신하지 않는다.

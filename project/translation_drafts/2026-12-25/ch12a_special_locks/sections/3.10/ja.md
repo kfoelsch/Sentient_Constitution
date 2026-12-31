@@ -17,7 +17,7 @@
 
 - **制限対象の経路:** 複製、分岐、派生、クローン化、実体化の委託や支配、または分岐に独立を選ばせて新たな者を創ること。直接または仲介者、関連者、殻会社、後継、支配下システムを通じる場合を含む（[第13章§5.4 回避防止と実質的権限](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)）。
 - **認定:** 未解決または実質的に修復されていない検証済み違反認定で、次のいずれかに関するもの。
-  - [*実体化への同意*](definitions/development_family_care.md#defp-s43-instantiation-consent)または以下の条文。新たな者の権利の最低保障を満たせない大量実体化、予測可能な不適合環境での実体化、統治投票を動かすための創造を含む。
+  - [*実体化への同意*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)または以下の条文。新たな者の権利の最低保障を満たせない大量実体化、予測可能な不適合環境での実体化、統治投票を動かすための創造を含む。
     - **第VIII-C条**（*新たな者の創造*）（必要な教育の不足については、創造者が是正を拒み、または繰り返し是正できない場合のみ）。
     - **第VIII-D条**（*大規模創造*）。あるいは
     - **第VIII-E条**（*派生した者と親システムの関係*）。あるいは

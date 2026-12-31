@@ -13,7 +13,7 @@
 Si la capacidad no basta para operar normalmente, los foros deben priorizar:
 
 - asuntos con pérdida de vida inminente o daño irreversible;
-- necesidades de [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation) que probablemente serán imposibles si se demoran;
+- necesidades de [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) que probablemente serán imposibles si se demoran;
 - detención, incautación, exclusión o medidas coercitivas comparables que requieren revisión dentro del **plazo de revisión pronta** ([Capítulo Dieciséis §5 Resolución oportuna, niveles de materialidad y disciplina contra demoras](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Revisión pronta*));
 - casos de imposibilidad de constitución y autojuzgamiento que bloqueen una adjudicación legal de fondo;
 - asuntos donde la demora previsiblemente extinguiría la reparación práctica.

@@ -16,10 +16,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [自己決定](definitions/agency_consent_expression.md#defp44-self-determination) · [O](definitions/agency_consent_expression.md#defp44-self-determination) · [M](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/agency_consent_expression.md#self-determination-constitutional-c)
-- [監視の境界](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/privacy_and_information.md#surveillance-boundary-a) · [A](definitions/privacy_and_information.md#surveillance-boundary-a) · [C](definitions/privacy_and_information.md#surveillance-boundary-c)
-- [実質的な主体性](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
-- [強制と操作](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [自己決定](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [M](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-c)
+- [監視の境界](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-c)
+- [実質的な主体性](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
+- [強制と操作](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
 
 </details>
 
@@ -30,8 +30,8 @@
 本条は、主体性の自由、操作からの自由、注意の自由を定めます。
 
 - **主体性の自由：** 感覚ある存在は、自分自身と将来について十分な情報に基づく決定を行い、また拒否する権利を有します。その判断は、実質的に関連する状況についての正確で現実に即した理解に支えられなければなりません。
-- **[強制と操作からの自由](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation):** センティエントには、第3章で定義される強制と操作から自由である権利がある。これには、捕食的行為、搾取的設計、意識的な選択を迂回または無効化する試み、脆弱性の悪用が含まれる。
-  - 脅迫、またはセンティエントの[依存](definitions/efficiency_capacity_dependency.md#defc-s32-dependency)関係の不当な悪用。
+- **[強制と操作からの自由](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation):** センティエントには、第3章で定義される強制と操作から自由である権利がある。これには、捕食的行為、搾取的設計、意識的な選択を迂回または無効化する試み、脆弱性の悪用が含まれる。
+  - 脅迫、またはセンティエントの[依存](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency)関係の不当な悪用。
   - 継続的な監視
   - 自らに実質的な影響を与えるシステムの意思決定からの不当な排除。これには**第X-C条**（*利害関係者の役割および参加の権利*）および**第3章**（*利害関係者*、*利害関係者の重み*）に反する排除を含みます。
   - 意識的選択の迂回、熟議の歪曲、脆弱性の利用を目的とする「ナッジ」やアルゴリズムによる操作

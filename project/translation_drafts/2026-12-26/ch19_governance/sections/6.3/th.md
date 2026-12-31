@@ -13,12 +13,12 @@
 - ต้นทาง [§6.1](#61-entitlement-and-eligibility)–[§6.2](#62-records-gates-and-method-neutrality) ข้อกำหนดสิทธิ บันทึก และเกณฑ์ความชอบธรรม
 - ปลายทาง วินัยความขัดแย้งสิทธิตาม [มาตรา XXX-B กระบวนการความขัดแย้งสิทธิและความสอดคล้องเพื่อฟื้นคืน](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) และ [บทที่สอง §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) ช่องทางท้าทายและเปิดใหม่ในบทที่สี่
 - อ่านร่วมกับ
-  - [Def.P2 ทางเลือกผูกพันของผู้มีส่วนได้เสีย](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) รวม
-  - [ทางเลือกผูกพันของผู้มีส่วนได้เสีย ข้อกำหนดการยุติการตัดสินใจ](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process)
-  - [การเป็นตัวแทนผู้มีส่วนได้เสียและขีดจำกัดน้ำหนัก (ทางเลือกผูกพันของผู้มีส่วนได้เสีย)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) และ
-  - [บันทึกความขัดแย้งสิทธิผู้มีส่วนได้เสีย (ทางเลือกผูกพันของผู้มีส่วนได้เสีย)](definitions/collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice) อ่านร่วมกับ
+  - [Def.P2 ทางเลือกผูกพันของผู้มีส่วนได้เสีย](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice) รวม
+  - [ทางเลือกผูกพันของผู้มีส่วนได้เสีย ข้อกำหนดการยุติการตัดสินใจ](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process)
+  - [การเป็นตัวแทนผู้มีส่วนได้เสียและขีดจำกัดน้ำหนัก (ทางเลือกผูกพันของผู้มีส่วนได้เสีย)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) และ
+  - [บันทึกความขัดแย้งสิทธิผู้มีส่วนได้เสีย (ทางเลือกผูกพันของผู้มีส่วนได้เสีย)](definitions/subcore_03.participation_collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice) อ่านร่วมกับ
   - [บทที่สี่ สิทธิพื้นฐาน](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) สำหรับการออกแบบกระบวนการที่กระทบสิทธิอย่างมีนัยสำคัญ และ
-  - [การดำเนินการฉุกเฉินก่อนพิจารณา (การเลือกร่วมที่ผูกพัน)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice)
+  - [การดำเนินการฉุกเฉินก่อนพิจารณา (การเลือกร่วมที่ผูกพัน)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice)
 </details>
 
 <br>

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Первоисточник: [Статья XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Поэтапное принятие и непрерывность минимального уровня прав*) и [Статья XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Пути выхода при сбое, пересмотр исходной базы и прослеживаемость*).
-- Читать вместе с: [Критерии этапов перехода при принятии](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) и [Хартия принятия](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- Читать вместе с: [Критерии этапов перехода при принятии](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) и [Хартия принятия](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 
 </details>
 

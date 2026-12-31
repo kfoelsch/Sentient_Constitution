@@ -10,9 +10,9 @@
 
 *सोप्या भाषेत: मंच किंवा स्थिती ठरवण्याची प्रक्रिया एखाद्याला जे करायला सांगते ते ठरलेल्या वेळेपासून करावे लागते. मंचाने सांगितल्याशिवाय पुनरावलोकनाची मागणी ते थांबवत नाही.*
 
-हा विभाग कोणते [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) राबवावे लागतात व ते केव्हापासून बंधनकारक होतात ते सांगतो.
+हा विभाग कोणते [binding orders](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) राबवावे लागतात व ते केव्हापासून बंधनकारक होतात ते सांगतो.
 
-- **बंधनकारक आदेश म्हणजे काय:** [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order) म्हणजे पुढीलपैकी कोणतीही बाब जी एखाद्याला कृती किंवा कृतीपासून संयम बंधनकारक करते:
+- **बंधनकारक आदेश म्हणजे काय:** [binding order](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) म्हणजे पुढीलपैकी कोणतीही बाब जी एखाद्याला कृती किंवा कृतीपासून संयम बंधनकारक करते:
   - **स्थिती व उल्लंघन निर्देश:**
     - अंतिम स्थिती परिणाम ([Chapter Thirteen §3 Final Standing Effect](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect));
     - उपाय किंवा दुरुस्ती आदेश ([Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction)); आणि
@@ -21,4 +21,4 @@
     - अंतरिम किंवा आपत्कालीन उपायासह मंचाचा आदेश ([Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)); आणि
     - प्रणाली किंवा संस्थेने कृती करणे आवश्यक करणारा प्रमाणन परिणाम.
 - **केव्हापासून:** अंतरिम किंवा आपत्कालीन उपाय जारी होताच बंधनकारक होतो. इतर आदेश त्यात दिलेल्या तारखेपासून किंवा तारीख नसल्यास अंतिम झाल्यापासून बंधनकारक होतो.
-- **पुनरावलोकन थांबवत नाही:** प्रलंबित आव्हान, अपील किंवा दुय्यम पुनरावलोकन आदेश थांबवत नाही, जोपर्यंत सुनावणी करणारा मंच कारणे व उठवण्याची निश्चित अट देऊन [Freeze](definitions/accountability_and_redress.md#defa-s112-freeze) ठरवत नाही, [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*वेळेत निराकरण व विलंबविरोधी किमान मर्यादा*) यांच्या सीमेत.
+- **पुनरावलोकन थांबवत नाही:** प्रलंबित आव्हान, अपील किंवा दुय्यम पुनरावलोकन आदेश थांबवत नाही, जोपर्यंत सुनावणी करणारा मंच कारणे व उठवण्याची निश्चित अट देऊन [Freeze](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) ठरवत नाही, [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*वेळेत निराकरण व विलंबविरोधी किमान मर्यादा*) यांच्या सीमेत.

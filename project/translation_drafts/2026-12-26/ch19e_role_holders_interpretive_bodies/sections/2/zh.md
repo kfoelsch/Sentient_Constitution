@@ -25,9 +25,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)：本文件承载的各项：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：角色持有者可经公布的免职路径和正当程序免职；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：单一任命集团不得跨周期控制解释机构；
-    - [参与](definitions/apex_participation_leg.md#participation)：任何人均可查看角色要求及自身是否合格；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：角色持有者可经公布的免职路径和正当程序免职；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：单一任命集团不得跨周期控制解释机构；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：任何人均可查看角色要求及自身是否合格；
   - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：角色依公布的能力标准填补，而非庇护关系；
     - [连续性](core_00.000_preamble.md#continuity)：继任覆盖与轮换保持机构运作并防止受控；

@@ -19,7 +19,7 @@
   - **无需群体。** 独立行动的有感知者可请求自身贡献记录；无系统或机构章程的群体或非机构群体不得阻碍成员。
 - **输入与席位：**
   - **自有材料为输入。** 主张者自述、日志、照片及成员对其他成员工作份额的陈述均仅为输入，绝非核实。
-  - **席位分离。** 无人可同时核实和保管同一记录，两个席位均不得由主张者或其 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) 内者担任；非正式违规记录同样适用。
+  - **席位分离。** 无人可同时核实和保管同一记录，两个席位均不得由主张者或其 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) 内者担任；非正式违规记录同样适用。
 - **限制：**
   - **不得以正式机构设障。** 有独立依赖机构时，要求非正式群体无法接触的正式机构核实，属 [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) 的任意把关模式。
   - **无记录仍为默认。** 这些规定不要求记录存在。依 [§4.2 无记录为默认状态](#42-silence-is-the-default)，非正式工作不因可记录就被记录，职责分离仅在请求记录后具有约束力。

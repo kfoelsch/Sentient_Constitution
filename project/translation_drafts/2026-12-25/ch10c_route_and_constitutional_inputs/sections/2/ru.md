@@ -25,8 +25,8 @@
 
 - Преамбула:
 - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): составляющие, охваченные файлом:
-  - [Подотчётность](definitions/apex_accountability_leg.md#accountability): каждое измерение указывает маршрут и его источники;
-  - [Надзор](definitions/apex_oversight_leg.md#oversight): рецензенты могут проверять измерение по одним таблицам повсюду;
+  - [Подотчётность](definitions/subcore_03.apex_accountability_leg.md#accountability): каждое измерение указывает маршрут и его источники;
+  - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): рецензенты могут проверять измерение по одним таблицам повсюду;
 - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит файл:
   - [Процветание](core_00.000_preamble.md#flourishing): уход, ремонт, обучение и самостоятельность названы маршрутами пользы;
   - [Непрерывность](core_00.000_preamble.md#continuity): экология и добросовестность составляют отдельную область на обеих осях;

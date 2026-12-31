@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İzlenebilirlik</span></strong></summary>
 
 - Kaynak: [Madde XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Benimseme geçişinin yönetişimi, sürekliliği ve temelinin yeniden belirlenmesi*).
-- Birlikte okuyun: [Benimseme geçişi](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- Birlikte okuyun: [Benimseme geçişi](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@ Benimseme geçişini tek bir doğrusal kontrol listesi olarak ele almak uygulama
 **Dayanaklar:**
 
 - Başlangıç:
-  - [İki anayasal amaç](core_00.000_preamble.md#two-constitutional-aims) — [Serpilip gelişme](definitions/apex_flourishing_aim.md#flourishing-constitutional) ve [Süreklilik](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [İki anayasal amaç](core_00.000_preamble.md#two-constitutional-aims) — [Serpilip gelişme](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) ve [Süreklilik](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [Anayasal dörtlü](core_00.000_preamble.md#constitutional-tetrad) — Katılım, gözetim, hesap verebilirlik ve zamanlılık;
 - İkinci bölüm ilkeleri:
   - [§3 Temel hedef: esenlik](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); ve

@@ -26,7 +26,7 @@
 
 - 前文:
   - [二つの根本的な問い](core_00.000_preamble.md#two-fundamental-questions): 公金は誠実な納品を報い、超過費用や欠陥に支払ってはならないため;
-  - [憲法上の四要素](core_00.000_preamble.md#constitutional-tetrad): [説明責任](definitions/apex_accountability_leg.md#accountability) および [監督](definitions/apex_oversight_leg.md#oversight), 各入札点、変更指示、品質結果が公開され続けるため;
+  - [憲法上の四要素](core_00.000_preamble.md#constitutional-tetrad): [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability) および [監督](definitions/subcore_03.apex_oversight_leg.md#oversight), 各入札点、変更指示、品質結果が公開され続けるため;
 - 第2章の原則:
   - [市場構造](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [第2章 §19.1.1 誘因が果たすべきこと](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

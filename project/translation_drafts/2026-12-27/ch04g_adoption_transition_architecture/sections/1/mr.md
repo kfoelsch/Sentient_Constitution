@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">स्रोत</span></strong></summary>
 
 - मूळ स्रोत: [अनुच्छेद XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*स्वीकार संक्रमणाचे संविधान आणि स्थलांतर प्रशासन*).
-- सोबत वाचा: [स्वीकार संक्रमण](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- सोबत वाचा: [स्वीकार संक्रमण](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 प्रयत्न 5: नव्या संस्था आणि प्रणाली पहिल्या दिवसापासून अनुरूप करणे](#8-push-5-align-new-institutions-and-systems-from-day-one): सुरुवातीपासून अनुरूपता;
 - **प्रयत्नांची प्रामाणिकता राखणाऱ्या बाबी:**
   - [§9 क्षमता, कार्यबल आणि नागरी तयारी](#9-cross-cutting-capability-workforce-and-civic-readiness): अंमलबजावणीपूर्व प्रशिक्षण, साक्षरता आणि वापरक्षमता;
-  - [§10 पडताळलेले टप्पे, पर्यायी मार्ग आणि स्थिर हस्तांतरण](#10-verified-gates-off-ramps-and-steady-state-handoff): निर्णय, अडथळ्यांवरील पर्याय आणि स्वीकार सनदेत समारोप ([स्वीकार सनद](definitions/adoption_and_transition.md#defc-i1-adoption-charter));
+  - [§10 पडताळलेले टप्पे, पर्यायी मार्ग आणि स्थिर हस्तांतरण](#10-verified-gates-off-ramps-and-steady-state-handoff): निर्णय, अडथळ्यांवरील पर्याय आणि स्वीकार सनदेत समारोप ([स्वीकार सनद](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter));
   - [§11 हक्क किमान प्राप्ती नोंदवही](#11-rights-floor-attainment-ledger): मापन, पडताळणी, अपयश आणि प्रकाशनाचे नियम;
   - [§12 अंमलबजावणीची तयारी आणि अंतरिम संरक्षण](#12-enforcement-readiness-and-interim-protection): अंमलबजावणीची घोषणा आणि तोपर्यंत संरक्षण;

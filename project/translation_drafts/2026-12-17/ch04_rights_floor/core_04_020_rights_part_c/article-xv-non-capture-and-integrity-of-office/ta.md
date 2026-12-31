@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
-- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
+- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
 </details>
 
 <br>
@@ -35,7 +35,7 @@
 - பொறுப்புக்கூறல்: கைப்பற்றல், நடைமுறைச் சூழ்ச்சி, சாக்கு நீக்கம் ஆகியவற்றுக்கு உறுப்பினரும் நியமன அதிகாரிகளும் பொறுப்பு.
 - காலத்தன்மை: முடிவுக்கு முன் வெளிப்பாடு, விலகல் மற்றும் சவாலில் நிவாரணம்.
 
-- வரம்பு: பிறர்மீது முடிவு, தீர்ப்பு, விளக்க அதிகாரமுள்ள எல்லா அமைப்புகள், XVI அத்தியாய மன்றங்கள், XIV பங்கேற்பு அமைப்புகள் மற்றும் அவற்றை வடிவமைத்து நியமித்து சுழற்றி நீக்கும் அதிகாரங்களும் நிறுவனங்களும். [covered body](definitions/governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
+- வரம்பு: பிறர்மீது முடிவு, தீர்ப்பு, விளக்க அதிகாரமுள்ள எல்லா அமைப்புகள், XVI அத்தியாய மன்றங்கள், XIV பங்கேற்பு அமைப்புகள் மற்றும் அவற்றை வடிவமைத்து நியமித்து சுழற்றி நீக்கும் அதிகாரங்களும் நிறுவனங்களும். [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
 - XVI அதே அமைப்புகளை வெளி அழுத்தத்திலிருந்து காக்கிறது. XV-D தனியார் நிறுவனங்களும் அமைப்புகளும் உட்பட எல்லா பொதுப் பதவியாளர், அமலாக்குபவர், குறிப்பிட்ட காப்பாளர்களுக்கும் பொருந்தும். [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [XV-D](#article-xv-d-oath-of-office-and-stewardship)
 - தேவைகள் பொருள்சார் பங்கு, சார்பு அளவுக்கேற்ப மாறும். வெளிப்பாடு, விலகல், சூழ்ச்சி, சாக்கு நீக்கத்துக்கான அடிப்படை எல்லோருக்கும் பொருந்தும். அரசியலமைப்பு மன்றங்களுக்கு XXXI-C, XXXI-D கடுமையான பாதுகாப்பு உண்டு. [material stake](core_00.000_preamble.md#material-stake) · [XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) · [XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment)
 

@@ -26,7 +26,7 @@
 
 Tiga bab bekerja sebagai satu rantai:
 
-- menyatakan apa yang diklaim dilakukan Pihak Terbentuk dan siapa yang boleh menduduki setiap kursi saat bertindak ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- menyatakan apa yang diklaim dilakukan Pihak Terbentuk dan siapa yang boleh menduduki setiap kursi saat bertindak ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - menyatakan bagaimana kursi itu harus dipisahkan ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - menyertifikasi sistem dan secara terpisah institusi, masing-masing satu tindakan mengikat yang menggunakan kursi. Temuan dikirim kembali ke Piagam Sistem atau Institusi. ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

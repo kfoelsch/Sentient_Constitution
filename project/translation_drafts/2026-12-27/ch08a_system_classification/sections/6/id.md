@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Hulu: [Subcore 8-B Evaluasi Sertifikasi Keselarasan Sistem](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- Baca bersama: [Catatan Klasifikasi Sistem](definitions/system_certification.md#defc-s83-system-classification-record).
+- Baca bersama: [Catatan Klasifikasi Sistem](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@ Setiap sistem mendapat satu atau lebih jenis ketergantungan ini:
 Temukan dan catat jenis ketergantungan demikian:
 
 - **Gunakan ketergantungan terkuat yang ditemukan:** lihat kondisi normal, menurun, dan adversarial. Sertakan ketergantungan melalui rantai, akibat sistem bertindak bersama, atau akumulasi banyak sistem.
-- **Catat di samping kelas sistem:** [Catatan Klasifikasi Sistem](definitions/system_certification.md#defc-s83-system-classification-record) harus menyatakan keduanya. Huruf sering sama, tetapi satu temuan tidak menggantikan yang lain. Misalnya produsen sangat besar dapat berkelas A karena risikonya saja sementara pembeli hanya bergantung pada Dep-L.
+- **Catat di samping kelas sistem:** [Catatan Klasifikasi Sistem](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) harus menyatakan keduanya. Huruf sering sama, tetapi satu temuan tidak menggantikan yang lain. Misalnya produsen sangat besar dapat berkelas A karena risikonya saja sementara pembeli hanya bergantung pada Dep-L.
 - **Penggunaan:** jenis ketergantungan membantu menentukan siapa Pengelola Sistem Kritis ([Subcore 9-A §6 Klasifikasi sebagai Pengelola](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) dan apakah komponen dapat diberi kewajiban lebih ringan ([CS-8.305 §7 Tata Kelola, Pengungkapan, dan Keberatan Klasifikasi](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

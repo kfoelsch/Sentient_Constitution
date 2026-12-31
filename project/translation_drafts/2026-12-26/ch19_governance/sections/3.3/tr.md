@@ -33,7 +33,7 @@
         - yetkinin önemli ölçüde amaçtan sapması veya ele geçirilmesi;
         - barışçıl halefiyet yolunun reddi veya
         - **Haklar Tabanına** tehdit. Bu, **Dördüncü Bölüm** ve benimsenen uygulama usulüne göre ele alınır.
-    - **Kademeli koşullar:** Belirlenmiş uygulama metni, **İkinci Bölüm** ve **alt çekirdeği dahil Üçüncü Bölüm** uyarınca [**Maddi Hakkaniyet**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Gereklilik**](definitions/harm_and_proportionality.md#defa-i6-necessity) ve [**Orantılılık**](definitions/harm_and_proportionality.md#defa-i7-proportionality) koşullarını karşılarsa dönem ilerledikçe azalan gereklilikler koyabilir.
+    - **Kademeli koşullar:** Belirlenmiş uygulama metni, **İkinci Bölüm** ve **alt çekirdeği dahil Üçüncü Bölüm** uyarınca [**Maddi Hakkaniyet**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Gereklilik**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) ve [**Orantılılık**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) koşullarını karşılarsa dönem ilerledikçe azalan gereklilikler koyabilir.
 - **Usul hakkaniyeti:** Geri çağırma usulleri
     - **XIV Maddesi** (*Paydaş sistemlerin katılımı, temsili ve adil usul*) ailesinin uygulanabilir **Dördüncü Bölüm** koşullarını ve
     - iç rol süreci uygulandığında **XIV-C Maddesi** (*İç roller, hesap verebilirlik ve adil usul koşulları*) hükümlerini karşılamalıdır.

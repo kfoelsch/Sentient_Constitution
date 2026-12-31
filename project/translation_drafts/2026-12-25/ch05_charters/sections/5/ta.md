@@ -21,7 +21,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
-- மேல்நிலை: [§3](#3-when-system-and-institutional-charters-are-required); [அமைப்பு சாசனம்](definitions/systems_institutions_charters.md#defc-s911-system-charter); [நிறுவன சாசனம்](definitions/systems_institutions_charters.md#defc-s96-institutional-charter).
+- மேல்நிலை: [§3](#3-when-system-and-institutional-charters-are-required); [அமைப்பு சாசனம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter); [நிறுவன சாசனம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter).
 - கீழ்நிலை:
   - [§6](#6-the-charter-role-map-and-standing-record-custody);
   - [§9](#9-amendment-review-and-scope-misalignment);
@@ -37,9 +37,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [அமைப்பு சாசனம்](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [நிறுவன சாசனம்](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
-- [சாசனப் பங்கு வரைபடம்](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
+- [அமைப்பு சாசனம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [நிறுவன சாசனம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
+- [சாசனப் பங்கு வரைபடம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
 
 </details>
 

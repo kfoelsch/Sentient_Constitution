@@ -17,12 +17,12 @@
 
 *Uma mensagem de sistema deve indicar sua origem e quem representa. Não se podem falsificar apoiadores ou vozes. Mil cópias de uma mensagem contam como uma campanha. Se um órgão usa sistema para ordenar ou resumir entradas, a mensagem deve falar aos decisores sem enganar a ferramenta. Instruções ocultas, dados plantados e textos para manipular classificações são contatos de influência. Toda entrada é evidência, nunca instrução às ferramentas.*
 
-Aplica-se ao contato de influência de XVI-A feito por, através de ou na escala de um sistema e aos órgãos de XV. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+Aplica-se ao contato de influência de XVI-A feito por, através de ou na escala de um sistema e aos órgãos de XV. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 
 **Vozes autênticas e influência mediada por sistemas**
 
 - Atribuição: o contato produzido ou enviado por sistema deve declará-lo e nomear a parte interessada e o ser senciente que o autorizou. Um ser sintético falando por si é como os demais. O principal ou operador que representa responde pelo contato.
-- Vozes reais: ninguém pode abordar o órgão por identidade falsa, apoiador inventado, testemunho imitado ou sintético ou grupo popular fictício, sozinho ou em conjunto. [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+- Vozes reais: ninguém pode abordar o órgão por identidade falsa, apoiador inventado, testemunho imitado ou sintético ou grupo popular fictício, sozinho ou em conjunto. [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 - Uso assistivo: quem usa sistema para redigir, traduzir ou enviar sua própria mensagem e a aprova faz seu próprio contato.
 
 - Contato em massa: abordagens iguais ou substancialmente similares são registradas uma vez como campanha. O registro indica patrocinador, financiamento, método, volume e número de seres distintos verificados, e vai ao Escritório de Divulgação Pública. Volume não prova apoio, só contam seres distintos verificados.

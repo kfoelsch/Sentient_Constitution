@@ -10,13 +10,13 @@
 Bên đặc quyền xem xét Điều lệ hệ thống hoặc Điều lệ thể chế của mình theo lịch trình và sớm hơn khi có sự cố xảy ra:
 - **Mức độ thường xuyên:** Theo nhịp độ, lớp học của nó bắt đầu [Chương 16 §5](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Xem lại nhịp*).
 - **Sớm hơn khi:**
-  - một sự cố nghiêm trọng xảy ra, nghĩa là một sự kiện hoặc một chuỗi sự kiện có liên quan đến nhau, mà tác hại (thực tế hoặc có thể xảy ra) đủ lớn để thay đổi các nghĩa vụ được áp dụng ([Tính trọng yếu](definitions/materiality_and_scrutiny.md#defo-s16-materiality));
+  - một sự cố nghiêm trọng xảy ra, nghĩa là một sự kiện hoặc một chuỗi sự kiện có liên quan đến nhau, mà tác hại (thực tế hoặc có thể xảy ra) đủ lớn để thay đổi các nghĩa vụ được áp dụng ([Tính trọng yếu](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality));
   - sự phụ thuộc tăng lên;
   - lớp học thay đổi;
   - có một thách thức đáng tin cậy; hoặc
   - Chartered Party được coi là hoạt động ngoài phạm vi đã nêu.
 - **Mọi đánh giá đều kiểm tra điều gì:**
-  - liệu mục đích và giới hạn đã nêu có còn phù hợp với những gì Bên được cấp phép thực hiện hay không và [Ranh giới hệ thống](definitions/systems_institutions_charters.md#defc-s99-system-boundaries);
+  - liệu mục đích và giới hạn đã nêu có còn phù hợp với những gì Bên được cấp phép thực hiện hay không và [Ranh giới hệ thống](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s99-system-boundaries);
   - liệu các giả định phân loại có trung thực hay không;
   - liệu các đường hướng sửa đổi và tranh chấp có hoạt động trên thực tế hay không;
   - liệu mọi Con trỏ Điều lệ có còn dẫn đến đâu đó hay không; Và
@@ -28,4 +28,4 @@ Bên đặc quyền xem xét Điều lệ hệ thống hoặc Điều lệ thể
   - mỗi văn phòng được bảo hiểm vẫn do người có tri giác nắm giữ tên tuyên bố;
   - những người có tri giác có thể hướng dẫn, tài trợ, thay thế hoặc khen thưởng cho mỗi người nắm giữ vẫn là những người mà tuyên bố mô tả;
   - mức lương của mỗi chủ sở hữu và các phần thưởng khác vẫn khớp với những gì tuyên bố mô tả; Và
-  - mỗi chủ sở hữu vẫn có cách để từ chối một chỉ dẫn trái pháp luật hoặc vi hiến ([Chương 2 §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) và lập báo cáo được bảo vệ khi có nghi ngờ hợp lý về việc không tuân thủ hiến pháp, tổn hại vật chất, sai sót về an toàn hoặc sự thật, tham nhũng, bắt giữ, lạm dụng, trả thù hoặc cản trở việc xem xét cần thiết ([Báo cáo được bảo vệ (Tố giác)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)).
+  - mỗi chủ sở hữu vẫn có cách để từ chối một chỉ dẫn trái pháp luật hoặc vi hiến ([Chương 2 §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) và lập báo cáo được bảo vệ khi có nghi ngờ hợp lý về việc không tuân thủ hiến pháp, tổn hại vật chất, sai sót về an toàn hoặc sự thật, tham nhũng, bắt giữ, lạm dụng, trả thù hoặc cản trở việc xem xét cần thiết ([Báo cáo được bảo vệ (Tố giác)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)).

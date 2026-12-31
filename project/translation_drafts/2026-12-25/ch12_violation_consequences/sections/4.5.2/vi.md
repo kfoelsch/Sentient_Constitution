@@ -14,6 +14,6 @@
 
 - **Điều kiện kích hoạt:** kết luận đã xác minh rằng chủ thể làm hỏng, chi phối, cưỡng ép, thao túng hay lạm dụng đáng kể lối tham gia của bên liên quan.
 - **Điều bị đóng:** phiếu theo trọng số lợi ích, lựa chọn ràng buộc, thẩm quyền đại diện và lối tương đương trong hệ thống, thể chế hay phạm vi quyết định giới hạn bị ảnh hưởng.
-- **Điều còn mở:** tư cách [Bên liên quan](definitions/collective_choice_and_association.md#defp-s61-stakeholder), lối bỏ phiếu quản trị và Lựa chọn Hiến pháp Nền tảng, mức sàn Quyền, tiếp cận thiết yếu để sinh tồn và các lối kiểm toán, tranh nghị, khắc phục bắt buộc.
+- **Điều còn mở:** tư cách [Bên liên quan](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder), lối bỏ phiếu quản trị và Lựa chọn Hiến pháp Nền tảng, mức sàn Quyền, tiếp cận thiết yếu để sinh tồn và các lối kiểm toán, tranh nghị, khắc phục bắt buộc.
 - **Cách gỡ:** chỉ theo kết luận khôi phục độc lập ngoài lối bị chi phối rằng rủi ro tái diễn đã giảm đáng kể. Đóng góp trước, danh tiếng, quy mô lợi ích, không thể thay thế hay xin lỗi tự chúng không đủ.
 - **Không thay thế:** nó không thay thế hạn chế bỏ phiếu quản trị và ngược lại.

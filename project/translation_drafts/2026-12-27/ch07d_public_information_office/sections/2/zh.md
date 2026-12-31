@@ -30,9 +30,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)：
-    - [监督](definitions/apex_oversight_leg.md#oversight)：数字由其所描述工作之当事方控制范围之外的主体编制；
-    - [问责](definitions/apex_accountability_leg.md#accountability)：方法和纠正可以核查；
-    - [参与](definitions/apex_participation_leg.md#participation)：有感知的存在可获得相同的公共证据；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：数字由其所描述工作之当事方控制范围之外的主体编制；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：方法和纠正可以核查；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：有感知的存在可获得相同的公共证据；
   - [宪法两项目标](core_00.000_preamble.md#two-constitutional-aims)：关于状况和变化的证据帮助有感知的存在追求繁荣与延续；
 - 第四章各条：
   - [第II-E条](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency)（*数据处理与网络依赖*）；

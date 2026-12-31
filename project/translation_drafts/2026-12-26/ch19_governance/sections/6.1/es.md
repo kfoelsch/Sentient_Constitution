@@ -14,7 +14,7 @@
 - Referencias posteriores: participación en la gobernanza y posición jurídica en
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status), maquinaria de elección constitucional fundacional y de partes interesadas en
-  - [Chapter Three — Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) y entradas relacionadas
+  - [Chapter Three — Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) y entradas relacionadas
   - de [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) como vías del texto operativo.
   - **Capítulo Catorce** (*Conducta anticonstitucional indebida*) para la **designación final de conducta anticonstitucional indebida (ACMD)** en hallazgos admisibles de las **posiciones 7, 8 o 9 del Eje de Infracción** y las garantías del debido proceso ligadas a la cláusula de **conducta anticonstitucional indebida, condición previa de restitución** de esta subsección.
 - Leer con:

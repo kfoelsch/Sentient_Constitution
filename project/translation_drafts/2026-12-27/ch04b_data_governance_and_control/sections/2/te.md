@@ -25,9 +25,9 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ పత్రం అమలు చేసే భాగాలు
-    - [Participation](definitions/apex_participation_leg.md#participation): జీవులు తమ గురించిన డేటాను చూడవచ్చు, ఎగుమతి చేయవచ్చు, తొలగించవచ్చు;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): డేటా ప్రతి వినియోగాన్ని పేరున్న బాధ్యునికి ఆపాదించవచ్చు;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): అధిక ప్రభావం గల వ్యవస్థలు ఎవరైనా తనిఖీ చేయగల **Type O** ప్రాథమిక సమాచారాన్ని ప్రచురిస్తాయి;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): జీవులు తమ గురించిన డేటాను చూడవచ్చు, ఎగుమతి చేయవచ్చు, తొలగించవచ్చు;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): డేటా ప్రతి వినియోగాన్ని పేరున్న బాధ్యునికి ఆపాదించవచ్చు;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): అధిక ప్రభావం గల వ్యవస్థలు ఎవరైనా తనిఖీ చేయగల **Type O** ప్రాథమిక సమాచారాన్ని ప్రచురిస్తాయి;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ పత్రం సేవించే రెండు లక్ష్యాలు
     - [Flourishing](core_00.000_preamble.md#flourishing): జీవులు తమ గుర్తింపు, డేటాపై నియంత్రణను ఉంచుకుంటారు;
     - [Continuity](core_00.000_preamble.md#continuity): కొనసాగింపునకు కీలకమైన డేటా సేవ ముగిసినా మారినా నిలిచి ఉంటుంది;

@@ -32,7 +32,7 @@
     - เปลี่ยนโครงสร้างรางวัลของตนเมื่อโครงสร้างนั้นทำให้เกิดข้อวินิจฉัย
     - เปลี่ยนหรือเปิดเผยผู้ดำรงตำแหน่งที่พบว่าไม่แท้จริง เช่น ผู้บังหน้าให้ผู้ควบคุมที่ไม่เปิดเผย ตาม [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (ข้อ 7)
   - **ที่นั่ง ธรรมนูญสถาบัน และระบบ**
-    - คืนการจัดที่นั่งอิสระใน [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)
+    - คืนการจัดที่นั่งอิสระใน [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)
     - แก้ไขธรรมนูญสถาบันหรือชุดระบบที่ดูแล
     - รับผิดชอบระบบใดที่ข้อวินิจฉัยสาเหตุย้อนถึงสถาบัน ([Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications))
 - **ความสามารถ:** นอกเหนือจากปัจจัยใน [Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity) คณะพิจารณาดูว่า

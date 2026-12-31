@@ -10,7 +10,7 @@
 
 *Nói đơn giản, lớp hệ thống càng cao thì đánh giá càng sâu.*
 
-Hệ thống phải được đánh giá **liên tục hoặc theo lịch đều đặn**. Đánh giá phải đủ để phát hiện thay đổi trọng yếu về rủi ro, tác động hoặc phụ thuộc, gồm những điều liệt kê tại [§8.1 Khi nào đánh giá lại lớp hệ thống](#81-when-to-reassess-a-systems-class), trong khung thời gian phù hợp với lớp và hồ sơ rủi ro. Trong [Chứng nhận sự phù hợp hệ thống](definitions/system_certification.md#defc-s81-system-alignment-certification)  (SAC), đánh giá toàn hệ thống theo **[Tiểu mục 8-B §§4–6](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)** (*Đánh giá chứng nhận toàn hệ thống*, *Đánh giá khi liên quan*, và *Đánh giá sàn quyền và lĩnh vực*) là:
+Hệ thống phải được đánh giá **liên tục hoặc theo lịch đều đặn**. Đánh giá phải đủ để phát hiện thay đổi trọng yếu về rủi ro, tác động hoặc phụ thuộc, gồm những điều liệt kê tại [§8.1 Khi nào đánh giá lại lớp hệ thống](#81-when-to-reassess-a-systems-class), trong khung thời gian phù hợp với lớp và hồ sơ rủi ro. Trong [Chứng nhận sự phù hợp hệ thống](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)  (SAC), đánh giá toàn hệ thống theo **[Tiểu mục 8-B §§4–6](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)** (*Đánh giá chứng nhận toàn hệ thống*, *Đánh giá khi liên quan*, và *Đánh giá sàn quyền và lĩnh vực*) là:
 
 - **bắt buộc đầy đủ** cho **Lớp A**, **Lớp B**, và **Lớp C**
 - **bắt buộc nhưng tương xứng** cho **Lớp L**  (gồm lịch mặc định nhẹ hơn và hồ sơ giản lược khi được phép), và thực hiện trước khi các tuyên bố phân loại, quản trị, giới hạn hoặc tuân thủ có hiệu lực

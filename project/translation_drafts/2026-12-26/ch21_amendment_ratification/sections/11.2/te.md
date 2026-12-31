@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">సంబంధాల జాడ</span></strong></summary>
 
 - ఎగువ సూచనలు: [§11.1](#111-effect-of-an-invalidity-finding) నిర్ధారణ ప్రభావం.
-- దిగువ సూచనలు: [ఆధారాల పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation); [సవాలు చేయగల సామర్థ్యం](definitions/accountability_and_redress.md#defa-s17-contestability) పరిహార మార్గాలు.
+- దిగువ సూచనలు: [ఆధారాల పరిరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); [సవాలు చేయగల సామర్థ్యం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) పరిహార మార్గాలు.
 </details>
 
 <br>
@@ -20,5 +20,5 @@
 
 చెల్లదని నిర్ణయించినప్పుడు స్వీకర్తలు ఈ అంశాలు గల కాలపరిమితి పరిహార ప్రణాళికను ప్రచురించాలి:
 - వర్తించే పూర్వ రక్షణలను లేదా మరింత కఠినమైన చట్టబద్ధ రక్షణలను పునరుద్ధరించాలి
-- [ఆధారాల పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation) ప్రకారం ఆధారాలను, ఆడిట్ ఆనవాళ్లను కాపాడాలి
+- [ఆధారాల పరిరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ప్రకారం ఆధారాలను, ఆడిట్ ఆనవాళ్లను కాపాడాలి
 - ప్రభావం, ఆధారపడటానికి అనుపాతంగా సవాలు చేయగల పరిహార మార్గాలను కల్పించాలి

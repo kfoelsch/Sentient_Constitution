@@ -14,7 +14,7 @@ Lo siguiente se presume no conforme salvo justificación y corrección claras:
 
 - modo de foro de emergencia indefinido sin reautorización;
 - uso de quórum de emergencia que concentra control duradero;
-- pérdida de identidad del expediente o cadena de custodia conforme a [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- pérdida de identidad del expediente o cadena de custodia conforme a [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - órdenes de emergencia sin vía de revisión posterior;
 - activación de continuidad para eludir recusación, prohibición de autojuzgamiento o publicación;
 - restauración por captura de familia controlada por la familia desplazada o comprometida;

@@ -78,10 +78,10 @@ Panah bertitik di dalam kotak kursi menunjukkan siklus catatan yang umum. Panah 
 
 Setiap tindakan yang mengikat secara material memiliki empat kursi yang berbeda secara fungsional. Bab Tiga menetapkan makna kanonisnya; bagian ini menetapkan aturan penempatan dan ketidakcocokan lintas proses:
 
-1. **[Kursi Pemrakarsa](definitions/governance_architecture.md#defa-s32-initiating-seat)** — meminta, mengusulkan, menjalankan, mengklaim, atau dengan cara lain memulai tindakan.
-2. **[Kursi Verifikasi atau Otorisasi](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — memeriksa bukti dan kewenangan berdasarkan standar yang berlaku serta memverifikasi, mengotorisasi, menolak, atau memberi syarat pada tindakan.
-3. **[Kursi Pencatatan](definitions/governance_architecture.md#defa-s37-record-seat)** — memasukkan, memberi versi, memegang, menjaga, dan menerbitkan [Catatan Tindakan](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) tentang penetapan Kursi Verifikasi atau Otorisasi.
-4. **[Kursi Kontestasi](definitions/governance_architecture.md#defa-s31-contest-seat)** — menerima dan meninjau tantangan, memerintahkan perbaikan atau pembatasan jika diotorisasi, serta meneruskan masalah di luar kewenangannya.
+1. **[Kursi Pemrakarsa](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — meminta, mengusulkan, menjalankan, mengklaim, atau dengan cara lain memulai tindakan.
+2. **[Kursi Verifikasi atau Otorisasi](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — memeriksa bukti dan kewenangan berdasarkan standar yang berlaku serta memverifikasi, mengotorisasi, menolak, atau memberi syarat pada tindakan.
+3. **[Kursi Pencatatan](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — memasukkan, memberi versi, memegang, menjaga, dan menerbitkan [Catatan Tindakan](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) tentang penetapan Kursi Verifikasi atau Otorisasi.
+4. **[Kursi Kontestasi](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — menerima dan meninjau tantangan, memerintahkan perbaikan atau pembatasan jika diotorisasi, serta meneruskan masalah di luar kewenangannya.
 
 Kursi-kursi ini berlaku sama bagi pengampu manusia dan AI. Jika sistem melaksanakan tindakan, menyetujuinya, lalu menggunakan lognya sendiri sebagai bukti, sistem itu sekaligus menduduki kursi pemrakarsa, verifikasi, dan pencatatan. Otomatisasi proses tidak membuat pemeriksaan menjadi independen.
 

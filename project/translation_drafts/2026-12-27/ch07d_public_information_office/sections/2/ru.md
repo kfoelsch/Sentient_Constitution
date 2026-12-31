@@ -30,9 +30,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad):
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): цифры производятся вне контроля тех, чью работу они описывают;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): методы и исправления можно проверить;
-    - [Участие](definitions/apex_participation_leg.md#participation): чувствующим существам доступны одни и те же публичные данные;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): цифры производятся вне контроля тех, чью работу они описывают;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): методы и исправления можно проверить;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): чувствующим существам доступны одни и те же публичные данные;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): данные об условиях и изменениях помогают чувствующим существам стремиться к процветанию и преемственности;
 - Статьи Главы Четыре:
   - [Статья II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Обработка данных и сетевая зависимость*);

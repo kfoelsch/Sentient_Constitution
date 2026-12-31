@@ -16,7 +16,7 @@ Bu alt bölüm [Alt öz 10-B §7 Kayıt Muhafazası ve Açma Yetkisi](subcore_10
 
 **Ne zaman işler, neyi alır:**
 - **Şart boşluğu:** Boşluğun kaydından itibaren etkilenen kapsamdaki işletici Kayıtlarında tuttuğu Kayıt için açma yetkilisinin onayladığı her sürümü girip tutar. Her Kayıt bir muhafızda bütün kalır.
-  - Bildirim forum, sicil yetkilisi veya Yedek Kayıt Yetkilisine ulaştığı gün Tarafın [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line) içindeki ofisin tuttuğu her işletici Kaydı tam denetim iziyle bu kuruluşa geçer. Bu ofisler her işletici Kaydından zaten dışlanır.
+  - Bildirim forum, sicil yetkilisi veya Yedek Kayıt Yetkilisine ulaştığı gün Tarafın [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) içindeki ofisin tuttuğu her işletici Kaydı tam denetim iziyle bu kuruluşa geçer. Bu ofisler her işletici Kaydından zaten dışlanır.
   - Devre dek ofis salt okur, sürüm girmez ve tam izli eksiksiz kopyayı hemen verir.
   - Hat dışındaki muhafız Kaydı tutar ve boşluk boyunca Yedek Kayıt Yetkilisi veya forumun onayladığı her sürümü girer.
   - Forum muhafızın hat içinde olduğunu saptarsa Kayıt tam iziyle buraya geçer, iç ofis için olduğu gibi.
@@ -27,7 +27,7 @@ Bu alt bölüm [Alt öz 10-B §7 Kayıt Muhafazası ve Açma Yetkisi](subcore_10
 
 **Yaptıkları:**
 - Talebi geldiği gün kaydedip yönlendirir.
-- Onaylı her sürümü girer, [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation) uyarınca tam izle tutar ve itiraz yolunu yayımlar.
+- Onaylı her sürümü girer, [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) uyarınca tam izle tutar ve itiraz yolunu yayımlar.
 - Kendini Kayda muhafız olarak, gerekçesi ve yürürlükteki Şart sürümüyle yazar.
 - İtirazı alır almaz kaydeder, *itiraz altında* durumunu koyar, özne ve talepçiye bildirir, itiraz koltuğuna veya koltuk adlandırılmamış ya da boşsa [Alt öz 10-B §4.7 Forum Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary) uyarınca gözeten foruma yönlendirir.
 - Çatışma veya boşluk bitince muhafazayı kayıtlı devirle geri verir.

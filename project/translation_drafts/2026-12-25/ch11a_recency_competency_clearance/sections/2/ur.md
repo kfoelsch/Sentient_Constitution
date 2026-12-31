@@ -25,9 +25,9 @@
 
 - دیباچہ:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس فائل کے متعلقہ ارکان:
-    - [شرکت](definitions/apex_participation_leg.md#participation): غیر رسمی اور بلا معاوضہ کام رسمی اسناد کے برابر معیار پر حدیں پوری کرتا ہے؛
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): ہر وزن اور منظوری کا نتیجہ اس کی بنیاد اور اسے چیلنج کرنے والے کو ظاہر کرتا ہے؛
-    - [بروقت ہونا](definitions/apex_timeliness_leg.md#timeliness): وزن خودکار شمار ہوتے ہیں، دستی منظوری کا انتظار نہیں؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): غیر رسمی اور بلا معاوضہ کام رسمی اسناد کے برابر معیار پر حدیں پوری کرتا ہے؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر وزن اور منظوری کا نتیجہ اس کی بنیاد اور اسے چیلنج کرنے والے کو ظاہر کرتا ہے؛
+    - [بروقت ہونا](definitions/subcore_03.apex_timeliness_leg.md#timeliness): وزن خودکار شمار ہوتے ہیں، دستی منظوری کا انتظار نہیں؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): ہستیاں غیر ضروری رکاوٹوں کے بغیر ان کرداروں تک پہنچتی ہیں جن کے لیے تیار ہیں؛
     - [تسلسل](core_00.000_preamble.md#continuity): جن کرداروں پر دوسرے انحصار کرتے ہیں وہ تیار ہستیوں کے پاس ہوتے ہیں؛

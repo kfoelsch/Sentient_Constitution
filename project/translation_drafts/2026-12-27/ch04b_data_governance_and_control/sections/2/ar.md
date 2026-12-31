@@ -25,9 +25,9 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الركائز التي يخدمها هذا الملف:
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يرى الكائن الواعي بياناته ويصدرها ويحذفها;
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يمكن إسناد كل استخدام للبيانات إلى فاعل محدد;
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): تنشر الأنظمة عالية الأثر خط أساس من النوع O يستطيع أي شخص التحقق منه;
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يرى الكائن الواعي بياناته ويصدرها ويحذفها;
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يمكن إسناد كل استخدام للبيانات إلى فاعل محدد;
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): تنشر الأنظمة عالية الأثر خط أساس من النوع O يستطيع أي شخص التحقق منه;
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): تظل للكائنات السيطرة على هويتها وبياناتها;
     - [الاستمرارية](core_00.000_preamble.md#continuity): تبقى البيانات الحاسمة للاستمرارية بعد انتهاء الخدمة أو تغيرها;

@@ -51,7 +51,7 @@
 - Diễn đàn **Toàn vẹn** vẫn là nơi chủ trì chính thức của Hồ sơ Chứng nhận Hệ thống hoặc Thể chế trừ khi phân tuyến theo lợi hại chính, bảo vệ chống tự xét xử hoặc chứng nhận giao câu hỏi thành phần cho nơi khác.
 - Khi hệ thống có phơi nhiễm sinh thái đáng kể, phụ thuộc điều kiện tiên quyết môi trường, gánh nặng vòng đời, nghĩa vụ phục hồi hoặc rủi ro sinh thái có thể dự kiến hợp lý, cần quyết định thành phần về sự phù hợp môi trường của họ diễn đàn **Môi trường** (ký xác nhận hoặc phản đối) trước chứng nhận cuối, xác nhận, tái chứng nhận hoặc miễn đáng kể điều kiện môi trường. Điều phối chủ trì **Toàn vẹn** không được kết thúc các quyết định hay việc miễn đó khi phản đối đúng hạn của Diễn đàn Môi trường, điều kiện khắc phục hoặc câu hỏi môi trường cần phán quyết còn chưa giải quyết.
 - Chứng nhận và xác nhận phải dựa trên bằng chứng, có thể phản đối và truy vết theo **Tiểu lõi 3-A đến 3-C**, **Chương Mười**, **Chương Bốn** và **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*Phiếu thực hiện chứng nhận sự phù hợp hệ thống*).
-- Kết quả và [mệnh lệnh có tính ràng buộc](definitions/accountability_and_redress.md#defa-s14-binding-order) có thể gồm:
+- Kết quả và [mệnh lệnh có tính ràng buộc](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) có thể gồm:
   - công nhận;
   - công nhận có điều kiện;
   - sửa;

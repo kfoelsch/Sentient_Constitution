@@ -26,9 +26,9 @@ Karya mudah disalin dan sulit ditarik kembali. Tanpa jenis yang jelas, sistem da
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang diatur berkas ini:
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): pencipta menentukan apakah, bagaimana, dan kepada siapa karya diungkapkan;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap hak komersial yang diberikan dicatat dan ketentuannya dapat ditegakkan;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): catatan pemberian hak dapat diperiksa;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): pencipta menentukan apakah, bagaimana, dan kepada siapa karya diungkapkan;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap hak komersial yang diberikan dicatat dan ketentuannya dapat ditegakkan;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): catatan pemberian hak dapat diperiksa;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): individu bebas berkarya dan turut menikmati hasil karyanya;
     - [Kesinambungan](core_00.000_preamble.md#continuity): karya tetap tersedia dan tidak hilang ketika pemegangnya gagal;

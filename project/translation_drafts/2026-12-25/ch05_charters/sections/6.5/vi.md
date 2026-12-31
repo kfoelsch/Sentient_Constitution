@@ -21,7 +21,7 @@ Bản đồ có thể thay đổi theo hai cách và mỗi cách có lộ trình
 
   - Mục tiêu là cơ quan mà chủ thể, người yêu cầu hay người phản đối không thể gây áp lực, không thiên vị họ, giữ bản ghi an toàn và cho phép tranh luận.
 
-  - Cơ quan phải ngoài Tuyến Kiểm soát Thực chất của họ, không giữ hai ghế cùng bản ghi hay bố trí qua lại hoặc vòng tròn, bảo toàn bản ghi và dấu kiểm toán, chuyển phản đối ngay ngày nhận, không thu phí và công bố người cấp vốn và quản trị. [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)
+  - Cơ quan phải ngoài Tuyến Kiểm soát Thực chất của họ, không giữ hai ghế cùng bản ghi hay bố trí qua lại hoặc vòng tròn, bảo toàn bản ghi và dấu kiểm toán, chuyển phản đối ngay ngày nhận, không thu phí và công bố người cấp vốn và quản trị. [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 
   - **Một ghế trống:** Một chỗ ngồi thực sự trống sẽ được xử lý theo [§6.7](#67-gaps-in-the-map-for-operator-standing-records), không phải bởi viên đạn này.
 

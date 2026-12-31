@@ -38,7 +38,7 @@
   - 下流：
     - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*質問3の効果と統合*);
     - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*指定のみ、質問2の測定は再開しない*).
-  - 併読: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*正規定義への案内*).
+  - 併読: [*Standing State, Contribution, and Violation*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*正規定義への案内*).
   - 適用例（規則の追加なし）, within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 測定の例示](#10-measurement-illustrations)):
     - [CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) 検証済み貢献を測る; および
     - [CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) 検証済み違反を測る.

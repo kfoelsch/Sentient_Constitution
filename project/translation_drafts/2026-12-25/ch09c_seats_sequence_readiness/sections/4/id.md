@@ -41,7 +41,7 @@ Urutan pengawasan dalam [Subinti 8-D §3.2 Urutan Pengawasan](subcore_08.040_sys
     - **Forum Konstitusional:** mempertahankan pertanyaan tentang makna, keabsahan, dan pemulihan struktural.
 - **Sistem dirujuk, tidak diputuskan:**
   - **Ke mana perginya:** pertanyaan komponen yang menjadi milik satu Sistem masuk ke tahap sertifikasi Sistem itu sendiri.
-  - **Yang dapat dilakukan forum pemimpin:** forum dapat merujuk pertanyaan, mengirimnya untuk diputuskan, atau [tangguhkan](definitions/accountability_and_redress.md#defa-s112-freeze), sebagaimana diatur [Subinti 8-D §3.2 Urutan Pengawasan](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence).
+  - **Yang dapat dilakukan forum pemimpin:** forum dapat merujuk pertanyaan, mengirimnya untuk diputuskan, atau [tangguhkan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze), sebagaimana diatur [Subinti 8-D §3.2 Urutan Pengawasan](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence).
     - **Merujuk:** menyerahkan pertanyaan kepada keluarga forum yang berwenang.
     - **Mengirim untuk putusan:** mengirim pertanyaan kepada forum lain untuk diputuskan dan menunggu jawabannya. Perkara tetap berada pada forum pemimpin.
     - **Menunda:** menghentikannya sementara.

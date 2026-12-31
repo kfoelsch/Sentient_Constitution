@@ -16,9 +16,9 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): वे आधार जिनका यह अध्याय निर्वाह करता है:
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): हर बदलाव प्रभावी होने से पहले प्रकाशित और चुनौती के लिए खुला होता है;
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): हर बदलाव के प्रस्तावक और अनुमोदक का पता लगाया जा सकता है;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): बदलावों की समीक्षा खुले में होती है, वे छिपकर नहीं किए जाते;
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): हर बदलाव प्रभावी होने से पहले प्रकाशित और चुनौती के लिए खुला होता है;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): हर बदलाव के प्रस्तावक और अनुमोदक का पता लगाया जा सकता है;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): बदलावों की समीक्षा खुले में होती है, वे छिपकर नहीं किए जाते;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह अध्याय सेवा करता है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): संविधान संवेदनशील सत्ताओं का विश्वास खोए बिना उनके लिए बेहतर हो सकता है;
     - [निरंतरता](core_00.000_preamble.md#continuity): बदलाव का निष्पक्ष तरीका पाठ को तोड़े बिना जीवित रखता है;

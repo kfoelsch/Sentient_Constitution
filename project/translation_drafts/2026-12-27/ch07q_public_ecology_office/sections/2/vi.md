@@ -25,7 +25,7 @@ Phục hồi sinh thái bổ trợ ngược chu kỳ tự nhiên cho hạ tầng
 **Cơ sở:**
 
 - Lời nói đầu:
-  - [Bộ bốn hiến pháp](core_00.000_preamble.md#constitutional-tetrad): [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability) and [Giám sát](definitions/apex_oversight_leg.md#oversight), vì tình trạng và kết quả sinh thái được đo và kiểm toán công khai;
+  - [Bộ bốn hiến pháp](core_00.000_preamble.md#constitutional-tetrad): [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight), vì tình trạng và kết quả sinh thái được đo và kiểm toán công khai;
   - [Hai mục tiêu hiến pháp](core_00.000_preamble.md#two-constitutional-aims): [Liên tục](core_00.000_preamble.md#continuity) and [Phồn vinh](core_00.000_preamble.md#flourishing), vì hệ sống phục hồi và các thực thể có cảm giác có việc làm xứng đáng khi suy thoái;
 - Chương Hai:
   - [§4 An toàn](core_02.000_values_principles.md#4-safety-harm-constraint);

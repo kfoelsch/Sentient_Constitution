@@ -26,9 +26,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইল যে স্তম্ভ বহন করে:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিটি অনুদান প্রকৃত উৎস পর্যন্ত অনুসরণযোগ্য;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): স্বাধীন আসন সুরক্ষিত পরিচয়ের অনুরোধের সিদ্ধান্ত দেয় ও উচ্চতর সীমা পর্যালোচনা করে;
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): কে শাসন করবে তা বাইরের অর্থ নয়, অনুমোদনকারী সম্প্রদায় ঠিক করে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিটি অনুদান প্রকৃত উৎস পর্যন্ত অনুসরণযোগ্য;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): স্বাধীন আসন সুরক্ষিত পরিচয়ের অনুরোধের সিদ্ধান্ত দেয় ও উচ্চতর সীমা পর্যালোচনা করে;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): কে শাসন করবে তা বাইরের অর্থ নয়, অনুমোদনকারী সম্প্রদায় ঠিক করে;
   - [দুই সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): ফাইলটি উভয় লক্ষ্যে কাজ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): শাসকেরা অর্থদাতাদের নয়, যেসব সত্তাকে সেবা দেয় তাদের কাছে জবাবদিহি করে;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): ফল পর্যালোচনা নতুন প্রভাবের পথ স্থায়ী হওয়ার আগে শনাক্ত করে;

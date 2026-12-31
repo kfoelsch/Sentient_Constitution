@@ -9,7 +9,7 @@
 
 #### 5.4 Contestations des registres de certification
 
-Une contestation de certification est une [Affaire en réexamen](definitions/forums_and_routing.md#defa215-review-case). Les voies et leurs forums figurent au complet dans [Sous-noyau 15-B §5 Voies de contestation de certification](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths). Leurs garanties sont :
+Une contestation de certification est une [Affaire en réexamen](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Les voies et leurs forums figurent au complet dans [Sous-noyau 15-B §5 Voies de contestation de certification](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths). Leurs garanties sont :
 
 - **Quatre voies vers les forums :** la contestation publiée du registre, le forum de composant, l’intégrité du forum principal et l’escalade sont des voies vers les forums, sans créer de nouveau forum. L’examen interne, l’attestation du fournisseur ou l’approbation technique ne constituent pas la voie publiée.
 - **Le délai court dès réception :** la contestation est consignée au registre de certification et les délais par niveau selon [Chapitre Seize §5 Résolution en temps utile, niveaux de matérialité et discipline anti-retard](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) courent dès sa réception.

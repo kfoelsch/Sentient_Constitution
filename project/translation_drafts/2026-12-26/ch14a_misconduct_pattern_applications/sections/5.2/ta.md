@@ -22,26 +22,26 @@
 - ஒருமைப்பாடு மற்றும் ஆட்சிச் சூழல்: இறுதி பதினான்காம் அத்தியாய வகைப்பாடு முதன்மைப் பங்காக இருக்கையில் ஒருமைப்பாட்டுக் குடும்ப வழிமுறைக்கு [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000), ஆட்சி அதிகாரம், பொறுப்பாண்மை அல்லது பங்கின் செல்லுபடி கணிசமாகத் திரிக்கப்படும்போது [இருபது அத்தியாயம்](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000), சட்டவிரோத அல்லது அரசியலமைப்பு எதிர்ப்பு உத்தரவு பாதுகாக்கப்பட்ட உரிமைகள், எதிர்ப்பு, ஆய்வு அல்லது நிவாரணத்தைப் பாதிக்கையில் உரிமைக் குறைந்தபட்சத்திற்கு [நான்கு அத்தியாயம்](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000).
 - இவற்றுடன் படிக்கவும்:
   - **பொறுப்புக்கூறல்:**
-    - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability),
-    - [கூட்டுப் பொறுப்பேற்புத் தோல்வி](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure),
+    - [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [கூட்டுப் பொறுப்பேற்புத் தோல்வி](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure),
   - **கட்டாயமும் எதிர்ப்பும்:**
-    - [கட்டாயமும் கையாளுதலும்](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-    - [எதிர்ப்புத் திறன்](definitions/accountability_and_redress.md#defa-s17-contestability),
+    - [கட்டாயமும் கையாளுதலும்](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+    - [எதிர்ப்புத் திறன்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
   - **நியாயமும் அறிக்கையிடலும்:**
-    - [நடைமுறை நியாயம்](definitions/community_and_fairness.md#defp-s31-procedural-fairness), மற்றும்
-    - [பாதுகாக்கப்பட்ட அறிக்கையிடல் (முறைகேடு வெளிப்படுத்தல்)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+    - [நடைமுறை நியாயம்](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), மற்றும்
+    - [பாதுகாக்கப்பட்ட அறிக்கையிடல் (முறைகேடு வெளிப்படுத்தல்)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [கூட்டுப் பொறுப்பேற்புத் தோல்வி](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [கட்டாயமும் கையாளுதலும்](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [எதிர்ப்புத் திறன்](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [நடைமுறை நியாயம்](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [பாதுகாக்கப்பட்ட அறிக்கையிடல் (முறைகேடு வெளிப்படுத்தல்)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [கூட்டுப் பொறுப்பேற்புத் தோல்வி](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [கட்டாயமும் கையாளுதலும்](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [எதிர்ப்புத் திறன்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [நடைமுறை நியாயம்](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [பாதுகாக்கப்பட்ட அறிக்கையிடல் (முறைகேடு வெளிப்படுத்தல்)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@
 பின்வரும் கணிசமான விளைவுகளில் ஒன்று இருந்தால் மட்டுமே நடத்தை வரம்புக்குள் வரும்.
 
 - **உரிமைகளும் காவலும்:**
-  - **நான்காம் அத்தியாய** உரிமைக் குறைந்தபட்சம், [அரசியலமைப்புக் கட்டுப்பாடுகள்](definitions/corpus_and_authority.md#defi12-constitutional-constraint), கட்டுப்படுத்தும் நிவாரணங்கள் அல்லது பாதுகாக்கப்பட்ட அறிக்கை மற்றும் எதிர்ப்புப் பாதைகளை மீற வழிநடத்துதல் அல்லது தூண்டுதல்.
-  - அரசியலமைப்புக் காவல், சரிபார்ப்பு, வெளியீடு, தணிக்கை, வெளிப்படுத்தல், [ஆதாரப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation) அல்லது பதிவின் ஒருமைப்பாட்டைத் திரித்தல், தவிர்த்தல் அல்லது மறைத்தல்.
+  - **நான்காம் அத்தியாய** உரிமைக் குறைந்தபட்சம், [அரசியலமைப்புக் கட்டுப்பாடுகள்](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint), கட்டுப்படுத்தும் நிவாரணங்கள் அல்லது பாதுகாக்கப்பட்ட அறிக்கை மற்றும் எதிர்ப்புப் பாதைகளை மீற வழிநடத்துதல் அல்லது தூண்டுதல்.
+  - அரசியலமைப்புக் காவல், சரிபார்ப்பு, வெளியீடு, தணிக்கை, வெளிப்படுத்தல், [ஆதாரப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) அல்லது பதிவின் ஒருமைப்பாட்டைத் திரித்தல், தவிர்த்தல் அல்லது மறைத்தல்.
 - **எதிர்ப்பும் பின்னடைவும்:**
   - எதிர்ப்புத் திறன், மேற்பார்வை, ஆய்வு, அமலாக்கம் அல்லது நிவாரணப் பாதைகளைத் தடுத்தல், தயங்கச் செய்தல், தாமதித்தல் அல்லது தேர்ந்தெடுத்துப் பலவீனப்படுத்துதல்.
   - உரிமைக் குறைந்தபட்சச் சிதைவு, கணிசமான பின்னடைவு, அமைப்புக் கைப்பற்றல் அல்லது சமமான கட்டமைப்புச் சுற்றுவழியை உருவாக்குதல்.

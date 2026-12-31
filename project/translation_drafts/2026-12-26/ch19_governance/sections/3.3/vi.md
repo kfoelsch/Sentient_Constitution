@@ -32,7 +32,7 @@
         - thẩm quyền lệch đáng kể hoặc bị thâu tóm;
         - từ chối lộ trình kế nhiệm hòa bình; hoặc
         - đe dọa **Mức sàn quyền**, xử lý theo **Chương Bốn** và thủ tục triển khai đã thông qua.
-    - **Yêu cầu theo bậc:** văn bản triển khai có thể đặt mức giảm dần theo nhiệm kỳ nếu đáp ứng [**Công bằng Thực chất**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Tính cần thiết**](definitions/harm_and_proportionality.md#defa-i6-necessity) và [**Tính tương xứng**](definitions/harm_and_proportionality.md#defa-i7-proportionality) theo **Chương Hai** và **Chương Ba, gồm tiểu lõi**.
+    - **Yêu cầu theo bậc:** văn bản triển khai có thể đặt mức giảm dần theo nhiệm kỳ nếu đáp ứng [**Công bằng Thực chất**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Tính cần thiết**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) và [**Tính tương xứng**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) theo **Chương Hai** và **Chương Ba, gồm tiểu lõi**.
 - **Công bằng thủ tục:** thủ tục loại bãi nhiệm phải đáp ứng:
     - yêu cầu **Chương Bốn** áp dụng của nhóm **Điều XIV** (*Tham gia, Đại diện và Thủ tục đúng đắn của Bên liên quan trong Hệ thống*); và
     - **Điều XIV-C** (*Vai trò Nội bộ, Trách nhiệm và Yêu cầu Thủ tục đúng đắn*) khi áp dụng thủ tục vai trò nội bộ.

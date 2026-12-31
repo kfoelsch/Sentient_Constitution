@@ -8,4 +8,4 @@
 <a id="112-capacity"></a>
 #### 11.2 సామర్థ్యం
 
-కార్యాలయం తన సామర్థ్య గణాంకాలు, [సామర్థ్య పరిమితి](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), దాని కింది హెచ్చరిక పరిమితిని [ఏడవ అధ్యాయం §5.1 సామర్థ్య గణాంకాలు, పరిమితులు](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds) ప్రకారం ప్రచురిస్తుంది. ఇతర ప్రక్రియల తరగతితో సంబంధం లేకుండా కనీసం B తరగతిలో, [ఉపమూల 2-A §5 ప్రతి తరగతికి అవసరమైనవి](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) లోని *ప్రజా సంస్థల సామర్థ్యం* కింద ఆ గణాంకాలను చార్టులో చూపిస్తుంది.
+కార్యాలయం తన సామర్థ్య గణాంకాలు, [సామర్థ్య పరిమితి](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), దాని కింది హెచ్చరిక పరిమితిని [ఏడవ అధ్యాయం §5.1 సామర్థ్య గణాంకాలు, పరిమితులు](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds) ప్రకారం ప్రచురిస్తుంది. ఇతర ప్రక్రియల తరగతితో సంబంధం లేకుండా కనీసం B తరగతిలో, [ఉపమూల 2-A §5 ప్రతి తరగతికి అవసరమైనవి](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) లోని *ప్రజా సంస్థల సామర్థ్యం* కింద ఆ గణాంకాలను చార్టులో చూపిస్తుంది.

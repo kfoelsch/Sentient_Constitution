@@ -13,9 +13,9 @@
 
 - Origen: [Capítulo Ocho Certificación de alineación de sistemas](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [Evaluación de certificación de alineación del sistema del Subnúcleo 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - Leer junto con:
-  - [Riesgo](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [Impacto material](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [Dependencia](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); y
+  - [Riesgo](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [Impacto material](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [Dependencia](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); y
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mecanismo de clasificación de sistemas*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [Capítulo Ocho Certificación de alineación de sistemas](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) y [Subnúcleo 8-B — Certificación de alineación del sistema — Evaluación](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) aplican la clasificación de sistemas a la certificación y la revisión.
 - [Capítulo Tres Definiciones fundamentales](core_03.000_definitions_home.md#chapter-three-foundational-definitions) contiene las definiciones canónicas de *Riesgo*, *Impacto material*, y *Dependencia*; este Subnúcleo establece cómo se clasifican los sistemas según esos significados.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mecanismo de clasificación de sistemas*) establece los procedimientos para registrar, divulgar, auditar e impugnar una clasificación. §9 (*Procedimiento ligero de impugnación de clasificación*) establece cómo una impugnación sobre [Materialidad específica del dominio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) se tramita por esa vía.
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mecanismo de clasificación de sistemas*) establece los procedimientos para registrar, divulgar, auditar e impugnar una clasificación. §9 (*Procedimiento ligero de impugnación de clasificación*) establece cómo una impugnación sobre [Materialidad específica del dominio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) se tramita por esa vía.
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Custodia de sistemas críticos*) establece las obligaciones del custodio. [Subnúcleo 9-A §6 Clasificación como custodio](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) decide quién es custodio.
 
 **Alcance del Subnúcleo:** Este Subnúcleo abarca:

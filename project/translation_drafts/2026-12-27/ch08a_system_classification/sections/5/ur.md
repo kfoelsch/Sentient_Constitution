@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*تسلسل: تدریجی زوال اور ناکامی کی صورتوں کی سالمیت کی اصطلاحات*)،
       - **CJS-3.130 §21** (*تسلسل: مخالفت کے مقابل مضبوطی اور غلط استعمال کی مزاحمت کی اصطلاحات*)۔
   - [CS-19.305 §11 مربوط خطرے کی حکمرانی (جماعت A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab)؛ **CJS-3.125 §15** (*اہم درجہ بندی ریکارڈ کی دیانت*)۔
-  - [وجودی خطرہ](definitions/safety_resilience_emergency.md#defc-s63-existential-risk)؛ [مسلسل پھیلنے والی ناکامی](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure)؛ [§4 مقامی ”نظامی“](#cs-local-systemic-classification-language)۔
+  - [وجودی خطرہ](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk)؛ [مسلسل پھیلنے والی ناکامی](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure)؛ [§4 مقامی ”نظامی“](#cs-local-systemic-classification-language)۔
 
 </details>
 

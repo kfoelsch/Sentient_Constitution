@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*மன்ற உருவாக்கம், மன்ற அமைப்பு வரைபடம் மற்றும் அமர்வு அமைப்பு*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*நேர்மைப் பாதுகாப்புகள், கைப்பற்றல் தடுப்பு நடவடிக்கைகள் மற்றும் தன் வழக்கைத் தீர்ப்பதைத் தடுக்கும் ஆதரவு*) ஒத்திசைவுத் தீர்ப்புகள்;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*நிறுவன வடிவமைப்பு, அதிகாரப் பிரிப்பு மற்றும் அதிகாரப் பொறுப்பு*) நிறுவனக் கடமைகளுக்கும் நிறுவனக் குடும்பத்தில் பிரதிபலிக்கும் மேற்பார்வை வரம்புச் சொல்லாக்கத்திற்கும்;
-  - [அத்தியாயம் மூன்று — தொகுப்பு](definitions/corpus_and_authority.md#defi13-corpus) (*உள்ளிணைக்கப்பட்ட நிறுவன விதிகளுக்கான நடைமுறைக் கோப்புக் குறியீடும் பொறுப்பு விதிகளும்*).
+  - [அத்தியாயம் மூன்று — தொகுப்பு](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*உள்ளிணைக்கப்பட்ட நிறுவன விதிகளுக்கான நடைமுறைக் கோப்புக் குறியீடும் பொறுப்பு விதிகளும்*).
 - §3 இல்:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

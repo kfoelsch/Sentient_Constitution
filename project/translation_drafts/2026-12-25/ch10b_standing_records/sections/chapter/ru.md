@@ -53,7 +53,7 @@
       - [Статья XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*ограничения справедливости*);
       - [Статья XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*своевременное разрешение*).
 - **Средства чтения:**
-  - Читать вместе с: [*Состояние статуса, вклад и нарушение*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*ссылка на каноническое определение*).
+  - Читать вместе с: [*Состояние статуса, вклад и нарушение*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*ссылка на каноническое определение*).
   - Читать вместе с: [README.md](README.md) (*порядок чтения*); [doc_architecture.md](doc_architecture.md) (*редакторские карты необязательны без принятия*).
   - Примеры решения (без новых правил): каждый полный пример в [Примеры применения](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) начинается с Вопроса 1, например:
     - [Пренебрежение ребенком / Нарушение обязанности заботы (Уровень A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

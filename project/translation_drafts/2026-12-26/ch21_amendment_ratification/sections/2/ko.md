@@ -16,9 +16,9 @@
 
 - 전문:
   - [헌법의 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 장이 담당하는 요소는 다음과 같다:
-    - [참여](definitions/apex_participation_leg.md#participation): 모든 변경은 발효 전에 공개되고 이의 제기를 허용한다;
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 각 변경의 제안자와 승인자를 추적할 수 있다;
-    - [감독](definitions/apex_oversight_leg.md#oversight): 변경은 몰래 만들지 않고 공개 검토한다;
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 모든 변경은 발효 전에 공개되고 이의 제기를 허용한다;
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 각 변경의 제안자와 승인자를 추적할 수 있다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 변경은 몰래 만들지 않고 공개 검토한다;
   - [헌법의 두 목적](core_00.000_preamble.md#two-constitutional-aims): 이 장이 기여하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 감응 존재의 신뢰를 잃지 않고 헌법을 개선할 수 있다;
     - [연속성](core_00.000_preamble.md#continuity): 공정한 변경 방식은 본문을 훼손하지 않고 유지한다;

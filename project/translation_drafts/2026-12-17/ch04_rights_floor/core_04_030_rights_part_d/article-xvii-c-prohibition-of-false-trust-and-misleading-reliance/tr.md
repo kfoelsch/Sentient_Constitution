@@ -7,15 +7,15 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Dayanak: İlkeler: Bölüm İki [§5 Doğruluk](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Güven ve Güvenilirlik](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity) ve [§12.2 Epistemik Açıklama Kısıtları](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
-- Birlikte okuyun: Bölüm Üç [Güven](definitions/stewardship_and_trust.md#defc41-trust) ve [Güvenilirlik](definitions/stewardship_and_trust.md#defc43-trustworthiness); bunlar, neyin gerekçesiz güven sayıldığını ve güvenilirliğin nasıl değerlendirildiğini açıklar.
+- Birlikte okuyun: Bölüm Üç [Güven](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) ve [Güvenilirlik](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness); bunlar, neyin gerekçesiz güven sayıldığını ve güvenilirliğin nasıl değerlendirildiğini açıklar.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
 
-- [Güven](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [Güvenilirlik](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [Doğruluk (Anayasal Kısıt)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Güven](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [Güvenilirlik](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [Doğruluk (Anayasal Kısıt)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

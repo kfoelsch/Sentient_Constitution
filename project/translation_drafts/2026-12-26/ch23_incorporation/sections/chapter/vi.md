@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Vị trí trong bộ văn bản (không có hiệu lực): cấu trúc tệp và quy tắc đọc</span></strong></summary>
 
-> Tệp này là **một phần của Hiến pháp dành cho các thực thể có cảm nhận** và chỉ **có tính ràng buộc khi đọc cùng** phần lõi còn lại như một văn bản thống nhất. Tệp chứa **Chương Hai Mươi Ba**, cầu nối hiến định đến các tệp thực thi được hợp nhập. Đọc cùng mục [**Bộ văn bản**](definitions/corpus_and_authority.md#defi13-corpus) trong [Chương Ba](core_03.000_definitions_home.md#chapter-three-foundational-definitions) và [Chương Hai Mươi đến Hai Mươi Hai](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) về kiểm soát thông qua và tính hợp lệ. Văn bản thực thi được hợp nhập không được thu hẹp ý nghĩa thực chất của Hiến pháp trong Chương Một đến Hai Mươi, kể cả [Bộ bốn hiến định](core_00.000_preamble.md#constitutional-tetrad) và [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims). Số chương và tham chiếu chéo khớp với văn bản tích hợp. Thứ tự đọc, sự phân chia phần ràng buộc và hỗ trợ, cùng siêu dữ liệu ấn bản được duy trì tại [README.md](README.md).
+> Tệp này là **một phần của Hiến pháp dành cho các thực thể có cảm nhận** và chỉ **có tính ràng buộc khi đọc cùng** phần lõi còn lại như một văn bản thống nhất. Tệp chứa **Chương Hai Mươi Ba**, cầu nối hiến định đến các tệp thực thi được hợp nhập. Đọc cùng mục [**Bộ văn bản**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) trong [Chương Ba](core_03.000_definitions_home.md#chapter-three-foundational-definitions) và [Chương Hai Mươi đến Hai Mươi Hai](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) về kiểm soát thông qua và tính hợp lệ. Văn bản thực thi được hợp nhập không được thu hẹp ý nghĩa thực chất của Hiến pháp trong Chương Một đến Hai Mươi, kể cả [Bộ bốn hiến định](core_00.000_preamble.md#constitutional-tetrad) và [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims). Số chương và tham chiếu chéo khớp với văn bản tích hợp. Thứ tự đọc, sự phân chia phần ràng buộc và hỗ trợ, cùng siêu dữ liệu ấn bản được duy trì tại [README.md](README.md).
 
 </details>
 
@@ -18,9 +18,9 @@
 <summary><strong><span style="color: #2563eb;">Hướng dẫn đọc (không có hiệu lực): vị trí và phạm vi Chương Hai Mươi Ba</span></strong></summary>
 
 > Vị trí chương này (điều hướng):
-> - **Phần phụ trách hiến định:** cầu nối hợp nhập xác định tệp **văn bản thực thi** nào ràng buộc khi được thông qua, **việc cố định ấn bản** và **chuỗi lưu giữ**, **biện pháp bảo vệ** khỏi thay đổi âm thầm và né tránh, **việc viện dẫn** nghĩa vụ đã thông qua trong phạm vi nêu rõ, và **khuôn khổ thông qua**. Địa vị lớp nguồn nằm trong **[Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)** ở **Chương Ba**; thủ tục xung đột văn bản và lớp hợp nhập nằm ở [Chương Hai — §14.4 Giải quyết Xung đột về Nghĩa Hiến pháp](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution), không nhắc lại ở đây.
-> - **Phần phụ trách thực thi:** các tệp **văn bản thực thi** được chỉ định (`corpus_*.md` và các danh mục tiếp theo trong mục [**Bộ văn bản**](definitions/corpus_and_authority.md#defi13-corpus) của **Chương Ba**) cung cấp chi tiết vận hành; chương này **không** sao chép lớp đó thành một nguồn hiến định thứ hai.
-> - **Quy tắc chống chuyển nghĩa vụ:** bên thông qua không được đáp ứng nghĩa vụ hợp nhập bằng cách vi phạm [**An toàn (Ràng buộc Hiến pháp)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) hoặc [**Sự thật (Ràng buộc Hiến pháp)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint); nghĩa vụ của tệp thực thi áp dụng **cùng Chương Hai** và vẫn chịu các quy tắc về tính tương xứng, sự cần thiết, đánh giá hệ thống và tương tác của **Chương Hai** khi chúng điều chỉnh.
+> - **Phần phụ trách hiến định:** cầu nối hợp nhập xác định tệp **văn bản thực thi** nào ràng buộc khi được thông qua, **việc cố định ấn bản** và **chuỗi lưu giữ**, **biện pháp bảo vệ** khỏi thay đổi âm thầm và né tránh, **việc viện dẫn** nghĩa vụ đã thông qua trong phạm vi nêu rõ, và **khuôn khổ thông qua**. Địa vị lớp nguồn nằm trong **[Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)** ở **Chương Ba**; thủ tục xung đột văn bản và lớp hợp nhập nằm ở [Chương Hai — §14.4 Giải quyết Xung đột về Nghĩa Hiến pháp](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution), không nhắc lại ở đây.
+> - **Phần phụ trách thực thi:** các tệp **văn bản thực thi** được chỉ định (`corpus_*.md` và các danh mục tiếp theo trong mục [**Bộ văn bản**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) của **Chương Ba**) cung cấp chi tiết vận hành; chương này **không** sao chép lớp đó thành một nguồn hiến định thứ hai.
+> - **Quy tắc chống chuyển nghĩa vụ:** bên thông qua không được đáp ứng nghĩa vụ hợp nhập bằng cách vi phạm [**An toàn (Ràng buộc Hiến pháp)**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) hoặc [**Sự thật (Ràng buộc Hiến pháp)**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint); nghĩa vụ của tệp thực thi áp dụng **cùng Chương Hai** và vẫn chịu các quy tắc về tính tương xứng, sự cần thiết, đánh giá hệ thống và tương tác của **Chương Hai** khi chúng điều chỉnh.
 >
 > **Cấu trúc — vị trí *Nói đơn giản*:** mỗi dòng giải thích nằm ngay sau khối điều hướng Trace và dấu ngắt dòng, **trước** các đoạn và danh sách có hiệu lực của mục hoặc tiểu mục. Đây chỉ là lời giải thích cho người đọc.
 
@@ -30,8 +30,8 @@
 <summary><strong><span style="color: #2563eb;">Truy xuất</span></strong></summary>
 
 - Thượng nguồn
-  - [**Bộ văn bản**](definitions/corpus_and_authority.md#defi13-corpus) (*bộ văn bản là gì, liệt kê **văn bản thực thi** nào và ai lưu giữ*);
-  - [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*địa vị lớp nguồn, không nhắc lại ở đây*);
+  - [**Bộ văn bản**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*bộ văn bản là gì, liệt kê **văn bản thực thi** nào và ai lưu giữ*);
+  - [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*địa vị lớp nguồn, không nhắc lại ở đây*);
   - [Chương Hai Mươi đến Hai Mươi Hai](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*phê chuẩn, chuỗi thông qua, tính tối cao và hiệu lực thủ tục*);
   - [Chương Hai mươi hai](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) (22.000)(*thứ bậc nội bộ cho bên thông qua khi áp dụng*).
 - Các tiểu mục:
@@ -52,7 +52,7 @@
   - [Bộ bốn hiến định](core_00.000_preamble.md#constitutional-tetrad) và
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims) — văn bản hợp nhập không được thu hẹp nghĩa vụ ở lớp nguyên tắc;
   - [Chương Hai §14.4 — Giải quyết Xung đột về Nghĩa Hiến pháp](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*thủ tục xung đột*);
-  - [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*địa vị lớp nguồn*).
+  - [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*địa vị lớp nguồn*).
 - Đọc cùng: [README.md](README.md) (*hướng dẫn thứ tự đọc và khuôn khổ thông qua*); [doc_architecture.md](doc_architecture.md) (*bản đồ biên tập, không ràng buộc trừ khi được thông qua rõ ràng*).
 </details>
 

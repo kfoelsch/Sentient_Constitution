@@ -14,7 +14,7 @@
 
 - yeniden yetkilendirilmeden süresiz acil merci kipi;
 - kalıcı kontrolü yoğunlaştıran acil nisap kullanımı;
-- [Kanıt Koruma](definitions/transparency_and_audit.md#defo13-evidence-preservation) uyarınca dosya kimliği veya muhafaza zincirinin kaybı;
+- [Kanıt Koruma](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) uyarınca dosya kimliği veya muhafaza zincirinin kaybı;
 - sonraki inceleme yolu olmayan acil emirler;
 - çekilme, kendi kendini yargılamama veya yayım yükümlülüklerini aşmak için süreklilik etkinleştirmesi;
 - devre dışı veya ihlal edilmiş ailenin kontrolündeki ele geçirme sonrası yeniden tesis;

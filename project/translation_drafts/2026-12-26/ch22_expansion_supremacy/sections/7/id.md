@@ -17,7 +17,7 @@
   - [Bab Dua Puluh Tiga §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*konstitusi model, siapa yang boleh mengadopsi, dan arti nonadopsi bagi penegakan*).
 - Subbagian: [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks).
 - Hilir: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) berlaku hanya dalam daya ikat terbatas yang dinyatakan di sini. [Bab Dua Puluh Satu §12](core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12) tetap satu-satunya prosedur adopsi.
-- Baca bersama: [Susunan Kewenangan dan Hierarki Internal](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*supremasi dalam lingkup sumber, adopsi, dan lapisan tata kelola yang sah*). [Bab Dua Puluh Tiga §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*adopsi parsial tidak boleh mengurangi kewajiban tanah, konsultasi, atau FPIC yang sudah ditanggung entitas*).
+- Baca bersama: [Susunan Kewenangan dan Hierarki Internal](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*supremasi dalam lingkup sumber, adopsi, dan lapisan tata kelola yang sah*). [Bab Dua Puluh Tiga §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*adopsi parsial tidak boleh mengurangi kewajiban tanah, konsultasi, atau FPIC yang sudah ditanggung entitas*).
 </details>
 
 <br>

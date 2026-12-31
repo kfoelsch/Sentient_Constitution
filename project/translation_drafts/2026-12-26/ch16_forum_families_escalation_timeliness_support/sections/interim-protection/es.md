@@ -12,7 +12,7 @@ Esta subsección establece la protección provisional mientras un asunto está p
 
 - Toda familia con jurisdicción sobre el asunto puede emitir medidas provisionales necesarias para:
   - prevenir un daño irreversible inminente;
-  - preservar pruebas conforme a [Preservación de evidencia](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - preservar pruebas conforme a [Preservación de evidencia](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - mantener la **Capacidad de Recuperación Ecológica**;
   - detener el escalamiento material mientras se completa el encaminamiento, la certificación o la revisión técnica; o
   - preservar el **estado actual** hasta decidir el **fondo**.

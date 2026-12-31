@@ -49,9 +49,9 @@ Không tính nguy hiểm đó là tổn hại đã xảy ra (mất mát LEQU). N
 
 - **Đo điều gì:** nguy hiểm cho người khác do hành vi đã xác minh tạo ra hoặc không kiểm soát dù có nghĩa vụ. Nỗ lực bạo lực không gây hại cũng được đo như vậy.
 - **Độ lớn:** xác suất tổn hại nhân số hữu thể có thể bị ảnh hưởng và LEQU mỗi hữu thể sẽ mất. Đánh giá theo điều đã biết hoặc phải biết lúc đó, nêu độ bất định.
-- **Kết quả không thể đảo ngược hoặc thảm khốc:** nếu hành vi có chủ ý hoặc liều lĩnh và một kết quả thực tế, vượt điều chỉ có thể tưởng tượng, là [Tổn hại không thể đảo ngược](definitions/harm_and_proportionality.md#defa16-irreversible-harm) hoặc tổn hại thảm khốc, LEQU chịu rủi ro không thấp hơn LEQU mất trong kết quả tệ nhất như vậy. Sơ suất thông thường chỉ đo theo mất mát dự kiến.
+- **Kết quả không thể đảo ngược hoặc thảm khốc:** nếu hành vi có chủ ý hoặc liều lĩnh và một kết quả thực tế, vượt điều chỉ có thể tưởng tượng, là [Tổn hại không thể đảo ngược](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) hoặc tổn hại thảm khốc, LEQU chịu rủi ro không thấp hơn LEQU mất trong kết quả tệ nhất như vậy. Sơ suất thông thường chỉ đo theo mất mát dự kiến.
 - **Với một quy trình:** **LEQU chịu rủi ro hằng năm** là cùng tích cho mỗi cách quy trình có thể thất bại hoặc gây hại, tính theo năm rồi cộng các cách.
-  - **Kết quả xấu nhất:** nếu kết quả thực tế của quy trình là [Tổn hại không thể đảo ngược](definitions/harm_and_proportionality.md#defa16-irreversible-harm) hoặc tổn hại thảm khốc, giá trị không thấp hơn LEQU mất trong kết quả tệ nhất như vậy.
+  - **Kết quả xấu nhất:** nếu kết quả thực tế của quy trình là [Tổn hại không thể đảo ngược](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) hoặc tổn hại thảm khốc, giá trị không thấp hơn LEQU mất trong kết quả tệ nhất như vậy.
   - **Nơi áp dụng:** [Tiểu lõi 2-A §3 Đo rủi ro của quy trình](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) áp dụng và nêu hai ngoại lệ về đường nhân quả tồn vong chung và căng thẳng môi trường.
 
 **Cách tính:**

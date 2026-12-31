@@ -35,7 +35,7 @@
 - **Voie restreinte :**
   - reformer, ranimer, réinscrire ou exploiter la Partie constituée dissoute sous tout nom ou forme ;
   - ses successeurs, entités contrôlées et toute entité détenue par un prête-nom, une société écran ou un mandataire par laquelle la même activité continuerait sous le même centre de pouvoir ; et
-  - toute Partie opératrice qui constitue une seule opération avec l’une d’elles selon le test de contrôle commun de [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). C’est l’opération dissoute qui continue, comme le montre l’un ou l’autre fait suivant :
+  - toute Partie opératrice qui constitue une seule opération avec l’une d’elles selon le test de contrôle commun de [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). C’est l’opération dissoute qui continue, comme le montre l’un ou l’autre fait suivant :
     - les mêmes sentients, fonction ou Partie opératrice peuvent diriger ou annuler ce que fait la nouvelle et pouvaient diriger ou annuler ce que faisait la dissoute ; ou
     - la nouvelle mène la même activité que la dissoute, comme parties d’un seul service.
   - Le verrou suit l’activité et le contrôle, quelle que soit l’appellation. Changer le nom, la forme, le siège ou le titulaire n’en soustrait pas une entité ([Chapitre Treize §5.4 Autorité contre le contournement et d’examen du contrôle](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Source en amont: [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Propriété de son esprit*).
-- À lire avec: [**Def.C2** (*Vie privée (informationnelle)* — tête du groupe de niveau pair)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- À lire avec: [**Def.C2** (*Vie privée (informationnelle)* — tête du groupe de niveau pair)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -25,9 +25,9 @@ L’exposition de données restreintes est souvent irréversible. Une clé divul
 
 - Préambule:
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): volets concernés par ce fichier:
-    - [Participation](definitions/apex_participation_leg.md#participation): les êtres sensibles décident qui accède à leurs données;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability): chaque dérogation est justifiée, consignée et contestable;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight): les restrictions sont limitées dans le temps et auditables;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): les êtres sensibles décident qui accède à leurs données;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability): chaque dérogation est justifiée, consignée et contestable;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight): les restrictions sont limitées dans le temps et auditables;
   - [Deux objectifs constitutionnels](core_00.000_preamble.md#two-constitutional-aims): les deux objectifs servis par ce fichier:
     - [Épanouissement](core_00.000_preamble.md#flourishing): les êtres sensibles sont protégés de l’exposition et de la manipulation;
     - [Continuité](core_00.000_preamble.md#continuity): les éléments sensibles pour la sécurité n’exposent pas les systèmes aux attaques;

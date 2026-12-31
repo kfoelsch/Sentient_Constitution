@@ -7,11 +7,11 @@
 
 #### 3.4 P급: 선택적 헌장과 의무로 바뀌는 때
 
-P급 운영 주체는 운영 형태에 맞는 [시스템 헌장](definitions/systems_institutions_charters.md#defc-s911-system-charter)(단일 시스템) 또는 [기관 헌장](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)(복수 시스템 또는 시스템 없음)을 공개하는 것이 권장된다. [§5 시스템·기관 헌장의 기재사항](#5-what-system-and-institutional-charters-must-state)의 항목과 [§6 헌장 역할 지도 및 궤적 기록 보관](#6-the-charter-role-map-and-standing-record-custody)의 의석 지도를 서식으로 써도 된다. 공개만으로 이 장의 절차상 의무가 생기지는 않는다.
+P급 운영 주체는 운영 형태에 맞는 [시스템 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter)(단일 시스템) 또는 [기관 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)(복수 시스템 또는 시스템 없음)을 공개하는 것이 권장된다. [§5 시스템·기관 헌장의 기재사항](#5-what-system-and-institutional-charters-must-state)의 항목과 [§6 헌장 역할 지도 및 궤적 기록 보관](#6-the-charter-role-map-and-standing-record-custody)의 의석 지도를 서식으로 써도 된다. 공개만으로 이 장의 절차상 의무가 생기지는 않는다.
 
 - 기한 없음([§3.5 시스템·기관 헌장의 제출 기한](#35-when-a-system-charter-or-institutional-charter-is-due)).
 - 성립 심사 없음([§7 성립 심사: 직책 보유자의 standing과 진정성](#7-formation-check-office-holder-standing-and-authenticity)).
-- 필수 [헌장 역할 지도](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) 없음([§6 헌장 역할 지도 및 궤적 기록 보관](#6-the-charter-role-map-and-standing-record-custody)). 선택적으로 헌장에 붙이거나 별도로 공개할 수 있다.
+- 필수 [헌장 역할 지도](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) 없음([§6 헌장 역할 지도 및 궤적 기록 보관](#6-the-charter-role-map-and-standing-record-custody)). 선택적으로 헌장에 붙이거나 별도로 공개할 수 있다.
 - 의무적인 개정·검토 주기 없음([§9 개정, 검토, 범위 불일치](#9-amendment-review-and-scope-misalignment)).
 
 다음 중 하나가 발생하면 공개는 더 이상 선택이 아니다.

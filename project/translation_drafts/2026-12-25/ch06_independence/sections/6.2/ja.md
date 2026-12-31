@@ -7,4 +7,4 @@
 
 #### 6.2 地図の保管場所
 
-地図は採用者の[システム憲章](definitions/systems_institutions_charters.md#defc-s911-system-charter)または[機関憲章](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)の中か、それらとともに保管する。自らが担う席の共通地図を公表する団体の構成員は、その地図を参照により採用できる（[§7.3 共同で担う席](#73-seats-held-in-common)）。ただし、自らの代行者と独立した経路も指定する。クラスPの採用者は本章の対象外で（[§1](#1-purpose-role-and-scope)）、地図を公表する必要はない。任意のシステム憲章または機関憲章とともに、あるいは単独で公表してもよい（[5.000 §6 憲章役割図と地位記録の保管](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)）。
+地図は採用者の[システム憲章](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter)または[機関憲章](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)の中か、それらとともに保管する。自らが担う席の共通地図を公表する団体の構成員は、その地図を参照により採用できる（[§7.3 共同で担う席](#73-seats-held-in-common)）。ただし、自らの代行者と独立した経路も指定する。クラスPの採用者は本章の対象外で（[§1](#1-purpose-role-and-scope)）、地図を公表する必要はない。任意のシステム憲章または機関憲章とともに、あるいは単独で公表してもよい（[5.000 §6 憲章役割図と地位記録の保管](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)）。

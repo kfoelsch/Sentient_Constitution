@@ -30,7 +30,7 @@
   - Kural, [Bölüm Yedi §3 Bir Kurumu Bağımsız Yapan Nedir](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Bilgi işleme ve mahremiyet*) içinde belirtilmiştir; bu kayıt yalnızca Bölüm Üç anlamını verir.
 <a id="one-way-statistics-rule-a"></a>
 - **Ölçüm ve değerlendirme**
-  - **Birincil ölçüm:** [Gözetim ölçüm ailesi](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Bilinçli varlıklar sistemlerin sunduklarını görebiliyor, doğrulayabiliyor ve bunlara güvenebiliyor mu?*
+  - **Birincil ölçüm:** [Gözetim ölçüm ailesi](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Bilinçli varlıklar sistemlerin sunduklarını görebiliyor, doğrulayabiliyor ve bunlara güvenebiliyor mu?*
 
     **Birincil değerlendirme:** İstatistik, araştırma veya ölçüm için tutulan verilerin, tanımladığı bilinçli varlıklar hakkındaki kararlardan ayrı tutulup tutulmadığını, her aktarımın kaydedilip kaydedilmediğini ve bir bilinçli varlık hakkındaki işlemlerin istatistik kopyalarına değil özgün kayıtlara dayanıp dayanmadığını değerlendirin.
 <a id="one-way-statistics-rule-c"></a>

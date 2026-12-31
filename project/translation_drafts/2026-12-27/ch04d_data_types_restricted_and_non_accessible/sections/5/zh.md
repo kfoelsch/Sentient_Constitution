@@ -13,12 +13,12 @@
 **访问等级：** 默认受限（[Subcore 4-A §4 访问等级](subcore_04.010_data_types.md#4-access-posture-bands)；[Subcore 4-A §7 数据分类](subcore_04.010_data_types.md#7-data-classifications)）。
 
 **隐私依据：**
-- [隐私（信息）](definitions/privacy_and_information.md#defc22-privacy-informational)——个人和肖像信息
-- [身份数据保护](definitions/privacy_and_information.md#defc21-identity-data-protection)——与身份关联的推断
-- [肖像与文献描绘接口](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface)和[第IX-A条](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation)（*肖像与名誉自我所有权*）——肖像和声音
+- [隐私（信息）](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational)——个人和肖像信息
+- [身份数据保护](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection)——与身份关联的推断
+- [肖像与文献描绘接口](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface)和[第IX-A条](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation)（*肖像与名誉自我所有权*）——肖像和声音
 - [第VII-A条](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)（*身体自我所有权*）——健康、生物识别及基底关联记录
 - [第IX-B条](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights)（*体验与衍生数据权利*）——个体自身互动产生的数据
-- [监控边界](definitions/privacy_and_information.md#defc24-surveillance-boundary)——对个体的记录、监测和活动追踪
+- [监控边界](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary)——对个体的记录、监测和活动追踪
 
 **定义：** 有关已识别或可合理识别个体的信息，包括已故个体，以及单独或结合其他可合理获得的信息可合理关联回该个体的信息。它包括个人、关系、行为、健康、财务、身份、归属、参与信息和有关个体的推断。只要重新识别仍有合理可能，化名、删除姓名、此前公布或持有者变更均不终止I类处理。下列例子中的身份和核验材料，如凭证、密钥、签名和标识符，在发挥识别或认证功能时**也属于K类**（[§6 K类](#6-type-k-key--identity-and-verification-data)）。例如
 - **凭证与标识符：**

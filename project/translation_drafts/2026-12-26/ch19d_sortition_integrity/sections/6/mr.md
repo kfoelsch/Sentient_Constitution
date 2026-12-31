@@ -28,11 +28,11 @@
   - **कोणालाही तपासता येणारी सोडत:** निवडणूक कार्यालय [Subcore 7-A §8 Public Draws](subcore_07.010_electoral_office.md#8-public-draws) नुसार सार्वजनिक यादृच्छिकता स्रोताने सोडत चालवते. पद्धत आणि इनपुट सोडतीआधी प्रकाशित होतात जेणेकरून निकाल पुन्हा तयार करता येईल.
 - **उत्तरदायित्व आणि प्रतिनिधित्व:**
   - **कार्यकाळासाठी उत्तरदायित्व:** सोडतीतील सदस्यांना मोठ्या संस्थेसाठी पुनर्निवडणूक नसते, म्हणून यंत्रणा या सर्व बाबी पुरवते.
-    - प्रत्येक [materially binding act](definitions/governance_architecture.md#defa-s33-materially-binding-act) वरील प्रत्येक सदस्याचे मत त्याच्या कृती नोंदीत नोंदले जाते;
+    - प्रत्येक [materially binding act](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) वरील प्रत्येक सदस्याचे मत त्याच्या कृती नोंदीत नोंदले जाते;
     - कार्यकाळाच्या शेवटी मोठ्या संस्थेपासून स्वतंत्र जागा प्रत्येक सदस्याच्या वर्तनाचा आढावा घेते आणि तो प्रकाशित होतो; आणि
     - कारणास्तव पदच्युती [Subcore 18-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) नुसार उपलब्ध आहे.
   - **प्रभावित वर्ग:** उच्च परिणामाच्या निर्णयासाठी [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*हितधारक प्रणाली सहभाग आणि प्रतिनिधित्व*) मागत असलेला प्रतिनिधित्व मार्ग सोडतीत महत्त्वपूर्ण प्रभावित वर्गाला मिळाला नाही तर यंत्रणा आणखी स्तर, राखीव जागा किंवा दुसऱ्या प्रकाशित मार्गाने तो जोडते.
-  - **स्थायी सभेतील संपर्क:** मोठी संस्था स्थायी सभा म्हणून बसत असल्यास [§4 Published Integrity Rules](#4-published-integrity-rules) मधील खाजगी संपर्क बंदी [**interested party**](definitions/governance_architecture.md#defa-s46-interested-party) च्या संपर्काला लागू होते. अधिकार देणाऱ्या समुदायातील सदस्य स्वतःच्या वतीने निवडलेल्या सदस्याशी संपर्क करू शकतो आणि तो खुल्या माहिती नोंदीत नोंदवला जातो. [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*प्रभाव संपर्क आणि लॉबिंग मर्यादा*) मधील इतर सर्व किमान अटी कठोरतम प्रकारे लागू होतात.
+  - **स्थायी सभेतील संपर्क:** मोठी संस्था स्थायी सभा म्हणून बसत असल्यास [§4 Published Integrity Rules](#4-published-integrity-rules) मधील खाजगी संपर्क बंदी [**interested party**](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party) च्या संपर्काला लागू होते. अधिकार देणाऱ्या समुदायातील सदस्य स्वतःच्या वतीने निवडलेल्या सदस्याशी संपर्क करू शकतो आणि तो खुल्या माहिती नोंदीत नोंदवला जातो. [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*प्रभाव संपर्क आणि लॉबिंग मर्यादा*) मधील इतर सर्व किमान अटी कठोरतम प्रकारे लागू होतात.
 
 ---
 

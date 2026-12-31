@@ -10,7 +10,7 @@
 
 *쉽게 말해 앞선 장은 무슨 일이 있었고 무엇이 뒤따르는지 결정하며 심판기구 장은 분쟁을 누가 판단하는지 정한다. 이 장은 모든 명령을 누군가 제때 집행하고 회피하지 못하게 한다.*
 
-**목적:** 제18장(집행)은 지위 결정 절차, 심판기구 검토 및 인증 과정의 [구속력 있는 명령](definitions/accountability_and_redress.md#defa-s14-binding-order)을 어떻게 집행하는지 정하여 실제로 이행되어야만 이행으로 인정되게 한다.
+**목적:** 제18장(집행)은 지위 결정 절차, 심판기구 검토 및 인증 과정의 [구속력 있는 명령](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)을 어떻게 집행하는지 정하여 실제로 이행되어야만 이행으로 인정되게 한다.
 
 **역할:** 이 장의 위치는 다음과 같다.
 

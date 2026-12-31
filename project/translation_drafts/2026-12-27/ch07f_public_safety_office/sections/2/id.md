@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Hulu: [Bab Dua §4.1 Menghadapi Risiko](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- Baca bersama: [Aturan Statistik Satu Arah](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- Baca bersama: [Aturan Statistik Satu Arah](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

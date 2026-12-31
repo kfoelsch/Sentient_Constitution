@@ -23,7 +23,7 @@
 
 **目的：** 副編10-Fは地位処理の問い3、検証済み地位記録から何が続くかに答える。[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)は何が起きたか（問い1）を確定し、[Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)はその良し悪しの程度（問い2）を測る。本ファイルは両者を固定し、[Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)と[Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)を適用して検証済み記録を結果につなげる。
 
-**[gated pathway](definitions/standing.md#defa35-gated-pathway)**とは、地位効果が開放、制限、閉鎖できる特定の役割、特権、アクセスのことで、統治の投票、制度内の権限、フォーラムでの役務などがある。[Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)は種類を列挙する。
+**[gated pathway](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)**とは、地位効果が開放、制限、閉鎖できる特定の役割、特権、アクセスのことで、統治の投票、制度内の権限、フォーラムでの役務などがある。[Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)は種類を列挙する。
 
 **役割：** 本ファイルの位置：
 

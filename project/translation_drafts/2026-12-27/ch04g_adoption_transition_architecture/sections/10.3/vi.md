@@ -12,5 +12,5 @@ Chuyển đổi Áp dụng chỉ kết thúc tại cổng cuối đã xác minh,
 
 - các mục và chấp thuận tạm thời được giải quyết hoặc thay thế;
 - quyền hạn tạm thời hết hiệu lực;
-- [Hiến chương Áp dụng](definitions/adoption_and_transition.md#defc-i1-adoption-charter) được công bố; và
-- [Hồ sơ Chuyển đổi Áp dụng](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) được lưu trữ với toàn bộ lịch sử nguyên vẹn.
+- [Hiến chương Áp dụng](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) được công bố; và
+- [Hồ sơ Chuyển đổi Áp dụng](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) được lưu trữ với toàn bộ lịch sử nguyên vẹn.

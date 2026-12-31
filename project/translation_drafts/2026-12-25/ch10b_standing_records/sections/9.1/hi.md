@@ -21,10 +21,10 @@
 
 **पंजीयक के कार्य:**
 - वह भूमिका मानचित्र और गठन-जाँच कथन सहित सिस्टम या संस्थागत चार्टर लेता है और संस्करण व दाखिला तिथि दर्ज करता है। प्रकाशित करने वाला Class P संचालन पक्ष सहित कोई भी दाखिल कर सकता है।
-- वह [अध्याय 5 §5 किस प्रणाली और संस्थागत चार्टर में अवश्य बताया जाना चाहिए](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) के न्यूनतम के अनुसार केवल पूर्णता जाँचता है। हर आवश्यक वस्तु मौजूद हो, हर [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) सही स्थान तक पहुँचे और दाखिलकर्ता शासी प्राधिकारी हो या उसकी ओर से कार्य करे।
+- वह [अध्याय 5 §5 किस प्रणाली और संस्थागत चार्टर में अवश्य बताया जाना चाहिए](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) के न्यूनतम के अनुसार केवल पूर्णता जाँचता है। हर आवश्यक वस्तु मौजूद हो, हर [Charter Pointer](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) सही स्थान तक पहुँचे और दाखिलकर्ता शासी प्राधिकारी हो या उसकी ओर से कार्य करे।
 - वह दिनांकित रसीद देता है कि दाखिला पूरा है या क्या अनुपस्थित है।
 - वह दाखिलों, संस्करणों, संशोधनों और समीक्षा तिथियों का सार्वजनिक रजिस्टर रखता है। दोनों प्रकार के पंजीयक एक प्रारूप साझा करते हैं।
-- वह [अध्याय 5 §3.6 प्रणाली या संस्थागत चार्टर अनुपस्थित होने पर](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) के तहत अनुरोध और [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) के तहत सीमा पार होने की अंदरूनी रिपोर्ट लेता है और बिना निर्णय किए दोनों को **CF-15.415 §4** (*प्रवेश छँटाई निकाय*) के तहत प्रेषण हेतु भेजता है।
+- वह [अध्याय 5 §3.6 प्रणाली या संस्थागत चार्टर अनुपस्थित होने पर](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) के तहत अनुरोध और [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) के तहत सीमा पार होने की अंदरूनी रिपोर्ट लेता है और बिना निर्णय किए दोनों को **CF-15.415 §4** (*प्रवेश छँटाई निकाय*) के तहत प्रेषण हेतु भेजता है।
 
 **पंजीयक क्या नहीं करता:**
 - वह गठन या संचालन की अनुमति देता या रोकता नहीं।

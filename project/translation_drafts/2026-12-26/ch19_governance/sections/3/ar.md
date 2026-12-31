@@ -31,4 +31,4 @@
 
 <br>
 
-**سلطة الحكم** هي سلطة اتخاذ أو إنفاذ قرارات تؤثر مادياً في الكائنات ذات الإحساس بموجب هذا الدستور. ويجب أن تستند إلى [**documented legitimacy mechanism**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) تختارها الجهة المتبنية وتنشرها.
+**سلطة الحكم** هي سلطة اتخاذ أو إنفاذ قرارات تؤثر مادياً في الكائنات ذات الإحساس بموجب هذا الدستور. ويجب أن تستند إلى [**documented legitimacy mechanism**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) تختارها الجهة المتبنية وتنشرها.

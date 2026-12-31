@@ -7,11 +7,11 @@
 
 #### 3.4 مواثيق الفئة P الاختيارية ومتى تصبح إلزامية
 
-يُشجَّع الطرف المشغّل من الفئة P على نشر [ميثاق النظام](definitions/systems_institutions_charters.md#defc-s911-system-charter) المناسب لما يديره (لنظام واحد) أو [ميثاق المؤسسة](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (لأكثر من نظام أو لعدم وجود أنظمة). ويجوز له استخدام قائمة المحتوى في [§5، ما يجب أن تذكره مواثيق الأنظمة والمؤسسات](#5-what-system-and-institutional-charters-must-state) وخريطة المقاعد في [§6، خريطة أدوار الميثاق وحفظ سجلات الوضعية](#6-the-charter-role-map-and-standing-record-custody) نموذجاً. ولا ينشئ نشر أي منهما واجباً إجرائياً بموجب هذا الفصل:
+يُشجَّع الطرف المشغّل من الفئة P على نشر [ميثاق النظام](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) المناسب لما يديره (لنظام واحد) أو [ميثاق المؤسسة](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (لأكثر من نظام أو لعدم وجود أنظمة). ويجوز له استخدام قائمة المحتوى في [§5، ما يجب أن تذكره مواثيق الأنظمة والمؤسسات](#5-what-system-and-institutional-charters-must-state) وخريطة المقاعد في [§6، خريطة أدوار الميثاق وحفظ سجلات الوضعية](#6-the-charter-role-map-and-standing-record-custody) نموذجاً. ولا ينشئ نشر أي منهما واجباً إجرائياً بموجب هذا الفصل:
 
 - لا موعد نهائي للنشر ([§3.5، موعد استحقاق ميثاق النظام أو ميثاق المؤسسة](#35-when-a-system-charter-or-institutional-charter-is-due))؛
 - ولا فحص تأسيس ([§7، فحص التأسيس: وضعية شاغلي المناصب وأصالتهم](#7-formation-check-office-holder-standing-and-authenticity))؛
-- ولا إلزام بخريطة [أدوار الميثاق](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ([§6، خريطة أدوار الميثاق وحفظ سجلات الوضعية](#6-the-charter-role-map-and-standing-record-custody))، مع جواز الاحتفاظ بها مع الميثاق الاختياري للنظام أو المؤسسة أو نشرها بمبادرة منه؛
+- ولا إلزام بخريطة [أدوار الميثاق](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) ([§6، خريطة أدوار الميثاق وحفظ سجلات الوضعية](#6-the-charter-role-map-and-standing-record-custody))، مع جواز الاحتفاظ بها مع الميثاق الاختياري للنظام أو المؤسسة أو نشرها بمبادرة منه؛
 - ولا دورة إلزامية للتعديل أو المراجعة ([§9، التعديل والمراجعة وعدم تطابق النطاق](#9-amendment-review-and-scope-misalignment)).
 
 إذا وقع أي من الحدثين التاليين، لم يعد النشر اختيارياً:

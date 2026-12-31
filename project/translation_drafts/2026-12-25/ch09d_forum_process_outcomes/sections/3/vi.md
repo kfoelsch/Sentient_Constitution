@@ -20,14 +20,14 @@
     - [Chương Mười sáu §3.3 Diễn đàn thể chế](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3);
     - [Chương Mười lăm §6 Chuyển giao, hợp nhất và chống tự xét xử](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (20.000 §6) (*quy tắc chống tự xét xử giữa các diễn đàn*);
   - **Hồ sơ hành vi:**
-    - [Hồ sơ hành vi có tính ràng buộc thực chất](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+    - [Hồ sơ hành vi có tính ràng buộc thực chất](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record).
 - Liên kết hạ nguồn:
   - [§4](#4-certification-outcomes);
   - [Tiểu lõi 9-F §3 Hồ sơ Chứng nhận Thể chế](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [Tiểu lõi 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
   - [Chương Mười lăm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (20.000).
 - Đọc cùng:
-  - [Bản đồ chức trách của Điều lệ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+  - [Bản đồ chức trách của Điều lệ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map);
   - **CF-15.415** (*Định tuyến, chuyển giao, câu hỏi xin phán quyết và xử lý đại diện*);
   - **CF-15.425** (*Bảo đảm liêm chính, hoạt động chống thao túng và hỗ trợ chống tự xét xử*);
   - [Tiểu lõi 6-A §8 Không tự điều tra](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).

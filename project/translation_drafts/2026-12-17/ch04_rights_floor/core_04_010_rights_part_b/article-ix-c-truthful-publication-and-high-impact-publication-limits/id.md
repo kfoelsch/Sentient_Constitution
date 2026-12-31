@@ -17,10 +17,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi · Penilaian · Kepatuhan</span></strong></summary>
 
-- [Itikad Baik](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [Kebenaran (Batas Konstitusional)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [Privasi (Informasional)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [Integritas Epistemik](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [Itikad Baik](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [Kebenaran (Batas Konstitusional)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Privasi (Informasional)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [Integritas Epistemik](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -31,12 +31,12 @@
 Pasal ini menetapkan kebebasan untuk menerbitkan dengan itikad baik beserta batas-batasnya:
 
 - **Kebebasan untuk menerbitkan (itikad baik):** makhluk sadar boleh menerbitkan dan mengomunikasikan informasi yang secara wajar mereka yakini benar.
-  - Publikasi harus memenuhi *[Itikad Baik](definitions/truth_and_publication.md#defa-i4-good-faith)* **Bab Tiga**.
+  - Publikasi harus memenuhi *[Itikad Baik](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)* **Bab Tiga**.
   - **Rupa** yang dapat dikenali dan diidentifikasi — termasuk suara dan penggambaran sintetis yang secara meyakinkan diatribusikan — tetap tunduk pada ketentuan default dan pengecualian **pelaporan faktual** dalam **Pasal IX-A** (*Kepemilikan Diri atas Rupa dan Reputasi*).
   - Pelaksanaan kebebasan ini harus menjaga integritas epistemik, termasuk penggambaran yang akurat atas ketidakpastian, keterbatasan, dan konteks.
   - Ketentuan tersebut harus tetap konsisten dengan harapan transparansi dan integritas dalam teks pelaksanaan yang diadopsi sebagaimana digabungkan melalui [Bab Dua puluh tiga](core_22.000_incorporation.md).
   - Makhluk sadar boleh membagikan pengamatan, bukti, dan penafsiran dengan itikad baik yang tidak menyajikan keadaan internal hasil inferensi sebagai fakta.
-- **Batas (kelompok):** Publikasi di luar kebebasan ini dibatasi oleh [Publikasi dan Komunikasi Berdampak Tinggi](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · Kebenaran dan Integritas Epistemik).
+- **Batas (kelompok):** Publikasi di luar kebebasan ini dibatasi oleh [Publikasi dan Komunikasi Berdampak Tinggi](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · Kebenaran dan Integritas Epistemik).
   - kebenaran dan kecerobohan;
   - data yang dilindungi dan batasan keadaan internal;
   - antarmuka rupa;

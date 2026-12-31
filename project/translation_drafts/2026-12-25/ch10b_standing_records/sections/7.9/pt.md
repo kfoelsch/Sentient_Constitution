@@ -19,7 +19,7 @@ Regras completas e exemplos estão em [Subnúcleo 10-A §6 Registros informais e
   - **Grupo não é necessário:** ser sozinho pode pedir registro da contribuição; grupo sem Carta ou que não seja Instituição não bloqueia membros.
 - **Entradas e assentos:**
   - **Material próprio é entrada:** relato, logs e fotos do reclamante e declaração sobre parte de outro são entradas, nunca verificação.
-  - **Assentos separados:** ninguém verifica e guarda o mesmo Registro, nem pode ser reclamante ou estar na [Linha de Controle Material](definitions/governance_architecture.md#defa-s48-material-control-line) dele; vale para violação informal.
+  - **Assentos separados:** ninguém verifica e guarda o mesmo Registro, nem pode ser reclamante ou estar na [Linha de Controle Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) dele; vale para violação informal.
 - **Limites:**
   - **Sem barreira formal:** exigir instituição inacessível quando há órgão independente é controle arbitrário de [Capítulo Onze §3.2 Requisitos e liberações de competência](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
   - **Silêncio segue padrão:** nada exige Registro. Sob [§4.2 O silêncio é a regra padrão](#42-silence-is-the-default), trabalho informal não é registrado só porque pode, e separação vincula apenas quando Registro é buscado.

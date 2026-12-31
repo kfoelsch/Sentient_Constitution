@@ -16,8 +16,8 @@
 
 序言：
   - [宪法四支柱](core_00.000_preamble.md#constitutional-tetrad)：本章承载的支柱：
-    - [参与](definitions/apex_participation_leg.md#participation)：作出贡献的有感知者看到善行得到承认；
-    - [问责](definitions/apex_accountability_leg.md#accountability)：贡献经验证后才获得认可；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：作出贡献的有感知者看到善行得到承认；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：贡献经验证后才获得认可；
   - [宪法两项目标](core_00.000_preamble.md#two-constitutional-aims)：本章服务的两个目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：鼓励善行，同时不让它买断过去的伤害；
     - [连续性](core_00.000_preamble.md#continuity)：奖励经验证贡献有助于建立所有人依赖的共享系统。

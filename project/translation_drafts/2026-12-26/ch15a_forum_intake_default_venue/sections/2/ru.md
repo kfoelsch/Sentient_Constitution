@@ -24,10 +24,10 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): все четыре звена зависят от фиксированного форума по умолчанию:
-    - [Участие](definitions/apex_participation_leg.md#participation): чувствующее существо может найти форум без указаний юриста;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): ведущий форум известен заранее;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): стойка, направляющая дело, не может его решать;
-    - [Своевременность](definitions/apex_timeliness_leg.md#timeliness): дело не застывает, пока стороны спорят о его направлении;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): чувствующее существо может найти форум без указаний юриста;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): ведущий форум известен заранее;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): стойка, направляющая дело, не может его решать;
+    - [Своевременность](definitions/subcore_03.apex_timeliness_leg.md#timeliness): дело не застывает, пока стороны спорят о его направлении;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): [Непрерывность](core_00.000_preamble.md#continuity), поскольку споры, рано попавшие в нужный форум, причиняют меньше длительного вреда;
 - Принципы Главы Второй:
   - [§3.1 Справедливость](core_02.000_values_principles.md#31-fairness): фиксированный форум по умолчанию прежде всего касается справедливости;

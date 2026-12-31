@@ -20,7 +20,7 @@
 
 **진술의 평가 방식**
 
-- **선의와 정확성.** 반대 징후가 없으면 검증 권한자는 진술을 [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith)로 제시된 것으로 읽는다. 선의는 솔직함에 관한 것이며 정확성은 [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)에 따른 뒷받침으로 확립한다.
+- **선의와 정확성.** 반대 징후가 없으면 검증 권한자는 진술을 [Good Faith](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)로 제시된 것으로 읽는다. 선의는 솔직함에 관한 것이며 정확성은 [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)에 따른 뒷받침으로 확립한다.
 - **뒷받침된 진술.** 당시 로그, 이전 버전, 감사 또는 독립 검증과 일치하는 진술은 해당 자료의 무게를 갖는다.
 - **단독 진술.** 홀로 있는 진술은 증언이며 그 자체로 입증 책임을 충족하지 못한다. 청구인, 대상자, 이의제기자 또는 그 통제 계통 사무실의 진술은 이 목적상 자기 증언이다.
 - **누락을 설명하는 진술.** 이전 기록자가 검증되지 않아 항목을 생략했다고 하는 등 기록을 그대로 둔 *이유*를 설명하는 진술은 당시 기록 상태와 당시 검증되지 않은 사항의 증거다. 누락 사실이 이후 검증되었는지는 검증 좌석이 현재 자료로 판단한다.

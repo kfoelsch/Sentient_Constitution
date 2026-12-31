@@ -20,9 +20,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Antecedentes: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [Transparencia](definitions/transparency_and_audit.md#defo17-transparency); [Auditabilidad](definitions/transparency_and_audit.md#defo11-auditability).
+- Antecedentes: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [Transparencia](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); [Auditabilidad](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability).
 - Posteriores: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Separación funcional y asignación de puestos*); [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*Funciones autorizadas y cadenas de responsabilidad*); registros de los capítulos Ocho y Catorce.
-- Leer con: [Carta de Sistema](definitions/systems_institutions_charters.md#defc-s911-system-charter); [Carta Institucional](definitions/systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 El Mapa de funciones de la Carta y la custodia de registros de legitimación](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
+- Leer con: [Carta de Sistema](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter); [Carta Institucional](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 El Mapa de funciones de la Carta y la custodia de registros de legitimación](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
 
 </details>
 

@@ -7,7 +7,7 @@
 
 #### 3.5 システム憲章または機関憲章の期限
 
-対象となるシステムまたは機関は、次の期限に従って[システム憲章](definitions/systems_institutions_charters.md#defc-s911-system-charter)または[機関憲章](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)を公表する：
+対象となるシステムまたは機関は、次の期限に従って[システム憲章](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter)または[機関憲章](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)を公表する：
 
 - **新設のシステムまたは機関：**稼働開始または他者に対する権限行使の前。
 - **すでに運営中の場合：**次の分類審査または認証まで、または[§3.6 システム憲章・機関憲章がない場合](#36-if-a-system-charter-or-institutional-charter-is-missing)の請求後の解決期限内のうち、先に到来する方。公表するまでは不履行である。

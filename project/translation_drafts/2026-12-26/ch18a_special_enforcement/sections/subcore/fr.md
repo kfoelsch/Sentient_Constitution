@@ -37,4 +37,4 @@
 
 <br>
 
-Le Sous-noyau 18-A est responsable, dans la Constitution, de **l’exécution spéciale** : les garanties supplémentaires lorsque l’exécution d’un [ordre contraignant](definitions/accountability_and_redress.md#defa-s14-binding-order) implique le gel ou la saisie de fonds ou d’actifs, lorsque la force est ou pourrait être employée et lorsque l’exécution échoue régulièrement de la même manière.
+Le Sous-noyau 18-A est responsable, dans la Constitution, de **l’exécution spéciale** : les garanties supplémentaires lorsque l’exécution d’un [ordre contraignant](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) implique le gel ou la saisie de fonds ou d’actifs, lorsque la force est ou pourrait être employée et lorsque l’exécution échoue régulièrement de la même manière.

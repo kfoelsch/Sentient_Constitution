@@ -23,8 +23,8 @@ Các ví dụ không chứng minh hệ thống nào hoàn hảo. Chúng cho th�
 
 - Lời nói đầu:
   - [Tứ diện Hiến pháp](core_00.000_preamble.md#constitutional-tetrad) — Các thành tố chương này thực hiện:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mỗi bước của hành vi thuộc một ghế chịu trách nhiệm;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): một bên không thể khởi xướng, phê duyệt, ghi chép và xét cùng hành vi.
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mỗi bước của hành vi thuộc một ghế chịu trách nhiệm;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): một bên không thể khởi xướng, phê duyệt, ghi chép và xét cùng hành vi.
   - [Hai Mục tiêu Hiến pháp](core_00.000_preamble.md#two-constitutional-aims) — Hai mục tiêu chương này phục vụ:
     - [Hưng thịnh](core_00.000_preamble.md#flourishing): sai sót và lời dối trá được phát hiện trước khi hại các hữu thể có cảm giác;
     - [Liên tục](core_00.000_preamble.md#continuity): nhiệm vụ tách biệt khiến sự thâu tóm và suy thoái chậm khó xảy ra.

@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्क](core_00.000_preamble.md#constitutional-tetrad): या फाइलमधील अंगे:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): प्रत्येक निकाल त्याचा आधार असलेल्या स्थान नोंदी आणि नियम नमूद करतो;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): पुनरावलोकक हस्तचालित खंडित-सेवा टप्प्यांसह प्रत्येक टप्पा तपासू शकतात;
-    - [वेळेवरपणा](definitions/apex_timeliness_leg.md#timeliness): निश्चित टप्पे आपोआप चालतात आणि सेवा खंडित झाली तरी मुदती थांबत नाहीत;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रत्येक निकाल त्याचा आधार असलेल्या स्थान नोंदी आणि नियम नमूद करतो;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): पुनरावलोकक हस्तचालित खंडित-सेवा टप्प्यांसह प्रत्येक टप्पा तपासू शकतात;
+    - [वेळेवरपणा](definitions/subcore_03.apex_timeliness_leg.md#timeliness): निश्चित टप्पे आपोआप चालतात आणि सेवा खंडित झाली तरी मुदती थांबत नाहीत;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांची पूर्तता करते:
     - [समृद्धी](core_00.000_preamble.md#flourishing): प्रवेश-नियंत्रित मार्ग खुला किंवा बंद का आहे हे संवेदनक्षम जीवाला स्पष्ट दिसते;
     - [सातत्य](core_00.000_preamble.md#continuity): तंत्रज्ञान निकामी झाल्यावरही निर्णय त्याच पद्धतीने चालतात;

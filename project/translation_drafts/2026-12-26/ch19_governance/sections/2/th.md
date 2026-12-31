@@ -16,10 +16,10 @@
 
 - อารัมภบท:
   - [หลักสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่บทนี้รับผิดชอบ:
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ผู้ถูกปกครองมีส่วนกำหนดว่าใครปกครองและอย่างไร;
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): อำนาจปกครองต้องได้มา รักษาไว้ และรับผิดชอบ;
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): ความชอบธรรมเปิดให้ทบทวน มิใช่เพียงกล่าวอ้าง;
-    - [ความทันเวลา](definitions/apex_timeliness_leg.md#timeliness): อำนาจสิ้นสุดหรือต่ออายุทันเวลา ไม่ถือไว้ตลอดไป;
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): ผู้ถูกปกครองมีส่วนกำหนดว่าใครปกครองและอย่างไร;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): อำนาจปกครองต้องได้มา รักษาไว้ และรับผิดชอบ;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): ความชอบธรรมเปิดให้ทบทวน มิใช่เพียงกล่าวอ้าง;
+    - [ความทันเวลา](definitions/subcore_03.apex_timeliness_leg.md#timeliness): อำนาจสิ้นสุดหรือต่ออายุทันเวลา ไม่ถือไว้ตลอดไป;
   - [เป้าหมายสองประการตามรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims) ที่บทนี้รับใช้:
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing): ใช้อำนาจปกครองเพื่อผู้มีความรู้สึก มิใช่เหนือพวกเขา;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): การปกครองชอบธรรมรักษาระบบร่วมให้มั่นคงข้ามรุ่น;

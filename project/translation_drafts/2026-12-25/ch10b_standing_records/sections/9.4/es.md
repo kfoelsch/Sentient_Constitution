@@ -16,7 +16,7 @@ Este apartado implementa sin restringir [Subnúcleo 10-B §7 Custodia y autorida
 
 **Cuándo actúa y qué recibe:**
 - **Laguna en la Carta:** Desde su registro, para Registros de operador del alcance afectado, ingresa y guarda cada versión autorizada por una autoridad de apertura para un Registro que custodia. Cada Registro queda íntegro con un custodio.
-  - El día del aviso a foro, registrador o Autoridad de Respaldo, todo Registro de operador en una oficina dentro de la [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line) de la Parte pasa a este órgano con toda su pista de auditoría. Esas oficinas ya están excluidas de todo Registro de operador.
+  - El día del aviso a foro, registrador o Autoridad de Respaldo, todo Registro de operador en una oficina dentro de la [Línea de Control Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) de la Parte pasa a este órgano con toda su pista de auditoría. Esas oficinas ya están excluidas de todo Registro de operador.
   - Hasta el traslado, esa oficina solo lee, no ingresa versiones y entrega de inmediato copia completa con toda la pista.
   - Un custodio fuera de la línea conserva el Registro y durante la laguna ingresa cada versión autorizada por la Autoridad de Respaldo o un foro.
   - Si un foro determina que el custodio está dentro de la línea, el Registro pasa a este órgano con toda su pista, como en una oficina interna.
@@ -27,7 +27,7 @@ Este apartado implementa sin restringir [Subnúcleo 10-B §7 Custodia y autorida
 
 **Qué hace:**
 - Registra la solicitud y remite el día de llegada.
-- Ingresa cada versión autorizada, la guarda con toda la pista según [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation) y publica la vía de impugnación.
+- Ingresa cada versión autorizada, la guarda con toda la pista según [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) y publica la vía de impugnación.
 - Se nombra en el Registro como custodio, con razón de actuación y versión vigente de la Carta.
 - Registra la impugnación al recibirla, marca *bajo impugnación*, avisa al sujeto y reclamante y remite al puesto de impugnación o al foro supervisor según [Subnúcleo 10-B §4.7 Límite de foro](subcore_10.020_standing_assessment.md#47-forum-boundary) si no hay puesto nombrado o está vacante.
 - Devuelve custodia por traslado registrado cuando termina conflicto o laguna.

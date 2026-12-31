@@ -24,10 +24,10 @@
 
 - อารัมภบท:
   - [องค์ประกอบสี่ประการของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบที่ไฟล์นี้รับผิดชอบ:
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ผู้มีความรู้สึกยื่นเรื่องได้โดยไม่ต้องมีสถาบันและรู้ว่าข้อโต้แย้งไปที่ใด
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): ไม่มีผู้ใดพิจารณาข้อโต้แย้งต่อข้อค้นพบของตน
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): การครอบงำและความล้มเหลวของกระบวนการไปยังเวทีความสุจริตที่มีเวทีสำรอง
-    - [ความทันท่วงที](definitions/apex_timeliness_leg.md#timeliness): ระยะเวลาแต่ละระดับเริ่มเมื่อได้รับข้อโต้แย้ง
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): ผู้มีความรู้สึกยื่นเรื่องได้โดยไม่ต้องมีสถาบันและรู้ว่าข้อโต้แย้งไปที่ใด
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): ไม่มีผู้ใดพิจารณาข้อโต้แย้งต่อข้อค้นพบของตน
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): การครอบงำและความล้มเหลวของกระบวนการไปยังเวทีความสุจริตที่มีเวทีสำรอง
+    - [ความทันท่วงที](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ระยะเวลาแต่ละระดับเริ่มเมื่อได้รับข้อโต้แย้ง
   - [จุดมุ่งหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่ไฟล์นี้รองรับ:
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing): บันทึกสถานะที่ผิดหรือใช้ผิดแก้ไขได้
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): รักษาความตรงไปตรงมาของการเปลี่ยนผ่านโดยไม่ต้องทำซ้ำ

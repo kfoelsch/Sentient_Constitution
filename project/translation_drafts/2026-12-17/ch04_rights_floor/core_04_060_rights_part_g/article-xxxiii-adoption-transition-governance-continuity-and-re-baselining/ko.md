@@ -7,7 +7,7 @@
 
 ### XXXIII: 채택 전환 거버넌스, 연속성 및 기준선 재설정
 
-<strong><span style="color: #2563eb;">정의:</span></strong> [채택 전환](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [O](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [M](definitions/adoption_and_transition.md#adoption-transition-a) · [A](definitions/adoption_and_transition.md#adoption-transition-a) · [C](definitions/adoption_and_transition.md#adoption-transition-c)
+<strong><span style="color: #2563eb;">정의:</span></strong> [채택 전환](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) · [O](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) · [M](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-a) · [A](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-a) · [C](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-c)
 
 *제XXXIII조는 전환의 최저 기준을 정한다. 한 기관이 새 시스템과 절차를 구축하고 도입하는 동안 여러 전환 관문을 거칠 수 있다. 각 점검에서 검증된 증거는 헌법상 최저 기준이 진전되고 임시 권한이 줄어드는 것을 보여야 한다. 목표는 고정되며 격차는 측정하고 공개하여 날짜가 정해진 경로에 따라 해소해야 한다. 첫날부터 모든 권리 최저 기준을 운영할 수는 없다. 이를 집행할 포럼, 감독, 훈련된 인력과 공적 관행을 구축해야 하기 때문이다. 상황 악화, 새로운 침해, 잠재적 마음의 파괴, 격차 은폐를 금지하는 의무는 처음부터 구속한다. 접근, 검토, 구제 제공 의무는 제도와 문화의 준비가 검증되는 만큼 단계적으로 집행 가능해진다. 임시 권한은 임시로 남고 줄어야 한다. 전환이 정체되면 합법적 종료 경로와 추적 가능한 재설정이 필요하다.*
 
@@ -15,7 +15,7 @@
 - **번영:** **권리 기준선 최소치**는 과도기 내내 고정된 목표이며, 이를 집행하는 기관과 문화가 구축되는 대로 최대한 신속히 집행됩니다. 지성체는 그 구축 과정에 의미 있게 발언할 수 있습니다. 과도기 작업은 편의를 이유로 존엄성, 접근, 구제 또는 행위능력을 박탈할 허가가 아닙니다.
 - **연속성:** 공통 시스템은 권한 이양 중에도 통치 가능하고 권리를 보전하며 복구 가능해야 합니다. 임시 체계는 지속적인 예외 권한이나 낮아진 헌법 기준선으로 굳어지는 대신 점점 더 기능적인 헌법 기관과 절차에 자리를 내주어야 합니다.
 정당한 추구는 [헌법적 사중주](core_00.000_preamble.md#constitutional-tetrad)를 통해 이루어지고 [중대한 이해관계](core_00.000_preamble.md#material-stake)에 비례해 조정됩니다. 영향, 의존 및 위험이 클수록 각 의무도 강해야 합니다.
-- **참여:** 영향을 받는 이해관계자는 각 과도기 단계에서 실질적으로 발언할 수 있어야 합니다. 계획이 진행되기 전에 [관문 기준](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)(다음 단계로 넘어가기 전에 통과해야 하는 공개 시험)을 확인하고 의견을 제시하며, 충족 증거를 보고 관문 결정에 이의를 제기할 기회, 과도기 중 압류나 제한에 이의를 제기할 기회, 권리나 권리주체성에 영향을 주는 임시 권한의 갱신 때 의견을 낼 기회가 포함됩니다.
+- **참여:** 영향을 받는 이해관계자는 각 과도기 단계에서 실질적으로 발언할 수 있어야 합니다. 계획이 진행되기 전에 [관문 기준](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)(다음 단계로 넘어가기 전에 통과해야 하는 공개 시험)을 확인하고 의견을 제시하며, 충족 증거를 보고 관문 결정에 이의를 제기할 기회, 과도기 중 압류나 제한에 이의를 제기할 기회, 권리나 권리주체성에 영향을 주는 임시 권한의 갱신 때 의견을 낼 기회가 포함됩니다.
 - **감독:** 과도기는 관찰하고 점검할 수 있어야 합니다. 관문을 충족하고 문서화하고, 임시 권한을 독립적으로 검토하며, 임시 범위의 축소, 헌법 운영의 성숙 및 검증된 권리 기준선 달성으로 진전을 측정하고, 기록을 감사 가능하게 하며, 지연·롤백 또는 기준선 초기화의 이유를 공개해야 합니다.
 - **책임성:** 과도기를 수행하는 자는 이를 은폐 수단으로 사용한 데 대해 책임져야 합니다. 스스로 초래한 지연, 편의상 지름길, 구실을 위한 집행, 거버넌스 공백, 이정표 실패 후의 고착, 이행 불일치를 통한 헌법 기준선의 은밀한 인하가 이에 포함됩니다.
 - **적시성:** 임시 권한에는 실질적인 만료일이 있어야 합니다. 기간이 길고 영향을 받는 권리가 많을수록 재승인 기준은 높아져야 합니다. 정체된 과도기는 임시 불확실성이 새 표준으로 굳기 전에 적법한 출구를 마련해야 합니다.

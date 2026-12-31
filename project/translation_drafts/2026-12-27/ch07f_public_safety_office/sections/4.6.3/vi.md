@@ -12,5 +12,5 @@ Nguy cơ dự kiến giải thích số liệu. Nó không biện minh cho tổn
 
 - **Nêu rõ tổn hại nghiêm trọng:** Mọi ca tử vong và chấn thương có thể gây chết hoặc khuyết tật lâu dài đều được ghi cùng nguyên nhân, bất kể nhóm nào.
 - **Cần cho kỹ năng:** Cơ quan trình bày riêng mọi tổn hại từ nguy hiểm không cần cho kỹ năng, như dụng cụ hỏng, thiếu giám sát, kiệt sức hoặc bài tập nhằm làm nhục.
-- **Lạm dụng không có tỷ lệ bình thường:** Lạm dụng, gồm [quấy rối và bắt nạt](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), không bao giờ được xem là phần bình thường của học tập trong bất kỳ nhóm nào. Gọi đó là truyền thống, kỷ luật hay rèn sự cứng rắn cũng không thay đổi gì.
+- **Lạm dụng không có tỷ lệ bình thường:** Lạm dụng, gồm [quấy rối và bắt nạt](definitions/subcore_03.accountability_harm_and_proportionality.md#defa14-harassment-and-bullying), không bao giờ được xem là phần bình thường của học tập trong bất kỳ nhóm nào. Gọi đó là truyền thống, kỷ luật hay rèn sự cứng rắn cũng không thay đổi gì.
 - **So sánh theo thời gian:** Cập nhật nguy cơ dự kiến của nhóm khi phương pháp an toàn hơn chứng tỏ hiệu quả, để tổn hại hôm qua không thành mức cho phép ngày mai.

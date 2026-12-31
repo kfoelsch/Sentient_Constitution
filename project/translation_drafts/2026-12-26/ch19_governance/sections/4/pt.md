@@ -14,8 +14,8 @@
 - Antecedentes:
   - [§3](#3-authorization-and-legitimacy-of-governing-authority) fundamento da autorização;
   - [Capítulo Três](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000), perspectivas conceituais de
-  - [Integridade epistêmica](definitions/truth_and_publication.md#defo21-epistemic-integrity),
-  - [Materialidade](definitions/materiality_and_scrutiny.md#defo-s16-materiality) e definições relacionadas em contextos federados.
+  - [Integridade epistêmica](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
+  - [Materialidade](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) e definições relacionadas em contextos federados.
 - Referência posterior: A suficiência da legitimidade liga-se a [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate). A integridade observável alimenta a avaliação dos **Eixos I / II** segundo o [Subnúcleo 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B), quando aplicável.
 - Ler com [Subnúcleos 3-A a 3-C](subcore_03.010_definition_structure.md) sobre rastreabilidade das definições até os resultados, observabilidade e requisitos de verificação citados acima.
 </details>

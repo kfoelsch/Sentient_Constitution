@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - منبع بالادست: [ماده XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*ممیزی، شفافیت و راستی‌آزمایی مستقل*).
-- همراه بخوانید: [افشای خط پایه نظارت عمومی](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- همراه بخوانید: [افشای خط پایه نظارت عمومی](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این پرونده پوشش می‌دهد:
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): سامانه‌های پراثر خط پایه نوع O را منتشر می‌کنند که هر کس می‌تواند بررسی کند;
-    - [پاسخ‌گویی](definitions/apex_accountability_leg.md#accountability): هر استفاده از داده به عامل مشخصی قابل انتساب است;
-    - [مشارکت](definitions/apex_participation_leg.md#participation): موجودات داده خود را می‌بینند، صادر و حذف می‌کنند;
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): سامانه‌های پراثر خط پایه نوع O را منتشر می‌کنند که هر کس می‌تواند بررسی کند;
+    - [پاسخ‌گویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر استفاده از داده به عامل مشخصی قابل انتساب است;
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): موجودات داده خود را می‌بینند، صادر و حذف می‌کنند;
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدفی که پرونده به آن‌ها خدمت می‌کند:
     - [شکوفایی](core_00.000_preamble.md#flourishing): اطلاعات حیاتی ایمنی به‌موقع به موجودات می‌رسد;
     - [تداوم](core_00.000_preamble.md#continuity): هماهنگی در اضطرار منتظر اجازه نمی‌ماند;

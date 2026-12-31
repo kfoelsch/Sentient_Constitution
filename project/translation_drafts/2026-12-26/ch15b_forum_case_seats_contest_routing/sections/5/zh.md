@@ -19,7 +19,7 @@
 
 *简言之，认证质疑有四条路径，各由相应场所受理。*
 
-认证质疑属于[复审案件](definitions/forums_and_routing.md#defa215-review-case)。系统或机构认证记录列出四条路径（[子核心8-F第5.2节 异议路径](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths)；[子核心9-F第5.2节 异议路径](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths)），依**第十五章第4节**适用[争议排序](core_15.000_forum.md#dispute-sequencing)。这些是进入场所的路径，第十五章指定各自受理方。
+认证质疑属于[复审案件](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)。系统或机构认证记录列出四条路径（[子核心8-F第5.2节 异议路径](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths)；[子核心9-F第5.2节 异议路径](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths)），依**第十五章第4节**适用[争议排序](core_15.000_forum.md#dispute-sequencing)。这些是进入场所的路径，第十五章指定各自受理方。
 
 - **公开记录质疑路径**是认证记录普通争议的常规第一步。质疑记入认证记录，**第十六章第5节**（*及时解决、重要性层级与防拖延纪律*）的分级时限自收到起算。内部运营方审查、供应商证明或技术签认均非此路径。
 - **组成场所路径**依[子核心15-A — §5 默认场所表](subcore_15.010_forum_intake_default_venue.md#5-default-venue-table)默认表，将单项认证认定的质疑交有管辖权的场所类别。

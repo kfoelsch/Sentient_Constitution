@@ -1,6 +1,6 @@
 # Def.A-S2.1 সুরক্ষিত প্রতিবেদন (অনিয়ম প্রকাশ)
 
-<!-- AI-assisted draft, unreviewed. Source: definitions/accountability_and_redress.md, definition SHA-256 d055d3f71a497f0611adae3635d162f0530c7f2b2ae51e84c8d9d5f8dbea3646. -->
+<!-- AI-assisted draft, unreviewed. Source: definitions/accountability_and_redress.md, definition SHA-256 6f44ea8923e2d31f4068318c4a1aa0e1511cc48dc436ebbc95466b73907e407c. -->
 
 <a id="protected-reporting-whistleblowing"></a>
 
@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">অনুসরণ</span></strong></summary>
 
 - পরবর্তী উৎস: [2.1 আপসহীন সীমা: নিরাপত্তা ও সত্য](../../../../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [S8-B §4 সমগ্র ব্যবস্থা প্রত্যয়ন মূল্যায়ন](../../../../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation); [S8-B §6 অধিকারসীমা ও ক্ষেত্র মূল্যায়ন](../../../../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — যেখানে প্রতিবেদন নিরাপত্তা, সত্য, জবাবদিহি বা বস্তুগত ঝুঁকির প্রমাণ দেয়।
-- গোষ্ঠীর উপাদান: [সুরক্ষিত প্রতিবেদন ও প্রতিশোধবিরোধিতা](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- গোষ্ঠীর উপাদান: [সুরক্ষিত প্রতিবেদন ও প্রতিশোধবিরোধিতা](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - সঙ্গে পড়ুন:
-  - [জবাবদিহি](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
-  - [চ্যালেঞ্জযোগ্যতা](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [নিরীক্ষাযোগ্যতা](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [প্রমাণ সংরক্ষণ](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [স্বচ্ছতা](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency),
-  - [প্রতিকার ও সংশোধন](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [সুরক্ষিত প্রতিবেদনের প্রতিশোধ ও প্রবেশে বাধা](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+  - [জবাবদিহি](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability),
+  - [চ্যালেঞ্জযোগ্যতা](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [নিরীক্ষাযোগ্যতা](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [প্রমাণ সংরক্ষণ](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation),
+  - [স্বচ্ছতা](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency),
+  - [প্রতিকার ও সংশোধন](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [সুরক্ষিত প্রতিবেদনের প্রতিশোধ ও প্রবেশে বাধা](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -34,10 +34,10 @@
   - **আওতার বাইরে:** সাধারণ কর্মক্ষেত্রের মতামত, পরামর্শ বাক্স বা ব্যক্তিগত অভিযোগ যা সাংবিধানিক প্রতিবেদন সুরক্ষা দাবি করে না।
 <a id="protected-reporting-whistleblowing-a"></a>
 - **পরিমাপ ও মূল্যায়ন**
-  - **প্রধান মাপ:** [জবাবদিহি পরিমাপ পরিবার](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — সংবেদনশীল সত্তারা নিরাপদে গুরুতর উদ্বেগ জানাতে পারেন কি না এবং প্রতিবেদন গ্রহণ, সংরক্ষণ ও পর্যালোচনা হয় কি না দেখে।
+  - **প্রধান মাপ:** [জবাবদিহি পরিমাপ পরিবার](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — সংবেদনশীল সত্তারা নিরাপদে গুরুতর উদ্বেগ জানাতে পারেন কি না এবং প্রতিবেদন গ্রহণ, সংরক্ষণ ও পর্যালোচনা হয় কি না দেখে।
 
-    **প্রধান মূল্যায়ন:** শুধু নাম নয়, প্রতিবেদনের কাজ দেখুন। এতে অভ্যন্তরীণ পাঠানো, অনুমোদিত তদারকি বা ফোরামের মাধ্যমে বাইরের প্রতিবেদন, প্রমাণ সংরক্ষণ এবং নিরীক্ষা বা পর্যালোচনায় সদ্ভাবের অংশগ্রহণ রয়েছে। [প্রমাণ সংরক্ষণ](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
-  - **গৌণ মাপ:** [জবাবদিহি](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability), [চ্যালেঞ্জযোগ্যতা](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [প্রমাণ সংরক্ষণ](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), [নিরীক্ষাযোগ্যতা](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) — আনুষ্ঠানিক পথ থাকলেও যেসব সহায়ক মাপ প্রতিবেদন ব্যর্থ করতে পারে।
+    **প্রধান মূল্যায়ন:** শুধু নাম নয়, প্রতিবেদনের কাজ দেখুন। এতে অভ্যন্তরীণ পাঠানো, অনুমোদিত তদারকি বা ফোরামের মাধ্যমে বাইরের প্রতিবেদন, প্রমাণ সংরক্ষণ এবং নিরীক্ষা বা পর্যালোচনায় সদ্ভাবের অংশগ্রহণ রয়েছে। [প্রমাণ সংরক্ষণ](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)
+  - **গৌণ মাপ:** [জবাবদিহি](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability), [চ্যালেঞ্জযোগ্যতা](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability), [প্রমাণ সংরক্ষণ](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), [নিরীক্ষাযোগ্যতা](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) — আনুষ্ঠানিক পথ থাকলেও যেসব সহায়ক মাপ প্রতিবেদন ব্যর্থ করতে পারে।
 
     **গৌণ মূল্যায়ন:** প্রতিবেদককে আইনি প্রশ্ন নিখুঁতভাবে বলতে হয় না। যুক্তিসংগত ভিত্তি ও পরিস্থিতির উপযুক্ত পথ থাকলে সুরক্ষা প্রযোজ্য।
 <a id="protected-reporting-whistleblowing-c"></a>

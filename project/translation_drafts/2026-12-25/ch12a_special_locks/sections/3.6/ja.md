@@ -35,7 +35,7 @@
 - **制限対象の経路：**
   - 解散した認可当事者をいかなる名称や形態でも再設立、復活、再登録、運営すること。
   - その後継、支配下事業体、同じ権力中心の下で同じ活動を続ける名義人・殻会社・代理人保有の事業体。さらに、
-  - [領域固有の重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)の共通支配テストでいずれかと一体の運営である運営当事者。解散した運営の継続であり、次のいずれかで示される。
+  - [領域固有の重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)の共通支配テストでいずれかと一体の運営である運営当事者。解散した運営の継続であり、次のいずれかで示される。
     - 同じ者、職、運営当事者が新たな側を指揮または覆すことができ、解散した側にもそうできた。あるいは
     - 新たな側が解散した側と同じ活動を、単一サービスの一部として行う。
   - 制限は名称でなく活動と支配に従う。名称、形態、所在地、保有者を変えても事業体は制限から外れない（[第13章§5.4 回避防止と実質的権限](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)）。

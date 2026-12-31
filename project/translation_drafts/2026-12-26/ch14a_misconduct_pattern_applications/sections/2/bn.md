@@ -25,8 +25,8 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলের সংশ্লিষ্ট স্তম্ভগুলো
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): পুনরাবৃত্ত আক্রমণের রূপের উত্তর একইভাবে দেওয়া হয়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): পর্যালোচকেরা একই ধরন একইভাবে চেনেন;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): পুনরাবৃত্ত আক্রমণের রূপের উত্তর একইভাবে দেওয়া হয়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): পর্যালোচকেরা একই ধরন একইভাবে চেনেন;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইলের সেবাধীন দুটি লক্ষ্য
     - [বিকাশ](core_00.000_preamble.md#flourishing): অন্যথায় পুনরাবৃত্ত হতো এমন কৌশল থেকে সচেতন সত্তারা সুরক্ষা পায়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): ধরন আগে চিনলে তা সুরক্ষাকে ক্ষয় করতে পারে না;

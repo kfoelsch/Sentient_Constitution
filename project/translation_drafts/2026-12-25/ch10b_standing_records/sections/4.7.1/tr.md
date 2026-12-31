@@ -9,5 +9,5 @@
 
 ##### 4.7.1 Forum Vaka Kaydı
 
-Açık uyuşmazlık için forumun kendi dosyası [Bölüm On beş §5 Forum Vakaları: Girişler, Koltuklar, Kayıtlar ve İtirazlar](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) içinde tanımlanan [**forum vaka kaydı**](definitions/forums_and_routing.md#defa25-forum-case-record)’dır. **Statü Kaydı değildir**.
+Açık uyuşmazlık için forumun kendi dosyası [Bölüm On beş §5 Forum Vakaları: Girişler, Koltuklar, Kayıtlar ve İtirazlar](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) içinde tanımlanan [**forum vaka kaydı**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)’dır. **Statü Kaydı değildir**.
 

@@ -25,9 +25,9 @@
 
 - บทนำ:
   - [องค์ประกอบสี่ส่วนของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบที่เอกสารนี้รับผิดชอบ:
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): บุคคลดู ส่งออก และลบข้อมูลของตนได้;
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): การใช้ข้อมูลทุกครั้งระบุถึงผู้กระทำที่มีชื่อได้;
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): ระบบที่มีผลกระทบสูงเผยแพร่ฐาน **ประเภท O** ที่ทุกคนตรวจได้;
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): บุคคลดู ส่งออก และลบข้อมูลของตนได้;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): การใช้ข้อมูลทุกครั้งระบุถึงผู้กระทำที่มีชื่อได้;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): ระบบที่มีผลกระทบสูงเผยแพร่ฐาน **ประเภท O** ที่ทุกคนตรวจได้;
   - [จุดมุ่งหมายสองประการของรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims): จุดมุ่งหมายทั้งสองที่เอกสารนี้สนับสนุน:
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing): บุคคลยังควบคุมอัตลักษณ์และข้อมูลของตน;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): ข้อมูลสำคัญต่อความต่อเนื่องคงอยู่หลังบริการสิ้นสุดหรือเปลี่ยนไป;

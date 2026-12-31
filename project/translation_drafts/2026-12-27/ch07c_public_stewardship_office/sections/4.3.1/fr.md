@@ -25,4 +25,4 @@ Les perspectives suivent les conditions démographiques, technologiques, économ
     - tendances des coûts des biens essentiels comme l'énergie, les aliments, le logement, les matériaux clés et le travail ;
     - cycles économiques : position dans le cycle et risque, profondeur et calendrier probables des récessions ;
     - changements du travail et de l'emploi, y compris le travail pris en charge par l'automatisation ; et
-    - état de la [capacité productive](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity), y compris le vieillissement et le remplacement des infrastructures ;
+    - état de la [capacité productive](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity), y compris le vieillissement et le remplacement des infrastructures ;

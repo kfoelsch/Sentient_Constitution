@@ -51,7 +51,7 @@
 **청렴성** 포럼은 주요 쟁점 분류, 자기심판 방지 또는 인증으로 구성 질문이 다른 곳에 배정되지 않는 한 시스템 또는 기관 인증 기록의 공식 주도 포럼으로 남는다.
 시스템에 중대한 생태 노출, 환경 전제조건 의존, 수명주기 부담, 복원 의무 또는 합리적으로 예견 가능한 생태 위험이 있으면 최종 인증, 검증, 재인증 또는 환경 조건의 중대한 해제 전에 **환경** 포럼의 환경 정합성 구성 판단(승인 또는 이의)이 필요하다. 적시에 제기된 환경 포럼 이의, 시정 조건 또는 판단 요청 환경 질문이 해결되지 않은 동안 **청렴성** 주도 조정은 이를 확정해서는 안 된다.
 인증과 검증은 **하위 본문 3-A~3-C**, **제10장**, **제4장**, **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)**(*시스템 정합성 인증 작업표*)에 따라 증거에 기반하고 다툴 수 있으며 추적 가능해야 한다.
-- 결과와 [구속력 있는 명령](definitions/accountability_and_redress.md#defa-s14-binding-order)에는 다음이 포함될 수 있다.
+- 결과와 [구속력 있는 명령](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)에는 다음이 포함될 수 있다.
   - 인정;
   - 조건 인정;
   - 시정;

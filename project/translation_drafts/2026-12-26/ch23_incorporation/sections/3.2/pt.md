@@ -15,4 +15,4 @@ Os adotantes devem manter uma **cadeia de custódia auditável** dos artefatos d
 - identidade do custodiante; e
 - vínculo ao documento de adoção em forma suficiente para a proveniência e o escopo aplicável.
 
-Os registros de adoção na cadeia e os registros de custódia exigidos acima são [Registros Essenciais](definitions/forums_and_routing.md#defa24-essential-record). Cada um deve ter cópia física offline em pelo menos três locais separados, em regiões distintas, sob custodiantes diferentes.
+Os registros de adoção na cadeia e os registros de custódia exigidos acima são [Registros Essenciais](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record). Cada um deve ter cópia física offline em pelo menos três locais separados, em regiões distintas, sob custodiantes diferentes.

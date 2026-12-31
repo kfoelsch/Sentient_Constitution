@@ -5,15 +5,15 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Landasan: Prinsip: Bab Dua [§5 Kebenaran](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Kepercayaan](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), dan [§12.2 Batasan Pengungkapan Epistemik](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
-- Dibaca bersama: Bab Tiga [Kepercayaan](definitions/stewardship_and_trust.md#defc41-trust) dan [Kelayakan untuk Dipercaya](definitions/stewardship_and_trust.md#defc43-trustworthiness), untuk menentukan apa yang termasuk kepercayaan yang tidak beralasan dan bagaimana kelayakan untuk dipercaya dinilai.
+- Dibaca bersama: Bab Tiga [Kepercayaan](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) dan [Kelayakan untuk Dipercaya](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness), untuk menentukan apa yang termasuk kepercayaan yang tidak beralasan dan bagaimana kelayakan untuk dipercaya dinilai.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi (O · M · A · C)</span></strong></summary>
 
-- [Kepercayaan](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [Kelayakan untuk Dipercaya](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [Kebenaran (Batasan Konstitusional)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Kepercayaan](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [Kelayakan untuk Dipercaya](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [Kebenaran (Batasan Konstitusional)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

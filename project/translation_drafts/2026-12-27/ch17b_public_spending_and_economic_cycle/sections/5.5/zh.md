@@ -10,5 +10,5 @@
 
 除非议会对指定项目另作决定，可调整支出应随指标变化。
 
-- **公开表决：** 议会通过公布的表决作决定，说明理由、成本和不晚于[资金周期](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle)结束的截止日期。
+- **公开表决：** 议会通过公布的表决作决定，说明理由、成本和不晚于[资金周期](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle)结束的截止日期。
 - **不得转移基本需求：** 本款的任何表决都不得将基本需求移到其他组。

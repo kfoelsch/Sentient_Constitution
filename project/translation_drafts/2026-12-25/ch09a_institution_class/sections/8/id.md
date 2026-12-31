@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Hulu: [Materialitas Spesifik Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Bab Lima §3 Kapan Piagam Sistem dan Institusi Diwajibkan](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- Hulu: [Materialitas Spesifik Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Bab Lima §3 Kapan Piagam Sistem dan Institusi Diwajibkan](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - Baca bersama: [Bab Enam §7 Penyesuaian Proporsional dan Penempatan Gabungan](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -20,7 +20,7 @@
 
 *Secara sederhana: usaha kecil mengurus urusannya sendiri. Kursi konstitusional hanya diperlukan untuk tindakan yang melintasi batas, dan kebijakan yang diterapkan berulang kali dihitung sekali.*
 
-Usaha kecil yang dijalankan oleh satu atau beberapa makhluk sentien memutuskan urusannya sendiri tanpa menempatkan pemegang kursi konstitusional, kecuali suatu tindakan melintasi batas menurut [Materialitas Spesifik Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality).
+Usaha kecil yang dijalankan oleh satu atau beberapa makhluk sentien memutuskan urusannya sendiri tanpa menempatkan pemegang kursi konstitusional, kecuali suatu tindakan melintasi batas menurut [Materialitas Spesifik Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality).
 
 - **Keputusannya sendiri:** hal berikut bukan tindakan yang mengikat secara material jika usaha tidak dapat membentuk ketentuan pasar dan pihak yang berurusan dengannya dapat menolak:
   - apa yang dibuat atau dijualnya;

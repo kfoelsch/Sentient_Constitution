@@ -12,7 +12,7 @@
 
 - Référence en amont : [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship).
 - À lire avec :
-  - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) ;
+  - [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) ;
   - [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) et
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparence, participation et voies accessibles de contestation et de service*).
 
@@ -36,7 +36,7 @@ Chaque institution publie un rapport standard de gouvernance selon un calendrier
   - les résultats de l’assurance externe et
   - les sanctions et mesures de supervision.
 
-**Publication (type O) :** pour les institutions de **classe A**, **classe B** et **classe C**, le rapport fait partie de [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) :
+**Publication (type O) :** pour les institutions de **classe A**, **classe B** et **classe C**, le rapport fait partie de [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) :
 
 - **Diffusion de type O :** il est publié comme données de **type O** selon [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) et [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), librement accessibles en ligne sans péage partout où existe une infrastructure licite de publication,
 - **Substituts licites :** lorsque les données brutes protégées ou hors socle restent restreintes, l’institution publie le substitut licite de **type O** le plus complet possible, et

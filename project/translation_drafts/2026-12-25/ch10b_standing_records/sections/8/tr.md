@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*asgari içerik; inceleme durumu*);
     - [§6.4](#64-versioning) (*sürümlendirme*);
   - **Kanıt:**
-    - [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*kanıtın muhafaza zinciri*).
+    - [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*kanıtın muhafaza zinciri*).
 - Dörtlü bileşenleri: **hesap verebilirlik** (her girişten adlandırılmış kişi sorumludur); **gözetim** (kimse kendi iddiasını doğrulamaz). Başlıca amaçlar: **Serpilme** ve **Süreklilik**.
 - Birlikte okuyun:
   - **Kanıt ve iyi niyet:**
     - [Alt öz 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*doğrulama koltuğunun kayda geçiren ve taraf beyanlarına uyguladığı kanıt standardı*);
-    - [İyi niyet](definitions/truth_and_publication.md#defa-i4-good-faith) (*doğruluk değil samimiyet karinesi*);
+    - [İyi niyet](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*doğruluk değil samimiyet karinesi*);
   - **İtiraz:**
-    - [İtiraz Edilebilirlik](definitions/accountability_and_redress.md#defa-s17-contestability) and
+    - [İtiraz Edilebilirlik](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) and
     - [Madde XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Kayıt itirazı başvurudan önce kaydedilip yönlendirilir*);
     - [Bölüm On beş §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*foruma ulaşan Kayıt itirazları*);
   - **Süre ve kopyalar:**

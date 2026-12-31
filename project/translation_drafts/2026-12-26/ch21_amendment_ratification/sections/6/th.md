@@ -12,14 +12,14 @@
 
 - ก่อนหน้า [§1](#validity-floor) กฎฐานความชอบ และ [§5](#5-burden-of-justification-and-public-traceability) เนื้อหาเหตุผล
 - ขั้นต่อไป [§7](#7-procedural-test-3--authority-chain-and-custody-validity) การดูแลตามการทดสอบเชิงกระบวนการ 3 และ [§3.2](#32-proposal-hearing-and-comment-window) ข้อเสนอและช่วงแสดงความคิดเห็น
-- อ่านร่วมกับ [ความสมบูรณ์ของการเผยแพร่ข้อเสนอ](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*การทดสอบทั่วไปที่ส่วนนี้ใช้*) และ [แกนย่อย 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) ข้อกำหนดภาระและการตรวจสอบย้อนกลับที่อ้างในข้อความบังคับ
+- อ่านร่วมกับ [ความสมบูรณ์ของการเผยแพร่ข้อเสนอ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*การทดสอบทั่วไปที่ส่วนนี้ใช้*) และ [แกนย่อย 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) ข้อกำหนดภาระและการตรวจสอบย้อนกลับที่อ้างในข้อความบังคับ
 </details>
 
 <br>
 
 *กล่าวง่าย ๆ การทดสอบเชิงกระบวนการ 2 ถามว่าได้เผยแพร่ข้อเสนอจริงพร้อมรายละเอียดและเวลาพอให้ผู้ได้รับผลกระทบตอบหรือไม่ ร่างเงาและการเขียนใหม่ในนาทีสุดท้ายที่ไม่มีใครตรวจได้ไม่ผ่าน*
 
-ข้อเสนอแก้ไขเป็นโมฆะหากการเผยแพร่ไม่เข้า [ความสมบูรณ์ของการเผยแพร่ข้อเสนอ](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity) สำหรับการแก้ไข:
+ข้อเสนอแก้ไขเป็นโมฆะหากการเผยแพร่ไม่เข้า [ความสมบูรณ์ของการเผยแพร่ข้อเสนอ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity) สำหรับการแก้ไข:
 
 - **องค์ประกอบ:** การเผยแพร่รวมข้อความเสนอที่แน่นอน ขอบเขตการแก้ไข บทบัญญัติที่ได้รับผล ผลกระทบที่คาด เหตุผลตาม **ส่วนที่ 5** และช่องทางโต้แย้ง
 - **ช่วงเวลาตอบ:** คือช่วงเวลาแสดงความคิดเห็นต่อการแก้ไขใน **ส่วนที่ 3.2** และการเปลี่ยนถ้อยคำเริ่มนับใหม่ตามส่วนนั้น

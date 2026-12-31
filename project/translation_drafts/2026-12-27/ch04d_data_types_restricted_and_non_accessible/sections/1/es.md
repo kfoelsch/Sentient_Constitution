@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Antecedente: [Artículo VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Propiedad de sí sobre el cuerpo*); [Artículo VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Propiedad de sí sobre la mente*); [Artículo XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Límites de seguridad, inteligencia y poder encubierto*).
-- Leer con: [Subcore 4-A §7 Clasificaciones de datos](subcore_04.010_data_types.md#7-data-classifications); [**Def.C2** (*Privacidad (informativa)* — cabecera del grupo de nivel par)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- Leer con: [Subcore 4-A §7 Clasificaciones de datos](subcore_04.010_data_types.md#7-data-classifications); [**Def.C2** (*Privacidad (informativa)* — cabecera del grupo de nivel par)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -21,6 +21,6 @@
 
 **Propósito:** **Subcore 4-D** define los seis tipos restringidos o no accesibles por defecto y establece sus deberes de acceso y manejo.
 
-**Función:** [Subcore 4-A Tipos de datos](subcore_04.010_data_types.md#subcore-4-a-data-types) sitúa estos tipos en las bandas *restringido por defecto* y *no accesible por defecto* y fija las reglas comunes. Este Subcore indica el contenido, los ámbitos de privacidad y los deberes de cada tipo. Es la normativa de la capa de sistemas para el grupo de privacidad de estos tipos en [**Def.C2** (*Privacidad (informativa)* — cabecera del grupo de nivel par)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+**Función:** [Subcore 4-A Tipos de datos](subcore_04.010_data_types.md#subcore-4-a-data-types) sitúa estos tipos en las bandas *restringido por defecto* y *no accesible por defecto* y fija las reglas comunes. Este Subcore indica el contenido, los ámbitos de privacidad y los deberes de cada tipo. Es la normativa de la capa de sistemas para el grupo de privacidad de estos tipos en [**Def.C2** (*Privacidad (informativa)* — cabecera del grupo de nivel par)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 **Alcance:** todo sistema e institución que posea datos **tipo F**, **H**, **I**, **K**, **N** o **S**, incluido ese contenido dentro de material abierto o accesible para auditoría.

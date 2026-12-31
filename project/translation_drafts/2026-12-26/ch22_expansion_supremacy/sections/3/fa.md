@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - بالادست: [فصل بیست‌ودوم](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) چارچوب فصل؛ [فصل بیستم](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) عدم پسرفت (گسترش نباید آزمون ماهوی ۱ را نقض کند).
-- پایین‌دست: [فصل بیست و یکم §۱۰.۱ تداوم برتری و حقوق اعتراض هنگام اصلاح](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) تداوم هنگام تغییر؛ [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*از جمله بررسی سازگاری با فصل‌های دوم و سوم در متن اجرایی*).
+- پایین‌دست: [فصل بیست و یکم §۱۰.۱ تداوم برتری و حقوق اعتراض هنگام اصلاح](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) تداوم هنگام تغییر؛ [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*از جمله بررسی سازگاری با فصل‌های دوم و سوم در متن اجرایی*).
 - همراه با: [فصل چهارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) هنگامی که افزوده‌ها به حقوق یا طبقات تازه مربوطند.
 </details>
 

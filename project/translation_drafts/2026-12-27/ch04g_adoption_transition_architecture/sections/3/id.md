@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Hulu: [Pasal XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Tata Kelola Transisi Adopsi, Kesinambungan, dan Penetapan Ulang Acuan*) dan [Pasal XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Makhluk Berindra yang Diakui dan Partisipasi Nonteritorial*).
-- Baca bersama: [Gerbang Transisi Adopsi](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- Baca bersama: [Gerbang Transisi Adopsi](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

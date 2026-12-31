@@ -16,8 +16,8 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस अध्याय के आधार स्तंभ:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): आदेश तभी लागू माना जाता है जब अपेक्षित कार्रवाई या संयम सचमुच हो;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): आदेशित उपचार अनिश्चित देरी के बिना मिलता है;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): आदेश तभी लागू माना जाता है जब अपेक्षित कार्रवाई या संयम सचमुच हो;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): आदेशित उपचार अनिश्चित देरी के बिना मिलता है;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह अध्याय सेवा करता है:
     - [Flourishing](core_00.000_preamble.md#flourishing): संवेदनशील प्राणियों को उनका देय उपचार मिलता है;
     - [Continuity](core_00.000_preamble.md#continuity): हानि लाभ देना बंद करती है और साझा तंत्र सुरक्षित रहते हैं;

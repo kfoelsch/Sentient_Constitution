@@ -11,7 +11,7 @@
 
 *En términos sencillos: los capítulos anteriores deciden qué ocurrió y qué sigue, y el capítulo sobre foros dice quién resuelve las disputas. Este capítulo trata de lo que viene después: asegurar que alguien ejecute cada orden vinculante a tiempo y que no pueda eludirse.*
 
-**Propósito:** el Capítulo Dieciocho (Ejecución) establece cómo se ejecutan las [órdenes vinculantes](definitions/accountability_and_redress.md#defa-s14-binding-order) del proceso de determinación de situación, la revisión de foros y la certificación, de modo que una orden solo cuente cuando se cumpla de hecho.
+**Propósito:** el Capítulo Dieciocho (Ejecución) establece cómo se ejecutan las [órdenes vinculantes](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) del proceso de determinación de situación, la revisión de foros y la certificación, de modo que una orden solo cuente cuando se cumpla de hecho.
 
 **Función:** lugar de este capítulo:
 

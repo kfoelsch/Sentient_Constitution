@@ -26,7 +26,7 @@
 
 மூன்று அத்தியாயங்கள் ஒரே தொடராகச் செயல்படுகின்றன:
 
-- உருவாக்கப்பட்ட தரப்பு என்ன செய்வதாகக் கூறுகிறது, செயல்படும்போது ஒவ்வொரு பதவியையும் யார் வகிக்கலாம் என்பதைக் கூறுகிறது ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- உருவாக்கப்பட்ட தரப்பு என்ன செய்வதாகக் கூறுகிறது, செயல்படும்போது ஒவ்வொரு பதவியையும் யார் வகிக்கலாம் என்பதைக் கூறுகிறது ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - அந்தப் பதவிகளை எவ்வாறு பிரிக்க வேண்டும் என்பதைக் கூறுகிறது ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - அமைப்பையும் தனியாக நிறுவனத்தையும் சான்றளிக்கிறது. ஒவ்வொன்றும் பதவிகளைப் பயன்படுத்தும் கட்டுப்படுத்தும் செயல். முடிவுகளை அமைப்பு அல்லது நிறுவனச் சாசனத்திற்குத் திருப்புகிறது. ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

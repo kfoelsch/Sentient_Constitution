@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">참조 경로</span></strong></summary>
 
-- 상위 참조: [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- 상위 참조: [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - 함께 읽기: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -20,7 +20,7 @@
 
 *쉽게 말해 소규모 사업체는 자체 업무를 운영한다. 헌법상 좌석은 경계를 넘는 행위에만 필요하며 반복 적용하는 정책은 한 번만 센다.*
 
-한 명 또는 소수의 센티언트가 운영하는 소규모 사업체는 [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 따라 행위가 경계를 넘지 않는 한 헌법상 좌석 없이 자체 업무를 결정한다.
+한 명 또는 소수의 센티언트가 운영하는 소규모 사업체는 [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 따라 행위가 경계를 넘지 않는 한 헌법상 좌석 없이 자체 업무를 결정한다.
 
 - **자체 결정:** 사업체가 시장 조건을 좌우할 수 없고 거래 상대가 거래를 거절할 수 있다면 다음은 중대한 구속력을 가진 행위가 아니다.
   - 무엇을 만들거나 판매하는지

@@ -25,9 +25,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad):
-    - [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness): a function keeps running when the body that holds it cannot;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
+    - [সময়ানুবর্তিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness): a function keeps running when the body that holds it cannot;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): [ধারাবাহিকতা](core_00.000_preamble.md#continuity), because public functions survive the failure of the bodies that hold them;
 - দ্বিতীয় অধ্যায়ের নীতি:
   - [§15.7 সময়সীমা পেরোলে উত্তরণ](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);

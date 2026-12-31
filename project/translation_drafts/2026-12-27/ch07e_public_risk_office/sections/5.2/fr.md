@@ -8,7 +8,7 @@
 <a id="52-warnings-and-naming"></a>
 #### 5.2 Avertissements et désignation
 
-Le bureau publie un **avertissement** lorsqu’il constate un risque crédible et important pour autrui auquel il n’est pas fait face. Il publie un **avertissement urgent** lorsque le risque relève de façon crédible d’un [préjudice irréversible](definitions/harm_and_proportionality.md#defa16-irreversible-harm) ou d’un [risque existentiel](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) et peut survenir avant qu’un examen ordinaire puisse agir. Chaque avertissement
+Le bureau publie un **avertissement** lorsqu’il constate un risque crédible et important pour autrui auquel il n’est pas fait face. Il publie un **avertissement urgent** lorsque le risque relève de façon crédible d’un [préjudice irréversible](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) ou d’un [risque existentiel](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) et peut survenir avant qu’un examen ordinaire puisse agir. Chaque avertissement
 
 - **Expose la conclusion**
   - **Risque et facteurs** Le risque, ses causes profondes et ses facteurs interdépendants, ainsi que les facteurs examinés jugés importants ou non, avec les motifs.

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Référence en amont : [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Participation à la gouvernance et droit de vote*).
-- À lire avec : [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- À lire avec : [Sentience Non-Exclusion](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 </details>
 
@@ -23,7 +23,7 @@ L’admissibilité ne peut dépendre de l’âge, ouvertement ou de façon dégu
 
 - **Aucune barrière d’âge :** l’**âge chronologique ou le stade de vie seul** ne disqualifie pas.
 - **La résidence n’est pas une règle d’âge :** la période de [§6 Joining the Electorate](#6-joining-the-electorate) s’applique pareillement à chaque être sensible.
-- **Exigences de compétence :** les exigences de compétence, capacité ou aptitude doivent satisfaire au **chapitre trois, y compris son sous-cœur** ([**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) et [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity)) et ne pas constituer une **discrimination déguisée liée à l’âge**.
+- **Exigences de compétence :** les exigences de compétence, capacité ou aptitude doivent satisfaire au **chapitre trois, y compris son sous-cœur** ([**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) et [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)) et ne pas constituer une **discrimination déguisée liée à l’âge**.
 - **Suspension et rétablissement :** ils suivent l’application et la levée du verrou de statut selon les mêmes critères constitutionnels et incorporés.
 
 <a id="6-joining-the-electorate"></a>

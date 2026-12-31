@@ -25,9 +25,9 @@
 
 - పీఠిక
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైల్‌కు వర్తించే స్తంభాలు
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ప్రతి స్థితి రికార్డు ధ్రువీకరించినవారిని, సంరక్షకుని పేర్కొంటుంది. ఎవరూ తమ రికార్డును తామే ఉంచుకోరు.
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ప్రతి స్థితి రికార్డు సమీక్షకు అవసరమైన సామగ్రి, సవాలు మార్గం పేర్కొంటుంది.
-    - [Participation](definitions/apex_participation_leg.md#participation): చెల్లింపులేని అనధికార పనికి బృందం, వ్యవస్థ లేదా సంస్థ చార్టర్, అధికారిక సంస్థ లేకుండానే గుర్తింపు రావచ్చు.
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి స్థితి రికార్డు ధ్రువీకరించినవారిని, సంరక్షకుని పేర్కొంటుంది. ఎవరూ తమ రికార్డును తామే ఉంచుకోరు.
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ప్రతి స్థితి రికార్డు సమీక్షకు అవసరమైన సామగ్రి, సవాలు మార్గం పేర్కొంటుంది.
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): చెల్లింపులేని అనధికార పనికి బృందం, వ్యవస్థ లేదా సంస్థ చార్టర్, అధికారిక సంస్థ లేకుండానే గుర్తింపు రావచ్చు.
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైల్ సేవించే రెండు లక్ష్యాలు
     - [Flourishing](core_00.000_preamble.md#flourishing): సంరక్షణ, బోధన, మరమ్మత్తు, పరస్పర సహాయం సమాన ప్రమాణాలతో గుర్తించబడతాయి.
     - [Continuity](core_00.000_preamble.md#continuity): పర్యావరణ, మౌలిక సదుపాయాల సహాయం, హాని ఘటన రకాల్లో పేర్కొంటారు.

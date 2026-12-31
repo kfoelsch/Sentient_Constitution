@@ -23,7 +23,7 @@
 - 仅核对各项齐全及递交者为审计员、被审计方或持有结果的论坛或认证者。
 - 出具注明日期的收据，说明齐全或列出缺项。
 - 依[Subcore 15-D §3 Access Classes](subcore_16.040_forum_record_retention_custody.md#3-access-classes)为每份正式记录标注访问类别并维护登记册。结果默认公开。限制须依该节说明理由，并保留日后复核路径。
-- 将显示可能越过[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)界线、资金或资源被转移或隐匿、未披露的利益冲突或奖励失当的发现，不作裁决地转交受理分流机构依 **CF-15.415 §4**（*受理分流机构*）转送。
+- 将显示可能越过[Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)界线、资金或资源被转移或隐匿、未披露的利益冲突或奖励失当的发现，不作裁决地转交受理分流机构依 **CF-15.415 §4**（*受理分流机构*）转送。
 - 通知处理被审计方认证、验证或再认证的**诚信**论坛已有结果备案，以供系统或机构认证记录引用。
 
 **诚信登记员不做什么。**
@@ -39,7 +39,7 @@
 
 **保障措施。**
 - **收据并非背书。** 登记员检查属行政事务，论坛不受其约束。
-- **不得搁置。** 登记员须在收到结果七日内录入登记册，不得扣留、拖延或埋没。审计员报告访问遭拒或审计受阻属于[Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)。
+- **不得搁置。** 登记员须在收到结果七日内录入登记册，不得扣留、拖延或埋没。审计员报告访问遭拒或审计受阻属于[Protected Reporting (Whistleblowing)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)。
 - **不设许可门槛。** 拖延、错误或拒绝不阻止被审计方运营。缺失或迟延审计是须记录纠正的缺陷。被审计方或审计员可依 **CF-15.415 §4**（*受理分流机构*）路径质疑。
 - **不得引导。** 不得利用资金、收费或分类将被审计方推向偏好审计员或论坛。
 - **不得自裁。** 接收结果的登记员工作人员不得参加审理该方财务或资源争议实体问题的合议组（**CF-15.425**（*诚信保障、防控制与防自裁支持*））。

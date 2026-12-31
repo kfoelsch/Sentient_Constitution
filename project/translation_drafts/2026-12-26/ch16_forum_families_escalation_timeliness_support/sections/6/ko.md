@@ -24,4 +24,4 @@
 
 이 절은 등급 상한과 제5절 **비상 차단 후 이의 복원** 규칙을 재사용한다. [§5 적시 해결, 중요도 단계 및 지연 방지 규율](#time-scale-settings)의 비상 설정 3일 보호 단계 상한 외에 별도 기한표를 추가하지 않는다.
 
-조정된 침해가 여러 시스템이나 거버넌스 기관에 미치면 [하위 본문 6-A §6 거버넌스 기관 침해 시 연속성](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised)이 같은 시계, 계속 부담 및 심사 최저선 아래 광역 대응과 [임시 연속성 권한](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority)을 규율한다.
+조정된 침해가 여러 시스템이나 거버넌스 기관에 미치면 [하위 본문 6-A §6 거버넌스 기관 침해 시 연속성](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised)이 같은 시계, 계속 부담 및 심사 최저선 아래 광역 대응과 [임시 연속성 권한](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority)을 규율한다.

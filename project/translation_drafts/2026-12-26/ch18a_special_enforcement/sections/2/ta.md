@@ -29,9 +29,9 @@
 
 - முன்னுரை:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு தாங்கும் கூறுகள்:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): முடக்குதல், பறிமுதல் அல்லது வலிமை கடுமையான மீளாய்வுக்குரிய விதிகளின்படியே பயன்படுத்தப்படும்;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): இவ்வலுவான நடவடிக்கைகள் நெருக்கமாகக் கண்காணிக்கப்படும்;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): தேவைப்படும் நேரத்திற்கு மட்டுமே பயன்படுத்தப்படும்;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): முடக்குதல், பறிமுதல் அல்லது வலிமை கடுமையான மீளாய்வுக்குரிய விதிகளின்படியே பயன்படுத்தப்படும்;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): இவ்வலுவான நடவடிக்கைகள் நெருக்கமாகக் கண்காணிக்கப்படும்;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): தேவைப்படும் நேரத்திற்கு மட்டுமே பயன்படுத்தப்படும்;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பின் இரு நோக்கங்கள்:
     - [Flourishing](core_00.000_preamble.md#flourishing): இன்னும் ஆபத்தானவரிடமிருந்து உணர்வுள்ளோர் பாதுகாக்கப்படுகின்றனர்;
     - [Continuity](core_00.000_preamble.md#continuity): உரியதை மீட்பதால் தீங்கைச் சரிசெய்ய முடிகிறது;

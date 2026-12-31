@@ -19,4 +19,4 @@
 
 *쉽게 말해 권리, 포럼 경로 또는 무결성 규칙에 닿는 변경은 채택으로 인정되기 전에 독립 심사와 공개적이고 이의 제기 가능한 공식 기록이 필요하다.*
 
-제4장의 권리 최저선, 판정 경로 또는 무결성과 감독 조건에 실질적으로 영향을 미치는 개정안은 [엄격 심사](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny)을 받아야 한다. 채택 전에 독립 심사와 이의 제기 가능한 공개가 필요하다.
+제4장의 권리 최저선, 판정 경로 또는 무결성과 감독 조건에 실질적으로 영향을 미치는 개정안은 [엄격 심사](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny)을 받아야 한다. 채택 전에 독립 심사와 이의 제기 가능한 공개가 필요하다.

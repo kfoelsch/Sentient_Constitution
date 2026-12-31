@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">स्रोत</span></strong></summary>
 
 - मूल स्रोत: [अनुच्छेद XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*अपनाने के संक्रमण का संविधान और प्रवासन शासन*).
-- साथ पढ़ें: [अपनाने का संक्रमण](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- साथ पढ़ें: [अपनाने का संक्रमण](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@
 **अध्याय दो के सिद्धांत**
 
 - प्रस्तावना:
-  - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims) — [समृद्धि](definitions/apex_flourishing_aim.md#flourishing-constitutional) and [निरंतरता](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims) — [समृद्धि](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) and [निरंतरता](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad) — भागीदारी, निगरानी, जवाबदेही और समयबद्धता;
 - अध्याय दो के सिद्धांत:
   - [§3 आधारभूत उद्देश्य: कल्याण](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); and

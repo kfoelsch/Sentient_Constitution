@@ -10,5 +10,5 @@
 
 பொருளளவில் இணங்காத பழைய முறைமை அல்லது சொத்தை இணக்கமாக்க முடியாவிட்டால் அல்லது அதன் பொறுப்பாளர் ஒத்துழைக்க மறுத்தால்:
 
-- **சீரமைப்பு:** ஏற்பாளர் அதை [சொத்துச் சீரமைப்பு](definitions/reopening_and_review.md#defc-i4-asset-remediation) க்கு [உறுப்புரை XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*இணங்காத சொத்துகளும் முறைமைகளும் மற்றும் தன்னார்வ ஒப்படைப்பு ஊக்கங்களும்*) படி அனுப்புகிறார்; மற்றும்
+- **சீரமைப்பு:** ஏற்பாளர் அதை [சொத்துச் சீரமைப்பு](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) க்கு [உறுப்புரை XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*இணங்காத சொத்துகளும் முறைமைகளும் மற்றும் தன்னார்வ ஒப்படைப்பு ஊக்கங்களும்*) படி அனுப்புகிறார்; மற்றும்
 - **தவறான பயன்பாடு:** நிரந்தர அரசியலமைப்பு எதிர்ப்புப் பயன்பாடு [உறுப்புரை XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*சொத்துகள் மற்றும் வளங்களின் அரசியலமைப்பு எதிர்ப்புப் பயன்பாடு*) படியே உள்ளது.

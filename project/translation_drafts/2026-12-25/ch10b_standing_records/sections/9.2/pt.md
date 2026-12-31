@@ -23,7 +23,7 @@ Esta subseção implementa sem restringir [Capítulo Dezesseis §3.5 Fóruns de 
 - Verifica apenas completude e que deposita o auditor, a parte auditada ou fórum ou certificador que tem o resultado.
 - Dá recibo datado indicando completude ou faltas.
 - Classifica cada registro oficial por acesso sob [Subnúcleo 16-D §3 Classes de acesso](subcore_16.040_forum_record_retention_custody.md#3-access-classes) e mantém registro. O resultado é público por padrão. Restrição é justificada sob a seção e deixa caminho para revisão posterior.
-- Encaminha sem julgar à triagem sob **CF-15.415 §4** (*Órgão de Triagem de Entrada*) achados de possível cruzamento segundo [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), desvio ou ocultação de fundos ou recursos, conflito não divulgado ou recompensa desalinhada.
+- Encaminha sem julgar à triagem sob **CF-15.415 §4** (*Órgão de Triagem de Entrada*) achados de possível cruzamento segundo [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), desvio ou ocultação de fundos ou recursos, conflito não divulgado ou recompensa desalinhada.
 - Informa os fóruns de **Integridade** que certificam, validam ou recertificam a parte para que o Registro de Certificação cite o resultado.
 
 **O que não faz:**
@@ -39,7 +39,7 @@ Esta subseção implementa sem restringir [Capítulo Dezesseis §3.5 Fóruns de 
 
 **Salvaguardas:**
 - **Recibo não é endosso:** A verificação é administrativa. O fórum não fica vinculado a ela.
-- **Sem arquivamento silencioso:** O registrador insere o resultado em até sete dias do recebimento. Não pode retê-lo, atrasá-lo ou ocultá-lo. Relato do auditor de acesso negado ou obstrução é [Denúncia protegida (alerta)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+- **Sem arquivamento silencioso:** O registrador insere o resultado em até sete dias do recebimento. Não pode retê-lo, atrasá-lo ou ocultá-lo. Relato do auditor de acesso negado ou obstrução é [Denúncia protegida (alerta)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 - **Sem barreira:** Atraso, erro ou recusa nunca param a parte auditada. Auditoria ausente ou tardia é defeito a registrar e corrigir. A parte ou auditor pode contestar sob **CF-15.415 §4** (*Órgão de Triagem de Entrada*).
 - **Sem direcionamento:** Não pode usar financiamento, taxas ou triagem para favorecer auditor ou fórum.
 - **Sem autojulgamento:** Pessoal que recebeu o resultado não integra painel de mérito de disputa sobre finanças ou recursos da parte (**CF-15.425** (*Salvaguardas de integridade, operações anticaptura e apoio contra autojulgamento*)).

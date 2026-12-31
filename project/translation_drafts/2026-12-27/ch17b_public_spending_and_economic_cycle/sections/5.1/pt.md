@@ -10,8 +10,8 @@
 
 Cada indicador mede continuamente a distância de uma economia em relação ao estado normal.
 
-- **Nacional:** O [Indicador Econômico Nacional](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) abrange todo o adotante, quer se chame nação ou não.
-- **Regional:** Um [Indicador Econômico Regional](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) abrange uma região, comparada ao seu próprio estado normal. Cada adotante com regiões mantém um por região.
+- **Nacional:** O [Indicador Econômico Nacional](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) abrange todo o adotante, quer se chame nação ou não.
+- **Regional:** Um [Indicador Econômico Regional](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) abrange uma região, comparada ao seu próprio estado normal. Cada adotante com regiões mantém um por região.
 
 As mesmas três marcas dão escala a cada indicador.
 

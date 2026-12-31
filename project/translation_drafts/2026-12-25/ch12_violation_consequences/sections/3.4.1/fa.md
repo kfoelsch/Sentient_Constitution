@@ -19,6 +19,6 @@
   - منبع تأمین مالی؛ و
   - تاریخ آغاز.
 - **لازم نیست:** تکمیل جبران. سابقه بازشده جبران لازم است.
-- **شامل نیست:** تدابیر حفاظتی موقت طبق [فصل شانزدهم §4 حمایت موقت](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)، از جمله [توقف موقت](definitions/accountability_and_redress.md#defa-s113-interim-hold) که چون قفل نیست به سابقه باز جبران نیاز ندارد.
+- **شامل نیست:** تدابیر حفاظتی موقت طبق [فصل شانزدهم §4 حمایت موقت](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)، از جمله [توقف موقت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) که چون قفل نیست به سابقه باز جبران نیاز ندارد.
 - <a id="341-special-locks-urgency-bridge"></a>**قفل‌های ویژه:** این پیش‌شرط برای قفل‌های ویژه طبق [§۴.۵ قفل‌های ویژه](#45-special-locks) نیز اعمال می‌شود. اگر انتظار برای سابقه جبران خطر آسیب جدی داشته باشد، قفل ویژه می‌تواند نخست اعمال شود، اما سابقه جبران همان یافته نقض تأییدشده باید در **بازه بازبینی سریع** ([فصل شانزدهم §۵ حل به‌موقع، رده‌های اهمیت و انضباط ضد تأخیر](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)) باز باشد. وگرنه قفل طبق حکم بعدی معیوب است. تصمیم اعمال قفل آسیبی را که نمی‌توانست منتظر بماند ثبت می‌کند.
 - **قفل معیوب:** قفلی که بدون سابقه باز جبران اعمال شود معیوب است و باید در بازه رده‌ای [فصل شانزدهم §۵ حل به‌موقع، رده‌های اهمیت و انضباط ضد تأخیر](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) اصلاح یا به دامنه حفاظت موقت محدود شود.

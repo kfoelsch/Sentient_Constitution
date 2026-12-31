@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Fuentes previas: [Subnúcleo 10-F Integración de la posición](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
-- Leer junto con: [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- Leer junto con: [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 
 </details>
 

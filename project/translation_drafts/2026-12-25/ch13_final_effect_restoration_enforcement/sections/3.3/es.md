@@ -30,7 +30,7 @@ Esta subsección establece qué es público, qué queda privado y cómo se limit
 
 - **Seres perjudicados y otros protegidos:** el aviso no identifica al ser perjudicado ni a informantes o testigos protegidos salvo que ese ser elija identificarse.
   - La elección debe ser informada y libre de presión del sujeto, foro o cualquier parte, y puede retirarse para publicaciones posteriores.
-  - Si el ser perjudicado no puede decidir, su representante independiente decide en su interés superior conforme a [Norma del interés superior](definitions/development_family_care.md#defp31-best-interest-standard).
+  - Si el ser perjudicado no puede decidir, su representante independiente decide en su interés superior conforme a [Norma del interés superior](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard).
   - El ser sintiente que elige ser identificado se nombra como el ser perjudicado.
 - **Seres en desarrollo:** no se publica una determinación contra un ser en desarrollo. Sí se publica el aviso sobre el adulto, institución o sistema responsable.
 

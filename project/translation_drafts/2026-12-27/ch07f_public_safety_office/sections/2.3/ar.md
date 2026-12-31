@@ -15,8 +15,8 @@
 - المقدمة:
   - [السؤالان الأساسيان](core_00.000_preamble.md#two-fundamental-questions): يفشل النظام عندما لا يكافئ كشف الخطر على الآخرين أو خفضه، ويكافئ تعريضهم لخطر لم يقبلوه;
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad):
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): يُحصى الضرر خارج الهيئات التي تسببه;
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يمكن لأي شخص الإبلاغ عن خطر ورؤية ما تظهره الأرقام;
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): يُحصى الضرر خارج الهيئات التي تسببه;
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يمكن لأي شخص الإبلاغ عن خطر ورؤية ما تظهره الأرقام;
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): [الاستمرارية](core_00.000_preamble.md#continuity), لأن الضرر يُرى ما دام من الممكن منعه, [الازدهار](core_00.000_preamble.md#flourishing), لأن الخطر المزعوم يُختبر بالواقع قبل استخدامه لتقييد أي شخص;
 - مبادئ الفصل الثاني (*القيم والمبادئ*):
   - [§4.1 التعامل مع المخاطر](core_02.000_values_principles.md#41-engaging-risk);

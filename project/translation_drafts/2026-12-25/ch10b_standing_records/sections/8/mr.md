@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*किमान मजकूर; पुनरावलोकन स्थिती*);
     - [§6.4](#64-versioning) (*आवृत्तीकरण*);
   - **पुरावे:**
-    - [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*पुराव्याची अभिरक्षा-साखळी*).
+    - [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*पुराव्याची अभिरक्षा-साखळी*).
 - चतुष्काचे पाय: **उत्तरदायित्व** (प्रत्येक नोंदीसाठी नामित कर्ता उत्तर देतो); **देखरेख** (कोणताही पक्ष स्वतःचा दावा पडताळत नाही). प्राथमिक उद्दिष्टे: **समुन्नती** आणि **सातत्य**.
 - सोबत वाचा:
   - **पुरावे व सद्भावना:**
     - [उपप्रकरण 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*नोंदकर्ता व पक्षांच्या विधानांना सत्यापन स्थान लावते ते पुरावा मानक*)
-    - [सद्भावना](definitions/truth_and_publication.md#defa-i4-good-faith) (*प्रामाणिकपणाचे अनुमान, अचूकतेचे नव्हे*);
+    - [सद्भावना](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*प्रामाणिकपणाचे अनुमान, अचूकतेचे नव्हे*);
   - **आव्हान:**
-    - [आव्हानयोग्यता](definitions/accountability_and_redress.md#defa-s17-contestability) आणि
+    - [आव्हानयोग्यता](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) आणि
     - [अनुच्छेद XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*नोंदीवर उपस्थित आव्हान कोणत्याही अर्जाआधी नोंदवून पाठवले जाते*)
     - [पंधरावे प्रकरण §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*मंचाकडे पोहोचलेल्या नोंदींची आव्हाने*)
   - **वेळ व प्रती:**

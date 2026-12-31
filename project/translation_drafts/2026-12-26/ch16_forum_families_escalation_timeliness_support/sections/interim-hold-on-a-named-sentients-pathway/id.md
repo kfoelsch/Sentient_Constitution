@@ -7,7 +7,7 @@
 
 #### Penahanan Sementara Jalur Makhluk Sadar Bernama
 
-[Penahanan Sementara](definitions/accountability_and_redress.md#defa-s113-interim-hold) yang dijelaskan di subbagian ini adalah langkah antara tuduhan dan temuan pelanggaran terverifikasi. Ini perlindungan sementara terhadap pelaksanaan satu peran, kewenangan, jalur berpagar, atau perkara tertentu oleh satu makhluk sadar yang disebutkan. Ini bukan temuan pelanggaran, penguncian, atau hukuman.
+[Penahanan Sementara](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) yang dijelaskan di subbagian ini adalah langkah antara tuduhan dan temuan pelanggaran terverifikasi. Ini perlindungan sementara terhadap pelaksanaan satu peran, kewenangan, jalur berpagar, atau perkara tertentu oleh satu makhluk sadar yang disebutkan. Ini bukan temuan pelanggaran, penguncian, atau hukuman.
 
 **Kapan dan bagaimana penahanan diterbitkan:**
 
@@ -45,13 +45,13 @@ Tingkat bukti meningkat sesuai sifat pembatasan penahanan, sebagaimana diwajibka
 
 **Yang tidak dilakukan penahanan:**
 
-- **Tanpa temuan pelanggaran atau dampak kedudukan:** Penahanan bukan bukti kebenaran tuduhan dan tidak mendukung inferensi yang merugikan. Ini bukan [Catatan Jejak](definitions/standing.md#defa312-standing-record), masukan Bab Sepuluh, atau penetapan Bab Empat Belas, dan hanya proses pokok perkara yang memverifikasi fakta ([Subinti 10-B §4.7 Batas Forum](subcore_10.020_standing_assessment.md#47-forum-boundary)).
+- **Tanpa temuan pelanggaran atau dampak kedudukan:** Penahanan bukan bukti kebenaran tuduhan dan tidak mendukung inferensi yang merugikan. Ini bukan [Catatan Jejak](definitions/subcore_03.accountability_standing.md#defa312-standing-record), masukan Bab Sepuluh, atau penetapan Bab Empat Belas, dan hanya proses pokok perkara yang memverifikasi fakta ([Subinti 10-B §4.7 Batas Forum](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **Tanpa penerbitan ulang:** Setelah penahanan berakhir atau kedaluwarsa, tidak ada penahanan baru atas fakta yang sama atau hampir sama tanpa fakta baru terverifikasi.
 - **Penguncian dan waktu:** Penahanan tidak pernah diubah menjadi penguncian kedudukan. Jika proses pokok memverifikasi pelanggaran, aturan penguncian berlaku sejak temuan, dan waktu dalam penahanan pada jalur berpagar yang sama dihitung ke batas waktu penguncian sebagaimana ditetapkan [Bab Dua Belas §4.6 Penahanan Sementara dan Penguncian](core_12.000_violation_consequences.md#46-interim-holds-and-locks).
 
 **Kesalahan dan publikasi:**
 
-- **Bila penahanan keliru:** Penahanan yang berakhir tanpa temuan pelanggaran atau dibatalkan dicatat demikian. Tidak ada inferensi merugikan. Makhluk sadar berhak atas [Pemulihan dan Remediasi](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) untuk kerugian selama penahanan, dan pola penahanan keliru membuka peninjauan **Integritas**.
+- **Bila penahanan keliru:** Penahanan yang berakhir tanpa temuan pelanggaran atau dibatalkan dicatat demikian. Tidak ada inferensi merugikan. Makhluk sadar berhak atas [Pemulihan dan Remediasi](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) untuk kerugian selama penahanan, dan pola penahanan keliru membuka peninjauan **Integritas**.
 - **Publikasi:** Untuk setiap penerapan dan periode, pengadopsi menerbitkan penahanan yang dikeluarkan, perkara pokok yang dibuka, penahanan yang berakhir tanpa temuan pelanggaran, penahanan yang dibatalkan, serta durasi median, menurut jadwal **CF-15.445** (*Kinerja Forum, Persyaratan Tunggakan, Ketepatan Waktu Publikasi, dan Aksesibilitas*). Pola penahanan yang berakhir tanpa digunakan atau dibatalkan, atau penahanan berulang atas makhluk sadar dan perkara yang sama, merupakan bukti bagi peninjauan **Integritas**.
 
 **Tempat penahanan boleh digunakan:**
@@ -61,7 +61,7 @@ Tingkat bukti meningkat sesuai sifat pembatasan penahanan, sebagaimana diwajibka
   - pemungutan suara tata kelola atau **Pilihan Konstitusional Mendasar**, yang hanya dapat disentuh penguncian setelah temuan pelanggaran terverifikasi;
   - ujaran, perakitan, perbedaan pendapat, petisi, pelaporan terlindungi, atau pembelaan;
   - Batas Minimum Hak atau akses yang penting bagi kelangsungan hidup;
-  - status [Pemangku Kepentingan](definitions/collective_choice_and_association.md#defp-s61-stakeholder) itu sendiri;
+  - status [Pemangku Kepentingan](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) itu sendiri;
   - keberadaan atau operasi seluruh Pihak Berpiagam, bila pihak itu akan ditinggalkan tanpa pemegang yang sah dan pihak lain bergantung padanya, pengelola sementara ditunjuk sebagai gantinya;
   - operasi Pihak Operasional oleh makhluk sadar yang merupakan satu-satunya pemegangnya, yang hanya dapat disentuh jenjang lebih ringan (pengungkapan dan pemantauan, atau pemegang bersama independen), kecuali kerugian terhadap orang lain ditunjukkan menurut dasar di atas; atau
   - properti umum, berbeda dari bobot, dana, atau kunci tertentu yang dipersengketakan.

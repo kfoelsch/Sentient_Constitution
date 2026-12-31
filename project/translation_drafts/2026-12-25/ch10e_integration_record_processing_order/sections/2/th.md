@@ -25,9 +25,9 @@
 
 - คำนำ
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): หลักที่ไฟล์นี้รองรับ
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ทุกผลระบุบันทึกและกฎที่อาศัย
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ผู้ทบทวนตรวจแต่ละขั้นรวมขั้นที่ทำด้วยมือระหว่างขัดข้องได้
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): ขั้นที่แน่นอนทำอัตโนมัติ และการขัดข้องไม่หยุดเวลา
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ทุกผลระบุบันทึกและกฎที่อาศัย
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ผู้ทบทวนตรวจแต่ละขั้นรวมขั้นที่ทำด้วยมือระหว่างขัดข้องได้
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ขั้นที่แน่นอนทำอัตโนมัติ และการขัดข้องไม่หยุดเวลา
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): จุดมุ่งหมายทั้งสองที่ไฟล์นี้รองรับ
     - [Flourishing](core_00.000_preamble.md#flourishing): ผู้มีความรู้สึกเห็นเหตุผลแน่ชัดว่าเส้นทางเปิดหรือปิด
     - [Continuity](core_00.000_preamble.md#continuity): เมื่อเทคโนโลยีล้มเหลว การตัดสินยังดำเนินแบบเดิม

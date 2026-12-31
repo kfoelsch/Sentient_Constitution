@@ -20,14 +20,14 @@
     - [प्रकरण 16 §3.3 संस्थात्मक मंच](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3);
     - [प्रकरण 15 §6 हस्तांतरण, एकत्रीकरण आणि स्वनिर्णय प्रतिबंध](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (20.000 §6) (*आंतरमंच स्वनिर्णय प्रतिबंध नियम*);
   - **कृती नोंदी:**
-    - [महत्त्वपूर्ण बंधनकारक कृती नोंद](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+    - [महत्त्वपूर्ण बंधनकारक कृती नोंद](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record).
 - पुढील संदर्भ:
   - [§4](#4-certification-outcomes);
   - [उपप्रकरण 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [उपप्रकरण 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
   - [प्रकरण 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (20.000).
 - सोबत वाचा:
-  - [सनद भूमिका नकाशा](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+  - [सनद भूमिका नकाशा](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map);
   - **CF-15.415** (*मार्गनिर्देशन, हस्तांतरण, निर्णयाचे प्रश्न आणि प्रतिनिधींची हाताळणी*);
   - **CF-15.425** (*अखंडता संरक्षण, ताबा प्रतिबंध आणि स्वनिर्णय प्रतिबंध सहाय्य*);
   - [उपप्रकरण 6-A §8 स्वतःची चौकशी नाही](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).

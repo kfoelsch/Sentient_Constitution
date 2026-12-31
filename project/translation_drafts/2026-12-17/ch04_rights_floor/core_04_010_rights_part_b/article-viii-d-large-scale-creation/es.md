@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definiciones · Evaluación · Cumplimiento</span></strong></summary>
 
-- [Consentimiento de instanciación](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [Consentimiento de instanciación](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@ Este Artículo establece cuándo se requiere una revisión independiente de la c
   - cómo se cumplirá el Piso de Derechos de cada uno, incluidos cuidados, energía, computación, vivienda y educación según sus necesidades;
   - cómo continuará el apoyo si el creador falla o se retira, de modo que ningún ser creado dependa de él para sobrevivir o seguir funcionando; y
   - cómo se formarán sus valores y capacidades y quién los representará de manera independiente.
-- Quién revisa: el revisor queda fuera de la [línea de control material](definitions/governance_architecture.md#defa-s48-material-control-line) del creador y lo nombra el foro que conoce del asunto conforme al Capítulo Quince (Normas, remisión y casos de foro). La decisión puede impugnarse allí.
+- Quién revisa: el revisor queda fuera de la [línea de control material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) del creador y lo nombra el foro que conoce del asunto conforme al Capítulo Quince (Normas, remisión y casos de foro). La decisión puede impugnarse allí.
 - Qué puede ponderar la revisión: solo los derechos, el apoyo y la independencia de los seres creados. Debe aprobar un plan que cumpla los requisitos. No puede predecir, preguntar ni ponderar cómo votaría nadie, ni limitar la creación para proteger un equilibrio político.

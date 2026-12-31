@@ -8,4 +8,4 @@
 <a id="81-born-compliant-design"></a>
 #### 8.1 처음부터 준수하는 설계
 
-채택 문서 발효 후 출범하는 모든 신규 기관, 시스템 또는 실질적 확장은 [가동 개시](definitions/system_certification.md#defc-i18-go-live) 전에 적용되는 시스템 헌장 또는 기관 헌장, 권리 최저 기준과 인증 요건을 충족해야 한다.
+채택 문서 발효 후 출범하는 모든 신규 기관, 시스템 또는 실질적 확장은 [가동 개시](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live) 전에 적용되는 시스템 헌장 또는 기관 헌장, 권리 최저 기준과 인증 요건을 충족해야 한다.

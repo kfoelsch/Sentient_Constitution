@@ -13,7 +13,7 @@
 - முந்தைய மேற்கோள்கள்: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) காவல் செல்லுபடி; [அத்தியாயம் இருபத்திரண்டு §5.1](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000 §5.1)ஏற்பவர்களுக்கான உள் படிநிலை.
 - துணைப்பிரிவுகள்: [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties).
 - பிந்தைய மேற்கோள்கள்: [§3](#3-amendment-procedure-requirements) அறிவிப்பும் பதிவான செயல்பாடும்.
-- இவற்றுடன் படிக்கவும்: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*அமைப்பு வகைப்பாட்டு முறை*) மற்றும் [துணைக்கரு 8-A — அமைப்பு வகைப்பாடு](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** இல் குறிப்பிடப்பட்ட வகைப்பாடு §12.1; [அத்தியாயம் மூன்று *உரைத் தொகுப்பு*](definitions/corpus_and_authority.md#defi13-corpus).
+- இவற்றுடன் படிக்கவும்: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*அமைப்பு வகைப்பாட்டு முறை*) மற்றும் [துணைக்கரு 8-A — அமைப்பு வகைப்பாடு](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** இல் குறிப்பிடப்பட்ட வகைப்பாடு §12.1; [அத்தியாயம் மூன்று *உரைத் தொகுப்பு*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 </details>
 
 <br>

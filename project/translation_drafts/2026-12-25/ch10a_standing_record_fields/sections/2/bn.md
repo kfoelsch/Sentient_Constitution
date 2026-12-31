@@ -25,9 +25,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলের স্তম্ভগুলো:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিটি নথিতে যাচাইকারী ও হেফাজতকারী চিহ্নিত থাকে, কেউ নিজেরটি ধরে রাখে না;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): প্রতিটি নথিতে পর্যালোচনার উপকরণ ও চ্যালেঞ্জের পথ থাকে;
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): দল, ব্যবস্থা বা প্রতিষ্ঠানের সনদ অথবা আনুষ্ঠানিক প্রতিষ্ঠান ছাড়াই অবৈতনিক ও অনানুষ্ঠানিক কাজ স্বীকৃত হতে পারে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিটি নথিতে যাচাইকারী ও হেফাজতকারী চিহ্নিত থাকে, কেউ নিজেরটি ধরে রাখে না;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): প্রতিটি নথিতে পর্যালোচনার উপকরণ ও চ্যালেঞ্জের পথ থাকে;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): দল, ব্যবস্থা বা প্রতিষ্ঠানের সনদ অথবা আনুষ্ঠানিক প্রতিষ্ঠান ছাড়াই অবৈতনিক ও অনানুষ্ঠানিক কাজ স্বীকৃত হতে পারে;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): ফাইলটি যে দুই লক্ষ্য পূরণ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): যত্ন, শিক্ষা, মেরামত ও পারস্পরিক সহায়তা সমান মানদণ্ডে স্বীকৃত হয়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): পরিবেশ ও অবকাঠামোর সাহায্য ও ক্ষতি ঘটনার ধরনে চিহ্নিত;

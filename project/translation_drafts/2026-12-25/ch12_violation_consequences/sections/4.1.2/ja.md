@@ -29,7 +29,7 @@
   - 反復。
   - 過失。
   - 義務。
-  - [抵抗義務](definitions/capture_and_resistance.md#defa-i2-duty-to-resist)、または
+  - [抵抗義務](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist)、または
   - 回避。
 - **性質がなし得ること：**
   - その性質が別途検証された場合に限り、範囲、精査、保障、審査を形作り得る。

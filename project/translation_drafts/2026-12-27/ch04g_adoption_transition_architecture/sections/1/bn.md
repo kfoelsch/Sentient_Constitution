@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">উৎসের সূত্র</span></strong></summary>
 
 - মূল সূত্র: [অনুচ্ছেদ XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*গ্রহণকালীন রূপান্তরের শাসন, ধারাবাহিকতা ও ভিত্তিমাত্রা পুনর্নির্ধারণ*).
-- সঙ্গে পড়ুন: [গ্রহণকালীন রূপান্তর](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- সঙ্গে পড়ুন: [গ্রহণকালীন রূপান্তর](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 উদ্যোগ 5: প্রথম দিন থেকেই নতুন প্রতিষ্ঠান ও ব্যবস্থার সামঞ্জস্য নিশ্চিত](#8-push-5-align-new-institutions-and-systems-from-day-one): শুরু থেকেই নতুন প্রতিষ্ঠান ও ব্যবস্থার সামঞ্জস্য বজায় রাখা;
 - **উদ্যোগগুলোর যথার্থতা যা নিশ্চিত করে:**
   - [§9 সামগ্রিক সক্ষমতা, কর্মীবাহিনী ও নাগরিক প্রস্তুতি](#9-cross-cutting-capability-workforce-and-civic-readiness): সরবরাহের দায় বলবৎযোগ্য ঘোষণার আগে প্রয়োজনীয় প্রশিক্ষণ, সাক্ষরতা ও ব্যবহারিক সক্ষমতার ন্যূনতম স্তর;
-  - [§10 যাচাইকৃত ধাপ, বিকল্প পথ ও স্থিতিশীল অবস্থায় হস্তান্তর](#10-verified-gates-off-ramps-and-steady-state-handoff): পাঁচটি উদ্যোগ কীভাবে যাচাইকৃত ধাপের সিদ্ধান্তে সহায়তা করে, স্থবির হলে বিকল্প পথ চালু করে এবং শেষে যে নথিতে মেলে [গ্রহণ সনদ](definitions/adoption_and_transition.md#defc-i1-adoption-charter);
+  - [§10 যাচাইকৃত ধাপ, বিকল্প পথ ও স্থিতিশীল অবস্থায় হস্তান্তর](#10-verified-gates-off-ramps-and-steady-state-handoff): পাঁচটি উদ্যোগ কীভাবে যাচাইকৃত ধাপের সিদ্ধান্তে সহায়তা করে, স্থবির হলে বিকল্প পথ চালু করে এবং শেষে যে নথিতে মেলে [গ্রহণ সনদ](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter);
   - [§11 অধিকারের ন্যূনতম স্তর অর্জনের খতিয়ান](#11-rights-floor-attainment-ledger): প্রতিটি অর্জন খতিয়ানের নিয়ম, কী মাপে, কীভাবে যাচাই হয়, কখন কোনো ক্ষেত্র ব্যর্থ হয় এবং কীভাবে প্রকাশিত হয় তা সহ; ও
   - [§12 প্রয়োগের প্রস্তুতি ও অন্তর্বর্তী সুরক্ষা](#12-enforcement-readiness-and-interim-protection): অধিকারের ন্যূনতম স্তর কীভাবে বলবৎযোগ্য ঘোষিত হয় এবং ততদিন অনুভূতিসম্পন্ন সত্তাদের কী সুরক্ষা দেয়.

@@ -32,7 +32,7 @@
         - wewenang yang menyimpang secara material atau dikuasai;
         - penolakan jalur suksesi damai; atau
         - ancaman terhadap **Batas Hak**, ditangani menurut **Bab Empat** dan prosedur pelaksanaan yang diadopsi.
-    - **Persyaratan bertahap:** Teks pelaksanaan yang ditunjuk dapat menetapkan syarat yang menurun seiring masa jabatan, bila memenuhi [**Keadilan Substantif**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Keniscayaan**](definitions/harm_and_proportionality.md#defa-i6-necessity), dan [**Proporsionalitas**](definitions/harm_and_proportionality.md#defa-i7-proportionality) menurut **Bab Dua** dan **Bab Tiga, termasuk subintinya**.
+    - **Persyaratan bertahap:** Teks pelaksanaan yang ditunjuk dapat menetapkan syarat yang menurun seiring masa jabatan, bila memenuhi [**Keadilan Substantif**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Keniscayaan**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity), dan [**Proporsionalitas**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) menurut **Bab Dua** dan **Bab Tiga, termasuk subintinya**.
 - **Keadilan prosedural:** Prosedur kelas penarikan mandat wajib memenuhi:
     - persyaratan **Bab Empat** yang berlaku dalam keluarga **Pasal XIV** (*Partisipasi Sistem Pemangku Kepentingan, Representasi, dan Proses yang Semestinya*); dan
     - **Pasal XIV-C** (*Peran Internal, Akuntabilitas, dan Persyaratan Proses yang Semestinya*) bila proses peran internal berlaku.

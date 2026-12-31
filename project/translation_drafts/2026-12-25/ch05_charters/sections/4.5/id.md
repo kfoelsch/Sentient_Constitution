@@ -10,7 +10,7 @@
 Batas keempat berlaku pada tindakan yang disebutkan, bukan pada pembentukan Pihak Pengoperasi:
 
 - **Bukan gerbang pembentukan:** pemeriksaan pembentukan di [§7](#7-formation-check-office-holder-standing-and-authenticity) tidak menerapkan batas ini.
-- **Bentuknya:** [Izin Kompetensi](definitions/standing.md#defa33-competency-clearance) yang boleh diwajibkan pengadopsi berdasarkan **Pasal XIII-D** (*Lisensi dan Izin Praktik*) sebelum tindakan tertentu dilakukan bagi pihak lain, dengan temuan risiko yang diterbitkan forum teknis.
+- **Bentuknya:** [Izin Kompetensi](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance) yang boleh diwajibkan pengadopsi berdasarkan **Pasal XIII-D** (*Lisensi dan Izin Praktik*) sebelum tindakan tertentu dilakukan bagi pihak lain, dengan temuan risiko yang diterbitkan forum teknis.
   - **Lisensi praktik:** diwajibkan untuk tindakan yang dapat menyebabkan kerugian serius atau tidak dapat dipulihkan jika dilakukan dengan buruk.
   - **Izin praktik:** diwajibkan untuk tindakan yang dapat menyebabkan kerugian nyata tetapi lebih ringan jika dilakukan dengan buruk.
 - **Yang dikenai:** pelaksanaan tindakan tersebut. Batas ini tidak pernah menghentikan Pihak Pengoperasi untuk dibentuk, menerbitkan Piagam Sistem atau Piagam Institusi, atau beroperasi.

@@ -15,8 +15,8 @@
 - முன்னுரை:
   - [இரண்டு அடிப்படைக் கேள்விகள்](core_00.000_preamble.md#two-fundamental-questions): பிறருக்கான இடரை வெளிப்படுத்துவதற்கோ குறைப்பதற்கோ பலன் இல்லாமல், அவர்கள் ஏற்காத இடரை ஏற்படுத்துவது பலனளிக்கும்போது அமைப்பு தோல்வியடைகிறது;
   - [அரசியலமைப்பு நாற்கூறு](core_00.000_preamble.md#constitutional-tetrad):
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): தீங்கை ஏற்படுத்தும் அமைப்புகளுக்கு வெளியே அது எண்ணப்படுகிறது;
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): எவரும் ஆபத்தைப் புகாரளித்து எண்களைக் காணலாம்;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): தீங்கை ஏற்படுத்தும் அமைப்புகளுக்கு வெளியே அது எண்ணப்படுகிறது;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): எவரும் ஆபத்தைப் புகாரளித்து எண்களைக் காணலாம்;
   - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): [தொடர்ச்சி](core_00.000_preamble.md#continuity), ஏனெனில் தடுக்கக்கூடிய நேரத்திலேயே தீங்கு காணப்படுகிறது, [செழிப்பு](core_00.000_preamble.md#flourishing), ஏனெனில் ஒருவரைக் கட்டுப்படுத்தும் முன் கூறப்படும் ஆபத்து உண்மையுடன் ஒப்பிடப்படுகிறது;
 - அத்தியாயம் இரண்டு (*மதிப்புகள் மற்றும் கொள்கைகள்*) கொள்கைகள்:
   - [§4.1 இடரை எதிர்கொள்ளுதல்](core_02.000_values_principles.md#41-engaging-risk);

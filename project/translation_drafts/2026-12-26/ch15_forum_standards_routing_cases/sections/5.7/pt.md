@@ -13,7 +13,7 @@
 
 Registros de Caso de Foro são guardados onde seres sencientes que deles precisam possam acessá-los e nenhuma falha única os apague.
 
-- A parte pública é guardada na [Biblioteca Constitucional](definitions/forums_and_routing.md#defa22-constitutional-library). A parte restrita fica inteira no [Arquivo Constitucional](definitions/forums_and_routing.md#defa21-constitutional-archive) e cada item selado deixa marcador na Biblioteca.
+- A parte pública é guardada na [Biblioteca Constitucional](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library). A parte restrita fica inteira no [Arquivo Constitucional](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive) e cada item selado deixa marcador na Biblioteca.
 - Um custodiante independente do foro que fez as entradas mantém a Biblioteca e o Arquivo.
 - Ao encerrar, cada entrada não rotineira recebe cópia física offline e separada dos sistemas do foro. Entradas rotineiras não precisam dela, e a dúvida é resolvida como não rotineira.
-- Um [Registro essencial](definitions/forums_and_routing.md#defa24-essential-record) mantém cópia física em pelo menos três locais separados em regiões distintas. Registros de Legitimidade na posição 5 ou acima são essenciais ([Subnúcleo 10-B §8.5 Backup físico e cópias certificadas](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).
+- Um [Registro essencial](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) mantém cópia física em pelo menos três locais separados em regiões distintas. Registros de Legitimidade na posição 5 ou acima são essenciais ([Subnúcleo 10-B §8.5 Backup físico e cópias certificadas](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).

@@ -20,7 +20,7 @@ Lo que dice después un registrador anterior se pondera así.
 
 **Cómo se pondera una declaración:**
 
-- **Buena fe y exactitud:** La autoridad verificadora presume [Buena fe](definitions/truth_and_publication.md#defa-i4-good-faith) salvo indicación contraria, pero esta atañe a la sinceridad, no a la exactitud, que se establece por corroboración según [Subnúcleo 3-C §7 Norma de prueba de cumplimiento](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
+- **Buena fe y exactitud:** La autoridad verificadora presume [Buena fe](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) salvo indicación contraria, pero esta atañe a la sinceridad, no a la exactitud, que se establece por corroboración según [Subnúcleo 3-C §7 Norma de prueba de cumplimiento](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 - **Declaraciones corroboradas:** Una declaración acorde con registros contemporáneos, versiones previas, auditorías o validación independiente tiene el peso de esos materiales.
 - **Declaraciones aisladas:** Una declaración aislada es una atestación y no satisface por sí sola la carga probatoria. La de un reclamante, sujeto, impugnante u oficina en su línea de control es autoatestación a ese efecto.
 - **Declaraciones que explican una omisión:** Si explica *por qué* quedó así el Registro, por ejemplo porque un elemento no se había verificado, prueba su estado en ese momento y lo entonces no verificado. No decide si el hecho omitido se verificó después. El puesto de verificación responde con los materiales actuales.

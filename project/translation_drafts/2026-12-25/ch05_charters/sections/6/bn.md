@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- সঙ্গে পড়ুন: [বস্তুগত নিয়ন্ত্রণ রেখা](definitions/governance_architecture.md#defa-s48-material-control-line); [বৈধতার নথি](definitions/standing.md#defa312-standing-record).
+- সঙ্গে পড়ুন: [বস্তুগত নিয়ন্ত্রণ রেখা](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [বৈধতার নথি](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · অনুবর্তিতা</span></strong></summary>
 
-- [চার্টার ভূমিকা-মানচিত্র](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [সিস্টেম চার্টার](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [প্রতিষ্ঠানিক চার্টার](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [চার্টার ভূমিকা-মানচিত্র](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [সিস্টেম চার্টার](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [প্রতিষ্ঠানিক চার্টার](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *সহজ ভাষায়: সিস্টেম চার্টার বা প্রতিষ্ঠানিক চার্টারে আসনগুলির ধারকের নাম থাকে। যে কাজগুলি এর আওতায়, তার প্রতিটি আসনে কে থাকতে পারে তার প্রকাশিত তালিকা থাকে, যাতে কোনো পক্ষ নিজের পরীক্ষক নিজে বেছে নিতে না পারে। বৈধ আসন-নিয়োগের নিয়ম অধ্যায় আটে থাকে। প্রস্থিতি-নথি সুরক্ষিত রাখার জন্য আলাদা তালিকা লাগে না—একই মানচিত্রে থাকে।*
 
-প্রতিটি সিস্টেম চার্টার বা ইনস্টিটিউশনাল চার্টার একটি [চার্টার রোল ম্যাপ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) বহন করে: প্রত্যেকটি আসনে কারা রয়েছে তার একটি প্রকাশিত তালিকা। [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) প্রত্যেক গ্রহণকারীর কাছে এটি প্রয়োজন যারা বস্তুগতভাবে বাধ্যতামূলক কাজ করে এবং বলে যে এটির নাম কি হবে। এই বিভাগে সিস্টেম চার্টার বা ইনস্টিটিউশনাল চার্টার এটির সাথে কী করে তা বলে।
+প্রতিটি সিস্টেম চার্টার বা ইনস্টিটিউশনাল চার্টার একটি [চার্টার রোল ম্যাপ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) বহন করে: প্রত্যেকটি আসনে কারা রয়েছে তার একটি প্রকাশিত তালিকা। [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) প্রত্যেক গ্রহণকারীর কাছে এটি প্রয়োজন যারা বস্তুগতভাবে বাধ্যতামূলক কাজ করে এবং বলে যে এটির নাম কি হবে। এই বিভাগে সিস্টেম চার্টার বা ইনস্টিটিউশনাল চার্টার এটির সাথে কী করে তা বলে।

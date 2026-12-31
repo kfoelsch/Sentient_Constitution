@@ -38,7 +38,7 @@
   - - پسین:
     - - [زیربخش 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*آثار و یکپارچه‌سازی پرسش ۳*);
     - - [فصل چهاردهم](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*فقط تعیین وضعیت، سنجش پرسش ۲ را باز نمی‌کند*).
-  - - همراه خوانده شود: [*وضعیت جایگاه، مشارکت و نقض*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*ارجاع تعریف معیار*).
+  - - همراه خوانده شود: [*وضعیت جایگاه، مشارکت و نقض*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*ارجاع تعریف معیار*).
   - - مثال‌های حل‌شده (قاعده‌ای نمی‌افزایند) در [نمونه‌های کاربردی CJS-14.105](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)، بنگرید به [§10 مثال‌های سنجش](#10-measurement-illustrations)
     - - [CJS-14.105 §8 احیای تعاونی کنارهٔ رود (سنجش مشارکت)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) مشارکت تأییدشده را می‌سنجد؛ و
     - - [CJS-14.105 §9 غفلت متولی آبخیز با نتایج آزمایش پنهان (سنجش نقض)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) تخلف تأییدشده را می‌سنجد.

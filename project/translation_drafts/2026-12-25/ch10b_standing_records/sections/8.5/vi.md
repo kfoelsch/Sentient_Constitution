@@ -11,9 +11,9 @@
 
 Hồ sơ tồn tại lâu hơn hệ thống đầu tiên lưu nó, và chủ thể có cảm thụ mà Hồ sơ nói đến có lợi ích trong việc có thể giữ nó.
 
-- **Vị trí cao là Hồ sơ Thiết yếu:** Hồ sơ ở vị trí 5 trở lên trên Trục Đóng góp hay Vi phạm ([Tiểu lõi 10-D §6.1 Bảng 1 — Nhãn Hiển thị Vị trí](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) là [Hồ sơ Thiết yếu](definitions/forums_and_routing.md#defa24-essential-record).
+- **Vị trí cao là Hồ sơ Thiết yếu:** Hồ sơ ở vị trí 5 trở lên trên Trục Đóng góp hay Vi phạm ([Tiểu lõi 10-D §6.1 Bảng 1 — Nhãn Hiển thị Vị trí](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) là [Hồ sơ Thiết yếu](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record).
   - **Khi nào:** Người lưu bố trí sao lưu vật lý mỗi phiên bản ở vị trí 5 trở lên, từ phiên bản đầu tiên gán vị trí đó ([§6.4 Quản lý Phiên bản](#64-versioning)). Hệ thống thực hiện theo quy tắc, không cần yêu cầu riêng.
-  - **Ở đâu:** Bản sao được lưu như sao lưu Hồ sơ Thiết yếu theo [Tiểu lõi 16-D §4 Lớp Lưu giữ và Sao lưu Vật lý](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup): ít nhất ba nơi riêng ở các vùng khác nhau, với người lưu khác nhau. Người lưu Hồ sơ và người trong [Tuyến Kiểm soát Thực chất](definitions/governance_architecture.md#defa-s48-material-control-line) của họ hay của đối tượng đều không lưu các bản này ([§7.4 Không Tự Lưu giữ](#74-no-self-custody)).
+  - **Ở đâu:** Bản sao được lưu như sao lưu Hồ sơ Thiết yếu theo [Tiểu lõi 16-D §4 Lớp Lưu giữ và Sao lưu Vật lý](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup): ít nhất ba nơi riêng ở các vùng khác nhau, với người lưu khác nhau. Người lưu Hồ sơ và người trong [Tuyến Kiểm soát Thực chất](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) của họ hay của đối tượng đều không lưu các bản này ([§7.4 Không Tự Lưu giữ](#74-no-self-custody)).
   - **Điều không đổi:** Người lưu vẫn giữ Hồ sơ làm việc theo [§7.3 Người Lưu Hồ sơ](#73-record-custodian). Chỉ bản sao lưu ở nơi khác.
 - **Bản sao chứng thực theo yêu cầu:** Mọi chủ thể có cảm thụ có thể yêu cầu người lưu bản sao vật lý chứng thực của mỗi Hồ sơ về mình, ở bất kỳ vị trí nào.
   - **Bản sao và chi phí:**

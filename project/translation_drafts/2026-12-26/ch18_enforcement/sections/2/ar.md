@@ -16,8 +16,8 @@
 
 - الديباجة:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): الأركان التي يحملها هذا الفصل:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): لا يعد الأمر الملزم منفذاً إلا بعد وقوع الفعل أو الامتناع المطلوب فعلاً؛
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): يقدم الجبر المأمور به دون تأخير مفتوح؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): لا يعد الأمر الملزم منفذاً إلا بعد وقوع الفعل أو الامتناع المطلوب فعلاً؛
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): يقدم الجبر المأمور به دون تأخير مفتوح؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): كلا الهدفين اللذين يخدمهما الفصل:
     - [Flourishing](core_00.000_preamble.md#flourishing): تتلقى الكائنات ذات الإحساس الجبر المستحق لها؛
     - [Continuity](core_00.000_preamble.md#continuity): يتوقف الضرر عن تحقيق الربح، فتحمى النظم المشتركة؛

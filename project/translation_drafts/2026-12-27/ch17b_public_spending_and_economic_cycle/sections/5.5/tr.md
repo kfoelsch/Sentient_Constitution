@@ -10,5 +10,5 @@
 
 Meclis belirli bir kalem için başka türlü karar vermedikçe ayarlanabilir harcama göstergeleri izler.
 
-- **Açık oyla:** meclis gerekçeleri, maliyeti ve [finansman döngüsü](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) bitişini aşmayan son tarihi belirten yayımlanmış oyla karar verir.
+- **Açık oyla:** meclis gerekçeleri, maliyeti ve [finansman döngüsü](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) bitişini aşmayan son tarihi belirten yayımlanmış oyla karar verir.
 - **Temel ihtiyaçlara asla dokunulmaz:** bu alt bölümdeki hiçbir oy temel ihtiyacı başka gruba taşımaz.

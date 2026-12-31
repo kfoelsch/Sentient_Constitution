@@ -16,8 +16,8 @@
 
 - 전문:
   - [헌법적 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 장이 담당하는 요소는 다음과 같다:
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 모든 결과가 보이며 복귀 경로가 명시된다.
-    - [적시성](definitions/apex_timeliness_leg.md#timeliness): 회복은 숨은 영구 낙인 없이 명확한 경로를 따른다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 모든 결과가 보이며 복귀 경로가 명시된다.
+    - [적시성](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 회복은 숨은 영구 낙인 없이 명확한 경로를 따른다.
   - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims): 이 장이 기여하는 두 목표:
     - [번영](core_00.000_preamble.md#flourishing): 지성체는 무엇이 열리고 닫혔는지 언제나 볼 수 있다.
     - [연속성](core_00.000_preamble.md#continuity): 지위 회복은 지성체를 공동생활의 온전한 참여로 돌려보낸다.

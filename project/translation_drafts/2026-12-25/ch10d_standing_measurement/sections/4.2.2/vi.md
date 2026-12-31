@@ -43,7 +43,7 @@ Sự kiện về tính chất hành vi được ghi thành mô tả riêng có t
 | Lừa dối, che giấu, né tránh, lặp lại hành vi sau khi được thông báo, coi thường rủi ro một cách liều lĩnh, tạo điều kiện mang tính cấu trúc (sắp đặt để tổn hại dễ xảy ra hoặc có khả năng xảy ra), hoặc lợi dụng sự mất cân bằng phụ thuộc đáng kể (khai thác người phụ thuộc nhiều vào mình) | Mỗi yếu tố vẫn là một sự kiện về hành vi được ghi riêng. |
 | Bạo lực, cưỡng ép, thao túng hay nguy hiểm cho tự do | Ghi riêng và có thể cần bảo đảm mạnh hơn ở mọi vị trí. |
 | Thất bại cẩu thả, biết rõ hay liều lĩnh khi xử lý rủi ro cho người khác | Ghi riêng và có thể cần bảo đảm mạnh hơn ở mọi vị trí. Nguy hiểm được đo là [LEQU gặp Rủi ro](#lequ-at-risk). |
-| [Sự Tàn ác](definitions/harm_and_proportionality.md#defa13-cruelty) (đau khổ đã xác minh là mục đích hoặc hại vô cớ hay hạ nhục vượt mức cần thiết và tương xứng) | Sự kiện hành vi riêng. Có thể cần bảo đảm mạnh hơn và giới hạn khắc phục hạ nhục theo [Chương Mười Hai §3 Vi phạm, Sửa chữa và Ngăn ngừa](core_12.000_violation_consequences.md#3-violation-correction-and-prevention). |
+| [Sự Tàn ác](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) (đau khổ đã xác minh là mục đích hoặc hại vô cớ hay hạ nhục vượt mức cần thiết và tương xứng) | Sự kiện hành vi riêng. Có thể cần bảo đảm mạnh hơn và giới hạn khắc phục hạ nhục theo [Chương Mười Hai §3 Vi phạm, Sửa chữa và Ngăn ngừa](core_12.000_violation_consequences.md#3-violation-correction-and-prevention). |
 
 **Trách nhiệm và quy thuộc:**
 

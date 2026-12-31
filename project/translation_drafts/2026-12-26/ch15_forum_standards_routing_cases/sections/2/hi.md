@@ -16,10 +16,10 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): चारों अंग मंच में मिलते हैं।
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): प्रभावित सेंटिएंट की बात सुनी जानी चाहिए;
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): निर्णय का जवाब किसी को देना चाहिए;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): स्वतंत्र निकाय किए गए कार्य की जाँच करता है;
-    - [समयबद्धता](definitions/apex_timeliness_leg.md#timeliness): बहुत देर से मिला उपचार उपचार नहीं है;
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): प्रभावित सेंटिएंट की बात सुनी जानी चाहिए;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): निर्णय का जवाब किसी को देना चाहिए;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): स्वतंत्र निकाय किए गए कार्य की जाँच करता है;
+    - [समयबद्धता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): बहुत देर से मिला उपचार उपचार नहीं है;
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims): [निरंतरता](core_00.000_preamble.md#continuity), क्योंकि खुले विवाद उन साझा प्रणालियों को क्षीण करते हैं जिन पर सेंटिएंट निर्भर हैं;
 - अध्याय दो के सिद्धांत:
   - [§3.1 निष्पक्षता](core_02.000_values_principles.md#31-fairness): सबसे बढ़कर मंच निष्पक्ष होना चाहिए, अन्यथा यह सब लागू नहीं रहता;

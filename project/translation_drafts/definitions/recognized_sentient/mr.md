@@ -6,8 +6,8 @@ AI-सहाय्यित, पुनरावलोकन न केलेल�
 <summary><strong>Trace</strong></summary>
 
 - अधिकारांची किमान मर्यादा: [Article XXV-E](../../../../core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation), मान्यता प्राप्त संवेदनशील सजीव आणि अ-प्रादेशिक सहभाग.
-- समूह घटक: स्थलांतर, आश्रय आणि राज्यविहीनता टाळण्याचा विषयसमूह; [मान्यता विरुद्ध आश्रय](../../../../z_subcore_definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting).
-- यांसह वाचा: [राज्यविहीनता टाळणे](../../../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness), [संवेदनशीलतेवर आधारित वगळणे निषिद्ध](../../../../z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion), आणि [Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status).
+- समूह घटक: स्थलांतर, आश्रय आणि राज्यविहीनता टाळण्याचा विषयसमूह; [मान्यता विरुद्ध आश्रय](../../../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting).
+- यांसह वाचा: [राज्यविहीनता टाळणे](../../../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness), [संवेदनशीलतेवर आधारित वगळणे निषिद्ध](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion), आणि [Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status).
 
 </details>
 
@@ -16,14 +16,14 @@ AI-सहाय्यित, पुनरावलोकन न केलेल�
 *सोप्या भाषेत: प्रादेशिक, आभासी किंवा संघीय स्वीकारक समुदाय ज्या संवेदनशील सजीवाला मूलभूत घटनात्मक अधिकार, दावा मांडण्याचा दर्जा आणि उपाय मान्य करतो. तो प्रत्यक्ष कुठे राहतो याची पर्वा न करता सहभागी होऊ आणि योगदान देऊ शकतो.*
 
 - **काय आहे**
-  - **व्याप्ती:** कोणताही संवेदनशील सजीव, ज्याला स्वीकारक व्यवस्था—प्रादेशिक, आभासी किंवा संघीय—मूलभूत अधिकार-मर्यादेचे संरक्षण, [Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) अंतर्गत दावा मांडण्याच्या दर्जाची सुनावणी, [निवारण आणि सुधारणा](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s117-redress-and-remediation) मार्ग, तसेच [Article XXV-E](../../../../core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) अंतर्गत भौगोलिक स्थानापासून स्वतंत्र सहभाग व योगदानाचा मार्ग देऊन मान्यता देते.
+  - **व्याप्ती:** कोणताही संवेदनशील सजीव, ज्याला स्वीकारक व्यवस्था—प्रादेशिक, आभासी किंवा संघीय—मूलभूत अधिकार-मर्यादेचे संरक्षण, [Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) अंतर्गत दावा मांडण्याच्या दर्जाची सुनावणी, [निवारण आणि सुधारणा](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-redress-and-remediation) मार्ग, तसेच [Article XXV-E](../../../../core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) अंतर्गत भौगोलिक स्थानापासून स्वतंत्र सहभाग व योगदानाचा मार्ग देऊन मान्यता देते.
   - **नियम:** स्वीकारक व्यवस्थेची मान्यता येथे सांगितलेले मूलभूत अधिकार-संरक्षण, दावा-सुनावणी आणि निवारण प्रदान करते.
   - **बचाव ठरत नाही:** केवळ भूगोल किंवा अधिष्ठानामुळे मान्यता किंवा सहभाग रोखता येत नाही.
-  - **अवलंबित्व:** [संवेदनशीलतेवर आधारित वगळणे निषिद्ध](../../../../z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) आणि [राज्यविहीनता टाळणे](../../../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness). यासाठी भौतिक प्रदेश, प्रत्यक्ष आश्रय किंवा स्थानिक प्रादेशिक नागरिकत्व आवश्यक नाही.
+  - **अवलंबित्व:** [संवेदनशीलतेवर आधारित वगळणे निषिद्ध](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) आणि [राज्यविहीनता टाळणे](../../../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness). यासाठी भौतिक प्रदेश, प्रत्यक्ष आश्रय किंवा स्थानिक प्रादेशिक नागरिकत्व आवश्यक नाही.
   - **व्याप्तीबाहेर:** स्थानिक भौतिक हितसंबंध नसताना प्रादेशिक स्वीकारकाकडे आपोआप भौतिक वास्तव्याचा हक्क, मोठ्या प्रमाणावर आश्रय किंवा केवळ स्थानिक प्रादेशिक मतदानाचा हक्क. मूलभूत अधिकार-संरक्षण, दावा-सुनावणी आणि स्वतंत्र मंचावरील उपाय नसलेली अनौपचारिक प्लॅटफॉर्म खाती किंवा व्यावसायिक सदस्यताही यात येत नाहीत.
 <a id="recognized-sentient-a"></a>
 - **मोजमाप आणि मूल्यांकन**
-  - **प्राथमिक मोजमाप:** [सहभाग मोजमाप कुटुंब](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family). मनमानी भौगोलिक किंवा प्रादेशिक अडथळ्यांशिवाय संवेदनशील सजीव प्रत्यक्ष सहभागी होऊ, योगदान देऊ आणि उपाय मिळवू शकतो का.
+  - **प्राथमिक मोजमाप:** [सहभाग मोजमाप कुटुंब](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family). मनमानी भौगोलिक किंवा प्रादेशिक अडथळ्यांशिवाय संवेदनशील सजीव प्रत्यक्ष सहभागी होऊ, योगदान देऊ आणि उपाय मिळवू शकतो का.
   - **प्राथमिक मूल्यांकन:** मान्यता देणारा समुदाय केवळ औपचारिक नव्हे तर प्रत्यक्ष प्रवेश देतो का ते तपासा:
     1. मूलभूत अधिकार-संरक्षण आणि [Subcore 4-A](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) नुसार गोपनीयता व ओळख संरक्षण;
     2. Article XXVIII अंतर्गत भौगोलिक स्थानापासून स्वतंत्र सहभाग, योगदानाचा दावा-दर्जा आणि क्षमता मंजुरी; आणि

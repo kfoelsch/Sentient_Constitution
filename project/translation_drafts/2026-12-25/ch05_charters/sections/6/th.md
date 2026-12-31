@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- อ่านด้วย: [เส้นควบคุมสาระสำคัญ](definitions/governance_architecture.md#defa-s48-material-control-line); [บันทึกสถานะ](definitions/standing.md#defa312-standing-record).
+- อ่านด้วย: [เส้นควบคุมสาระสำคัญ](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [บันทึกสถานะ](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [แผนที่บทบาทกฎบัตร](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [กฎบัตรระบบ](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [กฎบัตรสถาบัน](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [แผนที่บทบาทกฎบัตร](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [กฎบัตรระบบ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [กฎบัตรสถาบัน](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *พูดง่ายๆ ก็คือ กฎบัตรระบบหรือกฎบัตรสถาบันเป็นที่ที่ที่นั่งได้รับชื่อ มีรายชื่อที่เผยแพร่แล้วว่าใครบ้างที่อาจได้ที่นั่งแต่ละที่นั่งสำหรับการดำเนินการต่างๆ ที่ครอบคลุม ดังนั้นพรรคจึงไม่สามารถเลือกตัวตรวจสอบของตนเองได้ กฎสำหรับสิ่งที่นับเป็นตำแหน่งที่นั่งที่ถูกต้องจะอยู่ในบทที่หก การเก็บรักษาบันทึกสถานะให้ปลอดภัยไม่ใช่รายการแยกต่างหาก แต่เป็นแผนที่เดียวกัน*
 
-กฎบัตรระบบหรือกฎบัตรสถาบันทุกฉบับจะมี [แผนที่บทบาทกฎบัตร](definitions/systems_institutions_charters.md#defc-s92-charter-role-map): ประกาศรายชื่อผู้ดำรงตำแหน่งแต่ละที่นั่ง [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) กำหนดให้ผู้รับบุตรบุญธรรมทุกคนกระทำการผูกพันอันเป็นรูปธรรมและกล่าวว่าจะต้องตั้งชื่ออะไร เนื้อหาในส่วนนี้จะกล่าวถึงสิ่งที่กฎบัตรระบบหรือกฎบัตรสถาบันทำกับกฎบัตรดังกล่าว
+กฎบัตรระบบหรือกฎบัตรสถาบันทุกฉบับจะมี [แผนที่บทบาทกฎบัตร](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map): ประกาศรายชื่อผู้ดำรงตำแหน่งแต่ละที่นั่ง [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) กำหนดให้ผู้รับบุตรบุญธรรมทุกคนกระทำการผูกพันอันเป็นรูปธรรมและกล่าวว่าจะต้องตั้งชื่ออะไร เนื้อหาในส่วนนี้จะกล่าวถึงสิ่งที่กฎบัตรระบบหรือกฎบัตรสถาบันทำกับกฎบัตรดังกล่าว

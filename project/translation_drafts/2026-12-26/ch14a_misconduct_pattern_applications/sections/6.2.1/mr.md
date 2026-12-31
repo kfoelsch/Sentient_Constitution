@@ -50,8 +50,8 @@
 - **अंमलबजावणी व संरक्षण:**
   - नागरी अंमलबजावणी;
   - संरक्षणात्मक कृती;
-  - [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **उपाय, कुलपे व तत्सम:**
-  - उपायाचा पाठपुरावा, वितरण किंवा अंमलबजावणी ([निवारण व्यवस्था](definitions/accountability_and_redress.md#remedy-system));
-  - [उभे राहण्याचा अधिकार कुलूप](definitions/standing.md#defa311-standing-lock) लावणे किंवा अंमलात आणणे; किंवा
+  - उपायाचा पाठपुरावा, वितरण किंवा अंमलबजावणी ([निवारण व्यवस्था](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [उभे राहण्याचा अधिकार कुलूप](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) लावणे किंवा अंमलात आणणे; किंवा
   - तुलनीय उत्तरदायित्वाची कृती.

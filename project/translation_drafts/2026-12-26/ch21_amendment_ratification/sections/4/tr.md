@@ -19,4 +19,4 @@
 
 *Basitçe, haklara, forum yollarına veya dürüstlük kurallarına dokunan değişiklikler daha sıkı inceleme gerektirir. Benimsenmeden önce bağımsız inceleme ve itiraza açık kamusal resmi kayıt gerekir.*
 
-Dördüncü Bölümün Hak Tabanlarını, yargılama yollarını veya dürüstlük ve gözetim koşullarını maddi olarak etkileyen her öneri [Sıkı İnceleme](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) almalıdır. Benimsemeden önce bağımsız inceleme ve itiraza açık yayımlama gerekir.
+Dördüncü Bölümün Hak Tabanlarını, yargılama yollarını veya dürüstlük ve gözetim koşullarını maddi olarak etkileyen her öneri [Sıkı İnceleme](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny) almalıdır. Benimsemeden önce bağımsız inceleme ve itiraza açık yayımlama gerekir.

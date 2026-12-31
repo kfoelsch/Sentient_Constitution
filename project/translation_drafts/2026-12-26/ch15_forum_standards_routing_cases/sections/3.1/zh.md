@@ -22,7 +22,7 @@
    - 系统及机构一致性认证结果，从有条件认证到重新认证和撤销，依[子核心8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes)、[子核心8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing)和[子核心9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation)。各组成部分的角色见[子核心8-D §3.1 场所监督与组成部分职责](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)。
    - 认证**不**取代常设测量（[子核心8-F §6 与常设记录的关系](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)）。
 
-2. **常设记录流程**（第十至十四章，在争议中适用第二至四章及指定的[文集](definitions/corpus_and_authority.md#defi13-corpus)实施规范）
+2. **常设记录流程**（第十至十四章，在争议中适用第二至四章及指定的[文集](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)实施规范）
    - 常设记录争议的主要争点分流、指定的实质审查、移送、合并、认证协调与救济排序。
    - 常设记录、影响与反宪法不当行为认定（ACMD）仍由第十和十四章管辖。立案本身不产生常设地位，场所叙述不得代替第十章的测量（[子核心10-B §4.7 场所界限](subcore_10.020_standing_assessment.md#47-forum-boundary)）。
 

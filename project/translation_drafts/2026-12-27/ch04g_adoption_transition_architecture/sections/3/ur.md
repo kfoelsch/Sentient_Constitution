@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالائی ماخذ: [آرٹیکل XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*قبولیت کی منتقلی کی حکمرانی، تسلسل اور بنیاد کا ازسرنو تعین*) and [آرٹیکل XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*تسلیم شدہ شعور رکھنے والی مخلوقات اور غیر علاقائی شرکت*).
-- ساتھ پڑھیں: [قبولیت کی منتقلی کا مرحلہ](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- ساتھ پڑھیں: [قبولیت کی منتقلی کا مرحلہ](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

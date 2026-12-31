@@ -14,7 +14,7 @@
 
 本章后果只有在实际机构能够执行时才有效。这将[第二章 §6.1 纠正与救济](core_02.000_values_principles.md#61-correction-and-remedy)应用于地位影响及相关补救。
 
-- **救济系统的含义：** [救济系统](definitions/accountability_and_redress.md#remedy-system)是持久、可运作的能力。必须能够
+- **救济系统的含义：** [救济系统](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system)是持久、可运作的能力。必须能够
   - 允许有感知者质疑地位影响并受理案件；
   - 保存记录与证据；
   - 复核案件；

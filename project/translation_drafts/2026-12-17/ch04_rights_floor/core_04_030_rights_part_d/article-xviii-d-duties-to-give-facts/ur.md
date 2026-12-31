@@ -17,11 +17,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
 
-- [مجبور کردہ گواہی](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [O](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [M](definitions/truth_and_publication.md#compelled-testimony-a) · [A](definitions/truth_and_publication.md#compelled-testimony-a) · [C](definitions/truth_and_publication.md#compelled-testimony-c)
-- [تجارتی تعمیل](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/collective_choice_and_association.md#commercial-compliance-c)
-- [عامل فریق](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
-- [ضرورت](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [مجبور کردہ گواہی](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [M](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-c)
+- [تجارتی تعمیل](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-c)
+- [عامل فریق](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
+- [ضرورت](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 <br>
@@ -32,19 +32,19 @@
 
 **فرائض کا دائرہ:**
 
-- **مجبور کردہ گواہی:** فورم کے مقدمے، تفتیش، آڈٹ یا تصدیق میں [مجبور کردہ گواہی](definitions/truth_and_publication.md#defa-i1-compelled-testimony)، یا ایسے عہدے دار سے گواہی جسے اپنے عوامی اعمال کا حساب دینا لازم ہو، صرف اسی حد تک طلب کی جا سکتی ہے جس کی [**دفعہ XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*خاموشی کا حق*) اجازت دیتی ہے۔
+- **مجبور کردہ گواہی:** فورم کے مقدمے، تفتیش، آڈٹ یا تصدیق میں [مجبور کردہ گواہی](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony)، یا ایسے عہدے دار سے گواہی جسے اپنے عوامی اعمال کا حساب دینا لازم ہو، صرف اسی حد تک طلب کی جا سکتی ہے جس کی [**دفعہ XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*خاموشی کا حق*) اجازت دیتی ہے۔
 - **ریکارڈ گواہی نہیں:** خاموشی کا حق اس بات کو محفوظ رکھتا ہے جو sentient کو اسی وقت کہنے پر مجبور کیا جائے۔ پہلے سے محفوظ ریکارڈ، [باب چھ §9 عمل کے ریکارڈ اور قابلِ نسبت حوالگیاں](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) کے عمل ریکارڈ، اور sentient کے اپنے الفاظ سے الگ موجود دیگر ثبوت اپنے قواعد کے مطابق حاصل کیے جا سکتے ہیں۔
-- **لازمی انکشافات اور جوابات:** آئین کے مطلوبہ انکشافات، مثلاً [تجارتی تعمیل](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) کے مطلوبہ حقائق یا تصدیقی بیان، اور مطلوبہ جوابات، مثلاً [ذیلی کور 7-E عوامی خطرہ دفتر](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) کے انتباہ کا جواب، دینا لازم ہے۔
+- **لازمی انکشافات اور جوابات:** آئین کے مطلوبہ انکشافات، مثلاً [تجارتی تعمیل](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) کے مطلوبہ حقائق یا تصدیقی بیان، اور مطلوبہ جوابات، مثلاً [ذیلی کور 7-E عوامی خطرہ دفتر](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) کے انتباہ کا جواب، دینا لازم ہے۔
 - **وابستگی بطور حقیقت:** sentient کی وابستگی سے متعلق سوال صرف اسی وقت حقیقت کا سوال ہے جب وابستگی خود زیرِ فیصلہ معاملے کا حصہ ہو۔
 
 **یہ جبری اظہار کیوں نہیں:**
 
 - **حقائق، پیغامات نہیں:** حقائق دینے کا قانونی فرض، بشمول مجبور کردہ گواہی، [**دفعہ XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*خاموشی کا حق*) کے *جبری اظہار* قواعد کے تحت جبری اظہار نہیں۔ ہر فرض اپنے قواعد اور اس ذیلی دفعہ کے تابع ہے۔
-- **تجارتی تعمیل:** [تجارتی تعمیل](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) کی شرط جبری اظہار نہیں۔ یہ شرط:
+- **تجارتی تعمیل:** [تجارتی تعمیل](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) کی شرط جبری اظہار نہیں۔ یہ شرط:
   - دوسروں کو کوئی چیز پیش کرنے کے عمل سے وابستہ ہوتی ہے؛
   - اس چیز کے بارے میں صرف قابلِ تصدیق حقائق مانگتی ہے؛
   - شائع شدہ اس نتیجے پر قائم ہوتی ہے کہ پیش کردہ چیز میں وصول کنندگان کو جسمانی یا اسی درجے کا سنگین نقصان پہنچانے کا قابلِ اعتبار راستہ ہے، جب وہ اسے آسانی سے جانچ یا اس سے بچ نہ سکتے ہوں؛ اور
-  - [*تجارتی تعمیل*](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) کی باب تین والی تعریف کے چاروں سوالوں کا جواب “ہاں” ہوتا ہے۔ پہلے تین (پیشکش، حقیقت، خطرہ) اوپر کے نکات کا احاطہ کرتے ہیں۔ چوتھا (کم ترین اقدام) پوچھتا ہے کہ آیا:
+  - [*تجارتی تعمیل*](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) کی باب تین والی تعریف کے چاروں سوالوں کا جواب “ہاں” ہوتا ہے۔ پہلے تین (پیشکش، حقیقت، خطرہ) اوپر کے نکات کا احاطہ کرتے ہیں۔ چوتھا (کم ترین اقدام) پوچھتا ہے کہ آیا:
     - ان وصول کنندگان کے تحفظ کے لیے کوئی ہلکا اقدام دستیاب نہیں؛
     - یہی قاعدہ اس قسم کی پیشکش کرنے والے ہر فریق پر لاگو ہے؛ اور
     - شرط کو چیلنج اور نظرثانی کیا جا سکتا ہے، اور بوجھ شرط عائد کرنے والے فریق پر ہے۔
@@ -53,7 +53,7 @@
 
 **اداروں اور نظاموں کو کوئی استحقاق نہیں:**
 
-- **عملی ریکارڈ قابلِ حصول رہتے ہیں:** اداروں، [عامل فریقوں](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) اور نظاموں کو ان فرائض سے استحقاق حاصل نہیں؛ ان کے عملی ریکارڈ، لاگز اور لازمی انکشافات حاصل کیے جا سکتے ہیں۔ ان کے لیے کام کرنے والا sentient پھر بھی [**دفعہ XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*خاموشی کا حق*) کے تحت اپنی طرف سے جواب دینے سے انکار کر سکتا ہے۔
+- **عملی ریکارڈ قابلِ حصول رہتے ہیں:** اداروں، [عامل فریقوں](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) اور نظاموں کو ان فرائض سے استحقاق حاصل نہیں؛ ان کے عملی ریکارڈ، لاگز اور لازمی انکشافات حاصل کیے جا سکتے ہیں۔ ان کے لیے کام کرنے والا sentient پھر بھی [**دفعہ XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*خاموشی کا حق*) کے تحت اپنی طرف سے جواب دینے سے انکار کر سکتا ہے۔
 
 **ہر فرض پر لاگو حدود:**
 

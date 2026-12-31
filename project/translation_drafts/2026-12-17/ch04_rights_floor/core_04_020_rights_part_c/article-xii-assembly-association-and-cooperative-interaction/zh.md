@@ -14,7 +14,7 @@
 - XIII规定设立和运营机构与企业的权利，以及可能限制该权利的审批、等待和许可。
 - 合作规程须尊重VI至X确立的边界。
 - VII-E从自我所有权角度处理成年人自愿商业性服务和性剥削。
-- [宪法共同体](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [不强加（合作互动）](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [恢复性司法](definitions/accountability_and_redress.md#defa-s122-restorative-justice)
+- [宪法共同体](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [不强加（合作互动）](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [恢复性司法](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice)
 </details>
 
 <details>
@@ -27,9 +27,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [宪法共同体](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [O](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [M](definitions/community_and_fairness.md#constitutional-community-a) · [A](definitions/community_and_fairness.md#constitutional-community-a) · [C](definitions/community_and_fairness.md#constitutional-community-c)
-- [不强加（合作互动）](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [O](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [M](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [A](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [C](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-c)
-- [恢复性司法](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
+- [宪法共同体](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [M](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-c)
+- [不强加（合作互动）](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [M](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-c)
+- [恢复性司法](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-c)
 </details>
 
 <br>

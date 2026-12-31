@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">অনুসরণযোগ্যতা</span></strong></summary>
 
 - পূর্বসূত্র: [অধ্যায় বাইশ](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) অধ্যায়ের কাঠামো; [অধ্যায় বিশ](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) পশ্চাদপসরণ নিষেধ (সম্প্রসারণ মৌলিক পরীক্ষা 1 লঙ্ঘন করতে পারবে না)।
-- নিম্নসূত্র: [অধ্যায় একুশ §10.1 সংশোধনের সময় সর্বোচ্চতা ও চ্যালেঞ্জের অধিকারের ধারাবাহিকতা](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) পরিবর্তনের সময় ধারাবাহিকতা; [কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*কার্যকর পাঠে অধ্যায় দুই ও তিনের সামঞ্জস্য পরীক্ষাসহ*)।
+- নিম্নসূত্র: [অধ্যায় একুশ §10.1 সংশোধনের সময় সর্বোচ্চতা ও চ্যালেঞ্জের অধিকারের ধারাবাহিকতা](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) পরিবর্তনের সময় ধারাবাহিকতা; [কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*কার্যকর পাঠে অধ্যায় দুই ও তিনের সামঞ্জস্য পরীক্ষাসহ*)।
 - একসঙ্গে পড়ুন: [অধ্যায় চার](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) যখন সংযোজন নতুন অধিকার বা শ্রেণি জড়িত করে।
 </details>
 

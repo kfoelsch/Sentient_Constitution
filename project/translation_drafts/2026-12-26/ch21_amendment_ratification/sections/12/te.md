@@ -13,7 +13,7 @@
 - ఎగువ సూచనలు: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) సంరక్షణ చెల్లుబాటు; [అధ్యాయం ఇరవై రెండు §5.1](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000 §5.1)స్వీకర్తల అంతర్గత శ్రేణి.
 - ఉపవిభాగాలు: [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties).
 - దిగువ సూచనలు: [§3](#3-amendment-procedure-requirements) సూచన, నమోదైన అమలు.
-- ఇవితో చదవాలి: §12.1లో పేర్కొన్న **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*వ్యవస్థ వర్గీకరణ యంత్రాంగం*) మరియు [ఉపకేంద్రం 8-A — వ్యవస్థ వర్గీకరణ](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**; [అధ్యాయం మూడు *మూలపాఠ్య సముదాయం*](definitions/corpus_and_authority.md#defi13-corpus).
+- ఇవితో చదవాలి: §12.1లో పేర్కొన్న **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*వ్యవస్థ వర్గీకరణ యంత్రాంగం*) మరియు [ఉపకేంద్రం 8-A — వ్యవస్థ వర్గీకరణ](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**; [అధ్యాయం మూడు *మూలపాఠ్య సముదాయం*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 </details>
 
 <br>

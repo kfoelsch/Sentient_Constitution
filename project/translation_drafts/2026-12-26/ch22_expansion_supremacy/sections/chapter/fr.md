@@ -30,9 +30,9 @@
 
 - Références en amont :
   - [Chapitre Vingt](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) non-régression et test substantiel 1 ;
-  - [Pile des autorités et hiérarchie interne](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [Pile des autorités et hiérarchie interne](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) et concepts connexes
-  - de délimitation de [Corpus](definitions/corpus_and_authority.md#defi13-corpus).
+  - [Pile des autorités et hiérarchie interne](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Pile des autorités et hiérarchie interne](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) et concepts connexes
+  - de délimitation de [Corpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 - Sous-sections :
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - À lire avec :
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*Garanties de justice, restitution et réadaptation*) lorsque les règles du chapitre les citent pour exécuter des décisions entre juridictions ;
   - [Chapitre Treize §5 — *Réalisme de l’exécution*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) lorsqu’il est cité au Chapitre quinze §4.3 ;
-  - [Corpus et hiérarchie des autorités](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (groupe **Def.I1**. À lire avec
-  - [Corpus](definitions/corpus_and_authority.md#defi13-corpus) pour la garde et l’adoption).
+  - [Corpus et hiérarchie des autorités](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (groupe **Def.I1**. À lire avec
+  - [Corpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) pour la garde et l’adoption).
 </details>
 
 <br>

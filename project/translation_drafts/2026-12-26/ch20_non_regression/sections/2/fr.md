@@ -16,8 +16,8 @@ Les protections se perdent souvent par petites étapes : définition plus étroi
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers portés par ce chapitre :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : tout changement affaiblissant une garantie est relevé et doit être justifié ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : chaque changement est comparé aux garanties constitutionnelles ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : tout changement affaiblissant une garantie est relevé et doit être justifié ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : chaque changement est comparé aux garanties constitutionnelles ;
   - [Deux fins constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux fins servies par ce chapitre :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les protections dont dépendent les êtres sensibles ne peuvent être retirées en silence ;
     - [Continuité](core_00.000_preamble.md#continuity) : les garanties tiennent au fil du temps et des changements de pouvoir ;

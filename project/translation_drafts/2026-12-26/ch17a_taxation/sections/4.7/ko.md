@@ -25,7 +25,7 @@
 - **매년 감소:** 허가 수는 한도를 넘지 않으며 생명 시스템이 회복 가능한 총량에 이를 때까지 매년 줄고 이후에도 그 안에 머문다.
 - **재산 아닌 허가:** 허가는 명시 기간 말에 만료된다. 증거가 요구하면 의회는 수를 더 빨리 줄일 수 있고 보유자에게 감축 보상을 지급할 의무가 없다.
 - **우회 금지:** 다른 곳의 감축에 대한 지급(상쇄)은 허가를 대신하지 않으며 이후 연도의 허가를 빌릴 수 없다.
-- **허가가 하지 않는 일:** 헌법이나 의회 규칙이 금지한 해악을 합법화하지 않으며 [서브코어 2-A §3.3 환경 부담](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share)의 보유자 [환경 부담 몫](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)이나 그에 따른 시스템 등급을 줄이지 않는다.
+- **허가가 하지 않는 일:** 헌법이나 의회 규칙이 금지한 해악을 합법화하지 않으며 [서브코어 2-A §3.3 환경 부담](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share)의 보유자 [환경 부담 몫](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)이나 그에 따른 시스템 등급을 줄이지 않는다.
 
 **공정한 판매와 이용:**
 

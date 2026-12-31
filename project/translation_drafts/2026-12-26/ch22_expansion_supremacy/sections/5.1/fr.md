@@ -12,11 +12,11 @@
 
 - Références en amont : [§5](#5-supremacy-relative-to-other-binding-norms) cadre de suprématie.
 - Références en aval : [§5.2](#52-stricter-external-protections) application des protections externes plus strictes ; [§5.3](#53-conflict-disclosure-and-mitigation) devoirs en cas de conflit irréconciliable.
-- À lire avec : [Pile des autorités et hiérarchie interne](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) pour la limite entre l’autorité des couches de sources et la hiérarchie de dernier recours de [Chapitre Deux](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040).
+- À lire avec : [Pile des autorités et hiérarchie interne](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) pour la limite entre l’autorité des couches de sources et la hiérarchie de dernier recours de [Chapitre Deux](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040).
 </details>
 
 <br>
 
 *En termes simples : le corpus contraignant et ses définitions régissent la lecture de la conformité pour les adoptants, avec les textes de mise en œuvre adoptés dans leur domaine. Aucun élément de cette hiérarchie ne permet de réduire les planchers du Chapitre vingt ou les règles de suprématie du Chapitre trois.*
 
-Pour les entités adoptantes, [Pile des autorités et hiérarchie interne](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) au Chapitre trois régit les rapports entre cette Constitution, ses définitions intégrées et les textes de mise en œuvre adoptés, sous réserve des exigences de **non-régression du Chapitre vingt**. Le texte adopté régit les systèmes, la responsabilité de garde, les relations institutionnelles désignées, le fonctionnement des forums et la structure commune entre mises en œuvre dans la portée déclarée de l’adoption.
+Pour les entités adoptantes, [Pile des autorités et hiérarchie interne](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) au Chapitre trois régit les rapports entre cette Constitution, ses définitions intégrées et les textes de mise en œuvre adoptés, sous réserve des exigences de **non-régression du Chapitre vingt**. Le texte adopté régit les systèmes, la responsabilité de garde, les relations institutionnelles désignées, le fonctionnement des forums et la structure commune entre mises en œuvre dans la portée déclarée de l’adoption.

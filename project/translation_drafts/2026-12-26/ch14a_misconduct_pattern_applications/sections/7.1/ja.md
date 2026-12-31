@@ -20,7 +20,7 @@
   - **第14章：**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale)（*基準集合*）。
 - 下流：[§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation)（*違反軸の位置7–9の指定*）。
-- 併読：**§15.1**の仕組みが参照する定義の根拠として、**第3章**の[市場集中閾値](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold)。
+- 併読：**§15.1**の仕組みが参照する定義の根拠として、**第3章**の[市場集中閾値](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold)。
 
 </details>
 

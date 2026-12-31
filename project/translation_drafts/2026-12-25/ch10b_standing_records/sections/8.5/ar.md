@@ -11,9 +11,9 @@
 
 يبقى سجل المكانة بعد النظام الذي حفظه أولًا، وللكائن الواعي الذي يتعلق به مصلحة في القدرة على الاحتفاظ به.
 
-- **سجلات الخانات العليا سجلات أساسية:** سجل المكانة في الخانة 5 أو أعلى على محور المساهمة أو الانتهاك ([الفصل الفرعي 10-D §6.1 الجدول 1 — تسميات عرض الخانات](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) هو [Essential Record](definitions/forums_and_routing.md#defa24-essential-record).
+- **سجلات الخانات العليا سجلات أساسية:** سجل المكانة في الخانة 5 أو أعلى على محور المساهمة أو الانتهاك ([الفصل الفرعي 10-D §6.1 الجدول 1 — تسميات عرض الخانات](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) هو [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record).
   - **متى:** يرتب الحافظ نسخة احتياطية مادية لكل إصدار في الخانة 5 أو أعلى، بدءًا من أول إصدار يعين الخانة ([§6.4 إدارة الإصدارات](#64-versioning)). يفعل النظام ذلك بالقاعدة دون طلب منفصل.
-  - **أين:** تحفظ النسخ المادية بوصفها نسخًا احتياطية لسجل أساسي وفق [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) في ثلاثة مواضع منفصلة على الأقل في مناطق مختلفة وبحافظين مختلفين. لا يحفظها حافظ السجل أو أي شخص في [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) للموضوع أو للحافظ ([§7.4 لا حيازة ذاتية](#74-no-self-custody)).
+  - **أين:** تحفظ النسخ المادية بوصفها نسخًا احتياطية لسجل أساسي وفق [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) في ثلاثة مواضع منفصلة على الأقل في مناطق مختلفة وبحافظين مختلفين. لا يحفظها حافظ السجل أو أي شخص في [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) للموضوع أو للحافظ ([§7.4 لا حيازة ذاتية](#74-no-self-custody)).
   - **ما يبقى:** يظل الحافظ يحتفظ بالسجل الجاري وفق [§7.3 حافظ السجل](#73-record-custodian). تحفظ النسخ الاحتياطية وحدها في مواضع أخرى.
 - **نسخة مصدقة عند الطلب:** يجوز لأي كائن واعٍ طلب نسخة مادية مصدقة من كل سجل مكانة عنه في أي خانة.
   - **النسخة وكلفتها:**

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
 
 - ต้นทาง: [อนุบท 8-B การประเมินการรับรองความสอดคล้องของระบบ](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- อ่านร่วมกับ: [บันทึกการจัดประเภทระบบ](definitions/system_certification.md#defc-s83-system-classification-record).
+- อ่านร่วมกับ: [บันทึกการจัดประเภทระบบ](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@
 ค้นหาและบันทึกประเภทการพึ่งพาดังนี้
 
 - **ใช้การพึ่งพาที่เข้มแข็งที่สุดที่พบ:** พิจารณาสภาพปกติ เสื่อมลง และเชิงปฏิปักษ์ รวมการพึ่งพาผ่านห่วงโซ่ ระบบที่ทำงานร่วมกัน หรือผลสะสมหลายระบบ
-- **บันทึกคู่กับชั้นระบบ:** [บันทึกการจัดประเภทระบบ](definitions/system_certification.md#defc-s83-system-classification-record) ต้องระบุทั้งสอง ตัวอักษรมักตรงกันแต่ผลหนึ่งแทนอีกผลไม่ได้ เช่น ผู้ผลิตใหญ่มากอาจอยู่ชั้น A จากความเสี่ยงเพียงอย่างเดียว ขณะที่ผู้ซื้อพึ่งเพียง Dep-L
+- **บันทึกคู่กับชั้นระบบ:** [บันทึกการจัดประเภทระบบ](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) ต้องระบุทั้งสอง ตัวอักษรมักตรงกันแต่ผลหนึ่งแทนอีกผลไม่ได้ เช่น ผู้ผลิตใหญ่มากอาจอยู่ชั้น A จากความเสี่ยงเพียงอย่างเดียว ขณะที่ผู้ซื้อพึ่งเพียง Dep-L
 - **การใช้:** ประเภทการพึ่งพาช่วยตัดสินว่าใครเป็นผู้ดูแลระบบสำคัญ ([อนุบท 9-A §6 การจัดประเภทในฐานะผู้ดูแล](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) และส่วนประกอบอาจมีหน้าที่เบากว่าได้หรือไม่ ([CS-8.305 §7 การกำกับดูแล การเปิดเผย และการคัดค้านการจัดประเภท](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

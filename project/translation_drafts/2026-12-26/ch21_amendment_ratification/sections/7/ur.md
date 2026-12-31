@@ -11,18 +11,18 @@
 <summary><strong><span style="color: #2563eb;">حوالوں کا سراغ</span></strong></summary>
 
 - سابقہ حوالے: [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) طریقہ کار کی آزمائش 2 اشاعت تجویز کی دیانت.
-- بعد کے حوالے: [§12](#12-ratification-and-adoption) دستاویزات اور تحویل کی توقعات; کے تحت مطابقت کے تقاضے باب سوم کی تعریف [*مجموعۂ متون*](definitions/corpus_and_authority.md#defi13-corpus).
+- بعد کے حوالے: [§12](#12-ratification-and-adoption) دستاویزات اور تحویل کی توقعات; کے تحت مطابقت کے تقاضے باب سوم کی تعریف [*مجموعۂ متون*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 - ساتھ پڑھیں:
-  - [ریکارڈ کی دیانت](definitions/accountability_and_redress.md#defa-s118-record-integrity) اور [نسبت کی دیانت](definitions/accountability_and_redress.md#defa-s13-attribution-integrity), عمومی آزمائشیں جو یہ دفعہ لاگو کرتی ہے.
-  - باب سوم (*بنیادی تعریفیں*) میں [*مجموعۂ متون*](definitions/corpus_and_authority.md#defi13-corpus) کی تعریف اور ایڈیشن شناختوں کے لیے [README.md](README.md)۔
-  - [متون اور اختیار کا سلسلہ](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (Def.I1 مجموعہ).
+  - [ریکارڈ کی دیانت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) اور [نسبت کی دیانت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity), عمومی آزمائشیں جو یہ دفعہ لاگو کرتی ہے.
+  - باب سوم (*بنیادی تعریفیں*) میں [*مجموعۂ متون*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) کی تعریف اور ایڈیشن شناختوں کے لیے [README.md](README.md)۔
+  - [متون اور اختیار کا سلسلہ](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (Def.I1 مجموعہ).
 </details>
 
 <br>
 
 *سادہ الفاظ میں: طریقہ کار کی آزمائش 3 تحویل کی زنجیر کی جانچ ہے۔ اگر کوئی نہ بتا سکے کہ کون سا متن مستند ہے، کس نے منظور کیا اور کب نافذ ہوا، تو ترمیم آئینی طور پر پابند نہیں بنتی۔*
 
-مجوزہ ترمیم باطل ہے جب تک اس کے ریکارڈ [ریکارڈ کی دیانت](definitions/accountability_and_redress.md#defa-s118-record-integrity) اور اختیار کی زنجیر [نسبت کی دیانت](definitions/accountability_and_redress.md#defa-s13-attribution-integrity) کو پورا نہ کریں۔ ترمیم کے لیے
+مجوزہ ترمیم باطل ہے جب تک اس کے ریکارڈ [ریکارڈ کی دیانت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) اور اختیار کی زنجیر [نسبت کی دیانت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity) کو پورا نہ کریں۔ ترمیم کے لیے
 
 - **ریکارڈ:** اختیار کی دستاویز، ایڈیشن کا شناختی نشان، مؤثر تاریخ اور محافظوں کی زنجیر موجود، یکساں اور قابل اعتماد ہیں۔ انہیں **دفعہ 12** (*توثیق اور اختیار*) اور **مجموعۂ متون** کی تحویلی نگرانی سے جانچا جاتا ہے۔
 - **اختیار:** کوئی بھی جان سکتا ہے کہ کون سا متن مستند ہے، کس نے کس اختیار کے تحت منظور کیا اور کب نافذ ہوا۔

@@ -26,9 +26,9 @@ O sorteio protege contra a captura apenas enquanto é verificável e os membros 
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): as partes a que este arquivo serve:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): falha de seleção, manipulação e captura podem ser contestadas;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): o sorteio e suas regras são auditáveis;
-    - [Participação](definitions/apex_participation_leg.md#participation): qualquer sintiente elegível pode ser sorteado, com apoio para servir;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): falha de seleção, manipulação e captura podem ser contestadas;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): o sorteio e suas regras são auditáveis;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): qualquer sintiente elegível pode ser sorteado, com apoio para servir;
   - [Dois Objetivos Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos a que este arquivo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): órgãos sorteados servem à comunidade e não a patronos;
     - [Continuidade](core_00.000_preamble.md#continuity): regras de rotação e substituição impedem a perpetuação dos órgãos;

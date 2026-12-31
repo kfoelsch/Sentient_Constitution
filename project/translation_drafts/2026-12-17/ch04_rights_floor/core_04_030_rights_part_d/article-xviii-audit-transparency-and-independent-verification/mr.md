@@ -12,7 +12,7 @@
 
 लेखापरीक्षणाचे तीन स्तर म्हणजे अधिकारांचा पाया, पुनर्रचना करण्याचा गुणधर्म आणि प्रक्रिया. प्रणाली सुसंगती प्रमाणन हे स्तर वापरते; ते चौथा स्तर नाही. परिशिष्टे पाया न संकुचित करता प्रक्रिया सांगतात.
 
-[Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) · [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) · [CJS-3.110 §5](corpus_joint_structure/cjs_03.110_oversight_operations.md) · [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [implementation/STEWARD_ENTRY_DOORS.md](implementation/STEWARD_ENTRY_DOORS.md#audit)
+[Auditability](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) · [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) · [CJS-3.110 §5](corpus_joint_structure/cjs_03.110_oversight_operations.md) · [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [implementation/STEWARD_ENTRY_DOORS.md](implementation/STEWARD_ENTRY_DOORS.md#audit)
 
 </details>
 
@@ -20,9 +20,9 @@
 <summary><strong><span style="color: #2563eb;">सोबत वाचा</span></strong></summary>
 
 - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)
-- [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
-- [Article XVIII-D](#article-xviii-d-duties-to-give-facts) · [Compelled Testimony](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) · XVIII-D · XI-D
-- [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) · [Materiality under Uncertainty](definitions/materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty)
+- [System Alignment Certification](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+- [Article XVIII-D](#article-xviii-d-duties-to-give-facts) · [Compelled Testimony](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) · XVIII-D · XI-D
+- [Classification-Scaled Governance](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) · [Materiality under Uncertainty](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty)
 
 </details>
 
@@ -39,18 +39,18 @@
 - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)
 - [Article XXII](#article-xxii-info-sphere-integrity)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
-- [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification)
+- [System Alignment Certification](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
 
-- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Transparency](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/safety_resilience_emergency.md#risk-a) · [A](definitions/safety_resilience_emergency.md#risk-a) · [C](definitions/safety_resilience_emergency.md#risk-c)
+- [Auditability](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Transparency](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [Dependency](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [Risk](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 
 <br>
 
-*सोप्या भाषेत, प्रणालीचा जीवनावर प्रत्यक्ष परिणाम होत असेल तर बाहेरील व्यक्ती पडताळू शकेल इतकी माहिती पाहण्याचा हक्क आहे. अनेक स्वतंत्र समीक्षकांना समस्या शोधून दुरुस्त करता आल्या पाहिजेत. लेखापरीक्षण देखरेखीचा भाग आहे आणि प्रणाली सुसंगती प्रमाणन त्याचा एक महत्त्वाचा प्रकार आहे. नोंदी जतन व सुपूर्द करणे, आवश्यक प्रकटीकरण आणि कायदेशीर साक्ष देणे यांना मौनाच्या हक्काचे संरक्षण लागू होते. [8-B](definitions/system_certification.md#defc-s81-system-alignment-certification)*
+*सोप्या भाषेत, प्रणालीचा जीवनावर प्रत्यक्ष परिणाम होत असेल तर बाहेरील व्यक्ती पडताळू शकेल इतकी माहिती पाहण्याचा हक्क आहे. अनेक स्वतंत्र समीक्षकांना समस्या शोधून दुरुस्त करता आल्या पाहिजेत. लेखापरीक्षण देखरेखीचा भाग आहे आणि प्रणाली सुसंगती प्रमाणन त्याचा एक महत्त्वाचा प्रकार आहे. नोंदी जतन व सुपूर्द करणे, आवश्यक प्रकटीकरण आणि कायदेशीर साक्ष देणे यांना मौनाच्या हक्काचे संरक्षण लागू होते. [8-B](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)*
 
 हा अनुच्छेद [दोन संवैधानिक उद्दिष्टां](core_00.000_preamble.md#two-constitutional-aims)नुसार लेखापरीक्षण, पारदर्शकता आणि स्वतंत्र पडताळणीसाठीचे **संवैधानिक तळ** सांगतो:
 

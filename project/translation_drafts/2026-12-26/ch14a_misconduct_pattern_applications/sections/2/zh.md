@@ -25,8 +25,8 @@
 
 - 序言：
   - [宪法四元体系](core_00.000_preamble.md#constitutional-tetrad)：本文件涉及的要素：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：一致回应反复攻击；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：审查者一致识别同一模式；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：一致回应反复攻击；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：审查者一致识别同一模式；
   - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：保护有感知能力者免受本会重复的手段侵害；
     - [延续](core_00.000_preamble.md#continuity)：及早识别模式可防止保障逐渐受损；

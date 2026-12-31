@@ -30,7 +30,7 @@ Bu alt kısım neyin açık, neyin özel olduğunu ve kamu duyurusunun sınırla
 
 - **Zarar görenler ve diğer korunanlar:** duyuru, zarar göreni veya korunan ihbarcı ve tanığı, o varlık seçmedikçe tanımlamaz.
   - Seçim bilgili ve özne, forum veya herhangi bir tarafın baskısından uzak olmalı, sonraki yayımlar için geri çekilebilmelidir.
-  - Zarar gören karar veremiyorsa bağımsız temsilcisi [Üstün Yarar Standardı](definitions/development_family_care.md#defp31-best-interest-standard) kapsamında üstün yararına karar verir.
+  - Zarar gören karar veremiyorsa bağımsız temsilcisi [Üstün Yarar Standardı](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) kapsamında üstün yararına karar verir.
   - Tanıtılmayı seçen duyarlı varlık zarar gören olarak adlandırılır.
 - **Gelişmekte olan varlıklar:** gelişmekte olan varlığa ilişkin bulgu yayımlanmaz. Sorumlu yetişkin, kurum veya sistem için duyuru yayımlanır.
 

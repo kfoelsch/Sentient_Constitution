@@ -19,9 +19,9 @@
   - التصويت الموزون بالمصلحة؛
   - المشاركة في الاختيار الملزم لأصحاب المصلحة؛
   - سلطة تمثيل أصحاب المصلحة؛ و
-  - مسارات مشاركة أصحاب المصلحة المماثلة في النظام أو المؤسسة أو نطاق القرار المحدود المتأثر بموجب [وزن صاحب المصلحة](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) و[اختيار صاحب المصلحة الملزم](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+  - مسارات مشاركة أصحاب المصلحة المماثلة في النظام أو المؤسسة أو نطاق القرار المحدود المتأثر بموجب [وزن صاحب المصلحة](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) و[اختيار صاحب المصلحة الملزم](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 - **لا يقيده بذاته:**
-  - صفة [صاحب المصلحة](definitions/collective_choice_and_association.md#defp-s61-stakeholder) أو الاعتراف بأن الواعي متأثر جوهريًا؛
+  - صفة [صاحب المصلحة](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) أو الاعتراف بأن الواعي متأثر جوهريًا؛
   - مسار **التصويت في الحوكمة** و**الاختيار الدستوري التأسيسي** أو الاختيار الجماعي الملزم المماثل القائم على الشرعية بموجب [الفصل التاسع عشر §6.1 الاستحقاق والأهلية](core_18.000_governance.md#61-entitlement-and-eligibility)؛
   - الحدود الدنيا للحقوق والوصول الضروري للبقاء ومسارات التدقيق والطعن والجبر المطلوبة دستوريًا.
 

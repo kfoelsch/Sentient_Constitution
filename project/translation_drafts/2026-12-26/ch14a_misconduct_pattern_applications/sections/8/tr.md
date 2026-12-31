@@ -34,28 +34,28 @@
 - Konu yönlendirmesi (birlikte okuma zorunlu): [Bölüm On İki §4.5 Özel kısıtlamalar](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Soru 3: aynı olgu ailesi için koşullu yol kilidi yönlendirmesi, yalnızca genel kilitler; merci bütünlüğü tetiklendiğinde Merci Hizmeti*); [Alt Çekirdek 10-F §4.4 İşleme Sırası](subcore_10.060_standing_integration.md#44-processing-order) (S10-F §4.4) (*Anayasa Karşıtı Suistimal İncelemesi giriş yolu*).
 - Birlikte oku:
   - **Hesap verebilirlik ve itiraz:**
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability),
-    - [İtiraz Edilebilirlik](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [Engelleme](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [İtiraz Edilebilirlik](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [Engelleme](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **Ele geçirme ve denetim:**
-    - [Çözüm Yollarının Ele Geçirilmesi](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [Denetlenebilirlik](definitions/transparency_and_audit.md#defo11-auditability),
+    - [Çözüm Yollarının Ele Geçirilmesi](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [Denetlenebilirlik](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **Kanıt ve zamanlılık:**
-    - [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation) ve
-    - [Zamanında Çözüm](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ve
+    - [Zamanında Çözüm](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
 
-- [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Engelleme](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [İtiraz Edilebilirlik](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Çözüm Yollarının Ele Geçirilmesi](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [Denetlenebilirlik](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [Zamanında Çözüm](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Engelleme](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [İtiraz Edilebilirlik](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Çözüm Yollarının Ele Geçirilmesi](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [Denetlenebilirlik](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [Zamanında Çözüm](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *Basitçe ifade etmek gerekirse kanıt, doğrulama, merciler, Dava Ehliyeti Kayıtları, giderim süreleri veya itiraz yolları gibi hesap verebilirliği gerçek kılan mekanizmalara saldırı yedinci bir nitelendirme ölçütü değildir. Doğrulanmış etki zaten üst konumdaysa aynı altı kontrol uygulanır. Bu konumların altındaki olağan engelleme olağan dava ehliyeti sürecinde kalır.*
 
-**Hesap verebilirliğin engellenmesi** ayrı bir ACMD ölçütü değildir. Kanıt bütünlüğü, doğrulama, merci süreci, Dava Ehliyeti Kayıtları, giderim süreleri veya itiraz ve telafi yolları gibi hesap verebilirlik mekanizmalarını işlemez kılan doğrulanmış **davranışı** adlandırır. Sıklıkla yapısal durumu adlandıran [Çözüm Yollarının Ele Geçirilmesi](definitions/capture_and_resistance.md#capture-of-resolution-pathways) ile ayrılmalıdır. Bu kısım söz konusu işlemezliği oluşturan, sürdüren veya kullanan davranışı değerlendirir.
+**Hesap verebilirliğin engellenmesi** ayrı bir ACMD ölçütü değildir. Kanıt bütünlüğü, doğrulama, merci süreci, Dava Ehliyeti Kayıtları, giderim süreleri veya itiraz ve telafi yolları gibi hesap verebilirlik mekanizmalarını işlemez kılan doğrulanmış **davranışı** adlandırır. Sıklıkla yapısal durumu adlandıran [Çözüm Yollarının Ele Geçirilmesi](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) ile ayrılmalıdır. Bu kısım söz konusu işlemezliği oluşturan, sürdüren veya kullanan davranışı değerlendirir.
 
 **Sessizlik engelleme değildir:** hissedebilir bir varlığın [**XI-D Maddesi**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Sessizlik Hakkı*) kapsamındaki sessizlik hakkını kullanması hiçbir zaman hesap verebilirliği engelleme değildir. Kayıt ve kanıtları yok etmek, gizlemek veya tahrif etmek ise engellemedir.
 

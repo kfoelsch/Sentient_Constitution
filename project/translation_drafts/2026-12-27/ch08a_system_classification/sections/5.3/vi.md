@@ -20,7 +20,7 @@ Trong cả hai mẫu, xã hội phục hồi sau sự cố mà không mất ch�
 **Lớp C — ngưỡng** (ít nhất Lớp C theo bất kỳ một lộ trình nào)
 - **Các lộ trình rủi ro** (một trong hai là đủ):
   - **Rủi ro hằng năm:** LEQU hằng năm gặp rủi ro đạt dải Lớp C của [§4.1 Đường rủi ro](#41-risk-line)
-  - **Rủi ro hệ thống:** việc dùng phân tán/phối hợp tạo [Rủi ro](definitions/safety_resilience_emergency.md#defc-s65-risk) hệ thống theo lập trường [§4 “hệ thống” tại đây](#cs-local-systemic-classification-language)
+  - **Rủi ro hệ thống:** việc dùng phân tán/phối hợp tạo [Rủi ro](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) hệ thống theo lập trường [§4 “hệ thống” tại đây](#cs-local-systemic-classification-language)
 - **Lộ trình phối hợp:** nó **định hình đáng kể kết quả phối hợp** giữa các nhóm dân cư hoặc tổ chức (ở bất kỳ địa bàn nào)
 - **Lộ trình dựa vào:** các nhóm dân cư, tổ chức hoặc hệ thống lớn hơn phụ thuộc theo cách **rộng, bền vững và khó thay thế**
 - **Lộ trình tác động rộng** (cả hai phải đúng):
@@ -31,7 +31,7 @@ Cách áp dụng từng lộ trình:
 
 - **Các lộ trình rủi ro:**
   - **Rủi ro hằng năm:** con số tự quyết định, bất kể hệ thống tạo ra hay làm gì
-  - **Rủi ro hệ thống:** hệ thống có khả năng [Hỏng hóc dây chuyền](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) liên lĩnh vực do sử dụng phân tán hoặc phối hợp thuộc **ít nhất Lớp C**, ngay cả khi không thể khống chế sự cố. Áp dụng phép kiểm tra [§5.2 Lớp B](#52-class-b-critical-high-dependency-systemically-significant-systems) trước khi kết luận Lớp C
+  - **Rủi ro hệ thống:** hệ thống có khả năng [Hỏng hóc dây chuyền](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) liên lĩnh vực do sử dụng phân tán hoặc phối hợp thuộc **ít nhất Lớp C**, ngay cả khi không thể khống chế sự cố. Áp dụng phép kiểm tra [§5.2 Lớp B](#52-class-b-critical-high-dependency-systemically-significant-systems) trước khi kết luận Lớp C
 - **Lộ trình phối hợp:** hệ thống tổ chức, trung gian hoặc định hình cách bên khác phối hợp, trao đổi hay nhìn thông tin vượt bối cảnh **giới hạn, có thể thay thế**. Bất kỳ điều nào sau đây đều tính:
   - ảnh hưởng đến quyết định, khả năng hiển thị hoặc mẫu tương tác **trên quy mô lớn**
   - tạo chuẩn mực phối hợp, kỳ vọng hoặc phụ thuộc chung **vượt** bối cảnh địa phương giới hạn

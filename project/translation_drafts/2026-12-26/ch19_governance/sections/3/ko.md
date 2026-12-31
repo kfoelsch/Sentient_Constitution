@@ -31,4 +31,4 @@
 
 <br>
 
-**통치 권한**은 이 헌법에 따라 감응 존재에게 실질적 영향을 미치는 결정을 내리거나 집행하는 권력이다. 채택자가 선택하고 공개한 [**문서화된 정당성 기제**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)에 근거해야 한다.
+**통치 권한**은 이 헌법에 따라 감응 존재에게 실질적 영향을 미치는 결정을 내리거나 집행하는 권력이다. 채택자가 선택하고 공개한 [**문서화된 정당성 기제**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)에 근거해야 한다.

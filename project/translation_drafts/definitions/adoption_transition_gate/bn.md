@@ -10,12 +10,12 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <summary><strong><span style="color: #2563eb;">অনুসরণযোগ্যতা</span></strong></summary>
 
 - পূর্বসূত্র: [অনুচ্ছেদ XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity).
-- মূল কর্তৃপক্ষ: গ্রহণ-রূপান্তরের যাচাইদ্বার. [গ্রহণ-রূপান্তর দ্বারের মানদণ্ড](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- মূল কর্তৃপক্ষ: গ্রহণ-রূপান্তরের যাচাইদ্বার. [গ্রহণ-রূপান্তর দ্বারের মানদণ্ড](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 - সঙ্গে পড়ুন:
-  - [গ্রহণ-রূপান্তর দ্বারের মানদণ্ড](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
-  - [নিরীক্ষাযোগ্যতা](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [আপত্তিযোগ্যতা](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [প্রত্যাবর্তনযোগ্যতা](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [গ্রহণ-রূপান্তর দ্বারের মানদণ্ড](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
+  - [নিরীক্ষাযোগ্যতা](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [আপত্তিযোগ্যতা](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [প্রত্যাবর্তনযোগ্যতা](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -33,7 +33,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - **এটি কী**
   - **আওতাভুক্ত:**
     - **অন্তর্ভুক্ত:** অনুচ্ছেদ XXXIII-A অনুসারে পরিকল্পনার দুই পর্যায়ের মাঝের বিন্দু বা গ্রহণের পরিসর বাড়ানোর আগের বিন্দু এর অন্তর্ভুক্ত। একই প্রতিষ্ঠানের কাজের বিভিন্ন পর্যায়ে আলাদা দ্বার থাকতে পারে।
-    - **নিয়ম:** প্রতি দ্বারে ওই ধাপের [গ্রহণ-রূপান্তর দ্বারের মানদণ্ড](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) পূরণ হলেই পরিকল্পনা এগোয়। অন্যথায় থামে।
+    - **নিয়ম:** প্রতি দ্বারে ওই ধাপের [গ্রহণ-রূপান্তর দ্বারের মানদণ্ড](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) পূরণ হলেই পরিকল্পনা এগোয়। অন্যথায় থামে।
   - **আওতার বাইরে:**
     - সাংবিধানিক পরিচালনা খোলে বা বাড়ায় না এমন সাধারণ মাইলফলক
     - প্রকাশিত মানদণ্ড ছাড়া বিবেচনাধীন অনুমোদন
@@ -44,11 +44,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-a"></a>
 
 - **পরিমাপ ও মূল্যায়ন**
-  - **প্রধান পরিমাপ:** [তদারকি পরিমাপ পরিবার](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **প্রধান পরিমাপ:** [তদারকি পরিমাপ পরিবার](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **প্রধান মূল্যায়ন:** কার্য নথি থেকে নিশ্চিত করুন যে প্রকাশিত মানদণ্ডে নথিভুক্ত সিদ্ধান্ত ছাড়া পরিকল্পনা এগোতে পারত না এবং সিদ্ধান্ত, প্রমাণ ও তারিখ প্রভাবিতদের কাছে দৃশ্যমান।
 
-  - **গৌণ পরিমাপ:** [গ্রহণ-রূপান্তর দ্বারের মানদণ্ড](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [নিরীক্ষাযোগ্যতা](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [আপত্তিযোগ্যতা](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - **গৌণ পরিমাপ:** [গ্রহণ-রূপান্তর দ্বারের মানদণ্ড](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [নিরীক্ষাযোগ্যতা](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [আপত্তিযোগ্যতা](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 
     **গৌণ মূল্যায়ন:** প্রধান মূল্যায়নের সঙ্গে দেখুন প্রভাবিতরা সিদ্ধান্তে আপত্তি করতে পেরেছেন কি না এবং দ্বার পেরোনো ছাড়া গ্রহণের পরিসর বেড়েছে কি না।
 

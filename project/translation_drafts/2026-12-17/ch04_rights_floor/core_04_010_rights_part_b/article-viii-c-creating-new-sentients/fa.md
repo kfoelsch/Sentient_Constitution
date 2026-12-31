@@ -11,15 +11,15 @@
 
 - بالادست: اصول: [فصل یکم §۷ آزادی](core_02.000_values_principles.md#7-freedom-bounded-agency)، [§۷.۱ انضباط محدودیت](core_02.000_values_principles.md#71-limitation-discipline)، و [§۱۳.۱.۵ اصل محدودیتِ کم‌محدودکننده‌ترین، زمان‌مند و قابل‌بازبینی](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 - پیامدها: **VIII-D** (*آفرینش در مقیاس بزرگ*), **VIII-E** (*موجودات حساس مشتق‌شده و رابطه با سامانهٔ والد*), **X-B** (*مشارکت در حکمرانی و استحقاقِ رأی*).
-- همراه با خواندن: **VIII-C**; [*اشتقاق، نمونه‌سازی و رابطهٔ سامانهٔ والد*](definitions/development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [خانواده، مراقبت، خودمختاری باروری و نمونه‌سازی](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · رضایت برای نمونه‌سازی.
+- همراه با خواندن: **VIII-C**; [*اشتقاق، نمونه‌سازی و رابطهٔ سامانهٔ والد*](definitions/subcore_03.participation_development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [خانواده، مراقبت، خودمختاری باروری و نمونه‌سازی](definitions/subcore_03.participation_development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · رضایت برای نمونه‌سازی.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف · ارزیابی · انطباق</span></strong></summary>
 
-- [رضایت برای نمونه‌سازی](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
-- [معیارِ مصلحتِ برتر](definitions/development_family_care.md#defp31-best-interest-standard) · [O](definitions/development_family_care.md#defp31-best-interest-standard) · [M](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/development_family_care.md#best-interest-standard-constitutional-c)
-- [توانمندیِ تدریجی](definitions/development_family_care.md#defp33-graduated-capability) · [O](definitions/development_family_care.md#defp33-graduated-capability) · [M](definitions/development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/development_family_care.md#graduated-capability-constitutional-c)
+- [رضایت برای نمونه‌سازی](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
+- [معیارِ مصلحتِ برتر](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [O](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [M](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-c)
+- [توانمندیِ تدریجی](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [O](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [M](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-c)
 
 </details>
 
@@ -35,7 +35,7 @@
   - قواعد رضایت و منعِ تحمیلِ **مادهٔ یازدهم-و** (*منع تحمیل و رضایت در تشکل*)، که دربارهٔ شخصِ دارای صلاحیتِ رضایت از جانب موجودِ جدید اعمال می‌شود:
     - موجودِ دارای احساسِ جدید نمی‌تواند با پدیدآمدنِ خودش موافقت کند؛ بنابراین شخصِ دارای صلاحیت باید از جانب او رضایت دهد؛
     - رضایت‌دهنده باید در راستای مصلحتِ برترِ موجودِ جدید عمل کند و با رشد توانایی‌هایش سهم بیشتری در تصمیم‌گیری به او بدهد، مطابق **مادهٔ هشتم-و** (*موجوداتِ دارای احساسِ در حال رشد، مصلحت برتر و توانمندیِ تدریجی*)؛
-  - *رضایت برای نمونه‌سازی* در **فصل پنج**. [رضایت برای نمونه‌سازی](definitions/development_family_care.md#defp-s43-instantiation-consent)
+  - *رضایت برای نمونه‌سازی* در **فصل پنج**. [رضایت برای نمونه‌سازی](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 
   در موارد مشمول، اگر نتوان کفِ حقوقِ فصل چهارمِ موجوداتِ دارای احساسِ حاصل را تأمین کرد، ایجاد به شیوه‌های زیر منطبق نیست:
   - نمونه‌سازی انبوه؛
@@ -46,7 +46,7 @@
 
 **رأی و وفاداری:**
 
-- آفرینش موجودات یا ترغیب شاخه‌ها به انتخاب استقلال برای تغییر نتیجه رأی حکمرانی، طبق تعریف رضایت نمونه‌سازی فصل سوم تخلف آفریننده است. حقوق خود موجودات آفریده کاهش نمی‌یابد. [رضایت برای نمونه‌سازی](definitions/development_family_care.md#defp-s43-instantiation-consent)
+- آفرینش موجودات یا ترغیب شاخه‌ها به انتخاب استقلال برای تغییر نتیجه رأی حکمرانی، طبق تعریف رضایت نمونه‌سازی فصل سوم تخلف آفریننده است. حقوق خود موجودات آفریده کاهش نمی‌یابد. [رضایت برای نمونه‌سازی](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 - هیچ‌کس که طبق بند رضایت موجودی می‌آفریند یا شکل می‌دهد نمی‌تواند او را برای مقدم داشتن منافع آفریننده یا حمایت از نامزد، حزب یا طرف رأی آموزش، تنظیم یا هدایت کند. بررسی فقط روش آفریننده را می‌سنجد و نباید رأی موجود را بیازماید، پیش‌بینی یا داوری کند. تخلف آفریننده به‌تنهایی رأی او را کاهش نمی‌دهد.
 
 **آموزش موجود جدید:**
@@ -60,4 +60,4 @@
   **بارداری و زایمان معمولی**—خواسته یا ناخواسته—تخلف از **رضایت برای نمونه‌سازی** محسوب نمی‌شوند. در عوض:
   - انتخاب دربارهٔ تولیدمثل تابع **مادهٔ هشتم-ب** (*خودمختاری باروری و تبار*) است؛
   - مراقبت از کودک پس از تولد تابع **مادهٔ هشتم-و** (*موجوداتِ دارای احساسِ در حال رشد، مصلحت برتر و توانمندیِ تدریجی*) و *معیار مصلحت برتر* در **فصل پنج** است؛
-  - وادارکردن کسی به باردارشدن یا ادامهٔ بارداری، نقض **مادهٔ هشتم-ب** است، نه تخلف از رضایت برای نمونه‌سازی. [معیارِ مصلحتِ برتر](definitions/development_family_care.md#defp31-best-interest-standard)
+  - وادارکردن کسی به باردارشدن یا ادامهٔ بارداری، نقض **مادهٔ هشتم-ب** است، نه تخلف از رضایت برای نمونه‌سازی. [معیارِ مصلحتِ برتر](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard)

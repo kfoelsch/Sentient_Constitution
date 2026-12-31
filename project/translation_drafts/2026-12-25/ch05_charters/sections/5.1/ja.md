@@ -23,13 +23,13 @@
 
    - **除外しても対象外にはならない：**一覧から集団を省いても、範囲外にはならない。憲章主体が重大な影響を与える感知者は、文書に名前があるかにかかわらず権利の床による保護をすべて保持する。実際の依存関係より狭い一覧は、実際の依存関係に照らして解釈する。
 
-6. **分類上の前提：** 依拠するクラスまたは責務ある管理の水準と、該当する場合は[憲章ポインター](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)で示す**CS-8.305**（システム分類機構）、**8-A**（システム分類）、**CS-19.305**（重要システムの責務ある管理）。
+6. **分類上の前提：** 依拠するクラスまたは責務ある管理の水準と、該当する場合は[憲章ポインター](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer)で示す**CS-8.305**（システム分類機構）、**8-A**（システム分類）、**CS-19.305**（重要システムの責務ある管理）。
 
-7. **[憲章役割図](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)：**憲章役割図、または同図となる公開文書への憲章ポインター（[§6](#6-the-charter-role-map-and-standing-record-custody)）。
+7. **[憲章役割図](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)：**憲章役割図、または同図となる公開文書への憲章ポインター（[§6](#6-the-charter-role-map-and-standing-record-custody)）。
 
 8. **拘束力あるステークホルダー選択への憲章ポインター：**
 
-   - **適用時：**影響を受ける感知者間に実際の意見対立があり、システム内で拘束力あるステークホルダー選択が必要な場合。[定義P2 拘束力あるステークホルダー選択](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice)はこれを適用範囲と呼ぶ。
+   - **適用時：**影響を受ける感知者間に実際の意見対立があり、システム内で拘束力あるステークホルダー選択が必要な場合。[定義P2 拘束力あるステークホルダー選択](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice)はこれを適用範囲と呼ぶ。
 
    - **参照先：**公表済みの三つの規則群への有効な憲章ポインター、すなわち決定順序（選択方法）、加重規則（誰にどれほどの発言権を与えるか）、権利衝突記録規則（権利が衝突した際に記録すべき事項）。
 
@@ -55,4 +55,4 @@
 
 - **運用前：** 機関は他者に重大な権限を行使する前に計画を備え、A、B、C級では準備完了の認定を待つ。通知と聴聞後、欠落または不合理な計画は期限内に修正しなければならず、未修正は下位中核9-E §3.5の解散理由となる。 [Subcore 9-E §3.5](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)
 
-13. **システムデータ型記録：** 重大な影響のあるシステムは、現行記録または現行公開版への憲章ポインターを示す。記録は下位中核4-Aにより独立して維持され監査可能である。開示と保護情報はCS-4.305 §8.2に従い、公開版は元の記録に代わらない。 [憲章ポインター](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) [システムデータ型記録](definitions/system_certification.md#defc-s84-system-data-types-record) [4-A · データ型](subcore_04.010_data_types.md#subcore-4-a-data-types)
+13. **システムデータ型記録：** 重大な影響のあるシステムは、現行記録または現行公開版への憲章ポインターを示す。記録は下位中核4-Aにより独立して維持され監査可能である。開示と保護情報はCS-4.305 §8.2に従い、公開版は元の記録に代わらない。 [憲章ポインター](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) [システムデータ型記録](definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record) [4-A · データ型](subcore_04.010_data_types.md#subcore-4-a-data-types)

@@ -10,15 +10,15 @@
 <details>
 <summary><strong><span style="color: #2563eb;">関連根拠</span></strong></summary>
 
-- [§6.1 是正と救済](core_02.000_values_principles.md#61-correction-and-remedy) · [§4 安全](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 真実](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) · [XVII-A](#article-xvii-a-reliability-and-trustworthiness-baseline) · [システム整合性認証](definitions/system_certification.md#defc-s81-system-alignment-certification) · [§8.2](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) · [§5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) · [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity)
+- [§6.1 是正と救済](core_02.000_values_principles.md#61-correction-and-remedy) · [§4 安全](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 真実](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) · [XVII-A](#article-xvii-a-reliability-and-trustworthiness-baseline) · [システム整合性認証](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [§8.2](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) · [§5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) · [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [救済と修復](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [救済制度](definitions/accountability_and_redress.md#remedy-system) · [O](definitions/accountability_and_redress.md#remedy-system) · [M](definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [A](definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [C](definitions/accountability_and_redress.md#remedy-system-constitutional-c)
-- [適時の解決](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [救済と修復](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [救済制度](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system-constitutional-c)
+- [適時の解決](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 </details>
 
 <br>
@@ -30,7 +30,7 @@
   - 実際に利用できる訂正手段。
   - 相応の修復。
   重大な影響に対する救済と修復は、**第三章**の独立定義（*救済と修復*）が規律します。
-- **救済制度の持続性：**救済には、紙上だけの経路ではなく、持続的な制度能力を備えた実際の[救済制度](definitions/accountability_and_redress.md#remedy-system)が必要です。[§6.1](core_02.000_values_principles.md#61-correction-and-remedy)（*是正と救済*）の定めるとおり、是正費用は責任者が負担します。
+- **救済制度の持続性：**救済には、紙上だけの経路ではなく、持続的な制度能力を備えた実際の[救済制度](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system)が必要です。[§6.1](core_02.000_values_principles.md#61-correction-and-remedy)（*是正と救済*）の定めるとおり、是正費用は責任者が負担します。
 - **適時の救済：**実務的なアクセスには以下が含まれます。
   - 期限を定めた受付。
   - 受付の確認。

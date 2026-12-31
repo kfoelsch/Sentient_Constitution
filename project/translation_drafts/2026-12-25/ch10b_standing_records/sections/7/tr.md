@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*forumlar açabilir, güncelleyebilir, düzeltebilir veya bir yana koyabilir*);
   - **Tanımlar ve kanıt:**
     - [Alt öz 3-A ila 3-C](subcore_03.010_definition_structure.md) (*kayıt, doğrulama ve izlenebilirlik*);
-    - [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*kanıt muhafaza zinciri*).
+    - [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*kanıt muhafaza zinciri*).
 - Dörtlü bileşenleri: **hesap verebilirlik** (her girdiden belirlenmiş aktör sorumludur); **gözetim** (kimse kendi iddiasını doğrulamaz). Amaçlar: **Gelişme** ve **Süreklilik**.
 - Birlikte okuyun:
   - **Sistem ve Kurum Şartları:**
-    - [*Sistem Şartı*](definitions/systems_institutions_charters.md#defc-s911-system-charter) ve
-    - [*Kurum Şartı*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*Rol Haritası açma yetkilisini ve muhafızı belirten yayımlanmış kapsam belgeleri*);
+    - [*Sistem Şartı*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) ve
+    - [*Kurum Şartı*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*Rol Haritası açma yetkilisini ve muhafızı belirten yayımlanmış kapsam belgeleri*);
     - [Bölüm Beş §6 Şart Rol Haritası ve Statü Kaydı Muhafazası](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*Şart İçeriği, İnceleme ve Oluşturma Şablonu*) — Kayıt muhafaza alanı.
   - **Koltuklar ve rol haritaları:**

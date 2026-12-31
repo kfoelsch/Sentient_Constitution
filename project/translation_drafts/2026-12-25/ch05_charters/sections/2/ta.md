@@ -15,9 +15,9 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பின் நான்கு கடமைகள்](core_00.000_preamble.md#constitutional-tetrad):
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): பாதிக்கப்பட்டோர் நம்புவதற்கு முன் வரம்புகளைப் படிக்கலாம்.
-    - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): ஒவ்வொரு பங்கையும் பெயரிடப்பட்ட பொறுப்புள்ள பதவியாளர் வகிக்கிறார்.
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): ஆய்வாளர்கள் செயலையும் வாக்குறுதியையும் ஒப்பிடலாம்.
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): பாதிக்கப்பட்டோர் நம்புவதற்கு முன் வரம்புகளைப் படிக்கலாம்.
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): ஒவ்வொரு பங்கையும் பெயரிடப்பட்ட பொறுப்புள்ள பதவியாளர் வகிக்கிறார்.
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): ஆய்வாளர்கள் செயலையும் வாக்குறுதியையும் ஒப்பிடலாம்.
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims):
     - [வளர்ச்சி](core_00.000_preamble.md#flourishing): உணர்வுள்ள உயிர்கள் வெளியிட்ட வரம்புகளைப் பின்பற்றும் அமைப்புகளையும் நிறுவனங்களையும் நம்பலாம்.
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): எழுதிய வரம்புகள் வளரும் அமைப்பு அல்லது நிறுவனத்தை அதன் எல்லையில் வைக்கின்றன.

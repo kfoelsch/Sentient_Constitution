@@ -20,14 +20,14 @@
     - [الفصل 16 §3.3 المحافل المؤسسية](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3);
     - [الفصل 15 §6 النقل والدمج ومنع الحكم في الذات](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (20.000 §6) (*قاعدة منع الحكم في الذات بين المحافل*);
   - **سجلات الأفعال:**
-    - [سجل الفعل الملزم جوهرياً](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+    - [سجل الفعل الملزم جوهرياً](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record).
 - ما يليه:
   - [§4](#4-certification-outcomes);
   - [الفرع 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [الفرع 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
   - [الفصل 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (20.000).
 - يُقرأ مع:
-  - [خريطة أدوار الميثاق](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+  - [خريطة أدوار الميثاق](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map);
   - **CF-15.415** (*عمليات الإحالة والنقل وأسئلة البت ومعاملة الممثلين*);
   - **CF-15.425** (*ضمانات النزاهة وعمليات منع الاستحواذ ودعم منع الحكم في الذات*);
   - [الفرع 6-A §8 منع التحقيق الذاتي](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).

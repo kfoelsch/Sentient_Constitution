@@ -34,9 +34,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [ضرورت](definitions/harm_and_proportionality.md#defa-i6-necessity) · [ضرورت](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [ایم](definitions/harm_and_proportionality.md#proportionality-a) · [ایم](definitions/harm_and_proportionality.md#proportionality-a) · [سی](definitions/harm_and_proportionality.md#proportionality-c)
-- [Use of Force](definitions/force_and_coercion.md#defa45-use-of-force) · [Use of Force](definitions/force_and_coercion.md#defa45-use-of-force) · [M](definitions/force_and_coercion.md#use-of-force-constitutional-a) · [A](definitions/force_and_coercion.md#use-of-force-constitutional-a) · [C](definitions/force_and_coercion.md#use-of-force-constitutional-c)
+- [ضرورت](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [ضرورت](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [ایم](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [ایم](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [سی](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Use of Force](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) · [Use of Force](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) · [M](definitions/subcore_03.accountability_force_and_coercion.md#use-of-force-constitutional-a) · [A](definitions/subcore_03.accountability_force_and_coercion.md#use-of-force-constitutional-a) · [C](definitions/subcore_03.accountability_force_and_coercion.md#use-of-force-constitutional-c)
 
 </details>
 
@@ -62,4 +62,4 @@
 
 XXVI-A علانیہ طاقت اور فوجی اختیار، XXVI-B خود مختار مہلک یا جبری نظام، XXVI-C بھرتی، ہنگامی طاقت کا معمول بننا اور جواب دہی، اور XXVI-D و XXVII مشترک عملی ریکارڈ کو منظم کرتے ہیں۔
 
-**دائرے سے باہر:** ریاست یا مماثل اختیار کا سزا کے طور پر یا جنگ سے باہر دانستہ جان لینا XXIX-B اور باب سوم کی ناقابل واپسی محرومی کی تعریف میں قطعی ممنوع ہے۔ انسان، مشین یا دونوں فیصلہ کریں، یہ دفعہ اجازت، جواز، توسیع یا قانونی بنیاد نہیں دیتی۔ جنگ، ہنگامی حالت، طاقت یا خودکار فیصلہ کہنے سے یہ نہیں بدلتا۔ ایسی سزا صرف XXIX-B اور اس تعریف سے طے ہوگی، اس دفعہ سے اس کی تعبیر نہیں ہوگی۔ [ناقابل واپسی محرومی](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)
+**دائرے سے باہر:** ریاست یا مماثل اختیار کا سزا کے طور پر یا جنگ سے باہر دانستہ جان لینا XXIX-B اور باب سوم کی ناقابل واپسی محرومی کی تعریف میں قطعی ممنوع ہے۔ انسان، مشین یا دونوں فیصلہ کریں، یہ دفعہ اجازت، جواز، توسیع یا قانونی بنیاد نہیں دیتی۔ جنگ، ہنگامی حالت، طاقت یا خودکار فیصلہ کہنے سے یہ نہیں بدلتا۔ ایسی سزا صرف XXIX-B اور اس تعریف سے طے ہوگی، اس دفعہ سے اس کی تعبیر نہیں ہوگی۔ [ناقابل واپسی محرومی](definitions/subcore_03.accountability_force_and_coercion.md#defa44-irreversible-deprivation-measure)

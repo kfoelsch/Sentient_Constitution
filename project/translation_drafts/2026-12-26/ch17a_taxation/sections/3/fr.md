@@ -20,7 +20,7 @@
 
 *En termes simples : avant d’adopter ou de maintenir un impôt, l’assemblée doit pouvoir répondre oui par écrit à chacune de ces questions.*
 
-Tout impôt et toute modification doivent réussir ces tests. L’assemblée indique dans son [Registre des actes](definitions/governance_architecture.md#act-record) comment ils sont satisfaits :
+Tout impôt et toute modification doivent réussir ces tests. L’assemblée indique dans son [Registre des actes](definitions/subcore_03.accountability_governance_architecture.md#act-record) comment ils sont satisfaits :
 
 - **Équitable et ouvert :**
   - **Légal et ouvert :**

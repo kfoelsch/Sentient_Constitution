@@ -8,4 +8,4 @@
 <a id="112-capacity"></a>
 #### 11.2 القدرة
 
-ينشر المكتب أرقام قدرته و[عتبة القدرة](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) وعتبة التنبيه الأدنى وفق [الفصل السابع §5.1 أرقام القدرة وعتباتها](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). ويرسم هذه الأرقام تحت *قدرة المؤسسات العامة* في [الجزء الفرعي 2-A §5 ما تتطلبه كل فئة](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) في الفئة B أو أعلى أياً كانت فئة عملياته الأخرى.
+ينشر المكتب أرقام قدرته و[عتبة القدرة](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) وعتبة التنبيه الأدنى وفق [الفصل السابع §5.1 أرقام القدرة وعتباتها](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). ويرسم هذه الأرقام تحت *قدرة المؤسسات العامة* في [الجزء الفرعي 2-A §5 ما تتطلبه كل فئة](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires) في الفئة B أو أعلى أياً كانت فئة عملياته الأخرى.

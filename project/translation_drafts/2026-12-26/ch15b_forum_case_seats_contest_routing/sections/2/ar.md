@@ -24,10 +24,10 @@
 
 - الديباجة:
     - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): يرفع الكائن الحساس القضية دون الحاجة إلى مؤسسة، ويعرف إلى أين يذهب كل طعن؛
-    - [المشاركة](definitions/apex_participation_leg.md#participation): لا ينظر أحد في طعن على نتيجته؛
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): تذهب حالات السيطرة وإخفاق الإجراءات إلى منتدى النزاهة مع منتدى احتياطي؛
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): تبدأ المدد المرحلية عند استلام كل طعن؛
-  - [حسن التوقيت](definitions/apex_timeliness_leg.md#timeliness): الغايتان اللتان يخدمهما هذا الملف:
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): لا ينظر أحد في طعن على نتيجته؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): تذهب حالات السيطرة وإخفاق الإجراءات إلى منتدى النزاهة مع منتدى احتياطي؛
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): تبدأ المدد المرحلية عند استلام كل طعن؛
+  - [حسن التوقيت](definitions/subcore_03.apex_timeliness_leg.md#timeliness): الغايتان اللتان يخدمهما هذا الملف:
     - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): يمكن تصحيح سجلات المكانة الخاطئة أو المسيء استعمالها؛
     - [الازدهار](core_00.000_preamble.md#flourishing): تُصان نزاهة انتقال التبني دون إعادة إجرائه؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تُصان نزاهة انتقال التبني دون إعادة إجرائه؛

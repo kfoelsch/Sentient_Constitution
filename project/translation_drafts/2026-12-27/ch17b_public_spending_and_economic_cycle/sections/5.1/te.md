@@ -10,8 +10,8 @@
 
 ప్రతి కొలమానం ఆర్థిక వ్యవస్థ సాధారణ స్థితికి ఎంత దూరంలో ఉందో నిరంతరం కొలుస్తుంది.
 
-- **జాతీయ:** [జాతీయ ఆర్థిక కొలమానం](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) స్వీకరించిన మొత్తం సంస్థను కొలుస్తుంది, అది తనను దేశమని పిలిచినా లేకున్నా.
-- **ప్రాంతీయ:** [ప్రాంతీయ ఆర్థిక కొలమానం](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) ఒక ప్రాంతాన్ని దాని స్వంత సాధారణ స్థితితో పోలుస్తుంది. ప్రాంతాలున్న ప్రతి సంస్థ ఒక్కో ప్రాంతానికి ఒకటి ఉంచుతుంది.
+- **జాతీయ:** [జాతీయ ఆర్థిక కొలమానం](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) స్వీకరించిన మొత్తం సంస్థను కొలుస్తుంది, అది తనను దేశమని పిలిచినా లేకున్నా.
+- **ప్రాంతీయ:** [ప్రాంతీయ ఆర్థిక కొలమానం](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) ఒక ప్రాంతాన్ని దాని స్వంత సాధారణ స్థితితో పోలుస్తుంది. ప్రాంతాలున్న ప్రతి సంస్థ ఒక్కో ప్రాంతానికి ఒకటి ఉంచుతుంది.
 
 అవే మూడు గుర్తులు ప్రతి కొలమానానికి స్కేలు ఇస్తాయి.
 

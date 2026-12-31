@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالائی ماخذ: [آرٹیکل XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*مرحلہ وار قبولیت اور حقوق کی کم از کم سطح کا تسلسل*) and [آرٹیکل XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*ناکامی کے متبادل راستے، نئی بنیاد بندی اور سراغ رسانی*).
-- ساتھ پڑھیں: [قبولیت کی منتقلی کے مرحلے کے معیار](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) and [قبولیت کا منشور](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- ساتھ پڑھیں: [قبولیت کی منتقلی کے مرحلے کے معیار](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) and [قبولیت کا منشور](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 
 </details>
 

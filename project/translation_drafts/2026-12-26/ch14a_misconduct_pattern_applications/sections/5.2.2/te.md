@@ -14,17 +14,17 @@
   - ఈ రాజ్యాంగం కింద నియమం, చర్య లేదా మార్పు చెల్లుతుందా;
   - సమీక్ష, ప్రచురణ, పర్యవేక్షణ వంటి రాజ్యాంగ ప్రక్రియలు వాస్తవంగా ఎలా పనిచేస్తాయి;
 - **కనీస స్థాయిలు, సవాలు:**
-  - **నాలుగో అధ్యాయం** హక్కుల కనీస స్థాయి లేదా ఇతర [రాజ్యాంగ పరిమితులు](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
-  - [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - **నాలుగో అధ్యాయం** హక్కుల కనీస స్థాయి లేదా ఇతర [రాజ్యాంగ పరిమితులు](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint);
+  - [సవాలు చేయగలగడం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
 - **పరిహారం, రికార్డులు, బలం:**
-  - పరిహార ప్రాప్తి ([పరిహార వ్యవస్థ](definitions/accountability_and_redress.md#remedy-system));
-  - [రికార్డు సమగ్రత](definitions/accountability_and_redress.md#defa-s118-record-integrity) లేదా [ఆధారాల పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation); లేదా
-  - రాజ్యాంగ అధికారాన్ని లక్ష్యంగా చేసుకున్న [బల ప్రయోగం](definitions/force_and_coercion.md#defa45-use-of-force) లేదా [బలవంతం, తారుమారు](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation).
+  - పరిహార ప్రాప్తి ([పరిహార వ్యవస్థ](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [రికార్డు సమగ్రత](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) లేదా [ఆధారాల పరిరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); లేదా
+  - రాజ్యాంగ అధికారాన్ని లక్ష్యంగా చేసుకున్న [బల ప్రయోగం](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) లేదా [బలవంతం, తారుమారు](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation).
 
 అప్పుడు కిందివన్నీ వర్తిస్తాయి.
 
 - విషయాన్ని రాజ్యాంగవిరుద్ధ దుష్ప్రవర్తన సమీక్షకు పంపుతారు.
-- [ఆధారాల పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation) విధులు వర్తిస్తాయి.
+- [ఆధారాల పరిరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) విధులు వర్తిస్తాయి.
 - రక్షిత నివేదన రక్షణలు వర్తిస్తాయి.
 - కొనసాగుతున్న హానిని ఆపడానికి అవసరమైతే తాత్కాలిక నియంత్రణ అమలుచేస్తారు.
 

@@ -15,11 +15,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [適正手続](definitions/accountability_and_redress.md#defa-s18-due-process) · [O](definitions/accountability_and_redress.md#defa-s18-due-process) · [M](definitions/accountability_and_redress.md#due-process-constitutional-a) · [A](definitions/accountability_and_redress.md#due-process-constitutional-a) · [C](definitions/accountability_and_redress.md#due-process-constitutional-c)
-- [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [意味ある主体性](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
-- [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [適正手続](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s18-due-process) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s18-due-process) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#due-process-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#due-process-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#due-process-constitutional-c)
+- [手続的公正](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [意味ある主体性](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
+- [異議申立て可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -43,7 +43,7 @@
     - 賭けられた利害に見合う技能。
     - 重要な決定における実質的な発言権。
   - この規則は、第XIV-B条（重み付けされた参加と形式的参加の禁止）の形式的参加の禁止および第3章の意味ある主体性と併せて適用される。
-- **適正手続の要件：**実質的な影響を及ぼす結果について、[適正手続](definitions/accountability_and_redress.md#defa-s18-due-process) および [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness) に基づき、次の保障を維持しなければならない。
+- **適正手続の要件：**実質的な影響を及ぼす結果について、[適正手続](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s18-due-process) および [手続的公正](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) に基づき、次の保障を維持しなければならない。
   - 適時の通知。
   - 意味ある意見陳述の機会。
   - 害のリスクに比例した決定時期。

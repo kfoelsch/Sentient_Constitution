@@ -16,7 +16,7 @@
   - [उपखंड 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) और [अध्याय चौदह](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) मूल जिम्मेदार पक्ष।
 - अनुवर्ती संदर्भ: समीक्षा के संचालन के लिए कार्यान्वयन पाठ.
 - साथ पढ़ें:
-  - [अधिकारों का क्रम और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [अधिकारों का क्रम और आंतरिक पदानुक्रम](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [अध्याय एक — संवैधानिक जिम्मेदारियों का अभिलेख](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) परिवर्तन के मार्ग और समावेशन पर;
   - [अध्याय इक्कीस](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) उन प्रक्रियात्मक परीक्षणों के लिए जो स्थान-वर्गीकरण को नहीं दोहराते।

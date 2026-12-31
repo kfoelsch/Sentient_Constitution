@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
-- بالائی حوالہ: [شعبہ مخصوص مادی اہمیت](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [باب 5 §3 نظامی اور ادارہ جاتی منشور کب درکار ہیں](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- بالائی حوالہ: [شعبہ مخصوص مادی اہمیت](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [باب 5 §3 نظامی اور ادارہ جاتی منشور کب درکار ہیں](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - ساتھ پڑھیں: [باب 6 §7 متناسب پیمانہ اور مشترک انتظام](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -21,7 +21,7 @@
 
 *سادہ الفاظ میں: چھوٹا کاروبار اپنے معاملات چلاتا ہے۔ صرف حد پار کرنے والے عمل کے لیے آئینی نشستیں درکار ہیں اور بار بار لاگو ہونے والی پالیسی ایک بار شمار ہوتی ہے۔*
 
-ایک یا چند شعوری ہستیوں کے زیر انتظام چھوٹا کاروبار [شعبہ مخصوص مادی اہمیت](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) کے تحت کسی عمل کے حد پار کرنے تک آئینی نشستیں قائم کیے بغیر اپنے معاملات طے کرتا ہے:
+ایک یا چند شعوری ہستیوں کے زیر انتظام چھوٹا کاروبار [شعبہ مخصوص مادی اہمیت](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) کے تحت کسی عمل کے حد پار کرنے تک آئینی نشستیں قائم کیے بغیر اپنے معاملات طے کرتا ہے:
 
 - **اس کے اپنے فیصلے:** جب کاروبار بازار کی شرائط طے نہیں کر سکتا اور اس سے معاملہ کرنے والے الگ ہو سکتے ہیں تو یہ مادی طور پر پابند کرنے والے اعمال نہیں:
   - وہ کیا بناتا یا بیچتا ہے؛

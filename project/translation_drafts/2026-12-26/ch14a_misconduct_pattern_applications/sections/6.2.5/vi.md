@@ -12,7 +12,7 @@
 Quyết định không truy tố hoặc thực thi đang bị tranh chấp theo [§6.2 Hành vi Từ chối Thực thi, Đàn áp hoặc Không Truy tố](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) không thể đóng về mặt hiến định bất kỳ con đường nào sau đây:
 - **Điều tra và chứng cứ:**
   - điều tra độc lập;
-  - [Bảo toàn chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Bảo toàn chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - báo cáo được bảo vệ;
 - **Kiểm toán và tư cách:**
   - kiểm toán;

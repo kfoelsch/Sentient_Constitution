@@ -20,14 +20,14 @@
     - [Chapitre seize §3.3 Forums institutionnels](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3);
     - [Chapitre quinze §6 Transfert, consolidation et prévention de l’auto-jugement](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (20.000 §6) (*règle contre l’auto-jugement entre forums*);
   - **Registres des actes:**
-    - [Registre d’acte matériellement contraignant](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+    - [Registre d’acte matériellement contraignant](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record).
 - En aval:
   - [§4](#4-certification-outcomes);
   - [Sous-noyau 9-F §3 Registre de certification institutionnelle](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [Sous-noyau 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
   - [Chapitre Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (20.000).
 - Lire avec:
-  - [Carte des fonctions de la charte](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+  - [Carte des fonctions de la charte](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map);
   - **CF-15.415** (*Acheminement, transfert, questions à trancher et traitement représentatif*);
   - **CF-15.425** (*Garanties d’intégrité, opérations anti-captation et soutien contre l’auto-jugement*);
   - [Sous-noyau 6-A §8 Aucune auto-enquête](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).

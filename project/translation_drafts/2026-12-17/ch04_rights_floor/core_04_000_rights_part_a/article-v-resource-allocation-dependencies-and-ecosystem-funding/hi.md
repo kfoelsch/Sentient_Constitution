@@ -39,7 +39,7 @@
 
 **साझा संसाधन प्रणालियों का प्रमाणन:**
 
-- जब तात्विक रूप से प्रभावशाली प्रणालियाँ साझा अवसंरचना या आधारभूत निर्भरताओं से आवंटित, मार्गित, वित्तपोषित, या निष्कर्षित करें जिन पर अन्य प्रणालियाँ या संज्ञ प्राणी निर्भर हों, [प्रणाली-संरेखण प्रमाणन](definitions/system_certification.md#defc-s81-system-alignment-certification) [उपकेंद्र 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) के अधीन लागू होता है।
+- जब तात्विक रूप से प्रभावशाली प्रणालियाँ साझा अवसंरचना या आधारभूत निर्भरताओं से आवंटित, मार्गित, वित्तपोषित, या निष्कर्षित करें जिन पर अन्य प्रणालियाँ या संज्ञ प्राणी निर्भर हों, [प्रणाली-संरेखण प्रमाणन](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) [उपकेंद्र 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) के अधीन लागू होता है।
   - **वर्ग जाँच की गहराई तय करता है:** प्रणाली की जाँच कितनी गहन होगी, यह उसकी [उपकेंद्र 8-B — प्रणाली-वर्ग](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) पर निर्भर करता है। वर्ग प्रणाली के वास्तविक काम, उस पर दूसरों की निर्भरता, और संभावित विफलता की गंभीरता से तय होता है—संचालक के दिए नाम से नहीं।
   - **ऊँचा वर्ग, अधिक प्रमाण:** वर्ग जितना ऊँचा होगा, प्रणाली को यह दिखाने के लिए उतना ही मजबूत प्रमाण देना होगा कि वह [उपकेंद्र 8-B — उचित हिस्सा लौटाना](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation), और पुनःजाँच अधिक बार होगी।
   - **वृद्धि पर पुनर्वर्गीकरण:** यदि अन्य प्रणालियाँ इस पर अधिक निर्भर होने लगें, तो इसे ऊँचे वर्ग में पुनर्वर्गीकृत कर फिर से प्रमाणित करना होगा।

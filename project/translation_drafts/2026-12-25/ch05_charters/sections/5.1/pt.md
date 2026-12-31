@@ -23,13 +23,13 @@ Uma Carta do Sistema declara, em linguagem simples que os sencientes afetados e 
 
    - **Não é uma exclusão voluntária:** omitir um grupo desta lista não o retira do escopo. Um senciente que a Parte Constituída afeta materialmente conserva todas as proteções do Piso de Direitos, esteja ou não nomeado no documento; se a lista for mais estreita do que a dependência real, interpreta-se conforme essa dependência.
 
-6. **Premissas de classificação:** A classe ou nível de administração responsável adotado, com um [Ponteiro da Carta](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) para **CS-8.305** (mecanismo de classificação de sistemas), **8-A** (classificação de sistemas) e **CS-19.305** (administração responsável de sistemas críticos), quando aplicáveis.
+6. **Premissas de classificação:** A classe ou nível de administração responsável adotado, com um [Ponteiro da Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) para **CS-8.305** (mecanismo de classificação de sistemas), **8-A** (classificação de sistemas) e **CS-19.305** (administração responsável de sistemas críticos), quando aplicáveis.
 
-7. **[Mapa de Funções da Carta](definitions/systems_institutions_charters.md#defc-s92-charter-role-map):** o Mapa de Funções da Carta ou um Ponteiro da Carta para o documento publicado que contenha esse mapa ([§6](#6-the-charter-role-map-and-standing-record-custody)).
+7. **[Mapa de Funções da Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map):** o Mapa de Funções da Carta ou um Ponteiro da Carta para o documento publicado que contenha esse mapa ([§6](#6-the-charter-role-map-and-standing-record-custody)).
 
 8. **Ponteiros da Carta para escolhas vinculantes das partes afetadas:**
 
-   - **Quando se aplica:** quando uma divergência real entre sencientes afetados exige uma escolha vinculante das partes afetadas dentro do sistema. A [Def.P2 Escolha Vinculante das Partes Afetadas](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) chama isso de escopo de admissão.
+   - **Quando se aplica:** quando uma divergência real entre sencientes afetados exige uma escolha vinculante das partes afetadas dentro do sistema. A [Def.P2 Escolha Vinculante das Partes Afetadas](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice) chama isso de escopo de admissão.
 
    - **Para que aponta:** ponteiros ativos da Carta para três conjuntos de regras publicados: a sequência decisória (como se faz a escolha), as regras de ponderação (quem tem quanto poder de decisão) e as regras do registro de colisão de direitos (o que o registro precisa mostrar quando direitos colidem).
 
@@ -55,4 +55,4 @@ O contato de execução deve estar acessível sempre que a Parte operar. O de em
 
 - **Antes de operar:** uma Instituição terá o plano antes de exercer autoridade material sobre outros e, nas classes A, B ou C, aguardará constatação de prontidão. Após aviso e audiência, plano ausente ou irrazoável deve ser corrigido no prazo, sob pena de fundamento para dissolução conforme Subcore 9-E §3.5. [Subcore 9-E §3.5](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)
 
-13. **Registro de tipos de dados do Sistema:** para Sistema com impacto material, Ponteiro de Carta ao registro atual ou sua vista pública atual. O registro continua mantido independentemente e auditável sob Subcore 4-A. Divulgação e informação protegida seguem CS-4.305 §8.2. A vista pública não substitui o registro. [Ponteiro da Carta](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) [Registro de tipos de dados do Sistema](definitions/system_certification.md#defc-s84-system-data-types-record) [4-A · Tipos de dados](subcore_04.010_data_types.md#subcore-4-a-data-types)
+13. **Registro de tipos de dados do Sistema:** para Sistema com impacto material, Ponteiro de Carta ao registro atual ou sua vista pública atual. O registro continua mantido independentemente e auditável sob Subcore 4-A. Divulgação e informação protegida seguem CS-4.305 §8.2. A vista pública não substitui o registro. [Ponteiro da Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) [Registro de tipos de dados do Sistema](definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record) [4-A · Tipos de dados](subcore_04.010_data_types.md#subcore-4-a-data-types)

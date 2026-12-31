@@ -29,9 +29,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definiciones (O · M · A · C)</span></strong></summary>
 
-- [Necesidad](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Proporcionalidad](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Protected Internal-State Boundary](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary) · [O](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary) · [M](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [A](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [C](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-c)
+- [Necesidad](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Proporcionalidad](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Protected Internal-State Boundary](definitions/subcore_03.continuity_privacy_and_information.md#defc23-protected-internal-state-boundary) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc23-protected-internal-state-boundary) · [M](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-c)
 
 </details>
 
@@ -62,4 +62,4 @@ Estructura del artículo: seis pisos vinculados regulan los poderes encubiertos 
 
 **Lo que queda fuera de este artículo:**
 
-No se permite matar como castigo. Como el Artículo XXVI (Uso de la fuerza, poder militar y sistemas coercitivos autónomos), este artículo no permite, justifica ni amplía esa práctica. Sigue prohibida de modo absoluto por el Artículo XXIX-B (Pisos de restricción) y la definición de [Privación irreversible](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure).
+No se permite matar como castigo. Como el Artículo XXVI (Uso de la fuerza, poder militar y sistemas coercitivos autónomos), este artículo no permite, justifica ni amplía esa práctica. Sigue prohibida de modo absoluto por el Artículo XXIX-B (Pisos de restricción) y la definición de [Privación irreversible](definitions/subcore_03.accountability_force_and_coercion.md#defa44-irreversible-deprivation-measure).

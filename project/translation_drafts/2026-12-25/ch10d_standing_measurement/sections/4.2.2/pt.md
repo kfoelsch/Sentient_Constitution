@@ -43,7 +43,7 @@ Fatos de caráter da conduta são registrados como descritores rastreáveis sepa
 | Engano, ocultação, evasão, repetição da conduta após notificação, desconsideração imprudente, facilitação estrutural (organizar as condições para tornar o dano fácil ou provável) ou abuso de forte desequilíbrio de dependência (explorar alguém que depende muito de você) | Cada elemento permanece como fato de conduta registrado separadamente. |
 | Violência, coerção, manipulação ou perigo à liberdade | Fato de conduta separado que pode exigir salvaguardas mais fortes em qualquer posição. |
 | Falha negligente, consciente ou imprudente ao lidar com risco a outros | Registrada separadamente, pode exigir salvaguardas maiores em qualquer posição. O perigo é medido como [LEQU em risco](#lequ-at-risk). |
-| [Crueldade](definitions/harm_and_proportionality.md#defa13-cruelty) (sofrimento verificado como fim ou dano gratuito ou degradante além do necessário e proporcional) | Fato de conduta separado. Pode exigir salvaguardas maiores e limites a reparações degradantes sob [Capítulo Doze §3 Violação, correção e prevenção](core_12.000_violation_consequences.md#3-violation-correction-and-prevention). |
+| [Crueldade](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) (sofrimento verificado como fim ou dano gratuito ou degradante além do necessário e proporcional) | Fato de conduta separado. Pode exigir salvaguardas maiores e limites a reparações degradantes sob [Capítulo Doze §3 Violação, correção e prevenção](core_12.000_violation_consequences.md#3-violation-correction-and-prevention). |
 
 **Responsabilidade e atribuição:**
 

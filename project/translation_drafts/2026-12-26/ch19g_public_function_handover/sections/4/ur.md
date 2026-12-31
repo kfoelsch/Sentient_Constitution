@@ -24,7 +24,7 @@
 **منتقلی کب شروع ہوتی ہے:** قاعدے کے تحت خود شروع ہوتی ہے جب ادارہ۔
 
 - **مدت گزر جاتی ہے:** [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) کے تحت مدت کام کے بغیر گزر جاتی ہے؛
-- **گنجائش سے بڑھتا ہے:** شائع شدہ [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) سے بڑھ جائے اور نہ اپنا ذخیرہ نہ نیچے *پہلے معاونت کے دفتر کی مدد* کے تحت ملا عملہ وقت پر گنجائش بحال کر سکے؛
+- **گنجائش سے بڑھتا ہے:** شائع شدہ [capacity threshold](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) سے بڑھ جائے اور نہ اپنا ذخیرہ نہ نیچے *پہلے معاونت کے دفتر کی مدد* کے تحت ملا عملہ وقت پر گنجائش بحال کر سکے؛
 - **منصفانہ عمل نہیں کر سکتا:** الگ ہونے، ٹکراؤ یا معتبر قبضے کے الزام سے معاملے میں عمل کرنے والا کوئی نہیں بچتا؛ یا
 - **رک جاتا ہے:** کام مکمل ہونے سے پہلے تحلیل یا معطل ہو یا دستبرداری یا وفاق سے نکلنے پر اپنا اپنانے والا کھو دے۔
 

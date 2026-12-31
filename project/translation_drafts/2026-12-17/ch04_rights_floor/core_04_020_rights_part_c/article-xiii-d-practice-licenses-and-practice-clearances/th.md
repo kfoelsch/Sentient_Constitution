@@ -27,10 +27,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">นิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การไม่กีดกันการรับรู้รู้สึก](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [ความจำเป็น](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [ความได้สัดส่วน](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [การปฏิบัติตามข้อกำหนดทางพาณิชย์](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/collective_choice_and_association.md#commercial-compliance-c)
+- [การไม่กีดกันการรับรู้รู้สึก](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [ความจำเป็น](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [การปฏิบัติตามข้อกำหนดทางพาณิชย์](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-c)
 
 </details>
 
@@ -44,9 +44,9 @@
 
 **หมายถึงอะไร:**
 
-- อาจกำหนดให้ผู้มีความรู้สึกที่ระบุได้รับการรับรองความสามารถก่อนทำการกระทำที่ระบุให้ผู้อื่น [การรับรองความสามารถ](definitions/standing.md#defa33-competency-clearance)
+- อาจกำหนดให้ผู้มีความรู้สึกที่ระบุได้รับการรับรองความสามารถก่อนทำการกระทำที่ระบุให้ผู้อื่น [การรับรองความสามารถ](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance)
 - ระดับการปฏิบัติสูงกว่าคือใบอนุญาต ต่ำกว่าคือการรับรองการปฏิบัติ
-- ทั้งสองเป็นกรณีของการปฏิบัติตามข้อกำหนดทางพาณิชย์ [การปฏิบัติตามข้อกำหนดทางพาณิชย์](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)
+- ทั้งสองเป็นกรณีของการปฏิบัติตามข้อกำหนดทางพาณิชย์ [การปฏิบัติตามข้อกำหนดทางพาณิชย์](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)
 - ใช้กับใคร: ใช้กับผู้มีความรู้สึกที่ทำการกระทำ ไม่ว่าฝ่ายดำเนินงานอยู่ชั้นใด ไม่ขัดขวางการก่อตั้ง ดำเนินงาน เข้าร่วม รับบริการ หรือการทำงานของฝ่าย
 
 **กำหนดได้ต่อเมื่อครบทุกเงื่อนไขนี้:**

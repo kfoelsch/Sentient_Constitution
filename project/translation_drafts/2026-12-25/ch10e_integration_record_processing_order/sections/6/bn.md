@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">অনুসরণ</span></strong></summary>
 
 - পূর্ববর্তী: [উপমূল 10-F অবস্থান সমন্বয়](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
-- সঙ্গে পড়ুন: [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- সঙ্গে পড়ুন: [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 
 </details>
 

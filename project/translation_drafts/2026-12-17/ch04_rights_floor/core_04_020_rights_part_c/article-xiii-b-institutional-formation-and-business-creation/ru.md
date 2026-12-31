@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - Читайте вместе с: Глава Три
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [Пределы](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [Пределы](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [Статья III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [Статья XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [Статья XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [Статья XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [Статья XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- Далее: [Статья X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [Статья XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- Далее: [Статья X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [Статья XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Определения · Оценка · Соблюдение</span></strong></summary>
 
-- [Создание систем](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [Создание предприятий](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [Недопустимость исключения чувствующих существ](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [Необходимость](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Соразмерность](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Создание систем](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [Создание предприятий](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [Недопустимость исключения чувствующих существ](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [Необходимость](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Соразмерность](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@
 
 **Право и его условие:**
 
-- **Право создавать институты и предприятия:** каждый сентьент вправе создавать, учреждать, вести и развивать новые институты и предприятия согласно [Недопустимость исключения чувствующих существ](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion). Это включает:
+- **Право создавать институты и предприятия:** каждый сентьент вправе создавать, учреждать, вести и развивать новые институты и предприятия согласно [Недопустимость исключения чувствующих существ](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion). Это включает:
 
-  - некоммерческие институты — образовательные, культурные, научные, взаимопомощи, общественные, управления общими ресурсами и сопоставимые формы — согласно [Создание систем](definitions/collective_choice_and_association.md#defp-s25-system-creation); и
+  - некоммерческие институты — образовательные, культурные, научные, взаимопомощи, общественные, управления общими ресурсами и сопоставимые формы — согласно [Создание систем](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation); и
 
-  - коммерческие предприятия — индивидуальные предприятия, товарищества, корпорации, коммерческие кооперативы, платформенные бизнесы и сопоставимые формы — согласно [Создание предприятий](definitions/collective_choice_and_association.md#defp-s22-business-creation), включая необходимые для их создания и ведения пути к капиталу, выходу на рынок и лицензированию.
+  - коммерческие предприятия — индивидуальные предприятия, товарищества, корпорации, коммерческие кооперативы, платформенные бизнесы и сопоставимые формы — согласно [Создание предприятий](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation), включая необходимые для их создания и ведения пути к капиталу, выходу на рынок и лицензированию.
 
   Это право охватывает создание новых институтов, а не только участие в уже существующих.
 
@@ -78,7 +78,7 @@
 
   - Намерение устанавливают по проверяемому поведению основателя или держателя, устройству и контролю Операционной стороны, её вознаграждениям и словам чувствующего существа. Проверенное заявление, призыв или план о том, что другие заслуживают вреда или запрещённой дискриминации, служит свидетельством намерения вредить по главе Два §7.5. Судят по содержанию, призыву или действию независимо от религиозного, политического или идеологического названия. Убеждение или членство сами по себе не говорят против существа, а простое заявление о добрых намерениях не говорит в его пользу. Гарантии изложены в главе Пять §7. [Статья VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **Пределы:** Пределы права создания исключают учреждения и предприятия, задуманные для нарушения конституционных ограничений, подрыва Безопасности или Истины посредством вреда или обмана о целях, контроле или интересах либо концентрации власти вопреки структуре рынка главы Два §11. [Пределы](definitions/collective_choice_and_association.md#creation-rights-limits) · [Пределы](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **Пределы:** Пределы права создания исключают учреждения и предприятия, задуманные для нарушения конституционных ограничений, подрыва Безопасности или Истины посредством вреда или обмана о целях, контроле или интересах либо концентрации власти вопреки структуре рынка главы Два §11. [Пределы](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [Пределы](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **Запрет косвенного отказа:** это право нельзя лишать посредством:
 
@@ -110,13 +110,13 @@
 
   - собрания и объединения охватывает **Статья XII-A**;
 
-  - организацию работников в существующих производственных системах охватывает [Коллективная организация](definitions/collective_choice_and_association.md#defp-s23-collective-organization) согласно **Статья III-C**; и
+  - организацию работников в существующих производственных системах охватывает [Коллективная организация](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization) согласно **Статья III-C**; и
 
-  - как только созданный институт или бизнес существенно влияет на других, к нему применяются права заинтересованных сторон по **Статья X-C** и **XIV**. [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - как только созданный институт или бизнес существенно влияет на других, к нему применяются права заинтересованных сторон по **Статья X-C** и **XIV**. [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 Статья X-C · XIV
 
-**Реализация:** Регистрация, принятие системной или институциональной хартии, налогообложение, ответственность, регулирование ценных бумаг и роспуск оставлены текстам реализации по правилам включения главы Двадцать три. Они не могут сузить право сверх трёх препятствий XIII-A, ожидания готовности, повторной сертификации XIII-C и практической лицензии и допуска XIII-D. [Устав системы](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [Устав учреждения](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**Реализация:** Регистрация, принятие системной или институциональной хартии, налогообложение, ответственность, регулирование ценных бумаг и роспуск оставлены текстам реализации по правилам включения главы Двадцать три. Они не могут сузить право сверх трёх препятствий XIII-A, ожидания готовности, повторной сертификации XIII-C и практической лицензии и допуска XIII-D. [Устав системы](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [Устав учреждения](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - Статья XIII-A · XIII-C · XIII-D
 

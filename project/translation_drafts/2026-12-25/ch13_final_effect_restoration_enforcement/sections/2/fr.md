@@ -16,8 +16,8 @@ Après les étapes précédentes, les résultats doivent produire des effets con
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les dimensions que porte ce chapitre :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : toute conséquence est visible et comporte une voie de retour déclarée ;
-    - [Respect des délais](definitions/apex_timeliness_leg.md#timeliness) : la restauration suit une voie claire, sans marque cachée et permanente ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : toute conséquence est visible et comporte une voie de retour déclarée ;
+    - [Respect des délais](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : la restauration suit une voie claire, sans marque cachée et permanente ;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : les deux fins servies par ce chapitre :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : le sentient peut toujours voir ce qui lui est ouvert ou fermé ;
     - [Continuité](core_00.000_preamble.md#continuity) : restaurer le statut rend aux sentients leur pleine participation à la vie commune ;

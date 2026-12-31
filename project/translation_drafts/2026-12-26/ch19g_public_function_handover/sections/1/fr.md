@@ -48,4 +48,4 @@
 - la dissolution d’un organisme ou les conséquences imposées, qui relèvent du forum compétent, et
 - les pouvoirs d’un panel d’urgence, fixés par [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
 
-**Cycle de financement :** tout délai compté en cycles utilise le [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) d’un an de [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover).
+**Cycle de financement :** tout délai compté en cycles utilise le [funding cycle](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) d’un an de [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover).

@@ -7,11 +7,11 @@
 
 #### 3.4 P 类：章程自愿及何时转为强制
 
-鼓励 P 类运营方发布适合其运作情况的[系统章程](definitions/systems_institutions_charters.md#defc-s911-system-charter)（单一系统）或[机构章程](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)（多个系统或没有系统）。它可以将[§5 章程必须载明的事项](#5-what-system-and-institutional-charters-must-state)中的内容清单和[§6 章程角色图及地位记录保管](#6-the-charter-role-map-and-standing-record-custody)中的席位图作为模板。发布章程不会产生本章流程规定的义务：
+鼓励 P 类运营方发布适合其运作情况的[系统章程](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter)（单一系统）或[机构章程](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)（多个系统或没有系统）。它可以将[§5 章程必须载明的事项](#5-what-system-and-institutional-charters-must-state)中的内容清单和[§6 章程角色图及地位记录保管](#6-the-charter-role-map-and-standing-record-custody)中的席位图作为模板。发布章程不会产生本章流程规定的义务：
 
 - 没有到期日（[§3.5 系统章程或机构章程的到期时间](#35-when-a-system-charter-or-institutional-charter-is-due)）；
 - 无需进行成立审查（[§7 成立审查：职务持有者的地位与真实性](#7-formation-check-office-holder-standing-and-authenticity)）；
-- 无需提供[章程角色图](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)（[§6 章程角色图及地位记录保管](#6-the-charter-role-map-and-standing-record-custody)），但可将其附在自愿发布的章程中，也可单独发布；并且
+- 无需提供[章程角色图](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)（[§6 章程角色图及地位记录保管](#6-the-charter-role-map-and-standing-record-custody)），但可将其附在自愿发布的章程中，也可单独发布；并且
 - 无强制的修订或审查周期（[§9 修订、审查与范围不一致](#9-amendment-review-and-scope-misalignment)）。
 
 若发生以下任一情形，发布章程就不再是自愿的：

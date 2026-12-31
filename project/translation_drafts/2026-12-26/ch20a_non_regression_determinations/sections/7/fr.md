@@ -23,7 +23,7 @@ Tant que la validité d’un changement est incertaine, [Chapitre Vingt](core_19
 
 - examen approfondi ;
 - suspension provisoire si elle est matériellement nécessaire ;
-- [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) ; et
+- [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ; et
 - publication de la réparation.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

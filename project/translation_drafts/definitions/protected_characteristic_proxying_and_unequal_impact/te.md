@@ -11,12 +11,12 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
 
 - ఎగువ ఆధారాలు: [రెండవ అధ్యాయం §3.1 న్యాయం](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — [రెండవ అధ్యాయం §3.1.3 న్యాయమైన వ్యవహారం](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
 - దిగువ సంబంధాలు: పాల్గొనడం కొలత కుటుంబం; [అధికరణం VI-C: వివక్ష రాహిత్యం](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination).
-- గుంపు భాగం: [ఆధారిత సమూహం వివక్ష రాహిత్యం, రక్షిత లక్షణాలు, గౌరవం, సన్నిహిత సంకేతాల పరిశీలన, VII-E స్థితి](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- గుంపు భాగం: [ఆధారిత సమూహం వివక్ష రాహిత్యం, రక్షిత లక్షణాలు, గౌరవం, సన్నిహిత సంకేతాల పరిశీలన, VII-E స్థితి](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - కలిపి చదవండి:
-  - [రక్షిత లక్షణాలు](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-  - [సారభూత న్యాయం](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness),
-  - [సన్నిహిత సంకేతాల పరిశీలన మరియు VII-E స్థితి రక్షణను తప్పించుకోవడం](../../../../z_subcore_definitions/community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention),
-  - [గౌరవం మరియు సమాన నైతిక స్థానం](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing), మరియు [ప్రాముఖ్యత](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - [రక్షిత లక్షణాలు](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics),
+  - [సారభూత న్యాయం](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness),
+  - [సన్నిహిత సంకేతాల పరిశీలన మరియు VII-E స్థితి రక్షణను తప్పించుకోవడం](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention),
+  - [గౌరవం మరియు సమాన నైతిక స్థానం](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing), మరియు [ప్రాముఖ్యత](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality).
 
 </details>
 
@@ -35,23 +35,23 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
 <a id="protected-characteristic-proxying-and-unequal-impact-a"></a>
 
 - **ప్రధాన కొలత**
-  - **ప్రధాన కొలత:** [పాల్గొనడం కొలత కుటుంబం](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — ప్రభావిత జీవులు స్వరం, ప్రాప్యత, నిజాయితీ చర్చ, అభ్యాసం, గోప్యత ద్వారా న్యాయంగా పాల్గొనగలరా? లక్షణాన్ని చెప్పకుండానే తటస్థ నియమాలు, ప్రత్యామ్నాయ కారకాలు, మోడల్ ఇన్‌పుట్‌లు రక్షిత సమూహాలకు క్రమంగా నష్టం చేస్తున్నాయా చూడండి.
+  - **ప్రధాన కొలత:** [పాల్గొనడం కొలత కుటుంబం](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) — ప్రభావిత జీవులు స్వరం, ప్రాప్యత, నిజాయితీ చర్చ, అభ్యాసం, గోప్యత ద్వారా న్యాయంగా పాల్గొనగలరా? లక్షణాన్ని చెప్పకుండానే తటస్థ నియమాలు, ప్రత్యామ్నాయ కారకాలు, మోడల్ ఇన్‌పుట్‌లు రక్షిత సమూహాలకు క్రమంగా నష్టం చేస్తున్నాయా చూడండి.
 
     **ప్రధాన అంచనా:** ఉద్దేశం లేకున్నా అసమాన ప్రభావం, చెడు వ్యవహారానికి తటస్థ సాకు, లక్షణంలా వర్గీకరించే ప్రత్యామ్నాయాలు, గత నష్టాన్ని పునరావృతం చేసే నియమాలు లేదా మోడళ్లను చూడండి. ఫలితాలు లేదా ప్రత్యామ్నాయాలు భారం ఎవరిపై ఉందో చూపితే తగిన కారణం అవసరం.
 
-  - **ద్వితీయ కొలత:** [సారభూత న్యాయం](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), [రక్షిత లక్షణాలు](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics), [ప్రాముఖ్యత](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - **ద్వితీయ కొలత:** [సారభూత న్యాయం](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [రక్షిత లక్షణాలు](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics), [ప్రాముఖ్యత](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality).
 
-    **ద్వితీయ అంచనా:** [అవసరం](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity), [అనుపాతత](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality), [సారభూత న్యాయం](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness) తీరకుండా చట్టబద్ధ పనికి లేదా రక్షిత సంఘానికి భారం వేసే తటస్థ నియమాలను పరిశీలించండి. లైసెన్సులు, జోనింగ్, రుసుములు, ప్లాట్‌ఫాం నియమాలు చూడండి. VII-E రక్షిత ప్రవర్తనకు [సన్నిహిత సంకేతాల పరిశీలన మరియు VII-E స్థితి రక్షణను తప్పించుకోవడం](../../../../z_subcore_definitions/community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention)తో చదవండి.
+    **ద్వితీయ అంచనా:** [అవసరం](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity), [అనుపాతత](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality), [సారభూత న్యాయం](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) తీరకుండా చట్టబద్ధ పనికి లేదా రక్షిత సంఘానికి భారం వేసే తటస్థ నియమాలను పరిశీలించండి. లైసెన్సులు, జోనింగ్, రుసుములు, ప్లాట్‌ఫాం నియమాలు చూడండి. VII-E రక్షిత ప్రవర్తనకు [సన్నిహిత సంకేతాల పరిశీలన మరియు VII-E స్థితి రక్షణను తప్పించుకోవడం](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention)తో చదవండి.
 
-  - **మూడవ కొలత:** [ప్రతినిధి సూచిక వ్యత్యాసం](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence).
+  - **మూడవ కొలత:** [ప్రతినిధి సూచిక వ్యత్యాసం](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence).
 
-    **మూడవ అంచనా:** సూత్రప్రాయ తటస్థత లేదా మోడల్ వివరించలేమని అంటే [ప్రతినిధి సూచిక వ్యత్యాసం](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) వర్తింపజేయండి. కాలక్రమంలో సమూహాలను నిజంగా న్యాయంగా చూస్తుందా లేక లక్షణానికి ప్రత్యామ్నాయం వాడుతుందా చూడండి.
+    **మూడవ అంచనా:** సూత్రప్రాయ తటస్థత లేదా మోడల్ వివరించలేమని అంటే [ప్రతినిధి సూచిక వ్యత్యాసం](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence) వర్తింపజేయండి. కాలక్రమంలో సమూహాలను నిజంగా న్యాయంగా చూస్తుందా లేక లక్షణానికి ప్రత్యామ్నాయం వాడుతుందా చూడండి.
 
 <a id="protected-characteristic-proxying-and-unequal-impact-c"></a>
 
 - **నిలవాల్సినది**
   - **ప్రధాన వైఫల్యం:** తగిన కారణం లేకుండా సమాన జీవులకు పదేపదే అధిక భారం, తక్కువ భాగస్వామ్య స్థితి లేదా తక్కువ ప్రయోజనాలు విధించడం.
-  - **ద్వితీయ వైఫల్యం:** [సారభూత న్యాయం](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), అధికరణం VI-Cలకు విరుద్ధంగా పాత నష్టాన్ని పునరావృతం చేసే తటస్థ సాకు లేదా ప్రత్యామ్నాయం వాడడం.
-  - **మూడవ వైఫల్యం:** గణనీయ [ప్రతినిధి సూచిక వ్యత్యాసం](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) కనిపిస్తున్నా “రక్షిత లక్షణం చెప్పలేదు” అనేదాన్ని వివక్ష రాహిత్య రుజువుగా తీసుకోవడం.
+  - **ద్వితీయ వైఫల్యం:** [సారభూత న్యాయం](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), అధికరణం VI-Cలకు విరుద్ధంగా పాత నష్టాన్ని పునరావృతం చేసే తటస్థ సాకు లేదా ప్రత్యామ్నాయం వాడడం.
+  - **మూడవ వైఫల్యం:** గణనీయ [ప్రతినిధి సూచిక వ్యత్యాసం](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence) కనిపిస్తున్నా “రక్షిత లక్షణం చెప్పలేదు” అనేదాన్ని వివక్ష రాహిత్య రుజువుగా తీసుకోవడం.
 
 ---

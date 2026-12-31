@@ -15,9 +15,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা (O · M · A · C)</span></strong></summary>
 
-- [নিরীক্ষাযোগ্যতা](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [নিষ্ঠুরতা](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [প্রতিকার ও সংশোধন](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [নিরীক্ষাযোগ্যতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [নিষ্ঠুরতা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
+- [প্রতিকার ও সংশোধন](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
@@ -52,7 +52,7 @@
   - প্রতিকারমূলক সংশোধন।
 
   গুরুতর সাংবিধানিক লঙ্ঘন প্রমাণিত হলে প্রতিকার ব্যর্থ করতে গোপনীয়তা ব্যবহার করা যাবে না।
-- **সম্ভাব্য নিষ্ঠুরতার বাধ্যতামূলক প্রতিবেদন:** কোনো সদস্য, কর্মকর্তা, ঠিকাদার, পরিচালনাকারী বা তদারকি পর্যালোচক গোপন, গোয়েন্দা বা নিরাপত্তা অভিযানের সঙ্গে যুক্ত [নিষ্ঠুরতা](definitions/harm_and_proportionality.md#defa13-cruelty), নির্যাতন বা জবরদস্তিমূলক নিপীড়ন প্রত্যক্ষ করলে বা বিশ্বাসযোগ্যভাবে সন্দেহ করার কারণ থাকলে, কার্যকরী কমান্ড-শৃঙ্খলের বাইরের স্বাধীন তদারকি সংস্থা বা ফোরামে সম্ভাব্য লঙ্ঘনটি অবিলম্বে জানাতে হবে। শ্রেণিবিন্যাস বা গোপনীয়তার আদেশ কখনো প্রতিবেদন আটকে রাখার অজুহাত নয়; প্রতিবেদনকারী সংবেদনশীল সত্তা [সুরক্ষিত প্রতিবেদন (হুইসেলব্লোয়িং)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) অনুযায়ী সুরক্ষিত।
+- **সম্ভাব্য নিষ্ঠুরতার বাধ্যতামূলক প্রতিবেদন:** কোনো সদস্য, কর্মকর্তা, ঠিকাদার, পরিচালনাকারী বা তদারকি পর্যালোচক গোপন, গোয়েন্দা বা নিরাপত্তা অভিযানের সঙ্গে যুক্ত [নিষ্ঠুরতা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty), নির্যাতন বা জবরদস্তিমূলক নিপীড়ন প্রত্যক্ষ করলে বা বিশ্বাসযোগ্যভাবে সন্দেহ করার কারণ থাকলে, কার্যকরী কমান্ড-শৃঙ্খলের বাইরের স্বাধীন তদারকি সংস্থা বা ফোরামে সম্ভাব্য লঙ্ঘনটি অবিলম্বে জানাতে হবে। শ্রেণিবিন্যাস বা গোপনীয়তার আদেশ কখনো প্রতিবেদন আটকে রাখার অজুহাত নয়; প্রতিবেদনকারী সংবেদনশীল সত্তা [সুরক্ষিত প্রতিবেদন (হুইসেলব্লোয়িং)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) অনুযায়ী সুরক্ষিত।
 
 ---
 

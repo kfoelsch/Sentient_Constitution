@@ -13,7 +13,7 @@
 
 - অবস্থান নথির বিষয়;
 - নথির সংশ্লিষ্ট অবদানের দাবিকারী বা লঙ্ঘনের অভিযোগকারী পক্ষ; এবং
-- ওই পক্ষগুলোর ওপর বস্তুগত নিয়ন্ত্রণকারী বা তাদের নিয়ন্ত্রণাধীন [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)-এর যেকোনো দপ্তর।
+- ওই পক্ষগুলোর ওপর বস্তুগত নিয়ন্ত্রণকারী বা তাদের নিয়ন্ত্রণাধীন [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)-এর যেকোনো দপ্তর।
 
 এই বর্জনের বাইরে
 

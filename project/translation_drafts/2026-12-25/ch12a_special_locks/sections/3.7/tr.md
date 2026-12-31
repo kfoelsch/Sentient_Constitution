@@ -25,7 +25,7 @@ Tetikleyici karşılanınca kilit zorunludur ve her alt tabakaya aynı koşullar
 - **Kısıtlanan yol:**
   - **VIII-A Maddesi** (*Aile ve Bakım İlişkileri*), **VIII-E Maddesi** (*Türetilmiş Varlıklar ve Ebeveyn Sistem İlişkisi*) ve **VIII-F Maddesi** (*Gelişen Varlıklar, Üstün Yarar ve Kademeli Yeterlilik*) uyarınca gelişen ya da bağımlı varlık üzerinde bakım, vasilik, gözetim veya ebeveyn sistem yetkisi;
   - gelişen ya da bağımlı varlıklara gözetimsiz erişim taşıyan roller; ve
-  - Üçüncü Bölümün [*Örnekleme Onayı*](definitions/development_family_care.md#defp-s43-instantiation-consent) tanımı uyarınca yeni bir varlık adına onay vermek.
+  - Üçüncü Bölümün [*Örnekleme Onayı*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) tanımı uyarınca yeni bir varlık adına onay vermek.
 - **Tek başına kısıtlamadıkları:**
   - inceleyen forumun güvenli ve bağımlının üstün yararına bulduğu gözetimli teması;
   - **VIII-B Maddesi** (*Üreme ve Soy Özerkliği*) uyarınca bedensel üremeyi ya da yalnız [Bölüm On İki §4.4.7 Yeterlilik Kilitleri](core_12.000_violation_consequences.md#447-capacity-locks) içindeki Oluşturma Kilidinin kendi bütünleşme kaydıyla kapsayabileceği diğer varlık yaratımını; ya da
@@ -34,7 +34,7 @@ Tetikleyici karşılanınca kilit zorunludur ve her alt tabakaya aynı koşullar
 **Kilidin sınırları:**
 
 - **Sonradan doğan veya türetilen varlık:** kilit sürerken özneden çocuk doğarsa ya da varlık türetilirse o varlık üzerindeki bakım yetkisine kilit baştan uygulanır.
-- **Ayırma:** kilit korunan bir bakım ilişkisini ayırırsa **VIII-G Maddesi** (*Ayırmama*) ve [Bölüm On İki §4.1.5 Ayırma Sınırları](core_12.000_violation_consequences.md#415-separation-limits) uygulanır ve Üçüncü Bölümün [*Üstün Yarar Standardı*](definitions/development_family_care.md#defp31-best-interest-standard) tanımı bağımlı için geçerlidir.
+- **Ayırma:** kilit korunan bir bakım ilişkisini ayırırsa **VIII-G Maddesi** (*Ayırmama*) ve [Bölüm On İki §4.1.5 Ayırma Sınırları](core_12.000_violation_consequences.md#415-separation-limits) uygulanır ve Üçüncü Bölümün [*Üstün Yarar Standardı*](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) tanımı bağımlı için geçerlidir.
 - **Beden ve zihin sınırı:** On İkinci Bölüm §4.4.7 Yeterlilik Kilitlerindeki [beden ve zihin sınırı](core_12.000_violation_consequences.md#body-and-mind-limit) bu kilide uygulanır.
 
 **Risk ve korunan çıkarlar:**
@@ -49,5 +49,5 @@ Tetikleyici karşılanınca kilit zorunludur ve her alt tabakaya aynı koşullar
   - adil koşullarda sunulan düzeltme tamamlanmış ve bağımsız doğrulanmıştır;
   - bağımsız incelemeci geri verilen yetkinin güvenli ve ilgili her bağımlının üstün yararına olduğunu bulur; ve
   - yeniden tesis gözetimli temasla başlayarak aşamalı ilerler.
-- **İnceleme yolu:** yetkili forumca bağımsız inceleme. Bağımlının bağımsız temsilcisi vardır ve kendi tercihleri Üçüncü Bölümün [*Kademeli Yeterlilik*](definitions/development_family_care.md#defp33-graduated-capability) tanımı uyarınca dinlenir.
+- **İnceleme yolu:** yetkili forumca bağımsız inceleme. Bağımlının bağımsız temsilcisi vardır ve kendi tercihleri Üçüncü Bölümün [*Kademeli Yeterlilik*](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) tanımı uyarınca dinlenir.
 - **Yeniden değerlendirme noktası:** bütünleşme kaydındaki aralıklarda ve yeni doğrulanmış kanıt üzerine. Zaman tek başına kilidi kaldırmaz.

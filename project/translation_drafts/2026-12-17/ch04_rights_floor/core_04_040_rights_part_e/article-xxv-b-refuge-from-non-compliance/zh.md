@@ -16,8 +16,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">读者指引（非规范性）：D 部分在第六章中的位置</span></strong></summary>
 
-- [#### 第 XXV-B 条：因不合规而寻求避难](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [O](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [M](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [#### 第 XXV-B 条：因不合规而寻求避难](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -32,8 +32,8 @@
 6. 气候导致无法居住：原籍政权的重大不合规未经证实时，本条不决定、要求或禁止避难。
 
   - **审议每项申请：**接收政权必须审议申请，并在符合其自身权利底线的情况下给予避难。
-  - **不得因底层类别拒绝：**不得仅因申请人的底层类别与接收政权通常接纳的类别不同而拒绝避难，遵守不得排除有感知者。 [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-  - **仅在有记录的敌意情况下排除：**依照第三章的入境条件，对存在未经补救的反宪法行为、表现出宪法敌意，或有记录显示蔑视或否认宪法共同体者，可以排除或附加入境及避难条件，但须满足**必要性、相称性、程序公正**及不得排除有感知者。 [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+  - **不得因底层类别拒绝：**不得仅因申请人的底层类别与接收政权通常接纳的类别不同而拒绝避难，遵守不得排除有感知者。 [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+  - **仅在有记录的敌意情况下排除：**依照第三章的入境条件，对存在未经补救的反宪法行为、表现出宪法敌意，或有记录显示蔑视或否认宪法共同体者，可以排除或附加入境及避难条件，但须满足**必要性、相称性、程序公正**及不得排除有感知者。 [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
   - **强制驱逐造成的涌入：**意图压垮接收采纳方的蓄意胁迫驱逐或倾倒，构成原籍政权或驱逐政权层面的违规。如果原籍方的首要承认责任，或共享／联邦后备承认仍真实存在，该行为不会自动把接纳义务分配给任何特定接收方。特定采纳方可以依照**必要性、相称性与可行性**拒绝此类被用作工具的胁迫性涌入，但不得因此消除其他地方的基本承认。
 
 - 处理气候避难的政权必须以公开且可质疑的条款作出决定。

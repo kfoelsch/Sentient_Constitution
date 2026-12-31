@@ -23,7 +23,7 @@
 
 - कठोर छाननी;
 - लक्षणीय गरज असल्यास तात्पुरती स्थगिती;
-- [पुराव्याचे जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation); आणि
+- [पुराव्याचे जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); आणि
 - दुरुस्तीचे प्रकाशन.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

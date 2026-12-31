@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">সূত্র</span></strong></summary>
 
 - মূল সূত্র: [দ্বিতীয় অধ্যায় §4.1 ঝুঁকি মোকাবিলা](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- সঙ্গে পড়ুন: [একমুখী পরিসংখ্যানের নিয়ম](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- সঙ্গে পড়ুন: [একমুখী পরিসংখ্যানের নিয়ম](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

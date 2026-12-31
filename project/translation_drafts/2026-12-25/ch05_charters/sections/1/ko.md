@@ -26,7 +26,7 @@
 
 세 장은 하나의 연쇄로 작동한다:
 
-- 설립 당사자가 무엇을 한다고 주장하고 행동할 때 누가 각 직위를 맡을 수 있는지 밝힌다 ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- 설립 당사자가 무엇을 한다고 주장하고 행동할 때 누가 각 직위를 맡을 수 있는지 밝힌다 ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - 그 직위를 어떻게 분리해야 하는지 밝힌다 ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - 시스템과 별도로 기관을 인증한다. 각각은 직위를 사용하는 하나의 구속력 있는 행위이며 그 결과를 시스템 헌장이나 기관 헌장에 돌려보낸다. ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

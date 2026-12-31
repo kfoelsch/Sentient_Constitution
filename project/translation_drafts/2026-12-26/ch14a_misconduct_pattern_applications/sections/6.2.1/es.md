@@ -50,8 +50,8 @@ cualquiera de las siguientes actuaciones respecto de conducta indebida anticonst
 - **Ejecución y protección:**
   - ejecución civil;
   - acción protectora;
-  - [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **Reparación, bloqueos y similares:**
-  - búsqueda, entrega o ejecución de una reparación ([Sistema de reparación](definitions/accountability_and_redress.md#remedy-system));
-  - aplicación o ejecución de un [Bloqueo de legitimación](definitions/standing.md#defa311-standing-lock); o
+  - búsqueda, entrega o ejecución de una reparación ([Sistema de reparación](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - aplicación o ejecución de un [Bloqueo de legitimación](definitions/subcore_03.accountability_standing.md#defa311-standing-lock); o
   - una actuación comparable de rendición de cuentas.

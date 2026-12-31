@@ -237,103 +237,103 @@
     "subcore": {
       "source_title": "SUBCORE 18-B: SPECIAL ENFORCEMENT PROCEDURE",
       "source_anchor": "subcore-18-b-special-enforcement-procedure",
-      "source_section_sha256": "234abc9876050622ea049cb2a0b7a0ad26b289c4951a5556992a201a095d5421",
+      "source_section_sha256": "dc85265c8c63798bf838fad5d03b2a334e98c7067c1adec44b7c1cbdc9d75630",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ar.md",
-          "draft_sha256": "28f9ab42d5f1b1345a70e41f0252ece1e044f4a7fec156080b60273fa5cf3867"
+          "draft_sha256": "5277a322092c1d875ea3c6c288d5f2116228e386cea10fb95cb15d4003e85b25"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/bn.md",
-          "draft_sha256": "e68474132797971e2ad3c83136b563b1cccf226651090e3dccaf4c8848d52c0c"
+          "draft_sha256": "3aa993c61af67b04939201b3081593279122cc3ba5c7b65958d8a9370d7dbf4c"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/es.md",
-          "draft_sha256": "b3b1524b62b164c3718eb5fee24fafea8ae1f751310424432465643f54dbc97a"
+          "draft_sha256": "d0c501f9772de191a9db0c58a0d92621c78e94d4219c32c0b0aa27a348633227"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/fa.md",
-          "draft_sha256": "8ae704283176c37cf67581304d5649fd65d2f20abd408c76fb02de16632fc964"
+          "draft_sha256": "ecfa4fc9d65e31a0660864da4148f8d193daa86ac2de2bf68ed61c2a231f288d"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/fr.md",
-          "draft_sha256": "018394b3bae2adece27893a5febe8bba999119028f6ffafd5b5240c617264af1"
+          "draft_sha256": "42df80abc300b827cf1615f87a68370d3481c79421f68a5766765842beac3569"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/hi.md",
-          "draft_sha256": "e886423712df9688370710aa5c067ffa98dd6ce6cbdc4a3148103a72dd292dd7"
+          "draft_sha256": "d9aca24a824578b56ee185117aaa9dd3ec1f606e658a46598aa66d0be0b11065"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/id.md",
-          "draft_sha256": "c5cf88cc0847cafe7f681a1ba3d01d9a5bb09c3f3f820e04729d4f9486cc1390"
+          "draft_sha256": "d654eb0c56d41fbb009266fea5f3598871baac33a0d046bd10b6415d1d16a796"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ja.md",
-          "draft_sha256": "2d860752a02b2db767197563b0ce156928d612e5b1e16016cd48eecc0bbfb692"
+          "draft_sha256": "778aba4d698ca4b480c8a892ddcf4a1e253b0885f0259b3f6b5942509be22ce1"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ko.md",
-          "draft_sha256": "588f178a18bd225667e82e6f3775704b9c0321e77e2eaf765404c63741f204d7"
+          "draft_sha256": "f7f8cb5c8ea4ccda93bd183f5f2c1cf3d3c1ecb47b7b6dd3d23dc469471e3e16"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/mr.md",
-          "draft_sha256": "4995a0f5b2962d1f6ce973996534ca6a65acdcda270882fd2c07b04b564dcd39"
+          "draft_sha256": "ef0b330739376504bd46f67365b6dab80ef3cbe5b35b6fbc199c87c0910ea547"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/pt.md",
-          "draft_sha256": "54548baadbec20e933dd0f6afa977aefb874532c659ac9eaf96f7e99cac0a11a"
+          "draft_sha256": "7592e6b1ebc777bb951cc1e9c8fbf00e9de4642c0a256e7cb1aee9420504547b"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ru.md",
-          "draft_sha256": "eb960b05fb02abc0f07922f3ef5f3851587f7e5bd1f01e7404598568b15dc403"
+          "draft_sha256": "f609a3d1f48eebc1222290b35d54b4af7dc9ddd8f60b0a36bcd8abdb8b4e397b"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ta.md",
-          "draft_sha256": "f1481aee8cdebf584cd6c0e130529cc7034027d68238c71edba223aca2c094ab"
+          "draft_sha256": "b0b44d9cc689add45ad687150301ccafa861ffc9e64b7ddaff2a3026cf4b80ad"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/te.md",
-          "draft_sha256": "1eed88d7746d624e3afcc4f5741c507f86cfa6f55bfc0a65991ebe55a0281fde"
+          "draft_sha256": "7da4afdab2a650ce0da764f99fe740dd81f5529a6982005cb4c92b33a50b1520"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/th.md",
-          "draft_sha256": "a1a410e217383aa42bd5ba607944947b5f9c502c163d8bc91e9c2ad517bf43a9"
+          "draft_sha256": "b2741cd233576573283d9d4605372ba169192146508d83dffba66a5832cc863e"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/tr.md",
-          "draft_sha256": "36d97293f4e00ccba547fc0845d6aaa1cd8f2c44628819d14644d7ce8741d614"
+          "draft_sha256": "a72749e84451617add7ad1cc806fe2d67095a1b5b4c0b4e17687b65f1bcbc3b2"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ur.md",
-          "draft_sha256": "bb9d4c0c7cac1412dd4376a4e0333e521e344f98c670fda8e1e28fb89b8df3cd"
+          "draft_sha256": "e7579c98b60f76dc22f6d11afbc3efb0d356adf9a94642b7556ecf01e1327bb3"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/vi.md",
-          "draft_sha256": "c15c5c3e6e5609e722e6fc806e9541326bc88724b01e13dcf120dfb2088cb243"
+          "draft_sha256": "48372008655345244e43b5f362c4dd83de434221112bdee6d732f6e857a9d13e"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/zh.md",
-          "draft_sha256": "df58a1f64dccb3ac91c326686eff479e3be3c6ae388bc705653f51b53cefbf2c"
+          "draft_sha256": "9d1e683d62b23885c630ffc01b6043e7d802f35b210974af5ef673b9b05b92ec"
         }
       }
     },
@@ -649,7 +649,7 @@
     "3": {
       "source_title": "3. Money, Assets, and Seizure",
       "source_anchor": "3-money-assets-and-seizure",
-      "source_section_sha256": "9ecf644f24a9ba3f7ac74bf0394648b0d98197eba783de820eb240a85794be29",
+      "source_section_sha256": "06f2f56927b8a5f108e1dbf7f4726c09efc8371831d1978a09c935490efdafec",
       "status": "drafted_partial_unreviewed",
       "locales": {
         "ar": {

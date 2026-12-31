@@ -16,8 +16,8 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الأركان التي يحملها الفصل:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): على من يهاجم وسائل الحماية التي يعتمد عليها الجميع أن يجيب عن ذلك؛
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): توصيف سوء السلوك المضاد للدستور ضيق النطاق وله ضمانات إضافية ضد إساءة استعماله؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): على من يهاجم وسائل الحماية التي يعتمد عليها الجميع أن يجيب عن ذلك؛
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): توصيف سوء السلوك المضاد للدستور ضيق النطاق وله ضمانات إضافية ضد إساءة استعماله؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما الفصل:
     - [الازدهار](core_00.000_preamble.md#flourishing): تُحمى وسائل الحماية التي يعتمد عليها كل كائن واع؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تسمية أشد الأضرار تحمي النظام الدستوري عبر الزمن؛

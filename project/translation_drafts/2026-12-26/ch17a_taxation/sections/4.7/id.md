@@ -25,7 +25,7 @@
 - **Makin sedikit tiap tahun:** jumlah izin tak pernah melampaui batas dan turun tiap tahun hingga total berada dalam kemampuan pemulihan sistem hidup. Setelah itu tetap dalam batas tersebut.
 - **Izin, bukan properti:** izin berakhir pada akhir masa yang disebutkan. Majelis dapat mengurangi jumlah lebih cepat bila bukti menuntut, tanpa ganti rugi bagi pemegang.
 - **Tanpa celah:** membayar pengurangan di tempat lain (pengimbang) tak pernah menggantikan izin, dan izin tidak boleh dipinjam dari tahun berikutnya.
-- **Yang tidak dilakukannya:** izin tak pernah mengesahkan kerugian yang dilarang Konstitusi atau aturan majelis, dan tidak mengurangi [Bagian Tekanan Lingkungan](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) pemegang menurut [Subinti 2-A §3.3 Tekanan Lingkungan](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), atau kelas sistem yang mengikutinya.
+- **Yang tidak dilakukannya:** izin tak pernah mengesahkan kerugian yang dilarang Konstitusi atau aturan majelis, dan tidak mengurangi [Bagian Tekanan Lingkungan](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share) pemegang menurut [Subinti 2-A §3.3 Tekanan Lingkungan](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), atau kelas sistem yang mengikutinya.
 
 **Penjualan dan penggunaan yang adil:**
 

@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Duyarlı Varlıkları Dışlamama](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [Gereklilik](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Orantılılık](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Duyarlı Varlıkları Dışlamama](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [Gereklilik](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Orantılılık](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -31,7 +31,7 @@ XIII-B uyarınca her duyarlı varlık kurum ve işletme kurup yönetebilir. Yön
 - Kilitli yolda yetki almak veya kullanmak yasaktır. Kendi başına veya başkaları yoluyla halef kurmak, finansman, tasarım ve yönlendirme dahil, yetki almaktır.
 - Kilit kaldırılınca veya daraltılınca biter ve kapsamını aşmaz.
 
-- Geçici durdurma: yetkili forum 16. bölüm §4 uyarınca belirtilen varlığa uygular, eğer beyan edilen amaç veya anayasal kısıtlarla uyumsuzluk ya da kuruluş veya işletmede aldatma veya zarar niyeti daha olasıysa. [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+- Geçici durdurma: yetkili forum 16. bölüm §4 uyarınca belirtilen varlığa uygular, eğer beyan edilen amaç veya anayasal kısıtlarla uyumsuzluk ya da kuruluş veya işletmede aldatma veya zarar niyeti daha olasıysa. [Interim Hold](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
 - Belirtilen kuruluştaki yetkiyi almayı veya yenisine taşımayı önler, genel kuruluşu engellemez.
 - O bölüme göre biter. İhlal bulgusu, kilit, statü kaydı veya etkisi değildir.
 

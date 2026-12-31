@@ -16,10 +16,10 @@
 
 - บทนำ
   - [องค์ประกอบสี่ประการของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบทั้งสี่มาพบกันในเวที
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ต้องรับฟังผู้มีความรู้สึกที่ได้รับผลกระทบ;
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): ต้องมีผู้รับผิดชอบคำตัดสิน;
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): หน่วยงานอิสระตรวจสิ่งที่ทำ;
-    - [ความทันท่วงที](definitions/apex_timeliness_leg.md#timeliness): การเยียวยาที่ช้าเกินไปไม่ใช่การเยียวยา;
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): ต้องรับฟังผู้มีความรู้สึกที่ได้รับผลกระทบ;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): ต้องมีผู้รับผิดชอบคำตัดสิน;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): หน่วยงานอิสระตรวจสิ่งที่ทำ;
+    - [ความทันท่วงที](definitions/subcore_03.apex_timeliness_leg.md#timeliness): การเยียวยาที่ช้าเกินไปไม่ใช่การเยียวยา;
   - [จุดมุ่งหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): [ความต่อเนื่อง](core_00.000_preamble.md#continuity) เพราะข้อพิพาทที่ค้างทำให้ระบบร่วมที่ผู้มีความรู้สึกพึ่งพาเสื่อมลง;
 - หลักการบทที่สอง
   - [§3.1 ความเป็นธรรม](core_02.000_values_principles.md#31-fairness): สำคัญที่สุดเวทีต้องเป็นธรรม มิฉะนั้นทั้งหมดนี้ไม่อาจใช้ได้;

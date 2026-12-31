@@ -25,9 +25,9 @@ Pemegang peran menentukan bagaimana kekuasaan digunakan. Bila kriteria peran, ja
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dimuat berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): pemegang peran dapat diberhentikan melalui jalur terbitan dengan proses hukum yang adil;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): tidak ada satu blok pengangkat mengendalikan badan penafsir lintas siklus;
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): siapa pun dapat melihat syarat peran dan apakah dirinya memenuhi;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): pemegang peran dapat diberhentikan melalui jalur terbitan dengan proses hukum yang adil;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): tidak ada satu blok pengangkat mengendalikan badan penafsir lintas siklus;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): siapa pun dapat melihat syarat peran dan apakah dirinya memenuhi;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): peran diisi berdasarkan merit terbitan, bukan patronase;
     - [Kesinambungan](core_00.000_preamble.md#continuity): cakupan suksesi dan rotasi menjaga lembaga bekerja dan tidak dikuasai;

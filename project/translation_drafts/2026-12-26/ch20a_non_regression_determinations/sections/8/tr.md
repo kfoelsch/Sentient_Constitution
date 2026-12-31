@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">İz Sürme</span></strong></summary>
 
-- Önceki bağlantı: [Yetki Katmanları ve İç Hiyerarşi](definitions/corpus_and_authority.md#owner-non-relocation).
+- Önceki bağlantı: [Yetki Katmanları ve İç Hiyerarşi](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 - Birlikte okuyun: [Bölüm Bir — anayasal sorumluluk sicili](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -19,7 +19,7 @@
 
 *Yalın ifadeyle: Bölüm Yirmi suçları sınıflandırmaz, konumu puanlamaz ve yaptırım belirlemez. Sayısal konum ölçümü Alt Çekirdek 10-D §8 birleşik ölçeğine aittir. Bölüm On Dört yalnızca uygun İhlal Ekseni 7–9 yuvalarına ilgili anayasa karşıtı kötü davranış unvanını ekler.*
 
-[Yetki Katmanları ve İç Hiyerarşi](definitions/corpus_and_authority.md#owner-non-relocation) uyarınca Bölüm Yirmi ve bu dosya başka anayasal sorumluluk katmanına ait yükümlülükleri içine alamaz, yineleyemez veya taşıyamaz. Bunlara şunlar dahildir:
+[Yetki Katmanları ve İç Hiyerarşi](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) uyarınca Bölüm Yirmi ve bu dosya başka anayasal sorumluluk katmanına ait yükümlülükleri içine alamaz, yineleyemez veya taşıyamaz. Bunlara şunlar dahildir:
 
 - **Sınıflama ve yaptırımlar:**
   - **Nihai suç sınıflaması:**
@@ -41,7 +41,7 @@ Katmanlar arası kayma bu kısımda **uyumsuzdur**:
   - okur rehberinin işlerlik taşıyan hükme yükseltilmesi veya
   - inceleme tetikleyicisi dilinden çıkarım.
 
-Suç, yaptırım veya sınıflama diline değinen gelecekteki ekler, [Bölüm Bir — anayasal sorumluluk sicili](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) içindeki kanonik sorumluluk yerine açık bir taşımama başvurusu içermeli, [Yetki Katmanları ve İç Hiyerarşi](definitions/corpus_and_authority.md#owner-non-relocation) ile birlikte okunmalıdır.
+Suç, yaptırım veya sınıflama diline değinen gelecekteki ekler, [Bölüm Bir — anayasal sorumluluk sicili](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) içindeki kanonik sorumluluk yerine açık bir taşımama başvurusu içermeli, [Yetki Katmanları ve İç Hiyerarşi](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) ile birlikte okunmalıdır.
 
 <details>
 <summary><strong><span style="color: #2563eb;">Okur rehberi (bağlayıcı değil): Bölüm Yirmi katman yönlendirme dizini</span></strong></summary>

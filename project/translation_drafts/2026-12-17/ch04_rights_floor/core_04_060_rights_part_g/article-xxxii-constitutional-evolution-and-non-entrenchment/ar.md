@@ -7,7 +7,7 @@
 
 ### المادة XXXII: التطور الدستوري وعدم التحصين
 
-<strong><span style="color: #2563eb;">التعريف:</span></strong> [الحوكمة](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">التعريف:</span></strong> [الحوكمة](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *بعبارة بسيطة: **المادة XXXII** (*التطور الدستوري وعدم التحصين*) هي الحد الأدنى الذي يمنع التثبيت الدائم لطريقة حكمنا لأنفسنا. ويجب أن تظل القواعد المتعلقة بمن يتخذ القرار، وكيف تشارك الكائنات الواعية، وكيف تُوزن الأصوات، وكيف تتدفق الأموال، مطالبة بإثبات استمرار خدمتها للدستور؛ فلا يجوز تجميدها لمجرد أنها قديمة أو مألوفة أو ملائمة لمن هم في السلطة. وعندما يتطور الدستور نفسه، يجب أن يحدث التغيير علناً وبأسباب معلنة، لا عبر اختصارات الطوارئ أو حيل التنفيذ الخفية. ويجب تسريع المراجعة عند ظهور مؤشرات الاستحواذ أو الإقصاء أو الإخفاق.*
 

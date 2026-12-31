@@ -20,14 +20,14 @@
     - [Bab Enam belas §3.3 Forum Institusional](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3);
     - [Bab Lima belas §6 Pemindahan, konsolidasi, dan pencegahan pengadilan atas diri sendiri](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (20.000 §6) (*aturan lintas forum untuk mencegah pengadilan atas diri sendiri*);
   - **Catatan tindakan:**
-    - [Catatan Tindakan yang Mengikat Secara Material](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+    - [Catatan Tindakan yang Mengikat Secara Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record).
 - Hilir:
   - [§4](#4-certification-outcomes);
   - [Subinti 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [Subinti 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
   - [Bab Lima belas](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (20.000).
 - Baca bersama:
-  - [Peta Peran Piagam](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+  - [Peta Peran Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map);
   - **CF-15.415** (*Operasi pengalihan jalur, pemindahan, pertanyaan untuk diputuskan, dan perlakuan perwakilan*);
   - **CF-15.425** (*Perlindungan integritas, operasi antipenguasaan, dan dukungan pencegahan pengadilan atas diri sendiri*);
   - [Subinti 6-A §8 Tanpa Penyelidikan atas Diri Sendiri](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).

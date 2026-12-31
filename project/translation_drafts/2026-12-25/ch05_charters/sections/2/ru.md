@@ -15,9 +15,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad):
-    - [Участие](definitions/apex_participation_leg.md#participation): Затронутые могут прочитать пределы до того, как положатся на них.
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): Каждую роль занимает названный ответственный держатель должности.
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): Проверяющие сравнивают сделанное с обещанным.
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): Затронутые могут прочитать пределы до того, как положатся на них.
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): Каждую роль занимает названный ответственный держатель должности.
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): Проверяющие сравнивают сделанное с обещанным.
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims):
     - [Благополучие](core_00.000_preamble.md#flourishing): Чувствующие существа могут полагаться на соблюдающие опубликованные пределы системы и учреждения.
     - [Преемственность](core_00.000_preamble.md#continuity): Письменные пределы удерживают растущую систему или учреждение в установленных рамках.

@@ -10,12 +10,12 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <summary><strong><span style="color: #2563eb;">జాడ</span></strong></summary>
 
 - ఎగువ ఆధారాలు: [ఆర్టికల్ XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity).
-- మూల అధికారం: స్వీకరణ పరివర్తన ద్వారం. [స్వీకరణ పరివర్తన ద్వార ప్రమాణాలు](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- మూల అధికారం: స్వీకరణ పరివర్తన ద్వారం. [స్వీకరణ పరివర్తన ద్వార ప్రమాణాలు](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 - కలిపి చదవండి:
-  - [స్వీకరణ పరివర్తన ద్వార ప్రమాణాలు](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
-  - [ఆడిట్ సామర్థ్యం](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [సవాలు చేయగలగడం](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [తిరిగి మార్చగలగడం](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [స్వీకరణ పరివర్తన ద్వార ప్రమాణాలు](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
+  - [ఆడిట్ సామర్థ్యం](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [సవాలు చేయగలగడం](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [తిరిగి మార్చగలగడం](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -33,7 +33,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - **ఇది ఏమిటి**
   - **పరిధిలో:**
     - **కలిగి ఉండేవి:** ఆర్టికల్ XXXIII-A ప్రకారం ప్రణాళికలో రెండు దశల మధ్య లేదా స్వీకరణ పరిధి విస్తరించే ముందు స్థానాన్ని కలుపుతుంది. ఒక సంస్థ పని దశలకు వేర్వేరు ద్వారాలు ఉండవచ్చు.
-    - **నియమం:** ప్రతి ద్వారం వద్ద ఆ దశలోని [స్వీకరణ పరివర్తన ద్వార ప్రమాణాలు](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) నెరవేరితేనే ప్రణాళిక ముందుకు వెళ్తుంది. లేకపోతే ఆగుతుంది.
+    - **నియమం:** ప్రతి ద్వారం వద్ద ఆ దశలోని [స్వీకరణ పరివర్తన ద్వార ప్రమాణాలు](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) నెరవేరితేనే ప్రణాళిక ముందుకు వెళ్తుంది. లేకపోతే ఆగుతుంది.
   - **పరిధి వెలుపల:**
     - రాజ్యాంగ నిర్వహణను తెరవని లేదా విస్తరించని సాధారణ మైలురాళ్లు
     - ప్రచురిత ప్రమాణాలు లేని విచక్షణాత్మక ఆమోదాలు
@@ -44,11 +44,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-a"></a>
 
 - **కొలత మరియు అంచనా**
-  - **ప్రధాన కొలత:** [పర్యవేక్షణ కొలతల కుటుంబం](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **ప్రధాన కొలత:** [పర్యవేక్షణ కొలతల కుటుంబం](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **ప్రధాన అంచనా:** చర్య రికార్డులో ప్రచురిత ప్రమాణాలపై నమోదైన నిర్ణయం లేకుండా ప్రణాళిక ముందుకు వెళ్లలేదని, నిర్ణయం, ఆధారాలు, తేదీ ప్రభావితులకు కనిపిస్తున్నాయని నిర్ధారించండి.
 
-  - **ద్వితీయ కొలత:** [స్వీకరణ పరివర్తన ద్వార ప్రమాణాలు](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [ఆడిట్ సామర్థ్యం](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [సవాలు చేయగలగడం](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - **ద్వితీయ కొలత:** [స్వీకరణ పరివర్తన ద్వార ప్రమాణాలు](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [ఆడిట్ సామర్థ్యం](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [సవాలు చేయగలగడం](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 
     **ద్వితీయ అంచనా:** ప్రధాన అంచనాతో పాటు ప్రభావితులు నిర్ణయాన్ని సవాలు చేయగలిగారా, ద్వారం దాటకుండా స్వీకరణ విస్తరించారా చూడండి.
 

@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Truy xuất</span></strong></summary>
 
-- Thượng nguồn: [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#owner-non-relocation).
+- Thượng nguồn: [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 - Đọc cùng: [Chương Một — sổ chủ thể phụ trách Hiến pháp](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -19,7 +19,7 @@
 
 *Chương Hai mươi không phân loại vi phạm, chấm vị thế hay đặt chế tài. Đo vị thế bằng số thuộc thang LEQU tỷ lệ thống nhất ở Tiểu lõi 10-D §8, và Chương Mười bốn chỉ thêm định danh hành vi sai trái chống Hiến pháp tương ứng vào ô Trục Vi phạm 7–9 đủ điều kiện.*
 
-Theo [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#owner-non-relocation), Chương Hai mươi và tệp này không được hấp thụ, nhắc lại hay chuyển nghĩa vụ của tầng phụ trách Hiến pháp khác, gồm:
+Theo [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation), Chương Hai mươi và tệp này không được hấp thụ, nhắc lại hay chuyển nghĩa vụ của tầng phụ trách Hiến pháp khác, gồm:
 
 - **Phân loại và chế tài:**
   - **Phân loại vi phạm cuối cùng:**
@@ -41,7 +41,7 @@ Lệch tầng là **không tuân thủ** mục này:
   - lời hướng dẫn người đọc được nâng thành có hiệu lực; hoặc
   - suy luận từ ngôn ngữ kích hoạt rà soát.
 
-Bổ sung liên quan đến vi phạm, chế tài hay phân loại phải chỉ rõ quy tắc không chuyển khỏi chủ thể chuẩn trong [Chương Một — sổ chủ thể phụ trách Hiến pháp](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), đọc cùng [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#owner-non-relocation).
+Bổ sung liên quan đến vi phạm, chế tài hay phân loại phải chỉ rõ quy tắc không chuyển khỏi chủ thể chuẩn trong [Chương Một — sổ chủ thể phụ trách Hiến pháp](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), đọc cùng [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Hướng dẫn đọc (không có hiệu lực): chỉ mục phân tầng Chương Hai mươi</span></strong></summary>

@@ -16,9 +16,9 @@ Las reglas generales y los presupuestos obligan a todos, por lo que deben ser el
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los componentes que este capítulo incorpora:
-    - [Participación](definitions/apex_participation_leg.md#participation): los seres sintientes eligen sus asambleas, pueden someter preguntas a votación y ver cada voto;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): los miembros y ejecutivos responden por sus actos en cada Registro de Actos y pueden ser sustituidos;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): las asambleas interrogan y destituyen al ejecutivo, y los foros revisan cada acto de la asamblea;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): los seres sintientes eligen sus asambleas, pueden someter preguntas a votación y ver cada voto;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): los miembros y ejecutivos responden por sus actos en cada Registro de Actos y pueden ser sustituidos;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): las asambleas interrogan y destituyen al ejecutivo, y los foros revisan cada acto de la asamblea;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines, a cuyo servicio está este capítulo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): las reglas generales y los presupuestos se elaboran cerca de las comunidades que viven bajo ellos;
     - [Continuidad](core_00.000_preamble.md#continuity): las emergencias tipificadas terminan a tiempo y se reanudan las elecciones, de modo que el autogobierno sobrevive a la crisis;

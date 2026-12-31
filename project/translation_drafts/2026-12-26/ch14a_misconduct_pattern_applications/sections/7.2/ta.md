@@ -31,27 +31,27 @@
 - **வாசிப்பு:**
   - இவற்றுடன் படிக்கவும்:
     - **சார்பும் தொடர் விளைவும்:**
-      - [சார்பு](definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
-      - [தொடர் தோல்வி](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure),
+      - [சார்பு](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency),
+      - [தொடர் தோல்வி](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure),
     - **பாதுகாப்பும் மீள்தன்மையும்:**
-      - [பாதுகாப்பு (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-      - [மீள்தன்மை](definitions/safety_resilience_emergency.md#defc-s64-reversibility),
+      - [பாதுகாப்பு (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+      - [மீள்தன்மை](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility),
     - **தீங்கு, கணிசத்தன்மை மற்றும் கைப்பற்றல்:**
-      - [தீங்கு](definitions/harm_and_proportionality.md#defa15-harm),
-      - [கணிசத்தன்மை](definitions/materiality_and_scrutiny.md#defo-s16-materiality), மற்றும்
-      - [அமைப்புக் கைப்பற்றல்](definitions/capture_and_resistance.md#defc-s102-system-capture).
+      - [தீங்கு](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm),
+      - [கணிசத்தன்மை](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality), மற்றும்
+      - [அமைப்புக் கைப்பற்றல்](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [சார்பு](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [தொடர் தோல்வி](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](definitions/safety_resilience_emergency.md#cascading-failure-a) · [A](definitions/safety_resilience_emergency.md#cascading-failure-a) · [C](definitions/safety_resilience_emergency.md#cascading-failure-c)
-- [பாதுகாப்பு (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/safety_resilience_emergency.md#safety-constraint-c)
-- [மீள்தன்மை](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
-- [தீங்கு](definitions/harm_and_proportionality.md#defa15-harm) · [O](definitions/harm_and_proportionality.md#defa15-harm) · [M](definitions/harm_and_proportionality.md#harm-a) · [A](definitions/harm_and_proportionality.md#harm-a) · [C](definitions/harm_and_proportionality.md#harm-c)
-- [அமைப்புக் கைப்பற்றல்](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [சார்பு](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [தொடர் தோல்வி](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-c)
+- [பாதுகாப்பு (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-c)
+- [மீள்தன்மை](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
+- [தீங்கு](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-c)
+- [அமைப்புக் கைப்பற்றல்](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 
@@ -201,7 +201,7 @@
   - **பாதுகாப்பு**;
 - **மீள்தன்மை, சான்று மற்றும் மீட்பு:**
   - இயலுமிடத்தில் **மீள்தன்மை**;
-  - [ஆதாரப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation); மற்றும்
+  - [ஆதாரப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); மற்றும்
   - உரிய நேரத்தில் மீட்பு அல்லது மறுஆய்வுப் பாதைகள்.
 
 பாதுகாப்பு, பராமரிப்பு, உரிமை, நிதிநிலை அல்லது அவசரம் என்ற பெயர்களைப் பின்வருவனவற்றிற்கு சாக்காகப் பயன்படுத்தக் கூடாது:

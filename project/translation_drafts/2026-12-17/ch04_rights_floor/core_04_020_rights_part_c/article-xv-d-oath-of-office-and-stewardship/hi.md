@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [संचालक पक्ष](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [संचालक पक्ष](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 यह उप-अनुच्छेद प्रत्येक सार्वजनिक पद और दूसरों के प्रति जवाबदेह संरक्षक भूमिका को संविधान से जोड़ता है, किसी व्यक्ति, मालिक, दल, गुट या सरकार से नहीं।
 
 - कौन और कब: हर सार्वजनिक पदधारी, मंच या स्वतंत्र निकाय के सदस्य सहित, कार्य से पहले संविधान और कर्तव्यों के पालन की शपथ या प्रतिज्ञान करता है।
-- प्रवर्तन शक्ति वाला, जिसमें प्रत्यायोजित आदेश निष्पादन, जाँच, लॉक, हिरासत, अभिरक्षा या बल शामिल हैं, पहले उपयोग से पूर्व शपथ लेता है। [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- भूमिका से पहले संरक्षक शपथ लेते हैं: किसी भी वर्ग में श्रमिकों, सदस्यों, उपयोगकर्ताओं या समुदाय के चुने प्रतिनिधि, C या उच्चतर संस्था के प्राथमिक भूमिका धारक और 8-A के A, B, C सिस्टम पर प्रभावी अधिकार वाले संरक्षक। [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- प्रवर्तन शक्ति वाला, जिसमें प्रत्यायोजित आदेश निष्पादन, जाँच, लॉक, हिरासत, अभिरक्षा या बल शामिल हैं, पहले उपयोग से पूर्व शपथ लेता है। [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- भूमिका से पहले संरक्षक शपथ लेते हैं: किसी भी वर्ग में श्रमिकों, सदस्यों, उपयोगकर्ताओं या समुदाय के चुने प्रतिनिधि, C या उच्चतर संस्था के प्राथमिक भूमिका धारक और 8-A के A, B, C सिस्टम पर प्रभावी अधिकार वाले संरक्षक। [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - दोनों शपथ आवश्यक हों तो साथ ली जाती हैं।
 - शपथ से पहले पद, शक्ति या भूमिका नहीं। पहले का कार्य किसी को बाध्य नहीं करता, उसके नाम पर बल और प्रतिबंध तुरंत हटते हैं। कर्ता और अनुमति देने वाला दोनों उल्लंघन करते हैं, सद्भाव से भरोसा करने वालों को सामान्य अधिकार नियम सुरक्षा देते हैं।
 
@@ -44,6 +44,6 @@
 - प्रतिनिधि अपने निर्वाचकों के हित का प्रतिनिधित्व करता है, स्वयं, मालिक या गुट का नहीं।
 
 - प्रवर्तक हर प्रभावित सत्ता के अधिकार, XI-D के मौन सहित, का सम्मान और 2 §12.1.5 के अनुसार न्यूनतम प्रभावी बल और प्रतिबंध का वचन देता है। [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- असचेत प्रणाली शपथ नहीं लेती। प्रवर्तन का निर्देशन करने वाली सत्ता और उसे तैनात करने वाला संचालक दोनों शपथ ले चुके हैं और उसके कार्य के लिए जवाबदेह हैं। [संचालक पक्ष](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- असचेत प्रणाली शपथ नहीं लेती। प्रवर्तन का निर्देशन करने वाली सत्ता और उसे तैनात करने वाला संचालक दोनों शपथ ले चुके हैं और उसके कार्य के लिए जवाबदेह हैं। [संचालक पक्ष](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 सचेत AI संरक्षक अन्य की तरह शपथ लेता है। असचेत प्रणाली नहीं, उसका निर्देशक और संचालक जवाबदेह हैं।

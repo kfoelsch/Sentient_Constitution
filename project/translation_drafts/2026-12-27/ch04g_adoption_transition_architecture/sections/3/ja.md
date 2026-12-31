@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">出典</span></strong></summary>
 
 - 上流：[第XXXIII条](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（*採用移行の統治、継続性と基準再設定*）と[第XXV-E条](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation)（*認められた感覚主体と非領域的参加*）。
-- 併読：[採用移行審査](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)。
+- 併読：[採用移行審査](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate)。
 
 </details>
 

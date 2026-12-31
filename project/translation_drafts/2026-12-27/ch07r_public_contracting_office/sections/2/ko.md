@@ -26,7 +26,7 @@
 
 - 전문:
   - [두 가지 근본 질문](core_00.000_preamble.md#two-fundamental-questions): 공금은 정직한 납품을 보상하고 초과 비용이나 결함에 돈을 주지 않아야 하기 때문이다;
-  - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): [책무성](definitions/apex_accountability_leg.md#accountability) 및 [감독](definitions/apex_oversight_leg.md#oversight), 모든 입찰 점수, 변경 지시, 품질 결과가 공개되기 때문이다;
+  - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): [책무성](definitions/subcore_03.apex_accountability_leg.md#accountability) 및 [감독](definitions/subcore_03.apex_oversight_leg.md#oversight), 모든 입찰 점수, 변경 지시, 품질 결과가 공개되기 때문이다;
 - 제2장 원칙:
   - [시장 구조](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [제2장 §19.1.1 유인이 해야 할 일](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

@@ -10,7 +10,7 @@
 
 *Yalın ifadeyle bulgu profili yönlendirme ve denetim için isteğe bağlı bir etikettir. Tanımın karşılanıp karşılanmadığına, ihlale, ağırlığına veya sonuca asla karar vermez.*
 
-Maddi bir uyumsuzluk bulgusu [Uyumsuzluk Bulgu Profili](definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) taşıyabilir. Profil yalnızca yön ve yönlendirme üstverisidir
+Maddi bir uyumsuzluk bulgusu [Uyumsuzluk Bulgu Profili](definitions/subcore_03.accountability_forums_and_routing.md#defa213-non-compliance-finding-profile) taşıyabilir. Profil yalnızca yön ve yönlendirme üstverisidir
 
 - başarısızlığı en iyi açıklayan [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad) kolunu ve [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims) yönelimini adlandırabilir, örneğin gözetim, katılım veya hesap verebilirliğin gelişme ya da süreklilikle birleşimi;
 - temel tanımın karşılanıp karşılanmadığını değiştirmez ve ikinci bir karar etiketi oluşturmaz;

@@ -14,17 +14,17 @@
   - இவ்வரசியலமைப்பின் கீழ் விதி, செயல் அல்லது மாற்றம் செல்லுமா;
   - ஆய்வு, வெளியீடு, மேற்பார்வை போன்ற அரசியலமைப்புச் செயல்முறைகள் நடைமுறையில் எவ்வாறு இயங்குகின்றன;
 - **குறைந்தபட்சங்களும் எதிர்ப்பும்:**
-  - **நான்காம் அத்தியாய** உரிமைக் குறைந்தபட்சம் அல்லது பிற [அரசியலமைப்புக் கட்டுப்பாடுகள்](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
-  - [எதிர்ப்புத் திறன்](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - **நான்காம் அத்தியாய** உரிமைக் குறைந்தபட்சம் அல்லது பிற [அரசியலமைப்புக் கட்டுப்பாடுகள்](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint);
+  - [எதிர்ப்புத் திறன்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
 - **நிவாரணம், பதிவுகள் மற்றும் விசை:**
-  - நிவாரண அணுகல் ([நிவாரண அமைப்பு](definitions/accountability_and_redress.md#remedy-system));
-  - [பதிவின் ஒருமைப்பாடு](definitions/accountability_and_redress.md#defa-s118-record-integrity) அல்லது [ஆதாரப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation); அல்லது
-  - அரசியலமைப்பு அதிகாரத்தை இலக்காக்கும் [விசைப் பயன்பாடு](definitions/force_and_coercion.md#defa45-use-of-force) அல்லது [கட்டாயமும் கையாளுதலும்](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation);
+  - நிவாரண அணுகல் ([நிவாரண அமைப்பு](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [பதிவின் ஒருமைப்பாடு](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) அல்லது [ஆதாரப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); அல்லது
+  - அரசியலமைப்பு அதிகாரத்தை இலக்காக்கும் [விசைப் பயன்பாடு](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) அல்லது [கட்டாயமும் கையாளுதலும்](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation);
 
 அவ்வாறு இருந்தால் பின்வருவன அனைத்தும் பொருந்தும்:
 
 - வழக்கு அரசியலமைப்பு எதிர்ப்பு தவறான நடத்தை ஆய்விற்கு அனுப்பப்படும்.
-- [ஆதாரப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation) கடமைகள் பொருந்தும்.
+- [ஆதாரப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) கடமைகள் பொருந்தும்.
 - பாதுகாக்கப்பட்ட அறிக்கையிடல் பாதுகாப்புகள் பொருந்தும்.
 - தொடரும் தீங்கைத் தடுக்கத் தேவையான இடத்தில் இடைக்காலக் கட்டுப்பாடு ஏற்படுத்தப்படும்.
 

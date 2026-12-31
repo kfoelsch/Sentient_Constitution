@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">코퍼스 위치(비운영): 파일 구조와 읽기 규칙</span></strong></summary>
 
-> 이 파일은 **감응 존재 헌법의 일부**이며 나머지 코어와 하나의 글로 함께 읽을 때에만 **구속력을 갖는다**. **제18장**(*집행*)은 지위 결정 절차, 심판기구 및 인증 과정이 낳은 [구속력 있는 명령](definitions/accountability_and_redress.md#defa-s14-binding-order)을 누가 어떻게 집행하고 회피나 지연을 어떻게 막는지 다룬다. 누가 결정하는지 정하는 [제15장 기준, 회부 및 심판 사건](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)과 [제16장 심판기구 계열, 상향 회부, 적시 해결 및 지원](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)에 이어 읽으며, 특별 집행 규칙을 더하는 [서브코어 18-A — 특별 집행](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement)과 집행 권한을 다스리는 [제19장 거버넌스](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)보다 앞선다. 장 번호와 상호 참조는 `tools/architecture/chapter_numbers.json` 등록부와 일치한다.
+> 이 파일은 **감응 존재 헌법의 일부**이며 나머지 코어와 하나의 글로 함께 읽을 때에만 **구속력을 갖는다**. **제18장**(*집행*)은 지위 결정 절차, 심판기구 및 인증 과정이 낳은 [구속력 있는 명령](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)을 누가 어떻게 집행하고 회피나 지연을 어떻게 막는지 다룬다. 누가 결정하는지 정하는 [제15장 기준, 회부 및 심판 사건](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)과 [제16장 심판기구 계열, 상향 회부, 적시 해결 및 지원](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)에 이어 읽으며, 특별 집행 규칙을 더하는 [서브코어 18-A — 특별 집행](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement)과 집행 권한을 다스리는 [제19장 거버넌스](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)보다 앞선다. 장 번호와 상호 참조는 `tools/architecture/chapter_numbers.json` 등록부와 일치한다.
 >
 > - **헌법상 소관:** 명령이 현실이 되는 방식, 집행자와 시기, 회피·지연·은밀한 방치를 막는 것.
 > - **규칙 이전 방지:** 이 장은 명령 도출 방식이나 분쟁 판단자를 되풀이하지 않는다. 이를 만드는 장이 규칙을 유지하며 [§1](#1-purpose-role-and-scope)이 이 장의 범위와 제외 사항을 정한다.
@@ -50,4 +50,4 @@
 
 <br>
 
-제18장은 **[구속력 있는 명령](definitions/accountability_and_redress.md#defa-s14-binding-order)의 집행 방식**을 헌법상 관할한다. 누가 언제까지 집행할 수 있는지, 회피와 지연을 막는 보호 장치를 정한다.
+제18장은 **[구속력 있는 명령](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)의 집행 방식**을 헌법상 관할한다. 누가 언제까지 집행할 수 있는지, 회피와 지연을 막는 보호 장치를 정한다.

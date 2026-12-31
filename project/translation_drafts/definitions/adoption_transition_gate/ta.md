@@ -10,12 +10,12 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
 - முன்னோடி ஆதாரம்: [உறுப்பு XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity).
-- மூல அதிகாரம்: ஏற்பு மாற்ற வாயில். [ஏற்பு மாற்ற வாயில் அளவுகோல்கள்](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- மூல அதிகாரம்: ஏற்பு மாற்ற வாயில். [ஏற்பு மாற்ற வாயில் அளவுகோல்கள்](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 - உடன் வாசிக்க:
-  - [ஏற்பு மாற்ற வாயில் அளவுகோல்கள்](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
-  - [தணிக்கைத்தகுதி](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [எதிர்ப்புத் திறன்](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [மீள்திறன்](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [ஏற்பு மாற்ற வாயில் அளவுகோல்கள்](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
+  - [தணிக்கைத்தகுதி](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [எதிர்ப்புத் திறன்](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [மீள்திறன்](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -33,7 +33,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - **இது என்ன**
   - **வரம்புக்குள்:**
     - **உள்ளடக்கம்:** உறுப்பு XXXIII-A கீழ் திட்டத்தின் இரு கட்டங்களுக்கு இடையிலோ ஏற்பின் பரப்பை விரிவாக்கும் முன்போ உள்ள புள்ளி இதில் அடங்கும். ஒரே நிறுவனத்தின் வெவ்வேறு கட்டங்களுக்குத் தனி வாயில்கள் இருக்கலாம்.
-    - **விதி:** ஒவ்வொரு வாயிலிலும் அந்தக் கட்டத்தின் [ஏற்பு மாற்ற வாயில் அளவுகோல்கள்](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) நிறைவேறினால் மட்டுமே திட்டம் முன்னேறும். இல்லையெனில் இடைநிற்கும்.
+    - **விதி:** ஒவ்வொரு வாயிலிலும் அந்தக் கட்டத்தின் [ஏற்பு மாற்ற வாயில் அளவுகோல்கள்](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) நிறைவேறினால் மட்டுமே திட்டம் முன்னேறும். இல்லையெனில் இடைநிற்கும்.
   - **வரம்புக்கு வெளியே:**
     - அரசியலமைப்பு செயல்பாட்டைத் திறக்காத அல்லது விரிவாக்காத சாதாரண மைல்கற்கள்
     - வெளியிட்ட அளவுகோல்கள் இல்லாத விருப்பத் தீர்மான ஒப்புதல்கள்
@@ -44,11 +44,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-a"></a>
 
 - **அளவீடும் மதிப்பீடும்**
-  - **முதன்மை அளவு:** [மேற்பார்வை அளவீட்டுக் குடும்பம்](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **முதன்மை அளவு:** [மேற்பார்வை அளவீட்டுக் குடும்பம்](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **முதன்மை மதிப்பீடு:** வெளியிட்ட அளவுகோலின்படி பதிவான முடிவின்றி திட்டம் முன்னேற முடியாது என்பதையும் முடிவு, சான்றுகள், தேதி பாதிக்கப்பட்டோருக்குத் தெரியும் என்பதையும் செயல் பதிவில் உறுதிசெய்க.
 
-  - **துணை அளவு:** [ஏற்பு மாற்ற வாயில் அளவுகோல்கள்](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [தணிக்கைத்தகுதி](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [எதிர்ப்புத் திறன்](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - **துணை அளவு:** [ஏற்பு மாற்ற வாயில் அளவுகோல்கள்](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [தணிக்கைத்தகுதி](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [எதிர்ப்புத் திறன்](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 
     **துணை மதிப்பீடு:** முதன்மை மதிப்பீட்டுடன் பாதிக்கப்பட்டோர் முடிவை எதிர்க்க முடிந்ததா, வாயிலைக் கடக்காமல் ஏற்பு விரிவாக்கப்பட்டதா எனச் சோதிக்கவும்.
 

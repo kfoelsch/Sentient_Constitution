@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [விகிதாசாரம்](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [விகிதாசாரம்](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [நாடற்ற நிலைத் தடுப்பு](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [நாடற்ற நிலைத் தடுப்பு](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [விகிதாசாரம்](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [விகிதாசாரம்](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [நாடற்ற நிலைத் தடுப்பு](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [நாடற்ற நிலைத் தடுப்பு](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@
 
 - **அவசர வரம்பு:** பதினாறாம் அத்தியாயம் §5.1 படி கால வரம்பு, தனிநபர் அடிப்படை, விகிதாசார ஆய்வு, மீட்டமைப்பு தேவை. பொதுவான எல்லைப் பாதுகாப்பு அல்லது கொள்ளளவு காரணங்கள் நீடித்த வரம்பை நியாயப்படுத்தாது. தேவை மற்றும் விகிதாசாரம் சுயாதீனமாக நிரூபிக்கப்பட்டுப் பதிவாக வேண்டும்.
 
-- **மறைமுக மறுப்பு தடை:** நிர்வாக, ஒதுக்கீட்டு முறைகள் உண்மையான விளைவால் மதிப்பிடப்படும். கோருபவரைச் சோர்வடையச் செய்யும் தாமதம், உணர்வுள்ள உயிர்களை விலக்காத விதிக்கு எதிரான சான்றிதழ் விலக்கு, சமமற்ற சேவைக்கு அனுப்புதல் ஏற்கத்தக்கவை அல்ல. [உணர்வுள்ள உயிர்களை விலக்காமை](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **மறைமுக மறுப்பு தடை:** நிர்வாக, ஒதுக்கீட்டு முறைகள் உண்மையான விளைவால் மதிப்பிடப்படும். கோருபவரைச் சோர்வடையச் செய்யும் தாமதம், உணர்வுள்ள உயிர்களை விலக்காத விதிக்கு எதிரான சான்றிதழ் விலக்கு, சமமற்ற சேவைக்கு அனுப்புதல் ஏற்கத்தக்கவை அல்ல. [உணர்வுள்ள உயிர்களை விலக்காமை](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

@@ -14,7 +14,7 @@
 
 本章の帰結は現実の機関が実行できる場合にのみ意味を持つ。これは[第2章 §6.1 是正と救済](core_02.000_values_principles.md#61-correction-and-remedy)を地位効果とそれに伴う救済に適用する。
 
-- **救済制度とは：** [救済制度](definitions/accountability_and_redress.md#remedy-system)は持続的に機能する能力である。次を実行できなければならない。
+- **救済制度とは：** [救済制度](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system)は持続的に機能する能力である。次を実行できなければならない。
   - 本人が地位効果を争えるようにし、その案件を受け付ける。
   - 記録と証拠を保全する。
   - 案件を審査する。

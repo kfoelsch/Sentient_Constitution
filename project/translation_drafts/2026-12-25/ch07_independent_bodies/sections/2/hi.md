@@ -15,8 +15,8 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad) — इस अध्याय से जुड़े पक्ष:
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): स्वतंत्र निकाय के अधिकारी अपने पद के उपयोग के लिए जवाबदेह हैं;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): दबावमुक्त निकाय सत्ता वालों की जाँच कर सकते हैं;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): स्वतंत्र निकाय के अधिकारी अपने पद के उपयोग के लिए जवाबदेह हैं;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): दबावमुक्त निकाय सत्ता वालों की जाँच कर सकते हैं;
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims) — इस अध्याय द्वारा पूरे किए जाने वाले दोनों लक्ष्य:
     - [समुन्नति](core_00.000_preamble.md#flourishing): संवेदनशील प्राणियों को भरोसेमंद निष्कर्ष और स्वस्थ मुद्रा मिलती है;
     - [निरंतरता](core_00.000_preamble.md#continuity): स्वतंत्रता सत्ता बदलने पर भी सार्वजनिक कार्य चलाती है;

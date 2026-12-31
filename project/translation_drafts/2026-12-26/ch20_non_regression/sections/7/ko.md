@@ -16,7 +16,7 @@
   - [서브코어 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)(S10-B) 및 [제14장](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)(14.000)가 정식 소관이다.
 - 하위 참조: 심사 실행 방식에 관한 이행 문서.
 - 함께 읽기:
-  - [권한 체계와 내부 위계](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [권한 체계와 내부 위계](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [제1장 — 헌법상 소관 등록부](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)(1.000);
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md)은 변경 경로와 편입에 관하여,
   - [제21장](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)(21.000)은 슬롯 분류 체계를 중복하지 않는 절차 심사에 관한 것이다.

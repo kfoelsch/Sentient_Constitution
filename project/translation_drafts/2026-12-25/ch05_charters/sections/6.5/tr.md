@@ -21,7 +21,7 @@ Harita iki şekilde değişebilir ve her birinin kendi rotası vardır:
 
   - Amaç, konu, talep sahibi veya itiraz edenin baskı yapamadığı, onları kayırmayan ve kaydı güvenli ve itiraza açık tutan bir kurumdur.
 
-  - Bu kurum onların Maddi Kontrol Hattı dışında olmalı, aynı kayıtta iki koltuk veya karşılıklı ya da döngüsel düzen üstlenmemeli, kayıt ve denetim izini korumalı, itirazları geldiği gün yönlendirmeli, ücret almamalı ve finansörlerini ve yöneticilerini açıklamalıdır. [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)
+  - Bu kurum onların Maddi Kontrol Hattı dışında olmalı, aynı kayıtta iki koltuk veya karşılıklı ya da döngüsel düzen üstlenmemeli, kayıt ve denetim izini korumalı, itirazları geldiği gün yönlendirmeli, ücret almamalı ve finansörlerini ve yöneticilerini açıklamalıdır. [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 
   - **Boş bir koltuk:** Aslında boş olan bir koltuğun altında işlem yapılıyor [§6.7](#67-gaps-in-the-map-for-operator-standing-records), bu kurşunla değil.
 

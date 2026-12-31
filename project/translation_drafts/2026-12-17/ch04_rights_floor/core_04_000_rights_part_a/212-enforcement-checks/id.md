@@ -6,7 +6,7 @@
 Penegakan bergantung pada pemeriksaan nyata, bukan hanya aturan di atas kertas:
 
 - **Memeriksa apakah sistem berfungsi**
-  - **Sistem diverifikasi sebelum mulai beroperasi:** [Sertifikasi Keselarasan Sistem](definitions/system_certification.md#defc-s81-system-alignment-certification) dan [Subinti 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) memastikan sistem yang berdampak material benar-benar memenuhi aturan sebelum siapa pun mengandalkannya dalam skala besar.
+  - **Sistem diverifikasi sebelum mulai beroperasi:** [Sertifikasi Keselarasan Sistem](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) dan [Subinti 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) memastikan sistem yang berdampak material benar-benar memenuhi aturan sebelum siapa pun mengandalkannya dalam skala besar.
   - **Sistem yang tidak andal dapat digugat dan diaudit:** **Pasal XVII** (*Hak atas Sistem yang Andal dan Dapat Dipercaya*) memberi sentient hak untuk menggugat dan mengaudit sistem yang memengaruhi mereka.
 - **Menggugat keputusan dan menjaga akses tetap terbuka**
   - **Sentient dapat menyanggah keputusan sertifikasi:** Bab Delapan hingga Sepuluh juga menyediakan cara untuk menggugat Catatan Sertifikasi Sistem, meminta peninjauan pemangku kepentingan dan aksesibilitas, menjaga urutan pengawasan, serta menggugat keputusan keselarasan yang tidak dapat dipertahankan.

@@ -16,10 +16,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [创新奖励与反封闭](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [系统性锁定](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [依赖](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [现有技术](definitions/markets_incentives_innovation.md#defi-i12-prior-art) · [O](definitions/markets_incentives_innovation.md#defi-i12-prior-art) · [M](definitions/markets_incentives_innovation.md#prior-art-a) · [A](definitions/markets_incentives_innovation.md#prior-art-a) · [C](definitions/markets_incentives_innovation.md#prior-art-c)
+- [创新奖励与反封闭](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [系统性锁定](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [依赖](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [现有技术](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#prior-art-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#prior-art-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#prior-art-c)
 </details>
 
 <br>
@@ -30,7 +30,7 @@
 
 先披露。奖励要求充分公开披露，以支持独立理解、审计和后续复制，仅允许第二章和第XIX-A条下有正当理由的临时限制。公开披露是该说明首次非保密公开发布。保密发明不得获得排他权。
 
-- **[现有技术](definitions/markets_incentives_innovation.md#defi-i12-prior-art)** — 凡已被现有技术涵盖的内容，包括世界任何地方已知、发表、使用或公开可得的书面、数字、口述、传统、原住民或社区知识，以及已知内容的微小或显而易见的变体，均不得授予排他权。
+- **[现有技术](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art)** — 凡已被现有技术涵盖的内容，包括世界任何地方已知、发表、使用或公开可得的书面、数字、口述、传统、原住民或社区知识，以及已知内容的微小或显而易见的变体，均不得授予排他权。
   - 申请人必须披露其所知的相关现有技术。故意隐瞒使排他请求无效。
   - 任何人均可在授予权利前后提交现有技术。经核实的现有技术应缩小或取消请求。
   - 在申请人公开披露前独立构建并使用功能性作品者，可继续使用，无须许可或付费。

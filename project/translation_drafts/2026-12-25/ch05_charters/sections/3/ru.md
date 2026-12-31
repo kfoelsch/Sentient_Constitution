@@ -13,32 +13,32 @@
 - Исходные основания:
   - [§4](#4-the-right-to-form-and-five-narrow-limits);
   - [материальная ставка ](core_00.000_preamble.md#material-stake);
-  - [Пропорциональность ](definitions/harm_and_proportionality.md#defa-i7-proportionality); заявление о принадлежности в начале главы;
+  - [Пропорциональность ](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality); заявление о принадлежности в начале главы;
   - [Глава вторая §17 Управление в рамках дисциплины попечительства](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
-  - [Недосмотр ](definitions/apex_oversight_leg.md#oversight-constitutional);
-  - [Подотчетность ](definitions/apex_accountability_leg.md#accountability).
+  - [Недосмотр ](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional);
+  - [Подотчетность ](definitions/subcore_03.apex_accountability_leg.md#accountability).
 - Последующее применение: [§5](#5-what-system-and-institutional-charters-must-state); [S8-B §3 Оценка класса системы](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (S8-B §3) (*класс и глубина сертификации*); [S9-B §3.1 класс учреждения](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1) (*класс учреждения*); **CS-8.305** (*Механизм классификации систем*) и **S8-A** (*Классификация систем*) для каталога классов.
 - Читайте вместе с:
   - **CI-6.205 §6** (*Содержание системных и институциональных уставов, пересмотр и шаблон формирования*);
   - [S10-B §9.1 Институциональные и местные регистраторы](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars);
   - **CI-8.210** (*Институциональные обязанности по классификации*);
-  - [Устав системы ](definitions/systems_institutions_charters.md#defc-s911-system-charter);
-  - [Институционального устава ](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
+  - [Устав системы ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter);
+  - [Институционального устава ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter);
   - [XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Формирование учреждений и создание предприятий*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Определения (O · M · A · C)</span></strong></summary>
 
-- [Устав системы ](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [Институционального устава ](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
-- [Управление с учетом классификации](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
+- [Устав системы ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [Институционального устава ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
+- [Управление с учетом классификации](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
 <br>
 
-*Чтобы судить, соблюдались ли пределы системы или учреждения, их надо записать для всеобщего прочтения. Системе, существенно влияющей на других в любой из девяти областей [Существенность, специфичная для предметной области](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), нужен опубликованный устав. Учреждение публикует соответствующий управляемым системам. Для класса P это добровольно, как для кружка, дарящего одеяла беженцам.*
+*Чтобы судить, соблюдались ли пределы системы или учреждения, их надо записать для всеобщего прочтения. Системе, существенно влияющей на других в любой из девяти областей [Существенность, специфичная для предметной области](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), нужен опубликованный устав. Учреждение публикует соответствующий управляемым системам. Для класса P это добровольно, как для кружка, дарящего одеяла беженцам.*
 
 Системный или институциональный устав есть опубликованные пределы уставной стороны, заявленные полномочия, что не заявлено и кто занимает каждое место при действии. Места главы шесть входят в эти пределы, а сертификация главы восемь сверяет их с реальной работой. Публикация обязательна с класса L и добровольна в P. Обязанность публикации включает точность.
 

@@ -20,7 +20,7 @@
   - **Capítulo Quatorze:**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Conjunto de critérios*).
 - Posterior: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Designação das posições 7–9 do Eixo de Violação*).
-- Leia com: [Limiar de Concentração do Mercado](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) no **Capítulo Três** para a base de definição referida pelo mecanismo do **§15.1**.
+- Leia com: [Limiar de Concentração do Mercado](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) no **Capítulo Três** para a base de definição referida pelo mecanismo do **§15.1**.
 
 </details>
 

@@ -9,7 +9,7 @@
 <details>
 코퍼스 내 위치(비규범적): 파일 구조와 읽기 규칙
 
-> 이 파일은 **센티언트 헌법의 일부**이며 나머지 본문과 하나의 텍스트로 읽을 때에만 **함께 구속력을 갖는다**. **하위 본문 9-B — 기관 정합성 인증**은 기관을 그 기관이 운영하는 시스템과 구별하여 분류, 평가, 심의, 결정, 기록, 갱신 및 재개하는 방법을 규정한다(이 파일 **§1–§6**, [Institution](definitions/systems_institutions_charters.md#defc-s95-institution) [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) **§3–§4**, [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) **§3–§6**). 하위 본문 9-B는 [Subcore 8-B System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)의 기관 대응편이며 **절 번호가 같다**. 9-B, 9-D, 9-F의 §N은 8-B, 8-D, 8-F의 §N에 대응한다. 아래 표를 참조한다. [CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations)(*시스템 정합성 인증 예시*)에는 시스템 사례와 [§12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs)의 기관 사례 세 가지가 있다. 이 파일은 이를 반복하지 않는다.
+> 이 파일은 **센티언트 헌법의 일부**이며 나머지 본문과 하나의 텍스트로 읽을 때에만 **함께 구속력을 갖는다**. **하위 본문 9-B — 기관 정합성 인증**은 기관을 그 기관이 운영하는 시스템과 구별하여 분류, 평가, 심의, 결정, 기록, 갱신 및 재개하는 방법을 규정한다(이 파일 **§1–§6**, [Institution](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution) [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) **§3–§4**, [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) **§3–§6**). 하위 본문 9-B는 [Subcore 8-B System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)의 기관 대응편이며 **절 번호가 같다**. 9-B, 9-D, 9-F의 §N은 8-B, 8-D, 8-F의 §N에 대응한다. 아래 표를 참조한다. [CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations)(*시스템 정합성 인증 예시*)에는 시스템 사례와 [§12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs)의 기관 사례 세 가지가 있다. 이 파일은 이를 반복하지 않는다.
 >
 > | 파일(기관) | § | 대응(시스템) | 기관 절의 내용 |
 > |---|---|---|---|
@@ -54,8 +54,8 @@
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - 함께 읽기:
-  - [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) and
-  - [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*제3장의 의미*);
+  - [Institutional Alignment Certification](definitions/subcore_03.continuity_institutional_certification.md#defc-i21-institutional-alignment-certification) and
+  - [Institutional Certification Record](definitions/subcore_03.continuity_institutional_certification.md#defc-i22-institutional-certification-record) (*제3장의 의미*);
   - **CI-6.205 §6** (*시스템 및 기관 헌장 내용, 검토 및 설립 서식*);
   - **CF-15.425** (*무결성 보호, 포획 방지 운영 및 자기심판 방지 지원*).
 - 사례(규칙 추가 없음): [CS-8.320 §12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*세 가상 기관에 대한 적용 사례*).

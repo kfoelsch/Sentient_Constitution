@@ -12,8 +12,8 @@
 Una impugnación se maneja así desde que llega:
 
 - **Estado y derivación:**
-  - [*Bajo impugnación*](definitions/accountability_and_redress.md#defa-s124-under-challenge) es un estado, no una suspensión. El Registro sigue inspeccionable, conserva versiones previas y solo se pausa el uso de la versión impugnada para un efecto del Subnúcleo 10-F si así lo ordena el puesto de impugnación o un foro.
-  - **Registrar, marcar, notificar, remitir:** [Impugnabilidad](definitions/accountability_and_redress.md#defa-s17-contestability) no comienza en un foro. Cuando una parte afectada disputa un Registro, versión o efecto alegado ante el custodio, la autoridad de apertura o cualquier oficina de la institución, el custodio al recibirlo:
+  - [*Bajo impugnación*](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s124-under-challenge) es un estado, no una suspensión. El Registro sigue inspeccionable, conserva versiones previas y solo se pausa el uso de la versión impugnada para un efecto del Subnúcleo 10-F si así lo ordena el puesto de impugnación o un foro.
+  - **Registrar, marcar, notificar, remitir:** [Impugnabilidad](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) no comienza en un foro. Cuando una parte afectada disputa un Registro, versión o efecto alegado ante el custodio, la autoridad de apertura o cualquier oficina de la institución, el custodio al recibirlo:
     - **Registrar:** registra la impugnación según *Entrada atribuida*;
     - **Marcar:** fija el estado de revisión según la **sección 6.1** como *bajo impugnación*;
     - **Notificar:** notifica al sujeto y a cualquier reclamante; y

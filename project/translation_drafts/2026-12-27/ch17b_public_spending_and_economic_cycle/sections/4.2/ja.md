@@ -12,4 +12,4 @@
 
 - **予算への表示：**各予算は各項目の群と、必需または安定的な業務とした各項目の理由を示す。理由のない項目は調整可能とする。
 - **影響で判断：**項目は延期した場合の影響で分類し、名称や受取人で分類しない。
-- **確認：**[7-G 公的監査局](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)は各[資金調達周期](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle)に一度分類を確認し、誤った群の項目をすべて公表する。議会は項目を移すか、公に回答する。
+- **確認：**[7-G 公的監査局](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)は各[資金調達周期](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle)に一度分類を確認し、誤った群の項目をすべて公表する。議会は項目を移すか、公に回答する。

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - मूळ स्रोत: [अनुच्छेद XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*स्वीकार संक्रमण प्रशासन, सातत्य आणि आधाराचे पुनर्निर्धारण*) and [अनुच्छेद XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*मान्यताप्राप्त संवेदनक्षम जीव आणि क्षेत्राबाहेरील सहभाग*).
-- सोबत वाचा: [स्वीकार संक्रमणाचा टप्पा](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- सोबत वाचा: [स्वीकार संक्रमणाचा टप्पा](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

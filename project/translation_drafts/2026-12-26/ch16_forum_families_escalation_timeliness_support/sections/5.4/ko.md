@@ -29,7 +29,7 @@
   - 이정표상 정당화 없이 해결을 늘리는 자초한 지연, 절차 중첩, 포럼 쇼핑 또는 기록 분절.
   - 혐의를 검증된 지위 입력으로 취급해 시간을 버는 것([하위 본문 10-B §4.5 검증 입력 관문](subcore_10.020_standing_assessment.md#45-verified-input-gate)).
   - 제한 증거 지위나 접근 분쟁을 느린 설정, 긴 기한 또는 계속의 이유로 삼는 것(제한 증거는 시계를 늦추지 않는다).
-  - 지연, 불투명성 또는 판단자 편향을 통한 [해결 경로 포획](definitions/capture_and_resistance.md#capture-of-resolution-pathways).
+  - 지연, 불투명성 또는 판단자 편향을 통한 [해결 경로 포획](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways).
   - 해당 피해가 계속되는데 달성한 처리량, 종결 또는 사건부 목표를 적시 해결로 보는 것.
   - 제2장 [§9.2 헌법적 효율성](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency)에 반하는 효율성 주장으로 다음을 하는 것.
     - 사실 확인을 건너뜀,

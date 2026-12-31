@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [Capítulo 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [Capítulo 19](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- Ler com: [Pilha de Autoridade e Hierarquia Interna](definitions/corpus_and_authority.md#owner-non-relocation); [registro de titulares do Capítulo Um](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- Ler com: [Pilha de Autoridade e Hierarquia Interna](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [registro de titulares do Capítulo Um](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *Em termos simples: os capítulos posteriores dizem a cada processo o que avaliar, registrar, decidir e reparar. Este capítulo diz a esses processos como separar o poder enquanto fazem isso.*

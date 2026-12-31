@@ -16,8 +16,8 @@
 
 - پیشگفتار:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): وجوهی که این فصل بر عهده دارد:
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر کس آسیب تأییدشده ایجاد کند باید آن را ترمیم کند؛
-    - [به‌موقع بودن](definitions/apex_timeliness_leg.md#timeliness): ترمیم و پیشگیری پیش از گسترش آسیب اولویت دارند؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر کس آسیب تأییدشده ایجاد کند باید آن را ترمیم کند؛
+    - [به‌موقع بودن](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ترمیم و پیشگیری پیش از گسترش آسیب اولویت دارند؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این فصل در خدمت آن‌هاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): تا حد امکان آسیب‌دیدگان به وضع جبران‌شده می‌رسند؛
     - [تداوم](core_00.000_preamble.md#continuity): جلوگیری از تکرار آسیب از سامانه‌های مشترک محافظت می‌کند؛

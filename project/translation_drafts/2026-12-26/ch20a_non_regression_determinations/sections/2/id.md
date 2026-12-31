@@ -25,8 +25,8 @@ Perlindungan mudah hilang melalui siapa yang memutus maupun melalui teks. Jika b
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dimuat berkas ini:
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): apakah perubahan melemahkan perlindungan diputus di luar badan yang mengusulkannya atau akan dirugikan olehnya;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): tiap putusan diterbitkan dengan alasan dan terbuka untuk ditinjau;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): apakah perubahan melemahkan perlindungan diputus di luar badan yang mengusulkannya atau akan dirugikan olehnya;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): tiap putusan diterbitkan dengan alasan dan terbuka untuk ditinjau;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan:
     - [Kesejahteraan](core_00.000_preamble.md#flourishing): perlindungan yang diandalkan sentien tidak dikorbankan dengan merugikan kelas yang lebih lemah;
     - [Kesinambungan](core_00.000_preamble.md#continuity): batas minimum bertahan melintasi pergantian kekuasaan.

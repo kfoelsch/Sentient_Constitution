@@ -8,4 +8,4 @@
 <a id="81-born-compliant-design"></a>
 #### 8.1 Diseño conforme desde el origen
 
-Toda nueva institución, sistema o ampliación importante iniciada tras entrar en vigor el documento de adopción debe satisfacer su Carta de Sistema o Institucional, el mínimo de derechos y la certificación aplicables antes de [Puesta en marcha](definitions/system_certification.md#defc-i18-go-live).
+Toda nueva institución, sistema o ampliación importante iniciada tras entrar en vigor el documento de adopción debe satisfacer su Carta de Sistema o Institucional, el mínimo de derechos y la certificación aplicables antes de [Puesta en marcha](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).

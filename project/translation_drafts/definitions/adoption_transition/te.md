@@ -13,10 +13,10 @@
 - సమూహ భాగం: లేదు. కొనసాగింపు విభాగంలో ఈ నమోదు స్వతంత్రం.
 - దిగువ ఆధారాలు: [అధికరణం XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (దశలవారీ స్వీకరణ, హక్కుల కనీస స్థాయి కొనసాగింపు); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (స్వీకరణ మార్పు రాజ్యాంగం, వలస పాలన); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (స్వీకరణ మార్పు పాలన, సంస్థాగత పరిణామం).
 - కలిపి చదవండి:
-  - [కార్యారంభం](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live),
-  - [స్వీకరణ మార్పు తనిఖీ ద్వారం](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [స్వీకరణ మార్పు తనిఖీ ద్వారాల ప్రమాణాలు](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), మరియు
-  - [తిరిగి మార్చగల సామర్థ్యం](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [కార్యారంభం](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live),
+  - [స్వీకరణ మార్పు తనిఖీ ద్వారం](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate),
+  - [స్వీకరణ మార్పు తనిఖీ ద్వారాల ప్రమాణాలు](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), మరియు
+  - [తిరిగి మార్చగల సామర్థ్యం](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -38,20 +38,20 @@
       - **అధికారం, దిద్దుబాటు చర్య:**
         - తాత్కాలిక అధికారం, దాని పరిమితులు, పునరనుమతి;
         - వైఫల్యం వచ్చినప్పుడు నిష్క్రమణ మార్గాలు, ప్రాతిపదిక పునర్నిర్ణయం; మరియు
-        - స్వీకరణ మార్పుకే పరిమితమైన [ఆస్తి నివారణ](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation).
+        - స్వీకరణ మార్పుకే పరిమితమైన [ఆస్తి నివారణ](../../../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
     - **నియమం:** [అధికరణం XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (స్వీకరణ మార్పు పాలన, కొనసాగింపు, ప్రాతిపదిక పునర్నిర్ణయం) ప్రకారం పత్రం అమలు తేదీ నుంచి పాత పని విధానం నుంచి రాజ్యాంగ పని విధానానికి మార్పును నమోదు చేయండి.
     - **సమర్థన కాదు:** సాధారణ కార్యాచరణ మార్పు స్వీకరణ మార్పును స్థాపించదు.
   - **పరిధి వెలుపల:**
     - వ్యవస్థ ఎక్కువ ప్రభావం గల వర్గానికి ఎదగడం అధికరణం XXIII-C (ఎక్కువ బాధ్యతల వ్యవస్థలకు ఎదుగుదల) పరిధిలో ఉంటుంది;
-    - కొత్త వ్యవస్థ కార్యారంభం లేదా గణనీయ విస్తరణ [కార్యారంభం](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live) పరిధిలో ఉంటుంది;
+    - కొత్త వ్యవస్థ కార్యారంభం లేదా గణనీయ విస్తరణ [కార్యారంభం](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live) పరిధిలో ఉంటుంది;
     - కొనసాగింపు కార్యకలాపాల్లో పద్ధతి లేదా స్థితి మార్పులు, సరఫరాదారులు లేదా ఫార్మాట్ల మధ్య సాధారణ మార్పు, నిర్వాహకుల మధ్య అధికార మార్పు; మరియు
     - కార్మికుల స్థానభ్రంశం, వ్యక్తిగత వృత్తి మార్పు—
     వాటికి వాటి స్వంత నిబంధనలు ఉన్నాయి.
-  - **ఆధారపడేది:** [స్వీకరణ మార్పు తనిఖీ ద్వారాల ప్రమాణాలు](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+  - **ఆధారపడేది:** [స్వీకరణ మార్పు తనిఖీ ద్వారాల ప్రమాణాలు](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
   - కార్యాచరణ నియమాలు [అధికరణం XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (స్వీకరణ మార్పు పాలన, కొనసాగింపు, ప్రాతిపదిక పునర్నిర్ణయం), దాని ఉపఅధికరణాల్లో ఉన్నాయి. ఈ నమోదు మూడవ అధ్యాయం (మౌలిక నిర్వచనాలు) అర్థాన్ని మాత్రమే ఇస్తుంది. గ్రంథంలో ఒంటరి “మార్పు” పదానికి సాధారణ అర్థం ఉంది, నిర్వచిత పదం ఎల్లప్పుడూ స్వీకరణ మార్పు అని రాస్తారు.
 <a id="adoption-transition-a"></a>
 - **ఎలా కొలవాలి, అంచనా వేయాలి**
-  - **ప్రధాన కొలత:** [కొనసాగింపు కొలమానాల కుటుంబం](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — సంవేదనగల జీవులు, వ్యవస్థలు పర్యావరణపరంగా, విశ్వసనీయంగా, వైఫల్యాలను దాటి నిలవగలవా?
+  - **ప్రధాన కొలత:** [కొనసాగింపు కొలమానాల కుటుంబం](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — సంవేదనగల జీవులు, వ్యవస్థలు పర్యావరణపరంగా, విశ్వసనీయంగా, వైఫల్యాలను దాటి నిలవగలవా?
 
     **ప్రధాన అంచనా:** పరిశీలించాల్సినవి:
     1. స్వీకరణ మార్పు ప్రచురించిన దశల ప్రణాళిక ప్రకారం సాగుతుందా, సమయం గడవడం, సౌలభ్యం లేదా ఒత్తిడి వల్ల కాకుండా ధృవీకరించిన ఆధారాలతో ప్రచురించిన ప్రమాణాలు నెరవేరినప్పుడు ద్వారాలు తెరుచుకుంటాయా;

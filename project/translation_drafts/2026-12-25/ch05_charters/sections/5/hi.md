@@ -21,7 +21,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">पता लगाना</span></strong></summary>
 
-- अपस्ट्रीम: [§3](#3-when-system-and-institutional-charters-are-required); [सिस्टम चार्टर](definitions/systems_institutions_charters.md#defc-s911-system-charter); [संस्थागत चार्टर](definitions/systems_institutions_charters.md#defc-s96-institutional-charter).
+- अपस्ट्रीम: [§3](#3-when-system-and-institutional-charters-are-required); [सिस्टम चार्टर](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter); [संस्थागत चार्टर](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter).
 - डाउनस्ट्रीम:
   - [§6](#6-the-charter-role-map-and-standing-record-custody);
   - [§9](#9-amendment-review-and-scope-misalignment);
@@ -37,9 +37,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · मूल्यांकन · अनुपालन</span></strong></summary>
 
-- [सिस्टम चार्टर](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [संस्थागत चार्टर](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
-- [चार्टर भूमिका मानचित्र](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
+- [सिस्टम चार्टर](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [संस्थागत चार्टर](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
+- [चार्टर भूमिका मानचित्र](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
 
 </details>
 

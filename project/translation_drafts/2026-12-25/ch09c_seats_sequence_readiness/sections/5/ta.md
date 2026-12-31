@@ -32,7 +32,7 @@
     - கண்டறிதலுக்குக் காரணமான இடத்தில் தனது சொந்த வெகுமதி அமைப்பை மாற்றுதல்;
     - [துணைப்பிரிவு 9-B §4 முழு நிறுவன சான்றளிப்பு மதிப்பீடு](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (உருப்படி 7) இன் கீழ், உண்மையானவர் அல்ல எனக் கண்டறியப்பட்ட அலுவலக வகிப்பவரை (எடுத்துக்காட்டாக, வெளிப்படுத்தப்படாத கட்டுப்பாட்டாளருக்குப் பதிலாகச் செயல்படும் வகிப்பவர்) மாற்றுதல் அல்லது வெளிப்படுத்துதல்;
   - **இருக்கைகள், நிறுவனச் சாசனம், அமைப்புகள்:**
-    - தனது [சாசனப் பங்கு வரைபடம்](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) சுயாதீன இருக்கை இடமமைப்பை மீட்டமைத்தல்;
+    - தனது [சாசனப் பங்கு வரைபடம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) சுயாதீன இருக்கை இடமமைப்பை மீட்டமைத்தல்;
     - நிறுவன சாசனத்தையோ அமைப்புகளின் தொகுப்பையோ திருத்துதல்; மற்றும்
     - நிறுவனத்துக்குத் திரும்பிச் சென்ற காரணக் கண்டறிதல் கொண்ட எந்த அமைப்புக்கும் பதிலளித்தல் ([துணைப்பிரிவு 9-F §4.5 அமைப்பு சான்றளிப்புகளிலிருந்து தொடர்விளைவு](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **திறன்:** [துணைப்பிரிவு 8-D §4.3.2 திறன்](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity) இன் காரணிகளுடன், பின்வருவன உள்ளனவா என்றும் மன்றங்கள் பார்க்கும்:

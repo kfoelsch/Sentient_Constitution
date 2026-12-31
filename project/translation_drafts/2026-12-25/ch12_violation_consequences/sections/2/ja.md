@@ -16,8 +16,8 @@
 
 - 前文：
   - [憲法上の四原則](core_00.000_preamble.md#constitutional-tetrad)：本章が担う柱：
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：検証済みの害を生じさせた者は修復しなければならない。
-    - [適時性](definitions/apex_timeliness_leg.md#timeliness)：害が広がる前に修復と予防を優先する。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：検証済みの害を生じさせた者は修復しなければならない。
+    - [適時性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：害が広がる前に修復と予防を優先する。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)：本章が資する二つの目的：
     - [繁栄](core_00.000_preamble.md#flourishing)：可能な限り被害者の損失を回復する。
     - [継続性](core_00.000_preamble.md#continuity)：害の再発を止めることが共有システムを守る。

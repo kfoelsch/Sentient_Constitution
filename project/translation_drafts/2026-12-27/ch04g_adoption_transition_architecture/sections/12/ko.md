@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">출처</span></strong></summary>
 
 - 상위: [제XXXIII-A조](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)(*단계적 채택과 권리 최저 기준 연속성*), [제XXXIII-B조](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness)(*자제 의무, 제공 의무 및 집행 준비*), [제XXXIII-F조](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability)(*실패 시 이탈 경로, 기준 재설정 및 추적 가능성*).
-- 함께 읽기: [§11 권리 최저 기준 달성 원장](#11-rights-floor-attainment-ledger)과 [자제 기록](definitions/adoption_and_transition.md#defc-i45-restraint-record).
+- 함께 읽기: [§11 권리 최저 기준 달성 원장](#11-rights-floor-attainment-ledger)과 [자제 기록](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record).
 
 </details>
 

@@ -7,15 +7,15 @@
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
 - Cơ sở: Các nguyên tắc: Chương Hai [§5 Sự thật](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Lòng tin và tính đáng tin cậy](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), và [§12.2 Các giới hạn về công bố thông tin nhận thức](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
-- Đọc cùng Chương Ba: [Lòng tin](definitions/stewardship_and_trust.md#defc41-trust) và [Tính đáng tin cậy](definitions/stewardship_and_trust.md#defc43-trustworthiness), để biết thế nào là lòng tin không có căn cứ và cách đánh giá tính đáng tin cậy.
+- Đọc cùng Chương Ba: [Lòng tin](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) và [Tính đáng tin cậy](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness), để biết thế nào là lòng tin không có căn cứ và cách đánh giá tính đáng tin cậy.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa (O · M · A · C)</span></strong></summary>
 
-- [Lòng tin](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [Tính đáng tin cậy](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [Sự thật (Ràng buộc Hiến pháp)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Lòng tin](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [Tính đáng tin cậy](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [Sự thật (Ràng buộc Hiến pháp)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

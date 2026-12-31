@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Referências</span></strong></summary>
 
 - Origem: [Avaliação de certificação de alinhamento do sistema do Subnúcleo 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- Ler junto com: [Registro de classificação do sistema](definitions/system_certification.md#defc-s83-system-classification-record).
+- Ler junto com: [Registro de classificação do sistema](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@ Cada sistema recebe um ou mais destes tipos de dependência:
 Determine e registre o tipo de dependência assim:
 
 - **Use a dependência mais forte encontrada:** examine condições normais, degradadas e adversariais. Inclua a dependência por cadeias, a que surge de sistemas atuando juntos ou a que se acumula entre muitos sistemas.
-- **Registre-o junto à classe do sistema:** o [Registro de classificação do sistema](definitions/system_certification.md#defc-s83-system-classification-record) deve indicar ambos. As letras muitas vezes coincidem, mas um resultado nunca substitui o outro. Por exemplo, um fabricante muito grande pode ser Classe A apenas pelo risco, enquanto seus compradores dependem dele apenas em Dep-L.
+- **Registre-o junto à classe do sistema:** o [Registro de classificação do sistema](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) deve indicar ambos. As letras muitas vezes coincidem, mas um resultado nunca substitui o outro. Por exemplo, um fabricante muito grande pode ser Classe A apenas pelo risco, enquanto seus compradores dependem dele apenas em Dep-L.
 - **Onde é usado:** o tipo de dependência ajuda a decidir quem é gestor de sistema crítico ([Subnúcleo 9-A §6 Classificação como gestor](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) e se um componente pode estar sujeito a deveres mais leves ([CS-8.305 §7 Governança, divulgação e contestação da classificação](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

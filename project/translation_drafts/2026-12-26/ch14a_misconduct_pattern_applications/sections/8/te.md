@@ -34,28 +34,28 @@
 - అంశ మార్గ నిర్ధారణ (తప్పనిసరి కలిపి చదవాలి): [పన్నెండో అధ్యాయం §4.5 ప్రత్యేక లాకులు](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*అదే వాస్తవ కుటుంబానికి ప్రశ్న 3 నియంత్రిత మార్గ లాక్ నిర్ధారణ — సాధారణ లాక్‌లు; వేదిక సమగ్రత ప్రేరకం ఉన్నప్పుడే వేదిక సేవ*); [సబ్‌కోర్ 10-F §4.4 ప్రక్రియ క్రమం](subcore_10.060_standing_integration.md#44-processing-order) (S10-F §4.4) (*రాజ్యాంగ వ్యతిరేక దుష్ప్రవర్తన సమీక్ష ద్వారం*).
 - కలిపి చదవండి:
   - **జవాబుదారీతనం, సవాలు:**
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability),
-    - [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [అడ్డంకి](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [సవాలు చేయగలగడం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [అడ్డంకి](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **స్వాధీనం, ఆడిట్:**
-    - [పరిష్కార మార్గాల స్వాధీనం](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [తనిఖీ సామర్థ్యం](definitions/transparency_and_audit.md#defo11-auditability),
+    - [పరిష్కార మార్గాల స్వాధీనం](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [తనిఖీ సామర్థ్యం](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **ఆధారాలు, సమయపాలన:**
-    - [ఆధారాల పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation) మరియు
-    - [సకాల పరిష్కారం](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [ఆధారాల పరిరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) మరియు
+    - [సకాల పరిష్కారం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [అడ్డంకి](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [సవాలు చేయగలగడం](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [పరిష్కార మార్గాల స్వాధీనం](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [తనిఖీ సామర్థ్యం](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [ఆధారాల పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [సకాల పరిష్కారం](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [అడ్డంకి](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [సవాలు చేయగలగడం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [పరిష్కార మార్గాల స్వాధీనం](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [తనిఖీ సామర్థ్యం](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [ఆధారాల పరిరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [సకాల పరిష్కారం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *సరళంగా చెప్పాలంటే, జవాబుదారీతనాన్ని నిజం చేసే ఆధారాలు, ధృవీకరణ, వేదికలు, శాశ్వత రికార్డులు, పరిహార గడువులు లేదా సవాలు మార్గాలపై దాడి ఏడో గుర్తింపు ప్రమాణం కాదు. ధృవీకరించిన ప్రభావం ఇప్పటికే పై స్థానంలో ఉంటే మదింపుదారులు అదే ఆరు తనిఖీలు చేస్తారు. ఆ స్థానాల కింద సాధారణ అడ్డంకి సాధారణ శాశ్వత ప్రక్రియలోనే ఉంటుంది.*
 
-**జవాబుదారీతనానికి అడ్డంకి** వేరు ACMD ప్రమాణం కాదు. ఇది ఆధారాల సమగ్రత, ధృవీకరణ, వేదిక ప్రక్రియ, శాశ్వత రికార్డులు, పరిహార గడువులు లేదా సవాలు, నివారణ మార్గాల వంటి జవాబుదారీతన సాధనాలను నిర్వీర్యం చేసే ధృవీకరించిన **చర్య**ను సూచిస్తుంది. తరచూ నిర్మాణాత్మక స్థితిని సూచించే [పరిష్కార మార్గాల స్వాధీనం](definitions/capture_and_resistance.md#capture-of-resolution-pathways) నుండి దీన్ని వేరు చేయాలి. ఆ నిర్వీర్యాన్ని సృష్టించే, కొనసాగించే లేదా వాడుకునే చర్యను ఈ విభాగం అంచనా వేస్తుంది.
+**జవాబుదారీతనానికి అడ్డంకి** వేరు ACMD ప్రమాణం కాదు. ఇది ఆధారాల సమగ్రత, ధృవీకరణ, వేదిక ప్రక్రియ, శాశ్వత రికార్డులు, పరిహార గడువులు లేదా సవాలు, నివారణ మార్గాల వంటి జవాబుదారీతన సాధనాలను నిర్వీర్యం చేసే ధృవీకరించిన **చర్య**ను సూచిస్తుంది. తరచూ నిర్మాణాత్మక స్థితిని సూచించే [పరిష్కార మార్గాల స్వాధీనం](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) నుండి దీన్ని వేరు చేయాలి. ఆ నిర్వీర్యాన్ని సృష్టించే, కొనసాగించే లేదా వాడుకునే చర్యను ఈ విభాగం అంచనా వేస్తుంది.
 
 **మౌనం అడ్డంకి కాదు:** [**ఆర్టికల్ XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*మౌన హక్కు*) కింద సంవేదనశీలుడు మౌన హక్కును వాడుకోవడం ఎప్పుడూ జవాబుదారీతనానికి అడ్డంకి కాదు. రికార్డులు, ఆధారాలు నాశనం చేయడం, దాచడం లేదా కల్పించడం అడ్డంకి.
 

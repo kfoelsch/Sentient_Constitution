@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">المسار</span></strong></summary>
 
 - المصدر الأعلى: [المادة XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*دستور انتقال التبني وحوكمة الهجرة*).
-- اقرأ مع: [انتقال التبني](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- اقرأ مع: [انتقال التبني](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 الدفع 5: مواءمة المؤسسات والأنظمة الجديدة من اليوم الأول](#8-push-5-align-new-institutions-and-systems-from-day-one): إبقاؤها متوائمة منذ البداية;
 - **ما يضمن نزاهة الجهود:**
   - [§9 القدرات والقوى العاملة والاستعداد المدني](#9-cross-cutting-capability-workforce-and-civic-readiness): الحد المطلوب للتدريب والمعرفة وقابلية الاستخدام قبل إنفاذ واجبات تقديم الخدمات;
-  - [§10 المراجعات المتحققة والمخارج والتسليم المستقر](#10-verified-gates-off-ramps-and-steady-state-handoff): كيف تدعم الجهود القرارات وتفعل المخارج عند التعثر وتختتم بميثاق التبني ([ميثاق التبني](definitions/adoption_and_transition.md#defc-i1-adoption-charter));
+  - [§10 المراجعات المتحققة والمخارج والتسليم المستقر](#10-verified-gates-off-ramps-and-steady-state-handoff): كيف تدعم الجهود القرارات وتفعل المخارج عند التعثر وتختتم بميثاق التبني ([ميثاق التبني](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter));
   - [§11 سجل بلوغ الحد الأدنى للحقوق](#11-rights-floor-attainment-ledger): قواعد السجل وقياسه والتحقق منه وفشل المجالات ونشره;
   - [§12 الاستعداد للتنفيذ والحماية المؤقتة](#12-enforcement-readiness-and-interim-protection): كيف يعلن الحد الأدنى قابلاً للإنفاذ وما يحمي الأشخاص حتى ذلك الحين;

@@ -11,7 +11,7 @@
 
 행위는 다음 중 하나 이상과 실질적으로 연계된 경우에만 범위에 속한다.
 - **은폐와 특혜:**
-  - [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation)에 따른 은폐, 증거 억압, 기록 조작 또는 중요한 증거의 파괴나 미보존;
+  - [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)에 따른 은폐, 증거 억압, 기록 조작 또는 중요한 증거의 파괴나 미보존;
   - 반헌법적 행위나 그 수혜자를 보호하는 선택적 불집행, 유리한 대우, 면책, 합의, 지연 또는 포기;
 - **보복과 장악:**
   - 영향받은 당사자, 증인, 보호 신고자, 조사관, 감사인, 변호인 또는 심사자에 대한 보복, 위협이나 접근 방해;

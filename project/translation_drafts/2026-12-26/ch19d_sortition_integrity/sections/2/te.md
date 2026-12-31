@@ -25,9 +25,9 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైలు మోసే అంశాలు:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ఎంపిక వైఫల్యం, తారుమారు, స్వాధీనాన్ని సవాలు చేయవచ్చు,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ఎంపిక, నియమాలను తనిఖీ చేయవచ్చు,
-    - [Participation](definitions/apex_participation_leg.md#participation): అర్హ జీవి ఎవరైనా సేవకు సహాయంతో ఎంపిక కావచ్చు,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ఎంపిక వైఫల్యం, తారుమారు, స్వాధీనాన్ని సవాలు చేయవచ్చు,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ఎంపిక, నియమాలను తనిఖీ చేయవచ్చు,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): అర్హ జీవి ఎవరైనా సేవకు సహాయంతో ఎంపిక కావచ్చు,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): రెండు లక్ష్యాలు:
     - [Flourishing](core_00.000_preamble.md#flourishing): చీటీల ద్వారా ఏర్పడిన సంస్థలు సమాజానికి సేవ చేస్తాయి,
     - [Continuity](core_00.000_preamble.md#continuity): భ్రమణం, భర్తీ స్థిరాధికారాన్ని నిరోధిస్తాయి,

@@ -15,7 +15,7 @@
 **ভূমিকা:** এই অধ্যায়ের অবস্থান
 - এটি [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)-এর সঙ্গে কাজ করে, যা ফোরাম তত্ত্বাবধান, পূর্বনির্ধারিত এখতিয়ার স্থির, ফোরাম মামলা খোলা ও ফোরামগুলোর মধ্যে বিষয় স্থানান্তর করে। দুই অধ্যায় একসঙ্গে পড়তে হয়।
 - [§5 সময়মতো নিষ্পত্তি, গুরুত্বের স্তর ও বিলম্ব নিয়ন্ত্রণ](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)-এর সময়সীমাগুলোই অন্য অধ্যায়গুলোর উল্লেখ করা একমাত্র সময়সীমা সারণি।
-- [বাধ্যতামূলক আদেশ](definitions/accountability_and_redress.md#defa-s14-binding-order) বাস্তবায়নের পদ্ধতি [অষ্টাদশ অধ্যায় প্রয়োগ](core_17.000_enforcement.md#chapter-eighteen-enforcement)-এ আছে।
+- [বাধ্যতামূলক আদেশ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) বাস্তবায়নের পদ্ধতি [অষ্টাদশ অধ্যায় প্রয়োগ](core_17.000_enforcement.md#chapter-eighteen-enforcement)-এ আছে।
 
 **অধ্যায়ের পরিসর:** অধ্যায়টি অন্তর্ভুক্ত করে
 

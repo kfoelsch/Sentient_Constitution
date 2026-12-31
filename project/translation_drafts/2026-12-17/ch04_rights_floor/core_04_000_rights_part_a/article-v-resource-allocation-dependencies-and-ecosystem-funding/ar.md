@@ -39,7 +39,7 @@
 
 **أنظمة الموارد المشتركة: التصديق:**
 
-- عندما تخصّص أنظمة ذات أثر مادي من بنية تحتية مشتركة أو اعتمادات أساسية تعتمد عليها أنظمة أخرى أو كائنات واعية، أو توجّه منها أو تموّل منها أو تستخرج منها، ينطبق [تصديق مواءمة النظام](definitions/system_certification.md#defc-s81-system-alignment-certification) تحت [النواة الفرعية 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
+- عندما تخصّص أنظمة ذات أثر مادي من بنية تحتية مشتركة أو اعتمادات أساسية تعتمد عليها أنظمة أخرى أو كائنات واعية، أو توجّه منها أو تموّل منها أو تستخرج منها، ينطبق [تصديق مواءمة النظام](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) تحت [النواة الفرعية 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
   - **تحدّد الفئة عمق الفحص:** يعتمد مدى التدقيق على [النواة الفرعية 8-B — فئة النظام](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)، التي تُحدّد بما يفعله النظام فعليًا، وبمقدار اعتماد الآخرين عليه، وبحجم ما قد يسوء — لا بتسمية المشغّل له.
   - **الفئة الأعلى تتطلب دليلًا أقوى:** كلما ارتفعت الفئة، وجب تقديم دليل أقوى على [النواة الفرعية 8-B — إعادة الحصة العادلة](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation)، مع تكرار الفحص بوتيرة أكبر.
   - **النمو يستدعي إعادة التصنيف:** إذا ازداد اعتماد الآخرين على النظام، فيجب إعادة تصنيفه واعتماده وفق الفئة الأعلى.

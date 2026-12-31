@@ -10,7 +10,7 @@
 
 *要するに、認定プロファイルは経路指定と監査のための任意の表示である。定義の充足、違反の有無、重大性、その後の措置を決めるものではない。*
 
-重大な不遵守認定には[不遵守認定プロファイル](definitions/forums_and_routing.md#defa213-non-compliance-finding-profile)を付けられる。プロファイルは方向づけと経路指定のメタデータに限られる。
+重大な不遵守認定には[不遵守認定プロファイル](definitions/subcore_03.accountability_forums_and_routing.md#defa213-non-compliance-finding-profile)を付けられる。プロファイルは方向づけと経路指定のメタデータに限られる。
 
 - 失敗を最もよく説明する[憲法の四要素](core_00.000_preamble.md#constitutional-tetrad)の要素と[二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)の方向性を示せる。例えば監督、参加、説明責任と、繁栄または継続性との組合せである。
 - 基礎となる定義の充足を変えず、第二の判定表示も作らない。

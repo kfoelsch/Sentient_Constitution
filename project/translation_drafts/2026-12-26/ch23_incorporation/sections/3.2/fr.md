@@ -15,4 +15,4 @@ Les adoptants doivent maintenir une **chaîne de garde vérifiable** pour les é
 - identité du dépositaire ; et
 - lien vers le document d’adoption, sous une forme suffisante pour établir la provenance et la portée applicable.
 
-Les dossiers d’adoption de la chaîne et les dossiers de garde requis ci-dessus sont des [Dossiers essentiels](definitions/forums_and_routing.md#defa24-essential-record). Chacun doit avoir une sauvegarde physique hors ligne dans au moins trois lieux séparés de régions différentes, détenue par des dépositaires distincts.
+Les dossiers d’adoption de la chaîne et les dossiers de garde requis ci-dessus sont des [Dossiers essentiels](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record). Chacun doit avoir une sauvegarde physique hors ligne dans au moins trois lieux séparés de régions différentes, détenue par des dépositaires distincts.

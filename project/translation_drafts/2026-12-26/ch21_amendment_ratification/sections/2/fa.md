@@ -16,9 +16,9 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این فصل بر عهده دارد:
-    - [مشارکت](definitions/apex_participation_leg.md#participation): هر تغییر پیش از اثر منتشر و قابل اعتراض می‌شود;
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر تغییر تا پیشنهاددهنده و تصویب‌کننده قابل ردیابی است;
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): تغییرات آشکارا بررسی می‌شوند و پنهانی ساخته نمی‌شوند;
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): هر تغییر پیش از اثر منتشر و قابل اعتراض می‌شود;
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر تغییر تا پیشنهاددهنده و تصویب‌کننده قابل ردیابی است;
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): تغییرات آشکارا بررسی می‌شوند و پنهانی ساخته نمی‌شوند;
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدفی که این فصل در خدمت آنهاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): قانون اساسی می‌تواند برای موجودات دارای احساس بدون از دست دادن اعتمادشان بهتر شود;
     - [تداوم](core_00.000_preamble.md#continuity): راه منصفانه تغییر، متن را بدون گسستن زنده نگه می‌دارد;

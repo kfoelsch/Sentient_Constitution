@@ -14,7 +14,7 @@
 
 Konsekuensi menurut bab ini hanya berarti jika lembaga nyata dapat melaksanakannya. Ini menerapkan [Bab Dua §6.1 Koreksi dan Pemulihan](core_02.000_values_principles.md#61-correction-and-remedy) pada dampak kedudukan, termasuk pemulihan yang menyertainya.
 
-- **Apa itu Sistem Pemulihan.** [Sistem Pemulihan](definitions/accountability_and_redress.md#remedy-system) adalah kapasitas yang bertahan dan berfungsi, bukan pemulihan yang hanya ada di atas kertas. Sistem ini harus dapat
+- **Apa itu Sistem Pemulihan.** [Sistem Pemulihan](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system) adalah kapasitas yang bertahan dan berfungsi, bukan pemulihan yang hanya ada di atas kertas. Sistem ini harus dapat
   - memungkinkan makhluk sentien menggugat dampak kedudukan dan menerima perkara mereka,
   - memelihara catatan dan bukti,
   - meninjau perkara,

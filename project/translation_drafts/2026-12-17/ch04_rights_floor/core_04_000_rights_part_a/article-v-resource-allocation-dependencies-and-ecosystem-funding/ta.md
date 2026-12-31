@@ -39,7 +39,7 @@
 
 **பகிர்ந்த வள அமைப்புகளின் சான்றளிப்பு:**
 
-- பொருள் தாக்க அமைப்புகள் பிற அமைப்புகள் அல்லது உணர்வுள்ளோர் சார்ந்திருக்கும் பகிர்ந்த உள்கட்டமைப்பு அல்லது அடிப்படைச் சார்பிலிருந்து ஒதுக்கும், வழிமாற்றும், நிதியளிக்கும், அல்லது பிரித்தெடுக்கும் போது, [அமைப்பு இணக்கச் சான்றளிப்பு](definitions/system_certification.md#defc-s81-system-alignment-certification) [துணை மையம் 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) கீழ் பொருந்தும்.
+- பொருள் தாக்க அமைப்புகள் பிற அமைப்புகள் அல்லது உணர்வுள்ளோர் சார்ந்திருக்கும் பகிர்ந்த உள்கட்டமைப்பு அல்லது அடிப்படைச் சார்பிலிருந்து ஒதுக்கும், வழிமாற்றும், நிதியளிக்கும், அல்லது பிரித்தெடுக்கும் போது, [அமைப்பு இணக்கச் சான்றளிப்பு](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) [துணை மையம் 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) கீழ் பொருந்தும்.
   - **வகுப்பு ஆய்வின் ஆழத்தை நிர்ணயிக்கும்:** ஆய்வு [துணை மையம் 8-B — அமைப்பு வகுப்பு](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) என்பதைச் சாரும். உண்மையான செயல்பாடு, பிறரின் சார்பு, அபாயம் ஆகியவை வகுப்பை நிர்ணயிக்கும், இயக்குநரின் பெயரிடல் அல்ல.
   - **உயர் வகுப்பு, அதிகச் சான்று:** வகுப்பு உயரும்போது [துணை மையம் 8-B — நியாயமான பங்கைத் திருப்பித் தருதல்](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) என்பதற்கான வலுவான சான்றும் அடிக்கடி மறுஆய்வும் தேவை.
   - **வளர்ச்சி மறுவகுப்பைத் தேவைப்படுத்தும்:** சார்பு அதிகரித்தால் உயர் வகுப்பில் மறுவகுத்து மீண்டும் சான்றளிக்க வேண்டும்.

@@ -15,9 +15,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
 
-- [قابلية التدقيق](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [القسوة](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [الانتصاف والمعالجة](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [قابلية التدقيق](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [القسوة](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
+- [الانتصاف والمعالجة](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
@@ -52,7 +52,7 @@
   - المعالجة.
 
   لا يجوز استخدام السرية لإفشال الانتصاف عند ثبوت انتهاك دستوري جوهري.
-- **الإبلاغ الإلزامي عن القسوة المحتملة:** على أي عضو أو مسؤول أو متعاقد أو مشغّل أو مراجع رقابي يشاهد أو لديه سبب موثوق للاشتباه في [القسوة](definitions/harm_and_proportionality.md#defa13-cruelty) أو التعذيب أو إساءة الإكراه المرتبطة بعملية سرية أو استخباراتية أو أمنية، أن يبلغ فورًا عن احتمال وقوع مخالفة إلى هيئة رقابة مستقلة أو منتدى خارج سلسلة القيادة العملياتية. ولا تبرر أوامر التصنيف أو السرية حجب هذا البلاغ، ويحظى الكائن الواعي المبلّغ بالحماية بموجب [الإبلاغ المحمي (كشف المخالفات)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+- **الإبلاغ الإلزامي عن القسوة المحتملة:** على أي عضو أو مسؤول أو متعاقد أو مشغّل أو مراجع رقابي يشاهد أو لديه سبب موثوق للاشتباه في [القسوة](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) أو التعذيب أو إساءة الإكراه المرتبطة بعملية سرية أو استخباراتية أو أمنية، أن يبلغ فورًا عن احتمال وقوع مخالفة إلى هيئة رقابة مستقلة أو منتدى خارج سلسلة القيادة العملياتية. ولا تبرر أوامر التصنيف أو السرية حجب هذا البلاغ، ويحظى الكائن الواعي المبلّغ بالحماية بموجب [الإبلاغ المحمي (كشف المخالفات)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 ---
 

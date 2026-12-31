@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Исходная норма: [Статья VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Самопринадлежность разума*).
-- Читать вместе с: [**Def.C2** (*Конфиденциальность (информационная)* — глава группы равного уровня)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- Читать вместе с: [**Def.C2** (*Конфиденциальность (информационная)* — глава группы равного уровня)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -25,9 +25,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): звенья, охватываемые файлом:
-    - [Участие](definitions/apex_participation_leg.md#participation): чувствующие существа решают, кто получает их данные;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): каждое исключение обосновано, записано и может быть оспорено;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): ограничения имеют срок и подлежат аудиту;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): чувствующие существа решают, кто получает их данные;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): каждое исключение обосновано, записано и может быть оспорено;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): ограничения имеют срок и подлежат аудиту;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит файл:
     - [Процветание](core_00.000_preamble.md#flourishing): чувствующие существа защищены от раскрытия и манипуляции;
     - [Преемственность](core_00.000_preamble.md#continuity): материалы, чувствительные для безопасности, не подвергают системы нападению;

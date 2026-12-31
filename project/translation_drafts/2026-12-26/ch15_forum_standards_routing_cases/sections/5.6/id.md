@@ -9,7 +9,7 @@
 
 #### 5.6 Keberatan atas Catatan Transisi Adopsi
 
-Keberatan atas [Catatan Transisi Adopsi](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) adalah [Perkara Peninjauan](definitions/forums_and_routing.md#defa215-review-case). Aturan lengkap ada dalam [subinti 15-B §7 Kontes Catatan Transisi Adopsi](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Jaminannya meliputi:
+Keberatan atas [Catatan Transisi Adopsi](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) adalah [Perkara Peninjauan](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Aturan lengkap ada dalam [subinti 15-B §7 Kontes Catatan Transisi Adopsi](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Jaminannya meliputi:
 
 - **Yang dapat digugat:** makhluk, institusi, komunitas, atau badan pengawas terdampak dapat menggugat keputusan gerbang, deklarasi kesiapan penegakan, entri buku besar yang tidak dapat diverifikasi, wewenang sementara melampaui batas, atau entri sementara yang disajikan sebagai final.
 - **Pemeriksaan independen:** tidak ada kantor dalam garis pengadopsi, pemilik buku besar, otoritas Transisi Adopsi, atau pihak pembuat keputusan yang digugat memegang kursi dalam peninjauan.

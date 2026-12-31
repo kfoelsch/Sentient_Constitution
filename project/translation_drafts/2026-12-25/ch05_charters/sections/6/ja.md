@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- Read with: [実質的支配線](definitions/governance_architecture.md#defa-s48-material-control-line); [地位記録](definitions/standing.md#defa312-standing-record).
+- Read with: [実質的支配線](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [地位記録](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義・評価・遵守</span></strong></summary>
 
-- [憲章役割図](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [システム憲章](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [機関憲章](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [憲章役割図](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [システム憲章](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [機関憲章](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *平たい言葉で言えば、システム憲章または機関憲章は各席の保持者を名指しする。対象となる行為について、誰が各席に就けるかの公開一覧を持ち、主体が自らの検証者を選べないようにする。有効な席配置の規則は第八章に残る。地位記録の安全な保管は別の一覧ではなく、同じ役割図に含まれる。*
 
-すべての システム憲章 または 機関憲章 には、[憲章役割図](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) が含まれます。これは、各議席の保有者の公開リストです。 [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) は、実質的に拘束力のある行為を行い、名前を指定する必要があるすべての養子縁組者にそれを義務付けています。このセクションでは、システム憲章 または 機関憲章 が何を行うかについて説明します。
+すべての システム憲章 または 機関憲章 には、[憲章役割図](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) が含まれます。これは、各議席の保有者の公開リストです。 [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) は、実質的に拘束力のある行為を行い、名前を指定する必要があるすべての養子縁組者にそれを義務付けています。このセクションでは、システム憲章 または 機関憲章 が何を行うかについて説明します。

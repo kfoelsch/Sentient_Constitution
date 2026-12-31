@@ -15,21 +15,21 @@
   - [5.1](#51-stewardship-direction),
   - [5.2](#52-ecosystem-value-orientation), மற்றும்
   - [5.3](#53-public-institutions-supporting-stewardship); பொறுப்புப் பராமரிப்புத் தேவைகளின் நியம வரையறைகள்
-  - [*Strategic Stewardship Obligation*](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
-  - [*Review and Correction Duty*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty),
-  - [*Burden-Reduction Duty*](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), மற்றும்
-  - [*Stewardship Failure*](definitions/stewardship_and_trust.md#defc37-stewardship-failure), இவற்றை இணைத்து வாசிக்கவும்
-  - [**Def.C3** stewardship compound cluster](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), அதிலுள்ள குறுக்கு மேற்கோள்கள்
+  - [*Strategic Stewardship Obligation*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
+  - [*Review and Correction Duty*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty),
+  - [*Burden-Reduction Duty*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), மற்றும்
+  - [*Stewardship Failure*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure), இவற்றை இணைத்து வாசிக்கவும்
+  - [**Def.C3** stewardship compound cluster](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), அதிலுள்ள குறுக்கு மேற்கோள்கள்
   - [Chapter Two §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) மற்றும் (
-  - [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
-  - [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity);
-  - [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) பொருந்துமிடத்தில்.
+  - [*Avoidable Burden*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
+  - [*Productive Capacity*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity);
+  - [*Constitutional Efficiency*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) பொருந்துமிடத்தில்.
 - உடன் வாசிக்கவும்:
   - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) உரிமைகளின் அடித்தளம்;
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) இன்
-  - [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity),
-  - [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
-  - [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden), உரையில் பெயரிடப்பட்ட பொறுப்புப் பராமரிப்புக் கடமை வரையறைகள்.
+  - [*Productive Capacity*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity),
+  - [*Constitutional Efficiency*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
+  - [*Avoidable Burden*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden), உரையில் பெயரிடப்பட்ட பொறுப்புப் பராமரிப்புக் கடமை வரையறைகள்.
 </details>
 
 <br>
@@ -42,9 +42,9 @@
 
 இந்த ஒத்திசைவு காலம், வகைப்பாட்டு நிலைகள், கூட்டமைப்பு எல்லைகள் முழுவதும் இவ்வத்தியாயத்தின் பகுதி 3 இன் **அங்கீகரிக்கப்பட்ட விதி இயற்றும் வரம்பிற்குள்** பொருந்தும்.
 
-இப்பகுதியின் பொறுப்புப் பராமரிப்புத் தேவைகள் **மூன்றாம் அத்தியாயத்தில்** பின்வரும் தலைப்புகளில் உள்ளன; அங்கீகரிக்கப்பட்ட வரம்பில் அவை பராமரிப்பாளர்களைக் கட்டுப்படுத்தும். **உத்திசார் பொறுப்புப் பராமரிப்புக் கடமை** மற்றும் **பொறுப்புப் பராமரிப்புத் தோல்வி** ஆகியவற்றை [Stewardship, Governance Discipline, and Shared-System Capacity](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) கூட்டுத்தொகுப்பு வழியாக இணைத்து வாசிக்கவும்.
+இப்பகுதியின் பொறுப்புப் பராமரிப்புத் தேவைகள் **மூன்றாம் அத்தியாயத்தில்** பின்வரும் தலைப்புகளில் உள்ளன; அங்கீகரிக்கப்பட்ட வரம்பில் அவை பராமரிப்பாளர்களைக் கட்டுப்படுத்தும். **உத்திசார் பொறுப்புப் பராமரிப்புக் கடமை** மற்றும் **பொறுப்புப் பராமரிப்புத் தோல்வி** ஆகியவற்றை [Stewardship, Governance Discipline, and Shared-System Capacity](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) கூட்டுத்தொகுப்பு வழியாக இணைத்து வாசிக்கவும்.
 
-- [**Strategic Stewardship Obligation**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-- [**Review and Correction Duty**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-- [**Burden-Reduction Duty**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
-- [**Stewardship Failure**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [**Strategic Stewardship Obligation**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**Review and Correction Duty**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**Burden-Reduction Duty**](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**Stewardship Failure**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)

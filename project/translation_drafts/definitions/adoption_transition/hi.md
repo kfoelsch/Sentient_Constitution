@@ -13,10 +13,10 @@
 - समूह घटक: कोई नहीं। यह प्रविष्टि निरंतरता श्रेणी में स्वतंत्र है।
 - अधीनस्थ स्रोत: [अनुच्छेद XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (चरणबद्ध अंगीकरण और अधिकार-न्यूनतम की निरंतरता); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (अंगीकरण संक्रमण का संविधान और प्रवासन शासन); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (अंगीकरण संक्रमण का शासन और संस्थागत विकास)।
 - साथ पढ़ें:
-  - [संचालन आरंभ](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live),
-  - [अंगीकरण संक्रमण जाँच-द्वार](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [अंगीकरण संक्रमण जाँच-द्वार के मानदंड](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), और
-  - [प्रतिवर्तनीयता](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility)।
+  - [संचालन आरंभ](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live),
+  - [अंगीकरण संक्रमण जाँच-द्वार](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate),
+  - [अंगीकरण संक्रमण जाँच-द्वार के मानदंड](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), और
+  - [प्रतिवर्तनीयता](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility)।
 
 </details>
 
@@ -38,20 +38,20 @@
       - **अधिकार और सुधारात्मक कार्रवाई:**
         - अंतरिम अधिकार, उसकी सीमाएँ और पुनः प्राधिकरण;
         - विफलता पर निकास और आधार का पुनर्निर्धारण; और
-        - अंगीकरण संक्रमण तक सीमित [संपत्ति सुधार](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation)।
+        - अंगीकरण संक्रमण तक सीमित [संपत्ति सुधार](../../../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation)।
     - **नियम:** [अनुच्छेद XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (अंगीकरण संक्रमण का शासन, निरंतरता और आधार का पुनर्निर्धारण) के अनुसार अंगीकरण दस्तावेज की प्रभावी तिथि से पुराने संचालन से संवैधानिक संचालन की ओर बदलाव पर नजर रखें।
     - **यह बचाव नहीं है:** सामान्य संचालन परिवर्तन से अंगीकरण संक्रमण स्थापित नहीं होता।
   - **दायरे से बाहर:**
     - तंत्र का अधिक प्रभाव वाली श्रेणी में जाना अनुच्छेद XXIII-C (अधिक दायित्व वाले नियमों में उन्नयन) से संचालित है;
-    - नए तंत्र का संचालन आरंभ या महत्वपूर्ण विस्तार [संचालन आरंभ](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live) से संचालित है;
+    - नए तंत्र का संचालन आरंभ या महत्वपूर्ण विस्तार [संचालन आरंभ](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live) से संचालित है;
     - निरंतरता संचालन में मोड या अवस्था परिवर्तन, प्रदाताओं या प्रारूपों के बीच सामान्य प्रवासन और संचालकों के बीच अधिकार परिवर्तन; और
     - श्रम का विस्थापन तथा व्यक्तिगत करियर परिवर्तन —
     इनके अपने प्रावधान लागू होते हैं।
-  - **निर्भरता:** [अंगीकरण संक्रमण जाँच-द्वार के मानदंड](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)।
+  - **निर्भरता:** [अंगीकरण संक्रमण जाँच-द्वार के मानदंड](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)।
   - प्रवर्तनकारी नियम [अनुच्छेद XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (अंगीकरण संक्रमण का शासन, निरंतरता और आधार का पुनर्निर्धारण) और उसके उप-अनुच्छेदों में हैं। यह प्रविष्टि केवल अध्याय तीन (मूलभूत परिभाषाएँ) का अर्थ देती है। पाठ में अकेला “संक्रमण” सामान्य अर्थ रखता है और परिभाषित पद हमेशा अंगीकरण संक्रमण लिखा जाता है।
 <a id="adoption-transition-a"></a>
 - **मापन और आकलन कैसे करें**
-  - **मुख्य माप:** [निरंतरता मापन परिवार](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — क्या संवेदनशील जीव और तंत्र पारिस्थितिक रूप से, विश्वसनीय ढंग से और विफलताओं के पार टिक सकते हैं?
+  - **मुख्य माप:** [निरंतरता मापन परिवार](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — क्या संवेदनशील जीव और तंत्र पारिस्थितिक रूप से, विश्वसनीय ढंग से और विफलताओं के पार टिक सकते हैं?
 
     **मुख्य आकलन:** जाँचें कि
     1. अंगीकरण संक्रमण प्रकाशित चरणबद्ध योजना पर चलता है और जाँच-द्वार बीते समय, सुविधा या दबाव से नहीं बल्कि सत्यापित साक्ष्य पर प्रकाशित मानदंड पूरे होने से खुलते हैं;

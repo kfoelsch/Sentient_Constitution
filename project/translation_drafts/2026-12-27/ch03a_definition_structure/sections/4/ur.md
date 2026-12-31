@@ -20,7 +20,7 @@
     - [ذیلی اصل 3-B، دفعہ 3 — تعریف کی سالمیت اور گریز روکنے کی پابندیاں](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [ذیلی اصل 3-C، دفعہ 3 — خصوصی نفاذ اور بوجھ کی تقسیم](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [ذیلی اصل 3-C، دفعہ 7 — تعمیل کے ثبوت کا معیار](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- ساتھ پڑھیں: [ذیلی اصل 3-N — پیش بینی اور معقول طور پر قابل پیش بینی](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — ذیلی اصول 3-A تا 3-C میں ہر ‘معقول طور پر قابل پیش بینی’ کا عملی معنی.
+- ساتھ پڑھیں: [ذیلی اصل 3-N — پیش بینی اور معقول طور پر قابل پیش بینی](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — ذیلی اصول 3-A تا 3-C میں ہر ‘معقول طور پر قابل پیش بینی’ کا عملی معنی.
 
 </details>
 

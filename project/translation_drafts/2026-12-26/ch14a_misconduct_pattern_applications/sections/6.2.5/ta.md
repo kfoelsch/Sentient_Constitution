@@ -12,7 +12,7 @@
 [§6.2 அமலாக்க மறுப்பு, ஒடுக்கம் அல்லது வழக்குத் தொடராமை](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) இன் கீழ் வழக்குத் தொடர அல்லது அமல்படுத்த மறுக்கும் சர்ச்சைக்குரிய முடிவு பின்வருவனவற்றில் எதையும் அரசியலமைப்பின்படி முடக்க முடியாது:
 - **விசாரணையும் சான்றும்:**
   - சுயாதீன விசாரணை;
-  - [ஆதாரப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [ஆதாரப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - பாதுகாக்கப்பட்ட அறிக்கையிடல்;
 - **தணிக்கையும் நிலைப்பாடும்:**
   - தணிக்கை;

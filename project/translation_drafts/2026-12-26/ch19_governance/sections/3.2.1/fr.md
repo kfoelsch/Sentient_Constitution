@@ -11,7 +11,7 @@
 
 Les vérifications minimales des institutions démocratiques de [§3.2.3 Sélection concurrentielle, protection de l’opposition et succession pacifique](#323-contested-selection-opposition-protection-and-peaceful-succession) concernent toute autorisation et toute conception.
 
-- Ces vérifications s’appliquent au [**Choix constitutionnel fondateur**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (chapitre trois (Définitions fondamentales)) et à toute autre action d’autorisation relevant du mécanisme.
+- Ces vérifications s’appliquent au [**Choix constitutionnel fondateur**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (chapitre trois (Définitions fondamentales)) et à toute autre action d’autorisation relevant du mécanisme.
 - Ces vérifications sont **neutres quant au mécanisme**. Elles n’imposent aucun type unique de régime politique et s’appliquent aux modèles représentatifs, par tirage au sort, de ratification fédérée, de **traité, de pacte ou de Charte constitutionnelle**, ainsi qu’aux modèles hybrides.
 - Le fait de dissider ou de protester pacifiquement contre les détenteurs du pouvoir, comme le protège l’**Article XII-A** (*Assemblée, dissidence et protestation pacifique*) ([*Socle de dissidence et de protestation pacifique*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)), ne doit jamais priver quiconque de sa participation au gouvernement. Il ne doit pas
     - réduire son droit de voter dans la gouvernance, de se présenter à une fonction, de l’occuper, de siéger dans un forum ou de participer à une révocation, ni

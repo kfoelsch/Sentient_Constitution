@@ -26,8 +26,8 @@ Masyarakat yang menghargai bantuan dan menanggapi kerugian memerlukan cara adil 
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang ditangani berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): status bertumpu pada fakta yang pasti sehingga penghargaan dan kesalahan ditujukan kepada pihak yang tepat;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): fakta diverifikasi dan dicatat sebelum siapa pun mengandalkannya;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): status bertumpu pada fakta yang pasti sehingga penghargaan dan kesalahan ditujukan kepada pihak yang tepat;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): fakta diverifikasi dan dicatat sebelum siapa pun mengandalkannya;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): tidak ada makhluk berkesadaran yang dinilai lewat desas-desus atau popularitas;
     - [Kesinambungan](core_00.000_preamble.md#continuity): catatan andal menjaga sistem status tetap dapat dipercaya sepanjang waktu;

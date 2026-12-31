@@ -31,7 +31,7 @@
     - 미용의 화학 화상이나 감염, 식품 취급의 식품매개 질환처럼 실제지만 덜 심한 피해에는 승인을 지정한다.
 - **검사와 검토:**
   - **피할 수 있는 부담 검사(더 가벼운 조치로 보호 불가):**
-    - 면허나 승인은 취득자에게 준수 비용이므로 [피할 수 있는 부담](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)이 아닐 때만 유지된다.
+    - 면허나 승인은 취득자에게 준수 비용이므로 [피할 수 있는 부담](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)이 아닐 때만 유지된다.
     - 요건 채택 기구는 공공위험사무소 판단을 근거로 공개, 등록, 보호 명칭, 수용하거나 고용하는 운영 주체의 의무, 학습자 감독으로는 위험에 처한 이들을 보호하지 못하므로 요건이 해당 피해에 필요하고 비례적임을 입증한다.
     - 검사는 각 기재 행위와 각 실무 수준에 적용한다.
     - 판단된 피해가 작을수록 가벼운 조치로 충분할 가능성이 크다.
@@ -72,7 +72,7 @@
     - 학습자는 면허나 승인 보유 감독자 아래 행위할 수 있다.
     - 긴급 행위나 면허 또는 승인 보유자에게 제때 접근할 수 없는 경우의 행위는 금지되지 않는다.
   - **시기와 갱신:**
-    - 결정은 [제XXX-C조](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)(*적시 해결과 지연 방지 하한*)의 기한을 따르며 수수료와 대기는 장벽이 될 수 없다([피할 수 있는 부담](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+    - 결정은 [제XXX-C조](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)(*적시 해결과 지연 방지 하한*)의 기한을 따르며 수수료와 대기는 장벽이 될 수 없다([피할 수 있는 부담](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
     - 매 검토에서 사무소가 판단을 갱신하고 피할 수 있는 부담 검사를 다시 입증해야 요건이 계속된다. 누락 검토는 상향 인계되며 요건을 끝내지 않는다. 결과는 공개한다.
 
 **안전장치:**

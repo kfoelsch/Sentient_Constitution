@@ -7,11 +7,11 @@
 
 #### 3.1 Qui doit publier
 
-Tout système de classe L ou supérieure doit publier et maintenir une [Charte de système](definitions/systems_institutions_charters.md#defc-s911-system-charter). Toute institution de classe L ou supérieure doit publier et maintenir la charte qui correspond aux systèmes qu’elle exploite :
+Tout système de classe L ou supérieure doit publier et maintenir une [Charte de système](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter). Toute institution de classe L ou supérieure doit publier et maintenir la charte qui correspond aux systèmes qu’elle exploite :
 
 | Ce que l’institution exploite, administre ou contrôle matériellement | Ce qu’elle publie |
 | --- | --- |
-| Exactement un système qui exige une Charte de système | Cette Charte de système, sans second document. Elle nomme l’institution comme administratrice et sert aussi de [Charte institutionnelle](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) : un document remplit les deux fonctions. |
+| Exactement un système qui exige une Charte de système | Cette Charte de système, sans second document. Elle nomme l’institution comme administratrice et sert aussi de [Charte institutionnelle](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) : un document remplit les deux fonctions. |
 | Plusieurs systèmes de ce type | Une Charte institutionnelle. Elle comprend chaque Charte de système en vigueur pour ces systèmes et explique pourquoi l’institution les exploite ([§5, Contenu requis des chartes de système et institutionnelles](#5-what-system-and-institutional-charters-must-state)). |
 | Aucun système de ce type | Une Charte institutionnelle qui présente les éléments propres à l’institution énumérés à [§5, Contenu requis des chartes de système et institutionnelles](#5-what-system-and-institutional-charters-must-state), sans Charte de système à incorporer. |
 

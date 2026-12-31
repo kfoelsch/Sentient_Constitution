@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">文集位置（非规范性）：文件结构与阅读规则</span></strong></summary>
 
-> 本文件是**有感知者宪法的一部分**，作为[子核心](definitions/corpus_and_authority.md#subcore)附于[第十六章 场所类别、升级、及时解决与支持](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)，与该章效力相同，仅与核心及子核心其余部分作为一个文本合读时具有约束力。本文件为**子核心16-B**，于2026-12-15加入。在此之前，其第3、4节为**CF-15.445**的第5.1、5.3节（*场所绩效、积压要求、公布及时性与可及性*）。
+> 本文件是**有感知者宪法的一部分**，作为[子核心](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)附于[第十六章 场所类别、升级、及时解决与支持](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)，与该章效力相同，仅与核心及子核心其余部分作为一个文本合读时具有约束力。本文件为**子核心16-B**，于2026-12-15加入。在此之前，其第3、4节为**CF-15.445**的第5.1、5.3节（*场所绩效、积压要求、公布及时性与可及性*）。
 >
 > **上游：**[第十六章第5节及时解决、重大性分级与防拖延纪律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)；[第三十-C条：及时解决与防拖延底线](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)。
 > **下游：**[CF-15.445](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-forum-performance-backlog-requirements-publication-timeliness-and-accessibility)（*场所绩效、积压要求、公布及时性与可及性*），涉及跟踪这些期限的紧急类别、指标、门槛与补救。

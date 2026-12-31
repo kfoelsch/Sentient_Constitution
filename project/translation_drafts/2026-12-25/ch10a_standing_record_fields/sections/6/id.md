@@ -31,7 +31,7 @@ Pemisahan tugas mengikuti kepentingan material, sesuai [Subinti 10-B §7.9 Catat
 Dalam Catatan Kedudukan seperti itu:
 
 - **Siapa boleh meminta:**
-  - Makhluk berkesadaran yang bekerja sendiri tidak memerlukan kelompok, institusi, [Piagam Sistem](definitions/systems_institutions_charters.md#defc-s911-system-charter), atau [Piagam Institusi](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) untuk meminta catatan kontribusinya sendiri. Dalam hal itu:
+  - Makhluk berkesadaran yang bekerja sendiri tidak memerlukan kelompok, institusi, [Piagam Sistem](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter), atau [Piagam Institusi](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) untuk meminta catatan kontribusinya sendiri. Dalam hal itu:
     - **Posisi:**
       - **Siapa meminta:** Ia memegang posisi pemrakarsa atas permintaan sendiri sebagai subjek dan pengaju klaim.
       - **Bahan sendiri:** Uraian, log, dan fotonya merupakan masukan, tidak pernah verifikasi.
@@ -54,12 +54,12 @@ Dalam Catatan Kedudukan seperti itu:
     - **Nonpeserta:** Penerima manfaat, tetangga, dan nonpeserta lain memberikan kesaksian sebagai bahan verifikasi menurut [Subinti 10-B §6.1 Isi Minimum Catatan](subcore_10.020_standing_assessment.md#61-minimum-record-contents).
     - **Log kelompok sendiri:** Makhluk berkesadaran yang menyimpannya adalah pencatat dan saksi menurut [Subinti 10-B §8.1 Pernyataan Pencatat adalah Masukan](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs).
   - pengelola catatan badan yang mengandalkannya memasukkan dan menyimpan hal yang telah diverifikasi otoritas terpisah:
-    - **Yang tidak boleh menempati keduanya:** Pengelola catatan maupun otoritas verifikasi tidak boleh menjadi pengklaim atau berada dalam [Garis Kendali Material](definitions/governance_architecture.md#defa-s48-material-control-line) pengklaim.
+    - **Yang tidak boleh menempati keduanya:** Pengelola catatan maupun otoritas verifikasi tidak boleh menjadi pengklaim atau berada dalam [Garis Kendali Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) pengklaim.
     - **Satu badan, dua posisi:** Badan pengandal yang sama dapat menampung keduanya menurut Peta Peran Piagam terbitan dengan perlindungan independensi yang dapat diaudit dan digugat.
     - **Jangan orang yang sama:** Tidak ada otoritas, pengelola, atau makhluk berkesadaran yang boleh menjalankan kedua tugas pada Catatan Kedudukan yang sama.
 - **Kelompok dan pelanggaran:**
   - status kelompok tidak menentukan klaim anggotanya:
-    - **Kelompok informal:** Ketiadaan [Piagam Sistem](definitions/systems_institutions_charters.md#defc-s911-system-charter) atau [Piagam Institusi](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), atau kelompok yang sama sekali bukan Institusi, tidak menghalangi anggotanya.
+    - **Kelompok informal:** Ketiadaan [Piagam Sistem](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) atau [Piagam Institusi](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), atau kelompok yang sama sekali bukan Institusi, tidak menghalangi anggotanya.
     - **Setiap peserta:** Dapat meminta pengakuan sebagai pengklaim individu atas pekerjaan di dalam atau di luar kelompok.
     - **Cakupan Catatan Kedudukan:** Catatan menyangkut kontribusi peserta, bukan kedudukan kelompok.
     - **Contoh, kelompok penjahit selimut:** Kelompok yang memberi selimut kepada pengungsi yang baru tiba menjadi polanya. Setiap penjahit dapat meminta Catatan Kedudukan yang diverifikasi badan pengandal independen seperti lembaga penerima selimut. Kelompok tidak memerlukan salah satu piagam.
@@ -70,7 +70,7 @@ Dalam Catatan Kedudukan seperti itu:
         - **Video adalah masukan:** Yang merekam adalah saksi. Rekaman merupakan masukan dan tidak pernah menjadi verifikasi sendiri, dan keberadaannya sendiri tidak membuka apa pun ([Subinti 10-B §4.2 Diam adalah Ketentuan Bawaan](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
         - **Makhluk dalam video:** Ia adalah subjek. Ia diberi tahu saat Catatan Kedudukan dibuka dan tidak boleh mengisi posisi mana pun ([Subinti 10-B §7.4 Larangan Penyimpanan Sendiri](subcore_10.020_standing_assessment.md#74-no-self-custody)).
       - **Posisi:**
-        - **Posisi verifikasi:** Badan independen dengan kewenangan terbitan untuk mengandalkan Catatan Kedudukan, seperti badan perizinan atau keselamatan setempat, atau forum menurut [Subinti 10-B §4.7 Batas Forum](subcore_10.020_standing_assessment.md#47-forum-boundary). Perekam dan pemilik bar dikecualikan jika salah satunya pengklaim atau berada dalam [Garis Kendali Material](definitions/governance_architecture.md#defa-s48-material-control-line) pengklaim.
+        - **Posisi verifikasi:** Badan independen dengan kewenangan terbitan untuk mengandalkan Catatan Kedudukan, seperti badan perizinan atau keselamatan setempat, atau forum menurut [Subinti 10-B §4.7 Batas Forum](subcore_10.020_standing_assessment.md#47-forum-boundary). Perekam dan pemilik bar dikecualikan jika salah satunya pengklaim atau berada dalam [Garis Kendali Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) pengklaim.
         - **Pencatatan, penyimpanan, dan gugatan:** Pengelola terpisah memasukkan dan memegang Catatan Kedudukan, dan gugatan menuju Posisi Gugatan atau forum menurut [Subinti 10-B §4.7 Batas Forum](subcore_10.020_standing_assessment.md#47-forum-boundary), bukan kembali ke badan verifikasi.
 - **Penjagaan akses:**
   - hambatan atau proses yang mensyaratkan verifikasi lembaga formal yang tak dapat dijangkau kelompok informal, padahal tersedia badan pengandal independen, merupakan pola penjagaan akses sewenang-wenang dalam [Bab Sebelas §3.2 Hambatan dan Izin Kompetensi](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), bukan pemisahan tugas.

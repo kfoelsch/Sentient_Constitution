@@ -24,7 +24,7 @@
     - **第三方支出：**候选人或被提名者以外为影响选拔而支出者须登记、表明身份、报告来源和支出、遵守公布限额，且不得与候选人、被提名者或任命者协调。其资助者须遵守合格来源规则和上限。默认限额见[子核心19-B §6 第三方支出限额](subcore_19.020_selection_funding.md#6-third-party-spending-limits)。
     - **公共支持（可选）：**采纳者可向候选人提供公共支持，但无此义务。提供时，准入规则不得固化既有候选人或政党。默认设计见[子核心19-B §7 公共支持默认设计](subcore_19.020_selection_funding.md#7-public-support-default-design)。
 - **公开与冲突：**
-    - **披露：**[**利益相关方**](definitions/governance_architecture.md#defa-s46-interested-party)为候选人、被提名者或任命者提供的实质资金、实物支持或组织化竞选，须在选拔决定前及时公开，使授权共同体得以权衡。[子核心19-B §3 披露登记与身份保护途径](subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route)说明如何公开列示捐赠，以及可能遭报复的捐助者如何隐去姓名而仍公开金额。
+    - **披露：**[**利益相关方**](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)为候选人、被提名者或任命者提供的实质资金、实物支持或组织化竞选，须在选拔决定前及时公开，使授权共同体得以权衡。[子核心19-B §3 披露登记与身份保护途径](subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route)说明如何公开列示捐赠，以及可能遭报复的捐助者如何隐去姓名而仍公开金额。
     - **依赖：**支持使当选有感者与支持者形成实质依赖，依**第XV-A条**（*防操控结构*）构成冲突。须予披露，当选者须回避支持者有实质利益的事项。
 - **执行与审查：**
     - **执行：**遵守情况须由与候选人及任命者结构分离的机构审计，即[**诚信**](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)论坛或同等独立检查机构。其可命令纠正、追回不合格资金，实质违规时取消资格。违规属于[子核心4-F §3 诚信触发类别](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories)，依[子核心4-F §4 触发的后果](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off)处理。

@@ -7,7 +7,7 @@
 
 #### 3.5 Échéance de publication d’une Charte de système ou d’une Charte institutionnelle
 
-Un système ou une institution assujetti publie sa [Charte de système](definitions/systems_institutions_charters.md#defc-s911-system-charter) ou sa [Charte institutionnelle](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) selon le calendrier suivant :
+Un système ou une institution assujetti publie sa [Charte de système](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) ou sa [Charte institutionnelle](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) selon le calendrier suivant :
 
 - **Nouveau système ou nouvelle institution :** avant sa mise en service ou avant qu’il ou elle exerce une autorité sur autrui.
 - **Entité déjà en activité :** au prochain examen de classification ou à la prochaine certification, ou dans le délai de résolution suivant une demande au titre de [§3.6, Absence de Charte de système ou de Charte institutionnelle](#36-if-a-system-charter-or-institutional-charter-is-missing), selon la première échéance. L’entité est en défaut jusqu’à la publication.

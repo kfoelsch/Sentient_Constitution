@@ -26,9 +26,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইল যে স্তম্ভগুলো বহন করে:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): ঘটনা, সংঘাত ও নিষেধাজ্ঞা সংশ্লিষ্ট প্রতিষ্ঠানের নামে জানানো হয়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): বাহ্যিক নিশ্চয়তার ফল ও তদারকির পদক্ষেপ প্রকাশিত হয়, অভ্যন্তরে থাকে না;
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): সত্তারা কোনো প্রতিষ্ঠানের ওপর নির্ভর বা আপত্তি করার আগে তার কাজ পড়তে পারে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): ঘটনা, সংঘাত ও নিষেধাজ্ঞা সংশ্লিষ্ট প্রতিষ্ঠানের নামে জানানো হয়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): বাহ্যিক নিশ্চয়তার ফল ও তদারকির পদক্ষেপ প্রকাশিত হয়, অভ্যন্তরে থাকে না;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): সত্তারা কোনো প্রতিষ্ঠানের ওপর নির্ভর বা আপত্তি করার আগে তার কাজ পড়তে পারে;
   - [দুই সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইল উভয় লক্ষ্যকে সেবা করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সত্তারা দেখতে পারে প্রতিষ্ঠান তাদের সেবা করে কি না;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): সময়ের সঙ্গে প্রতিবেদন দেখায় সমস্যা সংশোধিত হয় নাকি বাড়তে দেওয়া হয়;

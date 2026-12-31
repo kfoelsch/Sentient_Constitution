@@ -26,7 +26,7 @@
 
 三章构成一个连续过程:
 
-- 说明章程方声称做什么，以及行动时谁可担任各席位 ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- 说明章程方声称做什么，以及行动时谁可担任各席位 ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - 说明这些席位应如何分离 ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - 分别认证系统和机构，每项都是使用席位的一项约束性行为。认定结果反馈给系统章程或机构章程。 ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

@@ -14,7 +14,7 @@
 
 - การรับเรื่องเร่งด่วน;
 - อำนาจเยียวยาชั่วคราวฉุกเฉิน;
- - การส่งหรือคัดกรองพอระบุเรื่องฐานสิทธิ [การรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation) และความปลอดภัยสำคัญ;
- - การรักษาบันทึกและสายการครอบครองตาม [การรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+ - การส่งหรือคัดกรองพอระบุเรื่องฐานสิทธิ [การรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) และความปลอดภัยสำคัญ;
+ - การรักษาบันทึกและสายการครอบครองตาม [การรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
  - ทางคัดค้านคำสั่งฉุกเฉิน;
  - ทางคืนการทบทวนเวทีตามปกติเมื่อทำได้

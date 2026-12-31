@@ -21,9 +21,9 @@ Lớp P có hai mẫu điển hình, đơn vị riêng và hoạt động cộng
       - việc dùng vẫn thông thường và không gây gián đoạn
       - không tạo rủi ro, gánh nặng hay phụ thuộc bên ngoài không thể xem nhẹ
       - không vượt đáng kể ranh giới riêng
-- **Mẫu cộng đồng thông thường:** nhóm cho, làm, dạy, chăm sóc, tiếp đón hoặc chia sẻ, nơi không ai phải nhận, nhóm không kiểm soát việc ai tiếp cận thứ họ cần, và hoạt động dưới mọi ngưỡng [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (nhóm may chăn tặng người tị nạn mới đến)
+- **Mẫu cộng đồng thông thường:** nhóm cho, làm, dạy, chăm sóc, tiếp đón hoặc chia sẻ, nơi không ai phải nhận, nhóm không kiểm soát việc ai tiếp cận thứ họ cần, và hoạt động dưới mọi ngưỡng [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (nhóm may chăn tặng người tị nạn mới đến)
 
 Mức khống chế tùy mẫu:
 
 - **Đơn vị riêng:** khống chế gồm chiều thông tin và hành vi để đầu ra, dữ liệu hay tác động không lan gián tiếp vào hệ thống rộng hơn
-- **Hoạt động cộng đồng thông thường:** hoạt động dưới mọi ngưỡng của [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) không chịu phép kiểm tra khống chế đó
+- **Hoạt động cộng đồng thông thường:** hoạt động dưới mọi ngưỡng của [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) không chịu phép kiểm tra khống chế đó

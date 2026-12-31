@@ -26,7 +26,7 @@
 
 তিন অধ্যায় এক শৃঙ্খলে কাজ করে:
 
-- গঠিত পক্ষ কী করার দাবি করে এবং কাজের সময় কে প্রতিটি পদে থাকতে পারে তা বলে ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- গঠিত পক্ষ কী করার দাবি করে এবং কাজের সময় কে প্রতিটি পদে থাকতে পারে তা বলে ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - পদগুলো কীভাবে পৃথক রাখতে হবে তা বলে ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - সিস্টেম এবং আলাদাভাবে প্রতিষ্ঠানকে প্রত্যয়ন করে, প্রতিটি পদ ব্যবহারকারী একটি বাধ্যতামূলক কাজ। ফল সিস্টেম বা প্রাতিষ্ঠানিক চার্টারে ফেরত দেয়। ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

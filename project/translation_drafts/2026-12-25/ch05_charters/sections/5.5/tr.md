@@ -11,6 +11,6 @@ Sistem Şartının veya Kurumsal Şartın bazı bölümleri sınıfla birlikte, 
 
 - **Hangi ölçekler:** Sistem Şartının veya Kurumsal Şartın derinliği, inceleme temposu ve inceleme ölçeğinin sınıf ve sınıfa göre bağımsızlığı [malzeme payı](core_00.000_preamble.md#material-stake).
 
-- **Sınıf L:** L Sınıfı bir sistem veya kurum için Sistem Şartı veya Kurumsal Şart kısa olabilir ve daha basit kayıtlar tutabilir; [Sınıflandırma Ölçekli Yönetişim](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) izin verir. Hala gerekli her öğeyi kapsaması gerekiyor.
+- **Sınıf L:** L Sınıfı bir sistem veya kurum için Sistem Şartı veya Kurumsal Şart kısa olabilir ve daha basit kayıtlar tutabilir; [Sınıflandırma Ölçekli Yönetişim](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) izin verir. Hala gerekli her öğeyi kapsaması gerekiyor.
 
 - **Kadansı gözden geçirin:** Sistem Şartı veya Kurumsal Şart, ne sıklıkta gözden geçirileceğine karar vermez. Bunu sınıf belirliyor.

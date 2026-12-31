@@ -40,4 +40,4 @@
   - “非实质性重构”；或
   - “编辑压缩”。
 
-  **[第二十章第5节](core_20.000_non_regression.md#5-anti-evasion-clause)**中的防规避**规则**适用。若采纳者的工作文本未经有效修正而偏离已采纳版本，则以**明确采纳的基准文本**及[最充分保护效力](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect)为准，按**[第二章 §14.4.3 纳入层](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)**处理，直至依**第二十章和第二十一章**修复正式记录。
+  **[第二十章第5节](core_20.000_non_regression.md#5-anti-evasion-clause)**中的防规避**规则**适用。若采纳者的工作文本未经有效修正而偏离已采纳版本，则以**明确采纳的基准文本**及[最充分保护效力](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect)为准，按**[第二章 §14.4.3 纳入层](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)**处理，直至依**第二十章和第二十一章**修复正式记录。

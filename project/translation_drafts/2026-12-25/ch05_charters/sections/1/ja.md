@@ -26,7 +26,7 @@
 
 三つの章が一つの連鎖をなす:
 
-- 設立当事者が何を行うと主張し、行動時に誰が各席を占められるかを示す ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- 設立当事者が何を行うと主張し、行動時に誰が各席を占められるかを示す ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - それらの席をどう分離するかを示す ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - システムと機関を別々に認証する。各認証は席を用いる一つの拘束的行為であり、結果をシステム章程または機関章程へ返す。 ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

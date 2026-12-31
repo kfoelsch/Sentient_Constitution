@@ -55,9 +55,9 @@ flowchart TB
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल के आधारभूत अंग
-    - [Participation](definitions/apex_participation_leg.md#participation): संस्था से प्रभावित लोग उसके मूल्यांकन में चिंताएँ उठा सकते हैं;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): संस्था का आकलन उसके वास्तविक निर्णयों और उसके पास मौजूद अधिकारों से होता है;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): वर्ग जितना ऊँचा होगा, समीक्षा उतनी ही स्वतंत्र होगी;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): संस्था से प्रभावित लोग उसके मूल्यांकन में चिंताएँ उठा सकते हैं;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): संस्था का आकलन उसके वास्तविक निर्णयों और उसके पास मौजूद अधिकारों से होता है;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): वर्ग जितना ऊँचा होगा, समीक्षा उतनी ही स्वतंत्र होगी;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य जिनकी यह फ़ाइल सेवा करती है
     - [Flourishing](core_00.000_preamble.md#flourishing): प्रमाणन केवल उन संस्थाओं को मिलता है जिनके निर्णय प्रभावित संवेदनशील प्राणियों की सेवा करते हैं;
     - [Continuity](core_00.000_preamble.md#continuity): मूल्यांकन साझा प्रणालियों को खतरा बनने से पहले कमजोरियाँ खोजता है;

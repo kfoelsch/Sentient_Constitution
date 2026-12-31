@@ -30,9 +30,9 @@ La Constitution doit être jugée à ce qui se produit dans le monde, au-delà d
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) :
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : les chiffres sont produits hors du contrôle de ceux dont ils décrivent le travail ;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : les méthodes et corrections peuvent être vérifiées ;
-    - [Participation](definitions/apex_participation_leg.md#participation) : les êtres sensibles ont accès aux mêmes éléments publics ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : les chiffres sont produits hors du contrôle de ceux dont ils décrivent le travail ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : les méthodes et corrections peuvent être vérifiées ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : les êtres sensibles ont accès aux mêmes éléments publics ;
   - [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les éléments sur les conditions et leurs changements aident les êtres sensibles à rechercher l’épanouissement et la continuité ;
 - Articles du Chapitre Quatre :
   - [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Traitement des données et dépendance aux réseaux*) ;

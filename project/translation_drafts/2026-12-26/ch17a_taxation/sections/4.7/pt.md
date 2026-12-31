@@ -25,7 +25,7 @@
 - **Menos a cada ano:** o número nunca excede o limite e cai anualmente até ficar dentro do recuperável pelos sistemas vivos. Depois permanece assim.
 - **Permissões, não propriedade:** a permissão expira ao fim do período. A assembleia pode cortar o número mais rápido conforme evidências, sem compensar titulares.
 - **Sem atalhos:** pagar redução em outro lugar nunca substitui permissão e nenhuma é tomada de ano futuro.
-- **O que não faz:** permissão nunca legaliza dano proibido pela Constituição ou regras da assembleia e não reduz a [Parcela de estresse ambiental](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) do titular conforme [Subnúcleo 2-A §3.3 Estresse ambiental](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) nem a classe de sistema decorrente.
+- **O que não faz:** permissão nunca legaliza dano proibido pela Constituição ou regras da assembleia e não reduz a [Parcela de estresse ambiental](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share) do titular conforme [Subnúcleo 2-A §3.3 Estresse ambiental](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) nem a classe de sistema decorrente.
 
 **Venda e uso justos:**
 

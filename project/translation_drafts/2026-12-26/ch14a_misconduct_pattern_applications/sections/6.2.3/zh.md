@@ -11,7 +11,7 @@
 
 只有与以下一项或多项有实质关联的行为才属范围。
 - **隐瞒与偏袒：**
-  - 依[证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)隐瞒、压制证据、操纵记录、销毁或未保全重要证据；
+  - 依[证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)隐瞒、压制证据、操纵记录、销毁或未保全重要证据；
   - 保护反宪法行为或其受益者的选择性不执法、优待、豁免、和解、拖延或放弃；
 - **报复与俘获：**
   - 报复、恐吓受影响方、证人、受保护报告者、调查员、审计员、律师或复核者，或干扰其准入；

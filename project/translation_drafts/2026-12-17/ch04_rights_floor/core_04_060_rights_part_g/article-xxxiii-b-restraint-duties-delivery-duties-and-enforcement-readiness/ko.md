@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [채택 전환](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [O](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [M](definitions/adoption_and_transition.md#adoption-transition-a) · [A](definitions/adoption_and_transition.md#adoption-transition-a) · [C](definitions/adoption_and_transition.md#adoption-transition-c)
-- [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [채택 전환](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) · [O](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) · [M](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-a) · [A](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-a) · [C](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-c)
+- [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -41,4 +41,4 @@
 - 계획의 검증된 기준이 충족되면 원장 소유자와 독립된 당사자가 공개 이유와 함께 해당 범위의 집행 가능성을 선언한다. 그 시점 이후 선언을 보류하는 것은 제XXXIII-E조에 따른 자기 유발 지연이며, 영향받는 존재는 성급하거나 보류된 선언에 이의를 제기할 수 있다.
 - 시스템 등급 범위의 선언은 해당 Tier의 상한까지 완료해야 한다: A등급 7일, B 14일, C 30일, L 60일, P 90일. 그 밖의 범위는 14일(Tier B 상한)이다. 기간은 원장 소유자의 검증 여부와 무관하게 데이터상 기준 충족일에 시작하며, 검증 절차 자체도 해당 Tier의 접수 목표 이내, 기타 범위는 Tier B 접수 목표 이내에 끝내야 한다. 범위 단계화와 이의 절차는 하위 코어4-G §11.3가 규율한다. · [하위 코어4-G §11.3 집행 준비 선언](subcore_04.070_adoption_transition_architecture.md#113-enforcement-readiness-declarations)
 
-역할의 전체 역량 기준을 시험할 수 있을 때까지 필수 역할을 채우기 위해 검증된 기존 자격이나 입증된 역량에 따라 임시 역량 인가를 발급할 수 있다. 계획과 XXXIII-E 재승인에 연계된 만료일을 공개하고 공식 기록에 임시임을 표시한다. 기존 훈련이 평가하지 않은 헌법상 의무에 관한 보완 검사를 통과해야만 정식 인가로 전환된다. 검증된 위법 행위, 미공개 이해충돌 또는 입증된 무능력으로 즉시 정지하거나 취소할 수 있다. 기준을 낮추지 않으며 전환 종료 시 만료된다. · [역량 기준](definitions/standing.md#defa32-competency-bar) · [역량 인가](definitions/standing.md#defa33-competency-clearance) · [하위 코어4-G §5](subcore_04.070_adoption_transition_architecture.md#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles)
+역할의 전체 역량 기준을 시험할 수 있을 때까지 필수 역할을 채우기 위해 검증된 기존 자격이나 입증된 역량에 따라 임시 역량 인가를 발급할 수 있다. 계획과 XXXIII-E 재승인에 연계된 만료일을 공개하고 공식 기록에 임시임을 표시한다. 기존 훈련이 평가하지 않은 헌법상 의무에 관한 보완 검사를 통과해야만 정식 인가로 전환된다. 검증된 위법 행위, 미공개 이해충돌 또는 입증된 무능력으로 즉시 정지하거나 취소할 수 있다. 기준을 낮추지 않으며 전환 종료 시 만료된다. · [역량 기준](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) · [역량 인가](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance) · [하위 코어4-G §5](subcore_04.070_adoption_transition_architecture.md#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles)

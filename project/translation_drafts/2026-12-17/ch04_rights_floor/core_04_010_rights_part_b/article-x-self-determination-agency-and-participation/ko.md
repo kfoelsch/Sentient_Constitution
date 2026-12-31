@@ -15,7 +15,7 @@
   - **VII-B:** 마음의 자기 소유권
 - **양심, 표현 및 결사:** 이 조항들은 함께 행위능력의 외적 형태를 이룬다 — **XI** (*양심, 표현, 침묵 및 언론*), **XII** (*집회, 결사 및 협력적 상호작용*), **XIII** (*기관 형성, 권한 및 운영*).
 - **이해관계자 및 투표 권리 바닥:** **제XII장** (*영향받는 쪽의 체계 참여, 대표 및 적법절차*)은 수권 단계의 동등 가중치 규칙을 대체하지 않으면서 이 장의 이해관계자 참여 및 기초 투표 권리 바닥을 영역별 거버넌스에 적용한다.
-- **제3장 정의:** [자기결정](definitions/agency_consent_expression.md#defp44-self-determination)과 [감시 경계](definitions/privacy_and_information.md#defc24-surveillance-boundary)는 제3장에 정의되어 있다.
+- **제3장 정의:** [자기결정](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination)과 [감시 경계](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary)는 제3장에 정의되어 있다.
 
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
@@ -26,10 +26,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [자기결정](definitions/agency_consent_expression.md#defp44-self-determination) · [O](definitions/agency_consent_expression.md#defp44-self-determination) · [M](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/agency_consent_expression.md#self-determination-constitutional-c)
-- [감시 경계](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/privacy_and_information.md#surveillance-boundary-a) · [A](definitions/privacy_and_information.md#surveillance-boundary-a) · [C](definitions/privacy_and_information.md#surveillance-boundary-c)
-- [안전(헌법적 제약)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/safety_resilience_emergency.md#safety-constraint-c)
-- [인식적 무결성](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [자기결정](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [M](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-c)
+- [감시 경계](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-c)
+- [안전(헌법적 제약)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-c)
+- [인식적 무결성](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 </details>
 
 <br>

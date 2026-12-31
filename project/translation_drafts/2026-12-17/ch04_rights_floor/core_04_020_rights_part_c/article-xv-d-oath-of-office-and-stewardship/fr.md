@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions · Évaluation · Conformité</span></strong></summary>
 
-- [Partie opératrice](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [Partie opératrice](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 Ce sous-article lie chaque fonction publique et rôle de garantie responsable envers autrui à la Constitution, sans lier à une personne, un propriétaire, un parti, une faction ou un gouvernement.
 
 - Qui et quand : tout titulaire public, y compris siège de forum ou d’organe indépendant, jure ou affirme avant d’agir qu’il défendra la Constitution et accomplira fidèlement ses devoirs.
-- Tout détenteur du pouvoir d’exécution, même délégué, notamment exécuter des ordres contraignants, enquêter, verrouiller, détenir, garder ou employer la force, jure avant son premier usage. [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- Avant d’agir jurent les garants : représentants choisis ou placés pour parler au nom de travailleurs, membres, usagers ou communauté dans toute classe d’entité, titulaires d’un rôle principal en institution C ou supérieure, et garants d’une autorité conséquente sur un système A, B ou C selon 8-A. [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- Tout détenteur du pouvoir d’exécution, même délégué, notamment exécuter des ordres contraignants, enquêter, verrouiller, détenir, garder ou employer la force, jure avant son premier usage. [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- Avant d’agir jurent les garants : représentants choisis ou placés pour parler au nom de travailleurs, membres, usagers ou communauté dans toute classe d’entité, titulaires d’un rôle principal en institution C ou supérieure, et garants d’une autorité conséquente sur un système A, B ou C selon 8-A. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - Qui doit les deux serments les prend ensemble.
 - Sans serment ou affirmation, ni fonction, ni pouvoir ni rôle. L’acte antérieur ne lie personne et toute force ou restriction en son nom est aussitôt annulée. L’acteur et celui qui l’a permis violent la règle, la confiance de bonne foi conserve les protections ordinaires de l’autorité.
 
@@ -44,6 +44,6 @@ Nature du serment : les règles valent pour les serments de fonction et de garan
 - Le représentant promet aussi de représenter les intérêts de ses mandants, sans servir son intérêt, le propriétaire ou une faction.
 
 - Promesses d’exécution : respecter les droits de chaque être concerné, dont le silence selon XI-D, et utiliser la force et la restriction minimales efficaces selon 2 §12.1.5. [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- Un système non sensible ne peut jurer. L’être qui le dirige dans l’exécution et la Partie opératrice qui le déploie ont juré et répondent de ses actes. [Partie opératrice](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- Un système non sensible ne peut jurer. L’être qui le dirige dans l’exécution et la Partie opératrice qui le déploie ont juré et répondent de ses actes. [Partie opératrice](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 Le garant IA sensible jure comme tout autre. Le système non sensible ne jure pas, son directeur et sa Partie opératrice répondent de lui.

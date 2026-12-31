@@ -27,20 +27,20 @@
   - [第7节升级链、能力与紧急继任](#7-escalation-chain-capacity-and-emergency-succession) (*错过期限后直至裁决的链条*).
 - 四要素：**及时性**（贯穿执行）、**参与**和**监督**（可及受理与公布里程碑）。主要目标为**繁荣**和**连续性**。
 - 参照：及时性衡量家族 (*及时解决、防延误及解决路径纪律*);
-  - [实质性](definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-  - [及时解决](definitions/accountability_and_redress.md#defa-s123-timely-resolution);
-  - [解决路径俘获](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
-  - [宪制效率](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
+  - [实质性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality);
+  - [及时解决](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution);
+  - [解决路径俘获](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways);
+  - [宪制效率](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 - 管理入口（非规范性）：下一步卡： [延误](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定义（O · M · A · C）</span></strong></summary>
 
-- [及时解决](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [实质性](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [解决路径俘获](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [宪制效率](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-c)
+- [及时解决](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
+- [实质性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [解决路径俘获](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [宪制效率](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-c)
 
 </details>
 

@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [真実（憲法上の制約）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [認識論的完全性](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [監査可能性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [真実（憲法上の制約）](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [認識論的完全性](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [監査可能性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 </details>
 
 <br>
@@ -42,7 +42,7 @@
   - 長期的な説明力または予測信頼性。
   雑誌のブランド、インパクトファクターの代理指標、閉鎖的な編集資格を基準にしてはなりません。
   - 規律に応じて信頼性は高まる。個人や機関が出版、証拠、再現、訂正の基準を満たすほど、公共の決定、安全、統治に用いられる成果の憲法上の信用と重みは増す。公共情報局は9段階の確信度尺度を維持し、公共研究評価局は外部の科学的主張に適用し、独立した再現を委託し、再現、帰無結果、訂正の公開登録簿を維持する。 [7-D §5](subcore_07.040_public_information_office.md#5-the-confidence-ladder) · [7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)
-  - [重大な影響](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)を伴い、政策、安全、依存に関わる主張は、持続的な制度的信頼を得る前に、独立再現、敵対的審査、またはその両方を受けるべきであるという強い推定が適用されます。
+  - [重大な影響](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)を伴い、政策、安全、依存に関わる主張は、持続的な制度的信頼を得る前に、独立再現、敵対的審査、またはその両方を受けるべきであるという強い推定が適用されます。
   - 再現、帰無結果、訂正を目的とする研究は、名声のシグナルに左右されない条件で出版・引用できなければなりません。
 - **訂正と異議申立て可能性：**誠実な訂正、修正、置換は、隠蔽より容易であり続けなければなりません。
   - 主要な採択、訂正、撤回の判断において、審査・編集制度は異議申立て可能で、監査可能、利益相反に規律され、理由を示さなければなりません。

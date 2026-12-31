@@ -13,5 +13,5 @@
 La información de la oficina procede de tres fuentes:
 
 - **Acceso propio:** puede obtener la información necesaria para sus deberes según [Capítulo Siete §6.2 Acceso a la información](core_07.000_independent_bodies.md#62-access-to-information), de organismos públicos y de cualquier organismo cuyo riesgo para otros esté evaluando.
-- **Informes protegidos:** cualquier ser sintiente puede comunicar un riesgo a la oficina. Quien lo haga recibe la protección de [Denuncia protegida](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) (*Denuncias de irregularidades*), y la oficina reserva su identidad salvo que consienta divulgarla.
+- **Informes protegidos:** cualquier ser sintiente puede comunicar un riesgo a la oficina. Quien lo haga recibe la protección de [Denuncia protegida](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) (*Denuncias de irregularidades*), y la oficina reserva su identidad salvo que consienta divulgarla.
 - **Estadísticas públicas:** utiliza las estadísticas publicadas por la Oficina de Información Pública y puede cuestionar públicamente si una estadística refleja un riesgo.

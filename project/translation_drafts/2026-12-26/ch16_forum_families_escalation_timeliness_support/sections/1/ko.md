@@ -15,7 +15,7 @@
 **역할:** 이 장의 위치는 다음과 같다.
 - [제15장](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)과 함께 작동한다. 그 장은 포럼 감독, 기본 관할 설정, 사건 개시와 포럼 간 이송을 다룬다. 두 장을 함께 읽는다.
 - [§5 적시 해결, 중요도 단계 및 지연 방지 규율](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)의 기한표는 다른 장이 참조하는 유일한 기한표다.
-- [구속력 있는 명령](definitions/accountability_and_redress.md#defa-s14-binding-order)의 집행 방법은 [제18장 집행](core_17.000_enforcement.md#chapter-eighteen-enforcement)에 있다.
+- [구속력 있는 명령](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)의 집행 방법은 [제18장 집행](core_17.000_enforcement.md#chapter-eighteen-enforcement)에 있다.
 
 **장의 범위:** 이 장은 다음을 다룬다.
 

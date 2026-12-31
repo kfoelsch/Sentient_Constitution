@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
 
 - ต้นทาง: [มาตรา XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*สิ่งที่มีอยู่ การอนุรักษ์ และข้อยกเว้นผลตอบแทนไม่สอดคล้อง*) และ [มาตรา XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*ทรัพย์สินและระบบที่ไม่เป็นไปตามข้อกำหนด สิ่งจูงใจการโอนโดยสมัครใจ*)
-- อ่านร่วมกับ: [การแก้ไขสินทรัพย์](definitions/reopening_and_review.md#defc-i4-asset-remediation)
+- อ่านร่วมกับ: [การแก้ไขสินทรัพย์](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation)
 
 </details>
 

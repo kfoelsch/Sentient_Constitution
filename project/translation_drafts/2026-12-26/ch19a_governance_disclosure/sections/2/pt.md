@@ -26,9 +26,9 @@ O poder de governança só é legítimo enquanto aqueles que afeta podem ver com
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): as partes a que este arquivo serve:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): incidentes, conflitos e sanções são atribuídos à instituição que os detém;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): resultados de garantia externa e ações de supervisão são publicados, sem ficar internos;
-    - [Participação](definitions/apex_participation_leg.md#participation): sintientes podem ler o que uma instituição fez antes de confiar nela ou contestá-la;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): incidentes, conflitos e sanções são atribuídos à instituição que os detém;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): resultados de garantia externa e ações de supervisão são publicados, sem ficar internos;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): sintientes podem ler o que uma instituição fez antes de confiar nela ou contestá-la;
   - [Dois Objetivos Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos a que este arquivo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): sintientes podem ver se uma instituição os serve;
     - [Continuidade](core_00.000_preamble.md#continuity): relatórios ao longo do tempo mostram se problemas são corrigidos ou deixados crescer;

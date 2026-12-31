@@ -16,9 +16,9 @@
 
 - প্রস্তাবনা:
 - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই অধ্যায় যে দিকগুলো বহন করে:
-- [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): সংবেদনশীল সত্তারা সভা বেছে নেয়, ব্যালটে প্রশ্ন তুলতে ও প্রতিটি ভোট দেখতে পারে;
-- [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): সদস্য ও নির্বাহীরা প্রতিটি কার্যবিবরণীতে নিজেদের কাজের জবাব দেন এবং প্রতিস্থাপিত হতে পারেন;
-- [তদারকি](definitions/apex_oversight_leg.md#oversight): সভা নির্বাহীকে প্রশ্ন ও অপসারণ করে এবং ফোরাম সভার প্রতিটি কাজ পর্যালোচনা করে;
+- [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): সংবেদনশীল সত্তারা সভা বেছে নেয়, ব্যালটে প্রশ্ন তুলতে ও প্রতিটি ভোট দেখতে পারে;
+- [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): সদস্য ও নির্বাহীরা প্রতিটি কার্যবিবরণীতে নিজেদের কাজের জবাব দেন এবং প্রতিস্থাপিত হতে পারেন;
+- [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): সভা নির্বাহীকে প্রশ্ন ও অপসারণ করে এবং ফোরাম সভার প্রতিটি কাজ পর্যালোচনা করে;
 - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): অধ্যায়টি উভয় লক্ষ্য পূরণ করে:
 - [সমৃদ্ধি](core_00.000_preamble.md#flourishing): সাধারণ বিধি ও বাজেট সেগুলোর অধীন সমাজের কাছাকাছি প্রণীত হয়;
 - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): ধরনভিত্তিক জরুরি অবস্থা সময়মতো শেষ হয় এবং নির্বাচন আবার শুরু হয়, ফলে সংকটেও স্বশাসন টিকে থাকে;

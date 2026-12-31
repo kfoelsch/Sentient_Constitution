@@ -39,7 +39,7 @@
 
 **مشترکہ وسائل کے نظاموں کی تصدیق:**
 
-- جب مادی اثر والے نظام مشترکہ بنیادی ڈھانچے یا بنیادی انحصار تقسیم، راہ بندی، فنڈ، یا نکاسی کریں جن پر دیگر نظام یا شعوری وجود انحصار کریں، [نظام ہم آہنگی سرٹیفیکیشن](definitions/system_certification.md#defc-s81-system-alignment-certification) [ذیلی مرکز 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) کے تحت لاگو ہوتا ہے۔
+- جب مادی اثر والے نظام مشترکہ بنیادی ڈھانچے یا بنیادی انحصار تقسیم، راہ بندی، فنڈ، یا نکاسی کریں جن پر دیگر نظام یا شعوری وجود انحصار کریں، [نظام ہم آہنگی سرٹیفیکیشن](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) [ذیلی مرکز 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) کے تحت لاگو ہوتا ہے۔
   - **درجہ جانچ کی گہرائی طے کرتا ہے:** جانچ کا انحصار [ذیلی مرکز 8-B — نظام کا درجہ](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) پر ہے۔ درجہ اصل کام، دوسروں کے انحصار اور خطرے سے طے ہوتا ہے، منتظم کے نام سے نہیں۔
   - **اونچا درجہ، زیادہ ثبوت:** اونچے درجے پر [ذیلی مرکز 8-B — منصفانہ حصہ واپس دینا](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) کا مضبوط ثبوت اور زیادہ بار جانچ ضروری ہے۔
   - **بڑھنے پر نئی درجہ بندی:** دوسروں کا انحصار بڑھے تو اونچے درجے میں دوبارہ درجہ بندی اور تصدیق ہو۔

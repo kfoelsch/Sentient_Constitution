@@ -27,20 +27,20 @@
   - [§7 สายการยกระดับ ขีดความสามารถ และการสืบทอดฉุกเฉิน](#7-escalation-chain-capacity-and-emergency-succession) (*สายที่กำหนดเวลาพลาดดำเนินตามจนวินิจฉัย*).
 - องค์ประกอบสี่ส่วน: **ความทันเวลา** (การบังคับใช้ทั่วระบบ) **การมีส่วนร่วม** และ**การกำกับ** (รับเรื่องเข้าถึงได้และหมุดหมายเผยแพร่) เป้าหมายหลัก **ความรุ่งเรือง** และ**ความต่อเนื่อง**
 - อ่านประกอบ: กลุ่มการวัดความทันเวลา (*การแก้ไขทันเวลาและวินัยต้านล่าช้าและเส้นทางแก้ไข*);
-  - [ความมีสาระสำคัญ](definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-  - [การแก้ไขทันเวลา](definitions/accountability_and_redress.md#defa-s123-timely-resolution);
-  - [การครอบงำเส้นทางแก้ไข](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
-  - [ประสิทธิภาพรัฐธรรมนูญ](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
+  - [ความมีสาระสำคัญ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality);
+  - [การแก้ไขทันเวลา](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution);
+  - [การครอบงำเส้นทางแก้ไข](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways);
+  - [ประสิทธิภาพรัฐธรรมนูญ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 - ทางเข้าเจ้าหน้าที่ (ไม่ผูกพัน): บัตรขั้นต่อไป: [ความล่าช้า](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">นิยาม (O · M · A · C)</span></strong></summary>
 
-- [การแก้ไขทันเวลา](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [ความมีสาระสำคัญ](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [การครอบงำเส้นทางแก้ไข](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [ประสิทธิภาพรัฐธรรมนูญ](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-c)
+- [การแก้ไขทันเวลา](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
+- [ความมีสาระสำคัญ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [การครอบงำเส้นทางแก้ไข](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [ประสิทธิภาพรัฐธรรมนูญ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-c)
 
 </details>
 

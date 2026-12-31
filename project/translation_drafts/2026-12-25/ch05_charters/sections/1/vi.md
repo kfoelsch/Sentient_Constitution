@@ -26,7 +26,7 @@
 
 Ba chương hoạt động thành một chuỗi:
 
-- nêu Bên được Thành lập tuyên bố làm gì và ai có thể giữ mỗi vị trí khi bên đó hành động ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- nêu Bên được Thành lập tuyên bố làm gì và ai có thể giữ mỗi vị trí khi bên đó hành động ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - nêu cách giữ các vị trí này tách biệt ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - chứng nhận một Hệ thống và riêng một Tổ chức, mỗi việc là một hành vi ràng buộc sử dụng các vị trí. Kết quả được gửi lại Điều lệ Hệ thống hoặc Tổ chức. ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

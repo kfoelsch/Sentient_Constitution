@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [インスタンス化への同意](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [インスタンス化への同意](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@
   - ケア、エネルギー、計算資源、住居、教育を含め、各者の必要に応じて権利の下限を満たす方法。
   - 創出者が失敗または撤退しても支援を継続し、創出された者が生存や稼働を創出者に依存しない方法。
   - 価値観と能力がどう形成され、誰が独立して代表するか。
-- 審査者:創出者の[実質的支配線](definitions/governance_architecture.md#defa-s48-material-control-line)の外にあり、第15章（基準、経路指定および審理機関の事件）により案件を扱う機関が任命する。決定はそこで争うことができる。
+- 審査者:創出者の[実質的支配線](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)の外にあり、第15章（基準、経路指定および審理機関の事件）により案件を扱う機関が任命する。決定はそこで争うことができる。
 - 審査の考慮事項:創出される者の権利、支援、独立性のみを考慮し、要件を満たす計画を承認しなければならない。誰の投票についても予測、質問、評価をしてはならず、政治的均衡を守るために創出を制限してはならない。

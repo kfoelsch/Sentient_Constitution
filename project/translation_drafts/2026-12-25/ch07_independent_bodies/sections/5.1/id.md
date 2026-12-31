@@ -13,7 +13,7 @@ Setiap Badan Independen menerbitkan kapasitas kerjanya dengan ketentuan berikut.
 
 - **Yang diterbitkan:**
   - **Angka kapasitas:** pekerjaan masuk, pekerjaan dalam proses, staf, dan waktu yang digunakan dibandingkan tenggat diterbitkan otomatis saat catatan kerja berubah, tanpa keputusan untuk menerbitkannya, dan digunakan apa adanya untuk pengendalian proses statistik;
-  - **Ambang kapasitas:** [ambang kapasitas](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) adalah tingkat angka yang jika dilampaui membuat badan tidak lagi mampu bekerja sesuai tenggat dan standarnya; dan
+  - **Ambang kapasitas:** [ambang kapasitas](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) adalah tingkat angka yang jika dilampaui membuat badan tidak lagi mampu bekerja sesuai tenggat dan standarnya; dan
   - **Ambang siaga bawah:** tingkat yang ditetapkan cukup jauh di bawah ambang kapasitas agar lonjakan atau serah terima tidak mulai dan berhenti karena perubahan kecil.
 - **Cara penetapannya:**
   - **Metode terbitan:** kedua ambang ditetapkan dengan metode terbitan dari angka badan sendiri, memakai metode [Subinti 2-A — Pemantauan Proses dan Pengendalian Proses Statistik](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control);

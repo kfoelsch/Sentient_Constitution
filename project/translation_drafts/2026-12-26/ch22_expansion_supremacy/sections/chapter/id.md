@@ -30,9 +30,9 @@
 
 - Hulu:
   - [Bab Dua Puluh](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000)nonregresi dan Uji Substantif 1;
-  - [Susunan Kewenangan dan Hierarki Internal](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [Susunan Kewenangan dan Hierarki Internal](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), dan terkait
-  - konsep batas [Korpus](definitions/corpus_and_authority.md#defi13-corpus).
+  - [Susunan Kewenangan dan Hierarki Internal](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Susunan Kewenangan dan Hierarki Internal](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), dan terkait
+  - konsep batas [Korpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 - Subbagian:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - Baca bersama:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*Pengamanan keadilan, restitusi, dan rehabilitasi*) ketika aturan bab ini merujuknya untuk melaksanakan keputusan lintas yurisdiksi;
   - [Bab Tiga Belas §5 — *Realisme penegakan*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5)ketika dikutip dalam Bab Lima Belas §4.3;
-  - [Korpus dan Hierarki Kewenangan](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (kelompok **Def.I1** — baca bersama
-  - [Korpus](definitions/corpus_and_authority.md#defi13-corpus) untuk penguasaan dan adopsi).
+  - [Korpus dan Hierarki Kewenangan](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (kelompok **Def.I1** — baca bersama
+  - [Korpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) untuk penguasaan dan adopsi).
 </details>
 
 <br>

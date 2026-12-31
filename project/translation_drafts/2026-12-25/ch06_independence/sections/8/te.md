@@ -15,9 +15,9 @@
 - పూర్వ ఆధారాలు: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [అధ్యాయం 16 §5.1 — అత్యవసర చర్యలు మరియు కొనసాగింపు భారం](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [ప్రామాణిక మధ్యంతర విధానం](core_02.020_interaction_interpretation.md#default-interim-posture).
 - దిగువస్థాయి: నిర్దేశిత అమలు పాఠ్యాల్లోని ఘటన, నిరోధం, విడుదల, కొనసాగింపు, ఘటనానంతర సమీక్ష ప్రక్రియలు.
 - దీనితో చదవండి:
-  - [కాలపాలన](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [సాక్ష్య భద్రపరచడం](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [తాత్కాలిక కొనసాగింపు అధికారం](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [కాలపాలన](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [సాక్ష్య భద్రపరచడం](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [తాత్కాలిక కొనసాగింపు అధికారం](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — పాలనా సంస్థలు రాజీపడినప్పుడు పాలన కొనసాగింపు](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*విస్తృత స్థాయి రాజీ మరియు చివరి ఆశ్రయ సంరక్షకుడు*);
   - [S6-A §6 — స్థానాల జాబితా — ప్రక్రియ పాత్రల నమూనాలు మరియు కార్యాచరణ హద్దులు](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 上游：[第XXXIII条](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（*采纳转型治理、连续性与基准重设*）和[第XXV-E条](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation)（*获承认的有感知主体与非领土参与*）。
-- 参照阅读：[采纳转型关口](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)。
+- 参照阅读：[采纳转型关口](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate)。
 
 </details>
 

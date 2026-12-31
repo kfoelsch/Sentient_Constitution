@@ -14,7 +14,7 @@
 - பின்தொடர்வு: ஆட்சிப் பங்கேற்பும் நிலையும் இவற்றில்
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status); அடிப்படை அரசியலமைப்புத் தேர்வு மற்றும் பங்குதாரர் முறை இவற்றில்
-  - [Chapter Three — Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) மற்றும் தொடர்புடைய
+  - [Chapter Three — Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) மற்றும் தொடர்புடைய
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) பதிவுகள் செயல்பாட்டு உரையின் வழிகளாக;
   - **பதினான்காம் அத்தியாயம்** (*அரசியலமைப்புக்கு எதிரான தவறான நடத்தை*) தகுதிபெறும் **மீறல் அச்சு இடம் 7, 8 அல்லது 9** கண்டறிதல்களில் **இறுதி அரசியலமைப்பு எதிர்ப்பு நடத்தை வகைநிர்ணயம் (ACMD)** மற்றும் இத்துணைப்பிரிவின் **அரசியலமைப்பு எதிர்ப்பு நடத்தை — ஈடுசெய்தல் முன்நிபந்தனை** உடன் இணைந்த உரிய நடைமுறைப் பாதுகாப்புகள்.
 - உடன் வாசிக்கவும்:

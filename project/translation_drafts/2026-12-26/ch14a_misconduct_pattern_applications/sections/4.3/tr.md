@@ -22,11 +22,11 @@
   - Konu yönlendirmesi (zorunlu birlikte okuma): [Bölüm On İki §4.5 Özel kısıtlamalar](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*İtiraz yolu veya bilgi alanı boğması için Soru 3 kontrollü yol kilidi yönlendirmesi — yalnız genel kilitler*).
   - Şunlarla okuyun:
     - **Bilgi alanı ve bütünlük:**
-      - [Bilgi Alanı](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [Bilgisel Bütünlük](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [Bilgi Alanı](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [Bilgisel Bütünlük](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **Hakikat, şeffaflık ve tanımlar:**
-      - [Hakikat (Anayasal Kısıt)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) ve
-      - [Şeffaflık](definitions/transparency_and_audit.md#defo17-transparency) —
+      - [Hakikat (Anayasal Kısıt)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) ve
+      - [Şeffaflık](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) —
       - **Üçüncü Bölüm**.
 - **Haklar ve uygulama bağlamı:**
   - Haklar ve doğrulama: **Dördüncü Bölümde** [XI-B Maddesi: Olağan İfade](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) ve [XVIII Maddesi: Denetim, Şeffaflık ve Bağımsız Doğrulama](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification). Bunlar nitelendirme incelemesini taşımadan Haklar Tabanlarını ve doğrulama kurallarını sağlar.
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
 
-- [Bilgisel Bütünlük](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [Bilgi Alanı](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [Hakikat (Anayasal Kısıt)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [Şeffaflık](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Bilgisel Bütünlük](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [Bilgi Alanı](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [Hakikat (Anayasal Kısıt)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Şeffaflık](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@ Bu araçlar şu **bilgi alanı** yollarına yük bindirdiğinde kapsamdadır:
 Davranış yalnız aşağıdaki esaslı etkilerden birine sahipse kapsamdadır:
 
 - **Bütünlük ve açıklık:**
-  - **[Bilgisel Bütünlük](definitions/truth_and_publication.md#defo21-epistemic-integrity)** veya **[Hakikat](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)** koşullarını aşındırma.
+  - **[Bilgisel Bütünlük](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)** veya **[Hakikat](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)** koşullarını aşındırma.
   - Karar için önemli açıklığı hacim veya belirsizlik altında gömme.
 - **İtiraz ve düzeltme:**
   - Esaslı iddiaların nüfus ölçeğinde pratik itiraz edilebilirliğini ortadan kaldırma.
@@ -83,7 +83,7 @@ Davranış yalnız aşağıdaki esaslı etkilerden birine sahipse kapsamdadır:
 - **Spam, boğma ve ikame:**
   - İnsan moderasyonunu, olgu kontrolünü veya denetimi tüketmek için tasarlanan yapay söylem ya da spam.
   - Yönetişim bildirimi, anayasal yayımlama veya Haklar Tabanı iletişiminde kullanılan kanalları boğma.
-  - Kararla ilgili açıklığı hacim, biçimlendirme veya dikkati ele geçirmeyle değiştirerek esaslı **[Şeffaflık](definitions/transparency_and_audit.md#defo17-transparency)** yükümlülüklerini boşa çıkarma.
+  - Kararla ilgili açıklığı hacim, biçimlendirme veya dikkati ele geçirmeyle değiştirerek esaslı **[Şeffaflık](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)** yükümlülüklerini boşa çıkarma.
 
 **İstisnalar.** Bu alt bölüm aşağıdakileri bilgi alanını boğma say**maz**:
 

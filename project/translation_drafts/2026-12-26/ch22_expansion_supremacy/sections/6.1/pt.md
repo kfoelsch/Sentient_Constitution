@@ -12,7 +12,7 @@
 
 - Referências anteriores: [§6](#6-disputes-involving-external-legal-orders) enquadramento de disputas externas.
 - Referências posteriores: [§6.2](#62-preserved-internal-review-pathways) quando o processo externo for lento ou inadequado.
-- Leia junto com: obrigações de Verdade e auditabilidade em [Subnúcleos 3-A a 3-C](subcore_03.010_definition_structure.md), [Preservação de Evidências](definitions/transparency_and_audit.md#defo13-evidence-preservation) e [Capítulo Quatro](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), conforme aplicáveis à preservação de registros.
+- Leia junto com: obrigações de Verdade e auditabilidade em [Subnúcleos 3-A a 3-C](subcore_03.010_definition_structure.md), [Preservação de Evidências](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) e [Capítulo Quatro](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), conforme aplicáveis à preservação de registros.
 </details>
 
 <br>

@@ -26,7 +26,7 @@
 
 สามบททำงานเป็นสายเดียวกัน:
 
-- ระบุว่าฝ่ายที่จัดตั้งอ้างว่าทำอะไรและใครดำรงแต่ละตำแหน่งได้เมื่อดำเนินงาน ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- ระบุว่าฝ่ายที่จัดตั้งอ้างว่าทำอะไรและใครดำรงแต่ละตำแหน่งได้เมื่อดำเนินงาน ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - ระบุว่าต้องแยกตำแหน่งเหล่านี้อย่างไร ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - รับรองระบบและแยกต่างหากสำหรับสถาบัน แต่ละอย่างเป็นการกระทำผูกพันหนึ่งครั้งที่ใช้ตำแหน่งเหล่านี้ แล้วส่งผลกลับไปยังธรรมนูญระบบหรือสถาบัน ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

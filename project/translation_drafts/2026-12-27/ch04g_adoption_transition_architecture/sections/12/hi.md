@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">स्रोत</span></strong></summary>
 
 - मूल स्रोत: [अनुच्छेद XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), [अनुच्छेद XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), and [अनुच्छेद XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
-- साथ पढ़ें: [§11 अधिकार तल प्राप्ति अभिलेख](#11-rights-floor-attainment-ledger) and [प्रतिबंध अभिलेख](definitions/adoption_and_transition.md#defc-i45-restraint-record).
+- साथ पढ़ें: [§11 अधिकार तल प्राप्ति अभिलेख](#11-rights-floor-attainment-ledger) and [प्रतिबंध अभिलेख](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record).
 
 </details>
 

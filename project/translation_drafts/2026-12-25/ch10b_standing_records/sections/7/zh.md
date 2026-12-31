@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*论坛可开启、更新、纠正或搁置*);
   - **定义和证据:**
     - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*记录、核实和可追溯性*);
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*证据保管链*).
+    - [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*证据保管链*).
 - - 四要素：**问责**（每次录入有指定责任人）；**监督**（任何一方不核实自身主张）。主要目标为**繁荣**与**延续**。
 - 结合阅读:
   - **系统和机构章程:**
-    - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) and
-    - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*章程角色图指定开启授权者和保管者的已公布范围文件*);
+    - [*System Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) and
+    - [*Institutional Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*章程角色图指定开启授权者和保管者的已公布范围文件*);
     - [章 5 §6 章程角色图与地位记录保管](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6**（*系统和机构章程内容、审查与设立模板*）——地位记录保管栏；
   - **席位和角色图:**

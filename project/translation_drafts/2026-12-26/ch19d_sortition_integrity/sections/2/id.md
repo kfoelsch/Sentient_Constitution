@@ -25,9 +25,9 @@ Sortisi melindungi dari penguasaan hanya selama undian dapat diverifikasi dan an
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dimuat berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): kegagalan seleksi, manipulasi, dan penguasaan dapat digugat;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): undian dan aturannya dapat diaudit;
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): setiap makhluk berperasaan yang memenuhi syarat dapat terpilih dengan dukungan untuk bertugas;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): kegagalan seleksi, manipulasi, dan penguasaan dapat digugat;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): undian dan aturannya dapat diaudit;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): setiap makhluk berperasaan yang memenuhi syarat dapat terpilih dengan dukungan untuk bertugas;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): badan yang dipilih lewat undian melayani komunitas, bukan patron;
     - [Kesinambungan](core_00.000_preamble.md#continuity): aturan rotasi dan penggantian mencegah badan mengakar;

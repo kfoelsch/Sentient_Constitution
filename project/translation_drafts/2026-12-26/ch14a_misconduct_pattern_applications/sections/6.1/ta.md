@@ -29,14 +29,14 @@
   - [§8](#8-obstruction-of-accountability-criteria-interaction) பொதுவான தொடர்புக்காக **பொறுப்பேற்பைத் தடுத்தல்** அளவுகோல் தொடர்பு.
 - இவற்றுடன் படிக்கவும்:
   - **பொறுப்பேற்பும் தணிக்கையும்:**
-    - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability),
-    - [தணிக்கைத் திறன்](definitions/transparency_and_audit.md#defo11-auditability),
+    - [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [தணிக்கைத் திறன்](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **ஊக்கங்களும் அறிக்கையிடலும்:**
-    - [ஊக்கங்கள் சீரமைப்பு](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [பாதுகாக்கப்பட்ட அறிக்கையிடலுக்குப் பழிவாங்கலும் அணுகல் இடையூறும்](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference),
+    - [ஊக்கங்கள் சீரமைப்பு](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [பாதுகாக்கப்பட்ட அறிக்கையிடலுக்குப் பழிவாங்கலும் அணுகல் இடையூறும்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference),
   - **கைப்பற்றலும் உண்மையும்:**
-    - [அமைப்புக் கைப்பற்றல்](definitions/capture_and_resistance.md#defc-s102-system-capture), மற்றும்
-    - [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint);
+    - [அமைப்புக் கைப்பற்றல்](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture), மற்றும்
+    - [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint);
   - **பொருந்தாத வெகுமதிகள்:**
     - [பன்னிரண்டாம் அத்தியாயம் §4.4.2 பொருந்தாத வெகுமதிகள்](core_12.000_violation_consequences.md#442-misaligned-rewards) (12.000 §4.4.2), உட்பட்டு
     - [உறுப்பு XXXIII-A](core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) (*படிப்படியான ஏற்பும் உரிமைத் தளத் தொடர்ச்சியும்*) ஏற்பு மாற்றக் காலத்தில் ஊக்க ஒத்திசைவுக்கான விலக்கு.
@@ -46,12 +46,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [தணிக்கைத் திறன்](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [ஊக்கங்கள் சீரமைப்பு](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [பாதுகாக்கப்பட்ட அறிக்கையிடலுக்குப் பழிவாங்கலும் அணுகல் இடையூறும்](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [O](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [M](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
-- [அமைப்புக் கைப்பற்றல்](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
-- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [தணிக்கைத் திறன்](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [ஊக்கங்கள் சீரமைப்பு](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [பாதுகாக்கப்பட்ட அறிக்கையிடலுக்குப் பழிவாங்கலும் அணுகல் இடையூறும்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
+- [அமைப்புக் கைப்பற்றல்](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
+- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

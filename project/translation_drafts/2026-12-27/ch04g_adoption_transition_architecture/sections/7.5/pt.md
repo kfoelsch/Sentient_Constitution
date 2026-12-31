@@ -10,5 +10,5 @@
 
 Quando um sistema ou propriedade legada materialmente não conforme não pode tornar-se conforme ou seu responsável recusa cooperação:
 
-- **Reparação:** o adotante o encaminha a [Reparação de ativos](definitions/reopening_and_review.md#defc-i4-asset-remediation) conforme [Artigo XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Propriedade e sistemas não conformes e incentivos à entrega voluntária*); e
+- **Reparação:** o adotante o encaminha a [Reparação de ativos](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) conforme [Artigo XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Propriedade e sistemas não conformes e incentivos à entrega voluntária*); e
 - **Uso indevido:** o uso permanentemente anticonstitucional continua regido por [Artigo XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Uso anticonstitucional de propriedade e recursos*).

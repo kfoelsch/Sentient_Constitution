@@ -13,7 +13,7 @@
 - 上流の根拠: 原則, 章 2 · [§3 根本目的：ウェルビーイング](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) · [§4 安全](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 真実](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12 憲法上の衝突の解決](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§17 受託規律に基づく統治](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 </details>
 
-<strong><span style="color: #2563eb;">定義:</span></strong> [環境的前提条件](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+<strong><span style="color: #2563eb;">定義:</span></strong> [環境的前提条件](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 
 *第I条は地球を最優先にする権利の最低保障である。すべての感覚能力者にとって繁栄と継続が可能であるよう、地球の生命維持システムは保たれなければならない。*
 
@@ -29,4 +29,4 @@
 - **説明責任：** 環境危害の責任者は実質的損害と救済回避の試みについて答えなければならない。
 - **適時性:** 検出と救済において。
 
-第3章はこれらの条件を[環境的前提条件](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions)として定義する。その定義が状況に関係するとき、追跡可能な記録、独立検証、安定した定義、回避の防止についてサブコア3-Aから3-Cも適用される。
+第3章はこれらの条件を[環境的前提条件](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions)として定義する。その定義が状況に関係するとき、追跡可能な記録、独立検証、安定した定義、回避の防止についてサブコア3-Aから3-Cも適用される。

@@ -7,7 +7,7 @@
 
 #### 3.5 సిస్టమ్ చార్టర్ లేదా ఇన్‌స్టిట్యూషనల్ చార్టర్ గడువు ముగిసినప్పుడు
 
-కవర్ చేయబడిన వ్యవస్థ లేదా సంస్థ దానిని ప్రచురిస్తుంది [సిస్టమ్ చార్టర్](definitions/systems_institutions_charters.md#defc-s911-system-charter) లేదా [సంస్థాగత చార్టర్](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) ఈ షెడ్యూల్‌లో:
+కవర్ చేయబడిన వ్యవస్థ లేదా సంస్థ దానిని ప్రచురిస్తుంది [సిస్టమ్ చార్టర్](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) లేదా [సంస్థాగత చార్టర్](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) ఈ షెడ్యూల్‌లో:
 
 - **కొత్త వ్యవస్థ లేదా సంస్థ:** ఇది ప్రత్యక్ష ప్రసారం కావడానికి ముందు లేదా ఇతరులపై అధికారం చెలాయించడానికి ముందు.
 - **ఇప్పటికే పనిచేస్తున్నది:** దాని తదుపరి వర్గీకరణ సమీక్ష లేదా ధృవీకరణ వద్ద, లేదా రిజల్యూషన్ విండోలో అభ్యర్థన తర్వాత [§3.6 సిస్టమ్ చార్టర్ లేదా సంస్థాగత చార్టర్ లేకుంటే](#36-if-a-system-charter-or-institutional-charter-is-missing), ఏది ముందుగా వస్తుంది. ఇది చేసే వరకు ఇది డిఫాల్ట్‌గా ఉంటుంది.

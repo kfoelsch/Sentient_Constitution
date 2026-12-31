@@ -17,10 +17,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [Good Faith](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [Truth (Constitutional Constraint)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Privacy (Informational)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [Epistemic Integrity](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -31,12 +31,12 @@
 تحدد هذه المادة حرية النشر بحسن نية وحدودها:
 
 - **حرية النشر (بحسن نية):** يجوز للكائنات الواعية نشر المعلومات التي تعتقد بصورة معقولة أنها صحيحة وإبلاغها.
-  - يجب أن يستوفي النشر معيار [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) في **الفصل الثالث**.
+  - يجب أن يستوفي النشر معيار [Good Faith](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) في **الفصل الثالث**.
   - تظل **الصورة** القابلة للتعرف على صاحبها — بما في ذلك الصوت والتصوير الاصطناعي المنسوب إليه على نحو موثوق — خاضعة للأحكام الافتراضية في **Article IX-A** (*Self-Ownership of Likeness and Reputation*) ولاستثناء **الإبلاغ الواقعي** الوارد فيه.
   - يجب أن تحافظ ممارسة هذه الحرية على السلامة المعرفية، بما يشمل التمثيل الدقيق لعدم اليقين والقيود والسياق.
   - يجب أن تظل متسقة مع توقعات الشفافية والنزاهة في نصوص التنفيذ المعتمدة والمُدمجة بموجب [الفصل الثالث والعشرون](core_22.000_incorporation.md).
   - يجوز للكائنات الواعية مشاركة الملاحظات والأدلة والتفسيرات حسنة النية ما دامت لا تعرض الحالات الداخلية المستنتجة كأنها حقائق.
-- **الحدود (المجمعة):** يخضع النشر خارج هذه الحرية للقيود التالية [النشر والتواصل عالي التأثير](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · الحقيقة والسلامة المعرفية).
+- **الحدود (المجمعة):** يخضع النشر خارج هذه الحرية للقيود التالية [النشر والتواصل عالي التأثير](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · الحقيقة والسلامة المعرفية).
   - الصدق والتهور؛
   - البيانات المحمية وحدود الحالات الداخلية؛
   - واجهة الصورة؛

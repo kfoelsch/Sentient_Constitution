@@ -12,6 +12,6 @@
 
 O escritório revisa cada medida de resultado para detectar manipulação e divergência do indicador indireto.
 
-- **Revisão do indicador indireto:** revisa cada medida quanto à [divergência do indicador indireto](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), conforme o [Capítulo Dois §19.2 Indicadores indiretos convenientes e divergência](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence), em um ciclo publicado e sempre que um relato confiável sugerir que uma medida está sendo manipulada.
+- **Revisão do indicador indireto:** revisa cada medida quanto à [divergência do indicador indireto](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence), conforme o [Capítulo Dois §19.2 Indicadores indiretos convenientes e divergência](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence), em um ciclo publicado e sempre que um relato confiável sugerir que uma medida está sendo manipulada.
 - **Retirada quando falha:** uma medida que deixou de acompanhar seu resultado é substituída a partir do próximo ciclo de financiamento. As recompensas já obtidas sob ela permanecem válidas, salvo se um fórum constatar má conduta.
 - **Relatos bem-vindos:** qualquer ser senciente pode relatar a manipulação de uma medida, sob as proteções para os informantes no [Capítulo Sete §3 O que torna um órgão independente](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).

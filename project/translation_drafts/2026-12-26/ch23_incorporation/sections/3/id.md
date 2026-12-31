@@ -13,7 +13,7 @@
 - Hulu:
   - [§1](#1-purpose-role-and-scope) (*peran jembatan dan pemberlakuan dalam cakupan adopsi*);
   - [Bab Dua Puluh Satu](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000)(*rantai adopsi tercatat*);
-  - [**Korpus**](definitions/corpus_and_authority.md#defi13-corpus) (*daftar teks implementasi dan identitas korpus operatif*) dalam
+  - [**Korpus**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*daftar teks implementasi dan identitas korpus operatif*) dalam
   - [Bab Tiga](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 - Rujukan lanjutan: [§4 Perlindungan](#4-safeguards) (*aturan anti pergeseran dan anti pengelakan*); [§5 Kerangka Adopsi dan Cakupan Wewenang](#5-adoption-framing-and-scope-of-authority) (*kapan adopsi berlaku dan bagaimana dijelaskan*); berkas **teks implementasi** yang ditetapkan, dalam edisi terkunci; [evidence/](evidence) kaitan yang disebut dalam §3.4.
 - Baca bersama: [Subinti 3-A hingga 3-C](subcore_03.010_definition_structure.md) (*harapan ketertelusuran dan verifikasi yang mendukung disiplin kustodi*); [doc_architecture.md](doc_architecture.md) (*pemetaan dan metadata edisi tidak mengikat kecuali diadopsi*).

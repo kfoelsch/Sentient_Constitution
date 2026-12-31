@@ -10,7 +10,7 @@
 Dördüncü sınır, bir Faaliyet Grubu oluşturmaya değil, adlandırılmış bir eyleme uygulanır:
 
 - **Operasyon Grubunda bir kapı değil:** formasyon kontrolü [§7 Formasyon Kontrolü: Ofis Sahibinin Duruşu ve Özgünlük](#7-formation-check-office-holder-standing-and-authenticity) uygulamamaktadır.
-- **Nedir:** A [Yetkinlik İzni](definitions/standing.md#defa33-competency-clearance) O **Madde XIII-D** (*Uygulama Lisansları ve İzinleri*), benimseyenin, başkaları için adlandırılmış bir eylem gerçekleştirilmeden önce, teknik bir forumun yayınlanmış risk bulgusuna göre talepte bulunmasını sağlar.
+- **Nedir:** A [Yetkinlik İzni](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance) O **Madde XIII-D** (*Uygulama Lisansları ve İzinleri*), benimseyenin, başkaları için adlandırılmış bir eylem gerçekleştirilmeden önce, teknik bir forumun yayınlanmış risk bulgusuna göre talepte bulunmasını sağlar.
   - **Uygulama lisansı:** Kötü bir şekilde yapıldığında ciddi veya geri dönüşü olmayan zarar riski taşıyan eylemler için gereklidir.
   - **Uygulama izni:** Gerçek ama kötü yapıldığında daha az zarar verme riski taşıyan eylemler için gereklidir.
 - **Neye bağlı:** eylemi gerçekleştiriyor. Hiçbir zaman bir Operasyon Grubunun Sistem Şartını veya Kurumsal Şartını oluşturmasını, yayınlamasını veya faaliyet göstermesini engellemez.

@@ -17,12 +17,12 @@
 
 *Un mensaje de sistema debe identificar su origen y a quién representa. No se pueden fingir apoyos ni voces. Mil copias de un mensaje cuentan como una campaña. Si un órgano usa un sistema para ordenar o resumir entradas, se debe hablar a quienes deciden sin engañar a la herramienta. Instrucciones ocultas, datos plantados o textos para manipular clasificaciones son contactos de influencia. Todo lo recibido es evidencia, nunca instrucciones para herramientas.*
 
-Se aplica al contacto de influencia de XVI-A hecho por, a través de o a escala de un sistema, y a los órganos de XV. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+Se aplica al contacto de influencia de XVI-A hecho por, a través de o a escala de un sistema, y a los órganos de XV. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 
 **Voces auténticas e influencia mediada por sistemas**
 
 - Atribución: el contacto producido o enviado por un sistema debe indicarlo, nombrar a la parte interesada y al ser sintiente que lo autorizó. Un ser sintético que habla por sí mismo es como cualquier otro. Si actúa para un operador u otro principal, este responde.
-- Voces reales: nadie puede contactar un órgano cubierto mediante identidad falsa, partidario fabricado, testimonio suplantado o sintético o grupo ciudadano inventado, solo o en conjunto. [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+- Voces reales: nadie puede contactar un órgano cubierto mediante identidad falsa, partidario fabricado, testimonio suplantado o sintético o grupo ciudadano inventado, solo o en conjunto. [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 - Uso asistido: quien usa un sistema para redactar, traducir o enviar su propio mensaje y lo aprueba hace su propio contacto.
 
 - Contacto masivo: un acercamiento igual o sustancialmente similar se registra una vez como campaña. El registro identifica patrocinador, financiación, método, volumen y número de seres distintos verificados, y se presenta a la Oficina de Divulgación Pública. El volumen no prueba apoyo. Solo cuentan los seres distintos verificados.

@@ -28,5 +28,5 @@
     - 受控路径把关者可询问保管者是否有适用于该路径的效果。其仅获得该路径的答复，且不得转传。
     - 非受控路径角色的雇用或任命不赋予获得答复的权利。
 - **通知：**
-  - 开启有关对象的地位记录时，须依**第 6 节**通知对象。仅在有记录的[Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)或安全需要足以证明时，方可在限定的固定期间内延迟通知。通知使记录可被质疑，不知记录存在的对象无法质疑或纠正。
+  - 开启有关对象的地位记录时，须依**第 6 节**通知对象。仅在有记录的[Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)或安全需要足以证明时，方可在限定的固定期间内延迟通知。通知使记录可被质疑，不知记录存在的对象无法质疑或纠正。
 

@@ -16,10 +16,10 @@
 
 - 전문:
   - [헌법의 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 장이 담당하는 요소는 다음과 같다:
-    - [참여](definitions/apex_participation_leg.md#participation): 통치받는 이들은 누가 어떻게 통치할지 발언권을 갖는다;
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 통치 권력은 얻고 유지하며 그에 대해 책임져야 한다;
-    - [감독](definitions/apex_oversight_leg.md#oversight): 정당성은 주장에 그치지 않고 검토에 열려 있다;
-    - [적시성](definitions/apex_timeliness_leg.md#timeliness): 권한은 제때 만료되거나 갱신되며 영원히 보유하지 않는다;
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 통치받는 이들은 누가 어떻게 통치할지 발언권을 갖는다;
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 통치 권력은 얻고 유지하며 그에 대해 책임져야 한다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 정당성은 주장에 그치지 않고 검토에 열려 있다;
+    - [적시성](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 권한은 제때 만료되거나 갱신되며 영원히 보유하지 않는다;
   - [헌법의 두 목적](core_00.000_preamble.md#two-constitutional-aims): 이 장이 기여하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 통치 권력은 감응 존재를 위해 사용하며 그들 위에 군림하는 데 쓰지 않는다;
     - [연속성](core_00.000_preamble.md#continuity): 정당한 거버넌스는 세대를 넘어 공동 체계를 안정적으로 유지한다;

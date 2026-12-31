@@ -9,5 +9,5 @@
 
 ##### 4.7.1 フォーラム事件記録
 
-係属中の紛争に関するフォーラム自身のファイルは、[Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)で定義される[**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record)である。地位記録では**ない**。
+係属中の紛争に関するフォーラム自身のファイルは、[Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)で定義される[**forum case record**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)である。地位記録では**ない**。
 

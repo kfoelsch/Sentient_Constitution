@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents)（*最低内容、审查状态*）；
     - [§6.4](#64-versioning)（*版本管理*）；
   - **证据：**
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)（*证据保管链*）。
+    - [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)（*证据保管链*）。
 - 四要素：**问责**（每次录入有指定责任人）；**监督**（任何一方不核实自身主张）。主要目标为**繁荣**与**延续**。
 - 合读：
   - **证据与善意：**
     - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)（S3-C §7）（*核实席对记录者和当事人陈述适用的证据标准*）；
-    - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith)（*推定坦诚，并非准确*）；
+    - [Good Faith](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)（*推定坦诚，并非准确*）；
   - **质疑：**
-    - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability)和
+    - [Contestability](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)和
     - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)（*地位记录上的质疑在任何备案前记录并转送*）；
     - [Chapter Fifteen §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)（15.000 §5）（*地位记录到达论坛后的争议*）；
   - **时限与副本：**

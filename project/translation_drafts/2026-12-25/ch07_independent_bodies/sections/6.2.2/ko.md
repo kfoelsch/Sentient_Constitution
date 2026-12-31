@@ -11,7 +11,7 @@
 
 - **거부 또는 지연:** 거부하거나 기한을 놓치거나 공급을 중단 또는 저하한 보유자는 서면으로 이유를 밝힌다. 기관은 각 거부와 지연을 보유자의 이유와 함께 연례 보고서에 공개하고 [§6.4 감사와 이의 제기](#64-audit-and-challenge)의 경로에 따라 포럼에 회부할 수 있으며, 포럼은 정보 제공을 명할 수 있다.
 - **간섭으로 취급:** 기관이 점검 또는 평가하는 당사자의 거부나 지연은 적법하고 공개된 이유를 제시하지 않는 한 [§3.2 통제로부터의 독립](#32-independence-from-control)의 *행동 양상 증거*에 따른 간섭의 증거다. 개인이 [제XI-D조](core_04.020_rights_part_c.md#article-xi-d-right-of-silence)(*침묵권*)에 따라 침묵하는 것은 그러한 이유이며 간섭이 아니다. 기록, 로그, 의무 공개 자료는 계속 얻을 수 있다.
-- **방해:** 받을 권리가 있는 정보를 고의로 보류, 변경, 파괴, 지연하거나 기관이 보지 못하게 공급 경로를 끊는 것은 [방해](definitions/accountability_and_redress.md#defa-s116-obstruction)이며 책임자에게 법적 결과가 따른다.
+- **방해:** 받을 권리가 있는 정보를 고의로 보류, 변경, 파괴, 지연하거나 기관이 보지 못하게 공급 경로를 끊는 것은 [방해](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction)이며 책임자에게 법적 결과가 따른다.
 - **반헌법적 비위:** 기관의 점검을 무력화할 목적으로 알면서 한 방해나 독립기관을 눈멀게 하는 행동 양상의 일부는 [하위 기본법 14-A §8 책임성 방해와 기준의 상호작용](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction)에 따라 제14장(*반헌법적 비위 지정*) 기준으로 판단하여 반헌법적 비위일 수 있다.
 
 **절차로 추적:** 거부, 지연, 공급 단절은 한 사람의 악의보다 기관 간 협력 문제를 더 자주 가리키므로 절차로도 다룬다.

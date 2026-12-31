@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- Şununla okuyun: [Maddi Kontrol Çizgisi](definitions/governance_architecture.md#defa-s48-material-control-line); [Statü Kaydı](definitions/standing.md#defa312-standing-record).
+- Şununla okuyun: [Maddi Kontrol Çizgisi](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [Statü Kaydı](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyumluluk</span></strong></summary>
 
-- [Charter Rol Haritası](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [Sistem Şartı](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [Kurumsal Tüzük](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [Charter Rol Haritası](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [Sistem Şartı](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [Kurumsal Tüzük](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *Basit bir ifadeyle: Sistem Tüzüğü veya Kurumsal Tüzük, koltukların isimlerini aldığı yerdir. Kapsadığı eylemler için her koltuğa kimin sahip olabileceğine dair yayınlanmış bir liste taşır, dolayısıyla bir parti kendi pulunu seçemez. Neyin geçerli bir koltuk yerleşimi olarak sayılacağına ilişkin kurallar ALTINCI BÖLÜM'de kalacaktır. Daimi kayıtların güvende tutulması ayrı bir liste değildir: aynı haritadır.*
 
-Her Sistem Şartı veya Kurumsal Şart, bir [Charter Rol Haritası](definitions/systems_institutions_charters.md#defc-s92-charter-role-map): Her koltuğa kimin sahip olduğunu gösteren yayınlanmış bir liste. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) maddi olarak bağlayıcı eylemlerde bulunan ve ne isimlendirmesi gerektiğini söyleyen her benimseyen kişiden bunu gerektirir. Bu bölümde Sistem Şartının veya Kurumsal Şartın bununla ne yaptığı anlatılmaktadır.
+Her Sistem Şartı veya Kurumsal Şart, bir [Charter Rol Haritası](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map): Her koltuğa kimin sahip olduğunu gösteren yayınlanmış bir liste. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) maddi olarak bağlayıcı eylemlerde bulunan ve ne isimlendirmesi gerektiğini söyleyen her benimseyen kişiden bunu gerektirir. Bu bölümde Sistem Şartının veya Kurumsal Şartın bununla ne yaptığı anlatılmaktadır.

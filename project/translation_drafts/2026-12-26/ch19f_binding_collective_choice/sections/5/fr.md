@@ -29,9 +29,9 @@
 
 La charte du système ou institutionnelle qui gouverne renvoie aux règles de [§4 Decision-Resolution Requirements for Binding Stakeholder Choice](#4-decision-resolution-requirements-for-binding-stakeholder-choice) au lieu de les répéter :
 
-- **Ce qu’elle indique :** une [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) ou [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) indique la portée de son activité.
+- **Ce qu’elle indique :** une [System Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) ou [Institutional Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) indique la portée de son activité.
 - **Ce qu’elle indique par renvoi :** lorsque la portée d’admission Def.P2 s’applique, elle doit **renvoyer** aux règles publiées satisfaisant [§4 Decision-Resolution Requirements for Binding Stakeholder Choice](#4-decision-resolution-requirements-for-binding-stakeholder-choice) ([Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state), point 8).
 - **Ce qui reste ici :** la charte ne contient ni la séquence, ni le modèle de pondération, ni le registre des conflits de droits. Ils restent dans ce fichier et les définitions du chapitre trois qu’il nomme.
-- **Champ de renvoi :** le champ 9 de [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*Contenu, révision et modèle de formation des chartes du système et institutionnelles*) exige le [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer).
+- **Champ de renvoi :** le champ 9 de [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*Contenu, révision et modèle de formation des chartes du système et institutionnelles*) exige le [Charter Pointer](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer).
 
 <a id="6-related-rules-elsewhere"></a>

@@ -41,7 +41,7 @@
     - **憲法審議機関:** 意味、妥当性、構造的救済の問題を担当する。
 - **システムの問題は付託する**
   - **付託先:** 一つのシステムに属する構成要素の問題は、そのシステム自身の認証手続に送る。機関の手続には送らない。
-  - **主導審議機関にできること:** [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence)に従い、問題を付託し、裁定のために送り、または[freeze](definitions/accountability_and_redress.md#defa-s112-freeze)できる。
+  - **主導審議機関にできること:** [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence)に従い、問題を付託し、裁定のために送り、または[freeze](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze)できる。
     - **付託:** 該当する審議機関群に問題を渡す。
     - **裁定のための送付:** 他の審議機関に裁定問題として送り、回答を待つ。案件は主導審議機関に残る。
     - **停止:** 一時停止する。

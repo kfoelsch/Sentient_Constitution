@@ -19,7 +19,7 @@
 
 *Nói đơn giản, cách khiếu nại Hồ sơ Vị thế, điều có thể viện dẫn, việc diễn đàn được làm và nơi xử lý từng loại khiếu nại.*
 
-Khiếu nại Hồ sơ Vị thế là một [Vụ việc Rà soát](definitions/forums_and_routing.md#defa215-review-case). Hồ sơ có thể bị khiếu nại trước hay sau khi nộp như sau:
+Khiếu nại Hồ sơ Vị thế là một [Vụ việc Rà soát](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Hồ sơ có thể bị khiếu nại trước hay sau khi nộp như sau:
 
 - **Nêu khiếu nại:**
   - Khiếu nại nêu trên Hồ sơ Vị thế trước khi nộp vụ việc, gửi người lưu giữ, cơ quan mở hồ sơ hay bất kỳ văn phòng thể chế nào, được ghi vào hồ sơ, đánh dấu *đang khiếu nại* và người lưu giữ định tuyến theo [Tiểu lõi 10-B §8.3 Khiếu nại Hồ sơ Vị thế đã nhận](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record). Thời hạn theo cấp tại **Chương Mười sáu §5** (*Giải quyết kịp thời, các mức trọng yếu và kỷ luật chống trì hoãn*) tính từ lúc nhận và **hồ sơ vụ việc diễn đàn** được mở khi khiếu nại đến diễn đàn.

@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Metin bütünündeki yeri (bağlayıcı olmayan): dosya yapısı ve okuma kuralları</span></strong></summary>
 
-> Bu dosya Duyarlı Varlıklar Anayasasının bir parçasıdır. [On Yedinci Bölüm Meclisler](core_17.000_assemblies.md#chapter-seventeen-assemblies) bölümüne bağlı bir [alt çekirdek](definitions/corpus_and_authority.md#subcore) dosyasıdır ve o bölümle aynı güce sahiptir. Ana metin ve alt çekirdeğin geri kalanıyla tek metin olarak okunduğunda bağlayıcıdır. 17-A'yı izleyen Alt Çekirdek 17-B'dir. 27 Aralık 2026'da eklendi.
+> Bu dosya Duyarlı Varlıklar Anayasasının bir parçasıdır. [On Yedinci Bölüm Meclisler](core_17.000_assemblies.md#chapter-seventeen-assemblies) bölümüne bağlı bir [alt çekirdek](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) dosyasıdır ve o bölümle aynı güce sahiptir. Ana metin ve alt çekirdeğin geri kalanıyla tek metin olarak okunduğunda bağlayıcıdır. 17-A'yı izleyen Alt Çekirdek 17-B'dir. 27 Aralık 2026'da eklendi.
 >
 > **Önceki dayanaklar:** [On Yedinci Bölüm §3 Meclislerin Karar Verdikleri](core_17.000_assemblies.md#3-what-assemblies-decide) (*Bütçeyi kabul eder*); [Madde III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Hayatta kalma*).
 >

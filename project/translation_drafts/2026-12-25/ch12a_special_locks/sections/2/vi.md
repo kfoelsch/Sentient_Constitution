@@ -25,9 +25,9 @@ Hạn chế đặc biệt giới hạn quyền tiếp cận lối có kiểm so�
 
 - Lời nói đầu:
   - [Bộ bốn hiến pháp](core_00.000_preamble.md#constitutional-tetrad): các trụ cột tệp này thể hiện
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mỗi hạn chế chỉ gắn với kết luận đã xác minh và nêu điều gỡ bỏ;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): mỗi hạn chế được xem xét ngoài cơ quan mà nó bảo vệ tính toàn vẹn;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): không hạn chế nào cắt lời nói, việc được lắng nghe hay lối tranh nghị và khắc phục;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mỗi hạn chế chỉ gắn với kết luận đã xác minh và nêu điều gỡ bỏ;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): mỗi hạn chế được xem xét ngoài cơ quan mà nó bảo vệ tính toàn vẹn;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): không hạn chế nào cắt lời nói, việc được lắng nghe hay lối tranh nghị và khắc phục;
   - [Hai mục tiêu hiến pháp](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà tệp này phục vụ
     - [Phát triển hưng thịnh](core_00.000_preamble.md#flourishing): người phụ thuộc, bên liên quan và công chúng được bảo vệ khỏi cùng tổn hại tái diễn;
     - [Tính liên tục](core_00.000_preamble.md#continuity): đổi tên hay đại diện không thể vô hiệu hóa diễn đàn, chứng nhận hoặc lệnh giải thể;

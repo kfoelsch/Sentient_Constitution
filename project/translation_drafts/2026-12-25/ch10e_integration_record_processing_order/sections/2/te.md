@@ -25,9 +25,9 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైల్ వర్తించే స్తంభాలు:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ప్రతి ఫలితం ఆధారమైన రికార్డులు, నియమాలను పేర్కొంటుంది;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): అంతరాయం సమయంలో చేతితో చేసినవి సహా ప్రతి దశను సమీక్షకులు పరిశీలించవచ్చు;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): నిర్ధారిత దశలు ఆటోమేటిక్‌గా నడుస్తాయి, అంతరాయం గడువులను ఆపదు;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి ఫలితం ఆధారమైన రికార్డులు, నియమాలను పేర్కొంటుంది;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): అంతరాయం సమయంలో చేతితో చేసినవి సహా ప్రతి దశను సమీక్షకులు పరిశీలించవచ్చు;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): నిర్ధారిత దశలు ఆటోమేటిక్‌గా నడుస్తాయి, అంతరాయం గడువులను ఆపదు;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైల్ సేవించే రెండు లక్ష్యాలు:
     - [Flourishing](core_00.000_preamble.md#flourishing): పరిమిత మార్గం ఎందుకు తెరిచి లేదా మూసి ఉందో సంవేదనాశీలుడు తెలుసుకోవచ్చు;
     - [Continuity](core_00.000_preamble.md#continuity): సాంకేతికత విఫలమైనా నిర్ణయాలు అదే విధంగా కొనసాగుతాయి;

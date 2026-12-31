@@ -30,7 +30,7 @@ Esta subseção estabelece o que é público, o que permanece privado e como se 
 
 - **Seres prejudicados e outros protegidos:** o aviso não identifica o ser prejudicado nem denunciantes ou testemunhas protegidos, salvo escolha do próprio ser.
   - A escolha deve ser informada e livre de pressão do sujeito, fórum ou qualquer parte, e pode ser retirada para publicação posterior.
-  - Se o ser prejudicado não pode decidir, seu representante independente decide no melhor interesse dele sob [Padrão do melhor interesse](definitions/development_family_care.md#defp31-best-interest-standard).
+  - Se o ser prejudicado não pode decidir, seu representante independente decide no melhor interesse dele sob [Padrão do melhor interesse](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard).
   - O ser que escolhe ser identificado é nomeado como o ser prejudicado.
 - **Seres em desenvolvimento:** não se publica constatação contra um ser em desenvolvimento. Publica-se o aviso sobre o adulto, instituição ou sistema responsável.
 

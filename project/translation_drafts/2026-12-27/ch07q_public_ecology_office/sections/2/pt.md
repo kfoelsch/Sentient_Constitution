@@ -25,7 +25,7 @@ A restauração complementa de modo anticíclico a infraestrutura pesada. Pontes
 **Fundamentação:**
 
 - Preâmbulo:
-  - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): [Prestação de contas](definitions/apex_accountability_leg.md#accountability) and [Supervisão](definitions/apex_oversight_leg.md#oversight), pois condições e resultados ecológicos são medidos e auditados publicamente;
+  - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): [Prestação de contas](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight), pois condições e resultados ecológicos são medidos e auditados publicamente;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): [Continuidade](core_00.000_preamble.md#continuity) and [Florescimento](core_00.000_preamble.md#flourishing), pois sistemas vivos se recuperam e seres sencientes obtêm trabalho digno nas quedas;
 - Capítulo Dois:
   - [§4 Segurança](core_02.000_values_principles.md#4-safety-harm-constraint);

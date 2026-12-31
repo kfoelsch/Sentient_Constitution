@@ -11,19 +11,19 @@
 <summary><strong><span style="color: #2563eb;">Truy xuất</span></strong></summary>
 
 - Thượng nguồn
-  - [**Bộ văn bản**](definitions/corpus_and_authority.md#defi13-corpus) (*danh mục bộ văn bản thực thi và khuôn khổ lưu giữ*);
-  - [**Tính Trọng yếu**](definitions/materiality_and_scrutiny.md#defo-s16-materiality) và
-  - [**Tác động Trọng yếu**](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) trong
+  - [**Bộ văn bản**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*danh mục bộ văn bản thực thi và khuôn khổ lưu giữ*);
+  - [**Tính Trọng yếu**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) và
+  - [**Tác động Trọng yếu**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) trong
   - [Chương Ba](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*được dẫn tại §3*);
   - [Chương Hai](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (
-  - [**An toàn (Ràng buộc Hiến pháp)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [**Sự thật (Ràng buộc Hiến pháp)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), tính tương xứng, sự cần thiết, đánh giá hệ thống).
+  - [**An toàn (Ràng buộc Hiến pháp)**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [**Sự thật (Ràng buộc Hiến pháp)**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), tính tương xứng, sự cần thiết, đánh giá hệ thống).
 - Tham chiếu tiếp theo: [§3 Lưu giữ, Ấn bản và Hiệu lực Vận hành](#3-custody-editions-and-operative-effect) (*nội dung được thực thi, ấn bản cố định và người lưu giữ*); [§4 Biện pháp Bảo vệ](#4-safeguards) (*quy tắc chống trôi lệch và né tránh*); [§5 Khuôn khổ Thông qua và Phạm vi Thẩm quyền](#5-adoption-framing-and-scope-of-authority) (*cách mô tả việc thông qua và thẩm quyền tài phán*).
 - Đọc cùng:
   - [Chương Bốn](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*Ranh giới Diễn giải Mức sàn Quyền*);
-  - [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [Sự Tin cậy](definitions/stewardship_and_trust.md#defc41-trust), và
-  - [Tính Đáng tin cậy](definitions/stewardship_and_trust.md#defc43-trustworthiness) trong
+  - [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Sự Tin cậy](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust), và
+  - [Tính Đáng tin cậy](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) trong
   - [Chương Ba](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000);
   - [Chương Hai §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*thủ tục xung đột, không nhắc lại ở đây*);
   - [Tiểu lõi 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) và
@@ -42,11 +42,11 @@
 
 **Vai trò:** chương này làm cho tệp thực thi có hiệu lực. Khi việc thông qua hợp lệ:
 
-- Các tệp **văn bản thực thi** được liệt kê tại mục [**Bộ văn bản**](definitions/corpus_and_authority.md#defi13-corpus) trong [Chương Ba](core_03.000_definitions_home.md#chapter-three-foundational-definitions) ràng buộc như **văn bản thực thi có thẩm quyền** đối với nghĩa vụ mà chúng bao quát.
+- Các tệp **văn bản thực thi** được liệt kê tại mục [**Bộ văn bản**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) trong [Chương Ba](core_03.000_definitions_home.md#chapter-three-foundational-definitions) ràng buộc như **văn bản thực thi có thẩm quyền** đối với nghĩa vụ mà chúng bao quát.
 - Các tệp này nêu chi tiết việc thi hành Hiến pháp. Chúng được đọc theo **Chương Hai** và không thay thế Hiến pháp.
 - Gộp các tệp thành một tài liệu để đóng gói **không** thay đổi địa vị của chúng miễn là chúng vẫn trong danh mục đó.
 - Viện dẫn **Chương Hai Mươi Ba** hoặc tệp hợp nhập ở bất kỳ đâu trong các tập này chỉ đưa vào nghĩa vụ **đã thông qua** tương ứng, **khi áp dụng** và **trong phạm vi thông qua nêu rõ**.
-- [phần lõi phụ](definitions/corpus_and_authority.md#subcore) **không phải** văn bản thực thi. Đây là phần của Hiến pháp, ràng buộc mọi bên thông qua không cần hợp nhập riêng và được cố định theo cùng ấn bản với các chương mà nó thuộc về.
+- [phần lõi phụ](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) **không phải** văn bản thực thi. Đây là phần của Hiến pháp, ràng buộc mọi bên thông qua không cần hợp nhập riêng và được cố định theo cùng ấn bản với các chương mà nó thuộc về.
 
 **Phạm vi chương:** Chương gồm:
 

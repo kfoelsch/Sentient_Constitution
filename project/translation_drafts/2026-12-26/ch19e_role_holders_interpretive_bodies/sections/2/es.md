@@ -25,9 +25,9 @@ Quien ocupa un rol decide cómo se usa el poder. Si los criterios, vías de dest
 
 - Preámbulo:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): elementos que lleva este archivo:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): los titulares pueden ser destituidos por una vía publicada con debido proceso,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ningún bloque controla un organismo interpretativo en ciclos consecutivos,
-    - [Participation](definitions/apex_participation_leg.md#participation): cualquiera puede ver los requisitos del rol y si los cumple,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): los titulares pueden ser destituidos por una vía publicada con debido proceso,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ningún bloque controla un organismo interpretativo en ciclos consecutivos,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): cualquiera puede ver los requisitos del rol y si los cumple,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ambos objetivos:
     - [Flourishing](core_00.000_preamble.md#flourishing): los roles se cubren por mérito publicado, sin patronazgo,
     - [Continuity](core_00.000_preamble.md#continuity): la sucesión y rotación mantienen las instituciones activas e independientes de captura,

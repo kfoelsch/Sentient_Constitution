@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Ссылки</span></strong></summary>
 
 - Источник: [Оценка сертификации согласованности системы Подъядра 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- Читать вместе с: [Запись классификации системы](definitions/system_certification.md#defc-s83-system-classification-record).
+- Читать вместе с: [Запись классификации системы](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@
 Определите и запишите тип зависимости так:
 
 - **Используйте самую сильную выявленную зависимость:** рассмотрите нормальные, ухудшенные и состязательные условия. Учтите зависимость через цепочки, совместное действие систем и накопление по многим системам.
-- **Запишите его рядом с классом системы:** этот [Запись классификации системы](definitions/system_certification.md#defc-s83-system-classification-record) должна содержать оба результата. Буквы часто совпадают, но один результат никогда не заменяет другой. Например, очень крупный производитель может относиться к классу A только по риску, тогда как его покупатели зависят от него лишь на уровне Dep-L.
+- **Запишите его рядом с классом системы:** этот [Запись классификации системы](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) должна содержать оба результата. Буквы часто совпадают, но один результат никогда не заменяет другой. Например, очень крупный производитель может относиться к классу A только по риску, тогда как его покупатели зависят от него лишь на уровне Dep-L.
 - **Где используется:** тип зависимости помогает определить, кто отвечает за критическую систему ([Подъядро 9-A §6 Классификация как управляющего](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) и допустимы ли для компонента менее строгие обязанности ([CS-8.305 §7 Управление, раскрытие и оспаривание классификации](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

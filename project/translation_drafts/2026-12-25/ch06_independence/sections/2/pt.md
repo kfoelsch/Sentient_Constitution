@@ -23,8 +23,8 @@ Os exemplos não provam que algum sistema seja perfeito. Mostram que a ideia é 
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad) — Os componentes que este capítulo abrange:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): cada etapa do ato cabe a um posto que responde por ela;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): uma parte não pode iniciar, aprovar, registrar e julgar o mesmo ato.
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): cada etapa do ato cabe a um posto que responde por ela;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): uma parte não pode iniciar, aprovar, registrar e julgar o mesmo ato.
   - [Dois Objetivos Constitucionais](core_00.000_preamble.md#two-constitutional-aims) — Os dois fins a que serve este capítulo:
     - [Florescimento](core_00.000_preamble.md#flourishing): erros e mentiras são detectados antes de prejudicar seres sencientes;
     - [Continuidade](core_00.000_preamble.md#continuity): funções separadas dificultam a captura e a deterioração lenta.

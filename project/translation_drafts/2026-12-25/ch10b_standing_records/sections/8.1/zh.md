@@ -20,7 +20,7 @@
 
 **如何权衡陈述**
 
-- **善意与准确性。** 无相反迹象时，核实机关按陈述出于[Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith)理解，但善意涉及坦诚，准确性须按[Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)以佐证确立。
+- **善意与准确性。** 无相反迹象时，核实机关按陈述出于[Good Faith](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)理解，但善意涉及坦诚，准确性须按[Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)以佐证确立。
 - **有佐证的陈述。** 与同期日志、先前版本、审计或独立验证一致的陈述具有这些材料的权重。
 - **孤立陈述。** 单独陈述属于证明性陈述，本身不足以承担举证责任。主张者、对象、质疑者或其控制线内部门的陈述，就此而言属于自我证明。
 - **解释遗漏的陈述。** 若陈述解释记录为何保持原状，例如前任记录者说因未经核实而省略某项，则它证明当时的记录状态及当时未核实的内容。遗漏事实此后是否已核实，须由核实席依据现有材料回答。

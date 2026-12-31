@@ -19,7 +19,7 @@ Tak ada majelis, eksekutif, atau kantor pendapatan yang boleh:
 - **Merugikan yang dilindungi:**
   - **Memajaki kelangsungan hidup:** memungut pajak sehingga makhluk berindra berada di bawah batas [Pasal III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Kelangsungan Hidup*).
   - **Memajaki hak:** memajaki pemungutan suara, pencalonan, petisi, ibadah, ujaran, pertemuan damai, atau pengajuan perkara ke forum, atau mensyaratkan pembayaran pajak untuknya.
-  - **Memajaki identitas:** menetapkan pajak, tarif, atau keringanan menurut ciri yang dilindungi [Pasal VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiskriminasi*), termasuk [Kelas Substrat](definitions/sentience_and_personhood.md#substrate-class), atau pandangan atau afiliasi politik.
+  - **Memajaki identitas:** menetapkan pajak, tarif, atau keringanan menurut ciri yang dilindungi [Pasal VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiskriminasi*), termasuk [Kelas Substrat](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class), atau pandangan atau afiliasi politik.
   - **Melewati seratus persen:** merancang pajak dan penarikan manfaat sehingga memperoleh satu unit tambahan membuat makhluk berindra lebih buruk keadaannya.
 - **Menyembunyikan atau membelokkan sistem:**
   - **Pajak dan kesepakatan tersembunyi:**

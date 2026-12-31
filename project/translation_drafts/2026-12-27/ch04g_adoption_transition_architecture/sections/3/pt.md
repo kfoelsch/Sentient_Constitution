@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem: [Artigo XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Governança, continuidade e redefinição de referência na transição de adoção*) e [Artigo XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Seres sencientes reconhecidos e participação não territorial*).
-- Ler com: [Etapa da transição de adoção](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- Ler com: [Etapa da transição de adoção](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

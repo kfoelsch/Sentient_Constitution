@@ -24,7 +24,7 @@
 **زمان آغاز واگذاری:** واگذاری طبق قاعده خودکار آغاز می‌شود اگر نهاد:
 
 - **مهلت را از دست می‌دهد:** مهلت طبق [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) می‌گذرد و کار انجام نشده است؛
-- **از ظرفیت می‌گذرد:** از [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) منتشرشده عبور می‌کند و نه ذخیره خود و نه کارکنان قرضی طبق *نخست کمک دفتر پشتیبان* ظرفیت را به‌موقع بازمی‌گردانند؛
+- **از ظرفیت می‌گذرد:** از [capacity threshold](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) منتشرشده عبور می‌کند و نه ذخیره خود و نه کارکنان قرضی طبق *نخست کمک دفتر پشتیبان* ظرفیت را به‌موقع بازمی‌گردانند؛
 - **نمی‌تواند منصف باشد:** کناره‌گیری، تعارض یا ادعای معتبر تسخیر کسی را برای اقدام در موضوع باقی نمی‌گذارد؛ یا
 - **متوقف می‌شود:** پیش از اتمام کار منحل یا معلق می‌شود یا پذیرنده‌اش را با کناره‌گیری یا خروج از فدراسیون از دست می‌دهد.
 

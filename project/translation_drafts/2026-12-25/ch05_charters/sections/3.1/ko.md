@@ -7,11 +7,11 @@
 
 #### 3.1 누가 공개해야 하는가
 
-L급 이상 시스템은 [시스템 헌장](definitions/systems_institutions_charters.md#defc-s911-system-charter)을 공개하고 유지해야 한다. L급 이상 기관은 운영하는 시스템에 맞는 다음 헌장을 공개하고 유지해야 한다.
+L급 이상 시스템은 [시스템 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter)을 공개하고 유지해야 한다. L급 이상 기관은 운영하는 시스템에 맞는 다음 헌장을 공개하고 유지해야 한다.
 
 | 기관이 운영·수탁 관리·실질적으로 통제하는 대상 | 공개할 문서 |
 |---|---|
-| 시스템 헌장이 필요한 시스템이 정확히 하나 | 해당 시스템 헌장만 공개하고 두 번째 문서는 만들지 않는다. 기관을 수탁 관리자로 명시하고 [기관 헌장](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)도 겸한다. 한 문서가 둘 다 다룬다. |
+| 시스템 헌장이 필요한 시스템이 정확히 하나 | 해당 시스템 헌장만 공개하고 두 번째 문서는 만들지 않는다. 기관을 수탁 관리자로 명시하고 [기관 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)도 겸한다. 한 문서가 둘 다 다룬다. |
 | 해당 시스템이 둘 이상 | 기관 헌장을 공개한다. 해당 시스템에 유효한 시스템 헌장을 모두 포함하고 기관이 그 시스템들을 운영하는 이유를 밝힌다([§5 시스템·기관 헌장의 기재사항](#5-what-system-and-institutional-charters-must-state)). |
 | 해당 시스템 없음 | 기관 자체에 대해 [§5 시스템·기관 헌장의 기재사항](#5-what-system-and-institutional-charters-must-state)에서 요구하는 항목을 밝히는 기관 헌장. 포함할 시스템 헌장은 없다. |
 

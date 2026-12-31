@@ -22,11 +22,11 @@
   - தலைப்பு வழிமுறை (கூட்டுவாசிப்பு கட்டாயம்): [பன்னிரண்டாம் அத்தியாயம் §4.5 சிறப்புத் தடைகள்](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*எதிர்ப்புப் பாதை அல்லது தகவல் பரப்பு நிரப்புதலுக்கான கேள்வி 3 கட்டுப்பட்ட பாதைப் பூட்டு வழிமுறை, பொதுப் பூட்டுகள் மட்டும்*).
   - இவற்றுடன் படிக்கவும்:
     - **தகவல் பரப்பும் ஒருமைப்பாடும்:**
-      - [தகவல் பரப்பு](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [அறிவுசார் ஒருமைப்பாடு](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [தகவல் பரப்பு](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [அறிவுசார் ஒருமைப்பாடு](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **உண்மை, வெளிப்படைத்தன்மை மற்றும் வரையறைகள்:**
-      - [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), மற்றும்
-      - [வெளிப்படைத்தன்மை](definitions/transparency_and_audit.md#defo17-transparency) in
+      - [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), மற்றும்
+      - [வெளிப்படைத்தன்மை](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) in
       - **மூன்றாம் அத்தியாயம்**.
 - **உரிமைகள் மற்றும் செயலாக்கச் சூழல்:**
   - உரிமைகளும் சரிபார்ப்பும்: **நான்காம் அத்தியாயத்தின்** [உறுப்புரை XI-B: சாதாரண வெளிப்பாடு](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) மற்றும் [உறுப்புரை XVIII: தணிக்கை, வெளிப்படைத்தன்மை மற்றும் சுயாதீன சரிபார்ப்பு](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification). இவை வகைப்பாட்டு ஆய்வை இடமாற்றாமல் உரிமைக் குறைந்தபட்சங்களையும் சரிபார்ப்பு ஒழுங்கையும் அளிக்கின்றன.
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [அறிவுசார் ஒருமைப்பாடு](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [தகவல் பரப்பு](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [வெளிப்படைத்தன்மை](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [அறிவுசார் ஒருமைப்பாடு](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [தகவல் பரப்பு](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [வெளிப்படைத்தன்மை](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 பின்வரும் கணிசமான விளைவுகளில் ஒன்று இருந்தால் மட்டுமே நடத்தை வரம்புக்குள் வரும்.
 
 - **ஒருமைப்பாடும் தெளிவும்:**
-  - [**அறிவுசார் ஒருமைப்பாடு**](definitions/truth_and_publication.md#defo21-epistemic-integrity) அல்லது [**உண்மை**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) நிலைகளைச் சிதைத்தல்.
+  - [**அறிவுசார் ஒருமைப்பாடு**](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) அல்லது [**உண்மை**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) நிலைகளைச் சிதைத்தல்.
   - முடிவுக்குரிய தெளிவை அளவு அல்லது மறைபொருளின் கீழ் புதைத்தல்.
 - **எதிர்ப்பும் திருத்தமும்:**
   - மக்கள் அளவில் கணிசமான கூற்றுகளின் நடைமுறை எதிர்ப்புத் திறனைத் தோற்கடித்தல்.
@@ -83,7 +83,7 @@
 - **குப்பை, நிரப்புதல் மற்றும் மாற்றீடு:**
   - மனித மிதப்படுத்தல், உண்மைச் சரிபார்ப்பு அல்லது தணிக்கைத் திறனைத் தீர்க்க வடிவமைத்த செயற்கை உரையாடல் அல்லது குப்பை.
   - ஆட்சி அறிவிப்பு, அரசியலமைப்பு வெளியீடு அல்லது உரிமைக் குறைந்தபட்சத் தகவல் வழிகளை நிரப்புதல்.
-  - முடிவுக்குரிய தெளிவிற்குப் பதில் அளவு, வடிவமைப்பு அல்லது கவன ஈர்ப்பைப் பயன்படுத்தி [**வெளிப்படைத்தன்மை**](definitions/transparency_and_audit.md#defo17-transparency) கடமைகளைக் கணிசமாகத் தோற்கடித்தல்.
+  - முடிவுக்குரிய தெளிவிற்குப் பதில் அளவு, வடிவமைப்பு அல்லது கவன ஈர்ப்பைப் பயன்படுத்தி [**வெளிப்படைத்தன்மை**](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) கடமைகளைக் கணிசமாகத் தோற்கடித்தல்.
 
 **விலக்குகள்.** பின்வருவனவற்றை இத்துணைப்பிரிவு தகவல் பரப்பு நிரப்புதலாகக் **கருதாது**.
 

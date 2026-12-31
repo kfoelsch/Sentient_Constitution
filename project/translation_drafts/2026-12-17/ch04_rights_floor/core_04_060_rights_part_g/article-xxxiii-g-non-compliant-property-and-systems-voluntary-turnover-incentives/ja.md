@@ -20,11 +20,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 (O · M · A · C)</span></strong></summary>
 
-- [資産是正](definitions/reopening_and_review.md#defc-i4-asset-remediation) · [O](definitions/reopening_and_review.md#defc-i4-asset-remediation) · [M](definitions/reopening_and_review.md#asset-remediation-a) · [A](definitions/reopening_and_review.md#asset-remediation-a) · [C](definitions/reopening_and_review.md#asset-remediation-c)
-- [実質的公正](definitions/community_and_fairness.md#defp-s35-substantive-fairness) · [O](definitions/community_and_fairness.md#defp-s35-substantive-fairness) · [M](definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
-- [保護された通報](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [資産是正](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) · [O](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) · [M](definitions/subcore_03.continuity_reopening_and_review.md#asset-remediation-a) · [A](definitions/subcore_03.continuity_reopening_and_review.md#asset-remediation-a) · [C](definitions/subcore_03.continuity_reopening_and_review.md#asset-remediation-c)
+- [実質的公正](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#substantive-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#substantive-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#substantive-fairness-constitutional-c)
+- [保護された通報](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -36,13 +36,13 @@
 
 適法に所有または使用している物を、採用移行が恣意的に取り上げてはならない。ただし、章 10が記録上で違反を立証した後も、その資産を稼働させ続けることで既知の大規模な憲法違反が明らかに続く場合、所有権はその資産を保護しない。その場合、移行は被害を止める措置をとれるが、本条およびCI-4.275 §1から§3までの保護措置に従う場合に限る。 · [10-B 遵守、違反および適格性](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)
 
-第XXXIII-A条（「段階的採用と権利床の継続」）に基づく文書化された採用移行計画は、以下の保護措置に従う場合に限り、重大な不適合があるシステムまたは財産の迅速な是正を採用移行期間中のみ認めることができる。範囲、許容される措置、手続はCI-4.275 §1から§3に定める。 · [資産是正](definitions/reopening_and_review.md#defc-i4-asset-remediation)
+第XXXIII-A条（「段階的採用と権利床の継続」）に基づく文書化された採用移行計画は、以下の保護措置に従う場合に限り、重大な不適合があるシステムまたは財産の迅速な是正を採用移行期間中のみ認めることができる。範囲、許容される措置、手続はCI-4.275 §1から§3に定める。 · [資産是正](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation)
 
 採用移行の範囲内で行う剥奪措置またはインセンティブ計画は、次を満たさなければならない。
 
 - **必要性**と**比例性**を立証したうえで、最小制約・期限付き・審査可能な制約の原則に従うこと。
 - 措置と同時に通知および理由を示すこと。延期が厳密に必要な場合は、復旧・異議申立て期間内に通知と理由を回復すること（章 17§5）。実際に利用できる異議申立て経路も設けること。
-- 第VI-C条およびV-B条ならびに実質的公正に従い、**差別的**、**口実的**、**選択的**な執行を防ぐこと。 · [最小制限・期限付き・審査可能な制約原則](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 適時解決](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [実質的公正](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- 第VI-C条およびV-B条ならびに実質的公正に従い、**差別的**、**口実的**、**選択的**な執行を防ぐこと。 · [最小制限・期限付き・審査可能な制約原則](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 適時解決](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [実質的公正](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)
 
 剥奪または制限の主な効果が是正、返還、保存、将来の保護を超える場合、第XXIX-B条（「制限の下限」）が適用される。
 

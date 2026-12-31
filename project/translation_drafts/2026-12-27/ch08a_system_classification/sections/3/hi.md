@@ -13,10 +13,10 @@
 
 - पूर्ववर्ती: [उपखंड 8-B प्रणाली संरेखण प्रमाणन मूल्यांकन](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - इसके साथ पढ़ें:
-  - [जोखिम](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [शृंखलाबद्ध विफलता](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [महत्त्वपूर्ण प्रभाव](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); और
-  - [निर्भरता](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [जोखिम](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [शृंखलाबद्ध विफलता](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [महत्त्वपूर्ण प्रभाव](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); और
+  - [निर्भरता](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 

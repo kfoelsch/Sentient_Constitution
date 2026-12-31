@@ -16,7 +16,7 @@
 - خلاف ورزی کا نتیجہ تصدیق شدہ ہے؛
 - نتیجہ اب بھی کھلا ہے یا نقصان کی بامعنی اصلاح نہیں ہوئی؛
 - نتیجہ درج ذیل اقسام میں سے کسی کے تحت جان بوجھ کر یا ارادی عمل دکھاتا ہے؛ اور
-- اور عمل [اہمیت](definitions/materiality_and_scrutiny.md#defo-s16-materiality) کی تعریف کے مطابق اہم تھا۔
+- اور عمل [اہمیت](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) کی تعریف کے مطابق اہم تھا۔
 
 **شامل اعمال کی اقسام:**
 

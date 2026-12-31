@@ -16,7 +16,7 @@
 - 违规认定已经核实；
 - 违规认定仍未结案，或损害尚未得到实质修复；
 - 认定显示下列某类明知或故意行为；以及
-- 行为依[重大性](definitions/materiality_and_scrutiny.md#defo-s16-materiality)定义具有重大性。
+- 行为依[重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality)定义具有重大性。
 
 **计入的行为类型：**
 

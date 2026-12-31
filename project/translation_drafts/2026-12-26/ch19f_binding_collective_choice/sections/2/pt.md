@@ -26,9 +26,9 @@ Uma votação vinculante só é tão justa quanto suas regras. Se cada adotante 
 
 - Preâmbulo:
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): os pilares que este arquivo sustenta:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): toda escolha vinculante deixa um registro de resultado verificável;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): os resultados estão abertos à verificação independente;
-    - [Participação](definitions/apex_participation_leg.md#participation): os afetados são ouvidos antes de uma escolha vinculante;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): toda escolha vinculante deixa um registro de resultado verificável;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): os resultados estão abertos à verificação independente;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): os afetados são ouvidos antes de uma escolha vinculante;
   - [Dois objetivos constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos, servidos por este arquivo:
     - [Prosperidade](core_00.000_preamble.md#flourishing): os sintientes têm voz justa nas escolhas que os vinculam;
     - [Continuidade](core_00.000_preamble.md#continuity): disputas são resolvidas por processo em que todos os lados podem confiar;

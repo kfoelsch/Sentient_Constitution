@@ -29,9 +29,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
 
-- [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Protected Internal-State Boundary](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary) · [O](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary) · [M](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [A](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [C](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-c)
+- [Necessity](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Proportionality](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Protected Internal-State Boundary](definitions/subcore_03.continuity_privacy_and_information.md#defc23-protected-internal-state-boundary) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc23-protected-internal-state-boundary) · [M](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-c)
 
 </details>
 
@@ -62,4 +62,4 @@
 
 **या अनुच्छेदाबाहेर:**
 
-शिक्षा म्हणून हत्या निषिद्ध आहे. XXVI प्रमाणे हा अनुच्छेद त्यास परवानगी, समर्थन किंवा विस्तार देत नाही. XXIX-B व पुढील व्याख्येनुसार ती पूर्णतः निषिद्ध आहे [अपरिवर्तनीय वंचना](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure).
+शिक्षा म्हणून हत्या निषिद्ध आहे. XXVI प्रमाणे हा अनुच्छेद त्यास परवानगी, समर्थन किंवा विस्तार देत नाही. XXIX-B व पुढील व्याख्येनुसार ती पूर्णतः निषिद्ध आहे [अपरिवर्तनीय वंचना](definitions/subcore_03.accountability_force_and_coercion.md#defa44-irreversible-deprivation-measure).

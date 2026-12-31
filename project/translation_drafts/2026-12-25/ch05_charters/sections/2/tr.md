@@ -15,9 +15,9 @@ Sonraki sertifikasyon, statü ve forum incelemeleri izin verilen ve vaat edilen 
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad):
-    - [Katılım](definitions/apex_participation_leg.md#participation): Etkilenenler dayanmadan önce sınırları okuyabilir.
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): Her rolü adı belirtilen ve hesap veren bir görevli yürütür.
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): İnceleyenler yapılanı vaat edilenle karşılaştırabilir.
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): Etkilenenler dayanmadan önce sınırları okuyabilir.
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): Her rolü adı belirtilen ve hesap veren bir görevli yürütür.
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): İnceleyenler yapılanı vaat edilenle karşılaştırabilir.
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims):
     - [Gelişme](core_00.000_preamble.md#flourishing): Duyarlı varlıklar yayımlanan sınırlara uyan sistem ve kurumlara güvenebilir.
     - [Süreklilik](core_00.000_preamble.md#continuity): Yazılı sınırlar büyüyen sistem veya kurumu kapsamda tutar.

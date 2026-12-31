@@ -28,11 +28,11 @@
   - **人人可核查的抽签：**选举办公室依[子核心7-A 第8节 公开抽签](subcore_07.010_electoral_office.md#8-public-draws)使用公开随机源执行抽签。方法和输入须事先公布，使任何人均可复现结果。
 - **问责与代表：**
   - **任期问责：**抽签成员无需竞选更大机构的连任，机制须提供以下全部事项：
-    - 每位成员对每项[实质性约束行为](definitions/governance_architecture.md#defa-s33-materially-binding-act)的投票均记入行为记录；
+    - 每位成员对每项[实质性约束行为](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)的投票均记入行为记录；
     - 每位成员的行为由独立于更大机构的席位在任期结束时审查，审查须公布；以及
     - 依[子核心19-E 第3节 角色标准、任命标准与免职路径](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)可因正当事由免职。
   - **受影响类别：**若抽签使受重大影响的类别缺少[第XIV-A条](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation)（*利益相关者系统参与和代表*）对高影响决定所要求的代表路径，机制须通过额外分层、保留席位或其他公布路径补足。
-  - **常设议会中的接触：**更大机构作为常设议会时，[第4节 公布的诚信规则](#4-published-integrity-rules)的私下接触禁令适用于[利益当事方](definitions/governance_architecture.md#defa-s46-interested-party)的接触。授权共同体成员可以个人身份接触中签成员，接触须记入公开简报记录。[第XVI-A条](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries)（*影响接触与游说边界*）的其他底线均最严格适用。
+  - **常设议会中的接触：**更大机构作为常设议会时，[第4节 公布的诚信规则](#4-published-integrity-rules)的私下接触禁令适用于[利益当事方](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)的接触。授权共同体成员可以个人身份接触中签成员，接触须记入公开简报记录。[第XVI-A条](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries)（*影响接触与游说边界*）的其他底线均最严格适用。
 
 ---
 

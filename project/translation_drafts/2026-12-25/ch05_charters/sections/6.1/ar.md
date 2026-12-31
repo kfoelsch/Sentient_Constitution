@@ -7,14 +7,14 @@
 
 #### 6.1 ماهية المقاعد وسبب وجودها
 
-لكل [فعل ملزم مادياً](definitions/governance_architecture.md#defa-s33-materially-binding-act) أربع وظائف، ويفصل بينها [6 §3](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement):
+لكل [فعل ملزم مادياً](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) أربع وظائف، ويفصل بينها [6 §3](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement):
 
-- **[مقعد المبادرة](definitions/governance_architecture.md#defa-s32-initiating-seat):** يبدأ الفعل بطلبه أو اقتراحه أو تشغيله أو الادعاء به.
+- **[مقعد المبادرة](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat):** يبدأ الفعل بطلبه أو اقتراحه أو تشغيله أو الادعاء به.
 
-- **[مقعد التحقق أو الإجازة](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** يفحص الأدلة والسلطة، ثم يتحقق من الفعل أو يجيزه أو يضع له شروطاً أو يرفضه.
+- **[مقعد التحقق أو الإجازة](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat):** يفحص الأدلة والسلطة، ثم يتحقق من الفعل أو يجيزه أو يضع له شروطاً أو يرفضه.
 
-- **[مقعد السجل](definitions/governance_architecture.md#defa-s37-record-seat):** يحتفظ بالسجل الرسمي لما قرره مقعد التحقق أو الإجازة.
+- **[مقعد السجل](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat):** يحتفظ بالسجل الرسمي لما قرره مقعد التحقق أو الإجازة.
 
-- **[مقعد الاعتراض](definitions/governance_architecture.md#defa-s31-contest-seat):** ينظر في الطعن ويصححه أو يقيده أو يحيله إلى المسار المناسب.
+- **[مقعد الاعتراض](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat):** ينظر في الطعن ويصححه أو يقيده أو يحيله إلى المسار المناسب.
 
 وُجدت هذه المقاعد كيلا يستطيع طرف واحد طلب نتيجة، وفحص طلبه بنفسه، والتحكم بسجل ذلك الفحص، ثم الفصل في الطعن عليه أيضاً. والمقعد وظيفة في فعل واحد، لا مسمى وظيفياً؛ لذلك يجوز للكائن الواعي أو المكتب أو النظام نفسه شغل مقاعد مختلفة في أفعال مختلفة، لكن لا يجوز له الجمع بين مقعدين يحظر الفصل السادس جمعهما في الفعل نفسه. وتعين الخريطة شاغلاً مسمى لكل مقعد.

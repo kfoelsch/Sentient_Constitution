@@ -41,7 +41,7 @@ Mỗi lần chứng nhận đều đánh giá tám mục này theo [Tiểu lõi 
    - [Ràng buộc Nhất quán Thời gian của Tiểu lõi 8-B §4.3](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint) được áp dụng. Các chỉ số trước mắt, tuân thủ địa phương và hiệu quả ngắn hạn không đủ khi tác hại trung hoặc dài hạn có thể dự kiến đối với An toàn, Sự thật hay phúc lợi vẫn chưa được giải quyết. Cơ cấu trả thưởng cho kết quả ngắn hạn bằng cái giá đó là một phát hiện.
    - Nghĩa vụ thể chế về tính liêm chính của động lực vẫn thuộc **CI-4.215** (*Quản thủ nguồn lực và tính liêm chính của động lực*) và được dẫn chiếu mà không nhắc lại.
 5. **Bản đồ Chức vụ và lưu giữ:**
-   - [Bản đồ Chức vụ trong Điều lệ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) nêu các chức vụ tồn tại, được bổ nhiệm hoặc thay thế đúng như quy định và [độc lập](definitions/governance_architecture.md#independence) với thể chế đối với mọi Hồ sơ Chứng nhận Thể chế mà thể chế là đối tượng.
+   - [Bản đồ Chức vụ trong Điều lệ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) nêu các chức vụ tồn tại, được bổ nhiệm hoặc thay thế đúng như quy định và [độc lập](definitions/subcore_03.accountability_governance_architecture.md#independence) với thể chế đối với mọi Hồ sơ Chứng nhận Thể chế mà thể chế là đối tượng.
    - Tuyến độc lập có thể được sử dụng trên thực tế.
    - Một vị trí chưa được phân công, một chức vụ không hoạt động hoặc người lưu giữ hồ sơ nằm trong tuyến của chính thể chế là một phát hiện.
 6. **Hiệu lực của mỗi chứng nhận hệ thống được dẫn:**
@@ -54,7 +54,7 @@ Mỗi lần chứng nhận đều đánh giá tám mục này theo [Tiểu lõi 
        - ai thực sự chỉ đạo người giữ chức;
        - người giữ chức được trả lương và thăng chức vì điều gì;
        - người giữ chức đã làm gì có thể xác minh trong chức năng đó; và
-       - liệu bất kỳ ai, kể cả người giữ chức, đã thực hiện [báo cáo được bảo vệ](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) hoặc từ chối chỉ thị trái luật hay trái Hiến pháp ([Chương Hai §16.5 Nghĩa vụ chống lại](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) có bị phạt vì việc đó không.
+       - liệu bất kỳ ai, kể cả người giữ chức, đã thực hiện [báo cáo được bảo vệ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) hoặc từ chối chỉ thị trái luật hay trái Hiến pháp ([Chương Hai §16.5 Nghĩa vụ chống lại](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) có bị phạt vì việc đó không.
      - Nhân viên không giữ chức vụ thuộc diện không được kiểm tra riêng từng người. Kiểm tra biện pháp bảo vệ nhân viên ([Chương Năm §7.6 Kiểm tra biện pháp bảo vệ nhân viên](core_05.000_charters.md#76-staff-safeguards-check)) bao quát họ và các diễn đàn cũng kiểm tra nó theo hoạt động quan sát được. Nó hỏi liệu:
        - các quy tắc bổ nhiệm, trả lương, thăng chức và miễn nhiệm của thể chế có không tưởng thưởng việc làm trái mục đích đã nêu;
        - có tuyến báo cáo được bảo vệ và không nhân viên nào dùng tuyến đó hoặc từ chối chỉ thị trái luật hay trái Hiến pháp bị phạt; và

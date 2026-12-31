@@ -20,7 +20,7 @@
 **مثالی معاملات۔** اس خاندان میں چیلنج شامل ہیں:
 - ادارہ جاتی مینڈیٹ، اجازت شدہ عمل، یا سونپا ہوا فعل؛
 - نگرانی کے دائرے کی حدود اور اختیار شدہ دستاویزات کے تحت درجہ بندی؛
-- [ادارہ جاتی منشور](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) کا دائرہ، ادارہ جاتی منشور میں ترمیم کا اختیار، منشور اور رویے میں عدم مطابقت یا منشور کے دائرے سے باہر عمل؛
+- [ادارہ جاتی منشور](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) کا دائرہ، ادارہ جاتی منشور میں ترمیم کا اختیار، منشور اور رویے میں عدم مطابقت یا منشور کے دائرے سے باہر عمل؛
 - آیا ادارے نے **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*ادارہ جاتی ڈیزائن، اختیارات کی تقسیم اور اختیار کی تحویل*)، **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*درجہ بندی سے متعلق ادارہ جاتی فرائض*) اور متعلقہ سطحوں کے تحت اپنے ادارہ جاتی فرائض پورے کیے۔
 - مشترکہ دائرہ پار یا ادارہ پار معیارات کا مقامی نفاذ؛
 - وہ اعتماد کی سطح جو ایک اختیار کنندہ دوسرے کو دیتا ہے، جب پہلے کے اختیار کے تحت صاحبِ شعور اس پر اعتراض کرے اور دوسرا اختیار کنندہ نہ کرے ([باب سیزدہم §3.4 اختیار کرنے والوں اور اعتماد کی سطحوں میں دربان کی جانچ](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust))؛

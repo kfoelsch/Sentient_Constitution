@@ -17,9 +17,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definições (O · M · A · C)</span></strong></summary>
 
-- [Sentient Reconhecido](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-- [Proibição da Apatridia](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-- [Não Exclusão de Sentientes](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
+- [Sentient Reconhecido](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-c)
+- [Proibição da Apatridia](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Não Exclusão de Sentientes](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-c)
 
 </details>
 
@@ -27,7 +27,7 @@
 
 *Em termos simples: uma comunidade não precisa controlar território para adotar esta Constituição e reconhecer sentients. Onde quer que você viva ou qualquer que seja o substrato em que opera, deve haver um caminho real para reconhecimento, participação, contribuição, construção de status e acesso a reparações justas, sem que a geografia feche a porta.*
 
-Um [Sentient Reconhecido](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) é qualquer sentient reconhecido por um regime adotante — territorial, virtual ou federado — como titular da proteção básica do Piso de Direitos, de decisão de status e de vias de reparação nos termos desta Constituição, independentemente de localização física ou substrato.
+Um [Sentient Reconhecido](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) é qualquer sentient reconhecido por um regime adotante — territorial, virtual ou federado — como titular da proteção básica do Piso de Direitos, de decisão de status e de vias de reparação nos termos desta Constituição, independentemente de localização física ou substrato.
 
 **Participação virtual e independente da geografia:**
 
@@ -35,7 +35,7 @@ Um [Sentient Reconhecido](definitions/living_conditions_and_belonging.md#defp-s5
 - **Participar e contribuir de qualquer lugar:** Todo sentient reconhecido tem uma via real e independente da geografia para:
   - participar da vida comunitária não territorial, deliberação e associações voluntárias;
   - contribuir com trabalho, pesquisa, administração e conhecimento especializado, obtendo posição de contribuição e credenciais de competência conforme o **Artigo XXVIII** (*Status de Participação e de Status*); e
-  - acessar fóruns independentes e [Reparação e Remediação](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
+  - acessar fóruns independentes e [Reparação e Remediação](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation).
 
   Fronteiras físicas, cidadania de Estado externo, falta de residência física ou substrato não podem impedir um sentient de pedir reconhecimento, participar ou contribuir em uma comunidade adotante virtual ou não territorial.
 - **Participação não territorial versus franquia territorial local:** O reconhecimento garante posição no Piso de Direitos, vias de contribuição e participação comunitária não territorial. Quando o regime adotante também governa território físico (como terras, infraestrutura local ou residência física), pode vincular votação puramente local ou acolhimento físico a interesse local ou residência segundo o **Artigo X-B** (*Participação na Governança e Direito de Voto*) e o [Subcore 18-C Direito de Voto](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement), sem reduzir direitos básicos, crédito por contribuição ou participação não territorial de um sentient reconhecido.

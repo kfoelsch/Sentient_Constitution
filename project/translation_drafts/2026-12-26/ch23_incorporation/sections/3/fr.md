@@ -13,7 +13,7 @@
 - Références en amont :
   - [§1](#1-purpose-role-and-scope) (*rôle du lien et invocation dans la portée d’adoption*) ;
   - [Chapitre Vingt et un](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) (*chaîne d’adoption consignée*) ;
-  - [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) (*énumération des textes de mise en œuvre et identité du corpus opératoire*) au
+  - [**Corpus**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*énumération des textes de mise en œuvre et identité du corpus opératoire*) au
   - [Chapitre Trois](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 - Références en aval : [§4 Garanties](#4-safeguards) (*règles contre la dérive et le contournement*) ; [§5 Cadre d’adoption et portée de l’autorité](#5-adoption-framing-and-scope-of-authority) (*prise d’effet et description de l’adoption*) ; fichiers désignés de **texte de mise en œuvre**, dans leurs éditions fixées ; renvois à [evidence/](evidence) au §3.4.
 - À lire avec : [Sous-cœurs 3-A à 3-C](subcore_03.010_definition_structure.md) (*attentes de traçabilité et de vérification à l’appui de la garde*) ; [doc_architecture.md](doc_architecture.md) (*cartographie et métadonnées d’édition non contraignantes sauf adoption*).

@@ -25,7 +25,7 @@
 - **Ít hơn mỗi năm:** số không bao giờ vượt giới hạn và giảm mỗi năm đến khi tổng trong mức hệ sống phục hồi được, rồi duy trì trong mức đó.
 - **Giấy phép, không sở hữu:** phép hết hạn cuối kỳ nêu. Hội đồng có thể giảm số nhanh hơn theo chứng cứ và không nợ bồi thường cho người giữ.
 - **Không lách:** trả tiền giảm ở nơi khác không thay giấy phép và không vay phép từ năm sau.
- - **Điều không làm:** giấy phép không hợp pháp hóa hại bị Hiến pháp hay quy tắc hội đồng cấm, không giảm [Phần sức ép môi trường](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) của người giữ theo [Tiểu lõi 2-A §3.3 Sức ép môi trường](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) hay lớp hệ thống từ đó.
+ - **Điều không làm:** giấy phép không hợp pháp hóa hại bị Hiến pháp hay quy tắc hội đồng cấm, không giảm [Phần sức ép môi trường](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share) của người giữ theo [Tiểu lõi 2-A §3.3 Sức ép môi trường](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) hay lớp hệ thống từ đó.
 
 **Bán và dùng công bằng:**
 

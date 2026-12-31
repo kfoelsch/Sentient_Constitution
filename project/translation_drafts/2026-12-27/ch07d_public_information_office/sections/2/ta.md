@@ -30,9 +30,9 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பு நான்கிணை](core_00.000_preamble.md#constitutional-tetrad):
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): யாருடைய பணியை எண்கள் விவரிக்கின்றனவோ அவர்களின் கட்டுப்பாட்டுக்கு வெளியே அவை தயாரிக்கப்படுகின்றன;
-    - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): முறைகளையும் திருத்தங்களையும் சரிபார்க்கலாம்;
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): உணர்வுள்ள உயிர்களுக்கு ஒரே பொதுச் சான்று கிடைக்கிறது;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): யாருடைய பணியை எண்கள் விவரிக்கின்றனவோ அவர்களின் கட்டுப்பாட்டுக்கு வெளியே அவை தயாரிக்கப்படுகின்றன;
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): முறைகளையும் திருத்தங்களையும் சரிபார்க்கலாம்;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): உணர்வுள்ள உயிர்களுக்கு ஒரே பொதுச் சான்று கிடைக்கிறது;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): நிலைமைகள் மற்றும் மாற்றம் குறித்த சான்றுகள் செழிப்பு, தொடர்ச்சியை நாட உதவுகின்றன;
 - நான்காம் அத்தியாய உறுப்புரைகள்:
   - [உறுப்புரை II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*தரவு கையாளுதலும் பிணையச் சார்பும்*);

@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">本文の位置（非拘束的）：ファイル構造と読解規則</span></strong></summary>
 
-> 本ファイルは**センティエント憲法の一部**であり、[副本文](definitions/corpus_and_authority.md#subcore)として[第16章 場の類型、上申、適時の解決、支援](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)に付属する。同章と同じ効力を持ち、本文および副本文の残りと一つの文書として読んだ場合にのみ拘束力を持つ。これは**副本文16-A**である。2026-12-15に追加された。それまでは本ファイルの§3～§6は**CF-15.440**の§8、§11、§12、§15であった（*技術専門の場と専門部門*）。
+> 本ファイルは**センティエント憲法の一部**であり、[副本文](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)として[第16章 場の類型、上申、適時の解決、支援](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)に付属する。同章と同じ効力を持ち、本文および副本文の残りと一つの文書として読んだ場合にのみ拘束力を持つ。これは**副本文16-A**である。2026-12-15に追加された。それまでは本ファイルの§3～§6は**CF-15.440**の§8、§11、§12、§15であった（*技術専門の場と専門部門*）。
 >
 > **上流：** [第16章 §3.2 技術の場の領域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)。
 > **併読：** [第15章 §4 既定の場と主要な利害](core_15.000_forum.md#4-default-venue-and-primary-stakes)。

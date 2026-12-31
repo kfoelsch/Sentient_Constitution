@@ -24,7 +24,7 @@
 **Cuándo empieza:** el traspaso empieza automáticamente, por regla, cuando la institución:
 
 - **Incumple un plazo:** pasa un plazo de [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) sin completar el trabajo,
-- **Supera su capacidad:** excede su [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) publicado y ni su reserva ni el personal prestado pueden restaurarla a tiempo,
+- **Supera su capacidad:** excede su [capacity threshold](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) publicado y ni su reserva ni el personal prestado pueden restaurarla a tiempo,
 - **No puede actuar con justicia:** recusación, conflicto o captura alegada creíblemente deja a todos impedidos, o
 - **Cesa:** se disuelve, suspende o pierde su adoptante por retirada o salida de una federación antes de terminar.
 

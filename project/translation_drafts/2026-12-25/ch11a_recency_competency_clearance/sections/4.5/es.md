@@ -31,7 +31,7 @@
     - Señala una autorización cuando el hallazgo muestra daño real pero menor, como quemaduras químicas o infección en cosmetología o enfermedades transmitidas por alimentos en su manipulación.
 - **Las pruebas y la revisión:**
   - **Prueba de Carga evitable (nada más ligero los protege):**
-    - Una licencia o autorización supone un costo de cumplimiento para el sintiente que debe obtenerla, por lo que solo se sostiene si no constituye una [Carga evitable](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
+    - Una licencia o autorización supone un costo de cumplimiento para el sintiente que debe obtenerla, por lo que solo se sostiene si no constituye una [Carga evitable](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
     - La entidad que adopta el requisito demuestra, a partir del hallazgo de la Oficina de Riesgo Público, que es necesario y proporcional al daño señalado, pues la divulgación, el registro, un título protegido, un deber del operador anfitrión o empleador y la supervisión de aprendices no protegerían a quienes están en riesgo.
     - La prueba se aplica a cada acto listado y a cada nivel de práctica.
     - Cuanto menor sea el daño del hallazgo, más probable será que baste una medida más ligera.
@@ -72,7 +72,7 @@
     - Un aprendiz puede actuar bajo un supervisor que tenga la licencia o autorización.
     - No se prohíbe un acto de emergencia ni uno para el que no se pueda alcanzar a tiempo a un sintiente con licencia o autorización.
   - **Plazos y renovación:**
-    - La decisión sigue el plazo de [Artículo XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Resolución oportuna y mínimo contra las demoras*) y las tasas y esperas no pueden convertirse en barrera ([Carga evitable](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+    - La decisión sigue el plazo de [Artículo XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Resolución oportuna y mínimo contra las demoras*) y las tasas y esperas no pueden convertirse en barrera ([Carga evitable](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
     - En cada revisión el requisito continúa solo si la oficina renueva su hallazgo y se demuestra de nuevo que no hay carga evitable. Una revisión omitida se escala y no lo termina (*Revisión periódica* arriba). Se publican los resultados.
 
 **Salvaguardias:**

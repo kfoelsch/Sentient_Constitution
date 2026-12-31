@@ -25,9 +25,9 @@ Bir kurum çoğu zaman etkilediği herhangi bir duyarlı varlıktan daha güçl�
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın kapsadığı öğeler:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): kurum kontrol etmediği koltuklara hesap verir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): bağımsız forumlar incelemenin her bölümüne liderlik eder ve onu doğrular;
-    - [Katılım](definitions/apex_participation_leg.md#participation): etkilenen üyeler, çalışanlar, kullanıcılar ve topluluklar gerektiğinde anonim olarak kanıt sunar;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): kurum kontrol etmediği koltuklara hesap verir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): bağımsız forumlar incelemenin her bölümüne liderlik eder ve onu doğrular;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): etkilenen üyeler, çalışanlar, kullanıcılar ve topluluklar gerektiğinde anonim olarak kanıt sunar;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlıklar kurumun sertifikalı statüsüne güvenebilir;
     - [Süreklilik](core_00.000_preamble.md#continuity): kusurlar kurumun sistemlerine yayılmadan bulunur ve düzeltilir;

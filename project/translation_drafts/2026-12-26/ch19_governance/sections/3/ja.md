@@ -31,4 +31,4 @@
 
 <br>
 
-**統治権限**とは、本憲法の下で有感者に実質的な影響を及ぼす決定を行い、または執行する権力である。採択者が選び公表する[**文書化された正当性の仕組み**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)に基づかなければならない。
+**統治権限**とは、本憲法の下で有感者に実質的な影響を及ぼす決定を行い、または執行する権力である。採択者が選び公表する[**文書化された正当性の仕組み**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)に基づかなければならない。

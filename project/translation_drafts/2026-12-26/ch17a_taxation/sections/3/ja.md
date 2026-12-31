@@ -20,7 +20,7 @@
 
 *平易に言えば、議会は税を制定または維持する前に、以下の各問いに書面で肯定できなければならない。*
 
-すべての税とその変更は以下の試験を満たさなければならない。議会は各試験をどう満たすかを[行為記録](definitions/governance_architecture.md#act-record)に記す。
+すべての税とその変更は以下の試験を満たさなければならない。議会は各試験をどう満たすかを[行為記録](definitions/subcore_03.accountability_governance_architecture.md#act-record)に記す。
 
 - **公正で公開：**
   - **合法で公開：**

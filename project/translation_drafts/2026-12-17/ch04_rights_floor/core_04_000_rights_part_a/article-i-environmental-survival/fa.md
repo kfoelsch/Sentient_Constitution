@@ -13,7 +13,7 @@
 - منابع: اصول, فصل 2 · [§3 هدف بنیادین: بهزیستی](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) · [§4 ایمنی](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 حقیقت](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12 حل تعارض قانون اساسی](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§17 حکمرانی با انضباط امانت‌داری](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 </details>
 
-<strong><span style="color: #2563eb;">تعریف‌ها:</span></strong> [پیش‌شرط‌های محیطی](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+<strong><span style="color: #2563eb;">تعریف‌ها:</span></strong> [پیش‌شرط‌های محیطی](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 
 *ماده I کف حقوقی است که سیاره را در اولویت می‌گذارد. سامانه‌های پشتیبان زندگی زمین باید پایدار بمانند تا شکوفایی و تداوم برای هر موجود حساس ممکن باشد.*
 
@@ -29,4 +29,4 @@
 - **پاسخگویی:** کسانی که مسئول آسیب محیطی‌اند باید برای خسارت مادی و کوشش برای گریز از جبران جواب دهند.
 - **به‌هنگامی:** در کشف و جبران.
 
-فصل سوم این شرایط را ذیل [پیش‌شرط‌های محیطی](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) تعریف می‌کند. هرگاه تعریف به وضعیت مربوط باشد، زیرهسته‌های 3-A تا 3-C نیز برای سوابق قابل ردیابی، راستی‌آزمایی مستقل، تعاریف پایدار و جلوگیری از دور زدن اعمال می‌شوند.
+فصل سوم این شرایط را ذیل [پیش‌شرط‌های محیطی](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) تعریف می‌کند. هرگاه تعریف به وضعیت مربوط باشد، زیرهسته‌های 3-A تا 3-C نیز برای سوابق قابل ردیابی، راستی‌آزمایی مستقل، تعاریف پایدار و جلوگیری از دور زدن اعمال می‌شوند.

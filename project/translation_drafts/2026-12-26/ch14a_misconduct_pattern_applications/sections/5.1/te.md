@@ -15,14 +15,14 @@
 - సమగ్రత, పాలన సందర్భం: పద్నాలుగో అధ్యాయం తుది నిర్ధారణ ప్రధాన అంశమైతే సమగ్రత కుటుంబ మార్గనిర్దేశానికి [పదిహేనో అధ్యాయం](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000); పాలన అధికారం, ఎంపిక లేదా సంరక్షణ చెల్లుబాటు గణనీయంగా వక్రీకృతమైతే [ఇరవయ్యో అధ్యాయం](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
 - వీటితో చదవండి:
   - **జవాబుదారీతనం, తనిఖీ:**
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability),
-    - [తనిఖీ సామర్థ్యం](definitions/transparency_and_audit.md#defo11-auditability), ప్రయోజన ఘర్షణ నియంత్రణలు,
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [తనిఖీ సామర్థ్యం](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), ప్రయోజన ఘర్షణ నియంత్రణలు,
   - **ప్రోత్సాహకాలు, పర్యవేక్షణ:**
-    - [ప్రోత్సాహకాల సమన్వయం](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight-constitutional),
+    - [ప్రోత్సాహకాల సమన్వయం](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional),
   - **న్యాయం, స్వాధీనం:**
-    - [ప్రక్రియ న్యాయం](definitions/community_and_fairness.md#defp-s31-procedural-fairness), మరియు
-    - [వ్యవస్థ స్వాధీనం](definitions/capture_and_resistance.md#defc-s102-system-capture).
+    - [ప్రక్రియ న్యాయం](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), మరియు
+    - [వ్యవస్థ స్వాధీనం](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 - అమలు సందర్భం: గణనీయంగా సంబంధమున్నప్పుడు ఆమోదించిన [CJS-3.110 §6 — సమగ్రత హామీ, స్థితిస్థాపకత నిర్వహణ](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) అవినీతి, అనుచిత ప్రభావ నిరోధక తనిఖీ నియంత్రణలు, ఆమోదించిన **[CS-19.305 — కీలక వ్యవస్థ సంరక్షణ](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship), [CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*వనరుల కేటాయింపు, నిధుల సంరక్షణ*) ప్రోత్సాహక పాలన, నిధుల సంరక్షణ నియంత్రణలు.
 
 </details>
@@ -30,12 +30,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [తనిఖీ సామర్థ్యం](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [ప్రోత్సాహకాల సమన్వయం](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [ప్రక్రియ న్యాయం](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [వ్యవస్థ స్వాధీనం](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [తనిఖీ సామర్థ్యం](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [ప్రోత్సాహకాల సమన్వయం](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [ప్రక్రియ న్యాయం](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [వ్యవస్థ స్వాధీనం](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

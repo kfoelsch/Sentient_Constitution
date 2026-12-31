@@ -23,7 +23,7 @@
 
 **目的：** 10-F 回答地位流程的问题 3，即经核实的地位记录带来什么。[Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) 确定发生了什么（问题 1），[Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) 衡量其好坏程度（问题 2）。本文件固定采用两者，运用 [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) 和 [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) 将核实记录转化为后果。
 
-**[gated pathway](definitions/standing.md#defa35-gated-pathway)** 是地位效果可开放、限制或关闭的特定角色、特权或访问权限，例如治理投票、持有机构权力或在论坛任职。[Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) 列出类型。
+**[gated pathway](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)** 是地位效果可开放、限制或关闭的特定角色、特权或访问权限，例如治理投票、持有机构权力或在论坛任职。[Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) 列出类型。
 
 **作用：** 本文件的位置如下
 

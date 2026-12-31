@@ -16,10 +16,10 @@ Her kurallar sistemi onları koyacak birinin yetkisine dayanır. Bu yetki hiç s
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu bölümün taşıdığı dayanaklar:
-    - [Katılım](definitions/apex_participation_leg.md#participation): yönetilenler kendilerini kimin ve nasıl yönettiği konusunda söz sahibidir;
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): yönetme gücü kazanılmalı, korunmalı ve hesabı verilmelidir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): meşruiyet yalnızca ileri sürülmez, incelemeye açıktır;
-    - [Zamanlılık](definitions/apex_timeliness_leg.md#timeliness): yetkinin süresi dolar ya da zamanında yenilenir, sonsuza dek tutulmaz;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): yönetilenler kendilerini kimin ve nasıl yönettiği konusunda söz sahibidir;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): yönetme gücü kazanılmalı, korunmalı ve hesabı verilmelidir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): meşruiyet yalnızca ileri sürülmez, incelemeye açıktır;
+    - [Zamanlılık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): yetkinin süresi dolar ya da zamanında yenilenir, sonsuza dek tutulmaz;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu bölümün hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): yönetme gücü duyarlı varlıklar için kullanılır, onların üzerinde değil;
     - [Süreklilik](core_00.000_preamble.md#continuity): meşru yönetişim ortak sistemleri kuşaklar boyunca istikrarlı tutar;

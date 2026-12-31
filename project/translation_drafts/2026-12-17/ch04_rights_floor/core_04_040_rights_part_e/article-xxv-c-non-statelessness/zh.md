@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义（O · M · A · C）</span></strong></summary>
 
-- [不得使其无身份状态](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [不得使其无身份状态](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 <br>
@@ -36,10 +36,10 @@
 - **保障：**不得让任何 sentient 失去一个会履行以下职责的制度：
   - 承认其基本 Rights-Floor；
   - 依据**第二十八章**（*Standing 与参与状态*）裁定其 standing；并且
-  - 提供[救济与补救](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)途径。
+  - 提供[救济与补救](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)途径。
 
-每项职能都必须真实存在，而非流于形式：sentient 可通过愿意听取其陈述的论坛实际接触该职能。这是**不得出现零制度的承认底线**，并依据[不得排除 Sentient](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)适用。
-- **承认不等于接待或公民身份：**承认意味着一个制度负责上述三项职能。承认本身不使 sentient 有权在该制度下居住、由其接待或取得完整的地方领土政治权利；这符合第三章[承认与接待的区别](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)。承认对不依地理位置参与和贡献的保障见**第二十五章-E条**（*获承认的 Sentient 与非领土参与*）。
+每项职能都必须真实存在，而非流于形式：sentient 可通过愿意听取其陈述的论坛实际接触该职能。这是**不得出现零制度的承认底线**，并依据[不得排除 Sentient](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)适用。
+- **承认不等于接待或公民身份：**承认意味着一个制度负责上述三项职能。承认本身不使 sentient 有权在该制度下居住、由其接待或取得完整的地方领土政治权利；这符合第三章[承认与接待的区别](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)。承认对不依地理位置参与和贡献的保障见**第二十五章-E条**（*获承认的 Sentient 与非领土参与*）。
 
 **不包括的事项：**
 

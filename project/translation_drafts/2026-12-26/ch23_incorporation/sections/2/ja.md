@@ -16,9 +16,9 @@
 
 - 前文：
   - [憲法上の四要素](core_00.000_preamble.md#constitutional-tetrad)のうち本章が担うもの：
-    - [参加](definitions/apex_participation_leg.md#participation): 誰もが採択者を拘束するテキストを特定できる;
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): 採択者は採択した正確なテキストに責任を負う;
-    - [監督](definitions/apex_oversight_leg.md#oversight): 採択済みテキストが公開され、本テキストと比較できる;
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation): 誰もが採択者を拘束するテキストを特定できる;
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): 採択者は採択した正確なテキストに責任を負う;
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): 採択済みテキストが公開され、本テキストと比較できる;
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)のうち本章が仕える両目的：
     - [繁栄](core_00.000_preamble.md#flourishing): 感知能力者は自分に適用される保護を知る;
     - [継続性](core_00.000_preamble.md#continuity): 明確な採択記録は時間を通じてテキストを安定させる;

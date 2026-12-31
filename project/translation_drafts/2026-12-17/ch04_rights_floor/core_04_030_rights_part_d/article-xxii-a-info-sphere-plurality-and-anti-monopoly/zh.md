@@ -20,9 +20,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义（O · M · A · C）</span></strong></summary>
 
-- [真理（宪制约束）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [认知诚信](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [可审计性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [真理（宪制约束）](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [认知诚信](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [可审计性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -38,4 +38,4 @@
   - **A、B、C 类中介系统：**摘要、排名、中介和解释系统必须披露其推理方法，保留来源信息及其对不确定性的处理方式，并保持可争辩性。
   - **排名控制：**受影响的有感知者必须有相称的能力绕过或调整排名标准，但须受安全、安保和系统完整性要求的约束。
 - **或有结算信号：**或有支付或事件结算系统的价格、赔率、资金池规模或类似输出，单独而言不得被视为足以用于权利、安全或治理判定中决定真相、概率或合规性的证据。
-  - 如果此类信号为公共决策或具有[重大影响](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)的决策提供信息，它们仍受**第二章 §19.5**（*或有索偿、机会游戏与事件合约市场*）、**第三章**（*真理（宪制约束）*；*认知诚信*）以及本条其他部分可争辩性义务的约束。
+  - 如果此类信号为公共决策或具有[重大影响](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)的决策提供信息，它们仍受**第二章 §19.5**（*或有索偿、机会游戏与事件合约市场*）、**第三章**（*真理（宪制约束）*；*认知诚信*）以及本条其他部分可争辩性义务的约束。

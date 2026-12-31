@@ -20,7 +20,7 @@
   - **الفصل الرابع عشر:**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*مجموعة المعايير*).
 - المراجع اللاحقة: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*توصيف خانات محور المخالفة 7–9*).
-- اقرأ مع: [عتبة تركز السوق](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) في **الفصل الثالث** لتثبيت التعريف المشار إليه في آلية **§15.1**.
+- اقرأ مع: [عتبة تركز السوق](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) في **الفصل الثالث** لتثبيت التعريف المشار إليه في آلية **§15.1**.
 
 </details>
 

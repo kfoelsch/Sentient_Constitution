@@ -23,7 +23,7 @@
 
 **Amaç:** Alt öz 10-F statü sürecinin 3. Sorusunu yanıtlar: doğrulanmış Statü Kayıtlarından ne çıkar. [Alt öz 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) ne olduğunu belirler (Soru 1). [Alt öz 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) ne kadar iyi veya kötü olduğunu ölçer (Soru 2). Bu dosya ikisini sabit kabul eder. [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad) ve [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims) uygulayarak doğrulanmış kayıtları sonuçlara dönüştürür.
 
-**[erişimi kısıtlı yol](definitions/standing.md#defa35-gated-pathway)**, statü etkisinin açabileceği, sınırlayabileceği veya kapatabileceği belirli bir rol, ayrıcalık ya da erişim türüdür; yönetişimde oy verme, kurumda yetki kullanma veya forumda görev yapma gibi. [Bölüm On İki §3.2 Önleme — Genel Statü Kilitleri](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) türleri listeler.
+**[erişimi kısıtlı yol](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)**, statü etkisinin açabileceği, sınırlayabileceği veya kapatabileceği belirli bir rol, ayrıcalık ya da erişim türüdür; yönetişimde oy verme, kurumda yetki kullanma veya forumda görev yapma gibi. [Bölüm On İki §3.2 Önleme — Genel Statü Kilitleri](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) türleri listeler.
 
 **Rol:** Dosyanın yeri
 

@@ -39,8 +39,8 @@
 
 <a id="442-adoption-transition-exception-misaligned-rewards"></a>
 - **采纳过渡例外：**依**第 XXXIII 条**（*采纳过渡治理、连续性与基准重设*）获批的阶段内，结合[副编8-B——系统对齐认证](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)阅读，仅因共享系统尚未通过对齐认证或尚未完全对齐而流经该系统的奖励，**不适用**报告义务及失准奖励没收和保留规则，前提如下。
-  - 运营保持在**有文档的采纳过渡计划**及**第 XXXIII 条**公布的[采纳过渡门槛标准](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)之内；
-  - 系统按公布的节奏推进[系统对齐认证](definitions/system_certification.md#defc-s81-system-alignment-certification)，包括第八章允许的**有条件**或**延期认证**；以及
+  - 运营保持在**有文档的采纳过渡计划**及**第 XXXIII 条**公布的[采纳过渡门槛标准](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)之内；
+  - 系统按公布的节奏推进[系统对齐认证](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)，包括第八章允许的**有条件**或**延期认证**；以及
   - 运营者和受益者不得**明知而隐瞒**失准、超出批准范围运营，或利用采纳过渡身份规避认证、纠正或受保护报告。
 
   存在以下任一情形时，**不适用**例外。

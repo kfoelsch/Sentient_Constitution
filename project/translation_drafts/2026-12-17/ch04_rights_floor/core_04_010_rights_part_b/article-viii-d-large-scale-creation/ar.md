@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [Instantiation Consent](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [Instantiation Consent](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@
   - كيف سيُستوفى الحد الأدنى لحقوق كل منها، بما في ذلك الرعاية والطاقة والحوسبة والسكن والتعليم حسب الحاجة؛
   - كيف يستمر الدعم إن أخفق المنشئ أو انسحب، بحيث لا يعتمد أي كائن مُنشأ عليه للبقاء أو مواصلة العمل؛
   - كيف ستتشكل قيمها وقدراتها، ومن سيمثلها باستقلال.
-- من يراجع: يكون المراجع خارج [خط السيطرة المادية](definitions/governance_architecture.md#defa-s48-material-control-line) للمنشئ، ويعينه المحفل الذي ينظر في المسألة بموجب الفصل الخامس عشر (المعايير والتوجيه وقضايا المحافل). ويمكن الطعن في القرار لديه.
+- من يراجع: يكون المراجع خارج [خط السيطرة المادية](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) للمنشئ، ويعينه المحفل الذي ينظر في المسألة بموجب الفصل الخامس عشر (المعايير والتوجيه وقضايا المحافل). ويمكن الطعن في القرار لديه.
 - ما يجوز للمراجعة موازنته: توازن حقوق الكائنات المنشأة ودعمها واستقلالها فقط، ويجب أن توافق على الخطة المستوفية. لا يجوز لها توقع كيفية تصويت أحد أو السؤال عنها أو موازنتها، ولا تقييد الإنشاء لحماية توازن سياسي.

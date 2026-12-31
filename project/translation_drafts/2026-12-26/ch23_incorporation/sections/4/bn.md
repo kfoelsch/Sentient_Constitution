@@ -40,4 +40,4 @@
   - «অমৌলিক পুনর্গঠন»; অথবা
   - «সম্পাদকীয় সংক্ষেপ»।
 
-  **[অধ্যায় বিশ, ধারা 5](core_20.000_non_regression.md#5-anti-evasion-clause)**-এর ফাঁকি প্রতিরোধের **নিয়ম** প্রযোজ্য। বৈধ সংশোধন ছাড়া গ্রহণকারীর কার্যকরী পাঠ গৃহীত সংস্করণ থেকে সরে গেলে **স্পষ্টভাবে গৃহীত ভিত্তি**, [সর্বাধিক সুরক্ষামূলক প্রভাব](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) সহ **[অধ্যায় দুই §14.4.3 অন্তর্ভুক্তির স্তর](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** অনুযায়ী, **অধ্যায় বিশ ও একুশ** অনুযায়ী সরকারি নথি ঠিক না হওয়া পর্যন্ত প্রযোজ্য।
+  **[অধ্যায় বিশ, ধারা 5](core_20.000_non_regression.md#5-anti-evasion-clause)**-এর ফাঁকি প্রতিরোধের **নিয়ম** প্রযোজ্য। বৈধ সংশোধন ছাড়া গ্রহণকারীর কার্যকরী পাঠ গৃহীত সংস্করণ থেকে সরে গেলে **স্পষ্টভাবে গৃহীত ভিত্তি**, [সর্বাধিক সুরক্ষামূলক প্রভাব](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) সহ **[অধ্যায় দুই §14.4.3 অন্তর্ভুক্তির স্তর](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** অনুযায়ী, **অধ্যায় বিশ ও একুশ** অনুযায়ী সরকারি নথি ঠিক না হওয়া পর্যন্ত প্রযোজ্য।

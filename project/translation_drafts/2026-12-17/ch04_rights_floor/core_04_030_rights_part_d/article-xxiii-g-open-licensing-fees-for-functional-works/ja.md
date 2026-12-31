@@ -18,9 +18,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [革新への報酬と囲い込み防止](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [等価寿命単位](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
-- [公正な報酬](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
+- [革新への報酬と囲い込み防止](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [等価寿命単位](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
+- [公正な報酬](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-c)
 
 </details>
 
@@ -28,12 +28,12 @@
 
 *オープンライセンス段階の料金は、発明が節約する時間や生む利益を公正な賃金で評価して算出する。生産性を高める発明ほど報酬は大きい。料金は検証済み利益の半分を超えず、利用が広がるほどその割合は下がる。発明者が自ら減額または免除する場合を除き、1%を下回らない。市場が支払う意思のある額には依存しない。採用者は半分より低い上限を定められる。料金を徴収する場合は、発明者の選択に従い1%の下限を適用する。*
 
-第XXIII-F条のオープンライセンス段階では、料金は発明がもたらす検証済みの憲法上の利益に比例しなければならない。[統一比例LEQU尺度 — 貢献軸と違反軸](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)に従い、貢献軸上の[等価寿命単位](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ)で測定する。
+第XXIII-F条のオープンライセンス段階では、料金は発明がもたらす検証済みの憲法上の利益に比例しなければならない。[統一比例LEQU尺度 — 貢献軸と違反軸](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)に従い、貢献軸上の[等価寿命単位](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ)で測定する。
 
 - **時間への公正な賃金。検証済み利益を、有感知者の時間として公正な賃金で評価し、料金に換算する。**
   - 生産性の向上では、利用者が節約した労働時間または追加された生産的時間を数える。
   - その他の利益では、LEQUが示す等価寿命時間を数える。
-  - その時間は[公正な報酬](definitions/labor_and_economic_floor.md#defc13-fair-compensation)を満たす賃金で評価する。
+  - その時間は[公正な報酬](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation)を満たす賃金で評価する。
 
   発明が検証可能な形で生産性や福祉を高めるほど、報酬は大きくなる。
 

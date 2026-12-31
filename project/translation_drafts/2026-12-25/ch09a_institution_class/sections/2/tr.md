@@ -25,9 +25,9 @@ Bir kurum kendisine bağımlı olanlar için pek çok konuda karar verir ve oldu
 
 - Önsöz:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın taşıdığı bileşenler:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): her yetki hesap verebilir bir göreve bağlanır;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): her madde beyana dayanılarak değil, gözlenen işleyişe göre test edilir;
-    - [Katılım](definitions/apex_participation_leg.md#participation): kurumun itiraz ve katılım yolları fiilen işlemelidir.
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her yetki hesap verebilir bir göreve bağlanır;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): her madde beyana dayanılarak değil, gözlenen işleyişe göre test edilir;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): kurumun itiraz ve katılım yolları fiilen işlemelidir.
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): bir kuruma bağımlı duyarlı varlıklar onun sertifikalı durumuna güvenebilir;
     - [Süreklilik](core_00.000_preamble.md#continuity): bir kurumun ödüllendirdikleri kısa vadeli sonuçların yanı sıra uzun vadeli zarar bakımından da test edilir.

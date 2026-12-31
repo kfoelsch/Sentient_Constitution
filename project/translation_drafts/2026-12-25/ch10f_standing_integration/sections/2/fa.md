@@ -26,8 +26,8 @@
 
 - مقدمه:
   - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این پرونده بر عهده دارد:
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): پیامد سنجش منصفانه و مرتب است و می‌توان آن را به سنجش پیوند داد;
-    - [به‌هنگامی](definitions/apex_timeliness_leg.md#timeliness): پیامدها به ترتیب مشخص و بدون تأخیر نامحدود می‌آیند;
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): پیامد سنجش منصفانه و مرتب است و می‌توان آن را به سنجش پیوند داد;
+    - [به‌هنگامی](definitions/subcore_03.apex_timeliness_leg.md#timeliness): پیامدها به ترتیب مشخص و بدون تأخیر نامحدود می‌آیند;
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این پرونده به آن‌ها خدمت می‌کند:
     - [شکوفایی](core_00.000_preamble.md#flourishing): کمک و آسیب جدا می‌مانند تا کسی آسیب را پشت اعتبار پنهان نکند;
     - [پیوستگی](core_00.000_preamble.md#continuity): ترتیب پیش‌بینی‌پذیر مانع تغییر بی‌قاعدهٔ جایگاه در گذر زمان می‌شود;

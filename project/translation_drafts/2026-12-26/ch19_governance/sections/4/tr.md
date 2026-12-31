@@ -14,8 +14,8 @@
 - Önceki hükümler:
   - yetkilendirme dayanağı olarak [§3](#3-authorization-and-legitimacy-of-governing-authority);
   - [Üçüncü Bölüm](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000), şu kavramlar için tanımsal çerçeveler
-  - [Epistemik bütünlük](definitions/truth_and_publication.md#defo21-epistemic-integrity),
-  - [Maddilik](definitions/materiality_and_scrutiny.md#defo-s16-materiality) ve federe bağlamlardaki ilgili tanım kümeleri.
+  - [Epistemik bütünlük](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
+  - [Maddilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) ve federe bağlamlardaki ilgili tanım kümeleri.
 - Sonraki hükümler: Meşruiyetin yeterliliği [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) ile bağlantılıdır. Gözlemlenebilir bütünlük, uygulanabildiğinde [10-B Alt Çekirdek](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) kapsamında **I / II Eksenleri** değerlendirmesine girer.
 - Tanımların sonuçlara izlenebilirliği, gözlemlenebilirlik ve yukarıda belirtilen doğrulama koşulları için [3-A ile 3-C Alt Çekirdekleri](subcore_03.010_definition_structure.md) ile okuyun.
 </details>

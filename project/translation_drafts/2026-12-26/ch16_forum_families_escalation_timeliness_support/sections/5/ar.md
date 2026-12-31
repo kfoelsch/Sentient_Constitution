@@ -27,20 +27,20 @@
   - [§7 سلسلة التصعيد والقدرة والخلافة الطارئة](#7-escalation-chain-capacity-and-emergency-succession) (*السلسلة التي تتبعها القضية عند فوات المهلة حتى صدور القرار*).
 - أرجل الرباعية: **حسن التوقيت** (إنفاذ عابر)؛ **المشاركة** و**الرقابة** (قبول ميسر ومعالم منشورة). المقاصد الأولية: **الازدهار** و**الاستمرارية**.
 - اقرأ مع: أسرة قياس التوقيت (*الحسم في الوقت المناسب وضبط منع التأخير ومسارات الحسم*).
-  - [الأهمية المادية](definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-  - [الحل في الوقت المناسب](definitions/accountability_and_redress.md#defa-s123-timely-resolution);
-  - [الاستحواذ على مسارات الحل](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
-  - [الكفاءة الدستورية](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
+  - [الأهمية المادية](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality);
+  - [الحل في الوقت المناسب](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution);
+  - [الاستحواذ على مسارات الحل](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways);
+  - [الكفاءة الدستورية](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 - باب الإدارة المسؤولة (غير تشغيلي): البيان الملزم للخطوة التالية: [بيان الإدارة المسؤولة التشغيلي (المادة XXV-C)](implementation/STEWARD_ENTRY_DOORS.md#delay). لا تستطيع مؤشرات الدعم تضييقه.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
 
-- [الحل في وقته](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [تحديد الأهمية المادية](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [استيلاء مسارات الحل](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [الكفاءة الدستورية](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-c)
+- [الحل في وقته](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
+- [تحديد الأهمية المادية](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [استيلاء مسارات الحل](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [الكفاءة الدستورية](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-c)
 
 </details>
 

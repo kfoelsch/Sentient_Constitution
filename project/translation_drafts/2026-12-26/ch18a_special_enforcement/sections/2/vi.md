@@ -29,9 +29,9 @@ Lập luận tương tự áp dụng cho thất bại. Khi cùng loại lệnh n
 
 - Lời mở đầu:
   - [Bộ bốn hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành tố tệp này thực hiện:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): chỉ phong tỏa, thu giữ hay dùng vũ lực theo quy tắc nghiêm ngặt có thể xem xét;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): các biện pháp mạnh được theo dõi chặt vì sức mạnh của chúng;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): chỉ dùng trong thời gian cần thiết;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): chỉ phong tỏa, thu giữ hay dùng vũ lực theo quy tắc nghiêm ngặt có thể xem xét;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): các biện pháp mạnh được theo dõi chặt vì sức mạnh của chúng;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): chỉ dùng trong thời gian cần thiết;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu tệp này phục vụ:
     - [Phồn thịnh](core_00.000_preamble.md#flourishing): hữu cảm được bảo vệ khỏi người vẫn nguy hiểm;
     - [Tính liên tục](core_00.000_preamble.md#continuity): thu hồi điều phải trả giúp khắc phục tổn hại;

@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [ความได้สัดส่วน](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [ความได้สัดส่วน](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [ม](definitions/harm_and_proportionality.md#proportionality-a) · [ม](definitions/harm_and_proportionality.md#proportionality-a) · [ค](definitions/harm_and_proportionality.md#proportionality-c)
-- [ห้ามทำให้ไร้สถานะ](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [ห้ามทำให้ไร้สถานะ](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [ความได้สัดส่วน](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [ความได้สัดส่วน](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [ม](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [ม](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [ค](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [ห้ามทำให้ไร้สถานะ](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [ห้ามทำให้ไร้สถานะ](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@
 
 - **ภาวะฉุกเฉิน:** บทที่สิบหก §5.1 ต้องการกรอบเวลา ฐานรายบุคคล การทบทวนตามสัดส่วน และการฟื้นฟู การอ้างความมั่นคงชายแดนหรือขีดความสามารถโดยทั่วไปไม่รองรับข้อจำกัดยั่งยืน ต้องพิสูจน์และบันทึกความจำเป็นกับความได้สัดส่วนอย่างอิสระ
 
-- **ห้ามปฏิเสธทางอ้อม:** ประเมินกลไกธุรการ การบริหาร และการจัดสรรจากผลจริง ความล่าช้าที่ทำให้หมดแรง การกีดกันด้วยใบรับรองที่ขัดหลักไม่กีดกันสิ่งมีความรู้สึก และการส่งไปบริการที่ไม่เท่าเทียมเป็นสิ่งไม่สอดคล้อง [การไม่กีดกันสิ่งมีความรู้สึก](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **ห้ามปฏิเสธทางอ้อม:** ประเมินกลไกธุรการ การบริหาร และการจัดสรรจากผลจริง ความล่าช้าที่ทำให้หมดแรง การกีดกันด้วยใบรับรองที่ขัดหลักไม่กีดกันสิ่งมีความรู้สึก และการส่งไปบริการที่ไม่เท่าเทียมเป็นสิ่งไม่สอดคล้อง [การไม่กีดกันสิ่งมีความรู้สึก](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

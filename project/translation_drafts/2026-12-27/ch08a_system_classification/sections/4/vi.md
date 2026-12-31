@@ -19,13 +19,13 @@
   - **Hệ quả của lớp hệ thống:** [§7 Nghĩa vụ từng lớp hệ thống](#7-duties-for-each-system-class); [§8 Phân loại lại](#8-reclassification).
 - **Đọc cùng:**
   - **Định nghĩa:**
-    - [Tác động trọng yếu](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [Tính trọng yếu](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [Quản trị theo phân loại](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [Tác động trọng yếu](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [Tính trọng yếu](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [Quản trị theo phân loại](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **Thuật ngữ triển khai:**
-      - [Rủi ro](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [Sự phụ thuộc](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [Hỏng hóc dây chuyền](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [Rủi ro sinh tồn](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [Tính hệ thống](definitions/capture_and_resistance.md#defc-s103-systemic); [Tính trọng yếu hệ thống](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [Hồ sơ phân loại hệ thống](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [Rủi ro](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [Sự phụ thuộc](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [Hỏng hóc dây chuyền](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [Rủi ro sinh tồn](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [Tính hệ thống](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [Tính trọng yếu hệ thống](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [Hồ sơ phân loại hệ thống](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **Các mục liên quan:**
     - [Chương Mười sáu §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*các mức trọng yếu của cơ quan phân xử A/B/C/L/P, chỉ trùng chữ cái*).
     - [Tiểu mục 9-A §6 Phân loại với tư cách người quản lý](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS theo lớp tác động và Dep-A / Dep-B; lớp C có điều kiện).

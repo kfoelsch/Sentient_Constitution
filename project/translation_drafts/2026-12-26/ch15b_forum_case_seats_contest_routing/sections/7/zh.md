@@ -19,7 +19,7 @@
 
 *简言之，本节规定采纳过渡中可质疑事项、受理方及场所权限。*
 
-质疑[采纳过渡记录](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)属于[复审案件](definitions/forums_and_routing.md#defa215-review-case)。采纳方依[第XXXIII-A条](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（*分阶段采纳与权利底线连续性*）保管并公布过渡记录，本节不改变该义务。受影响有感知主体、机构、社区或监督机构可质疑：
+质疑[采纳过渡记录](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record)属于[复审案件](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)。采纳方依[第XXXIII-A条](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（*分阶段采纳与权利底线连续性*）保管并公布过渡记录，本节不改变该义务。受影响有感知主体、机构、社区或监督机构可质疑：
 
 - **关口与就绪：**
   - 关口决定、标准或所依据证据；
@@ -56,4 +56,4 @@
 
 场所**不得**设定计划、关口标准或目标，降低固定权利底线目标或重做采纳过渡。待决质疑不暂停自生效日起具有约束力的克制义务，**第十六章第5节**（*及时解决、重要性层级与防拖延纪律*）的层级时限自收到起算。
 
-**采纳章程条目：**质疑采纳方[采纳章程](definitions/adoption_and_transition.md#defc-i1-adoption-charter)中的条目，如记录保管人、关口检查联系人或场所权限分配，同样适用本节的受理及权限规则。对采纳方给予的信任等级的质疑依[第13章§3.4 跨采纳者与信任层级的把关检查](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)处理。
+**采纳章程条目：**质疑采纳方[采纳章程](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)中的条目，如记录保管人、关口检查联系人或场所权限分配，同样适用本节的受理及权限规则。对采纳方给予的信任等级的质疑依[第13章§3.4 跨采纳者与信任层级的把关检查](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)处理。

@@ -19,10 +19,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">นิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [สุจริตใจ](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [ความเป็นส่วนตัว (ด้านข้อมูล)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [ความสมบูรณ์ทางญาณวิทยา](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [สุจริตใจ](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [ความเป็นส่วนตัว (ด้านข้อมูล)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [ความสมบูรณ์ทางญาณวิทยา](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -33,12 +33,12 @@
 บทความนี้กำหนดเสรีภาพในการเผยแพร่โดยสุจริตและข้อจำกัดของเสรีภาพดังกล่าว:
 
 - **เสรีภาพในการเผยแพร่ (โดยสุจริต):** ผู้มีความรู้สึกอาจเผยแพร่และสื่อสารข้อมูลที่ตนเชื่อโดยมีเหตุผลว่าเป็นความจริง
-  - การเผยแพร่ต้องเป็นไปตาม [สุจริตใจ](definitions/truth_and_publication.md#defa-i4-good-faith) ใน **บทที่สาม**
+  - การเผยแพร่ต้องเป็นไปตาม [สุจริตใจ](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) ใน **บทที่สาม**
   - **รูปลักษณ์**ที่ระบุตัวบุคคลได้อย่างชัดเจน — รวมถึงเสียงและภาพสังเคราะห์ที่ระบุว่าเป็นบุคคลนั้นอย่างน่าเชื่อถือ — ยังคงอยู่ภายใต้หลักโดยปริยายและข้อยกเว้น **การรายงานข้อเท็จจริง** ใน **บทความ IX-A** (*การเป็นเจ้าของรูปลักษณ์และชื่อเสียงของตนเอง*)
   - การใช้เสรีภาพนี้ต้องรักษาความสมบูรณ์ทางญาณวิทยา รวมถึงการนำเสนอความไม่แน่นอน ข้อจำกัด และบริบทอย่างถูกต้อง
   - การใช้นี้ต้องสอดคล้องกับความคาดหวังด้านความโปร่งใสและความสมบูรณ์ในข้อความการดำเนินการที่นำมาใช้ ซึ่งผนวกเข้ามาผ่าน [บทที่ยี่สิบสาม](core_22.000_incorporation.md)
   - ผู้มีความรู้สึกอาจแบ่งปันข้อสังเกต หลักฐาน และการตีความโดยสุจริต โดยไม่นำเสนอสภาวะภายในที่อนุมานมาเป็นข้อเท็จจริง
-- **ข้อจำกัด (แบบกลุ่ม):** การเผยแพร่นอกเสรีภาพนี้อยู่ภายใต้ข้อจำกัดต่อไปนี้ [การเผยแพร่และการสื่อสารที่มีผลกระทบสูง](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · ความจริงและความสมบูรณ์ทางญาณวิทยา).
+- **ข้อจำกัด (แบบกลุ่ม):** การเผยแพร่นอกเสรีภาพนี้อยู่ภายใต้ข้อจำกัดต่อไปนี้ [การเผยแพร่และการสื่อสารที่มีผลกระทบสูง](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · ความจริงและความสมบูรณ์ทางญาณวิทยา).
   - ความจริงและความประมาทโดยไม่คำนึงถึงผล;
   - ข้อมูลที่ได้รับความคุ้มครองและข้อจำกัดเกี่ยวกับสภาวะภายใน;
   - ส่วนเชื่อมต่อด้านรูปลักษณ์;

@@ -7,4 +7,4 @@
 
 #### 5.2 Şart İşaretleri
 
-Bir Sistem Şartı veya Kurumsal Şart, onu kopyalamak yerine yayınlanmış başka bir belgeye veya hükme (kural seti, Şart Rol Haritası, Sistem Şartı) işaret edebilir. Bu tür referansların her biri bir [Kiralama İşaretçisi](definitions/systems_institutions_charters.md#defc-s91-charter-pointer). Canlı, güncel, yayınlanmış bir belgeye çözümlenmelidir. Ölü veya bayatlamış bir Charter Pointer, kayıp öğe olarak sayılır.
+Bir Sistem Şartı veya Kurumsal Şart, onu kopyalamak yerine yayınlanmış başka bir belgeye veya hükme (kural seti, Şart Rol Haritası, Sistem Şartı) işaret edebilir. Bu tür referansların her biri bir [Kiralama İşaretçisi](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer). Canlı, güncel, yayınlanmış bir belgeye çözümlenmelidir. Ölü veya bayatlamış bir Charter Pointer, kayıp öğe olarak sayılır.

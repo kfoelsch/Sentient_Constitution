@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Sumber hulu: [Pasal VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Kepemilikan Diri atas Pikiran*).
-- Baca bersama: [**Def.C2** (*Privasi (Informasional)* — kepala klaster setingkat)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- Baca bersama: [**Def.C2** (*Privasi (Informasional)* — kepala klaster setingkat)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -26,9 +26,9 @@ Pengungkapan data terbatas sering kali tidak dapat dipulihkan. Kunci yang bocor 
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang diatur berkas ini:
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): sentients decide who reaches data about them;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): sentients decide who reaches data about them;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): sentients are protected from exposure and manipulation;
     - [Kesinambungan](core_00.000_preamble.md#continuity): security-sensitive material does not expose systems to attack;

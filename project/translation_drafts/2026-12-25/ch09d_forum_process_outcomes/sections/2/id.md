@@ -26,10 +26,10 @@ Subinti 9-B menetapkan hal yang dievaluasi pada institusi. Institusi memiliki al
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dijalankan berkas ini:
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): makhluk sentien terdampak dapat mengemukakan kekhawatiran dan menggugat sertifikasi Institusi;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): forum yang tidak dikendalikan Institusi memutuskan, dan alasannya diterbitkan dalam Catatan Sertifikasi Institusional;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): institusi tidak pernah memilih peninjaunya sendiri;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): peninjauan selesai dalam batas waktu yang ditetapkan;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): makhluk sentien terdampak dapat mengemukakan kekhawatiran dan menggugat sertifikasi Institusi;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): forum yang tidak dikendalikan Institusi memutuskan, dan alasannya diterbitkan dalam Catatan Sertifikasi Institusional;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): institusi tidak pernah memilih peninjaunya sendiri;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): peninjauan selesai dalam batas waktu yang ditetapkan;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Perkembangan Sejahtera](core_00.000_preamble.md#flourishing): makhluk sentien dapat mempercayai institusi tersertifikasi;
     - [Kesinambungan](core_00.000_preamble.md#continuity): peninjauan independen mencegah institusi yang dikuasai kepentingan memegang kekuasaan bersama;

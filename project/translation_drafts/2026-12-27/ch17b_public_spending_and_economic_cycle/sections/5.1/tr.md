@@ -10,8 +10,8 @@
 
 Her gösterge ekonominin normal durumundan ne kadar uzak olduğunu sürekli ölçer.
 
-- **Ulusal:** [Ulusal Ekonomik Gösterge](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) kendisine ulus dese de demese de benimseyen yapının tamamını kapsar.
-- **Bölgesel:** [Bölgesel Ekonomik Gösterge](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) bir bölgeyi kendi normal durumuyla karşılaştırır. Bölgeleri olan her yapı her bölge için bir tane tutar.
+- **Ulusal:** [Ulusal Ekonomik Gösterge](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) kendisine ulus dese de demese de benimseyen yapının tamamını kapsar.
+- **Bölgesel:** [Bölgesel Ekonomik Gösterge](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) bir bölgeyi kendi normal durumuyla karşılaştırır. Bölgeleri olan her yapı her bölge için bir tane tutar.
 
 Aynı üç işaret her göstergenin ölçeğini oluşturur.
 

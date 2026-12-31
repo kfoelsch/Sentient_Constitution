@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 上游：[第XXXIII条](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（*采纳过渡治理、连续性与重新设定基准*）。
-- 参照阅读：[采纳过渡](definitions/adoption_and_transition.md#defc-i2-adoption-transition)。
+- 参照阅读：[采纳过渡](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition)。
 
 </details>
 
@@ -39,7 +39,7 @@
 **依据：**
 
 - 序言：
-  - [宪法两项目标](core_00.000_preamble.md#two-constitutional-aims)——[繁荣](definitions/apex_flourishing_aim.md#flourishing-constitutional)与[连续性](definitions/apex_continuity_aim.md#continuity-aim-constitutional)；
+  - [宪法两项目标](core_00.000_preamble.md#two-constitutional-aims)——[繁荣](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional)与[连续性](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional)；
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)——参与、监督、问责和及时性；
 - 第二章原则：
   - [§3 基础目标：福祉](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)；以及

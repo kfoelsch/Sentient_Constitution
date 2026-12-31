@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">出典</span></strong></summary>
 
 - 上流：[第XXXIII-B条](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness)（*抑制義務、提供義務、執行準備*）と[第XXVIII-E条](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility)（*貢献、能力要件、条件付き経路の適格性*）。
-- 併読：[能力要件](definitions/standing.md#defa32-competency-bar)と[能力認定](definitions/standing.md#defa33-competency-clearance)。
+- 併読：[能力要件](definitions/subcore_03.accountability_standing.md#defa32-competency-bar)と[能力認定](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance)。
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *簡単に言えば、社会には医師、裁判官、技術者、監査人、調停者、安全管理者が既におり、従来の人間の学位を持たない有能な有感覚主体もいる。作業2（憲法上の役割に資格を対応付け補う）は、既存資格を役割に対応させ、短い補完課程と期限付き暫定許可で不足を補い、公正な同等性認定経路を開き、社会の停滞と旧職能集団による排除を防ぐ。*
 
-**作業2**（*憲法上の役割に資格を対応付け補う*）は、**作業3**（*憲法上の公的機関を構築する*）、**作業4**（*旧機関とシステムを移行する*）、**作業5**（*新機関とシステムを初日から整合させる*）の人員配置の障害を、[能力要件](definitions/standing.md#defa32-competency-bar)の基準を[第XXVIII-E条](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility)（*貢献、能力要件、条件付き経路の適格性*）に基づいて維持しながら解消する。
+**作業2**（*憲法上の役割に資格を対応付け補う*）は、**作業3**（*憲法上の公的機関を構築する*）、**作業4**（*旧機関とシステムを移行する*）、**作業5**（*新機関とシステムを初日から整合させる*）の人員配置の障害を、[能力要件](definitions/subcore_03.accountability_standing.md#defa32-competency-bar)の基準を[第XXVIII-E条](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility)（*貢献、能力要件、条件付き経路の適格性*）に基づいて維持しながら解消する。

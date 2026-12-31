@@ -38,7 +38,7 @@ Berkas ini **bagian dari Konstitusi Makhluk Berkesadaran** dan **mengikat hanya 
   - - Hilir:
     - - [Subkor 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*dampak dan integrasi Pertanyaan 3*);
     - - [Bab Empat Belas](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*hanya penetapan, tidak membuka kembali pengukuran Pertanyaan 2*).
-  - - Baca bersama: [*Keadaan Status, Kontribusi, dan Pelanggaran*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*rujukan definisi kanonis*).
+  - - Baca bersama: [*Keadaan Status, Kontribusi, dan Pelanggaran*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*rujukan definisi kanonis*).
   - - Contoh yang dikerjakan (tidak menambah aturan) dalam [Vinyet Penerapan CJS-14.105](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes), lihat [§10 Ilustrasi Pengukuran](#10-measurement-illustrations)
     - - [CJS-14.105 §8 Pemulihan Koperatif Tepi Sungai (Pengukuran Kontribusi)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) mengukur kontribusi terverifikasi; dan
     - - [CJS-14.105 §9 Kelalaian Pengelola Daerah Aliran dengan Hasil Uji Tersembunyi (Pengukuran Pelanggaran)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) mengukur pelanggaran terverifikasi.

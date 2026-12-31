@@ -51,7 +51,7 @@
 - El foro de **Integridad** sigue siendo el foro conductor oficial del Registro de Certificación del Sistema o Institucional, salvo que el enrutamiento por enjuegos primarios, la protección contra el autojuzgamiento o la certificación asigne una cuestión de componente a otro foro.
 - Cuando el sistema presenta exposición ecológica material, dependencia de precondiciones ambientales, carga de ciclo de vida, deber de restauración o riesgo ecológico razonablemente previsible, se exige la determinación del componente de alineación ambiental de la familia de foros de **Entorno** (aprobación u objeción) antes de la certificación final, validación, recertificación o liberación material de condiciones ambientales. La coordinación conductora de **Integridad** no debe finalizar esas decisiones ni la liberación material mientras siga sin resolverse una objeción oportuna del Foro de Entorno, una condición de remediación o una pregunta ambiental para resolución.
 - La certificación y validación deben basarse en pruebas, ser impugnables y trazables conforme a **Subnúcleos 3-A a 3-C**, **Capítulo Diez**, **Capítulo Cuatro** y **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*Hoja de ejecución de certificación de alineación del sistema*).
-- Resultados y [órdenes vinculantes](definitions/accountability_and_redress.md#defa-s14-binding-order) pueden incluir:
+- Resultados y [órdenes vinculantes](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) pueden incluir:
   - reconocimiento;
   - reconocimiento condicional;
   - remediación;

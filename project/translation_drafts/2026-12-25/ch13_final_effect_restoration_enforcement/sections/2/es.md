@@ -16,8 +16,8 @@ Tras los pasos anteriores, los resultados deben tener efectos concretos. Si se c
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad): las dimensiones que sustenta este capítulo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): toda consecuencia es visible y tiene una vía de retorno declarada;
-    - [Oportunidad](definitions/apex_timeliness_leg.md#timeliness): la restauración sigue una vía clara, sin marca oculta y permanente;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): toda consecuencia es visible y tiene una vía de retorno declarada;
+    - [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): la restauración sigue una vía clara, sin marca oculta y permanente;
   - [Dos Fines Constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este capítulo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): el ser sintiente siempre puede ver qué está abierto y cerrado para él;
     - [Continuidad](core_00.000_preamble.md#continuity): restaurar la situación devuelve a los seres sintientes su plena participación en la vida compartida;

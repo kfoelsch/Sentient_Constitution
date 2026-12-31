@@ -16,9 +16,9 @@
 <details>
 <summary><strong>参照関係</strong></summary>
 
-- [行為記録](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [行為記録](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
-- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) · [O](definitions/forums_and_routing.md#defa24-essential-record) · [M](definitions/forums_and_routing.md#essential-record-a) · [A](definitions/forums_and_routing.md#essential-record-a) · [C](definitions/forums_and_routing.md#essential-record-c)
-- [監査可能性](definitions/transparency_and_audit.md#defo11-auditability) · [監査可能性](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [行為記録](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [行為記録](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
+- [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [M](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-c)
+- [監査可能性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [監査可能性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *安全保障、諜報、対諜報、武力、自律的強制権限の行使には、行為、承認者、異議申立ての方法、期限を示す公式行為記録を残す。各記録は必須記録として複数地域に備える。緊急時は順序が変わり、秘密は閲覧を制限するが、行為者のログは記録を代替しない。*
 
-第XXVI条および第XXVII条の例外的権限の行使を承認、実行、延長、終了する各決定は実質的拘束行為である。監視・秘密収集の命令、対諜報調査の開始・延長、展開・武力行使、自律致死システムや強制ツールの使用を含む。各行為は第6章§9の下限を満たす記録を要し、次を示す。 [行為記録](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
+第XXVI条および第XXVII条の例外的権限の行使を承認、実行、延長、終了する各決定は実質的拘束行為である。監視・秘密収集の命令、対諜報調査の開始・延長、展開・武力行使、自律致死システムや強制ツールの使用を含む。各行為は第6章§9の下限を満たす記録を要し、次を示す。 [行為記録](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 
 - 何を行い、どこまで及び、何の権限によったか。
 - 誰が求め、誰が独立に何を根拠として承認し、誰が記録を保管するか。
@@ -35,7 +35,7 @@
 
 既存の公式記録にすべて含まれれば別の複製は不要。
 
-必須記録：各記録は独立した保管者が別地域に物理的バックアップを持ち、単一の災害、押収、法的命令、捕捉で消えないようにする。秘密とアクセスの制限は守る。 [必須記録](definitions/forums_and_routing.md#defa24-essential-record)
+必須記録：各記録は独立した保管者が別地域に物理的バックアップを持ち、単一の災害、押収、法的命令、捕捉で消えないようにする。秘密とアクセスの制限は守る。 [必須記録](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
 
 緊急時の順序：第6章§8と第16章§5.1により承認前に行動した場合、理由、範囲、開始、期限を直ちに、または物理的に可能になり次第記録する。継続には独立承認が必要で、それも記録する。 [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 

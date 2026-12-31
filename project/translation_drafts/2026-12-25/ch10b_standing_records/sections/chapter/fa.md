@@ -53,7 +53,7 @@
       - [مادهٔ XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*محدودیت‌های عدالت*);
       - [مادهٔ XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*حل‌وفصل به‌موقع*).
 - راهنماهای خواندن:
-  - همراه خوانده شود: [*وضعیت جایگاه، مشارکت و نقض*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*ارجاع تعریف معیار*).
+  - همراه خوانده شود: [*وضعیت جایگاه، مشارکت و نقض*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*ارجاع تعریف معیار*).
   - همراه خوانده شود: [README.md](README.md) (*ترتیب خواندن*)؛ [doc_architecture.md](doc_architecture.md) (*نقشه‌های تحریریه که جز در صورت پذیرش الزام‌آور نیستند*).
   - *مثال‌های حل‌شده (قاعده‌ای نمی‌افزایند):* هر نمونهٔ کامل در [نمونه‌های کاربردی CJS-14.105](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) از پرسش ۱ آغاز می‌شود، برای مثال
     - [CJS-14.105 §1 غفلت از کودک / کوتاهی در وظیفهٔ مراقبت (رده A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

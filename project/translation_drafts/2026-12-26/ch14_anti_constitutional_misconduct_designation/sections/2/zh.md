@@ -16,8 +16,8 @@
 
 - 序言：
   - [宪法四元体系](core_00.000_preamble.md#constitutional-tetrad)：本章涉及的要素：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：攻击人人依赖的保护者必须负责；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：反宪法不当行为认定范围狭窄，并有防滥用的额外保障；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：攻击人人依赖的保护者必须负责；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：反宪法不当行为认定范围狭窄，并有防滥用的额外保障；
   - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims)：本章服务的两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：维护每个有感知能力者依赖的保护；
     - [延续](core_00.000_preamble.md#continuity)：指明最严重的伤害可长期保护宪法秩序；

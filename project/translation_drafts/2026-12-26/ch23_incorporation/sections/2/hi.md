@@ -16,9 +16,9 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): वे आधार जिनका यह अध्याय निर्वाह करता है:
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): हर कोई जान सकता है कि अंगीकारकर्ता किस पाठ से बँधा है;
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): अंगीकारकर्ता ठीक उसी पाठ के लिए उत्तरदायी है जिसे उसने अंगीकृत किया;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): अंगीकृत पाठ प्रकाशित होता है और इससे मिलाया जा सकता है;
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): हर कोई जान सकता है कि अंगीकारकर्ता किस पाठ से बँधा है;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): अंगीकारकर्ता ठीक उसी पाठ के लिए उत्तरदायी है जिसे उसने अंगीकृत किया;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): अंगीकृत पाठ प्रकाशित होता है और इससे मिलाया जा सकता है;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह अध्याय सेवा करता है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): संवेदनशील सत्ताएँ जानती हैं कि उन पर कौन-से संरक्षण लागू हैं;
     - [निरंतरता](core_00.000_preamble.md#continuity): अंगीकरण का स्पष्ट अभिलेख पाठ को समय के साथ स्थिर रखता है;

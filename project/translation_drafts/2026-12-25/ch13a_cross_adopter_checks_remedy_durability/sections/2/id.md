@@ -25,9 +25,9 @@ Dua pengadopsi yang saling percaya tergoda berbagi lebih dari semestinya, dan pe
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa berkas ini
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): kunci dan pemulihan terverifikasi mengikuti pelaku bertanggung jawab lintas batas;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): keputusan kepercayaan dipublikasikan dan penyimpangan dari nasihat teknis diperiksa lebih ketat;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): sistem pemulihan memiliki staf dan dana untuk memenuhi jendela tiap tingkat;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): kunci dan pemulihan terverifikasi mengikuti pelaku bertanggung jawab lintas batas;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): keputusan kepercayaan dipublikasikan dan penyimpangan dari nasihat teknis diperiksa lebih ketat;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): sistem pemulihan memiliki staf dan dana untuk memenuhi jendela tiap tingkat;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini
     - [Perkembangan Sejahtera](core_00.000_preamble.md#flourishing): bahaya diperbaiki dan tidak hanya dihukum, dan data tetap privat;
     - [Keberlanjutan](core_00.000_preamble.md#continuity): kapasitas pemulihan bertahan, dan pengadopsi dapat bekerja sama serta kelak bergabung;

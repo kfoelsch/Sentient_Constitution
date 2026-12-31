@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem: [Artigo XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adoção gradual e continuidade do piso de direitos*) e [Artigo XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Vias de saída em caso de falha, redefinição de referência e rastreabilidade*).
-- Ler com: [Critérios de etapa da transição de adoção](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) e [Carta de Adoção](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- Ler com: [Critérios de etapa da transição de adoção](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) e [Carta de Adoção](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 
 </details>
 

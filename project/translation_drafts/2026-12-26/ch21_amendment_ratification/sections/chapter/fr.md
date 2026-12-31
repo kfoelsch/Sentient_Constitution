@@ -34,8 +34,8 @@
   - [Chapitre Dix-neuf](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) contexte de légitimité du changement collectif.
 - Sous-sections : [§§ 3–12](#3-amendment-procedure-requirements) procédure de modification, tests de validité procédurale et de garde (tests 2–4) et ratification.
 - Références en aval :
-  - Les documents d’adoption et la garde des éditions se rattachent à la définition de [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) du chapitre trois.
-  - La [Corpus et hiérarchie des autorités](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) définit l’ensemble connexe d’autorité (Def.I1).
+  - Les documents d’adoption et la garde des éditions se rattachent à la définition de [*Corpus*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) du chapitre trois.
+  - La [Corpus et hiérarchie des autorités](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) définit l’ensemble connexe d’autorité (Def.I1).
   - La réparation de l’invalidité relève des couches de mise en œuvre responsables.
 - À lire avec : [Sous-cœurs 3-A à 3-C](subcore_03.010_definition_structure.md) exigences de publication, de charge et de traçabilité du test procédural 2 et du §3.
 </details>

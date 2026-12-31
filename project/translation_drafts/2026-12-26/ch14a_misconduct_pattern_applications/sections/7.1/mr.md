@@ -20,7 +20,7 @@
   - **चौदावे प्रकरण:**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*निकषसंच*).
 - उत्तरसंंदर्भ: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*उल्लंघन अक्ष स्थान 7–9 निर्धारण*).
-- सोबत वाचा: [बाजार केंद्रीकरण उंबरठा](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) **तिसरे प्रकरण** **§15.1** यंत्रणेने संदर्भित व्याख्येच्या आधारासाठी.
+- सोबत वाचा: [बाजार केंद्रीकरण उंबरठा](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) **तिसरे प्रकरण** **§15.1** यंत्रणेने संदर्भित व्याख्येच्या आधारासाठी.
 
 </details>
 

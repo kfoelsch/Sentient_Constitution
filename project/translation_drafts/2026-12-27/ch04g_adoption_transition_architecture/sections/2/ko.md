@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">출처</span></strong></summary>
 
 - 상위: [제XXXIII조](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*채택 전환 거버넌스, 연속성 및 기준 재설정*).
-- 함께 읽기: [채택 전환](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- 함께 읽기: [채택 전환](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@
 **근거:**
 
 - 전문:
-  - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims) — [번영](definitions/apex_flourishing_aim.md#flourishing-constitutional) 및 [연속성](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims) — [번영](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) 및 [연속성](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad) — 참여, 감독, 책임성 및 적시성;
 - 제이장 원칙:
   - [§3 기본 목표: 복리](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); 그리고

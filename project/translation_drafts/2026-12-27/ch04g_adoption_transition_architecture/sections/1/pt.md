@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem: [Artigo XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Governança, continuidade e redefinição de referência na transição de adoção*).
-- Ler com: [Transição de adoção](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- Ler com: [Transição de adoção](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 Esforço 5: Alinhar novas instituições e sistemas desde o primeiro dia](#8-push-5-align-new-institutions-and-systems-from-day-one): manter novas instituições e sistemas alinhados desde o início;
 - **O que assegura a integridade dos esforços:**
   - [§9 Capacidade transversal, força de trabalho e preparo cívico](#9-cross-cutting-capability-workforce-and-civic-readiness): o mínimo de formação, alfabetização e uso prático exigido antes de declarar exigíveis os deveres de prestação;
-  - [§10 Etapas verificadas, vias de saída e transferência ao estado estável](#10-verified-gates-off-ramps-and-steady-state-handoff): como os cinco esforços orientam decisões verificadas, acionam saídas quando estagnados e culminam na [Carta de Adoção](definitions/adoption_and_transition.md#defc-i1-adoption-charter);
+  - [§10 Etapas verificadas, vias de saída e transferência ao estado estável](#10-verified-gates-off-ramps-and-steady-state-handoff): como os cinco esforços orientam decisões verificadas, acionam saídas quando estagnados e culminam na [Carta de Adoção](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter);
   - [§11 Registro de alcance do piso de direitos](#11-rights-floor-attainment-ledger): as regras de cada registro, incluindo o que mede, como é verificado, quando um domínio falha e como é publicado; e
   - [§12 Prontidão para aplicação e proteção provisória](#12-enforcement-readiness-and-interim-protection): como um piso de direitos é declarado exigível e o que protege seres sencientes até lá.

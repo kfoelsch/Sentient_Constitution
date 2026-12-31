@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">İzleme</span></strong></summary>
 
-- Üst bağlantılar: [Alana Özgü Maddilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Bölüm Beşinci §3 Sistem ve Kurum Şartlarının Ne Zaman Gerektiği](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- Üst bağlantılar: [Alana Özgü Maddilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Bölüm Beşinci §3 Sistem ve Kurum Şartlarının Ne Zaman Gerektiği](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - Birlikte okuyun: [Bölüm Altıncı §7 Orantılı Ölçekleme ve Birleşik Barındırma](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -20,7 +20,7 @@
 
 *Basitçe: küçük işletme kendi işlerini yürütür. Yalnızca bir sınırı aşan eylem için anayasal yerlere ihtiyaç duyar ve tekrar tekrar uygulanan politika bir kez sayılır.*
 
-Bir veya birkaç duyarlı varlığın işlettiği küçük işletme, bir eylem [Alana Özgü Maddilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) uyarınca sınırı aşmadıkça anayasal yerler atamadan kendi işlerini kararlaştırır:
+Bir veya birkaç duyarlı varlığın işlettiği küçük işletme, bir eylem [Alana Özgü Maddilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) uyarınca sınırı aşmadıkça anayasal yerler atamadan kendi işlerini kararlaştırır:
 
 - **Kendi kararları:** işletme piyasa koşullarını şekillendiremiyor ve ilişki kurdukları ayrılabiliyorsa bunlar maddi olarak bağlayıcı eylemler değildir:
   - ne ürettiği veya sattığı;

@@ -25,9 +25,9 @@
 
 - 전문:
   - [헌법의 네 기둥](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 맡는 요소는 다음과 같다.
-    - [참여](definitions/apex_participation_leg.md#participation): 비공식 및 무급 활동도 공식 자격과 같은 기준으로 충족한다.
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 모든 가중치와 승인 결과는 근거와 이의 제기 가능자를 밝힌다.
-    - [적시성](definitions/apex_timeliness_leg.md#timeliness): 가중치는 수동 승인을 기다리지 않고 자동 계산한다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 비공식 및 무급 활동도 공식 자격과 같은 기준으로 충족한다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 모든 가중치와 승인 결과는 근거와 이의 제기 가능자를 밝힌다.
+    - [적시성](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 가중치는 수동 승인을 기다리지 않고 자동 계산한다.
   - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 이바지하는 두 목표.
     - [번영](core_00.000_preamble.md#flourishing): 감응 존재는 불필요한 장벽 없이 준비된 역할에 접근한다.
     - [연속성](core_00.000_preamble.md#continuity): 타인이 의존하는 역할은 준비된 감응 존재가 맡는다.

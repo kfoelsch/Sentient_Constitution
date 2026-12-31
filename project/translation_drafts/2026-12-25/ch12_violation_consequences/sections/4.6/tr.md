@@ -10,10 +10,10 @@
 
 *Yalın ifadeyle geçici tedbir, tüm olgular incelenirken forumun belirli doğrulanmış olgularla yapabileceğidir. Kısıtlama doğrulanmış ihlal tespitini izler. İkisi birleşmez. Tedbir statü etkisi yaratmaz, kısıtlamaya dönüşmez ve altında geçen süre sonraki kısıtlamanın süresine sayılır.*
 
-[Geçici Bekletme](definitions/accountability_and_redress.md#defa-s113-interim-hold), [Bölüm On altı §4 Adlandırılmış Varlığın Yolunda Geçici Tedbir](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) kapsamında geçici korumadır ve kısıtlama değildir. Bu alt bölüm ikisini ayrı tutar:
+[Geçici Bekletme](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold), [Bölüm On altı §4 Adlandırılmış Varlığın Yolunda Geçici Tedbir](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) kapsamında geçici korumadır ve kısıtlama değildir. Bu alt bölüm ikisini ayrı tutar:
 
 - **Farklı tetikleyici:** tedbir [Bölüm On altı §4 Adlandırılmış Varlığın Yolunda Geçici Tedbir](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) içindeki gerekçelere dayanır. Kısıtlama yalnız doğrulanmış ihlal tespitine bağlanır ([§4.1 Tanım ve bağlama](#41-definition-and-attachment)).
-- **Statü etkisi yok:** tedbir doğrulanmış girdi, [Statü Kaydı](definitions/standing.md#defa312-standing-record) veya statü etkisi değildir. Onuncu Bölüme hiçbir şey sağlamaz; sona ermesi ya da kaldırılması da sağlamaz.
+- **Statü etkisi yok:** tedbir doğrulanmış girdi, [Statü Kaydı](definitions/subcore_03.accountability_standing.md#defa312-standing-record) veya statü etkisi değildir. Onuncu Bölüme hiçbir şey sağlamaz; sona ermesi ya da kaldırılması da sağlamaz.
 - **Asla dönüşmez:** süre geçmesi, uzatma veya esas davanın açılması tedbiri kısıtlamaya dönüştürmez. İhlal tespiti doğrulanırsa kısıtlama o tespitten kendi kaydında tasarlanır ve gerekçelendirilir.
 - **Süre sayılır:** aynı olgularla aynı denetimli yola sonradan süreli kısıtlama bağlanırsa tedbir altında geçen süre bu sınıra sayılır. Yapılanlarla karşılanan düzeltme koşullarına sayılmaz.
 - **Kısıtlama yerine geçmez:** tedbirin süresi ve tek uzatması geçince ([Bölüm On altı §5 Zamanında çözüm, maddilik düzeyleri ve gecikme karşıtı disiplin](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)), doğrulanmış ihlal tespiti kısıtlamayı desteklemiyorsa yol yeniden açılır.

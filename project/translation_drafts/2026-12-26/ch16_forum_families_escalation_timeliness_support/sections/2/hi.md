@@ -16,10 +16,10 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): इस अध्याय से जुड़े दायित्व:
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): संवेदनशील प्राणी सही विशेषज्ञता वाले मंच तक पहुँच सकता है;
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): कठिन प्रश्न उस मंच को भेजे जाते हैं जिसे उनका उत्तर देना होता है;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): सहायता और उच्चतर मंच को भेजना मंचों को ईमानदार और सक्षम रखता है;
-    - [समयबद्धता](definitions/apex_timeliness_leg.md#timeliness): समय-सीमाएँ सुनिश्चित करती हैं कि निर्णय समय पर हों;
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): संवेदनशील प्राणी सही विशेषज्ञता वाले मंच तक पहुँच सकता है;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): कठिन प्रश्न उस मंच को भेजे जाते हैं जिसे उनका उत्तर देना होता है;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): सहायता और उच्चतर मंच को भेजना मंचों को ईमानदार और सक्षम रखता है;
+    - [समयबद्धता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): समय-सीमाएँ सुनिश्चित करती हैं कि निर्णय समय पर हों;
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य, जिनकी यह अध्याय सेवा करता है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): संवेदनशील प्राणियों को भरोसेमंद निर्णय मिलते हैं;
     - [निरंतरता](core_00.000_preamble.md#continuity): मामलों की संख्या और प्रश्न बदलने पर भी मंच सक्षम रहते हैं;

@@ -26,8 +26,8 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): यह फ़ाइल जिन अंगों को संभालती है:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): माप से निकला परिणाम उचित, क्रमबद्ध और उससे पता लगाने योग्य हो;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): परिणाम अनिश्चित विलंब के बिना तय क्रम में आएँ;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): माप से निकला परिणाम उचित, क्रमबद्ध और उससे पता लगाने योग्य हो;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): परिणाम अनिश्चित विलंब के बिना तय क्रम में आएँ;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य, जिनकी यह फ़ाइल सेवा करती है:
     - [Flourishing](core_00.000_preamble.md#flourishing): सहायता और हानि अलग रहें ताकि कोई श्रेय के पीछे हानि न छिपाए;
     - [Continuity](core_00.000_preamble.md#continuity): पूर्वानुमेय क्रम समय के साथ प्रस्थिति को भटकने से रोकता है;

@@ -16,10 +16,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [自我决定](definitions/agency_consent_expression.md#defp44-self-determination) · [O](definitions/agency_consent_expression.md#defp44-self-determination) · [M](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/agency_consent_expression.md#self-determination-constitutional-c)
-- [监视边界](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/privacy_and_information.md#surveillance-boundary-a) · [A](definitions/privacy_and_information.md#surveillance-boundary-a) · [C](definitions/privacy_and_information.md#surveillance-boundary-c)
-- [有意义的能动性](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
-- [胁迫与操纵](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [自我决定](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [M](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-c)
+- [监视边界](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-c)
+- [有意义的能动性](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
+- [胁迫与操纵](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
 
 </details>
 
@@ -30,8 +30,8 @@
 本条规定能动自由、免受操纵的自由以及专注自由：
 
 - **能动自由：** 感知者有权对自身及其未来作出知情决定，也有权拒绝此类决定；并应获得准确、符合现实且能反映实质相关状况的理解作为支持。
-- **[免受胁迫和操纵的自由](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation):** 有感知能力者有权免受第三章所定义的胁迫和操纵。这包括掠夺性行为、剥削性设计，以及绕过或推翻自觉选择或利用脆弱性的其他企图。
-  - 威胁或不当利用有感知能力者的[依赖](definitions/efficiency_capacity_dependency.md#defc-s32-dependency)关系。
+- **[免受胁迫和操纵的自由](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation):** 有感知能力者有权免受第三章所定义的胁迫和操纵。这包括掠夺性行为、剥削性设计，以及绕过或推翻自觉选择或利用脆弱性的其他企图。
+  - 威胁或不当利用有感知能力者的[依赖](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency)关系。
   - 持续监视；
   - 无正当理由地排除其参与会对其产生实质影响的系统决策——包括不符合**第四章第X-C条**（*利益相关者角色与参与权利*）及**第三章**（*利益相关者*；*利益相关者权重*）的排斥；
   - 试图绕过自主选择、扭曲审议过程或利用脆弱性的“助推”或算法操纵；

@@ -15,9 +15,9 @@ Setiap pemeriksaan berikutnya, baik sertifikasi, status maupun peninjauan forum,
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad):
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): Pihak terdampak dapat membaca batas sebelum bergantung.
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): Setiap peran dipegang pemegang jabatan bernama yang bertanggung jawab.
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): Peninjau membandingkan tindakan dengan janji.
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): Pihak terdampak dapat membaca batas sebelum bergantung.
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): Setiap peran dipegang pemegang jabatan bernama yang bertanggung jawab.
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): Peninjau membandingkan tindakan dengan janji.
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims):
     - [Kemakmuran](core_00.000_preamble.md#flourishing): Sentien dapat mengandalkan sistem dan lembaga yang mematuhi batas terbit.
     - [Kesinambungan](core_00.000_preamble.md#continuity): Batas tertulis menjaga sistem atau lembaga tetap dalam lingkup saat tumbuh.

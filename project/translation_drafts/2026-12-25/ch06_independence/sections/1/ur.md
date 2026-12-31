@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
-- سابقہ: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [نگرانی](definitions/apex_oversight_leg.md#oversight-constitutional); [جوابدہی](definitions/apex_accountability_leg.md#accountability).
+- سابقہ: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional); [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability).
 - بعد کے: [§3](#3-four-seat-constitutional-requirement) – [§10](#10-relationship-to-later-processes).
 - ساتھ پڑھیں:
   - [S3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification);
@@ -21,17 +21,17 @@
 
 <br>
 
-*سادہ الفاظ میں: کسی آئینی کارروائی—یا پہلے سے مجاز نظام، ادارے یا محدود فیصلہ جاتی دائرے کے اندر کسی متعلقہ فریق کی سطح کے فیصلے—پر اعتماد کرنے سے پہلے اس کے اندر کام الگ ہونے چاہئیں۔ یہ معیار [آئینی معاہدے کی تہہ](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) اور [نظام میں متعلقہ فریق کی شرکت](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) دونوں پر لاگو ہوتا ہے۔ کوئی باشعور ہستی، عہدہ، AI نظام، متعلقہ فریقوں کی مجلس یا نمائندہ جو نتیجہ چاہتا ہو، بیک وقت مبینہ آزاد جانچ فراہم، اس جانچ کا سرکاری ریکارڈ کنٹرول، یا اس کے خلاف چیلنج کا فیصلہ نہیں کر سکتا۔*
+*سادہ الفاظ میں: کسی آئینی کارروائی—یا پہلے سے مجاز نظام، ادارے یا محدود فیصلہ جاتی دائرے کے اندر کسی متعلقہ فریق کی سطح کے فیصلے—پر اعتماد کرنے سے پہلے اس کے اندر کام الگ ہونے چاہئیں۔ یہ معیار [آئینی معاہدے کی تہہ](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) اور [نظام میں متعلقہ فریق کی شرکت](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) دونوں پر لاگو ہوتا ہے۔ کوئی باشعور ہستی، عہدہ، AI نظام، متعلقہ فریقوں کی مجلس یا نمائندہ جو نتیجہ چاہتا ہو، بیک وقت مبینہ آزاد جانچ فراہم، اس جانچ کا سرکاری ریکارڈ کنٹرول، یا اس کے خلاف چیلنج کا فیصلہ نہیں کر سکتا۔*
 
 **مقصد:** چھٹا باب مادی طور پر پابند عمل کے کام چار نشستوں میں الگ کرتا ہے، درخواست یا عمل، جانچ، سرکاری ریکارڈ رکھنا اور اعتراض سننا۔
 
 **کردار:**
 
-- یہ [آئینی معاہدے کی تہہ](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) اور نظام میں فریقوں کی شرکت دونوں پر لاگو ہوتا ہے۔ [آئینی معاہدے کی تہہ](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [نظام میں متعلقہ فریق کی شرکت](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
+- یہ [آئینی معاہدے کی تہہ](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) اور نظام میں فریقوں کی شرکت دونوں پر لاگو ہوتا ہے۔ [آئینی معاہدے کی تہہ](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [نظام میں متعلقہ فریق کی شرکت](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
 - تیسرا باب مادی طور پر پابند عمل سمیت اصطلاحات کی تعریف کرتا ہے۔ [باب تین](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
 - ہر بعد کے آئینی عمل کو بتانا ہوگا کہ وہ چاروں نشستیں کیسے مختص اور استعمال کرتا ہے۔ بعد کا باب علیحدگی، دستبرداری، تحویل، پینل یا نظرثانی کی سخت تر شرائط شامل کر سکتا ہے اور §10 کے مطابق اس باب کو محدود نہیں کر سکتا۔
 
-**باب کا دائرہ:** یہ باب تیسرے باب کی تعریف کے مطابق ہر [مادی طور پر پابند عمل](definitions/governance_architecture.md#defa-s33-materially-binding-act) پر لاگو ہے، جن میں شامل ہیں
+**باب کا دائرہ:** یہ باب تیسرے باب کی تعریف کے مطابق ہر [مادی طور پر پابند عمل](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) پر لاگو ہے، جن میں شامل ہیں
 
 - فیصلہ؛
 - اجازت یا توثیق؛
@@ -57,4 +57,4 @@
 
 آزاد ادارہ کہلانے والے ادارے کی عمومی آزادی کی شرائط یہاں ہیں [باب سات](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
 
-**دائرے سے باہر:** یہ باب طبقہ P کی عملی فریق پر لاگو نہیں ہوتا۔ اس کے اعمال [نجی اکائی](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit)، ایک حساس ہستی، گھرانے یا سب ارکان کے منتخب کردہ محدود نجی حلقے میں رہتے ہیں۔ جس کے اعمال کی دوسروں کو پیروی کرنا ہو یا انہیں طے شدہ سمجھا جا سکے وہ CS-8.305 اور Subcore 8-A کے تحت کم از کم طبقہ L ہے۔ کمپیوٹر کے ساتھ ایک ہستی کو دوسرے نشست دار کی ضرورت نہیں۔ شرط مادی طور پر پابند عمل کے دن سے لاگو ہے۔
+**دائرے سے باہر:** یہ باب طبقہ P کی عملی فریق پر لاگو نہیں ہوتا۔ اس کے اعمال [نجی اکائی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#domain-specific-materiality-private-unit)، ایک حساس ہستی، گھرانے یا سب ارکان کے منتخب کردہ محدود نجی حلقے میں رہتے ہیں۔ جس کے اعمال کی دوسروں کو پیروی کرنا ہو یا انہیں طے شدہ سمجھا جا سکے وہ CS-8.305 اور Subcore 8-A کے تحت کم از کم طبقہ L ہے۔ کمپیوٹر کے ساتھ ایک ہستی کو دوسرے نشست دار کی ضرورت نہیں۔ شرط مادی طور پر پابند عمل کے دن سے لاگو ہے۔

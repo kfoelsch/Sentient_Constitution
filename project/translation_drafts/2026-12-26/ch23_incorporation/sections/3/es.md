@@ -13,7 +13,7 @@
 - Referencias anteriores:
   - [§1](#1-purpose-role-and-scope) (*función del vínculo e invocación dentro del alcance de adopción*);
   - [Capítulo Veintiuno](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000)(*cadena de adopción registrada*);
-  - [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) (*enumeración del texto de implementación e identidad del corpus operativo*) en
+  - [**Corpus**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*enumeración del texto de implementación e identidad del corpus operativo*) en
   - [Capítulo Tres](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 - Referencias posteriores: [§4 Salvaguardias](#4-safeguards) (*reglas contra cambios silenciosos y evasión*); [§5 Marco de adopción y alcance de la autoridad](#5-adoption-framing-and-scope-of-authority) (*cuándo entra en vigor la adopción y cómo se describe*); archivos designados de **texto de implementación**, como ediciones fijadas; referencias a [evidence/](evidence) en §3.4.
 - Leer con: [Subcentros 3-A a 3-C](subcore_03.010_definition_structure.md) (*expectativas de trazabilidad y verificación que respaldan la custodia*); [doc_architecture.md](doc_architecture.md) (*mapa y metadatos de edición no vinculantes salvo adopción*).

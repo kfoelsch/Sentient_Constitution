@@ -32,7 +32,7 @@
         - سلطة منحرفة جوهريًا أو مستحوذ عليها؛
         - إنكار مسار الخلافة السلمية؛ أو
         - تهديد **لأرضية الحقوق**، يعالج وفق **الفصل الرابع** وإجراءات التنفيذ المعتمدة.
-    - **متطلبات متدرجة:** يجوز لنص التنفيذ المحدد وضع متطلبات تخف مع تقدم الولاية إذا استوفت [**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness) و[**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity) و[**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) وفق **الفصل الثاني** و**الفصل الثالث بما فيه قسمه الفرعي**.
+    - **متطلبات متدرجة:** يجوز لنص التنفيذ المحدد وضع متطلبات تخف مع تقدم الولاية إذا استوفت [**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) و[**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) و[**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) وفق **الفصل الثاني** و**الفصل الثالث بما فيه قسمه الفرعي**.
 - **الإنصاف الإجرائي:** يجب أن تستوفي إجراءات سحب الثقة:
     - المتطلبات المنطبقة في **الفصل الرابع** لفئة **المادة الرابعة عشرة** (*مشاركة أصحاب المصلحة في النظام وتمثيلهم والإجراءات القانونية الواجبة*)؛ و
     - **المادة الرابعة عشرة-ج** (*الأدوار الداخلية والمساءلة ومتطلبات الإجراءات الواجبة*) حيث ينطبق إجراء الدور الداخلي.

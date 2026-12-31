@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف · ارزیابی · انطباق</span></strong></summary>
 
-- [حقیقت (محدودیت قانون اساسی)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [یکپارچگی معرفتی](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [قابلیت حسابرسی](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [حقیقت (محدودیت قانون اساسی)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [یکپارچگی معرفتی](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [قابلیت حسابرسی](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 </details>
 
 <br>
@@ -42,7 +42,7 @@
   - قابلیت اطمینان توضیحی یا پیش بینی بلندمدت
   نباید نام تجاری مجله، پروکسی ضریب تاثیر، یا وضعیت سرمقاله بسته را ردیابی کند.
   - اعتبار با انضباط افزایش می‌یابد. هرچه افراد و نهادها معیارهای انتشار، شواهد، تکرار و اصلاح را کامل‌تر رعایت کنند، نتایجشان در تصمیم‌های عمومی، ایمنی یا حکمرانی اعتبار و وزن قانون اساسی بیشتری دارد. دفتر اطلاعات عمومی نردبان نه‌پله‌ای اطمینان را نگه می‌دارد و دفتر ارزیابی پژوهش عمومی آن را بر ادعاهای علمی بیرونی اعمال می‌کند، تکرار مستقل سفارش می‌دهد و ثبت عمومی تکرارها، نتایج صفر و اصلاحات را حفظ می‌کند. [7-D §5](subcore_07.040_public_information_office.md#5-the-confidence-ladder) · [7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)
-  - ادعاهای با [تاثیر مواد](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) که مربوط به خط مشی، ایمنی، یا وابستگی هستند، باید با پیش فرض قوی تکرار مستقل، بررسی خصمانه، یا هر دو پیش از دریافت حمایت نهادی بادوام مواجه شوند.
+  - ادعاهای با [تاثیر مواد](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) که مربوط به خط مشی، ایمنی، یا وابستگی هستند، باید با پیش فرض قوی تکرار مستقل، بررسی خصمانه، یا هر دو پیش از دریافت حمایت نهادی بادوام مواجه شوند.
   - کارهای تکراری، نتیجه تهی و تصحیح محور باید قابل انتشار و استناد با شرایطی باقی بمانند که به سیگنال دهی پرستیژ وابسته نیستند.
 - **تصحیح و قابل اعتراض:** تصحیح، اصلاح و جانشینی با حسن نیت باید آسانتر از پنهان ماندن باشد.
   - سیستم‌های بررسی و ویرایش باید در تصمیم‌گیری‌های عمده پذیرش، تصحیح و پس‌گیری قابل اعتراض، قابل ممیزی، منضبط در تعارض و استدلال‌آور باقی بمانند.

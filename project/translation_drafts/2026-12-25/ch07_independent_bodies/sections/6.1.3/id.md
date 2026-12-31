@@ -7,7 +7,7 @@
 
 ##### 6.1.3 Statistik Satu Arah
 
-Menurut [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule), data dari mana pun mengalir ke statistik dan tidak pernah kembali untuk merugikan siapa pun yang digambarkannya.
+Menurut [One-Way Statistics Rule](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule), data dari mana pun mengalir ke statistik dan tidak pernah kembali untuk merugikan siapa pun yang digambarkannya.
 
 - **Aliran data:**
   - **Masuk:** sumber apa pun, termasuk temuan pelanggaran, berkas kasus, tindakan penegakan dan laporan insiden, dapat dihitung dalam statistik, penelitian, atau pengukuran.

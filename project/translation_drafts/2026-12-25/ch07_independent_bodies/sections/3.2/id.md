@@ -11,7 +11,7 @@
 
 Badan Independen berada di luar kendali pihak yang ditanganinya.
 
-- Di luar kendali: badan berada di luar [Garis Kendali Material](definitions/governance_architecture.md#defa-s48-material-control-line) setiap badan atau pihak yang dilayani, didanai, diperiksa, diukur atau diputusnya, dan dari otoritas pengatur kecuali kewenangan anggaran yang diberikan secara tegas.
+- Di luar kendali: badan berada di luar [Garis Kendali Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) setiap badan atau pihak yang dilayani, didanai, diperiksa, diukur atau diputusnya, dan dari otoritas pengatur kecuali kewenangan anggaran yang diberikan secara tegas.
 - Tanpa pengesampingan: tidak seorang pun boleh mengarahkan pelaksanaan tugasnya dan tindakan otoritas pengatur atau siapa pun tidak dapat menangguhkan syarat standar, bahkan dalam keadaan darurat [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action). Kewenangan darurat yang diberikan kepada badan digunakan atas keputusannya sendiri.
 
 Bukti pola: pemberhentian, penugasan ulang, perubahan gaji atau dana setelah keputusan, temuan atau angka yang merugikan pihak pengubah merupakan bukti campur tangan. Pihak pengubah harus menunjukkan alasan sah, terbit, dan tidak terkait hasil.

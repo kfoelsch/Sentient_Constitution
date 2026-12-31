@@ -25,7 +25,7 @@
 **ఆధారం:**
 
 - పీఠిక:
-  - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) and [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight), ఆస్తి స్థితి, ఖర్చులు, నిల్వ ఉపసంహరణలు ప్రచురించి ఆడిట్ చేస్తారు కాబట్టి;
+  - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability) and [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight), ఆస్తి స్థితి, ఖర్చులు, నిల్వ ఉపసంహరణలు ప్రచురించి ఆడిట్ చేస్తారు కాబట్టి;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): [కొనసాగింపు](core_00.000_preamble.md#continuity) and [సంపన్నత](core_00.000_preamble.md#flourishing), ఉమ్మడి సదుపాయాలు నిర్వహించబడతాయి, మాంద్యం దీర్ఘకాల ఉత్పాదక సామర్థ్యాన్ని సృష్టిస్తుంది కాబట్టి;
 - రెండో అధ్యాయం:
   - [రెండో అధ్యాయం §9.1 ఉత్పాదక సామర్థ్యం](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

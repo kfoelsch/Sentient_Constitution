@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Références</span></strong></summary>
 
 - En amont : [Chapitre Deux §4.1 Aborder le risque](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- À lire avec : [Règle statistique à sens unique](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- À lire avec : [Règle statistique à sens unique](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

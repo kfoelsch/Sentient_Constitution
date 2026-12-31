@@ -26,8 +26,8 @@ Yardımı tanıyan ve zarara yanıt veren toplumun olanı adil biçimde belirlem
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): dosyanın taşıdığı bileşenler:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): statü, kredi ve kusurun doğru tarafa gitmesi için belirlenmiş olgulara dayanır;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): olgular birileri dayanmadan doğrulanıp yazılır;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): statü, kredi ve kusurun doğru tarafa gitmesi için belirlenmiş olgulara dayanır;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): olgular birileri dayanmadan doğrulanıp yazılır;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): dosyanın hizmet ettiği iki amaç:
     - [Gelişip Serpilme](core_00.000_preamble.md#flourishing): hiçbir duyarlı varlık söylenti veya popülerlikle yargılanmaz;
     - [Süreklilik](core_00.000_preamble.md#continuity): güvenilir kayıtlar statü sistemini zaman içinde güvenilir tutar;

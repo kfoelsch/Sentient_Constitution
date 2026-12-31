@@ -13,7 +13,7 @@ Pihak berikut tidak boleh bertindak sebagai kewenangan pembukaan catatan atau ku
 
 - subjek Catatan Status;
 - pihak yang mengklaim kontribusi atau menuduhkan pelanggaran yang dibahas Catatan Status; dan
-- kantor mana pun dalam [Garis Kendali Material](definitions/governance_architecture.md#defa-s48-material-control-line) yang secara material mengendalikan pihak-pihak tersebut atau secara material dikendalikan oleh mereka.
+- kantor mana pun dalam [Garis Kendali Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) yang secara material mengendalikan pihak-pihak tersebut atau secara material dikendalikan oleh mereka.
 
 Di luar pengecualian tersebut:
 

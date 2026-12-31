@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - 配合阅读: 第三章
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [限制](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [限制](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [条 III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [条 XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [条 XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [条 XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [条 XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- 下游: [条 X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [条 XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- 下游: [条 X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [条 XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [系统创设](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [企业创办](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [感知者不排除](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [相称性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [系统创设](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [企业创办](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [感知者不排除](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [相称性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@
 
 **权利及其条件:**
 
-- **创设机构与企业的权利：**依照[感知者不排除](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)，每位有感知者都有权创设、建立、经营并发展新机构与企业。该权利包括：
+- **创设机构与企业的权利：**依照[感知者不排除](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)，每位有感知者都有权创设、建立、经营并发展新机构与企业。该权利包括：
 
-  - 非商业机构——教育、文化、科学、互助、社区、公地治理及类似形式，定义见[系统创设](definitions/collective_choice_and_association.md#defp-s25-system-creation)；以及
+  - 非商业机构——教育、文化、科学、互助、社区、公地治理及类似形式，定义见[系统创设](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation)；以及
 
-  - 商业企业——独资企业、合伙企业、公司、商业合作社、平台型企业及类似形式，定义见[企业创办](definitions/collective_choice_and_association.md#defp-s22-business-creation)，包括创设和经营所需的资本获取、市场准入与许可途径。
+  - 商业企业——独资企业、合伙企业、公司、商业合作社、平台型企业及类似形式，定义见[企业创办](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation)，包括创设和经营所需的资本获取、市场准入与许可途径。
 
   该权利涵盖使新机构得以成立，而不仅是参与既有机构。
 
@@ -78,7 +78,7 @@
 
   - 意图依据创办者或持有者可核实的行为、运营方的设计和控制、奖励及感知者的言论判断。经核实的声明、呼吁或计划若声称他人应受伤害或受禁止的歧视，依第二章 §7.5 构成伤害意图的证据。无论宗教、政治或意识形态标签如何，都按其表述、呼吁或行为判断。单凭信仰或归属不得作不利判断，空泛的善意声明也不能作为有利证据。言论保障见第五章 §7。 [条 VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **限制:** 创设权的限制排除旨在违反宪法约束、通过伤害或就宗旨、控制权、利益进行欺骗而损害安全或真相，或违反第二章 §11 市场结构而集中过多权力的机构和企业。 [限制](definitions/collective_choice_and_association.md#creation-rights-limits) · [限制](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **限制:** 创设权的限制排除旨在违反宪法约束、通过伤害或就宗旨、控制权、利益进行欺骗而损害安全或真相，或违反第二章 §11 市场结构而集中过多权力的机构和企业。 [限制](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [限制](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **不得暗中剥夺：**不得通过以下方式挫败该权利：
 
@@ -110,13 +110,13 @@ XIII-A 的障碍不得阻止他人创办或经营未受锁定影响的运营方�
 
   - 聚集与结社由**第十一-D条**（*集会、异议与和平抗议*）保障；
 
-  - 在既有生产系统中组织工人，依照**第三-C条**（*劳动与经济底线*）受[集体组织](definitions/collective_choice_and_association.md#defp-s23-collective-organization)保障；并且
+  - 在既有生产系统中组织工人，依照**第三-C条**（*劳动与经济底线*）受[集体组织](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization)保障；并且
 
-  - 创设的机构或企业对他人产生实质影响后，**第十-C条**与**第十二条**中的利益相关方权利即适用。 [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - 创设的机构或企业对他人产生实质影响后，**第十-C条**与**第十二条**中的利益相关方权利即适用。 [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 条 X-C · XIV
 
-**实施:** 登记、采纳系统或机构章程、财政待遇、责任、证券监管和解散途径交由第二十三章纳入纪律下的实施文本规定。实施文本不得在 XIII-A 的三项障碍、运营前准备等待、XIII-C 再认证及 XIII-D 执业许可和核准之外进一步缩减权利。 [系统章程](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [机构章程](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**实施:** 登记、采纳系统或机构章程、财政待遇、责任、证券监管和解散途径交由第二十三章纳入纪律下的实施文本规定。实施文本不得在 XIII-A 的三项障碍、运营前准备等待、XIII-C 再认证及 XIII-D 执业许可和核准之外进一步缩减权利。 [系统章程](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [机构章程](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - 条 XIII-A · XIII-C · XIII-D
 

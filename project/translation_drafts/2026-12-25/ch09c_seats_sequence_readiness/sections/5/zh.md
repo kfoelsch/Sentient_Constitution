@@ -32,7 +32,7 @@
     - 在自身奖励结构导致认定事项时改变该结构；
     - 依[Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)第7项，替换或披露被认定不真实的任职者，例如为未披露控制者充当门面的人；
   - **席位、机构章程与系统**
-    - 恢复其[Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)上的独立席位安排；
+    - 恢复其[Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)上的独立席位安排；
     - 纠正机构章程或系统组合；以及
     - 对原因认定追溯至机构的任何系统负责（[Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)）。
 - **能力:** 除[Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)中的因素外，论坛还考察：

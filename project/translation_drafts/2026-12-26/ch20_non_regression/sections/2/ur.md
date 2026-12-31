@@ -16,8 +16,8 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس باب کے زیر نگیں پہلو:
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): ضمانت کو کمزور کرنے والی ہر تبدیلی کی نشاندہی اور توجیہ لازم ہے؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): ہر تبدیلی کا آئینی ضمانتوں سے موازنہ ہوتا ہے؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ضمانت کو کمزور کرنے والی ہر تبدیلی کی نشاندہی اور توجیہ لازم ہے؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): ہر تبدیلی کا آئینی ضمانتوں سے موازنہ ہوتا ہے؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): باشعور ہستیوں کے لیے ضروری تحفظات خاموشی سے نہیں ہٹائے جا سکتے؛
     - [تسلسل](core_00.000_preamble.md#continuity): ضمانتیں وقت اور اقتدار کی تبدیلی کے ساتھ قائم رہتی ہیں؛

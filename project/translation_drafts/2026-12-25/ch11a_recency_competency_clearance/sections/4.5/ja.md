@@ -31,7 +31,7 @@
     - 美容での化学熱傷や感染、食品取扱いでの食中毒など、現実だが比較的軽い害には認定を指定する。
 - **試験と審査：**
   - **回避可能な負担の検査（軽い措置では守れない）：**
-    - 免許や認定は取得者の遵守費用となるため、[回避可能な負担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)でない場合にのみ維持できる。
+    - 免許や認定は取得者の遵守費用となるため、[回避可能な負担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)でない場合にのみ維持できる。
     - 要件を採用する機関は公共リスク局の認定に基づき、開示、登録、保護名称、受入れまたは雇用する運営主体の義務、学習者の監督では危険にさらされる者を守れないため、当該要件が認定された害に必要かつ比例的であることを示す。
     - 検査は各掲載行為と各実務水準に適用する。
     - 認定された害が軽いほど、より軽い措置で足りる可能性が高い。
@@ -72,7 +72,7 @@
     - 学習者は免許や認定を持つ監督者の下で行為を行える。
     - 緊急行為、または保持者に間に合わない場合の行為は禁じられない。
   - **時期と更新：**
-    - 決定は[第XXX-C条](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*適時解決と遅延防止の下限*）の期限に従い、料金と待機は障壁になってはならない（[回避可能な負担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)）。
+    - 決定は[第XXX-C条](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*適時解決と遅延防止の下限*）の期限に従い、料金と待機は障壁になってはならない（[回避可能な負担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)）。
     - 各審査で局が認定を更新し、回避可能な負担でないことを再度示す場合のみ要件を継続する。審査漏れは上位へ送られ、要件を終わらせない。結果は公表する。
 
 **保護措置：**

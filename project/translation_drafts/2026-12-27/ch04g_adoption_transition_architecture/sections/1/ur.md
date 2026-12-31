@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالائی ماخذ: [آرٹیکل XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*قبولیت کی منتقلی کا آئین اور ہجرت کی حکمرانی*).
-- ساتھ پڑھیں: [قبولیت کی منتقلی](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- ساتھ پڑھیں: [قبولیت کی منتقلی](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 کوشش 5: نئے اداروں اور نظاموں کو پہلے دن سے ہم آہنگ کرنا](#8-push-5-align-new-institutions-and-systems-from-day-one): شروع سے مطابقت;
 - **کوششوں کی دیانت داری کے ذرائع:**
   - [§9 صلاحیت، افرادی قوت اور شہری تیاری](#9-cross-cutting-capability-workforce-and-civic-readiness): فرائض کے نفاذ سے پہلے تربیت، خواندگی اور عملی استعمال کی کم از کم سطح;
-  - [§10 تصدیق شدہ مراحل، متبادل راستے اور مستحکم حوالگی](#10-verified-gates-off-ramps-and-steady-state-handoff): فیصلے، تعطل پر متبادل اور قبولیت کے منشور میں اختتام ([قبولیت کا منشور](definitions/adoption_and_transition.md#defc-i1-adoption-charter));
+  - [§10 تصدیق شدہ مراحل، متبادل راستے اور مستحکم حوالگی](#10-verified-gates-off-ramps-and-steady-state-handoff): فیصلے، تعطل پر متبادل اور قبولیت کے منشور میں اختتام ([قبولیت کا منشور](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter));
   - [§11 حقوق کی کم از کم سطح کے حصول کا رجسٹر](#11-rights-floor-attainment-ledger): پیمائش، تصدیق، ناکامی اور اشاعت کے قواعد;
   - [§12 نفاذ کی تیاری اور عبوری تحفظ](#12-enforcement-readiness-and-interim-protection): قابل نفاذ ہونے کا اعلان اور تب تک تحفظ;

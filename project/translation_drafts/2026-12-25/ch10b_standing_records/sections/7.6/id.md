@@ -14,7 +14,7 @@ Kadang kustodian bernama dikecualikan berdasarkan *Tidak ada kustodi sendiri* da
 - **Pengelola yang dikecualikan dan pengelolaan:**
   - **Kustodian yang dikecualikan:** Kustodian yang dikecualikan:
     - **Mencatat:** permintaan dan konflik pada Catatan Status berdasarkan *Entri teratribusi* di bawah.
-    - **Menjaga:** Catatan Status dan buktinya tanpa perubahan berdasarkan [Preservasi Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+    - **Menjaga:** Catatan Status dan buktinya tanpa perubahan berdasarkan [Preservasi Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
     - **Mempertahankan:** jalur gugatan yang diterbitkan tetap terbuka.
     - **Tidak memasukkan:** versi baru Catatan Status selama konflik berlangsung.
   - **Ke mana kustodi dialihkan:** Kustodi Catatan Status tersebut, beserta seluruh jejak auditnya, dialihkan kepada:

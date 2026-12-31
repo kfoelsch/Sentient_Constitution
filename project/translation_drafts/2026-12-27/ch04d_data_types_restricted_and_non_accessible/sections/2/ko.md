@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">참조 경로</span></strong></summary>
 
 - 상위 문서: [제VII-B조](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*정신 자기 소유*).
-- 함께 읽기: [**Def.C2** (*개인정보 보호(정보)* — 동급 정의군의 중심)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- 함께 읽기: [**Def.C2** (*개인정보 보호(정보)* — 동급 정의군의 중심)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -26,9 +26,9 @@
 
 - 전문:
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): 이 문서가 담당하는 요소:
-    - [참여](definitions/apex_participation_leg.md#participation): sentients decide who reaches data about them;
-    - [책임성](definitions/apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
-    - [감독](definitions/apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): sentients decide who reaches data about them;
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims): 이 문서가 담당하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): sentients are protected from exposure and manipulation;
     - [연속성](core_00.000_preamble.md#continuity): security-sensitive material does not expose systems to attack;

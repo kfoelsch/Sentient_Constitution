@@ -12,7 +12,7 @@
 
 > Bu dosya Duyarlı Varlıklar Anayasasının parçasıdır ve yalnızca çekirdeğin geri kalanıyla tek metin olarak okunduğunda bağlayıcıdır. Altıncı Bölüm süreçler arası işlevsel bağımsızlık ve görev ayrılığını içerir. Yayımlanmış koltuk haritasını taşıyan şartı düzenleyen Beşinci Bölümden sonra, sistem uyum belgelendirmesiyle başlayan anayasal süreçlerden önce gelir. [Sistem Şartı veya Kurum Şartı](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [S8-B — sistem uyumu sertifikasyonu](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 >
-> - Anayasal sorumluluk: maddi olarak bağlayıcı işlemlerin görevlerini ayrı koltuklara ayırma, işlem kaydının evrensel asgari içeriği, aktörden ve maddi kontrol hattından bağımsızlık, yayımlanmış yerleşim, çatışma, boşluk, ikame ve yanlış koltuk yönlendirmesi, orantılı ortak barındırma, atfedilebilir devirler ve sonraki süreçlerin asgari bağımsızlığı. Adlandırılmış Bağımsız Organların standart gerekleri 2026-11-20 tarihinde Yedinci Bölüme taşındı. [Maddi Açıdan Bağlayıcı Eylem Kaydı](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line)
+> - Anayasal sorumluluk: maddi olarak bağlayıcı işlemlerin görevlerini ayrı koltuklara ayırma, işlem kaydının evrensel asgari içeriği, aktörden ve maddi kontrol hattından bağımsızlık, yayımlanmış yerleşim, çatışma, boşluk, ikame ve yanlış koltuk yönlendirmesi, orantılı ortak barındırma, atfedilebilir devirler ve sonraki süreçlerin asgari bağımsızlığı. Adlandırılmış Bağımsız Organların standart gerekleri 2026-11-20 tarihinde Yedinci Bölüme taşındı. [Maddi Açıdan Bağlayıcı Eylem Kaydı](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 > - İlke kaynağı işlevsel bağımsızlığın korunmasını ister ve buradaki koltuk mimarisine yönlendirir. [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - Şart Rol Haritasında kurumsal koltuk yerleşimini, asgari personeli, dokuz koltuk türünü, devredilen organların bileşimini ve soruşturma ayrımlarını belirler. [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - Uygulama metinleri koltukları yerleştirir ve işler hale getirir. Daha katı olabilir ve sınırlı özel yetki türleri ekleyebilir, bu bölümü daraltamaz. [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
@@ -48,11 +48,11 @@
   - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - Birlikte okuyun:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
-  - [Atfedilebilir Eylem](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [Atıf Bütünlüğü](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [Denetlenebilirlik](definitions/transparency_and_audit.md#defo11-auditability);
-  - [İtiraz Edilebilirlik](definitions/accountability_and_redress.md#defa-s17-contestability);
-  - [Orantılılık](definitions/harm_and_proportionality.md#defa-i7-proportionality);
+  - [Atfedilebilir Eylem](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [Atıf Bütünlüğü](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [Denetlenebilirlik](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability);
+  - [İtiraz Edilebilirlik](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+  - [Orantılılık](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality);
 </details>
 
 <br>

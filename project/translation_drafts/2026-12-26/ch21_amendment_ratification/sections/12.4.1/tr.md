@@ -10,6 +10,6 @@
 
 Geçiş sırasında Benimseme Geçiş Kaydı tutulur:
 
-- **Ne zaman:** benimseme belgesi yürürlüğe girdiği günden istikrarlı aşamaya dek benimseyen, [Benimseme Geçiş Kaydı](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) (*Aşamalı Benimseme ve Hak Tabanı Sürekliliği*) gereğince [Madde XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) tutup yayımlar.
+- **Ne zaman:** benimseme belgesi yürürlüğe girdiği günden istikrarlı aşamaya dek benimseyen, [Benimseme Geçiş Kaydı](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) (*Aşamalı Benimseme ve Hak Tabanı Sürekliliği*) gereğince [Madde XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) tutup yayımlar.
 - **Geçici kayıtlar:** forum yetki atamasını, kayıt sorumlusu ile denetçi kontrolleri için daire temasını ve benimseyenin tanıdığı güven düzeylerini geçici olarak işaretler.
 - **Güven için forum gerekir:** kamusal düzeyin üzerinde güven tanıyan benimseyenin en azından geçici forum yetki ataması olmalıdır.

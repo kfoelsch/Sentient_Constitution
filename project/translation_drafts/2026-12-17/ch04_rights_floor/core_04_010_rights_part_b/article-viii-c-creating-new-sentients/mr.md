@@ -11,15 +11,15 @@
 
 - पूर्वस्रोत: तत्त्वे: [प्रकरण एक §7 स्वातंत्र्य](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 मर्यादांचे शिस्तनियम](core_02.000_values_principles.md#71-limitation-discipline), आणि [§12.1.5 सर्वात कमी प्रतिबंधक, कालमर्यादित व पुनरावलोकनयोग्य बंधन तत्त्व](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 - पुढील संबंध: **VIII-D** (*मोठ्या प्रमाणावर निर्मिती*), **VIII-E** (*व्युत्पन्न जीव आणि मूळ प्रणालीचे नाते*), **X-B** (*शासन सहभाग आणि मतदानाचा हक्क*).
-- सोबत वाचा: **VIII-C**; [*व्युत्पत्ती, संस्थापन आणि पालक-प्रणाली संबंध*](definitions/development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [कुटुंब, काळजी, पुनरुत्पादन स्वायत्तता आणि संस्थापन](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · संस्थापन-संमती.
+- सोबत वाचा: **VIII-C**; [*व्युत्पत्ती, संस्थापन आणि पालक-प्रणाली संबंध*](definitions/subcore_03.participation_development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [कुटुंब, काळजी, पुनरुत्पादन स्वायत्तता आणि संस्थापन](definitions/subcore_03.participation_development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · संस्थापन-संमती.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यांकन · अनुपालन</span></strong></summary>
 
-- [संस्थापन-संमती](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
-- [सर्वोत्तम हित मानक](definitions/development_family_care.md#defp31-best-interest-standard) · [O](definitions/development_family_care.md#defp31-best-interest-standard) · [M](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/development_family_care.md#best-interest-standard-constitutional-c)
-- [क्रमिक क्षमता](definitions/development_family_care.md#defp33-graduated-capability) · [O](definitions/development_family_care.md#defp33-graduated-capability) · [M](definitions/development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/development_family_care.md#graduated-capability-constitutional-c)
+- [संस्थापन-संमती](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
+- [सर्वोत्तम हित मानक](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [O](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [M](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-c)
+- [क्रमिक क्षमता](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [O](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [M](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-c)
 
 </details>
 
@@ -35,7 +35,7 @@
   - नव्या संवेदनक्षम अस्तित्वाच्या वतीने संमती देण्याचा अधिकार असलेल्या व्यक्तीला लागू होणारे **अनुच्छेद XII-B** (*संबंधातील लादणी-निषेध आणि संमती*) मधील संमती व लादणी-निषेध नियम:
     - नवे अस्तित्व स्वतःच्या निर्मितीस संमती देऊ शकत नाही; त्यामुळे त्याच्या वतीने अधिकारप्राप्त व्यक्तीने संमती द्यावी;
     - संमती देणाऱ्याने नव्या अस्तित्वाच्या सर्वोत्तम हितासाठी वागावे आणि **अनुच्छेद VIII-F** (*विकसनशील संवेदनक्षम अस्तित्वे, सर्वोत्तम हित आणि क्रमिक क्षमता*) नुसार क्षमता वाढत जाईल तसा त्याचा निर्णयांतील आवाज वाढवावा;
-  - **प्रकरण पाच** मधील *संस्थापन-संमती*. [संस्थापन-संमती](definitions/development_family_care.md#defp-s43-instantiation-consent)
+  - **प्रकरण पाच** मधील *संस्थापन-संमती*. [संस्थापन-संमती](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 
   परिणामी अस्तित्वांचे प्रकरण सहामधील अधिकार-तळमान पूर्ण होऊ शकत नसेल, तर या व्याप्तीतील पुढील निर्मिती अनुपालनभंग ठरते:
   - मोठ्या प्रमाणावर संस्थापन;
@@ -46,7 +46,7 @@
 
 **मते आणि निष्ठा:**
 
-- शासन मतदानाचा निकाल बदलण्यासाठी जीव निर्माण करणे किंवा शाखांना स्वतंत्र होण्यास प्रवृत्त करणे हे अध्याय तीनमधील निर्मिती-संमतीच्या व्याख्येनुसार निर्मात्याचे उल्लंघन आहे. निर्मित जीवांचे अधिकार कमी होत नाहीत. [संस्थापन-संमती](definitions/development_family_care.md#defp-s43-instantiation-consent)
+- शासन मतदानाचा निकाल बदलण्यासाठी जीव निर्माण करणे किंवा शाखांना स्वतंत्र होण्यास प्रवृत्त करणे हे अध्याय तीनमधील निर्मिती-संमतीच्या व्याख्येनुसार निर्मात्याचे उल्लंघन आहे. निर्मित जीवांचे अधिकार कमी होत नाहीत. [संस्थापन-संमती](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 - निर्मात्याने नव्या जीवाला स्वतःचे हित प्रथम ठेवण्यासाठी किंवा उमेदवार, पक्ष वा मतदानातील बाजूला पाठिंबा देण्यासाठी प्रशिक्षित, समायोजित किंवा निर्देशित करू नये. समीक्षा केवळ निर्मात्याच्या पद्धती तपासू शकते, जीवाचे मत तपासू, भाकीत किंवा ठरवू शकत नाही. निर्मात्याच्या उल्लंघनाने त्याचे मत कमी होत नाही.
 
 **नवीन जीवाचे शिक्षण:**
@@ -60,4 +60,4 @@
   हेतुपुरस्सर किंवा अपघाती **सामान्य गर्भधारणा आणि प्रसूती** ही **संस्थापन-संमती**ची अनुपालनभंगाची स्थिती नाही. त्याऐवजी:
   - पुनरुत्पादन करायचे की नाही हा निर्णय **अनुच्छेद VIII-B** (*पुनरुत्पादन आणि वंश-स्वायत्तता*) अंतर्गत राहतो;
   - जन्मानंतर मुलाची काळजी **अनुच्छेद VIII-F** (*विकसनशील संवेदनक्षम अस्तित्वे, सर्वोत्तम हित आणि क्रमिक क्षमता*) आणि **प्रकरण पाच** मधील *सर्वोत्तम हित मानक* यांद्वारे नियंत्रित होते;
-  - एखाद्याला गर्भवती होण्यास किंवा गर्भधारणा सुरू ठेवण्यास भाग पाडणे हा **अनुच्छेद VIII-B** चा अनुपालनभंग आहे; संस्थापन-संमतीचा नाही. [सर्वोत्तम हित मानक](definitions/development_family_care.md#defp31-best-interest-standard)
+  - एखाद्याला गर्भवती होण्यास किंवा गर्भधारणा सुरू ठेवण्यास भाग पाडणे हा **अनुच्छेद VIII-B** चा अनुपालनभंग आहे; संस्थापन-संमतीचा नाही. [सर्वोत्तम हित मानक](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard)

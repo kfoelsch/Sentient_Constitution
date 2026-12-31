@@ -11,7 +11,7 @@
 
 Conflitos variam com o sujeito e as regras de custódia também. Se o sujeito é Parte com Carta, seu escopo ou sistema que custodia, é **Registro de operador**. Se é ser ou instituição que usa, depende ou é afetado pelos sistemas, é **Registro de parte interessada**. Sem esses sujeitos, seguem-se *Separação de deveres* e *Sem autocustódia*. Ambos os tipos seguem essas regras e prevalece a resposta mais estreita. Se inclui Parte com Carta e interessado, valem regras do operador.
 
-- **Registro de operador:** O conflito é permanente, pois a Parte com Carta julgaria a si mesma. Todo órgão de sua [Linha de Controle Material](definitions/governance_architecture.md#defa-s48-material-control-line) fica excluído desses Registros em todo o escopo.
+- **Registro de operador:** O conflito é permanente, pois a Parte com Carta julgaria a si mesma. Todo órgão de sua [Linha de Controle Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) fica excluído desses Registros em todo o escopo.
   - O Mapa nomeia autoridade, custodiante, assento de contestação e via independente, todos fora dessa linha ([Capítulo Cinco §6 Mapa de Funções da Carta e custódia de Registros](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
   - A Parte com Carta não pode escolhê-los, nomeá-los, financiá-los por canal que controla, removê-los nem mudar essas entradas sozinha.
   - Nenhum órgão interno pode ocupar esses assentos, sozinho ou sob salvaguarda conjunta.

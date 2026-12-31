@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">स्रोत</span></strong></summary>
 
 - मूळ स्रोत: [अनुच्छेद XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*टप्प्याटप्प्याचा स्वीकार आणि हक्क किमान सातत्य*) and [अनुच्छेद XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*अपयशाचे पर्याय, पुनर्आधार आणि मागोवा*).
-- सोबत वाचा: [स्वीकार संक्रमण टप्पा निकष](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) and [स्वीकार सनद](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- सोबत वाचा: [स्वीकार संक्रमण टप्पा निकष](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) and [स्वीकार सनद](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 
 </details>
 

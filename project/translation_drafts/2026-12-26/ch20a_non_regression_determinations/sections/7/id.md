@@ -23,7 +23,7 @@ Saat keabsahan perubahan diragukan, [Bab Dua puluh](core_19.000_non_regression.m
 
 - pemeriksaan ketat;
 - penangguhan sementara bila secara material diperlukan;
-- [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation); dan
+- [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); dan
 - publikasi pemulihan.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

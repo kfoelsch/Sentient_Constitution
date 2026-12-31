@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*تداوم: اصطلاحات افت تدریجی و سلامت شیوه شکست*)،
       - **CJS-3.130 §21** (*تداوم: اصطلاحات استحکام در برابر خصومت و مقاومت در برابر سوءاستفاده*).
   - [CS-19.305 §11 حکمرانی یکپارچه خطر (رده A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab)؛ **CJS-3.125 §15** (*صداقت سابقه رده‌بندی بااهمیت*).
-  - [خطر وجودی](definitions/safety_resilience_emergency.md#defc-s63-existential-risk)؛ [شکست آبشاری](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure)؛ [§4 معنای محلی «سیستمی»](#cs-local-systemic-classification-language).
+  - [خطر وجودی](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk)؛ [شکست آبشاری](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure)؛ [§4 معنای محلی «سیستمی»](#cs-local-systemic-classification-language).
 
 </details>
 

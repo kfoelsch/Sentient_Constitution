@@ -18,16 +18,16 @@
     - [第VI-C条：不歧视](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - 亲密推断涉及身体完整性时适用[第VII-A条：身体自有权](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)
     - [第XVIII-A条：可审计性和可观察证据](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)适用于亲密信号处理中的证据与可观察路径。
-- 集群组成部分：[不歧视、受保护特征、尊严、亲密信号准入限制及第VII-E条身份的依赖集群](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination)。
+- 集群组成部分：[不歧视、受保护特征、尊严、亲密信号准入限制及第VII-E条身份的依赖集群](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination)。
 - 结合阅读：
-  - [受保护特征](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics)，
-  - [受保护特征代理与不平等影响](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact)，
-  - [同意](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent)，
-  - [性同意](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual)，
-  - [胁迫与操纵](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)，
-  - [尊严与平等道德地位](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)，
-  - [实质公平](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness)，以及
-  - [受保护内部状态边界与禁止绕过N类](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)。
+  - [受保护特征](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics)，
+  - [受保护特征代理与不平等影响](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact)，
+  - [同意](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent)，
+  - [性同意](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s13-consent-sexual)，
+  - [胁迫与操纵](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation)，
+  - [尊严与平等道德地位](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)，
+  - [实质公平](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)，以及
+  - [受保护内部状态边界与禁止绕过N类](../../../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)。
 </details>
 
 <br>
@@ -60,7 +60,7 @@
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **如何衡量和评估**
-  - 主要指标：[参与衡量系列](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family)——受影响的有感知能力的存在能否公平参与，拥有发言权、准入、诚实审议、学习和隐私？在此询问以下情况是否在缺少必要的狭义理由或前提时发生：
+  - 主要指标：[参与衡量系列](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family)——受影响的有感知能力的存在能否公平参与，拥有发言权、准入、诚实审议、学习和隐私？在此询问以下情况是否在缺少必要的狭义理由或前提时发生：
     - 使用私密媒体、性经历信号、类似推断或真实或被认为具有的商业性服务身份限制：
       - 就业；
       - 住房；
@@ -71,13 +71,13 @@
       - 类似准入；或
     - 主要对第VII-E条保护的行为施加负担的“中立”规则。
 
-    主要评估：将抓取、索引、推断或评分私密媒体或性经历信号的流程，包括用于就业、地位、声誉系统或类似筛选的流程，视为歧视和信息误用损害的高风险用途。须依据[必要性](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity)和[比例性](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality)提供狭义理由。此类流程须符合：
+    主要评估：将抓取、索引、推断或评分私密媒体或性经历信号的流程，包括用于就业、地位、声誉系统或类似筛选的流程，视为歧视和信息误用损害的高风险用途。须依据[必要性](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)和[比例性](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)提供狭义理由。此类流程须符合：
     - 第VII-A条（身体自有权）；
     - 第XVIII-A条（可审计性和可观察证据）；
     - [分部4-A——数据类型](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types)和[CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（信息类型与处理）；
-    - [尊严与平等道德地位](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)；
-    - [可质疑性](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)；
-    - [透明度](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency)；以及
+    - [尊严与平等道德地位](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)；
+    - [可质疑性](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)；
+    - [透明度](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)；以及
     - 第VI-C条（不歧视）。
 
     第VII-E条范围内商业性服务工作的真实或被认为具有的身份影响下列准入时，须特别谨慎：

@@ -16,8 +16,8 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الركائز التي يحملها هذا الفصل:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): لا يختبئ الدستور خلف قانون آخر ولا يتجاوزه سرًا؛
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): تُبيّن علاقته بالقانون الآخر ليراها الجميع؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): لا يختبئ الدستور خلف قانون آخر ولا يتجاوزه سرًا؛
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): تُبيّن علاقته بالقانون الآخر ليراها الجميع؛
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): كلا الهدفين اللذين يخدمهما الفصل:
     - [الازدهار](core_00.000_preamble.md#flourishing): تحتفظ الكائنات ذات الإحساس بحمايتها حيث ينطبق الدستور؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): يمكن للدستور أن ينمو مع بقائه متماسكًا؛

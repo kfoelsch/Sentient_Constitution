@@ -25,8 +25,8 @@
 
 - 序言
   - [宪法四元](core_00.000_preamble.md#constitutional-tetrad)：本文件体现的支柱
-    - [问责](definitions/apex_accountability_leg.md#accountability)：每项衡量说明路径及依据来源。
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：审查者可在各处用相同表格核查衡量。
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：每项衡量说明路径及依据来源。
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：审查者可在各处用相同表格核查衡量。
   - [两项宪法宗旨](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两个目标
     - [Flourishing](core_00.000_preamble.md#flourishing)：照护、修理、教学和能动性列为利益路径。
     - [Continuity](core_00.000_preamble.md#continuity)：生态与审慎勤勉在两轴上均为独立领域。

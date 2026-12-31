@@ -25,9 +25,9 @@ Jenis menjelaskan apa data itu, sedangkan tata kelola menentukan apa yang boleh 
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang diatur berkas ini:
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): orang dapat melihat, mengekspor, dan menghapus data tentang dirinya;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap penggunaan data dapat dikaitkan dengan pelaku bernama;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): sistem berdampak tinggi menerbitkan dasar **Tipe O** yang dapat diperiksa siapa pun;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): orang dapat melihat, mengekspor, dan menghapus data tentang dirinya;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap penggunaan data dapat dikaitkan dengan pelaku bernama;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): sistem berdampak tinggi menerbitkan dasar **Tipe O** yang dapat diperiksa siapa pun;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): orang tetap mengendalikan identitas dan datanya sendiri;
     - [Kesinambungan](core_00.000_preamble.md#continuity): data penting bagi kesinambungan tetap ada setelah layanan berakhir atau berubah;

@@ -14,7 +14,7 @@
 - తదుపరి సంబంధం: పాలనలో పాల్గొనడం, స్థితి
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status). ప్రాథమిక రాజ్యాంగ ఎంపిక, భాగస్వాముల విధానం
-  - [Chapter Three — Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), సంబంధిత
+  - [Chapter Three — Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice), సంబంధిత
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) కార్యనిర్దేశ పాఠ మార్గాల్లో ఉన్నాయి.
   - అర్హమైన **ఉల్లంఘన అక్షం 7, 8 లేదా 9 స్థానాల** నిర్ధారణలపై **తుది రాజ్యాంగ వ్యతిరేక దుర్వ్యవహార హోదా (ACMD)** కోసం, ఈ ఉపవిభాగంలోని **రాజ్యాంగ వ్యతిరేక దుర్వ్యవహారం — తిరిగి చెల్లింపు ముందస్తు షరతు** తో ముడిపడిన న్యాయ ప్రక్రియ రక్షణల కోసం **పద్నాలుగవ అధ్యాయం** (*రాజ్యాంగ వ్యతిరేక దుర్వ్యవహారం*) చూడాలి.
 - కలిపి చదవాలి:

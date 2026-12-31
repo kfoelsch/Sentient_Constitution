@@ -14,17 +14,17 @@
 
 - 상위 근거:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [실질적 구속 행위 기록](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [귀속 가능한 조치](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [귀속 무결성](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [기록 무결성](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [실질적 구속 행위 기록](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [귀속 가능한 조치](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [귀속 무결성](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [기록 무결성](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - 후속 적용: [CS-19.305 §10 검사 가능하고 귀속 가능한 행위](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — 공유 좌석 규칙](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*기계 검증이 가능한 기본 형식으로 절차를 지원하며 두 번째 정의는 아님*).
 - 함께 읽기: [§5 잘못된 좌석으로의 이관](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *쉽게 말해, 모든 실질적으로 구속력 있는 행위에는 무슨 일이 있었는지, 각 좌석을 누가 맡았는지, 무엇이 결정되었는지, 이의를 어디로 제기할지 보여주는 행위 기록이 있어야 합니다.*
 
-실질적으로 구속력 있는 모든 행위에는 식별 가능한 [실질적 구속 행위 기록](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)(**행위 기록**)가 있어야 합니다. 행위 기록은 적용되는 절차별 공식 기록 하나에 담거나, 귀속 가능하고 무결성을 보존하는 연결된 공식 기록 집합으로 구성할 수 있습니다. 기존 공식 기록 또는 연결된 집합이 모든 필수 요소를 명확히 식별하고, 링크와 버전 이력을 보존하며, 승인된 공식 기록 경로를 통해 계속 접근 가능하다면 별도의 중복 문서는 필요하지 않습니다.
+실질적으로 구속력 있는 모든 행위에는 식별 가능한 [실질적 구속 행위 기록](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)(**행위 기록**)가 있어야 합니다. 행위 기록은 적용되는 절차별 공식 기록 하나에 담거나, 귀속 가능하고 무결성을 보존하는 연결된 공식 기록 집합으로 구성할 수 있습니다. 기존 공식 기록 또는 연결된 집합이 모든 필수 요소를 명확히 식별하고, 링크와 버전 이력을 보존하며, 승인된 공식 기록 경로를 통해 계속 접근 가능하다면 별도의 중복 문서는 필요하지 않습니다.
 
 행위 기록은 최소한 다음을 식별해야 합니다.
 

@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*포럼 형성, 구조 매핑 및 재판부 구조*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*청렴성 안전장치, 장악 방지 운영 및 자기심판 방지 지원*) 정합성 판단;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*기관 설계, 권력 분립 및 권한 관리*) 기관 계열에 반영된 기관 의무와 감독 범위 표현에 관해;
-  - [제3장 — 본문집](definitions/corpus_and_authority.md#defi13-corpus) (*편입된 기관 규칙의 이행 파일 지정 및 관리 용어*).
+  - [제3장 — 본문집](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*편입된 기관 규칙의 이행 파일 지정 및 관리 용어*).
 - 제3절 내:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

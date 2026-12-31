@@ -29,9 +29,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">นิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การไม่กีดกันการรับรู้รู้สึก](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [ความจำเป็น](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [ความได้สัดส่วน](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [การไม่กีดกันการรับรู้รู้สึก](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [ความจำเป็น](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -45,7 +45,7 @@
 
 **สิ่งที่ต้องรอ:**
 
-- **ใหม่และมีสาระสำคัญ:** อำนาจนั้นมีต่อผู้อื่น มีสาระสำคัญตามเกณฑ์เฉพาะด้าน และไม่อยู่ในกฎบัตรสถาบันกับบันทึกการรับรองปัจจุบัน สถาบันรับอำนาจโดยแก้กฎบัตร การเผยแพร่เพียงอย่างเดียวไม่อนุญาตให้ใช้ [9-E §3.1](subcore_09.050_new_material_authority_system_reopening.md#31-what-counts-as-new-material-authority) ให้นิยามไว้ [สาระสำคัญเฉพาะสาขา](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) · [กฎบัตรสถาบัน](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)
+- **ใหม่และมีสาระสำคัญ:** อำนาจนั้นมีต่อผู้อื่น มีสาระสำคัญตามเกณฑ์เฉพาะด้าน และไม่อยู่ในกฎบัตรสถาบันกับบันทึกการรับรองปัจจุบัน สถาบันรับอำนาจโดยแก้กฎบัตร การเผยแพร่เพียงอย่างเดียวไม่อนุญาตให้ใช้ [9-E §3.1](subcore_09.050_new_material_authority_system_reopening.md#31-what-counts-as-new-material-authority) ให้นิยามไว้ [สาระสำคัญเฉพาะสาขา](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) · [กฎบัตรสถาบัน](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)
 - **ทุกชั้นต้องรอ:** ไม่มีชั้นใดได้รับยกเว้น และเหตุฉุกเฉินหรือความเร่งด่วนไม่ยกเลิกการรอ
 - **รอเฉพาะอำนาจนั้น:** สถาบันยังคงก่อตั้ง เผยแพร่กฎบัตร และทำงานเดิม การรอต้องไม่ขัดขวางการก่อตั้ง ดำเนินงาน เข้าร่วม ทำงาน หรือรับบริการจากฝ่ายดำเนินงาน หรือการก่อตั้งอีกฝ่าย
 
@@ -53,12 +53,12 @@
 
 - **สันนิษฐานว่าอนุมัติ:** จะปฏิเสธได้เมื่อเวทีพิสูจน์ในบันทึกการรับรองว่ามีหนึ่งในหกอุปสรรคที่เงื่อนไขการรับรองควบคุมไม่ได้ ตาม [9-E §3.3](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority) ขนาด อายุ ความมั่งคั่ง การไม่มีบันทึกเดิม การแข่งขัน และการคุ้มครองผู้เดิมไม่ใช่อุปสรรค
 - **ความพร้อมต่อความเสี่ยง:** ตามสัดส่วนชั้นและความเสียหายที่เกี่ยวข้อง ต้องมีการประเมินความเสี่ยงที่น่าเชื่อถือ แผน วิธีหยุดหรือส่งมอบ และความสามารถดำเนินแผน ตาม [9-E §3.4](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority)
-- **ความเงียบและความเสี่ยงร้ายแรง:** หากเวทีเงียบเกินกำหนด ความล่าช้าเป็นข้อบกพร่องของเวที และคำขอส่งทันทีไปยังอีกเวทีในครอบครัวเดียวกัน หากเวทีนั้นเงียบด้วย อำนาจได้รับอนุมัติชั่วคราวและคำขอถูกส่งขึ้นอีก ตามบทสอง §15.7 ความเงียบไม่อนุมัติแผนความเสี่ยงนอกแบบหรืออำนาจที่มีความเสี่ยงน่าเชื่อถือว่าจะเกิดความเสียหายที่ย้อนคืนไม่ได้หรือร้ายแรงระดับภัยพิบัติ อีกเวทีตัดสินในกรอบเวลาระดับ A [15.7](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) · [ความเสียหายที่ย้อนคืนไม่ได้](definitions/harm_and_proportionality.md#defa16-irreversible-harm)
+- **ความเงียบและความเสี่ยงร้ายแรง:** หากเวทีเงียบเกินกำหนด ความล่าช้าเป็นข้อบกพร่องของเวที และคำขอส่งทันทีไปยังอีกเวทีในครอบครัวเดียวกัน หากเวทีนั้นเงียบด้วย อำนาจได้รับอนุมัติชั่วคราวและคำขอถูกส่งขึ้นอีก ตามบทสอง §15.7 ความเงียบไม่อนุมัติแผนความเสี่ยงนอกแบบหรืออำนาจที่มีความเสี่ยงน่าเชื่อถือว่าจะเกิดความเสียหายที่ย้อนคืนไม่ได้หรือร้ายแรงระดับภัยพิบัติ อีกเวทีตัดสินในกรอบเวลาระดับ A [15.7](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) · [ความเสียหายที่ย้อนคืนไม่ได้](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)
 - **เวลา:** การรับรองใหม่ใช้กรอบเวลา [มาตรา XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) และค่าธรรมเนียมกับการรอต้องไม่เป็นอุปสรรค
 
 **หลักประกัน:**
 
 - **ภาระพิสูจน์:** ฝ่ายที่คงการรอต้องแสดงว่าอำนาจนั้นใหม่และมีสาระสำคัญ
-- **เงื่อนไขเท่าเทียมและเบาที่สุด:** การรอใช้เท่ากันกับทุกสถาบันในชั้นเดียวกัน ต้นทุนและความลึกเป็นไปตามภาระที่หลีกเลี่ยงได้และการกำกับตามชั้น ห้ามใช้กีดกันสถาบันใหม่หรือเล็กหรือคุ้มครองผู้เดิม [ภาระที่หลีกเลี่ยงได้](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) · [การกำกับตามการจัดชั้น](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
+- **เงื่อนไขเท่าเทียมและเบาที่สุด:** การรอใช้เท่ากันกับทุกสถาบันในชั้นเดียวกัน ต้นทุนและความลึกเป็นไปตามภาระที่หลีกเลี่ยงได้และการกำกับตามชั้น ห้ามใช้กีดกันสถาบันใหม่หรือเล็กหรือคุ้มครองผู้เดิม [ภาระที่หลีกเลี่ยงได้](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) · [การกำกับตามการจัดชั้น](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
 - **ข้อจำกัด:** การรอต้องไม่ขัดขวางค่าจ้างงานอื่น หลักประกันสิทธิ การเข้าถึงเพื่ออยู่รอด คำพูด การป้องกันตน หรือการรายงานที่ได้รับคุ้มครอง และห้ามใช้กับผู้เห็นต่าง ผู้รายงาน หรือผู้จัดตั้งแรงงาน
 - **การคุ้มครอง:** หลักประกันเหล่านี้คุ้มครองผู้มีความรู้สึกจากการรอ ไม่เป็นเหตุให้สถาบันใช้อำนาจใหม่ก่อนเวลา

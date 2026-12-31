@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ رسانی</span></strong></summary>
 
 - ماخذ: [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*حکمرانی میں شرکت اور ووٹ کا استحقاق*)۔
-- ساتھ پڑھیں: [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)۔
+- ساتھ پڑھیں: [Sentience Non-Exclusion](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)۔
 
 </details>
 
@@ -23,5 +23,5 @@
 
 - **عمر کی ممانعت نہیں:** **تقویمی عمر یا زندگی کا مرحلہ اکیلا** نااہل نہ کرے۔
 - **رہائش عمر کا قاعدہ نہیں:** [§6 Joining the Electorate](#6-joining-the-electorate) میں رہائش کی مدت ہر فرد پر یکساں لاگو ہے۔
-- **اہلیت کی شرائط:** اہلیت، صلاحیت یا کردار کی موزونیت کی شرائط **ذیلی حصے سمیت باب سوم** ([**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness)، [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) اور [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity)) پوری کریں اور **پوشیدہ عمری امتیاز** نہ بنیں۔
+- **اہلیت کی شرائط:** اہلیت، صلاحیت یا کردار کی موزونیت کی شرائط **ذیلی حصے سمیت باب سوم** ([**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)، [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) اور [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)) پوری کریں اور **پوشیدہ عمری امتیاز** نہ بنیں۔
 - **معطلی اور بحالی:** اس شرکت کی معطلی اور بحالی انہی آئینی اور شامل معیار کے تحت **قابل اطلاق حیثیت کی پابندی لگنے اور اٹھنے** کی پیروی کرتی ہے۔

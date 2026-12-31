@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [非无国籍状态](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [非无国籍状态](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [非无国籍状态](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [非无国籍状态](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@
 
 - **紧急限制：** 第十六章 §5.1 要求期限、个别依据、相称审查及恢复。笼统的边境安全或容量主张不能证明持久限制正当。必要性和相称性须独立证明并记录。
 
-- **禁止间接拒绝：** 官僚、行政或分配机制应按实际效果评价。旨在耗尽申请人精力的拖延、违反有感知能力者不排除原则的证件排除，以及将申请人导向不等同服务，均不合规。 [有感知能力者不排除](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **禁止间接拒绝：** 官僚、行政或分配机制应按实际效果评价。旨在耗尽申请人精力的拖延、违反有感知能力者不排除原则的证件排除，以及将申请人导向不等同服务，均不合规。 [有感知能力者不排除](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

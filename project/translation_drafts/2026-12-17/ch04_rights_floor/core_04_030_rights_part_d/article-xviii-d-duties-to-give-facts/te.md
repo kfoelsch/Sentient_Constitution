@@ -18,11 +18,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [బలవంతపు సాక్ష్యం](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [O](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [M](definitions/truth_and_publication.md#compelled-testimony-a) · [A](definitions/truth_and_publication.md#compelled-testimony-a) · [C](definitions/truth_and_publication.md#compelled-testimony-c)
-- [వాణిజ్య అనుసరణ](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/collective_choice_and_association.md#commercial-compliance-c)
-- [నిర్వహణ పక్షం](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
-- [అవసరం](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [అనుపాతత](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [బలవంతపు సాక్ష్యం](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [M](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-c)
+- [వాణిజ్య అనుసరణ](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-c)
+- [నిర్వహణ పక్షం](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
+- [అవసరం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [అనుపాతత](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -34,19 +34,19 @@
 
 **విధుల పరిధి:**
 
-- **బలవంతపు సాక్ష్యం:** వేదిక కేసు, దర్యాప్తు, ఆడిట్ లేదా ధృవీకరణలో [బలవంతపు సాక్ష్యం](definitions/truth_and_publication.md#defa-i1-compelled-testimony), లేదా ప్రజా చర్యలకు లెక్క చెప్పాల్సిన అధికారి నుండి సాక్ష్యం, [**అధికరణం XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*మౌన హక్కు*) అనుమతించిన మేరకే కోరవచ్చు.
+- **బలవంతపు సాక్ష్యం:** వేదిక కేసు, దర్యాప్తు, ఆడిట్ లేదా ధృవీకరణలో [బలవంతపు సాక్ష్యం](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony), లేదా ప్రజా చర్యలకు లెక్క చెప్పాల్సిన అధికారి నుండి సాక్ష్యం, [**అధికరణం XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*మౌన హక్కు*) అనుమతించిన మేరకే కోరవచ్చు.
 - **రికార్డులు సాక్ష్యం కావు:** sentient‌ను ఇప్పుడు చెప్పమని బలవంతం చేసే మాటలను మౌన హక్కు రక్షిస్తుంది. ముందే ఉంచిన రికార్డులు, [అధ్యాయం ఆరు §9 చర్య రికార్డులు మరియు ఆపాదించగల అప్పగింతలు](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) కిందివి, అలాగే వ్యక్తి మాటలకు స్వతంత్రంగా ఉన్న ఇతర సాక్ష్యాలను వాటి స్వంత నియమాల ప్రకారం పొందవచ్చు.
-- **అవసరమైన వెల్లడింపులు, సమాధానాలు:** రాజ్యాంగం కోరే వెల్లడింపులు—ఉదాహరణకు [వాణిజ్య అనుసరణ](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) కోరే వాస్తవాలు లేదా ధృవీకరణ ప్రకటన—మరియు [ఉపకోర్ 7-E ప్రజా ప్రమాద కార్యాలయం](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) హెచ్చరికకు సమాధానం వంటి అవసరమైన ప్రతిస్పందనలు తప్పనిసరిగా ఇవ్వాలి.
+- **అవసరమైన వెల్లడింపులు, సమాధానాలు:** రాజ్యాంగం కోరే వెల్లడింపులు—ఉదాహరణకు [వాణిజ్య అనుసరణ](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) కోరే వాస్తవాలు లేదా ధృవీకరణ ప్రకటన—మరియు [ఉపకోర్ 7-E ప్రజా ప్రమాద కార్యాలయం](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) హెచ్చరికకు సమాధానం వంటి అవసరమైన ప్రతిస్పందనలు తప్పనిసరిగా ఇవ్వాలి.
 - **వాస్తవంగా అనుబంధం:** sentient‌కు ఉన్న అనుబంధమే నిర్ణయించాల్సిన విషయం యొక్క భాగమైనప్పుడే, దాని గురించి అడిగే ప్రశ్న వాస్తవానికి సంబంధించినదవుతుంది.
 
 **ఇవి బలవంతపు ప్రసంగం ఎందుకు కావు:**
 
 - **సందేశాలు కాదు, వాస్తవాలు:** వాస్తవాలను అందించే చట్టబద్ధ విధి, బలవంతపు సాక్ష్యంతో సహా, [**అధికరణం XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*మౌన హక్కు*)లోని *బలవంతపు ప్రసంగం* నియమాల ప్రకారం బలవంతపు ప్రసంగం కాదు. ప్రతి విధిని దాని స్వంత నియమాలు మరియు ఈ ఉప-అధికరణ నియంత్రిస్తాయి.
-- **వాణిజ్య అనుసరణ:** [వాణిజ్య అనుసరణ](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) షరతు బలవంతపు ప్రసంగం కాదు. అది:
+- **వాణిజ్య అనుసరణ:** [వాణిజ్య అనుసరణ](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) షరతు బలవంతపు ప్రసంగం కాదు. అది:
   - ఇతరులకు ఏదైనా అందించే చర్యకు అనుసంధానమై ఉంటుంది;
   - దాని గురించి ధృవీకరించగల వాస్తవాలనే అడుగుతుంది;
   - సులభంగా అంచనా వేయలేని లేదా నివారించలేని గ్రహీతలకు శారీరకంగా లేదా సమానంగా తీవ్రమైన హాని కలిగించే విశ్వసనీయ మార్గం ఆ అందించే వస్తువులో ఉందనే ప్రచురిత నిర్ధారణపై ఆధారపడుతుంది; మరియు
-  - అధ్యాయం మూడు [*వాణిజ్య అనుసరణ*](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) నిర్వచనంలోని నాలుగు ప్రశ్నలకు అవును అనే సమాధానం పొందుతుంది. మొదటి మూడు (ఆఫర్, వాస్తవం, ప్రమాదం) పై అంశాలను కవర్ చేస్తాయి. నాలుగోది (అతి తక్కువ పరిమితి) ఈ విషయాలు అడుగుతుంది:
+  - అధ్యాయం మూడు [*వాణిజ్య అనుసరణ*](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) నిర్వచనంలోని నాలుగు ప్రశ్నలకు అవును అనే సమాధానం పొందుతుంది. మొదటి మూడు (ఆఫర్, వాస్తవం, ప్రమాదం) పై అంశాలను కవర్ చేస్తాయి. నాలుగోది (అతి తక్కువ పరిమితి) ఈ విషయాలు అడుగుతుంది:
     - తేలికైన చర్య ఆ గ్రహీతలను రక్షించలేదా;
     - అదే రకమైన ఆఫర్ చేసే ప్రతి పక్షానికీ ఒకే నియమం వర్తిస్తుందా; మరియు
     - షరతును సవాలు చేసి సమీక్షించవచ్చా, దాన్ని విధించిన పక్షంపైనే భారం ఉందా.
@@ -55,7 +55,7 @@
 
 **సంస్థలు, వ్యవస్థలకు ప్రత్యేక హక్కు లేదు:**
 
-- **నిర్వహణ రికార్డులు పొందవచ్చు:** సంస్థలు, [నిర్వహణ పక్షాలు](definitions/materiality_and_scrutiny.md#defo-i7-operating-party), వ్యవస్థలకు ఈ విధుల నుంచి ప్రత్యేక హక్కు లేదు. వాటి నిర్వహణ రికార్డులు, లాగ్‌లు, అవసరమైన వెల్లడింపులు పొందవచ్చు. వాటిలో పనిచేసే sentient తమ గురించి సమాధానం ఇవ్వడానికి [**అధికరణం XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*మౌన హక్కు*) కింద నిరాకరించవచ్చు.
+- **నిర్వహణ రికార్డులు పొందవచ్చు:** సంస్థలు, [నిర్వహణ పక్షాలు](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party), వ్యవస్థలకు ఈ విధుల నుంచి ప్రత్యేక హక్కు లేదు. వాటి నిర్వహణ రికార్డులు, లాగ్‌లు, అవసరమైన వెల్లడింపులు పొందవచ్చు. వాటిలో పనిచేసే sentient తమ గురించి సమాధానం ఇవ్వడానికి [**అధికరణం XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*మౌన హక్కు*) కింద నిరాకరించవచ్చు.
 
 **ప్రతి విధిపై పరిమితులు:**
 

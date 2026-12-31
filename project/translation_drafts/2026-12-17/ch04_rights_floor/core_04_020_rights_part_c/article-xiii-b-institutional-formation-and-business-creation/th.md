@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - อ่านร่วมกับ: บทสาม
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [ข้อจำกัด](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [ข้อจำกัด](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [มาตรา III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [มาตรา XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [มาตรา XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [มาตรา XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [มาตรา XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- ปลายทาง: [มาตรา X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [มาตรา XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- ปลายทาง: [มาตรา X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [มาตรา XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">นิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การสร้างระบบ](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [การสร้างธุรกิจ](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [การไม่กีดกันการรับรู้รู้สึก](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [ความจำเป็น](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [ความได้สัดส่วน](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [การสร้างระบบ](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [การสร้างธุรกิจ](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [การไม่กีดกันการรับรู้รู้สึก](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [ความจำเป็น](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@
 
 **สิทธิและเงื่อนไข:**
 
-- **สิทธิในการจัดตั้งสถาบันและกิจการ:** ผู้มีความรู้สึกทุกคนมีสิทธิสร้าง จัดตั้ง ดำเนินงาน และพัฒนาสถาบันและกิจการใหม่ ภายใต้หลัก[การไม่กีดกันผู้มีความรู้สึก](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) ครอบคลุมถึง:
+- **สิทธิในการจัดตั้งสถาบันและกิจการ:** ผู้มีความรู้สึกทุกคนมีสิทธิสร้าง จัดตั้ง ดำเนินงาน และพัฒนาสถาบันและกิจการใหม่ ภายใต้หลัก[การไม่กีดกันผู้มีความรู้สึก](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) ครอบคลุมถึง:
 
-  - สถาบันที่ไม่แสวงหากำไร — ด้านการศึกษา วัฒนธรรม วิทยาศาสตร์ การช่วยเหลือซึ่งกันและกัน ชุมชน การกำกับดูแลทรัพยากรร่วม และรูปแบบเทียบเคียงกัน — ตามนิยาม[การสร้างระบบ](definitions/collective_choice_and_association.md#defp-s25-system-creation); และ
+  - สถาบันที่ไม่แสวงหากำไร — ด้านการศึกษา วัฒนธรรม วิทยาศาสตร์ การช่วยเหลือซึ่งกันและกัน ชุมชน การกำกับดูแลทรัพยากรร่วม และรูปแบบเทียบเคียงกัน — ตามนิยาม[การสร้างระบบ](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation); และ
 
-  - กิจการเชิงพาณิชย์ — กิจการเจ้าของคนเดียว ห้างหุ้นส่วน บริษัท สหกรณ์เชิงพาณิชย์ ธุรกิจบนแพลตฟอร์ม และรูปแบบเทียบเคียงกัน — ตามนิยาม[การสร้างธุรกิจ](definitions/collective_choice_and_association.md#defp-s22-business-creation) รวมถึงช่องทางการเข้าถึงเงินทุน การเข้าสู่ตลาด และการขอใบอนุญาตที่จำเป็นต่อการจัดตั้งและดำเนินกิจการ
+  - กิจการเชิงพาณิชย์ — กิจการเจ้าของคนเดียว ห้างหุ้นส่วน บริษัท สหกรณ์เชิงพาณิชย์ ธุรกิจบนแพลตฟอร์ม และรูปแบบเทียบเคียงกัน — ตามนิยาม[การสร้างธุรกิจ](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) รวมถึงช่องทางการเข้าถึงเงินทุน การเข้าสู่ตลาด และการขอใบอนุญาตที่จำเป็นต่อการจัดตั้งและดำเนินกิจการ
 
   สิทธินี้ครอบคลุมการทำให้สถาบันใหม่เกิดขึ้น ไม่ใช่เพียงการเข้าร่วมสถาบันที่มีอยู่แล้ว
 
@@ -78,7 +78,7 @@
 
   - เจตนาพิจารณาจากพฤติกรรมที่ตรวจสอบได้ของผู้ก่อตั้งหรือผู้ถืออำนาจ การออกแบบและการควบคุมฝ่ายดำเนินงาน รางวัล และคำกล่าวของสิ่งมีความรู้สึก คำกล่าว การเรียกร้อง หรือแผนที่ตรวจสอบแล้วว่าผู้อื่นสมควรได้รับอันตรายหรือการเลือกปฏิบัติที่ต้องห้าม เป็นหลักฐานเจตนาทำร้ายตามบทสอง §7.5 พิจารณาสิ่งที่กล่าว เรียกร้อง หรือทำ โดยไม่คำนึงถึงป้ายทางศาสนา การเมือง หรืออุดมการณ์ ความเชื่อหรือสมาชิกภาพเพียงอย่างเดียวไม่เป็นผลร้าย และการอ้างเจตนาดีล้วน ๆ ไม่เป็นผลดี หลักประกันเรื่องคำกล่าวอยู่ในบทห้า §7 [มาตรา VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **ข้อจำกัด:** ขอบเขตสิทธิการก่อตั้งไม่ครอบคลุมสถาบันหรือธุรกิจที่ออกแบบให้ละเมิดข้อจำกัดรัฐธรรมนูญ บ่อนทำลายความปลอดภัยหรือความจริงด้วยการทำร้ายหรือหลอกลวงเรื่องจุดประสงค์ การควบคุมหรือผลประโยชน์ หรือรวมอำนาจขัดโครงสร้างตลาดในบทสอง §11 [ข้อจำกัด](definitions/collective_choice_and_association.md#creation-rights-limits) · [ข้อจำกัด](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **ข้อจำกัด:** ขอบเขตสิทธิการก่อตั้งไม่ครอบคลุมสถาบันหรือธุรกิจที่ออกแบบให้ละเมิดข้อจำกัดรัฐธรรมนูญ บ่อนทำลายความปลอดภัยหรือความจริงด้วยการทำร้ายหรือหลอกลวงเรื่องจุดประสงค์ การควบคุมหรือผลประโยชน์ หรือรวมอำนาจขัดโครงสร้างตลาดในบทสอง §11 [ข้อจำกัด](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [ข้อจำกัด](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **ห้ามปฏิเสธทางอ้อม:** ห้ามทำลายสิทธินี้ด้วยวิธีต่อไปนี้:
 
@@ -110,13 +110,13 @@
 
   - การชุมนุมและการรวมกลุ่มอยู่ภายใต้ **บทความ XII-A** (*การชุมนุม การเห็นต่าง และการประท้วงโดยสงบ*);
 
-  - การรวมกลุ่มของแรงงานภายในระบบการผลิตที่มีอยู่ อยู่ภายใต้[การจัดองค์กรร่วม](definitions/collective_choice_and_association.md#defp-s23-collective-organization) ตาม **บทความ III-C** (*พื้นด้านแรงงานและเศรษฐกิจ*); และ
+  - การรวมกลุ่มของแรงงานภายในระบบการผลิตที่มีอยู่ อยู่ภายใต้[การจัดองค์กรร่วม](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization) ตาม **บทความ III-C** (*พื้นด้านแรงงานและเศรษฐกิจ*); และ
 
-  - เมื่อสถาบันหรือกิจการที่จัดตั้งขึ้นส่งผลต่อผู้อื่นอย่างมีนัยสำคัญ ให้ใช้สิทธิของผู้มีส่วนได้เสียตาม **บทความ X-C** และ **XIV** กับสถาบันหรือกิจการนั้น [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - เมื่อสถาบันหรือกิจการที่จัดตั้งขึ้นส่งผลต่อผู้อื่นอย่างมีนัยสำคัญ ให้ใช้สิทธิของผู้มีส่วนได้เสียตาม **บทความ X-C** และ **XIV** กับสถาบันหรือกิจการนั้น [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 มาตรา X-C · XIV
 
-**การดำเนินการ:** การจดทะเบียน การรับกฎบัตรระบบหรือสถาบัน การปฏิบัติทางการคลัง ความรับผิด การกำกับหลักทรัพย์ และวิธียุบให้เป็นเรื่องของข้อความดำเนินการตามหลักการผนวกในบทสิบสี่บวกสิบ ข้อความนั้นจำกัดสิทธิไม่ได้เกินสามอุปสรรคของ XIII-A การรอความพร้อม การรับรองใหม่ใน XIII-C และใบอนุญาตกับการรับรองใน XIII-D [กฎบัตรระบบ](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [กฎบัตรสถาบัน](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**การดำเนินการ:** การจดทะเบียน การรับกฎบัตรระบบหรือสถาบัน การปฏิบัติทางการคลัง ความรับผิด การกำกับหลักทรัพย์ และวิธียุบให้เป็นเรื่องของข้อความดำเนินการตามหลักการผนวกในบทสิบสี่บวกสิบ ข้อความนั้นจำกัดสิทธิไม่ได้เกินสามอุปสรรคของ XIII-A การรอความพร้อม การรับรองใหม่ใน XIII-C และใบอนุญาตกับการรับรองใน XIII-D [กฎบัตรระบบ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [กฎบัตรสถาบัน](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - มาตรา XIII-A · XIII-C · XIII-D
 

@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- पूर्ववर्ती: [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- पूर्ववर्ती: [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - साथ पढ़ें: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -20,7 +20,7 @@
 
 *सरल शब्दों में: छोटा व्यवसाय अपने मामले चलाता है। संवैधानिक सीटें केवल उस कार्य के लिए चाहिए जो सीमा पार करता है और बार-बार लागू नीति एक बार गिनी जाती है।*
 
-एक व्यक्ति या कुछ लोगों द्वारा चलाया जाने वाला छोटा व्यवसाय अपने निर्णय स्वयं लेता है। [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) के अंतर्गत कोई कार्य सीमा पार करे तभी संवैधानिक सीटें भरनी होती हैं।
+एक व्यक्ति या कुछ लोगों द्वारा चलाया जाने वाला छोटा व्यवसाय अपने निर्णय स्वयं लेता है। [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) के अंतर्गत कोई कार्य सीमा पार करे तभी संवैधानिक सीटें भरनी होती हैं।
 
 - **उसके अपने निर्णय:** जहाँ व्यवसाय बाज़ार की शर्तें तय नहीं कर सकता और दूसरे लेन-देन से हट सकते हैं, ये तात्त्विक रूप से बाध्यकारी कार्य नहीं हैं।
   - वह क्या बनाता या बेचता है

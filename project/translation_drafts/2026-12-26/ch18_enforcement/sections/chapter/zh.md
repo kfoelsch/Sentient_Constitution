@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">文集位置（非操作性）：文件结构与阅读规则</span></strong></summary>
 
-> 本文件是**有感者宪法的一部分**，与其余核心文本合为一体阅读时才**具有约束力**。本文件包含**第十八章**（*执行*），说明地位认定流程、论坛和认证程序产生的[有约束力的命令](definitions/accountability_and_redress.md#defa-s14-binding-order)如何由谁执行，以及如何防止逃避或拖延执行。本章承接规定谁作决定的[第十五章 标准、转交与论坛案件](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)和[第十六章 论坛类别、升级、及时解决与支持](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)，并在增加特别执行规则的[子核心18-A——特别执行](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement)和管理执行权的[第十九章 治理](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)之前阅读。章节编号和交叉引用与 `tools/architecture/chapter_numbers.json` 登记表一致。
+> 本文件是**有感者宪法的一部分**，与其余核心文本合为一体阅读时才**具有约束力**。本文件包含**第十八章**（*执行*），说明地位认定流程、论坛和认证程序产生的[有约束力的命令](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)如何由谁执行，以及如何防止逃避或拖延执行。本章承接规定谁作决定的[第十五章 标准、转交与论坛案件](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)和[第十六章 论坛类别、升级、及时解决与支持](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)，并在增加特别执行规则的[子核心18-A——特别执行](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement)和管理执行权的[第十九章 治理](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)之前阅读。章节编号和交叉引用与 `tools/architecture/chapter_numbers.json` 登记表一致。
 >
 > - **宪法主管事项：**命令如何成为现实，由谁何时执行，以及如何防止规避、拖延或暗中搁置。
 > - **防止迁移规则：**本章不重述命令如何形成或谁裁决争议。产生命令的章节保留其规则，[第1节](#1-purpose-role-and-scope)说明本章涵盖和留给别处的事项。
@@ -50,4 +50,4 @@
 
 <br>
 
-第十八章在宪法上主管**如何执行[有约束力的命令](definitions/accountability_and_redress.md#defa-s14-binding-order)**，包括谁可执行、在何期限内执行，以及防止规避或拖延的保障。
+第十八章在宪法上主管**如何执行[有约束力的命令](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)**，包括谁可执行、在何期限内执行，以及防止规避或拖延的保障。

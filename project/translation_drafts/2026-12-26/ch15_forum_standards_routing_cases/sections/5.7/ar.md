@@ -13,7 +13,7 @@
 
 تحفظ سجلات قضايا المنتديات حيث يصل إليها الكائنون الواعيون المحتاجون إليها وحيث لا يمحوها إخفاق واحد.
 
-- يحفظ الجزء العام من سجل قضية المنتدى في [المكتبة الدستورية](definitions/forums_and_routing.md#defa22-constitutional-library). ويحفظ الجزء المقيد كاملاً في [الأرشيف الدستوري](definitions/forums_and_routing.md#defa21-constitutional-archive)، ويترك كل عنصر مختوم علامة في المكتبة.
+- يحفظ الجزء العام من سجل قضية المنتدى في [المكتبة الدستورية](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library). ويحفظ الجزء المقيد كاملاً في [الأرشيف الدستوري](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive)، ويترك كل عنصر مختوم علامة في المكتبة.
 - يحفظ المكتبة والأرشيف أمين مستقل عن المنتدى الذي أنشأ القيود.
 - عند إغلاق المسألة، يحصل كل قيد غير روتيني على نسخة احتياطية مادية محفوظة دون اتصال وبعيداً عن نظم المنتدى. لا تحتاج القيود الروتينية إليها، وعند الشك يعد القيد غير روتيني.
-- يحتفظ [سجل أساسي](definitions/forums_and_routing.md#defa24-essential-record) بنسخته المادية الاحتياطية في ثلاثة أماكن منفصلة على الأقل في مناطق مختلفة. سجلات المكانة في الخانة 5 فما فوق سجلات أساسية ([المتن الفرعي 10-B §8.5 النسخ المادية الاحتياطية والنسخ المعتمدة](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).
+- يحتفظ [سجل أساسي](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) بنسخته المادية الاحتياطية في ثلاثة أماكن منفصلة على الأقل في مناطق مختلفة. سجلات المكانة في الخانة 5 فما فوق سجلات أساسية ([المتن الفرعي 10-B §8.5 النسخ المادية الاحتياطية والنسخ المعتمدة](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).

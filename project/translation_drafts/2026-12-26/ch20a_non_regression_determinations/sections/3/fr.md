@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Référence en amont : [Chapitre Vingt §3 Plancher de non-régression](core_19.000_non_regression.md#3-non-regression-floor).
-- À lire avec : [Minorité](definitions/community_and_fairness.md#defp-i7-minority).
+- À lire avec : [Minorité](definitions/subcore_03.participation_community_and_fairness.md#defp-i7-minority).
 
 </details>
 
@@ -23,7 +23,7 @@ Un changement renforçant une protection pour une classe couverte et l’affaibl
 
 - **Les minimums d’abord :** aucun changement ne peut faire passer une classe sous le minimum garanti à chaque être sensible par une protection de [Chapitre Vingt §3 Plancher de non-régression](core_19.000_non_regression.md#3-non-regression-floor). C’est un affaiblissement matériel pour cette classe, quel que soit l’effet sur une autre.
 - **Minorité favorisée par défaut :** au-dessus des minimums, le changement échoue s’il affaiblit la protection de la classe minoritaire pour renforcer celle d’une autre. Cette règle ne l’invalide pas s’il affaiblit une classe non minoritaire pour renforcer la minorité.
-- **Qui est la minorité :** [Minorité](definitions/community_and_fairness.md#defp-i7-minority) la définit comme la classe ayant moins de pouvoir marchand ou institutionnel. Elle est présumée inclure les groupes touchés par la dépendance, à haut risque et définis par une Caractéristique protégée et exposés à un désavantage dans l’affaire. Sinon, c’est la classe plus petite, selon les effets réels et non les libellés.
+- **Qui est la minorité :** [Minorité](definitions/subcore_03.participation_community_and_fairness.md#defp-i7-minority) la définit comme la classe ayant moins de pouvoir marchand ou institutionnel. Elle est présumée inclure les groupes touchés par la dépendance, à haut risque et définis par une Caractéristique protégée et exposés à un désavantage dans l’affaire. Sinon, c’est la classe plus petite, selon les effets réels et non les libellés.
 - **Écarter la règle par défaut :** seulement si la décision publiée montre que la minorité conserve le cœur de la protection et ne subit pas de désavantage matériel. Le proposant doit nommer les classes de chaque côté dans la justification exigée par [Chapitre Vingt et un §5 Charge de justification et traçabilité publique](core_20.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability), et le **Forum constitutionnel** décide selon §4 (*Qui décide*).
 
 <a id="4-who-decides"></a>

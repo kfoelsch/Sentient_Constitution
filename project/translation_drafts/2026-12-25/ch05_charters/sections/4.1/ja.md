@@ -7,7 +7,7 @@
 
 #### 4.1 組織形成の権利
 
-誰でも新しいシステム、組織、ビジネスを設立することができます。その権利は [第 XIII-B 条](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*組織の形成と事業の創出*) に規定されています。この章では、次に来る義務を追加します。 運営主体 が行うことが、[ドメイン固有の重要性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) の 9 つの領域のいずれかにおいて他の人にとって重要になると、事前に、自分が行う権限を主張していることを公の場で述べなければなりません ([§3 システムと 機関憲章 が必要な場合](#3-when-system-and-institutional-charters-are-required))。 システム憲章 または 機関憲章 を採用することは、その権利や 権利の床 保護を狭める目的で読まれてはなりません。
+誰でも新しいシステム、組織、ビジネスを設立することができます。その権利は [第 XIII-B 条](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*組織の形成と事業の創出*) に規定されています。この章では、次に来る義務を追加します。 運営主体 が行うことが、[ドメイン固有の重要性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) の 9 つの領域のいずれかにおいて他の人にとって重要になると、事前に、自分が行う権限を主張していることを公の場で述べなければなりません ([§3 システムと 機関憲章 が必要な場合](#3-when-system-and-institutional-charters-are-required))。 システム憲章 または 機関憲章 を採用することは、その権利や 権利の床 保護を狭める目的で読まれてはなりません。
 
 **組織形成の権利が及ばないもの。**[§4.2 第一の限定：感知者に対する未解除のロック](#42-first-limit-an-outstanding-lock-on-a-sentient)、[§4.3 第二の限定：具体的な検証済み事実に基づく短期の留保](#43-second-limit-a-short-hold-on-specific-verified-facts)、[§4.4 第三の限定：運営主体自体に対するロック](#44-third-limit-a-lock-on-the-operating-party-itself)という三つの門を除き、**第XIII-B条**（*機関形成と事業創設*）は次を保護しない：
 

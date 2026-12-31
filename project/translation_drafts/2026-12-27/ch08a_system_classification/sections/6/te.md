@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">సంబంధాలు</span></strong></summary>
 
 - పైస్థాయి: [Subcore 8-B వ్యవస్థ అనుగుణత ధృవీకరణ మూల్యాంకనం](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- దీనితో చదవాలి: [వ్యవస్థ వర్గీకరణ రికార్డు](definitions/system_certification.md#defc-s83-system-classification-record).
+- దీనితో చదవాలి: [వ్యవస్థ వర్గీకరణ రికార్డు](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@
 ఆధారపడే రకాన్ని ఇలా కనుగొని నమోదు చేయాలి.
 
 - **కనుగొన్న అత్యంత బలమైన ఆధారపడటాన్ని ఉపయోగించాలి.** సాధారణ, క్షీణించిన, ప్రతికూల పరిస్థితులను పరిశీలించాలి. ఆధార శృంఖలాల ద్వారా, వ్యవస్థలు కలిసి పనిచేయడం వల్ల లేదా అనేక వ్యవస్థల్లో కూడడం వల్ల కలిగే ఆధారపడటాన్ని చేర్చాలి.
-- **వ్యవస్థ తరగతి పక్కనే నమోదు చేయాలి.** [వ్యవస్థ వర్గీకరణ రికార్డు](definitions/system_certification.md#defc-s83-system-classification-record) రెండింటినీ పేర్కొనాలి. అక్షరాలు తరచూ సరిపోతాయి, కానీ ఒక నిర్ధారణ మరొకదాని స్థానాన్ని తీసుకోదు. ఉదాహరణకు, చాలా పెద్ద తయారీ సంస్థ కేవలం దాని ప్రమాదం వల్ల Class A కావచ్చు, కొనుగోలుదారులు మాత్రం దానిపై Dep-L స్థాయిలోనే ఆధారపడవచ్చు.
+- **వ్యవస్థ తరగతి పక్కనే నమోదు చేయాలి.** [వ్యవస్థ వర్గీకరణ రికార్డు](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) రెండింటినీ పేర్కొనాలి. అక్షరాలు తరచూ సరిపోతాయి, కానీ ఒక నిర్ధారణ మరొకదాని స్థానాన్ని తీసుకోదు. ఉదాహరణకు, చాలా పెద్ద తయారీ సంస్థ కేవలం దాని ప్రమాదం వల్ల Class A కావచ్చు, కొనుగోలుదారులు మాత్రం దానిపై Dep-L స్థాయిలోనే ఆధారపడవచ్చు.
 - **ఎక్కడ ఉపయోగిస్తారు:** ఆధారపడే రకం ఎవరు కీలక వ్యవస్థ సంరక్షకులో ([Subcore 9-A §6 సంరక్షకుడిగా వర్గీకరణ](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)), ఒక భాగానికి తేలికైన బాధ్యతలు వర్తించవచ్చో ([CS-8.305 §7 వర్గీకరణ పాలన, వెల్లడింపు, సవాలు](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)) నిర్ణయించడంలో సహాయపడుతుంది.

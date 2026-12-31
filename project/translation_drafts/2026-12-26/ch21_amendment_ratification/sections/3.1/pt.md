@@ -12,17 +12,17 @@
 
 - Referências anteriores: [§1](#1-purpose-role-and-scope) *Finalidade*.
 - Referências posteriores: [§3.2](#32-proposal-hearing-and-comment-window) proposta, audiência e prazo de comentários.
-- Ler com: [Capítulo Três *Corpus*](definitions/corpus_and_authority.md#defi13-corpus) e [*Subnúcleo*](definitions/corpus_and_authority.md#subcore).
+- Ler com: [Capítulo Três *Corpus*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) e [*Subnúcleo*](definitions/subcore_03.integrative_corpus_and_authority.md#subcore).
 </details>
 
 <br>
 
 *Em termos simples: um procedimento emenda o núcleo, o subnúcleo e o texto de implementação. O núcleo não pode ser alterado disfarçando a mudança como edição de implementação.*
 
-Este procedimento emenda todos os níveis desta Constituição e seu [Corpus](definitions/corpus_and_authority.md#defi13-corpus):
+Este procedimento emenda todos os níveis desta Constituição e seu [Corpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus):
 
 - **Arquivos do núcleo:** uma mudança no núcleo é emenda desta Constituição.
-- **Arquivos do subnúcleo:** uma mudança em arquivo de [subcore](definitions/corpus_and_authority.md#subcore) é emenda desta Constituição.
+- **Arquivos do subnúcleo:** uma mudança em arquivo de [subcore](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) é emenda desta Constituição.
 - **Texto de implementação:** um arquivo de implementação listado no Corpus é emendado pelo mesmo procedimento.
 
 Toda mudança segue integralmente este capítulo, incluindo o exame rigoroso da **seção 4** quando afeta direitos. Não se pode alterar o núcleo ou subnúcleo como edição do texto de implementação.

@@ -13,12 +13,12 @@
 - Önceki hükümler: [§6.1](#61-entitlement-and-eligibility)–[§6.2](#62-records-gates-and-method-neutrality) hak, kayıtlar ve meşruiyet eşiği koşulları.
 - Sonraki hükümler: [XXX-B Maddesi: Hak Çatışması Usulü ve Onarıcı Uyum](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) ve [İkinci Bölüm §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) uyarınca hak çatışması disiplini. İtiraz ve yeniden açma yolları Dördüncü Bölümdedir.
 - Birlikte okuyun:
-  - [Def.P2 Bağlayıcı Paydaş Seçimi](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice), dahil olmak üzere
-  - [Bağlayıcı Paydaş Seçimi — Karar Çözümleme Koşulları](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
-  - [Paydaş Temsili ve Ağırlık Sınırları (Bağlayıcı Paydaş Seçimi)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) ve
-  - [Paydaş Hak Çatışması Kaydı (Bağlayıcı Paydaş Seçimi)](definitions/collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice); ayrıca
+  - [Def.P2 Bağlayıcı Paydaş Seçimi](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice), dahil olmak üzere
+  - [Bağlayıcı Paydaş Seçimi — Karar Çözümleme Koşulları](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
+  - [Paydaş Temsili ve Ağırlık Sınırları (Bağlayıcı Paydaş Seçimi)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) ve
+  - [Paydaş Hak Çatışması Kaydı (Bağlayıcı Paydaş Seçimi)](definitions/subcore_03.participation_collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice); ayrıca
   - hakları maddi olarak etkileyen süreç tasarımı için [Dördüncü Bölüm: Temel Haklar](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) ve
-  - [Müzakere Öncesi Acil Eylem (Bağlayıcı Kolektif Seçim)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
+  - [Müzakere Öncesi Acil Eylem (Bağlayıcı Kolektif Seçim)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
 </details>
 
 <br>

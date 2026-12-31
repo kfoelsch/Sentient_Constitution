@@ -25,9 +25,9 @@
 
 - முன்னுரை:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு கொண்டுள்ள அடிப்படைகள்:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ஒவ்வொரு கட்டுப்படுத்தும் தேர்வும் சரிபார்க்கக்கூடிய முடிவுப் பதிவை விடுகிறது;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): முடிவுகள் சுயாதீன சரிபார்ப்புக்கு திறந்தவை;
-    - [Participation](definitions/apex_participation_leg.md#participation): கட்டுப்படுத்தும் தேர்வுக்கு முன் பாதிக்கப்பட்டோர் கருத்து கேட்கப்படுகிறது;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ஒவ்வொரு கட்டுப்படுத்தும் தேர்வும் சரிபார்க்கக்கூடிய முடிவுப் பதிவை விடுகிறது;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): முடிவுகள் சுயாதீன சரிபார்ப்புக்கு திறந்தவை;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): கட்டுப்படுத்தும் தேர்வுக்கு முன் பாதிக்கப்பட்டோர் கருத்து கேட்கப்படுகிறது;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவை செய்யும் இரு நோக்கங்கள்:
     - [Flourishing](core_00.000_preamble.md#flourishing): உணர்வுள்ள உயிர்களுக்கு அவற்றைக் கட்டுப்படுத்தும் தேர்வுகளில் நியாயமான கருத்துரிமை உண்டு;
     - [Continuity](core_00.000_preamble.md#continuity): எல்லாத் தரப்பும் நம்பக்கூடிய செயல்முறையில் பிணக்குகள் தீர்க்கப்படுகின்றன;

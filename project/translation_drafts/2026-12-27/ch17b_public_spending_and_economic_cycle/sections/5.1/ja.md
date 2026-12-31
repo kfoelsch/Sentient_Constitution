@@ -10,8 +10,8 @@
 
 各指標は経済が通常の状態からどれだけ離れているかを連続的に測る。
 
-- **全国:** [全国経済指標](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge)は、国と称するかどうかにかかわらず、採用主体全体を対象とする。
-- **地域:** [地域経済指標](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge)は一地域をその地域自身の通常状態と比較する。地域を持つ採用主体は各地域に一つを維持する。
+- **全国:** [全国経済指標](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge)は、国と称するかどうかにかかわらず、採用主体全体を対象とする。
+- **地域:** [地域経済指標](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge)は一地域をその地域自身の通常状態と比較する。地域を持つ採用主体は各地域に一つを維持する。
 
 各指標の尺度には同じ三つの目盛りがある。
 

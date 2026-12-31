@@ -26,9 +26,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইল যে স্তম্ভ বহন করে:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রকাশিত ন্যায্য প্রক্রিয়ায় ভূমিকাধারীদের অপসারণ করা যায়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): একক নিয়োগকারী জোট পরপর চক্রে ব্যাখ্যাকারী সংস্থা নিয়ন্ত্রণ করে না;
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): যে কেউ ভূমিকার শর্ত ও নিজ যোগ্যতা দেখতে পারে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রকাশিত ন্যায্য প্রক্রিয়ায় ভূমিকাধারীদের অপসারণ করা যায়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): একক নিয়োগকারী জোট পরপর চক্রে ব্যাখ্যাকারী সংস্থা নিয়ন্ত্রণ করে না;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): যে কেউ ভূমিকার শর্ত ও নিজ যোগ্যতা দেখতে পারে;
   - [দুই সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): ফাইল উভয় লক্ষ্যকে সেবা করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): পৃষ্ঠপোষকতার বদলে প্রকাশিত যোগ্যতায় ভূমিকা পূরণ হয়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): উত্তরাধিকার ও আবর্তন প্রতিষ্ঠান সচল ও দখলমুক্ত রাখে;

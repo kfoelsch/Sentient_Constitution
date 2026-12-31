@@ -22,11 +22,11 @@
   - అంశ మార్గనిర్దేశం (తప్పనిసరి సహపఠనం): [పన్నెండో అధ్యాయం §4.5 ప్రత్యేక లాకులు](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*సవాలు మార్గం లేదా సమాచార క్షేత్ర ముంపునకు ప్రశ్న 3 నియంత్రిత మార్గ లాకు మార్గనిర్దేశం, సాధారణ లాకులు మాత్రమే*).
   - వీటితో చదవండి:
     - **సమాచార క్షేత్రం, సమగ్రత:**
-      - [సమాచార క్షేత్రం](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [సమాచార క్షేత్రం](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [జ్ఞాన సమగ్రత](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **సత్యం, పారదర్శకత, నిర్వచనాలు:**
-      - [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), మరియు
-      - [పారదర్శకత](definitions/transparency_and_audit.md#defo17-transparency)లోని
+      - [సత్యం (రాజ్యాంగ పరిమితి)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), మరియు
+      - [పారదర్శకత](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)లోని
       - **మూడో అధ్యాయం**.
 - **హక్కులు, అమలు సందర్భం:**
   - హక్కులు, ధృవీకరణ: **నాలుగో అధ్యాయం**లో [ఆర్టికల్ XI-B: సాధారణ వ్యక్తీకరణ](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression), [ఆర్టికల్ XVIII: తనిఖీ, పారదర్శకత, స్వతంత్ర ధృవీకరణ](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification). ఇవి నిర్ధారణ సమీక్షను మార్చకుండా హక్కుల కనీస స్థాయిలు, ధృవీకరణ నియమాలను ఇస్తాయి.
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [సమాచార క్షేత్రం](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [పారదర్శకత](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [జ్ఞాన సమగ్రత](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [సమాచార క్షేత్రం](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [పారదర్శకత](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 కింది గణనీయ ప్రభావాల్లో ఒకటి ఉన్నప్పుడే పరిధిలోకి వస్తుంది.
 
 - **సమగ్రత, స్పష్టత:**
-  - [జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#defo21-epistemic-integrity) లేదా [సత్యం](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) పరిస్థితులను తగ్గించడం.
+  - [జ్ఞాన సమగ్రత](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) లేదా [సత్యం](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) పరిస్థితులను తగ్గించడం.
   - నిర్ణయానికి సంబంధించిన స్పష్టతను పరిమాణం లేదా అస్పష్టతలో ముంచడం.
 - **సవాలు, సవరణ:**
   - జనాభా స్థాయిలో గణనీయ వాదనల ఆచరణాత్మక సవాలు సామర్థ్యాన్ని విఫలం చేయడం.
@@ -83,7 +83,7 @@
 - **స్పామ్, ముంపు, ప్రత్యామ్నాయం:**
   - మానవ నియంత్రణ, నిజ నిర్ధారణ లేదా తనిఖీ సామర్థ్యాన్ని ఖర్చు చేసేలా రూపొందించిన కృత్రిమ సంభాషణ లేదా స్పామ్.
   - పాలన సూచన, రాజ్యాంగ ప్రచురణ లేదా హక్కుల కనీస స్థాయి సమాచారానికి వాడే ఛానళ్లను ముంచడం.
-  - గణనీయ సందర్భంలో **[పారదర్శకత](definitions/transparency_and_audit.md#defo17-transparency)** విధులను విఫలం చేసేలా నిర్ణయ స్పష్టతను పరిమాణం, ఫార్మాటింగ్ లేదా శ్రద్ధ స్వాధీనంతో భర్తీ చేయడం.
+  - గణనీయ సందర్భంలో **[పారదర్శకత](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)** విధులను విఫలం చేసేలా నిర్ణయ స్పష్టతను పరిమాణం, ఫార్మాటింగ్ లేదా శ్రద్ధ స్వాధీనంతో భర్తీ చేయడం.
 
 **మినహాయింపులు.** ఈ ఉపవిభాగం కింది వాటిని సమాచార క్షేత్ర ముంపుగా **పరిగణించదు**.
 

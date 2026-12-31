@@ -26,8 +26,8 @@
 
 - 序言:
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad): 本文件承载的要素：
-    - [问责](definitions/apex_accountability_leg.md#accountability): 故障伤害最大之处承担最重义务；
-    - [监督](definitions/apex_oversight_leg.md#oversight): 系统等级决定审查的密切程度；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability): 故障伤害最大之处承担最重义务；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight): 系统等级决定审查的密切程度；
   - [宪法两项目标](core_00.000_preamble.md#two-constitutional-aims): 本文件服务的两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing): 感知者在最依赖之处获得最多保护；
     - [连续性](core_00.000_preamble.md#continuity): 关键共享系统获得最强维护；

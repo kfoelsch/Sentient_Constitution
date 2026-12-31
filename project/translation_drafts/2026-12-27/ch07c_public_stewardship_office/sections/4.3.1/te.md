@@ -25,4 +25,4 @@
     - శక్తి, ఆహారం, గృహం, ముఖ్య పదార్థాలు, శ్రమ వంటి అవసరాల ధరల ధోరణులు;
     - ఆర్థిక చక్రంలో ప్రస్తుత స్థితి, మాంద్యాల ప్రమాదం, తీవ్రత, సమయం;
     - స్వయంచాలకత చేపట్టిన పనితో సహా పని, ఉపాధిలో మార్పులు; మరియు
-    - మౌలిక సదుపాయాల వయస్సు, భర్తీతో సహా [ఉత్పాదక సామర్థ్యం](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) స్థితి;
+    - మౌలిక సదుపాయాల వయస్సు, భర్తీతో సహా [ఉత్పాదక సామర్థ్యం](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity) స్థితి;

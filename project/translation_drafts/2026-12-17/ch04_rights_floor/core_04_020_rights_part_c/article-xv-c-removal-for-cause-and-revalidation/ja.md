@@ -36,5 +36,5 @@
 
 任命権者の構成員も、その者を任命した者により、同じ理由と適正手続で解任できる。
 
-- **暫定停止：** 正当事由による解任またはフォーラム勤務資格ロックの判断が係属中、委員はCF-16.410 §17 (*委員または議席保持者への暫定停止*)と[第16章 §4 指名された存在の経路の暫定停止](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)に従う場合に限り[暫定停止](definitions/accountability_and_redress.md#defa-s113-interim-hold)を受け得る。停止は任命権者と本人のフォーラム系列の外部から発令される。一件から身を引くことから始まり、本人が参加していた審査を取り消したり終了したりしない。
+- **暫定停止：** 正当事由による解任またはフォーラム勤務資格ロックの判断が係属中、委員はCF-16.410 §17 (*委員または議席保持者への暫定停止*)と[第16章 §4 指名された存在の経路の暫定停止](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)に従う場合に限り[暫定停止](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)を受け得る。停止は任命権者と本人のフォーラム系列の外部から発令される。一件から身を引くことから始まり、本人が参加していた審査を取り消したり終了したりしない。
 - **定期的再検証：** 対象機関の構成、運営、異議申立てを含む制度設計を[第XXXII-A条](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*#### 第XXXII-A条：固定化の防止と見直し可能性*)に従って定期的に再検証する。捕獲の危険や異議申立て権の不全が実質的な証拠で示される場合、採用機関は設計を改めなければならない。

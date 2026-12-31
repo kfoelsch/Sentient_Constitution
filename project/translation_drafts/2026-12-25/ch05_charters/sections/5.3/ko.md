@@ -13,6 +13,6 @@
 
 - **포트폴리오 근거:** 기관이 해당 시스템들을 운영하는 이유, 명시한 목적에 기여하는 방식과 서로의 관계, 공유하는 의존성. 명시된 이유가 없는 시스템은 항목 누락이다.
 
-- **실소유자와 지배 주체:** 공표된 실질성 기준을 넘어서 기관을 소유 또는 지배하는 실제 감각 있는 존재, 실질 지배선 내 모든 모회사, 자회사, 계열사와 주요 책임자를 밝히고 지배 변경 때 갱신한다. 페이퍼컴퍼니, 명의인, 중개인은 실제 소유자나 지배자 누락을 정당화하지 못한다. 누락은 결여 항목이며 고의면 하위핵심 4-F §3의 무결성 발동 사유다. [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) [Subcore 4-F §3](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories)
+- **실소유자와 지배 주체:** 공표된 실질성 기준을 넘어서 기관을 소유 또는 지배하는 실제 감각 있는 존재, 실질 지배선 내 모든 모회사, 자회사, 계열사와 주요 책임자를 밝히고 지배 변경 때 갱신한다. 페이퍼컴퍼니, 명의인, 중개인은 실제 소유자나 지배자 누락을 정당화하지 못한다. 누락은 결여 항목이며 고의면 하위핵심 4-F §3의 무결성 발동 사유다. [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) [Subcore 4-F §3](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories)
 
 **CI-6.205 §6** (*시스템 및 기관 헌장의 내용·검토·형성 서식*)은 추가 사항을 요구하고 형성 서식을 정할 수 있지만 위 항목을 삭제할 수는 없다.

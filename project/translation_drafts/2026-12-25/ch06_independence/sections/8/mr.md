@@ -15,9 +15,9 @@
 - पूर्वाधार: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [अध्याय 16 §5.1 — आपत्कालीन उपाय आणि सातत्याचा भार](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [डिफॉल्ट अंतरिम भूमिका](core_02.020_interaction_interpretation.md#default-interim-posture).
 - पुढील: नियुक्त अंमलबजावणी-मजकुरातील घटना, नियंत्रण, प्रसिद्धी, सातत्य आणि घटना-पश्चात पुनरावलोकन प्रक्रिया.
 - सोबत वाचा:
-  - [वेळेचे पालन](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [तात्पुरता सातत्य अधिकार](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [वेळेचे पालन](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [तात्पुरता सातत्य अधिकार](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — शासन संस्था बाधित झाल्यास शासनाचे सातत्य](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*व्यापक पातळीवरील बाधा आणि शेवटच्या उपायाचा विश्वस्त*);
   - [S6-A §6 — आसन सूची — प्रक्रिया भूमिकांचे प्रकार आणि कार्यकारी सीमा](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

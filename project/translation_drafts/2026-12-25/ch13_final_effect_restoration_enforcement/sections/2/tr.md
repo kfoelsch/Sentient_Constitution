@@ -16,8 +16,8 @@
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu bölümün taşıdığı boyutlar:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): her sonuç görünürdür ve belirtilmiş bir dönüş yolu vardır;
-    - [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness): yeniden tesis gizli, kalıcı bir işaret olmadan açık bir yol izler;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her sonuç görünürdür ve belirtilmiş bir dönüş yolu vardır;
+    - [Zamanındalık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): yeniden tesis gizli, kalıcı bir işaret olmadan açık bir yol izler;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu bölümün hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlık kendisine açık ve kapalı olanı her zaman görebilir;
     - [Süreklilik](core_00.000_preamble.md#continuity): konumun yeniden tesisi duyarlı varlıkları ortak yaşama tam katılıma döndürür;

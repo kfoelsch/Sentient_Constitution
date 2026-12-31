@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [م](definitions/harm_and_proportionality.md#proportionality-a) · [م](definitions/harm_and_proportionality.md#proportionality-a) · [سی](definitions/harm_and_proportionality.md#proportionality-c)
-- [منع بی‌تابعیتی](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [منع بی‌تابعیتی](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [م](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [م](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [سی](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [منع بی‌تابعیتی](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [منع بی‌تابعیتی](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@
 
 - **اضطرار:** فصل هفده §5.1 زمان‌بندی، مبنای فردی، بررسی متناسب و بازگردانی را لازم می‌داند. ادعای کلی امنیت مرز یا ظرفیت توجیه محدودیت پایدار نیست. ضرورت و تناسب باید مستقلاً اثبات و ثبت شوند.
 
-- **منع رد غیرمستقیم:** سازوکارهای اداری، دیوانی و تخصیص بر اساس اثر واقعی ارزیابی می‌شوند. تأخیر فرساینده، حذف با مدرک برخلاف اصل عدم محرومیت موجودات ذی‌شعور و ارجاع به خدمات نامعادل ممنوع‌اند. [عدم محرومیت موجودات ذی‌شعور](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **منع رد غیرمستقیم:** سازوکارهای اداری، دیوانی و تخصیص بر اساس اثر واقعی ارزیابی می‌شوند. تأخیر فرساینده، حذف با مدرک برخلاف اصل عدم محرومیت موجودات ذی‌شعور و ارجاع به خدمات نامعادل ممنوع‌اند. [عدم محرومیت موجودات ذی‌شعور](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

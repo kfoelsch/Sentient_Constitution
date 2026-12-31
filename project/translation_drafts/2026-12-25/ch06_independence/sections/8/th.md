@@ -15,9 +15,9 @@
 - ต้นทาง: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [บท 17 §5.1 — มาตรการฉุกเฉินและภาระการดำเนินการต่อ](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [แนวทางชั่วคราวเริ่มต้น](core_02.020_interaction_interpretation.md#default-interim-posture).
 - ปลายทาง: กระบวนการจัดการเหตุการณ์ การควบคุม การเผยแพร่ การดำเนินต่อ และการทบทวนหลังเหตุการณ์ในข้อความการนำไปใช้ที่กำหนด
 - อ่านร่วมกับ:
-  - [ความทันเวลา](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [การเก็บรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [อำนาจความต่อเนื่องชั่วคราว](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [ความทันเวลา](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [การเก็บรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [อำนาจความต่อเนื่องชั่วคราว](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — ความต่อเนื่องของการกำกับดูแลเมื่อองค์กรกำกับดูแลถูกแทรกแซง](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*การถูกแทรกแซงในวงกว้างและผู้พิทักษ์ทางเลือกสุดท้าย*);
   - [S6-A §6 — บัญชีที่นั่ง — รูปแบบบทบาทกระบวนการและขอบเขตการดำเนินงาน](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*les forums peuvent ouvrir, actualiser, corriger ou écarter*) ;
   - **Définitions et preuves :**
     - [Sous-noyaux 3-A à 3-C](subcore_03.010_definition_structure.md) (*registre, vérification et traçabilité*) ;
-    - [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*chaîne de garde des preuves*).
+    - [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*chaîne de garde des preuves*).
 - Éléments de la Tétrade : **responsabilité** (un acteur nommé répond de chaque entrée) ; **surveillance** (nul ne vérifie sa propre demande). Finalités : **Épanouissement** et **Continuité**.
 - Lire avec :
   - **Chartes des systèmes et institutions :**
-    - [*Charte de Système*](definitions/systems_institutions_charters.md#defc-s911-system-charter) et
-    - [*Charte institutionnelle*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*documents de portée publiés dont la carte des rôles nomme l’autorité et le gardien*) ;
+    - [*Charte de Système*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) et
+    - [*Charte institutionnelle*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*documents de portée publiés dont la carte des rôles nomme l’autorité et le gardien*) ;
     - [Chapitre Cinq §6 Carte des rôles de la Charte et garde des Registres](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6) ;
     - **CI-6.205 §6** (*Contenu, examen et modèle de formation des Chartes*) — champ de garde des Registres.
   - **Sièges et cartes des rôles :**

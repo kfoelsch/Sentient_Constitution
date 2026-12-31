@@ -16,10 +16,10 @@ Cơ sở:
 
 - Lời mở đầu:
   - [Bộ Bốn Hiến định](core_00.000_preamble.md#constitutional-tetrad): cả bốn trụ cùng hội tụ tại diễn đàn:
-    - [Tham gia](definitions/apex_participation_leg.md#participation): sinh thể có cảm giác bị ảnh hưởng phải được lắng nghe;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): phải có bên chịu trách nhiệm về quyết định;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): cơ quan độc lập kiểm tra việc đã làm;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): khắc phục quá muộn không còn là khắc phục;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): sinh thể có cảm giác bị ảnh hưởng phải được lắng nghe;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): phải có bên chịu trách nhiệm về quyết định;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): cơ quan độc lập kiểm tra việc đã làm;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): khắc phục quá muộn không còn là khắc phục;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): [Tính liên tục](core_00.000_preamble.md#continuity), vì tranh chấp bỏ ngỏ làm suy yếu hệ thống chung mà sinh thể có cảm giác phụ thuộc;
 - Nguyên tắc Chương Hai:
   - [§3.1 Công bằng](core_02.000_values_principles.md#31-fairness): trên hết diễn đàn phải công bằng, nếu không mọi điều này mất ý nghĩa;

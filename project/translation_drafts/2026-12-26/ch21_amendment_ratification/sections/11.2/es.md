@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Referencias anteriores: [§11.1](#111-effect-of-an-invalidity-finding) efecto de la decisión.
-- Referencias posteriores: [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation); [Impugnabilidad](definitions/accountability_and_redress.md#defa-s17-contestability) vías de reparación.
+- Referencias posteriores: [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); [Impugnabilidad](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) vías de reparación.
 </details>
 
 <br>
@@ -20,5 +20,5 @@
 
 Al determinarse la invalidez, los adoptantes deben publicar un plan de reparación con plazos que:
 - restaure las protecciones previas aplicables o protecciones legales más estrictas
-- preserve las pruebas conforme a [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation) y los registros de auditoría
+- preserve las pruebas conforme a [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) y los registros de auditoría
 - ofrezca vías de reparación impugnables y proporcionales al impacto y la dependencia

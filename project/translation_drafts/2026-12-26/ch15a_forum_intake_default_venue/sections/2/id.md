@@ -24,10 +24,10 @@ Tempat perkara dimulai membentuk akhirnya: ahli yang didengar, bukti yang diperh
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): keempat unsur bergantung pada tempat bawaan yang tetap:
-    - [partisipasi](definitions/apex_participation_leg.md#participation): makhluk berperasaan dapat menemukan forum tanpa peta pengacara;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): forum yang memimpin diketahui sebelumnya;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): meja yang merutekan perkara tidak dapat memutuskannya;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): perkara tidak macet saat para pihak memperdebatkan tempatnya;
+    - [partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): makhluk berperasaan dapat menemukan forum tanpa peta pengacara;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): forum yang memimpin diketahui sebelumnya;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): meja yang merutekan perkara tidak dapat memutuskannya;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): perkara tidak macet saat para pihak memperdebatkan tempatnya;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): [Keberlanjutan](core_00.000_preamble.md#continuity), karena sengketa yang cepat mencapai forum tepat menimbulkan lebih sedikit kerugian berkelanjutan;
 - Prinsip Bab Dua:
   - [§3.1 Keadilan](core_02.000_values_principles.md#31-fairness): tempat bawaan tetap terutama merupakan soal keadilan;

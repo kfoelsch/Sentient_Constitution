@@ -31,4 +31,4 @@
 
 <br>
 
-**शासनाधिकार** म्हणजे या संविधानानुसार संवेदनशील जीवांवर महत्त्वपूर्ण परिणाम करणारे निर्णय घेण्याचे किंवा राबवण्याचे बळ. स्वीकारणाऱ्या संस्थेने निवडलेल्या व प्रकाशित केलेल्या [**documented legitimacy mechanism**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) वर तो आधारित असला पाहिजे.
+**शासनाधिकार** म्हणजे या संविधानानुसार संवेदनशील जीवांवर महत्त्वपूर्ण परिणाम करणारे निर्णय घेण्याचे किंवा राबवण्याचे बळ. स्वीकारणाऱ्या संस्थेने निवडलेल्या व प्रकाशित केलेल्या [**documented legitimacy mechanism**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) वर तो आधारित असला पाहिजे.

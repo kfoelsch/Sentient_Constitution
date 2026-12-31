@@ -19,7 +19,7 @@
 - **보호 대상 해악:**
   - **생존을 빼앗는 과세:** 감응 존재를 [제III-A조](core_04.000_rights_part_a.md#article-iii-a-survival)(*생존*) 최저선 아래로 두는 과세·징수.
   - **권리에 과세:** 투표, 출마, 청원, 예배, 발언, 평화적 집회, 심판기구 제소에 과세하거나 납세를 조건으로 삼는 일.
-  - **정체성별 과세:** [제VI-C조](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)(*차별 금지*)가 보호하는 특성([기질 등급](definitions/sentience_and_personhood.md#substrate-class) 포함), 관점 또는 정치적 소속에 따라 세금·세율·감세를 정하는 일.
+  - **정체성별 과세:** [제VI-C조](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)(*차별 금지*)가 보호하는 특성([기질 등급](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class) 포함), 관점 또는 정치적 소속에 따라 세금·세율·감세를 정하는 일.
   - **100퍼센트 초과 절벽:** 세금과 급여 철회로 한 단위 더 벌 때 감응 존재가 이전보다 불리해지도록 설계하는 일.
 - **제도 은폐 또는 왜곡:**
   - **숨은 세금과 거래:**

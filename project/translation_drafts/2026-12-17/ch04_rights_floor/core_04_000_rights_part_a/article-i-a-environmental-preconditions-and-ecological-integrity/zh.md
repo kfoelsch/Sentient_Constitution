@@ -19,15 +19,15 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 遵从</span></strong></summary>
 
-- [环境先决条件](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
-- [生态完整性](definitions/ecology_and_sustainability.md#defc-s42-ecological-integrity) · [O](definitions/ecology_and_sustainability.md#defc-s42-ecological-integrity) · [M](definitions/ecology_and_sustainability.md#ecological-integrity-constitutional-a) · [A](definitions/ecology_and_sustainability.md#ecological-integrity-constitutional-a) · [C](definitions/ecology_and_sustainability.md#ecological-integrity-constitutional-c)
-- [可持续性](definitions/ecology_and_sustainability.md#defc-s46-sustainability) · [O](definitions/ecology_and_sustainability.md#defc-s46-sustainability) · [M](definitions/ecology_and_sustainability.md#sustainability-a) · [A](definitions/ecology_and_sustainability.md#sustainability-a) · [C](definitions/ecology_and_sustainability.md#sustainability-c)
-- [自然系统轨迹](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) · [O](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) · [M](definitions/sentience_and_personhood.md#natural-systems-standing-a) · [A](definitions/sentience_and_personhood.md#natural-systems-standing-a) · [C](definitions/sentience_and_personhood.md#natural-systems-standing-c)
-- [动物生命](definitions/sentience_and_personhood.md#defp11-animal-life) · [O](definitions/sentience_and_personhood.md#defp11-animal-life) · [M](definitions/sentience_and_personhood.md#animal-life-constitutional-a) · [A](definitions/sentience_and_personhood.md#animal-life-constitutional-a) · [C](definitions/sentience_and_personhood.md#animal-life-constitutional-c)
-- [提升的交流生命](definitions/sentience_and_personhood.md#defp13-elevated-communicative-life) · [O](definitions/sentience_and_personhood.md#defp13-elevated-communicative-life) · [M](definitions/sentience_and_personhood.md#elevated-communicative-life-constitutional-a) · [A](definitions/sentience_and_personhood.md#elevated-communicative-life-constitutional-a) · [C](definitions/sentience_and_personhood.md#elevated-communicative-life-constitutional-c)
-- [争议感知生命](definitions/sentience_and_personhood.md#defp12-contested-sentient-life) · [O](definitions/sentience_and_personhood.md#defp12-contested-sentient-life) · [M](definitions/sentience_and_personhood.md#contested-sentient-life-constitutional-a) · [A](definitions/sentience_and_personhood.md#contested-sentient-life-constitutional-a) · [C](definitions/sentience_and_personhood.md#contested-sentient-life-constitutional-c)
-- [福祉](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [O](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [M](definitions/safety_resilience_emergency.md#wellbeing-a) · [A](definitions/safety_resilience_emergency.md#wellbeing-a) · [C](definitions/safety_resilience_emergency.md#wellbeing-c)
-- [不排除感知者](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [环境先决条件](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+- [生态完整性](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s42-ecological-integrity) · [O](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s42-ecological-integrity) · [M](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-integrity-constitutional-a) · [A](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-integrity-constitutional-a) · [C](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-integrity-constitutional-c)
+- [可持续性](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s46-sustainability) · [O](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s46-sustainability) · [M](definitions/subcore_03.continuity_ecology_and_sustainability.md#sustainability-a) · [A](definitions/subcore_03.continuity_ecology_and_sustainability.md#sustainability-a) · [C](definitions/subcore_03.continuity_ecology_and_sustainability.md#sustainability-c)
+- [自然系统轨迹](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i8-natural-systems-standing) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i8-natural-systems-standing) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#natural-systems-standing-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#natural-systems-standing-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#natural-systems-standing-c)
+- [动物生命](definitions/subcore_03.participation_sentience_and_personhood.md#defp11-animal-life) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp11-animal-life) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#animal-life-constitutional-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#animal-life-constitutional-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#animal-life-constitutional-c)
+- [提升的交流生命](definitions/subcore_03.participation_sentience_and_personhood.md#defp13-elevated-communicative-life) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp13-elevated-communicative-life) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#elevated-communicative-life-constitutional-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#elevated-communicative-life-constitutional-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#elevated-communicative-life-constitutional-c)
+- [争议感知生命](definitions/subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#contested-sentient-life-constitutional-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#contested-sentient-life-constitutional-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#contested-sentient-life-constitutional-c)
+- [福祉](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-c)
+- [不排除感知者](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
 
 </details>
 
@@ -46,31 +46,31 @@
 
 **生物:**
 
-- **动物生命互动：** [动物生命](definitions/sentience_and_personhood.md#defp11-animal-life)占据**自然系统轨迹**与感知者第四章权利底线之间的福祉保护带。
+- **动物生命互动：** [动物生命](definitions/subcore_03.participation_sentience_and_personhood.md#defp11-animal-life)占据**自然系统轨迹**与感知者第四章权利底线之间的福祉保护带。
   - 它为动物生命设立最低反残忍与福祉底线，在福祉类伤害具有实质牵连之处适用**感知者不排斥**。
   - 它不是提升交流行为或感知地位裁断的替代，凡记录实质触及那些问题之处。
   - 如果真实的交流或认知迹象表明可能具有感知能力，运营者或管理者必须在明确期限内启动感知地位审查，不得让该生命无限期处于动物福祉地位或以物种名单为借口。
     - 审查依照争议感知者默认纳入原则转至第VI-B条。
     - 审查本身不能证明具有感知能力，而是启动评估程序。
 
-- **提升的交流生命互动：** [提升的交流生命](definitions/sentience_and_personhood.md#defp13-elevated-communicative-life)占据**动物生命**与争议或确认的第四章待遇之间的稳定交流 / 栖息地优先带。
+- **提升的交流生命互动：** [提升的交流生命](definitions/subcore_03.participation_sentience_and_personhood.md#defp13-elevated-communicative-life)占据**动物生命**与争议或确认的第四章待遇之间的稳定交流 / 栖息地优先带。
   - 它包含动物生命的反残忍与福祉底线，并在强交流或认知指标具有实质牵连之处，在**感知者不排斥**下提高把栖息地或运营环境保持在健康状态的优先。
   - 它不是感知地位裁断的替代，凡记录实质触及争议或可确认感知之处。
   - 如果真实的交流或认知迹象表明可能具有感知能力，运营者或管理者必须在明确期限内启动感知地位审查，不得让该生命无限期处于栖息地优先地位或以物种名单为借口。
     - 审查依照争议感知者默认纳入原则转至第VI-B条。
     - 审查本身不能证明具有感知能力，而是启动评估程序。
 
-- **争议感知生命互动：** [争议感知生命](definitions/sentience_and_personhood.md#defp12-contested-sentient-life)在感知不确定、争议、实质争议或裁断中时，在**感知者不排斥**下适用。
-  - 它把问题路由到[感知地位裁断](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication)过程（主责条款 **Article VI-B**（《感知地位裁断底线》））。
+- **争议感知生命互动：** [争议感知生命](definitions/subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life)在感知不确定、争议、实质争议或裁断中时，在**感知者不排斥**下适用。
+  - 它把问题路由到[感知地位裁断](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication)过程（主责条款 **Article VI-B**（《感知地位裁断底线》））。
   - 在 **Article VI-B**（《感知地位裁断底线》）下，实质未决的感知地位在第四章权利底线下默认纳入，直至阻止、收窄或撤销保护的一方满足适用负担。
 
 **保护重叠之处:**
 
 - **这些保护如何并存：** 下列各项可一并适用：
-  - [自然系统轨迹](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing)；
-  - [动物生命](definitions/sentience_and_personhood.md#defp11-animal-life)；
-  - [提升的交流生命](definitions/sentience_and_personhood.md#defp13-elevated-communicative-life)；
-  - [争议感知生命](definitions/sentience_and_personhood.md#defp12-contested-sentient-life)；以及
+  - [自然系统轨迹](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i8-natural-systems-standing)；
+  - [动物生命](definitions/subcore_03.participation_sentience_and_personhood.md#defp11-animal-life)；
+  - [提升的交流生命](definitions/subcore_03.participation_sentience_and_personhood.md#defp13-elevated-communicative-life)；
+  - [争议感知生命](definitions/subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life)；以及
   - 第四章感知者底线。
 
   适用与事实匹配的每一项；凡重叠之处，在[第二章 §13.1.5 权利碰撞决定检验](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)与那些第三章条目的遵从规则下，更保护性的规则治理。实质交流或认知指标若触及争议或可确认的感知，要求打开感知地位裁断，而不是无限停在仅福祉或栖息地优先停车位。

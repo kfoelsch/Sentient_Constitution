@@ -32,7 +32,7 @@
     - निष्कर्षास कारणीभूत ठरलेली स्वतःची बक्षीस-रचना बदलते;
     - [उपप्रकरण 9-B §4 संपूर्ण-संस्था प्रमाणन मूल्यांकन](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (बाब 7) अंतर्गत अस्सल नसल्याचा निष्कर्ष आलेल्या पदधारकाला बदलते किंवा त्याची माहिती उघड करते (उदा. अघोषित नियंत्रकाच्या वतीने उभा असलेला पदधारक);
   - **आसने, संस्थेची सनद आणि प्रणाली:**
-    - आपल्या [सनदा भूमिका-नकाशा](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) वरील स्वतंत्र जागा पुन्हा स्थापित करते;
+    - आपल्या [सनदा भूमिका-नकाशा](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) वरील स्वतंत्र जागा पुन्हा स्थापित करते;
     - आपली संस्थात्मक सनद किंवा प्रणालींचा पोर्टफोलिओ दुरुस्त करते; आणि
     - कारण संस्थेकडे निर्देशित झालेल्या कोणत्याही प्रणालीबाबत उत्तरदायित्व स्वीकारते ([उपप्रकरण 9-F §4.5 प्रणाली प्रमाणनांतून येणारी साखळी](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **क्षमता:** [उपप्रकरण 8-D §4.3.2 क्षमता](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity) मधील घटकांबरोबर मंच पुढील बाबी तपासतात:

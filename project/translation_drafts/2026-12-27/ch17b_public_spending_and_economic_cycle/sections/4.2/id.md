@@ -12,4 +12,4 @@ Kelompok ditetapkan secara terbuka
 
 - **Ditampilkan dalam anggaran:** setiap anggaran menunjukkan kelompok setiap pos beserta alasan bagi setiap pos yang disebut esensial atau pekerjaan tetap. Pos tanpa alasan bersifat fleksibel.
 - **Dinilai dari dampaknya:** pos dikelompokkan menurut akibat jika ditunda, bukan menurut nama atau penerimanya.
-- **Diperiksa:** [Kantor Audit Publik 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) memeriksa pengelompokan sekali setiap [siklus pendanaan](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) dan menerbitkan setiap pos yang salah kelompok. Majelis memindahkannya atau menjawab secara terbuka.
+- **Diperiksa:** [Kantor Audit Publik 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) memeriksa pengelompokan sekali setiap [siklus pendanaan](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) dan menerbitkan setiap pos yang salah kelompok. Majelis memindahkannya atau menjawab secara terbuka.

@@ -18,10 +18,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Thiện chí](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [Sự thật (ràng buộc hiến định)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [Quyền riêng tư (thông tin)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [Tính toàn vẹn nhận thức](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [Thiện chí](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [Sự thật (ràng buộc hiến định)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Quyền riêng tư (thông tin)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [Tính toàn vẹn nhận thức](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -32,12 +32,12 @@
 Điều này quy định quyền tự do công bố với thiện chí và các giới hạn của quyền đó:
 
 - **Tự do công bố (thiện chí):** Hữu tri có thể công bố và truyền đạt thông tin mà họ có cơ sở hợp lý để tin là đúng.
-  - Việc công bố phải đáp ứng *[Thiện chí](definitions/truth_and_publication.md#defa-i4-good-faith)* tại **Chương Ba**.
+  - Việc công bố phải đáp ứng *[Thiện chí](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)* tại **Chương Ba**.
   - **Hình ảnh nhận diện** — bao gồm giọng nói và hình ảnh tổng hợp được quy thuộc một cách đáng tin — vẫn chịu các quy tắc mặc định tại **Điều IX-A** (*Quyền tự chủ đối với hình ảnh nhận diện và danh tiếng*) và ngoại lệ **đưa tin thực tế** tại điều đó.
   - Việc thực hiện quyền tự do này phải bảo toàn tính toàn vẹn nhận thức, trong đó có việc thể hiện chính xác sự bất định, giới hạn và ngữ cảnh.
   - Việc này phải nhất quán với các kỳ vọng về minh bạch và tính toàn vẹn trong văn bản triển khai được thông qua theo cơ chế tiếp nhận tại [Chương Hai mươi ba](core_22.000_incorporation.md).
   - Hữu tri có thể chia sẻ quan sát, chứng cứ và cách diễn giải thiện chí, miễn là không trình bày trạng thái nội tại được suy luận như sự thật.
-- **Các giới hạn (theo cụm):** Xuất bản ngoài tự do này chịu các giới hạn sau [Xuất bản và giao tiếp tác động cao](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · Sự thật và toàn vẹn nhận thức).
+- **Các giới hạn (theo cụm):** Xuất bản ngoài tự do này chịu các giới hạn sau [Xuất bản và giao tiếp tác động cao](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · Sự thật và toàn vẹn nhận thức).
   - tính chân thực và sự liều lĩnh;
   - dữ liệu được bảo vệ và giới hạn đối với trạng thái nội tại;
   - giao diện hình ảnh nhận diện;

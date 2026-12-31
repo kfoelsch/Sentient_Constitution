@@ -19,4 +19,4 @@
 
 *En termes simples : changer les droits, les voies des forums ou les règles d’intégrité exige un examen renforcé et indépendant ainsi qu’un dossier officiel public et contestable avant l’adoption.*
 
-Toute modification proposée touchant matériellement les planchers des droits du chapitre quatre, les voies juridictionnelles ou les conditions d’intégrité et de surveillance reçoit [Contrôle renforcé](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). Elle doit faire l’objet d’une révision indépendante et d’une publication contestable avant adoption.
+Toute modification proposée touchant matériellement les planchers des droits du chapitre quatre, les voies juridictionnelles ou les conditions d’intégrité et de surveillance reçoit [Contrôle renforcé](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny). Elle doit faire l’objet d’une révision indépendante et d’une publication contestable avant adoption.

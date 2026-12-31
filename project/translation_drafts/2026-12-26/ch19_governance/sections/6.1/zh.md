@@ -14,7 +14,7 @@
 - 下游：治理参与和资格见
   - [第X-B条：治理参与与投票权](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)、
   - [第XXVIII条：资格与参与状态](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)；基础宪法选择和利益相关者机制见
-  - [第三章 基础宪法选择](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)及相关
+  - [第三章 基础宪法选择](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)及相关
   - [第三章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)（3.000）条目作为施行文本的引用路径；
   - **第十四章**（*反宪法不当行为*）规定对符合条件的**违规轴第7、8或9项**结论作出**反宪法不当行为最终认定（ACMD）**，以及本小节**反宪法不当行为——恢复原状前提**条款相关的正当程序保障。
 - 参阅：

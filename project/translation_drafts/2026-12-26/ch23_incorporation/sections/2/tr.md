@@ -16,9 +16,9 @@ Uygulama metni gelişir ve benimseyenler onu farklı zamanlarda benimser. Açık
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu bölümün taşıdığı ilkeler:
-    - [Katılım](definitions/apex_participation_leg.md#participation): herkes benimseyenin hangi metinle bağlı olduğunu bilir;
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): benimseyen tam olarak benimsediği metinden sorumludur;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): benimsenen metin yayımlanır ve bununla karşılaştırılabilir;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): herkes benimseyenin hangi metinle bağlı olduğunu bilir;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): benimseyen tam olarak benimsediği metinden sorumludur;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): benimsenen metin yayımlanır ve bununla karşılaştırılabilir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu bölümün hizmet ettiği iki amaç:
     - [Gelişip Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlıklar hangi korumaların kendilerine uygulandığını bilir;
     - [Süreklilik](core_00.000_preamble.md#continuity): açık benimseme kaydı metni zaman içinde sabit tutar;

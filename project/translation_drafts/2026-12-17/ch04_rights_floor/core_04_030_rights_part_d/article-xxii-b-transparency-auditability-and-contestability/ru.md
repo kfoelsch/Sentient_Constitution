@@ -14,9 +14,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Определения (O · M · A · C)</span></strong></summary>
 
-- [Прозрачность](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Проверяемость](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Оспоримость](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Прозрачность](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Проверяемость](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Оспоримость](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 </details>
 
 <br>
@@ -25,7 +25,7 @@
 
 Все разумные существа вправе сравнивать альтернативные толкования общей информации. Критически важная инфраструктура знаний должна сохранять разнообразие толкований, чтобы различные модели, концепции и аналитические методы оставались практически доступными.
 
-- **Прозрачность и происхождение:** До распространения или институционального использования информации с [существенным воздействием](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) необходимо документировать:
+- **Прозрачность и происхождение:** До распространения или институционального использования информации с [существенным воздействием](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) необходимо документировать:
   - существенные источники;
   - методы;
   - охват;

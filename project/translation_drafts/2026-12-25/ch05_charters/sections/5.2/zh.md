@@ -7,4 +7,4 @@
 
 #### 5.2 章程指针
 
-系统章程或机构章程可以指向另一份已发布文件或条文（规则集、章程角色图、系统章程），而不复制其内容。每项此类引用都是[章程指针](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)，必须指向仍有效、最新且已发布的文件。失效或过时的章程指针视为缺失事项。
+系统章程或机构章程可以指向另一份已发布文件或条文（规则集、章程角色图、系统章程），而不复制其内容。每项此类引用都是[章程指针](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer)，必须指向仍有效、最新且已发布的文件。失效或过时的章程指针视为缺失事项。

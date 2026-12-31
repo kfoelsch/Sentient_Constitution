@@ -30,9 +30,9 @@
 
 - سابقہ حوالے:
   - [باب بیستم](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) عدم پسپائی اور جوہری آزمائش 1؛
-  - [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)، اور متعلقہ
-  - [مجموعۂ متون](definitions/corpus_and_authority.md#defi13-corpus) کے حدود سے متعلق تصورات۔
+  - [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)، اور متعلقہ
+  - [مجموعۂ متون](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) کے حدود سے متعلق تصورات۔
 - ذیلی حصے:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - ساتھ پڑھیں:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*انصاف کے تحفظات، بحالی اور بازآبادکاری*) جہاں اس باب کے قواعد مختلف دائرہ ہائے اختیار میں فیصلے نافذ کرنے کے لیے ان کا حوالہ دیں؛
   - [باب تیرہ §5 — *نفاذ کی حقیقت پسندی*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) جہاں باب پندرہ §4.3 میں حوالہ ہے؛
-  - [متون اور اختیار کا سلسلہ](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** مجموعہ، ساتھ پڑھیں
-  - [مجموعۂ متون](definitions/corpus_and_authority.md#defi13-corpus) تحویل اور اختیار کے لیے)۔
+  - [متون اور اختیار کا سلسلہ](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** مجموعہ، ساتھ پڑھیں
+  - [مجموعۂ متون](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) تحویل اور اختیار کے لیے)۔
 </details>
 
 <br>

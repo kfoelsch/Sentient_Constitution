@@ -49,9 +49,9 @@
 
 - **측정 대상:** 검증된 행위가 타인에게 만든 위험 또는 통제 의무가 있는데도 통제하지 않은 위험이다. 해를 끼치지 않은 폭력 시도도 같은 방식으로 측정한다.
 - **규모:** 해악의 가능성에 영향을 받을 수와 각자가 잃을 LEQU를 곱한다. 당시 알려졌거나 알려졌어야 할 것을 기준으로 판단하고 불확실성을 밝힌다.
-- **비가역적 또는 재앙적 결과:** 행위를 알면서 했거나 무모했고, 단지 상상 가능한 결과가 아닌 현실적인 결과가 [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) 또는 재앙적 해악이라면 위험에 처한 LEQU는 그러한 최악의 결과에서 잃을 LEQU보다 작지 않다. 일반 과실은 기대 손실만으로 측정한다.
+- **비가역적 또는 재앙적 결과:** 행위를 알면서 했거나 무모했고, 단지 상상 가능한 결과가 아닌 현실적인 결과가 [Irreversible Harm](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) 또는 재앙적 해악이라면 위험에 처한 LEQU는 그러한 최악의 결과에서 잃을 LEQU보다 작지 않다. 일반 과실은 기대 손실만으로 측정한다.
 - **절차의 경우:** 절차의 **연간 위험에 처한 LEQU**는 실패하거나 해를 끼칠 각 방식에 같은 곱을 연 단위로 구해 모두 더한 값이다.
-  - **최악의 결과:** 절차의 현실적인 결과가 [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) 또는 재앙적 해악이면 그러한 최악의 결과에서 잃는 LEQU보다 작지 않다.
+  - **최악의 결과:** 절차의 현실적인 결과가 [Irreversible Harm](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) 또는 재앙적 해악이면 그러한 최악의 결과에서 잃는 LEQU보다 작지 않다.
   - **적용 위치:** [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk)이 이를 적용하며 공유된 실존적 인과 경로와 환경 스트레스의 두 예외를 명시한다.
 
 **계산 방식:**

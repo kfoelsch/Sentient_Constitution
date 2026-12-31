@@ -16,9 +16,9 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ అధ్యాయం మోసే స్తంభాలు:
-    - [భాగస్వామ్యం](definitions/apex_participation_leg.md#participation): ప్రతి మార్పు అమలుకు ముందు ప్రచురించబడి సవాలుకు తెరవబడుతుంది;
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): ప్రతి మార్పును ప్రతిపాదించిన, ఆమోదించిన వారిని గుర్తించవచ్చు;
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): మార్పులను బహిరంగంగా సమీక్షిస్తారు;
+    - [భాగస్వామ్యం](definitions/subcore_03.apex_participation_leg.md#participation): ప్రతి మార్పు అమలుకు ముందు ప్రచురించబడి సవాలుకు తెరవబడుతుంది;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి మార్పును ప్రతిపాదించిన, ఆమోదించిన వారిని గుర్తించవచ్చు;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): మార్పులను బహిరంగంగా సమీక్షిస్తారు;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ అధ్యాయం సేవ చేసే రెండు లక్ష్యాలు:
     - [వర్ధిల్లడం](core_00.000_preamble.md#flourishing): జీవుల నమ్మకాన్ని కోల్పోకుండా రాజ్యాంగం మెరుగుపడవచ్చు;
     - [నిరంతరత](core_00.000_preamble.md#continuity): న్యాయమైన మార్పు మార్గం పాఠాన్ని దెబ్బతీయకుండా కొనసాగిస్తుంది;

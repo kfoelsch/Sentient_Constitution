@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [పర్యావరణ పాదముద్ర](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/ecology_and_sustainability.md#ecological-footprint-c)
-- [పారదర్శకత](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [పర్యావరణ పాదముద్ర](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-c)
+- [పారదర్శకత](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -37,7 +37,7 @@
 
 **అధ్యాయం రెండు §19** (*ప్రోత్సాహక సమన్వయం మరియు వ్యవస్థ స్వాధీనం*) కింద వెల్లడింపుపై పరిమితి ఉంటే, ఆ పరిమితి సన్నంగా నిర్వచించబడాలి, కాలపరిమితి కలిగి ఉండాలి, సమీక్షించదగినదై ఉండాలి.
 
-- **పర్యావరణ పాదముద్ర సమాచారం:** ఈ ఉపవిభాగంలోని నివేదికలు **అధ్యాయం మూడు**లో నిర్వచించిన [పర్యావరణ పాదముద్ర](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) కోసం పారదర్శకతను అమలు చేస్తాయి.
+- **పర్యావరణ పాదముద్ర సమాచారం:** ఈ ఉపవిభాగంలోని నివేదికలు **అధ్యాయం మూడు**లో నిర్వచించిన [పర్యావరణ పాదముద్ర](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) కోసం పారదర్శకతను అమలు చేస్తాయి.
   - అన్ని sentients‌కు పారదర్శకమైన, నిర్ణయాలకు ఉపయోగపడే నివేదికలు అందుబాటులో ఉండాలి.
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*వ్యవస్థ వర్గీకరణ యంత్రాంగం*) మరియు [సబ్‌కోర్ 8-A — వ్యవస్థ వర్గీకరణ](subcore_08.010_system_classification.md#subcore-8-a-system-classification)లో నిర్వచించిన **Class A**, **Class B**, **Class C** వ్యవస్థలు కూడా అదే ప్రాప్యత కల్పించాలి.
   - పోలిక, ఆడిట్ మరియు పాదముద్ర తగ్గింపు చర్యలకు సరిపడేలా శక్తి, వనరుల వినియోగం మరియు సహజ ప్రపంచంపై అంచనా ప్రభావాలను నివేదించాలి.

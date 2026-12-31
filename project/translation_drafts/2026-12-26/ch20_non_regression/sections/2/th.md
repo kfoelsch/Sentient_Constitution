@@ -16,8 +16,8 @@
 
 - อารัมภบท:
   - [หลักสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่บทนี้รับผิดชอบ:
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): การเปลี่ยนที่ลดทอนหลักประกันต้องถูกตรวจพบและให้เหตุผล;
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): ทุกการเปลี่ยนเทียบกับสิ่งที่รัฐธรรมนูญรับประกัน;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): การเปลี่ยนที่ลดทอนหลักประกันต้องถูกตรวจพบและให้เหตุผล;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): ทุกการเปลี่ยนเทียบกับสิ่งที่รัฐธรรมนูญรับประกัน;
   - [เป้าหมายสองประการตามรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims) ที่บทนี้รับใช้:
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing): ห้ามลบการคุ้มครองที่ผู้มีความรู้สึกพึ่งพาอย่างเงียบ ๆ;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): หลักประกันคงอยู่ข้ามเวลาและการเปลี่ยนอำนาจ;

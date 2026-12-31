@@ -13,7 +13,7 @@
 
 - ผู้เกี่ยวข้องในบันทึก
 - ฝ่ายอ้างการมีส่วนช่วยหรือกล่าวหาการละเมิดที่บันทึกเกี่ยวข้อง และ
-- สำนักงานใน [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) ที่ควบคุมหรือถูกฝ่ายเหล่านั้นควบคุมอย่างมีสาระ
+- สำนักงานใน [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) ที่ควบคุมหรือถูกฝ่ายเหล่านั้นควบคุมอย่างมีสาระ
 
 นอกเหนือจากการกันออกนี้
 

@@ -14,7 +14,7 @@ Hal berikut dianggap tidak patuh kecuali dijustifikasi dan dikoreksi secara jela
 
 - mode forum darurat tanpa batas tanpa otorisasi ulang;
 - penggunaan kuorum darurat yang memusatkan kendali permanen;
-- hilangnya identitas perkara atau rantai kustodi menurut [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- hilangnya identitas perkara atau rantai kustodi menurut [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - perintah darurat tanpa jalur peninjauan kemudian;
 - aktivasi kesinambungan untuk melewati kewajiban pengunduran diri, larangan mengadili diri sendiri, atau publikasi;
 - pemulihan dari penguasaan keluarga yang dikendalikan keluarga tergantikan atau terkompromi;

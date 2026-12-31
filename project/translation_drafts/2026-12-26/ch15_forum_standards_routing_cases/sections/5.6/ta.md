@@ -9,7 +9,7 @@
 
 #### 5.6 ஏற்பு மாற்றப் பதிவுகளின் எதிர்ப்புகள்
 
-[ஏற்பு மாற்றப் பதிவு](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) மீதான எதிர்ப்பு ஒரு [மறுஆய்வு வழக்கு](definitions/forums_and_routing.md#defa215-review-case). முழு விதிகள் [துணைமூலம் 15-B §7 ஏற்பு மாற்றப் பதிவுகளுக்கான எதிர்ப்புகள்](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) இல் உள்ளன. உத்தரவாதங்கள்
+[ஏற்பு மாற்றப் பதிவு](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) மீதான எதிர்ப்பு ஒரு [மறுஆய்வு வழக்கு](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). முழு விதிகள் [துணைமூலம் 15-B §7 ஏற்பு மாற்றப் பதிவுகளுக்கான எதிர்ப்புகள்](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) இல் உள்ளன. உத்தரவாதங்கள்
 
 - **எதிர்க்கக்கூடியவை:** பாதிக்கப்பட்ட உயிர், நிறுவனம், சமூகம் அல்லது மேற்பார்வை அமைப்பு வரம்பு முடிவு, அமலாக்கத் தயார்நிலை அறிவிப்பு, சரிபார்க்க முடியாத கணக்கேட்டுப் பதிவு, வரம்பை மீறிய இடைக்கால அதிகாரம் அல்லது இறுதியானதாகக் காட்டப்பட்ட தற்காலிகப் பதிவை எதிர்க்கலாம்.
 - **சுயாதீன விசாரணை:** ஏற்பாளரின் சொந்த வரிசையிலுள்ள அலுவலகம், கணக்கேட்டு உரிமையாளர், ஏற்பு மாற்ற அதிகாரம் அல்லது எதிர்க்கப்பட்ட முடிவைச் செய்த தரப்பு மறுஆய்வில் அமராது.

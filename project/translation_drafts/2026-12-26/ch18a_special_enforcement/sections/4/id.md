@@ -19,7 +19,7 @@
 
 <br>
 
-Pembekuan, penyitaan, pengambilan, dan pemulihan uang, dana, serta aset lainnya bertujuan untuk [pemulihan](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): mengamankan hak yang terutang kepada makhluk berperasaan yang dirugikan oleh pelanggaran dan mencegah aset dipindahkan atau digunakan untuk menimbulkan kerugian lebih lanjut. Teks lengkap terdapat dalam [Subinti 18-B §3 Uang, Aset, dan Penyitaan](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Jaminannya adalah:
+Pembekuan, penyitaan, pengambilan, dan pemulihan uang, dana, serta aset lainnya bertujuan untuk [pemulihan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation): mengamankan hak yang terutang kepada makhluk berperasaan yang dirugikan oleh pelanggaran dan mencegah aset dipindahkan atau digunakan untuk menimbulkan kerugian lebih lanjut. Teks lengkap terdapat dalam [Subinti 18-B §3 Uang, Aset, dan Penyitaan](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Jaminannya adalah:
 
 - **Pembekuan dan batasnya:**
   - **Bekukan dahulu, dan pembekuan berakhir:** pembekuan mendahului setiap penyitaan dan tidak berlangsung lebih lama dari batas terluar tingkat perkara tersebut ([Subinti 18-B §3.1 Pembekuan](subcore_18.020_special_enforcement_procedure.md#31-freezes)).

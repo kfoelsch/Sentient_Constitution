@@ -23,7 +23,7 @@
 - 第4節内：[審理の場の間で案件が移る方法](#ways-a-matter-moves-between-forums)（*場の間の五つの移動*）；[暫定的保護](#interim-protection)（*本案判断までの現状維持と複数の場の暫定命令の対立調整*）；[特定のセンティエントの経路の暫定停止](#interim-hold-on-a-named-sentients-pathway)（*特定の検証済み事実、限定的、期限付き、当事者適格への影響なし*）。
 - 併読：
   - [第VI-B条：センティエントの地位審判の最低基準](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor)；
-  - [第3章 — センティエントの地位審判](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication)；
+  - [第3章 — センティエントの地位審判](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication)；
   - [第XVII-B条](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)（*裁定を求める質問 — 整合裁定と一般原則*）；および
   - [第XXIX-A条](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)（*正義の目的と範囲*）から[第XXIX-B条](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors)（*第14章 (反憲法的不正行為の指定)の指定に関連する審査保障*）まで。
 </details>

@@ -14,17 +14,17 @@
   - صلاحية قاعدة أو فعل أو تغيير بموجب هذا الدستور؛
   - كيفية عمل العمليات الدستورية فعليًا، مثل المراجعة والنشر والرقابة؛
 - **الحدود والطعن:**
-  - الحد الأدنى للحقوق في **الفصل الرابع** أو غيره من [القيود الدستورية](definitions/corpus_and_authority.md#defi12-constitutional-constraint)؛
-  - [قابلية الطعن](definitions/accountability_and_redress.md#defa-s17-contestability)؛
+  - الحد الأدنى للحقوق في **الفصل الرابع** أو غيره من [القيود الدستورية](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint)؛
+  - [قابلية الطعن](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)؛
 - **العلاج والسجلات والقوة:**
-  - الوصول إلى سبل العلاج ([نظام الجبر](definitions/accountability_and_redress.md#remedy-system))؛
-  - [سلامة السجلات](definitions/accountability_and_redress.md#defa-s118-record-integrity) أو [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation)؛ أو
-  - [استخدام القوة](definitions/force_and_coercion.md#defa45-use-of-force) أو [الإكراه والتلاعب](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) الموجهة إلى السلطة الدستورية.
+  - الوصول إلى سبل العلاج ([نظام الجبر](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system))؛
+  - [سلامة السجلات](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) أو [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)؛ أو
+  - [استخدام القوة](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) أو [الإكراه والتلاعب](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) الموجهة إلى السلطة الدستورية.
 
 عندما تكون هذه هي الحال تنطبق جميع الأمور التالية:
 
 - تُوجّه المسألة لمراجعة سوء السلوك المضاد للدستور.
-- تنطبق واجبات [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- تنطبق واجبات [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 - تنطبق ضمانات الإبلاغ المحمي.
 - يوضع احتواء مؤقت حيث يلزم لمنع استمرار الضرر.
 

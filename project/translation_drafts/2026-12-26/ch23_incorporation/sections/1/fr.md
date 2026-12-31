@@ -11,19 +11,19 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Références en amont :
-  - [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) (*énumération du corpus de mise en œuvre et cadre de garde*) ;
-  - [**Matérialité**](definitions/materiality_and_scrutiny.md#defo-s16-materiality) et
-  - [**Impact matériel**](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) dans
+  - [**Corpus**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*énumération du corpus de mise en œuvre et cadre de garde*) ;
+  - [**Matérialité**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) et
+  - [**Impact matériel**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) dans
   - [Chapitre Trois](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*cité au §3*) ;
   - [Chapitre Deux](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (
-  - [**Sécurité (contrainte constitutionnelle)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [**Vérité (contrainte constitutionnelle)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), proportionnalité, nécessité, évaluation systémique).
+  - [**Sécurité (contrainte constitutionnelle)**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [**Vérité (contrainte constitutionnelle)**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), proportionnalité, nécessité, évaluation systémique).
 - Références en aval : [§3 Garde, éditions et effet opératoire](#3-custody-editions-and-operative-effect) (*ce qui est mis en œuvre, l’édition fixée et son dépositaire*) ; [§4 Garanties](#4-safeguards) (*règles contre la dérive et le contournement*) ; [§5 Cadre d’adoption et portée de l’autorité](#5-adoption-framing-and-scope-of-authority) (*description de l’adoption et de la juridiction*).
 - À lire avec :
   - [Chapitre Quatre](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*limites d’interprétation des planchers de droits*) ;
-  - [Pile des autorités et hiérarchie interne](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [Confiance](definitions/stewardship_and_trust.md#defc41-trust), et
-  - [Fiabilité](definitions/stewardship_and_trust.md#defc43-trustworthiness) dans
+  - [Pile des autorités et hiérarchie interne](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Confiance](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust), et
+  - [Fiabilité](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) dans
   - [Chapitre Trois](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000);
   - [Chapitre Deux §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*procédure de conflit, non reprise ici*) ;
   - [Sous-cœur 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) et
@@ -42,11 +42,11 @@
 
 **Rôle :** ce chapitre donne effet aux fichiers de mise en œuvre. Lorsqu’une adoption est valide :
 
-- Les fichiers désignés de **texte de mise en œuvre** énumérés dans l’entrée [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) de [Chapitre Trois](core_03.000_definitions_home.md#chapter-three-foundational-definitions) lient comme **texte de mise en œuvre faisant autorité** pour les obligations qu’ils couvrent.
+- Les fichiers désignés de **texte de mise en œuvre** énumérés dans l’entrée [**Corpus**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) de [Chapitre Trois](core_03.000_definitions_home.md#chapter-three-foundational-definitions) lient comme **texte de mise en œuvre faisant autorité** pour les obligations qu’ils couvrent.
 - Ces fichiers précisent comment mettre en œuvre cette Constitution. Ils se lisent sous le **Chapitre deux** et ne remplacent pas la Constitution.
 - Réunir les fichiers en un document de présentation ne change **pas** leur statut tant qu’ils restent sur cette liste.
 - Un renvoi au **Chapitre vingt-trois** ou à un fichier incorporé, partout dans ces volumes, invoque les obligations **adoptées** correspondantes, uniquement **là où elles s’appliquent** et **dans la portée d’adoption déclarée**.
-- Le [sous-cœur](definitions/corpus_and_authority.md#subcore) **n’est pas** un texte de mise en œuvre. Il fait partie de cette Constitution, lie chaque adoptant sans incorporation distincte et relève de la même édition que les chapitres auxquels il appartient.
+- Le [sous-cœur](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) **n’est pas** un texte de mise en œuvre. Il fait partie de cette Constitution, lie chaque adoptant sans incorporation distincte et relève de la même édition que les chapitres auxquels il appartient.
 
 **Portée du chapitre :** il couvre :
 

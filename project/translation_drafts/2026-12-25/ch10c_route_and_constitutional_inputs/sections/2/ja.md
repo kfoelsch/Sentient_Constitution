@@ -25,8 +25,8 @@
 
 - 前文
   - [憲法四元](core_00.000_preamble.md#constitutional-tetrad)：本ファイルが担う柱
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：各測定は経路と根拠となる出典を示す。
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：審査者はどこでも同じ表で測定を確認できる。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：各測定は経路と根拠となる出典を示す。
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：審査者はどこでも同じ表で測定を確認できる。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが担う二つの目的
     - [Flourishing](core_00.000_preamble.md#flourishing)：ケア、修理、教育、主体性を利益の経路とする。
     - [Continuity](core_00.000_preamble.md#continuity)：生態と勤勉は両軸で独立した領域である。

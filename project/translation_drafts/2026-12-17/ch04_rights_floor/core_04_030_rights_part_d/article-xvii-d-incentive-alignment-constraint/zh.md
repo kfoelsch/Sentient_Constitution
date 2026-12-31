@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [激励协调](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [激励协调](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [可信赖性](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [可信赖性](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [有意义的能动性](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [有意义的能动性](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [激励协调](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [激励协调](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [可信赖性](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [可信赖性](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [有意义的能动性](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [有意义的能动性](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -31,7 +31,7 @@
 
 本条规定信任与安全激励的权利层面限制。
 
-- **信任对齐：** 若激励实质推动可靠性失效、风险隐瞒、欺骗或自主性受损，系统不得主要依赖执法、事后纠正或用户警觉。此为最低标准，细则见第三章的激励对齐。 [激励对齐](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)
+- **信任对齐：** 若激励实质推动可靠性失效、风险隐瞒、欺骗或自主性受损，系统不得主要依赖执法、事后纠正或用户警觉。此为最低标准，细则见第三章的激励对齐。 [激励对齐](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment)
 
 - **安全对齐：** 有感知能力者有权不受激励可预见地产生危害的系统影响，包括降低可靠性、掩盖风险、歪曲信息和削弱知情自主性。直接、延迟、间接及累积影响均在范围内。侵蚀信任的压力须按影响程度公开，通过设计、约束或对冲机制缓解，并依 XVII-A、XVII-B、XVIII、相关第三章及指定实施义务接受审计、质疑和纠正。
 

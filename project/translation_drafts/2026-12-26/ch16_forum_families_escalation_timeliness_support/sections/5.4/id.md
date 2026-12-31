@@ -29,7 +29,7 @@ Aturan ini menetapkan frekuensi peninjauan dan apa yang dianggap penundaan.
   - penundaan buatan sendiri, pelapisan prosedur, pemilihan forum, atau fragmentasi catatan untuk memperpanjang penyelesaian tanpa pembenaran tonggak;
   - memperlakukan tuduhan sebagai masukan kedudukan terverifikasi demi membeli waktu ([Subinti 10-B §4.5 Gerbang Masukan Terverifikasi](subcore_10.020_standing_assessment.md#45-verified-input-gate));
   - menjadikan status bukti terbatas atau sengketa akses informasi terbatas sebagai alasan kolom lebih lambat, jangka lebih panjang, atau kelanjutan, bukti terbatas tidak memperlambat waktu;
-  - [Penguasaan jalur resolusi](definitions/capture_and_resistance.md#capture-of-resolution-pathways) melalui penundaan, ketidakjelasan, atau bias penyelesai;
+  - [Penguasaan jalur resolusi](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) melalui penundaan, ketidakjelasan, atau bias penyelesai;
   - menganggap target keluaran, penutupan, atau register yang tercapai sebagai penyelesaian tepat waktu sementara bahaya perkara berlanjut;
   - klaim efisiensi yang bertentangan dengan [§9.2 Efisiensi Konstitusional](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) Bab Dua yang:
     - melewatkan pemeriksaan fakta;

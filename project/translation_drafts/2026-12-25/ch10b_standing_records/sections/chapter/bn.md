@@ -53,7 +53,7 @@
       - [অনুচ্ছেদ XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*ন্যায়বিচারের সীমা*);
       - [অনুচ্ছেদ XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*সময়মতো সমাধান*).
 - **পাঠ সহায়িকা:**
-  - সঙ্গে পড়ুন: [*অবস্থার মর্যাদা, অবদান ও লঙ্ঘন*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*প্রামাণ্য সংজ্ঞার নির্দেশ*).
+  - সঙ্গে পড়ুন: [*অবস্থার মর্যাদা, অবদান ও লঙ্ঘন*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*প্রামাণ্য সংজ্ঞার নির্দেশ*).
   - সঙ্গে পড়ুন: [README.md](README.md) (*পাঠের ক্রম*); [doc_architecture.md](doc_architecture.md) (*গৃহীত না হলে অবাধ্যতামূলক সম্পাদকীয় মানচিত্র*).
   - সমাধানসহ উদাহরণ (কোনো নিয়ম যোগ করে না): প্রতিটি পূর্ণ উদাহরণ [CJS-14.105 প্রয়োগের উদাহরণ](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) প্রশ্ন 1 থেকে শুরু হয়, যেমন:
     - [CJS-14.105 §1 শিশু অবহেলা / যত্নের দায়ে ব্যর্থতা (স্তর A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

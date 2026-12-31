@@ -9,7 +9,7 @@
 
 #### 5.6 Impugnaciones de Registros de Transición de Adopción
 
-Impugnar un [Registro de Transición de Adopción](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) es un [Caso en revisión](definitions/forums_and_routing.md#defa215-review-case). Las reglas completas están en [Subnúcleo 15-B §7 Impugnaciones de Registros de Transición de Adopción](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Sus garantías son:
+Impugnar un [Registro de Transición de Adopción](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) es un [Caso en revisión](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Las reglas completas están en [Subnúcleo 15-B §7 Impugnaciones de Registros de Transición de Adopción](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Sus garantías son:
 
 - **Qué puede impugnarse:** un ser sintiente, institución, comunidad u órgano de supervisión afectados pueden impugnar una decisión de umbral, declaración de preparación para ejecución, entrada no verificable, autoridad interina que exceda sus límites o entrada provisional presentada como firme.
 - **Audiencia independiente:** ningún órgano de la línea del adoptante, titular del libro, autoridad de Transición de Adopción ni parte que tomó la decisión impugnada ocupa puesto en la revisión.

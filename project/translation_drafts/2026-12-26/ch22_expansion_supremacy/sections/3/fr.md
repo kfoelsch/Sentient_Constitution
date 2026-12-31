@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Références en amont : [Chapitre Vingt-deux](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) cadre du chapitre ; [Chapitre Vingt](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) non-régression (l’extension ne doit pas violer le test substantiel 1).
-- Références en aval : [Chapitre Vingt et un §10.1 Continuité de la suprématie et des droits de contestation pendant la modification](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) continuité pendant le changement ; [Pile des autorités et hiérarchie interne](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*y compris les vérifications de cohérence des Chapitres deux et trois dans le texte opératoire*).
+- Références en aval : [Chapitre Vingt et un §10.1 Continuité de la suprématie et des droits de contestation pendant la modification](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) continuité pendant le changement ; [Pile des autorités et hiérarchie interne](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*y compris les vérifications de cohérence des Chapitres deux et trois dans le texte opératoire*).
 - À lire avec : [Chapitre Quatre](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) lorsque les ajouts impliquent de nouveaux droits ou classes.
 </details>
 

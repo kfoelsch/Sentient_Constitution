@@ -11,6 +11,6 @@ Một số phần của Điều lệ Hệ thống hoặc Điều lệ Tổ chứ
 
 - **Cân gì:** Độ sâu của Điều lệ hệ thống hoặc Điều lệ tổ chức, nhịp độ đánh giá và tính độc lập của thang đánh giá với lớp và [cổ phần vật chất](core_00.000_preamble.md#material-stake).
 
-- **Lớp L:** Điều lệ Hệ thống hoặc Điều lệ Tổ chức đối với hệ thống hoặc tổ chức Loại L có thể ngắn gọn và có thể lưu giữ các hồ sơ đơn giản hơn, trong đó [Quản trị theo quy mô phân loại](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) cho phép. Nó vẫn phải bao gồm mọi mục cần thiết.
+- **Lớp L:** Điều lệ Hệ thống hoặc Điều lệ Tổ chức đối với hệ thống hoặc tổ chức Loại L có thể ngắn gọn và có thể lưu giữ các hồ sơ đơn giản hơn, trong đó [Quản trị theo quy mô phân loại](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) cho phép. Nó vẫn phải bao gồm mọi mục cần thiết.
 
 - **Đánh giá nhịp độ:** Điều lệ hệ thống hoặc Điều lệ tổ chức không quyết định tần suất xem xét nó. Lớp đặt ra điều đó.

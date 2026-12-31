@@ -37,4 +37,4 @@
 
 <br>
 
-Alt çekirdek 18-A **özel uygulamanın** anayasal sahibidir. [Bağlayıcı karar](definitions/accountability_and_redress.md#defa-s14-binding-order) uygulanırken para veya varlık dondurulduğunda ya da bunlara el konulduğunda, güç kullanıldığında veya kullanılabileceğinde ve uygulama aynı şekilde tekrar tekrar başarısız olduğunda ek güvenceleri belirler.
+Alt çekirdek 18-A **özel uygulamanın** anayasal sahibidir. [Bağlayıcı karar](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) uygulanırken para veya varlık dondurulduğunda ya da bunlara el konulduğunda, güç kullanıldığında veya kullanılabileceğinde ve uygulama aynı şekilde tekrar tekrar başarısız olduğunda ek güvenceleri belirler.

@@ -25,4 +25,4 @@
     - روند هزینه ضروریات مانند انرژی، غذا، مسکن، مواد کلیدی و نیروی کار؛
     - چرخه‌های اقتصادی: جایگاه اقتصاد در چرخه و خطر، عمق و زمان احتمالی رکودها؛
     - دگرگونی‌های کار و اشتغال، از جمله کارهایی که خودکارسازی بر عهده می‌گیرد؛ و
-    - وضعیت [ظرفیت تولیدی](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)، از جمله فرسودگی و جایگزینی زیرساخت‌ها؛
+    - وضعیت [ظرفیت تولیدی](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)، از جمله فرسودگی و جایگزینی زیرساخت‌ها؛

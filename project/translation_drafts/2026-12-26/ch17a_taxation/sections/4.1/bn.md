@@ -24,7 +24,7 @@
     - **যৌথ ব্যবস্থার ঝুঁকি:** যেমন বড় আর্থিক প্রতিষ্ঠানের অতিরিক্ত ঋণে যৌথ ব্যবস্থা ঝুঁকিতে পড়ে।
     - **ক্ষতিকর পণ্য:** ক্রেতা ছাড়া অন্য সংবেদনশীল সত্তাদের ওপর পণ্যের ক্ষতির অংশ।
     - **নিরুৎসাহিত কাজ:** প্রাপ্তবয়স্করা বৈধভাবে বেছে নিতে পারেন কিন্তু সভা নিরুৎসাহিত করার সিদ্ধান্ত নেয় এমন কাজ, [§4.3 ক্ষতির ওপর কর](#43-taxes-on-harm)-এর বিধিতে করযোগ্য
-      - **জুয়া:** [ভাগ্যের খেলা](definitions/markets_incentives_innovation.md#defa-s63-game-of-chance), বাজি ও [ঘটনাচুক্তির বাজার](definitions/markets_incentives_innovation.md#defa-s62-event-contract-market), [দ্বিতীয় অধ্যায় §19.5 শর্তাধীন দাবি, ভাগ্যের খেলা ও ঘটনাচুক্তির বাজার](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) অনুসারে পরিচালকের রাখা অর্থে কর হয়, অর্থাৎ নেওয়া বাজি থেকে দেওয়া জয় বাদ দিয়ে।
+      - **জুয়া:** [ভাগ্যের খেলা](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s63-game-of-chance), বাজি ও [ঘটনাচুক্তির বাজার](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s62-event-contract-market), [দ্বিতীয় অধ্যায় §19.5 শর্তাধীন দাবি, ভাগ্যের খেলা ও ঘটনাচুক্তির বাজার](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) অনুসারে পরিচালকের রাখা অর্থে কর হয়, অর্থাৎ নেওয়া বাজি থেকে দেওয়া জয় বাদ দিয়ে।
       - **মাদকদ্রব্য:** অ্যালকোহল, তামাক ও নিকোটিন, গাঁজা এবং বৈধভাবে বিক্রয়যোগ্য অন্য নেশাদ্রব্যে দামের বদলে সক্রিয় উপাদানের পরিমাণ অনুসারে কর হয়।
 - **যৌথ লাভ ও আয়**
   - **তৃতীয়ত যৌথ বা দুর্লভ জিনিস থেকে অনার্জিত লাভ** ([দ্বিতীয় অধ্যায় §11 বাজার কাঠামো](core_02.010_values_principles_continuity_aim.md#11-market-structure) ও [§3.1 ন্যায্যতা](core_02.000_values_principles.md#31-fairness))

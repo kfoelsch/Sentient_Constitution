@@ -12,7 +12,7 @@
 
 - पूर्व संदर्भ: [§12.2](#122-adoption-document) अंगीकरण दस्तावेज़.
 - [अनुच्छेद XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*चरणबद्ध अंगीकरण और अधिकार न्यूनतम स्तरों की निरंतरता*) (अंगीकरण संक्रमण अभिलेख की विषयवस्तु और अंतिम द्वार); [अध्याय तेरह §3.4 अंगीकारकर्ताओं और विश्वास स्तरों में द्वारपाल जाँच](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4)।
-- साथ पढ़ें: [अंगीकरण संक्रमण अभिलेख](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) और [अंगीकरण चार्टर](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- साथ पढ़ें: [अंगीकरण संक्रमण अभिलेख](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) और [अंगीकरण चार्टर](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
 <br>

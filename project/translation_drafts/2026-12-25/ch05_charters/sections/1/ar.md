@@ -26,7 +26,7 @@
 
 تعمل ثلاثة فصول كسلسلة واحدة:
 
-- يبين ما يدعي الطرف المؤسس فعله ومن يجوز له شغل كل منصب عند عمله ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- يبين ما يدعي الطرف المؤسس فعله ومن يجوز له شغل كل منصب عند عمله ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - يبين كيف يجب فصل هذه المناصب ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - يصدق نظامًا ومؤسسة بصورة منفصلة، وكل منهما فعل ملزم يستخدم المناصب. ويعيد النتائج إلى ميثاق النظام أو المؤسسة. ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

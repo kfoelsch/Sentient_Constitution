@@ -26,8 +26,8 @@
 
 - مقدمه:
   - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این پرونده بر عهده دارد:
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): جایگاه بر واقعیت‌های روشن استوار است تا اعتبار و سرزنش متوجه طرف درست شود;
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): واقعیت‌ها پیش از اتکای هر کس تأیید و ثبت می‌شوند;
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): جایگاه بر واقعیت‌های روشن استوار است تا اعتبار و سرزنش متوجه طرف درست شود;
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): واقعیت‌ها پیش از اتکای هر کس تأیید و ثبت می‌شوند;
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این پرونده به آن‌ها خدمت می‌کند:
     - [شکوفایی](core_00.000_preamble.md#flourishing): هیچ حس‌مندی با شایعه یا محبوبیت داوری نمی‌شود;
     - [پیوستگی](core_00.000_preamble.md#continuity): سوابق قابل اعتماد، سامانهٔ جایگاه را در طول زمان قابل اعتماد نگه می‌دارند;

@@ -14,6 +14,6 @@
 - [corpus_institutions.md](corpus_institutions.md) (*घटनात्मक संस्था*)
 - [corpus_forum.md](corpus_forum.md) (*घटनात्मक न्यायव्यवस्था*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*घटनात्मक संयुक्त रचना*)
-- [**पाठसंग्रह**](definitions/corpus_and_authority.md#defi13-corpus) च्या त्या नोंदीत जी [प्रकरण तीन — मूलभूत व्याख्या](core_03.000_definitions_home.md#chapter-three-foundational-definitions) मध्ये आहे, सूचीबद्ध अन्य **अंमलबजावणी मजकूर** फाइल्स
+- [**पाठसंग्रह**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) च्या त्या नोंदीत जी [प्रकरण तीन — मूलभूत व्याख्या](core_03.000_definitions_home.md#chapter-three-foundational-definitions) मध्ये आहे, सूचीबद्ध अन्य **अंमलबजावणी मजकूर** फाइल्स
 
 प्रत्येक समाविष्ट अंमलबजावणी फाइल **स्वीकारल्याप्रमाणेच** **प्रकरण एकवीस** (*दुरुस्ती आणि अनुसमर्थन*) व या प्रकरणानुसार नोंदलेल्या स्वीकार साखळीने बंधनकारक आहे.

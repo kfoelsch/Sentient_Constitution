@@ -30,9 +30,9 @@
 
 - Referências anteriores:
   - [Capítulo Vinte](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) não regressão e Teste Substantivo 1;
-  - [Estrutura de Autoridade e Hierarquia Interna](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [Estrutura de Autoridade e Hierarquia Interna](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) e conceitos relacionados aos limites de
-  - [Corpus](definitions/corpus_and_authority.md#defi13-corpus).
+  - [Estrutura de Autoridade e Hierarquia Interna](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Estrutura de Autoridade e Hierarquia Interna](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) e conceitos relacionados aos limites de
+  - [Corpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 - Subseções:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - Leia junto com:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*Salvaguardas da Justiça, Restituição e Reabilitação*) quando as regras deste capítulo as citam para executar decisões entre jurisdições;
   - [Capítulo Treze §5 — *Realismo da aplicação*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) quando citado no §4.3 do Capítulo Quinze;
-  - [Corpus e Estrutura de Autoridade](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (grupo **Def.I1** — leia com
-  - [Corpus](definitions/corpus_and_authority.md#defi13-corpus) para custódia e adoção).
+  - [Corpus e Estrutura de Autoridade](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (grupo **Def.I1** — leia com
+  - [Corpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) para custódia e adoção).
 </details>
 
 <br>

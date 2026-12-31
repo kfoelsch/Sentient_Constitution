@@ -20,7 +20,7 @@
 **Affaires illustratives.** Cette famille inclut les contestations portant sur :
 - le mandat institutionnel, l’action permise, ou la fonction chargée ;
 - limites du champ supervisé et classification selon les documents adoptés ;
-- portée de la [Charte institutionnelle](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), autorité de la modifier, écart entre la charte institutionnelle et le comportement, ou activité hors de sa portée ;
+- portée de la [Charte institutionnelle](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), autorité de la modifier, écart entre la charte institutionnelle et le comportement, ou activité hors de sa portée ;
 - respect et exécution des devoirs institutionnels selon **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*Conception institutionnelle, séparation des pouvoirs et garde de l'autorité*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*Obligations institutionnelles liées à la classification*) et les couches connexes ;
 - l’exécution locale de normes partagées inter-juridictions ou inter-institutions ;
 - le niveau de confiance qu'un adoptant accorde à un autre, contesté par un être sentient sous l'autorité du premier et non par l'autre adoptant ([Chapitre treize §3.4 Contrôles entre adoptants et niveaux de confiance](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)) ;

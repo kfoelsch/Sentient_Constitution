@@ -14,7 +14,7 @@
 
 Las consecuencias de este capítulo solo cuentan si instituciones reales pueden ejecutarlas. Esto aplica [Capítulo Dos §6.1 Corrección y reparación](core_02.000_values_principles.md#61-correction-and-remedy) a los efectos de situación, incluida la reparación asociada.
 
-- **Qué es un Sistema de Reparación:** un [Sistema de reparación](definitions/accountability_and_redress.md#remedy-system) es capacidad duradera y operativa, no reparación que existe solo en papel. Debe poder:
+- **Qué es un Sistema de Reparación:** un [Sistema de reparación](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system) es capacidad duradera y operativa, no reparación que existe solo en papel. Debe poder:
   - permitir que los seres impugnen un efecto de situación y recibir sus casos;
   - preservar registros y pruebas;
   - revisar casos;

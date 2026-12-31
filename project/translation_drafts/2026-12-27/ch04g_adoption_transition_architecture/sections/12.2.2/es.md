@@ -8,7 +8,7 @@
 <a id="1222-restraint-records"></a>
 ##### 12.2.2 Registros de contención
 
-Cada denuncia de vulneración de un deber de contención tiene su propio [Registro de contención](definitions/adoption_and_transition.md#defc-i45-restraint-record):
+Cada denuncia de vulneración de un deber de contención tiene su propio [Registro de contención](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record):
 
 - **Quién lo abre:** Quien el plan designe para recibir la denuncia abre el registro al llegar esta.
 - **Qué contiene:**
@@ -17,4 +17,4 @@ Cada denuncia de vulneración de un deber de contención tiene su propio [Regist
   - lo hecho entretanto, como detener la conducta, contenerla provisionalmente o preservar pruebas; y
   - el resultado.
 - **Contado en el registro:** El registro cuenta cada registro de contención. La regla de privacidad de [§11.2.3 Cómo se evalúan y publican los resultados](#1123-how-results-are-judged-and-published) se aplica a esos recuentos y a la información sobre cualquier ser sintiente.
-- **No prueba vulneración:** Un registro de contención muestra lo alegado y lo hecho. Por sí solo no prueba una vulneración ni es un [Registro de estatus](definitions/standing.md#defa312-standing-record).
+- **No prueba vulneración:** Un registro de contención muestra lo alegado y lo hecho. Por sí solo no prueba una vulneración ni es un [Registro de estatus](definitions/subcore_03.accountability_standing.md#defa312-standing-record).

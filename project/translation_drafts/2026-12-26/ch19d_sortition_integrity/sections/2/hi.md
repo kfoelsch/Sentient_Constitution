@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल से संबंधित पक्ष:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): चयन विफलता, हेरफेर और कब्जे को चुनौती दी जा सकती है;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): लॉटरी और उसके नियम लेखापरीक्षण योग्य हैं;
-    - [Participation](definitions/apex_participation_leg.md#participation): कोई भी पात्र प्राणी चुना जा सकता है और उसे सेवा का समर्थन मिलता है;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): चयन विफलता, हेरफेर और कब्जे को चुनौती दी जा सकती है;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): लॉटरी और उसके नियम लेखापरीक्षण योग्य हैं;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): कोई भी पात्र प्राणी चुना जा सकता है और उसे सेवा का समर्थन मिलता है;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह फ़ाइल सेवा करती है:
     - [Flourishing](core_00.000_preamble.md#flourishing): लॉटरी से चुने निकाय समुदाय की सेवा करते हैं, संरक्षकों की नहीं;
     - [Continuity](core_00.000_preamble.md#continuity): आवर्तन और प्रतिस्थापन नियम निकायों को जमने से रोकते हैं;

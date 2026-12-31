@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">اقرأ مع</span></strong></summary>
 
-- [شهادة محاذاة النظام](definitions/system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+- [شهادة محاذاة النظام](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 
 </details>
 
@@ -28,10 +28,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
 
-- [Trustworthiness](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [Trust](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [الرفاهية](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [O](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [M](definitions/safety_resilience_emergency.md#wellbeing-a) · [A](definitions/safety_resilience_emergency.md#wellbeing-a) · [C](definitions/safety_resilience_emergency.md#wellbeing-c)
-- [التبعية](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Trustworthiness](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [Trust](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [الرفاهية](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-c)
+- [التبعية](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
 
 </details>
 
@@ -55,7 +55,7 @@
 
 تعمل ضمانتان معًا لحماية هذا الحق: تجعل الشهادة النظام جديرًا بتلك الثقة، وتحافظ حقوق الكائنات الواعية على نزاهته.
 
-**تبني الشهادة الثقة من جانب النظام:** عندما يكون لنظام مهم أثر حقيقي في كيفية اعتماد الكائنات الواعية عليه، تسري [شهادة مواءمة النظام](definitions/system_certification.md#defc-s81-system-alignment-certification) بموجب [الفصل الثامن](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation). وهي تتحقق من إمكان اعتماد الكائنات الواعية على:
+**تبني الشهادة الثقة من جانب النظام:** عندما يكون لنظام مهم أثر حقيقي في كيفية اعتماد الكائنات الواعية عليه، تسري [شهادة مواءمة النظام](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) بموجب [الفصل الثامن](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation). وهي تتحقق من إمكان اعتماد الكائنات الواعية على:
 
 - ما يقول النظام إنه يفعله؛
 - حدوده ومخاطره؛

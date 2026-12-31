@@ -50,8 +50,8 @@ atas salah satu hal berikut untuk pelanggaran antikonstitusional yang terbukti s
 - **Penegakan dan perlindungan:**
   - penegakan perdata;
   - tindakan perlindungan;
-  - [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **Pemulihan, kunci, dan sejenisnya:**
-  - pengupayaan, pemberian, atau penegakan pemulihan ([Sistem Pemulihan](definitions/accountability_and_redress.md#remedy-system));
-  - penerapan atau penegakan [Kunci Kedudukan](definitions/standing.md#defa311-standing-lock); atau
+  - pengupayaan, pemberian, atau penegakan pemulihan ([Sistem Pemulihan](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - penerapan atau penegakan [Kunci Kedudukan](definitions/subcore_03.accountability_standing.md#defa311-standing-lock); atau
   - tindakan akuntabilitas yang sebanding.

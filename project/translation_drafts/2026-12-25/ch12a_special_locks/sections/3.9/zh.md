@@ -14,7 +14,7 @@
 **触发条件：** 以下各项均须成立：
 
 - 违规认定已经核实；
-- 认定显示依[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)对他人构成重大风险的处理存在下列一种或多种失败；
+- 认定显示依[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)对他人构成重大风险的处理存在下列一种或多种失败；
 - 失败对他人造成重大伤害或使其处于重大危险；以及
 - 违规认定仍未结案、损害尚未得到实质修复，或锁定期限尚未届满。
 
@@ -31,7 +31,7 @@
 
 **锁定关闭的渠道：**
 
-- **规模化：** 当风险依[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)对他人重大，且承载者为C级或以上，或可能对任何人造成[不可逆伤害](definitions/harm_and_proportionality.md#defa16-irreversible-harm)时，即属规模化风险。
+- **规模化：** 当风险依[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)对他人重大，且承载者为C级或以上，或可能对任何人造成[不可逆伤害](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)时，即属规模化风险。
 - **受限渠道：**
   - **职位：** 任何领域中当事人可决定、批准、指挥、设定条件、建议、审计或以其他方式影响对他人规模化重大风险承担或管理的所有职务、席位、角色、合同或安排；
   - **扩张：** 在任何领域通过取得新权力、设立、领导、控制或拥有从事此事的运营方，或增加覆盖、用户、自动化、速度或杠杆，开始或扩大规模化重大风险承担；

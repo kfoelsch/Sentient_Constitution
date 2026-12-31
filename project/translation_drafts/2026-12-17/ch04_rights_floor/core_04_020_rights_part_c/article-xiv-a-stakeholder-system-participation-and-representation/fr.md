@@ -16,7 +16,7 @@
 - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)
 - [material stake](core_00.000_preamble.md#material-stake)
-- [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)
+- [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)
 - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 - Niveau : **Stakeholder System Participation (SSP)**. À distinguer de l’autorisation de **Constitutional Contract Layer (CCL)**.
 
@@ -25,10 +25,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions · Évaluation · Conformité</span></strong></summary>
 
-- [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
-- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Stakeholder](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-c)
+- [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Procedural Fairness](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Contestability](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -44,14 +44,14 @@ Le présent Article établit les socles applicables aux dossiers de délibérati
   - une possibilité pratique pour les parties prenantes concernées de contester la décision, conformément aux garanties d’application juridictionnelle adoptées.
 - **Représentation et qualité pour agir dans les décisions à fort impact :** pour les décisions à fort impact matériel, la conception de la gouvernance doit :
   - documenter la cartographie des catégories de parties prenantes ;
-  - maintenir des voies de représentation pour chaque catégorie matériellement affectée . Si la décision affecte substantiellement les [êtres sentients en développement](definitions/development_family_care.md#defp32-developing-sentient) ou lie les générations futures au titre de la [Responsabilité intergénérationnelle](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), La voie par défaut est un siège jeunesse au sein de l’organe qui décide ou conseille. Une autre voie ne convient que si le dossier de décision établit qu’elle leur donne une voix égale. ([Siège jeunesse](definitions/development_family_care.md#defp34-youth-seat)).
+  - maintenir des voies de représentation pour chaque catégorie matériellement affectée . Si la décision affecte substantiellement les [êtres sentients en développement](definitions/subcore_03.participation_development_family_care.md#defp32-developing-sentient) ou lie les générations futures au titre de la [Responsabilité intergénérationnelle](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), La voie par défaut est un siège jeunesse au sein de l’organe qui décide ou conseille. Une autre voie ne convient que si le dossier de décision établit qu’elle leur donne une voix égale. ([Siège jeunesse](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat)).
   - préserver la qualité procédurale des groupes touchés par une dépendance ou à haut risque, même sans pouvoir de marché ou institutionnel conventionnel.
 - **Contrôle de légitimité avant l’adoption contraignante :** aucune décision à fort impact matériel ne lie quiconque sans que les contrôles de légitimité aient été effectués et consignés avant son adoption. Les contrôles consignés doivent comprendre :
   - la suffisance de la participation ;
   - la couverture des catégories affectées ;
   - l’enregistrement des avis dissidents ;
   - une explication de l’évaluation des solutions de remplacement pertinentes sur le plan matériel qui n’ont pas été retenues.
-- **Dossier d’acte :** lorsqu’une telle décision constitue un [acte matériellement contraignant](definitions/governance_architecture.md#defa-s33-materially-binding-act), son [Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) doit contenir ou référencer :
+- **Dossier d’acte :** lorsqu’une telle décision constitue un [acte matériellement contraignant](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act), son [Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) doit contenir ou référencer :
   - la cartographie des catégories de parties prenantes et les voies de représentation utilisées ;
   - le dossier de participation, les contrôles de légitimité et l’explication fournie ;
   - la voie de contestation et son état.

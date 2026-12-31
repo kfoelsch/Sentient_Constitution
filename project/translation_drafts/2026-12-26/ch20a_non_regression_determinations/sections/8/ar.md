@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
-- في المنبع: [تسلسل السلطة والتدرج الداخلي](definitions/corpus_and_authority.md#owner-non-relocation).
+- في المنبع: [تسلسل السلطة والتدرج الداخلي](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 - يُقرأ مع: [الفصل الأول — سجل المسؤوليات الدستورية](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -19,7 +19,7 @@
 
 *بعبارة بسيطة: لا يصنف الفصل العشرون الجرائم أو يقيم المكانة أو يحدد الجزاءات. القياس العددي للمكانة للمقياس الموحد في المتن الفرعي 10-D §8، ويضيف الفصل الرابع عشر فقط تسمية سوء السلوك المضاد للدستور لخانات محور الانتهاك المؤهلة 7–9.*
 
-[تسلسل السلطة والتدرج الداخلي](definitions/corpus_and_authority.md#owner-non-relocation) بموجب، لا يجوز للفصل العشرين وهذا الملف استيعاب أو إعادة بيان أو نقل واجبات تتولاها طبقة دستورية أخرى، ومنها:
+[تسلسل السلطة والتدرج الداخلي](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) بموجب، لا يجوز للفصل العشرين وهذا الملف استيعاب أو إعادة بيان أو نقل واجبات تتولاها طبقة دستورية أخرى، ومنها:
 
 - **التصنيف والجزاءات:**
   - **التصنيف النهائي للجرائم:**
@@ -41,7 +41,7 @@
   - رفع إرشاد القارئ إلى أثر إجرائي؛ أو
   - الاستدلال من لغة محفزات المراجعة.
 
-يجب أن تشير الإضافات المستقبلية التي تمس لغة الجرائم أو الجزاءات أو التصنيف صراحة إلى موضع المرجع الأصلي مع عدم نقل المسؤولية في [الفصل الأول — سجل المسؤوليات الدستورية](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)، وتقرأ مع [تسلسل السلطة والتدرج الداخلي](definitions/corpus_and_authority.md#owner-non-relocation).
+يجب أن تشير الإضافات المستقبلية التي تمس لغة الجرائم أو الجزاءات أو التصنيف صراحة إلى موضع المرجع الأصلي مع عدم نقل المسؤولية في [الفصل الأول — سجل المسؤوليات الدستورية](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)، وتقرأ مع [تسلسل السلطة والتدرج الداخلي](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 
 <details>
 <summary><strong><span style="color: #2563eb;">إرشادات القارئ (غير إجرائية): فهرس إحالة طبقات الفصل العشرين</span></strong></summary>

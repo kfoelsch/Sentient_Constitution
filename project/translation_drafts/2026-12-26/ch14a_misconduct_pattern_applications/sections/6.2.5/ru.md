@@ -12,7 +12,7 @@
 Оспариваемое решение не преследовать или не исполнять по [§6.2 Отказ от исполнения, подавление или непреследование](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) не может конституционно закрыть любой из следующих путей:
 - **Расследование и доказательства:**
   - независимое расследование;
-  - [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - защищенное сообщение;
 - **Аудит и процессуальная правоспособность:**
   - аудит;

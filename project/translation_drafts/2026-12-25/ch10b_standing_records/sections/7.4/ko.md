@@ -13,7 +13,7 @@
 
 - 지위 기록의 대상.
 - 기록의 기여를 주장하거나 위반을 고발하는 당사자. 그리고
-- 그 당사자를 실질적으로 통제하거나 그들에게 실질적으로 통제되는 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) 내 사무실.
+- 그 당사자를 실질적으로 통제하거나 그들에게 실질적으로 통제되는 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) 내 사무실.
 
 이 배제 외에 다음이 적용된다.
 

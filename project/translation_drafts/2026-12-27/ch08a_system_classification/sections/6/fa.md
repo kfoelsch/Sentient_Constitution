@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - بالادست: [زیرمجموعه 8-B ارزیابی گواهی هم‌راستایی سامانه](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- همراه با این بخوانید: [سابقه رده‌بندی سامانه](definitions/system_certification.md#defc-s83-system-classification-record).
+- همراه با این بخوانید: [سابقه رده‌بندی سامانه](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@
 نوع وابستگی را چنین بیابید و ثبت کنید:
 
 - **قوی‌ترین اتکای یافته‌شده را به کار ببرید:** شرایط عادی، افت‌کرده و خصمانه را بررسی کنید. اتکایی را که از زنجیره‌های وابستگی می‌گذرد، از عملکرد مشترک سامانه‌ها ناشی می‌شود یا در سامانه‌های بسیار انباشته می‌شود، در نظر بگیرید.
-- **آن را کنار رده سامانه ثبت کنید:** [سابقه رده‌بندی سامانه](definitions/system_certification.md#defc-s83-system-classification-record) باید هر دو را بیان کند. حروف اغلب یکسان‌اند، اما هیچ یافته‌ای جای دیگری را نمی‌گیرد. برای نمونه، تولیدکننده‌ای بسیار بزرگ ممکن است تنها بر اساس خطر خود رده A باشد، در حالی که خریدارانش فقط در سطح Dep-L به آن متکی‌اند.
+- **آن را کنار رده سامانه ثبت کنید:** [سابقه رده‌بندی سامانه](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) باید هر دو را بیان کند. حروف اغلب یکسان‌اند، اما هیچ یافته‌ای جای دیگری را نمی‌گیرد. برای نمونه، تولیدکننده‌ای بسیار بزرگ ممکن است تنها بر اساس خطر خود رده A باشد، در حالی که خریدارانش فقط در سطح Dep-L به آن متکی‌اند.
 - **محل کاربرد:** نوع وابستگی به تعیین اینکه چه کسی امانت‌دار سامانه حیاتی است ([زیرمجموعه 9-A §6 رده‌بندی به‌عنوان امانت‌دار](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) و آیا می‌توان وظایف سبک‌تری بر یک مؤلفه گذاشت ([CS-8.305 §7 حکمرانی، افشا و اعتراض به رده‌بندی](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)) کمک می‌کند.

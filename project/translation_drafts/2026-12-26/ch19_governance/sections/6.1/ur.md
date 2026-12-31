@@ -14,7 +14,7 @@
 - آگے کا تعلق: حکمرانی میں شرکت اور حیثیت ان میں
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)،
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)؛ بنیادی آئینی انتخاب اور فریقوں کا نظام ان میں
-  - [Chapter Three — Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) اور متعلقہ
+  - [Chapter Three — Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) اور متعلقہ
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) کے اندراجات نافذ متن کے راستوں کے طور پر؛
   - **باب چہاردہم** (*آئین مخالف بدعملی*) اہل **خلاف ورزی محور کے مقام 7، 8 یا 9** کے نتائج پر **آئین مخالف بدعملی کی حتمی تعیین (ACMD)** اور اس ذیلی حصے کی **آئین مخالف بدعملی — تلافی پیش شرط** شق سے وابستہ منصفانہ طریقہ کار کے تحفظات۔
 - ساتھ پڑھیں:

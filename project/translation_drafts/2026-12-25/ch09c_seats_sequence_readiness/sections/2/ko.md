@@ -25,9 +25,9 @@
 
 - 전문:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 다루는 기둥
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): 기관은 자신이 통제하지 않는 좌석에 책임을 진다.
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): 독립 심의기구가 심사 각 부분을 주도하고 검증한다.
-    - [Participation](definitions/apex_participation_leg.md#participation): 영향을 받는 구성원, 직원, 사용자와 공동체는 필요하면 익명으로 증거를 제출한다.
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): 기관은 자신이 통제하지 않는 좌석에 책임을 진다.
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): 독립 심의기구가 심사 각 부분을 주도하고 검증한다.
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): 영향을 받는 구성원, 직원, 사용자와 공동체는 필요하면 익명으로 증거를 제출한다.
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목표
     - [Flourishing](core_00.000_preamble.md#flourishing): 감응적 존재는 기관의 인증 지위를 신뢰할 수 있다.
     - [Continuity](core_00.000_preamble.md#continuity): 결함이 기관의 시스템으로 확산되기 전에 발견하고 시정한다.

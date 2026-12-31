@@ -20,7 +20,7 @@
 **उदाहरण विषय।** इस परिवार में चुनौतियाँ शामिल हैं:
 - संस्थागत अधिदेश, अनुमत क्रिया, या सौंपा कार्य;
 - पर्यवेक्षित दायरे की सीमाएँ और अंगीकृत दस्तावेजों के अंतर्गत वर्गीकरण;
-- [संस्थागत चार्टर](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) का दायरा, संस्थागत चार्टर के संशोधन का प्राधिकार, संस्थागत चार्टर और व्यवहार की असंगति, या चार्टर के दायरे से बाहर संचालन;
+- [संस्थागत चार्टर](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) का दायरा, संस्थागत चार्टर के संशोधन का प्राधिकार, संस्थागत चार्टर और व्यवहार की असंगति, या चार्टर के दायरे से बाहर संचालन;
 - **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*संस्थागत संरचना, शक्तियों का पृथक्करण और प्राधिकार की अभिरक्षा*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*वर्गीकरण से जुड़े संस्थागत दायित्व*) और संबंधित स्तरों के अंतर्गत संस्थागत कर्तव्यों का अनुपालन और निर्वहन;
 - साझा अंतर-क्षेत्राधिकार या अंतर-संस्था मानकों का स्थानीय प्रवर्तन;
 - किसी अंगीकारकर्ता का दूसरे अंगीकारकर्ता पर विश्वास का स्तर, जिसे उसके अधिकार के अधीन कोई सेंटिएंट चुनौती दे, दूसरा अंगीकारकर्ता नहीं ([अध्याय तेरह §3.4 अंगीकारकर्ताओं और विश्वास स्तरों के पार द्वारपाल जाँच](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));

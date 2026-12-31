@@ -23,13 +23,13 @@
 
    - **বাদ দেওয়া মানে সম্মতি নয়:** তালিকা থেকে কোনো গোষ্ঠী বাদ পড়লে তারা পরিসরের বাইরে যায় না। চার্টারভুক্ত পক্ষের বস্তুগত প্রভাবে থাকা সংজ্ঞ প্রাণীর নথিতে নাম থাকুক বা না থাকুক, অধিকার-তলের সব সুরক্ষা থাকে; বাস্তব নির্ভরতার চেয়ে সংকীর্ণ তালিকাকে বাস্তব নির্ভরতা অনুযায়ী পড়তে হবে।
 
-6. **শ্রেণিবিন্যাসের অনুমান:** নির্ভর করা শ্রেণি বা তত্ত্বাবধানের স্তর, প্রযোজ্য ক্ষেত্রে [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) দিয়ে **CS-8.305** (সিস্টেম শ্রেণিবিন্যাসের ব্যবস্থা), **8-A** (সিস্টেম শ্রেণিবিন্যাস) এবং **CS-19.305** (গুরুত্বপূর্ণ সিস্টেমের তত্ত্বাবধান) নির্দেশ করা হয়।
+6. **শ্রেণিবিন্যাসের অনুমান:** নির্ভর করা শ্রেণি বা তত্ত্বাবধানের স্তর, প্রযোজ্য ক্ষেত্রে [Charter Pointer](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) দিয়ে **CS-8.305** (সিস্টেম শ্রেণিবিন্যাসের ব্যবস্থা), **8-A** (সিস্টেম শ্রেণিবিন্যাস) এবং **CS-19.305** (গুরুত্বপূর্ণ সিস্টেমের তত্ত্বাবধান) নির্দেশ করা হয়।
 
-7. **চার্টার ভূমিকা-মানচিত্র:** চার্টার ভূমিকা-মানচিত্র, অথবা প্রকাশিত যে নথিটি মানচিত্র—তার চার্টার-নির্দেশক (§6 চার্টার ভূমিকা-মানচিত্র ও প্রস্থিতি-নথির হেফাজত)। [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) [§6](#6-the-charter-role-map-and-standing-record-custody)
+7. **চার্টার ভূমিকা-মানচিত্র:** চার্টার ভূমিকা-মানচিত্র, অথবা প্রকাশিত যে নথিটি মানচিত্র—তার চার্টার-নির্দেশক (§6 চার্টার ভূমিকা-মানচিত্র ও প্রস্থিতি-নথির হেফাজত)। [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) [§6](#6-the-charter-role-map-and-standing-record-custody)
 
 8. **বাধ্যতামূলক অংশীজন-নির্বাচনের চার্টার-নির্দেশক:**
 
-   - **কখন প্রযোজ্য:** প্রভাবিত সংজ্ঞ প্রাণীদের বাস্তব মতবিরোধে সিস্টেমের ভেতরে বাধ্যতামূলক অংশীজন-নির্বাচন দরকার হলে। [সংজ্ঞা P.2 বাধ্যতামূলক অংশীজন-নির্বাচন](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) একে তার অন্তর্ভুক্তির পরিসর বলে।
+   - **কখন প্রযোজ্য:** প্রভাবিত সংজ্ঞ প্রাণীদের বাস্তব মতবিরোধে সিস্টেমের ভেতরে বাধ্যতামূলক অংশীজন-নির্বাচন দরকার হলে। [সংজ্ঞা P.2 বাধ্যতামূলক অংশীজন-নির্বাচন](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice) একে তার অন্তর্ভুক্তির পরিসর বলে।
 
    - **এটি কী নির্দেশ করে:** প্রকাশিত তিন সেট নিয়মের জীবিত Charter Pointer: সিদ্ধান্ত-ক্রম (কীভাবে পছন্দ নির্ধারিত হয়), weighting rules (কে কতটা মত পায়), এবং অধিকার-সংঘর্ষ-নথির নিয়ম (অধিকার সংঘর্ষে stakeholder-এর Stakeholder Rights-Collision Record-এ কী দেখাতে হবে)।
 
@@ -55,4 +55,4 @@
 
 - **কাজ শুরুর আগে:** প্রতিষ্ঠান অন্যের ওপর বস্তুগত কর্তৃত্ব প্রয়োগের আগে পরিকল্পনা রাখবে, A, B বা C শ্রেণিতে প্রস্তুতির সিদ্ধান্তের অপেক্ষা করবে। নোটিশ ও শুনানির পর অনুপস্থিত বা অযৌক্তিক পরিকল্পনা সময়সীমায় ঠিক করতে হবে, না হলে Subcore 9-E §3.5 অনুযায়ী বিলুপ্তির কারণ হবে। [Subcore 9-E §3.5](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)
 
-13. **সিস্টেম ডেটা টাইপস রেকর্ড:** বস্তুগত প্রভাবের সিস্টেমে বর্তমান রেকর্ড বা তার বর্তমান প্রকাশ্য রূপের চার্টার নির্দেশক। Subcore 4-A অনুযায়ী রেকর্ড স্বাধীনভাবে সংরক্ষিত ও নিরীক্ষাযোগ্য থাকে। প্রকাশ ও সুরক্ষিত তথ্য CS-4.305 §8.2 মেনে চলে। প্রকাশ্য রূপ মূল রেকর্ডের বিকল্প নয়। [চার্টার নির্দেশক](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) [সিস্টেম ডেটা টাইপস রেকর্ড](definitions/system_certification.md#defc-s84-system-data-types-record) [4-A · ডেটার ধরন](subcore_04.010_data_types.md#subcore-4-a-data-types)
+13. **সিস্টেম ডেটা টাইপস রেকর্ড:** বস্তুগত প্রভাবের সিস্টেমে বর্তমান রেকর্ড বা তার বর্তমান প্রকাশ্য রূপের চার্টার নির্দেশক। Subcore 4-A অনুযায়ী রেকর্ড স্বাধীনভাবে সংরক্ষিত ও নিরীক্ষাযোগ্য থাকে। প্রকাশ ও সুরক্ষিত তথ্য CS-4.305 §8.2 মেনে চলে। প্রকাশ্য রূপ মূল রেকর্ডের বিকল্প নয়। [চার্টার নির্দেশক](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) [সিস্টেম ডেটা টাইপস রেকর্ড](definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record) [4-A · ডেটার ধরন](subcore_04.010_data_types.md#subcore-4-a-data-types)

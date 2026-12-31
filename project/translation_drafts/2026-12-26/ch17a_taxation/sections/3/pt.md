@@ -20,7 +20,7 @@
 
 *Em termos simples: antes de aprovar ou manter um tributo, a assembleia deve poder responder sim por escrito a cada pergunta.*
 
-Todo tributo e toda mudança devem passar estes testes. A assembleia declara em seu [Registro de Atos](definitions/governance_architecture.md#act-record) como os satisfaz:
+Todo tributo e toda mudança devem passar estes testes. A assembleia declara em seu [Registro de Atos](definitions/subcore_03.accountability_governance_architecture.md#act-record) como os satisfaz:
 
 - **Justo e aberto:**
   - **Lícito e aberto:**

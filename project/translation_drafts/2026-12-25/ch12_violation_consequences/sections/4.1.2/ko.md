@@ -29,7 +29,7 @@
   - 반복.
   - 과실.
   - 의무.
-  - [저항 의무](definitions/capture_and_resistance.md#defa-i2-duty-to-resist). 또는
+  - [저항 의무](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist). 또는
   - 회피.
 - **성격이 할 수 있는 일:**
   - 그 성격이 별도로 검증된 경우에만 범위, 심사, 보호 장치, 검토를 형성할 수 있다.

@@ -23,13 +23,13 @@
 
    - **不得借此选择退出：**不把某个群体列入清单，不会使其脱离范围。章程方对某感知者产生实质影响时，该感知者无论是否被点名都享有所有权利底线保护；若清单比实际依赖关系狭窄，则按实际依赖关系解释。
 
-6. **分类假设：** 所依赖的类别或受托层级，并在适用时通过[章程指针](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)指向**CS-8.305**（系统分类机制）、**8-A**（系统分类）和**CS-19.305**（关键系统受托管理）。
+6. **分类假设：** 所依赖的类别或受托层级，并在适用时通过[章程指针](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer)指向**CS-8.305**（系统分类机制）、**8-A**（系统分类）和**CS-19.305**（关键系统受托管理）。
 
-7. **[章程角色图](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)：**章程角色图，或指向构成章程角色图的已发布文件的章程指针（[§6](#6-the-charter-role-map-and-standing-record-custody)）。
+7. **[章程角色图](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)：**章程角色图，或指向构成章程角色图的已发布文件的章程指针（[§6](#6-the-charter-role-map-and-standing-record-custody)）。
 
 8. **具有约束力的利益相关方选择之章程指针：**
 
-   - **适用情形：**当受影响感知者之间存在真实分歧，且系统内需要作出具有约束力的利益相关方选择时适用。[定义 P2 具有约束力的利益相关方选择](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice)将此称为其准入范围。
+   - **适用情形：**当受影响感知者之间存在真实分歧，且系统内需要作出具有约束力的利益相关方选择时适用。[定义 P2 具有约束力的利益相关方选择](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice)将此称为其准入范围。
 
    - **指向的内容：**通过有效章程指针指向三套已发布规则：决定顺序（如何作出选择）、权重规则（各方有多大决定权），以及权利冲突记录规则（权利冲突时记录必须载明什么）。
 
@@ -55,4 +55,4 @@
 
 - **运作之前：** 机构在对他人行使实质权限前须备好计划，A、B、C级须等待准备就绪的认定。通知和听证后，缺失或不合理的计划须限期修正，否则按Subcore 9-E §3.5可作为解散依据。 [Subcore 9-E §3.5](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)
 
-13. **系统数据类型记录：** 有实质影响的系统须有指向现行记录或其现行公开视图的章程指针。记录按Subcore 4-A独立维护并可审计。披露及受保护信息遵循CS-4.305 §8.2。公开视图不替代原记录。 [章程指针](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) [系统数据类型记录](definitions/system_certification.md#defc-s84-system-data-types-record) [4-A · 数据类型](subcore_04.010_data_types.md#subcore-4-a-data-types)
+13. **系统数据类型记录：** 有实质影响的系统须有指向现行记录或其现行公开视图的章程指针。记录按Subcore 4-A独立维护并可审计。披露及受保护信息遵循CS-4.305 §8.2。公开视图不替代原记录。 [章程指针](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) [系统数据类型记录](definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record) [4-A · 数据类型](subcore_04.010_data_types.md#subcore-4-a-data-types)

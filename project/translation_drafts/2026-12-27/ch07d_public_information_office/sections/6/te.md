@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ఆధారాల బాట</span></strong></summary>
 
 - మూలం: [అధ్యాయం ఏడు §3 సంస్థను స్వతంత్రంగా చేసేది](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- కలిపి చదవాలి: [ఏకదిశ గణాంకాల నియమం](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- కలిపి చదవాలి: [ఏకదిశ గణాంకాల నియమం](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 
@@ -20,6 +20,6 @@
 
 *సరళంగా చెప్పాలంటే ప్రతి స్వతంత్ర సంస్థ గోప్యత, ఏకదిశ గణాంకాల రక్షణలు జనగణనకూ, కార్యాలయ ఇతర పనికీ వర్తిస్తాయి. జనగణన సమాధానాలతో ఎవరి ఓటర్ల జాబితా నమోదునూ మార్చరు.*
 
-[అధ్యాయం ఏడు §6.1 సమాచార నిర్వహణ మరియు గోప్యత](core_07.000_independent_bodies.md#61-information-handling-and-privacy) ([సబ్‌కోర్ 4-A డేటా రకాలు](subcore_04.010_data_types.md#subcore-4-a-data-types), [ఏకదిశ గణాంకాల నియమం](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) సహా) జనగణనకు, కార్యాలయ ఇతర పనికి పూర్తిగా వర్తిస్తుంది. అదనంగా
+[అధ్యాయం ఏడు §6.1 సమాచార నిర్వహణ మరియు గోప్యత](core_07.000_independent_bodies.md#61-information-handling-and-privacy) ([సబ్‌కోర్ 4-A డేటా రకాలు](subcore_04.010_data_types.md#subcore-4-a-data-types), [ఏకదిశ గణాంకాల నియమం](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule) సహా) జనగణనకు, కార్యాలయ ఇతర పనికి పూర్తిగా వర్తిస్తుంది. అదనంగా
 
 - **ఓటర్ల జాబితా కాదు:** జనగణన ఓటర్ల జాబితా కాదు. జనగణన సమాధానాలతో జాబితా నమోదును సృష్టించరు లేదా సవరించరు.

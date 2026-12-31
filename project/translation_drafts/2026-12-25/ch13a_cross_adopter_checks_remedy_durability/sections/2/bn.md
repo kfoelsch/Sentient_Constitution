@@ -25,9 +25,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলের সংশ্লিষ্ট স্তম্ভগুলো
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): যাচাইকৃত বিধিনিষেধ ও প্রতিকার দায়ী কর্তাকে সীমানা পেরিয়ে অনুসরণ করে;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): আস্থার সিদ্ধান্ত প্রকাশিত হয় এবং প্রযুক্তিগত পরামর্শ থেকে সরে গেলে কঠোরতর যাচাই হয়;
-    - [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness): স্তরের সময়সীমা পূরণে প্রতিকার ব্যবস্থায় কর্মী ও অর্থ থাকে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): যাচাইকৃত বিধিনিষেধ ও প্রতিকার দায়ী কর্তাকে সীমানা পেরিয়ে অনুসরণ করে;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): আস্থার সিদ্ধান্ত প্রকাশিত হয় এবং প্রযুক্তিগত পরামর্শ থেকে সরে গেলে কঠোরতর যাচাই হয়;
+    - [সময়ানুবর্তিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness): স্তরের সময়সীমা পূরণে প্রতিকার ব্যবস্থায় কর্মী ও অর্থ থাকে;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইলের সেবাধীন দুটি লক্ষ্য
     - [বিকাশ](core_00.000_preamble.md#flourishing): ক্ষতি মেরামত হয়, শুধু শাস্তি নয়, এবং ব্যক্তিগত তথ্য ব্যক্তিগত থাকে;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): প্রতিকারের সক্ষমতা টেকে এবং গ্রহণকারীরা সহযোগিতা ও পরে একীভূত হতে পারে;

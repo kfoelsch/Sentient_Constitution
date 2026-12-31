@@ -16,8 +16,8 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس باب کے متعلقہ پہلو:
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): ان تحفظات پر حملہ کرنے والوں کو جواب دہ ہونا چاہیے جن پر سب کا انحصار ہے؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): آئین مخالف بدعملی کا تعین محدود ہے اور بداستعمالی کے خلاف اضافی ضمانتیں رکھتا ہے؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ان تحفظات پر حملہ کرنے والوں کو جواب دہ ہونا چاہیے جن پر سب کا انحصار ہے؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): آئین مخالف بدعملی کا تعین محدود ہے اور بداستعمالی کے خلاف اضافی ضمانتیں رکھتا ہے؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): ہر حساس ہستی کے انحصار والے تحفظات کا دفاع کیا جاتا ہے؛
     - [تسلسل](core_00.000_preamble.md#continuity): سنگین ترین نقصان کو نام دینے سے وقت کے ساتھ آئینی نظم محفوظ رہتا ہے؛

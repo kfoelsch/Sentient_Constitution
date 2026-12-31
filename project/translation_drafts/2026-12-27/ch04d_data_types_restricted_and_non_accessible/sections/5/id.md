@@ -13,12 +13,12 @@
 **Tingkat akses:** Terbatas secara bawaan ([Subcore 4-A §4 Tingkat Akses](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 Klasifikasi Data](subcore_04.010_data_types.md#7-data-classifications)).
 
 **Landasan privasi:**
-- [Privasi (Informasional)](definitions/privacy_and_information.md#defc22-privacy-informational) — informasi pribadi dan rupa
-- [Perlindungan Data Identitas](definitions/privacy_and_information.md#defc21-identity-data-protection) — inferensi terkait identitas
-- [Antarmuka Rupa dan Penggambaran Dokumenter](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) dan [Pasal IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Kepemilikan atas Rupa dan Reputasi*) — rupa dan suara
+- [Privasi (Informasional)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — informasi pribadi dan rupa
+- [Perlindungan Data Identitas](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — inferensi terkait identitas
+- [Antarmuka Rupa dan Penggambaran Dokumenter](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) dan [Pasal IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Kepemilikan atas Rupa dan Reputasi*) — rupa dan suara
 - [Pasal VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Kepemilikan atas Tubuh*) — catatan kesehatan, biometrik, dan terkait substrat
 - [Pasal IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Hak atas Data Pengalaman dan Turunan*) — data individu yang berasal dari interaksinya sendiri
-- [Batas Pengawasan](definitions/privacy_and_information.md#defc24-surveillance-boundary) — pencatatan, pemantauan, dan pelacakan aktivitas individu
+- [Batas Pengawasan](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — pencatatan, pemantauan, dan pelacakan aktivitas individu
 
 **Definisi:** Informasi tentang individu yang teridentifikasi atau secara wajar dapat diidentifikasi, termasuk individu yang telah meninggal, serta informasi yang secara wajar dapat ditautkan kembali kepadanya sendiri atau bersama informasi lain yang tersedia secara wajar. Ini mencakup informasi pribadi, relasional, perilaku, kesehatan, keuangan, identitas, atribusi, partisipasi, dan inferensi tentang individu. Nama samaran, penghapusan nama, publikasi sebelumnya, atau pergantian pemegang tidak mengakhiri perlakuan Tipe I selama identifikasi ulang masih mungkin secara wajar. Materi identitas dan verifikasi dalam contoh berikut, seperti kredensial, kunci, tanda tangan, dan pengenal, juga merupakan **Tipe K** jika menjalankan fungsi identifikasi atau autentikasi ([§6 Tipe K](#6-type-k-key--identity-and-verification-data)). Contohnya meliputi:
 - **Kredensial dan pengenal:**

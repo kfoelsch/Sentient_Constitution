@@ -14,7 +14,7 @@
 **Kích hoạt:** tất cả điều kiện sau phải đúng:
 
 - kết luận vi phạm đã được xác minh;
-- kết luận cho thấy một hay nhiều thất bại sau khi xử lý rủi ro cho người khác có tính trọng yếu theo [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
+- kết luận cho thấy một hay nhiều thất bại sau khi xử lý rủi ro cho người khác có tính trọng yếu theo [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
 - thất bại gây hại trọng yếu hay đặt người khác vào nguy hiểm trọng yếu; và
 - kết luận còn mở, thiệt hại chưa được khắc phục đáng kể hoặc thời hạn khóa chưa hết.
 
@@ -31,7 +31,7 @@ Khóa bắt buộc khi đủ căn cứ và áp dụng cùng điều kiện cho m
 
 **Những gì khóa chặn:**
 
-- **Ở quy mô:** rủi ro *ở quy mô* khi trọng yếu cho người khác theo [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) và bên mang là Loại C trở lên, hoặc có thể gây [Tổn hại Không thể đảo ngược](definitions/harm_and_proportionality.md#defa16-irreversible-harm) cho bất kỳ ai.
+- **Ở quy mô:** rủi ro *ở quy mô* khi trọng yếu cho người khác theo [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) và bên mang là Loại C trở lên, hoặc có thể gây [Tổn hại Không thể đảo ngược](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) cho bất kỳ ai.
 - **Con đường bị hạn chế:**
   - **Vị trí:** mọi chức vụ, ghế, vai trò, hợp đồng hay sắp xếp trong bất kỳ lĩnh vực nào qua đó chủ thể có thể quyết định, phê duyệt, chỉ đạo, đặt điều kiện, tư vấn, kiểm toán hay ảnh hưởng cách chịu hoặc quản lý rủi ro trọng yếu ở quy mô cho người khác;
   - **Mở rộng:** bắt đầu hay mở rộng việc chịu rủi ro trọng yếu ở quy mô trong bất kỳ lĩnh vực nào qua quyền mới, lập, lãnh đạo, kiểm soát hay sở hữu Bên vận hành làm vậy, hoặc tăng tầm với, người dùng, tự động hóa, tốc độ hay đòn bẩy;

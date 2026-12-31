@@ -16,8 +16,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">독자 안내(작동 조항 아님): 제6장에서 D부의 위치</span></strong></summary>
 
-- [미준수로부터의 피난처](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [O](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [M](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
-- [비례](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [미준수로부터의 피난처](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
+- [비례](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -32,8 +32,8 @@
 6. 기후로 인한 거주 불가능: 출신 체제의 실질적 위반이 입증되지 않으면 이 조는 피난을 결정하거나 요구하거나 금지하지 않는다.
 
   - 수용 체제는 피난처 요청을 검토하고, 자체 권리 기본선에 부합하는 경우 피난처를 부여해야 한다.
-  - 지성체 비배제에 따라 수용 체제가 통상 호스팅하는 기반 유형과 청구인의 기반 유형이 다르다는 이유만으로 피난처를 거부할 수 없다. [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-  - **제3장**의 입국 조건에 따라 미시정 반헌법적 행위, 헌법에 대한 적대, 헌법 공동체를 경멸하거나 거부한다는 증거가 있는 입국자의 이동 및 피난처 입장을 배제하거나 조건부로 허용할 수 있다. 단, **필요성**, **비례성**, **절차적 공정성**, 지성체 비배제를 충족해야 한다. [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+  - 지성체 비배제에 따라 수용 체제가 통상 호스팅하는 기반 유형과 청구인의 기반 유형이 다르다는 이유만으로 피난처를 거부할 수 없다. [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+  - **제3장**의 입국 조건에 따라 미시정 반헌법적 행위, 헌법에 대한 적대, 헌법 공동체를 경멸하거나 거부한다는 증거가 있는 입국자의 이동 및 피난처 입장을 배제하거나 조건부로 허용할 수 있다. 단, **필요성**, **비례성**, **절차적 공정성**, 지성체 비배제를 충족해야 한다. [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
   - 수용 채택자를 압도하려는 의도적이고 강압적인 추방 또는 떠넘기기는 원래 체제나 추방 체제의 체제 차원 위반이다. 원래 체제가 우선 책임을 지거나 공동/연방의 대체 인정이 실질적으로 유지된다면 특정 수용 채택자에게 자동으로 호스팅 의무를 부과하지 않는다. 특정 채택자는 **필요성**, **비례성**, **실현 가능성**에 따라 도구적 강압 유입을 거부할 수 있으나 다른 곳의 기본 인정 의무를 없앨 수 없다.
 
 - 기후 피난을 다루는 체제는 이의를 제기할 수 있는 조건으로 결정을 공개해야 한다.

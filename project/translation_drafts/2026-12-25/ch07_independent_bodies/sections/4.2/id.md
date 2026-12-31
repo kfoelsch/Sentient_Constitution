@@ -10,7 +10,7 @@
 Badan memegang satu cadangan yang melindunginya dari kegagalan fiskal pemberi dana dan membiayai lonjakan pekerjaannya.
 
 - **Berapa banyak:**
-  - **Minimum:** cadangan memuat setidaknya batas minimum badan untuk satu [siklus pendanaan](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle). Setelah pertama kali mencapai minimum, cadangan di bawahnya merupakan kekurangan pendanaan badan;
+  - **Minimum:** cadangan memuat setidaknya batas minimum badan untuk satu [siklus pendanaan](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle). Setelah pertama kali mencapai minimum, cadangan di bawahnya merupakan kekurangan pendanaan badan;
   - **Sasaran:** sasaran terbitan secara baku adalah batas minimum badan untuk tiga siklus pendanaan. Naskah penunjukan dapat menetapkan sasaran lebih tinggi, tidak pernah lebih rendah; dan
   - **Saat sasaran tercapai:** kontribusi terjadwal berhenti ketika cadangan mencapai sasaran. Kontribusi hanya dimulai lagi untuk memulihkan cadangan setelah penarikan atau mencapai sasaran lebih tinggi ketika batas minimum naik. Hasil yang diperoleh tetap di dalam cadangan.
 - **Membangun dan memulihkan:**

@@ -25,9 +25,9 @@
 
 - دیباچہ:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): اس فائل میں شامل پہلو:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): انتخاب کی ناکامی، ہیرا پھیری اور قبضے پر اعتراض ہو سکتا ہے؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): قرعہ اور اس کے قواعد قابل آڈٹ ہیں؛
-    - [Participation](definitions/apex_participation_leg.md#participation): کوئی بھی اہل باشعور فرد چنا جا سکتا ہے، خدمت کے لیے مدد ملتی ہے؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): انتخاب کی ناکامی، ہیرا پھیری اور قبضے پر اعتراض ہو سکتا ہے؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): قرعہ اور اس کے قواعد قابل آڈٹ ہیں؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): کوئی بھی اہل باشعور فرد چنا جا سکتا ہے، خدمت کے لیے مدد ملتی ہے؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [Flourishing](core_00.000_preamble.md#flourishing): قرعے سے چنے ادارے سرپرستوں کی بجائے برادری کی خدمت کرتے ہیں؛
     - [Continuity](core_00.000_preamble.md#continuity): گردش اور تبدیلی کے قواعد اداروں کو جمنے سے روکتے ہیں؛

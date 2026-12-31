@@ -17,9 +17,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [அங்கீகரிக்கப்பட்ட Sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-- [நாடற்ற நிலைத் தடுப்பு](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-- [Sentience விலக்கப்படாமை](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
+- [அங்கீகரிக்கப்பட்ட Sentient](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-c)
+- [நாடற்ற நிலைத் தடுப்பு](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Sentience விலக்கப்படாமை](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-c)
 
 </details>
 
@@ -27,7 +27,7 @@
 
 *எளிய சொற்களில்: இந்த அரசியலமைப்பை ஏற்று sentient-களை அங்கீகரிக்க ஒரு சமூகத்துக்கு நிலத்தை கட்டுப்படுத்த வேண்டியதில்லை. நீங்கள் எங்கு வாழ்ந்தாலும், எந்த அடித்தளத்தில் இயங்கினாலும், புவியியல் தடையின்றி அங்கீகாரம் பெறவும், பங்கேற்கவும், பங்களிக்கவும், நிலை உருவாக்கவும், நியாயமான நிவாரணம் பெறவும் உண்மையான வழி இருக்க வேண்டும்.*
 
-[அங்கீகரிக்கப்பட்ட Sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) என்பது, பிரதேச, மெய்நிகர் அல்லது கூட்டாட்சி ஏற்றுக்கொள்பவர் ஆட்சி அமைப்பு, உடல் இடம் அல்லது அடித்தளத்தைப் பொருட்படுத்தாமல், இந்த அரசியலமைப்பின் கீழ் அடிப்படை உரிமைத் தளப் பாதுகாப்பு, நிலைத் தீர்ப்பு, நிவாரணப் பாதைகளை உடையவராக அங்கீகரிக்கும் sentient ஆகும்.
+[அங்கீகரிக்கப்பட்ட Sentient](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) என்பது, பிரதேச, மெய்நிகர் அல்லது கூட்டாட்சி ஏற்றுக்கொள்பவர் ஆட்சி அமைப்பு, உடல் இடம் அல்லது அடித்தளத்தைப் பொருட்படுத்தாமல், இந்த அரசியலமைப்பின் கீழ் அடிப்படை உரிமைத் தளப் பாதுகாப்பு, நிலைத் தீர்ப்பு, நிவாரணப் பாதைகளை உடையவராக அங்கீகரிக்கும் sentient ஆகும்.
 
 **மெய்நிகர் மற்றும் புவியியலற்ற பங்கேற்பு:**
 
@@ -35,7 +35,7 @@
 - **எங்கிருந்தும் பங்கேற்பும் பங்களிப்பும்:** ஒவ்வொரு அங்கீகரிக்கப்பட்ட sentient-க்கும் புவியியலைச் சாராத உண்மையான வழி உண்டு:
   - பிரதேசமற்ற சமூக வாழ்க்கை, கலந்தாய்வு, தன்னார்வக் கூட்டமைப்புகளில் பங்கேற்பது;
   - **கட்டுரை XXVIII** (*நிலை மற்றும் பங்கேற்பு நிலை*) படி உழைப்பு, ஆராய்ச்சி, பராமரிப்பு, நிபுணத்துவம் வழங்கி, பங்களிப்பு நிலையும் திறன் அங்கீகாரமும் பெறுவது; மற்றும்
-  - சுயாதீன மன்றங்களையும் [நிவாரணம் மற்றும் சீரமைப்பையும்](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) அணுகுவது.
+  - சுயாதீன மன்றங்களையும் [நிவாரணம் மற்றும் சீரமைப்பையும்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) அணுகுவது.
 
   பௌதிக எல்லைகள், வெளிநாட்டு அரசின் குடியுரிமை, பௌதிக வசிப்பிடம் இல்லாமை அல்லது அடித்தளம் ஆகியவற்றைக் காரணமாகக் கொண்டு மெய்நிகர் அல்லது பிரதேசமற்ற ஏற்றுக்கொள்ளும் சமூகத்தில் அங்கீகாரம் கோருதல், பங்கேற்பு, பங்களிப்பு ஆகியவற்றைத் தடுக்க முடியாது.
 - **பிரதேசமற்ற பங்கேற்பும் உள்ளூர் பிரதேச வாக்குரிமையும்:** அங்கீகாரம் அடிப்படை உரிமைத் தள நிலை, பங்களிப்பு வழிகள், பிரதேசமற்ற சமூகப் பங்கேற்பை உறுதி செய்கிறது. ஏற்றுக்கொள்பவர் ஆட்சி நிலம், உள்ளூர் அடிப்படை வசதி அல்லது பௌதிக வசிப்பிடம் போன்ற பிரதேசத்தையும் நிர்வகித்தால், **கட்டுரை X-B** (*ஆட்சிப் பங்கேற்பும் வாக்குரிமையும்*) மற்றும் [துணைமையம் 19-C வாக்குரிமை](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) படி, முற்றிலும் உள்ளூர் பிரதேச வாக்குரிமை அல்லது பௌதிகத் தங்கவைத்தலை உள்ளூர் பங்கோ வசிப்பிடமோ சார்ந்ததாக அமைக்கலாம். ஆனால் அங்கீகரிக்கப்பட்ட sentient-ன் அடிப்படை உரிமைகள், பங்களிப்பு மதிப்பு அல்லது பிரதேசமற்ற பங்கேற்பைக் குறைக்கக்கூடாது.

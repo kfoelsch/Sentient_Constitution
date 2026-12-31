@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- सोबत वाचा: [भौतिक नियंत्रण रेषा](definitions/governance_architecture.md#defa-s48-material-control-line); [दर्जा नोंद](definitions/standing.md#defa312-standing-record).
+- सोबत वाचा: [भौतिक नियंत्रण रेषा](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [दर्जा नोंद](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यांकन · अनुपालन</span></strong></summary>
 
-- [सनद-भूमिका नकाशा](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [प्रणाली सनद](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [संस्थात्मक सनद](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [सनद-भूमिका नकाशा](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [प्रणाली सनद](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [संस्थात्मक सनद](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *सोप्या भाषेत: आसनांना नाव सनद-भूमिका नकाशा देतो. लागू कृतींसाठी प्रत्येक आसन कोण धारण करू शकतो याची प्रकाशित यादी त्यात असते, त्यामुळे कोणताही पक्ष स्वतःचा तपासकर्ता निवडू शकत नाही. वैध आसन-नेमणुकीचे नियम अध्याय आठमध्ये आहेत. प्रस्थिति-अभिलेख सुरक्षित ठेवणे ही वेगळी यादी नाही; ते याच नकाशात येते.*
 
-प्रत्येक प्रणाली सनद किंवा संस्थात्मक सनदेत [सनद-भूमिका नकाशा](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) असतो—प्रत्येक आसन कोण धारण करतो याची प्रकाशित यादी. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) भौतिकदृष्ट्या बंधनकारक कृती करणाऱ्या प्रत्येक अंगीकारकर्त्यास तो आवश्यक करतो आणि त्यात काय नमूद करावे ते सांगतो. हा विभाग सनदेने नकाशाचा उपयोग कसा करावा ते सांगतो.
+प्रत्येक प्रणाली सनद किंवा संस्थात्मक सनदेत [सनद-भूमिका नकाशा](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) असतो—प्रत्येक आसन कोण धारण करतो याची प्रकाशित यादी. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) भौतिकदृष्ट्या बंधनकारक कृती करणाऱ्या प्रत्येक अंगीकारकर्त्यास तो आवश्यक करतो आणि त्यात काय नमूद करावे ते सांगतो. हा विभाग सनदेने नकाशाचा उपयोग कसा करावा ते सांगतो.

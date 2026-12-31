@@ -16,8 +16,8 @@
 
 - อารัมภบท:
   - [องค์ประกอบรัฐธรรมนูญทั้งสี่](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบที่บทนี้รับผิดชอบ
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): ผู้โจมตีการคุ้มครองที่ทุกคนพึ่งพาต้องรับผิดชอบ;
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): การกำหนดความประพฤติมิชอบที่ขัดรัฐธรรมนูญมีขอบเขตแคบและการคุ้มครองเพิ่มจากการใช้ผิด;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): ผู้โจมตีการคุ้มครองที่ทุกคนพึ่งพาต้องรับผิดชอบ;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): การกำหนดความประพฤติมิชอบที่ขัดรัฐธรรมนูญมีขอบเขตแคบและการคุ้มครองเพิ่มจากการใช้ผิด;
   - [เป้าหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่บทนี้รับใช้
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing): ปกป้องการคุ้มครองที่สิ่งมีความรู้สึกทุกตนพึ่งพา;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): การระบุความเสียหายร้ายแรงที่สุดคุ้มครองระเบียบรัฐธรรมนูญในระยะยาว;

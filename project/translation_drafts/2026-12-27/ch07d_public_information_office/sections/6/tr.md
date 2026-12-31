@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Dayanak: [Bölüm Yedi §3 Bir Organı Bağımsız Kılan Nedir](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Birlikte okuyun: [Tek Yönlü İstatistik Kuralı](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- Birlikte okuyun: [Tek Yönlü İstatistik Kuralı](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 
@@ -20,6 +20,6 @@
 
 *Basitçe söylemek gerekirse bağımsız organların tüm mahremiyet ve tek yönlü istatistik güvenceleri sayıma ve ofisin diğer çalışmalarına uygulanır, sayım yanıtları kimsenin seçmen kaydını değiştirmek için kullanılmaz.*
 
-[Bölüm Yedi §6.1 Bilginin İşlenmesi ve Mahremiyet](core_07.000_independent_bodies.md#61-information-handling-and-privacy) (dahil olmak üzere [Alt Bölüm 4-A Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types) ve [Tek Yönlü İstatistik Kuralı](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)) sayıma ve ofisin diğer çalışmalarına bütünüyle uygulanır. Ayrıca
+[Bölüm Yedi §6.1 Bilginin İşlenmesi ve Mahremiyet](core_07.000_independent_bodies.md#61-information-handling-and-privacy) (dahil olmak üzere [Alt Bölüm 4-A Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types) ve [Tek Yönlü İstatistik Kuralı](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule)) sayıma ve ofisin diğer çalışmalarına bütünüyle uygulanır. Ayrıca
 
 - **Seçmen kaydı değildir:** sayım seçmen kaydı değildir ve sayım yanıtları kayıt oluşturmak veya değiştirmek için kullanılmaz.

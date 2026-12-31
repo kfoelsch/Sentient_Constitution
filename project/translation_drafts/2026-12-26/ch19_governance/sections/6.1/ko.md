@@ -14,7 +14,7 @@
 - 하위 연계: 거버넌스 참여와 지위는 다음에 따른다.
   - [제 X-B조: 거버넌스 참여 및 투표권](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [제 XXVIII조: 지위 및 참여 상태](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)이며 기초 헌법 선택과 이해관계자 기제는 다음에 있다.
-  - [제3장 기초 헌법 선택](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) 및 관련
+  - [제3장 기초 헌법 선택](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) 및 관련
   - [제3장](core_03.000_definitions_home.md#chapter-three-foundational-definitions)(3.000)의 항목은 본문 참조 경로다.
   - **제14장**(*반헌법적 위법행위*)은 해당 **위반 축 슬롯 7, 8, 9**의 판단에 대한 **반헌법적 위법행위 최종 지정(ACMD)**과 이 하위 절의 **반헌법적 위법행위 — 배상 전제 조건** 조항에 연결된 적법절차 보호를 다룬다.
 - 함께 읽기:

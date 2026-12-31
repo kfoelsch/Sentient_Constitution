@@ -14,7 +14,7 @@ B类通常是社会、国家或多个领域所依赖的基础设施、控制或�
 
 **B类 — 阈值** (任一路径达到至少B类)
 - **风险路径:** 每年处于风险中的LEQU达到以下B类区间 [§4.1 风险线](#41-risk-line)
-- **生存性风险路径：** 无论结果多么不可能，系统都实质性地促成**可信的**[生存性风险](definitions/safety_resilience_emergency.md#defc-s63-existential-risk)（环境压力参见[§4.1 风险线](#41-risk-line)）。仅当每条此类因果路径均满足以下全部条件时，系统才保持B类且不属A类。
+- **生存性风险路径：** 无论结果多么不可能，系统都实质性地促成**可信的**[生存性风险](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk)（环境压力参见[§4.1 风险线](#41-risk-line)）。仅当每条此类因果路径均满足以下全部条件时，系统才保持B类且不属A类。
   - **需要另一次故障:** 该结果还需要至少一次独立于系统且不会由系统自身故障引发的故障
   - **独立保障措施能够阻止:** 已证明运营方控制范围之外的保障措施能在伤害不可逆之前阻止结果。若该措施丧失或无法再证明有效，系统属A类
   - **合并评估:** 将共同控制或可能因同一原因失效的系统视为一体评估时，两点仍成立
@@ -36,5 +36,5 @@ B类系统的典型模式:
 
 **不属B类的情形:**
 
-- 风险结果低于B类，依赖方可在降级或替代配置下继续，系统未实质促成可信的 [生存性风险](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
-- 无替代的生存关键路径，或可信的[生存性风险](definitions/safety_resilience_emergency.md#defc-s63-existential-risk)中满足[§5.1 A类](#51-class-a-survival-critical-foundational-and-irreplaceable-systems)生存性风险路径者 → **A**
+- 风险结果低于B类，依赖方可在降级或替代配置下继续，系统未实质促成可信的 [生存性风险](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
+- 无替代的生存关键路径，或可信的[生存性风险](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk)中满足[§5.1 A类](#51-class-a-survival-critical-foundational-and-irreplaceable-systems)生存性风险路径者 → **A**

@@ -7,7 +7,7 @@
 
 ### கட்டுரை XXXII: அரசியலமைப்பு பரிணாமம் மற்றும் நிலைநிறுத்தாமை
 
-<strong><span style="color: #2563eb;">வரையறை:</span></strong> [ஆளுமை](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">வரையறை:</span></strong> [ஆளுமை](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *எளிய சொற்களில்: நாம் நம்மை எவ்வாறு ஆளுகிறோம் என்பதற்கான நிரந்தரப் பூட்டலைத் தடுக்கும் குறைந்தபட்சமே **கட்டுரை XXXII**. யார் முடிவெடுக்கிறார்கள், உணர்வுள்ள உயிர்கள் எவ்வாறு பங்கேற்கிறார்கள், வாக்குகளுக்கு எவ்வாறு எடை அளிக்கப்படுகிறது, பணம் எவ்வாறு பாய்கிறது என்பதற்கான விதிகள் அரசியலமைப்புக்கு இன்னும் சேவை செய்கின்றன என்பதைத் தொடர்ந்து நிரூபிக்க வேண்டும்—அவை பழையவை, பழக்கமானவை அல்லது ஏற்கனவே அதிகாரத்தில் இருப்போருக்கு வசதியானவை என்பதால் உறைந்து போகக் கூடாது. அரசியலமைப்பே பரிணாமம் அடையும்போது, மாற்றம் வெளிப்படையாகவும் கூறப்பட்ட காரணங்களுடனும் நிகழ வேண்டும்—அவசரக் குறுக்குவழிகள் அல்லது மறைக்கப்பட்ட செயலாக்கத் தந்திரங்கள் வழியாக அல்ல. கைப்பற்றல், விலக்கல் அல்லது தோல்விச் சுட்டிகள் தோன்றும்போது மறுஆய்வு வேகமடைய வேண்டும்.*
 

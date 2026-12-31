@@ -34,8 +34,8 @@
   - [第十九章](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)（19.000）集体变更的正当性背景。
 - 各小节：[§§ 3–12](#3-amendment-procedure-requirements) 修正程序、程序与保管有效性检验组（程序检验2至4）及批准。
 - 下游：
-  - 采纳文件和版本保管与第三章对[*文献集*](definitions/corpus_and_authority.md#defi13-corpus)的定义相联系。
-  - [文献集与权力层级](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)界定相关权限群（Def.I1）。
+  - 采纳文件和版本保管与第三章对[*文献集*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)的定义相联系。
+  - [文献集与权力层级](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack)界定相关权限群（Def.I1）。
   - 无效补救与所管实施层衔接。
 - 参阅：[子核心3-A至3-C](subcore_03.010_definition_structure.md) 程序检验2和第3节援用的公布、举证负担与可追溯性要求。
 </details>

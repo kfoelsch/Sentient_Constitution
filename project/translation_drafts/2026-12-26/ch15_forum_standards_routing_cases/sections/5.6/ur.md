@@ -9,7 +9,7 @@
 
 #### 5.6 انتقالِ قبولیت کے ریکارڈ پر اعتراضات
 
-[قبولیت کا انتقالی ریکارڈ](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) پر اعتراض ایک [نظرثانی کا مقدمہ](definitions/forums_and_routing.md#defa215-review-case) ہے۔ مکمل قواعد [ذیلی متن 15-B §7 قبولیت کی منتقلی کے ریکارڈ پر اعتراضات](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) میں ہیں۔ ضمانتیں یہ ہیں:
+[قبولیت کا انتقالی ریکارڈ](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) پر اعتراض ایک [نظرثانی کا مقدمہ](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case) ہے۔ مکمل قواعد [ذیلی متن 15-B §7 قبولیت کی منتقلی کے ریکارڈ پر اعتراضات](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) میں ہیں۔ ضمانتیں یہ ہیں:
 
 - **قابل اعتراض امور:** متاثرہ ذی حس فرد، ادارہ، برادری یا نگران ادارہ دہلیز کے فیصلے، نفاذ کی تیاری کے اعلان، ناقابل تصدیق کھاتے کی انٹری، حد سے بڑھے عبوری اختیار یا طے شدہ بتائی گئی عارضی انٹری کو چیلنج کر سکتا ہے۔
 - **آزاد سماعت:** اختیار کرنے والے کے اپنے سلسلے کا دفتر، کھاتے کا مالک، انتقالِ قبولیت کا اختیار یا متنازع فیصلہ کرنے والا فریق جائزے میں نشست نہیں رکھتا۔

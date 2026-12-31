@@ -25,7 +25,7 @@
 - Amont : [§3](#3-when-system-and-institutional-charters-are-required); [XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*); [XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
 - En aval : [§3 When System and Institutional Charters Are Required](#3-when-system-and-institutional-charters-are-required); [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity).
 - À lire avec :
-  - [Suspension provisoire](definitions/accountability_and_redress.md#defa-s113-interim-hold);
+  - [Suspension provisoire](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold);
   - [12 §3.2](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2)
   - [12 §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)
   - [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (16.000 §4)

@@ -15,9 +15,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
 
-- [लेखापरीक्षण-योग्यता](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [क्रूरता](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [निवारण और सुधार](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [लेखापरीक्षण-योग्यता](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [क्रूरता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
+- [निवारण और सुधार](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
@@ -52,7 +52,7 @@
   - सुधारात्मक उपचार।
 
   जहाँ गंभीर संवैधानिक उल्लंघन सिद्ध हो, वहाँ उपचार विफल करने के लिए गोपनीयता का उपयोग नहीं किया जा सकता।
-- **संभावित क्रूरता की अनिवार्य रिपोर्ट:** कोई सदस्य, अधिकारी, ठेकेदार, संचालक या निगरानी समीक्षक गुप्त, खुफिया या सुरक्षा अभियान से जुड़ी [क्रूरता](definitions/harm_and_proportionality.md#defa13-cruelty), यातना या बलपूर्वक दुर्व्यवहार देखता है या उस पर संदेह करने का विश्वसनीय कारण रखता है, तो उसे संभावित उल्लंघन की सूचना तुरंत परिचालन कमान-श्रृंखला से बाहर किसी स्वतंत्र निगरानी निकाय या मंच को देनी होगी। वर्गीकरण या गोपनीयता के आदेश ऐसी रिपोर्ट रोकने का बहाना कभी नहीं हैं; रिपोर्ट करने वाला चेतन प्राणी [संरक्षित रिपोर्टिंग (व्हिसलब्लोइंग)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) के अधीन सुरक्षित है।
+- **संभावित क्रूरता की अनिवार्य रिपोर्ट:** कोई सदस्य, अधिकारी, ठेकेदार, संचालक या निगरानी समीक्षक गुप्त, खुफिया या सुरक्षा अभियान से जुड़ी [क्रूरता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty), यातना या बलपूर्वक दुर्व्यवहार देखता है या उस पर संदेह करने का विश्वसनीय कारण रखता है, तो उसे संभावित उल्लंघन की सूचना तुरंत परिचालन कमान-श्रृंखला से बाहर किसी स्वतंत्र निगरानी निकाय या मंच को देनी होगी। वर्गीकरण या गोपनीयता के आदेश ऐसी रिपोर्ट रोकने का बहाना कभी नहीं हैं; रिपोर्ट करने वाला चेतन प्राणी [संरक्षित रिपोर्टिंग (व्हिसलब्लोइंग)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) के अधीन सुरक्षित है।
 
 ---
 

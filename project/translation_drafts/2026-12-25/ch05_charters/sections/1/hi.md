@@ -26,7 +26,7 @@
 
 तीन अध्याय एक श्रृंखला बनाते हैं:
 
-- बताता है कि गठित पक्ष क्या करने का दावा करता है और कार्य करते समय प्रत्येक पद पर कौन रह सकता है ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- बताता है कि गठित पक्ष क्या करने का दावा करता है और कार्य करते समय प्रत्येक पद पर कौन रह सकता है ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - बताता है कि इन पदों को कैसे अलग रखना है ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - प्रणाली और अलग से संस्था को प्रमाणित करता है, प्रत्येक पदों का उपयोग करने वाला एक बाध्यकारी कार्य है। निष्कर्ष प्रणाली या संस्थागत चार्टर को वापस भेजता है। ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

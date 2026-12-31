@@ -11,12 +11,12 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
 
 - Antecedentes: [Capítulo Dois §3.1 Equidade](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — [Capítulo Dois §3.1.3 Tratamento justo](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
 - Desdobramentos: família de medição de Participação; [Artigo VI-C: Não discriminação](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination).
-- Componente do grupo: [grupo dependente Não discriminação, características protegidas, dignidade, controle de sinais íntimos e condição do Artigo VII-E](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- Componente do grupo: [grupo dependente Não discriminação, características protegidas, dignidade, controle de sinais íntimos e condição do Artigo VII-E](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Ler com:
-  - [Características protegidas](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Equidade substantiva](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness),
-  - [Controle de sinais íntimos e evasão da condição do Artigo VII-E](../../../../z_subcore_definitions/community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention),
-  - [Dignidade e igual valor moral](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing), e [Materialidade](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - [Características protegidas](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics),
+  - [Equidade substantiva](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness),
+  - [Controle de sinais íntimos e evasão da condição do Artigo VII-E](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention),
+  - [Dignidade e igual valor moral](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing), e [Materialidade](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality).
 
 </details>
 
@@ -35,23 +35,23 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
 <a id="protected-characteristic-proxying-and-unequal-impact-a"></a>
 
 - **Medida principal**
-  - **Medida principal:** [família de medição de Participação](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Os seres sencientes afetados podem participar justamente por voz, acesso, deliberação honesta, aprendizado e privacidade? Verificar se regras aparentemente neutras, fatores substitutos ou entradas de modelos prejudicam sistematicamente grupos protegidos sem nomear o traço.
+  - **Medida principal:** [família de medição de Participação](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Os seres sencientes afetados podem participar justamente por voz, acesso, deliberação honesta, aprendizado e privacidade? Verificar se regras aparentemente neutras, fatores substitutos ou entradas de modelos prejudicam sistematicamente grupos protegidos sem nomear o traço.
 
     **Avaliação principal:** Buscar impacto desigual mesmo sem intenção, regras neutras usadas como desculpa para pior tratamento, substitutos que classifiquem como o traço e regras ou modelos que repitam desvantagens passadas. Se resultados ou substitutos mostram quem suporta a carga, ainda é necessária razão suficiente.
 
-  - **Medida secundária:** [Equidade substantiva](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), [Características protegidas](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics), [Materialidade](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - **Medida secundária:** [Equidade substantiva](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [Características protegidas](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics), [Materialidade](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality).
 
-    **Avaliação secundária:** Buscar regras neutras que onerem trabalho lícito ou associação protegida sem satisfazer [Necessidade](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity), [Proporcionalidade](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) e [Equidade substantiva](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness). Examinar licenças, zoneamento, taxas, regras de plataformas e comparáveis. Para conduta protegida pelo Artigo VII-E, ler com [Controle de sinais íntimos e evasão da condição do Artigo VII-E](../../../../z_subcore_definitions/community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention).
+    **Avaliação secundária:** Buscar regras neutras que onerem trabalho lícito ou associação protegida sem satisfazer [Necessidade](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity), [Proporcionalidade](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) e [Equidade substantiva](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness). Examinar licenças, zoneamento, taxas, regras de plataformas e comparáveis. Para conduta protegida pelo Artigo VII-E, ler com [Controle de sinais íntimos e evasão da condição do Artigo VII-E](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention).
 
-  - **Medida terciária:** [Divergência de indicadores substitutos](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence).
+  - **Medida terciária:** [Divergência de indicadores substitutos](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence).
 
-    **Avaliação terciária:** Se for alegada neutralidade formal ou impossibilidade de explicar o modelo, aplicar [Divergência de indicadores substitutos](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence). Verificar se o sistema trata os grupos com equidade ao longo do tempo ou apenas substitui o traço protegido.
+    **Avaliação terciária:** Se for alegada neutralidade formal ou impossibilidade de explicar o modelo, aplicar [Divergência de indicadores substitutos](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence). Verificar se o sistema trata os grupos com equidade ao longo do tempo ou apenas substitui o traço protegido.
 
 <a id="protected-characteristic-proxying-and-unequal-impact-c"></a>
 
 - **O que deve valer**
   - **Falha principal:** Impor repetidamente a seres comparáveis, sem razão suficiente, encargos piores, menor status de participação ou menos benefícios.
-  - **Falha secundária:** Usar pretexto neutro ou substituto que repete desvantagem passada, contra [Equidade substantiva](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness) e o Artigo VI-C.
-  - **Falha terciária:** Tratar “não nomeamos um traço protegido” como prova de não discriminação quando se observa [Divergência de indicadores substitutos](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) material.
+  - **Falha secundária:** Usar pretexto neutro ou substituto que repete desvantagem passada, contra [Equidade substantiva](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) e o Artigo VI-C.
+  - **Falha terciária:** Tratar “não nomeamos um traço protegido” como prova de não discriminação quando se observa [Divergência de indicadores substitutos](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence) material.
 
 ---

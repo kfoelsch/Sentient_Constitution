@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 आधीच अधिकृत प्रणाली, संस्था किंवा निर्णयक्षेत्रातील सामान्य वाद दोन टप्प्यांत जातो:
 
-- प्रथम तो आक्षेप व योग्य प्रक्रियेसाठी प्रकाशित [हितधारक प्रणाली सहभाग](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) मार्ग वापरतो.
+- प्रथम तो आक्षेप व योग्य प्रक्रियेसाठी प्रकाशित [हितधारक प्रणाली सहभाग](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) मार्ग वापरतो.
 - तो मार्ग पुढीलपैकी असेल तेव्हा हे प्रकरण **विभाग 4** नुसार मुख्य मुद्द्यास अनुरूप मंचाकडे विषय पाठवते:
   - निकाल वादग्रस्त ठेवतो;
   - अस्तित्वात नाही;

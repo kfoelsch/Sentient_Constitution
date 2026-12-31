@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 సవాలు ఎక్కడికి వెళ్తుంది
 
-[రంగానికి ప్రత్యేకమైన గణనీయత](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ఆధారంగా చేసిన వర్గీకరణ నిర్ధారణను ఇప్పటికే ఉన్న మార్గంలోనే సవాలు చేయాలి. కొత్త కార్యాలయం, వేదిక లేదా రుసుము ఉండదు.
+[రంగానికి ప్రత్యేకమైన గణనీయత](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ఆధారంగా చేసిన వర్గీకరణ నిర్ధారణను ఇప్పటికే ఉన్న మార్గంలోనే సవాలు చేయాలి. కొత్త కార్యాలయం, వేదిక లేదా రుసుము ఉండదు.
 
 - **వ్యవస్థ కోసం:** [CS-8.305 §7.4 వ్యవస్థ వర్గీకరణ రికార్డును సవాలు చేయడం](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **సంస్థ కోసం**

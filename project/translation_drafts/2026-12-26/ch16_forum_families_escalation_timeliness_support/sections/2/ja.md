@@ -16,10 +16,10 @@
 
 - 前文：
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad)：本章が担う要素：
-    - [参加](definitions/apex_participation_leg.md#participation)：感覚主体は適切な専門性のある場に到達できる。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：難しい質問は答える義務のある場に送られる。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：支援と上申は場の誠実性と能力を保つ。
-    - [適時性](definitions/apex_timeliness_leg.md#timeliness)：時限は決定が適時になされることを確保する。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：感覚主体は適切な専門性のある場に到達できる。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：難しい質問は答える義務のある場に送られる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：支援と上申は場の誠実性と能力を保つ。
+    - [適時性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：時限は決定が適時になされることを確保する。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)：本章が資する二つの目的：
     - [繁栄](core_00.000_preamble.md#flourishing)：感覚主体は信頼できる決定を得る。
     - [継続性](core_00.000_preamble.md#continuity)：事件数や質問が変わっても場は能力を保つ。

@@ -12,7 +12,7 @@
 
 - Phần trước: [§6](#6-disputes-involving-external-legal-orders) khung tranh chấp ngoài.
 - Phần tiếp: [§6.2](#62-preserved-internal-review-pathways) khi thủ tục ngoài chậm hoặc không đủ.
-- Đọc cùng: nghĩa vụ Sự thật và khả năng kiểm toán trong [Tiểu lõi 3-A đến 3-C](subcore_03.010_definition_structure.md), [Bảo toàn Chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation) và [Chương Bốn](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) khi áp dụng cho bảo tồn hồ sơ.
+- Đọc cùng: nghĩa vụ Sự thật và khả năng kiểm toán trong [Tiểu lõi 3-A đến 3-C](subcore_03.010_definition_structure.md), [Bảo toàn Chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) và [Chương Bốn](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) khi áp dụng cho bảo tồn hồ sơ.
 </details>
 
 <br>

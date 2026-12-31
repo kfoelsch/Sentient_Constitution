@@ -17,7 +17,7 @@ Sistem menandai setiap entri Catatan Perkara Forum dengan kelas retensi saat dib
 **Nonrutin.** Semua entri lainnya nonrutin, dan keraguan diputuskan sebagai nonrutin. Apa pun tingkatnya, berikut ini nonrutin.
 
 - keputusan, perintah, atau catatan beralasan yang mengakhiri atau membentuk pokok perkara;
-- perkara yang membuka atau memperbaiki [Catatan Kedudukan](definitions/standing.md#defa312-standing-record), atau mengukuhkan, memperbaiki, atau mencabut Catatan Sertifikasi Sistem atau Institusi;
+- perkara yang membuka atau memperbaiki [Catatan Kedudukan](definitions/subcore_03.accountability_standing.md#defa312-standing-record), atau mengukuhkan, memperbaiki, atau mencabut Catatan Sertifikasi Sistem atau Institusi;
 - entri Catatan Perkara Forum yang mengikat atau menjadi preseden di luar para pihak, seperti pertanyaan untuk diputus, putusan konstitusional, putusan penyelarasan, atau pemulihan untuk seluruh kelas atau secara struktural;
 - perintah darurat, sementara, penahanan, atau pembatasan, dan setiap perkara yang menyangkut kebebasan, keselamatan, atau kehilangan tak terpulihkan, termasuk Risiko Eksistensial dan Kapasitas Pemulihan Ekologis;
 - perkara bukti terbatas dan entri Catatan Perkara Forum tentang makhluk berperasaan yang dilindungi;
@@ -30,19 +30,19 @@ Sistem menandai setiap entri Catatan Perkara Forum dengan kelas retensi saat dib
 - **Kapan:** Saat penutupan, yaitu penyelesaian akhir tanpa peninjauan tertunda, sistem membuat satu cadangan fisik setiap entri nonrutin dalam Catatan Perkara Forum. Tidak diperlukan permintaan terpisah. Jika perkara dibuka kembali, entri yang ditambahkan kemudian dicadangkan pada penutupan berikutnya.
 - **Salinan dini:** Jika sistem digital forum terganggu atau kesinambungan diaktifkan menurut **CF-15.450** (*Kesinambungan Forum*) sebelum perkara ditutup, entri nonrutin yang sudah dibuat segera dicadangkan.
 - **Kaitan dengan salinan digital:** Setiap cadangan fisik membawa hash yang mengaitkannya dengan entri digital, dan pemulihan darinya diuji dalam latihan menurut **CF-15.450 §10** (*Latihan dan Pengujian*).
-**Tempat penyimpanan:** Bagian publik masuk ke [Perpustakaan Konstitusional](definitions/forums_and_routing.md#defa22-constitutional-library) dan bagian terbatas ke [Arsip Konstitusional](definitions/forums_and_routing.md#defa21-constitutional-archive), sebagaimana ditetapkan [§5 Perpustakaan dan Arsip Konstitusional](#5-constitutional-library-and-constitutional-archive).
+**Tempat penyimpanan:** Bagian publik masuk ke [Perpustakaan Konstitusional](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library) dan bagian terbatas ke [Arsip Konstitusional](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive), sebagaimana ditetapkan [§5 Perpustakaan dan Arsip Konstitusional](#5-constitutional-library-and-constitutional-archive).
 - **Saat berpindah:** Kelas retensi mengikuti Catatan Perkara Forum pada pemindahan menurut **CF-15.415 §12** (*Prosedur Pemindahan*), dan perkara ditutup sekali, di forum pemimpin terakhirnya.
 
-**Catatan Esensial.** Catatan berikut adalah [Catatan Esensial](definitions/forums_and_routing.md#defa24-essential-record) karena tatanan konstitusional tidak dapat dibangun kembali tanpanya.
+**Catatan Esensial.** Catatan berikut adalah [Catatan Esensial](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) karena tatanan konstitusional tidak dapat dibangun kembali tanpanya.
 
 - putusan konstitusional dan doktrin umum, termasuk putusan penyelarasan yang menetapkan doktrin dan pertanyaan untuk diputus oleh forum **Konstitusional**;
 - keputusan forum yang mengukuhkan, memperbaiki, atau mencabut Catatan Sertifikasi Sistem atau Institusi;
 - catatan adjudikasi Status Kesentienan dan putusan tentang Risiko Eksistensial;
 - catatan penguasaan, aktivasi kesinambungan, pemulihan, dan rekonsiliasi;
 - register dan indeks Perpustakaan Konstitusional dan Arsip Konstitusional, termasuk hash yang mengaitkan setiap cadangan fisik dengan entri digitalnya;
-- setiap [Catatan Benturan Konstitusional](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record), termasuk unsur dan tautan wajibnya, dengan tetap menjaga batas akses yang berlaku;
+- setiap [Catatan Benturan Konstitusional](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i3-constitutional-collision-record), termasuk unsur dan tautan wajibnya, dengan tetap menjaga batas akses yang berlaku;
 - catatan adopsi dalam rantai adopsi dan catatan kustodi yang diwajibkan oleh [Bab Dua puluh tiga §3.2 Rantai Kustodi](core_22.000_incorporation.md#32-custody-chain);
-- setiap [Catatan Kedudukan](definitions/standing.md#defa312-standing-record) pada slot 5 atau lebih tinggi di Sumbu Kontribusi atau Sumbu Pelanggaran, yang cadangan fisiknya mengikuti [Subinti 10-B §8.5 Cadangan Fisik dan Salinan Bersertifikat](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies); dan
+- setiap [Catatan Kedudukan](definitions/subcore_03.accountability_standing.md#defa312-standing-record) pada slot 5 atau lebih tinggi di Sumbu Kontribusi atau Sumbu Pelanggaran, yang cadangan fisiknya mengikuti [Subinti 10-B §8.5 Cadangan Fisik dan Salinan Bersertifikat](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies); dan
 - setiap catatan pemengaruh utama yang disimpan Kantor Pengungkapan Publik menurut [Subinti 7-I §7.2 Catatan Pemengaruh Utama](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record); dan
 - setiap Catatan Tindakan untuk kekuasaan luar biasa yang diwajibkan [Pasal XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Catatan Tindakan untuk Kekuasaan Luar Biasa*), dengan kerahasiaan dan batas akses yang berlaku tetap terjaga.
 

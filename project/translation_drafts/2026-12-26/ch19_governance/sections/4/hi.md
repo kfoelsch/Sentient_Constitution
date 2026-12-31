@@ -13,8 +13,8 @@
 - पूर्ववर्ती:
   - [§3](#3-authorization-and-legitimacy-of-governing-authority) प्राधिकरण की पूर्वधारणा;
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) की परिभाषात्मक दृष्टियाँ
-  - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity),
-  - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) और संघीय संदर्भों में संबंधित समूहबद्ध परिभाषाएँ।
+  - [Epistemic Integrity](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
+  - [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) और संघीय संदर्भों में संबंधित समूहबद्ध परिभाषाएँ।
 - उत्तरवर्ती: वैधता की पर्याप्तता [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) से जुड़ी है; जहाँ लागू हो, प्रेक्षणीय सत्यनिष्ठा [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) के **अक्ष I / II** मूल्यांकन में जाती है।
 - साथ पढ़ें: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) परिभाषाओं को परिणामों तक अनुरेखित करने, प्रेक्षणीयता और ऊपर उल्लिखित सत्यापन आवश्यकताओं के लिए।
 </details>

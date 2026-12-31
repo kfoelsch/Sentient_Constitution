@@ -51,7 +51,7 @@
 除非主要争点分流、防自审保障或认证将组成问题分配至别处，**诚信**场所仍是系统或机构认证记录的正式主导场所。
 系统存在重大生态暴露、环境前提依赖、生命周期负担、恢复义务或合理可预见的生态风险时，最终认证、验证、重新认证或实质解除环境条件前，须取得**环境**类别的环境协调组成认定（签核或异议）。及时提出的环境场所异议、补救条件或提请裁定的环境问题尚未解决时，**诚信**主导协调不得最终确定上述事项。
 认证与验证须依**子核心3-A至3-C**、**第十章**、**第四章**及**[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)**（*系统协调认证工作表*）以证据为基础、可争议且可追溯。
-结果和[有约束力的命令](definitions/accountability_and_redress.md#defa-s14-binding-order)可包括：
+结果和[有约束力的命令](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)可包括：
   - 承认；
   - 附条件承认；
   - 补救；

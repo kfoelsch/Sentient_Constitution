@@ -27,10 +27,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [संवेदनशीलता का गैर-बहिष्कार](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [आवश्यकता](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [आनुपातिकता](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [वाणिज्यिक अनुपालन](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/collective_choice_and_association.md#commercial-compliance-c)
+- [संवेदनशीलता का गैर-बहिष्कार](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [आवश्यकता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [आनुपातिकता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [वाणिज्यिक अनुपालन](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-c)
 
 </details>
 
@@ -44,9 +44,9 @@
 
 **इनका अर्थ:**
 
-- निर्दिष्ट संवेदनशील सत्ता से दूसरों के लिए निर्दिष्ट कार्य करने से पहले योग्यता अनुमति माँगी जा सकती है। [योग्यता अनुमति](definitions/standing.md#defa33-competency-clearance)
+- निर्दिष्ट संवेदनशील सत्ता से दूसरों के लिए निर्दिष्ट कार्य करने से पहले योग्यता अनुमति माँगी जा सकती है। [योग्यता अनुमति](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance)
 - ऊँचा व्यवहार स्तर लाइसेंस और निचला अनुमति है।
-- दोनों वाणिज्यिक अनुपालन के उदाहरण हैं। [वाणिज्यिक अनुपालन](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)
+- दोनों वाणिज्यिक अनुपालन के उदाहरण हैं। [वाणिज्यिक अनुपालन](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)
 - लागू किस पर: परिचालन पक्ष का वर्ग चाहे जो हो, शर्त कार्य करने वाली सत्ता पर लगती है। पक्ष बनाने, चलाने, जुड़ने, सेवा लेने या पक्ष के काम को नहीं रोकती।
 
 **सभी शर्तें पूरी होने पर ही इन्हें माँगा जा सकता है:**

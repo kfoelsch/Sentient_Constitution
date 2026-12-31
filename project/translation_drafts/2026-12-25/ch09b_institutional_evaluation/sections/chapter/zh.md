@@ -9,7 +9,7 @@
 <details>
 文集位置（非规范性）：文件结构与阅读规则
 
-> 本文件是**有感知者宪法的一部分**，与其余核心文本作为整体阅读时才**共同具有约束力**。本文件含**子核心9-B——机构对齐认证**，规定如何将[Institution](definitions/systems_institutions_charters.md#defc-s95-institution)与其运营的系统区分，进行分类、评估、审查、决定、记录、更新及重新审查（本文件**§1–§6**、[Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) **§3–§4**、[Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) **§3–§6**）。子核心9-B是[Subcore 8-B System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)的机构对应篇，**各节编号相同**。9-B、9-D和9-F的§N对应8-B、8-D和8-F的§N，见下表。[CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations)（*系统对齐认证示例*）包含系统实例及[§12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs)中的三个机构实例。本文件不重复这些实例。
+> 本文件是**有感知者宪法的一部分**，与其余核心文本作为整体阅读时才**共同具有约束力**。本文件含**子核心9-B——机构对齐认证**，规定如何将[Institution](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution)与其运营的系统区分，进行分类、评估、审查、决定、记录、更新及重新审查（本文件**§1–§6**、[Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) **§3–§4**、[Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) **§3–§6**）。子核心9-B是[Subcore 8-B System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)的机构对应篇，**各节编号相同**。9-B、9-D和9-F的§N对应8-B、8-D和8-F的§N，见下表。[CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations)（*系统对齐认证示例*）包含系统实例及[§12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs)中的三个机构实例。本文件不重复这些实例。
 >
 > | 文件（机构） | § | 对应（系统） | 机构章节涵盖内容 |
 > |---|---|---|---|
@@ -54,8 +54,8 @@
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - 结合阅读:
-  - [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) and
-  - [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*第三章定义*);
+  - [Institutional Alignment Certification](definitions/subcore_03.continuity_institutional_certification.md#defc-i21-institutional-alignment-certification) and
+  - [Institutional Certification Record](definitions/subcore_03.continuity_institutional_certification.md#defc-i22-institutional-certification-record) (*第三章定义*);
   - **CI-6.205 §6** (*系统和机构章程内容、审查及成立模板*);
   - **CF-15.425** (*完整性保障、防俘获措施及防止自行裁判的支持*).
 - 实例（不增加规则）: [CS-8.320 §12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*三个虚构机构的适用实例*).

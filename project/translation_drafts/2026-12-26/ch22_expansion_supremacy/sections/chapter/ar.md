@@ -30,9 +30,9 @@
 
 - المراجع السابقة:
   - [الفصل العشرون](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) عدم التراجع والاختبار الموضوعي 1؛
-  - [تسلسل السلطة والتدرج الداخلي](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [تسلسل السلطة والتدرج الداخلي](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)، وذات الصلة
-  - [المتن الجامع](definitions/corpus_and_authority.md#defi13-corpus) من مفاهيم الحدود.
+  - [تسلسل السلطة والتدرج الداخلي](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [تسلسل السلطة والتدرج الداخلي](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)، وذات الصلة
+  - [المتن الجامع](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) من مفاهيم الحدود.
 - الأقسام الفرعية:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - يُقرأ مع:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*ضمانات العدالة ورد الحقوق وإعادة التأهيل*) حيث تستشهد بها قواعد الفصل لتنفيذ القرارات عبر الولايات القضائية؛
   - [الفصل الثالث عشر §5 — *واقعية الإنفاذ*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) حيث يُستشهد به في الفصل الخامس عشر §4.3؛
-  - [مجموعة المتن والسلطة](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (مجموعة **Def.I1**، يُقرأ مع
-  - [المتن الجامع](definitions/corpus_and_authority.md#defi13-corpus) للحيازة والاعتماد).
+  - [مجموعة المتن والسلطة](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (مجموعة **Def.I1**، يُقرأ مع
+  - [المتن الجامع](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) للحيازة والاعتماد).
 </details>
 
 <br>

@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 이의 제기 경로
 
-[영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 근거한 분류 판단은 기존 경로로 이의를 제기하며 사무소, 포럼 또는 수수료를 추가하지 않는다:
+[영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 근거한 분류 판단은 기존 경로로 이의를 제기하며 사무소, 포럼 또는 수수료를 추가하지 않는다:
 
 - **시스템의 경우:** [CS-8.305 §7.4 시스템 분류 기록에 이의 제기](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **기관의 경우:**

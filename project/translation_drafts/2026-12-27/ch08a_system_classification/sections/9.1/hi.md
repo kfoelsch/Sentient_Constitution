@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 चुनौती कहाँ जाती है
 
-[क्षेत्र-विशिष्ट महत्त्व](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) पर आधारित वर्गीकरण निष्कर्ष को उसी के लिए पहले से मौजूद मार्ग पर चुनौती दी जाती है। कोई नया कार्यालय, मंच या शुल्क नहीं जुड़ता:
+[क्षेत्र-विशिष्ट महत्त्व](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) पर आधारित वर्गीकरण निष्कर्ष को उसी के लिए पहले से मौजूद मार्ग पर चुनौती दी जाती है। कोई नया कार्यालय, मंच या शुल्क नहीं जुड़ता:
 
 - **प्रणाली के लिए:** [CS-8.305 §7.4 प्रणाली वर्गीकरण अभिलेख को चुनौती देना](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **संस्था के लिए:**

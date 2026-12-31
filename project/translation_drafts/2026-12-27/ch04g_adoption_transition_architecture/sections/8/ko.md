@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">출처</span></strong></summary>
 
 - 상위: [제XXXIII-B조](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness)(*자제 의무, 제공 의무 및 집행 준비*).
-- 함께 읽기: [가동 개시](definitions/system_certification.md#defc-i18-go-live).
+- 함께 읽기: [가동 개시](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
 
 </details>
 

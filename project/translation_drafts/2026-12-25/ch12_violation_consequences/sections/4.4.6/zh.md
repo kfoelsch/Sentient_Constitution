@@ -14,7 +14,7 @@
 
 **限制何时关闭何种路径：**
 
-- **受控路径：**[影响路径](definitions/standing.md#defa36-influence-pathway)，以两种形式之一关闭。
+- **受控路径：**[影响路径](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway)，以两种形式之一关闭。
   - **仅限记录接触限制**为默认形式，除案件公开论坛案件记录及依[第 XVI-A 条](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries)（*影响接触与游说边界*）记录并披露的接触外，关闭所有路径。禁止私人渠道、接触席位、利益交换、伪造支持及施压。
   - **禁止接触限制：**还关闭与所指机构、任职者或系统的已记录接触。主体仍可向该案公开论坛案件记录提交材料，[§4.1.4 限制本身不限制的事项](#414-what-a-lock-does-not-itself-restrict)的保障继续有效。
 - **认定：**经核实主体使用影响路径构成违规的一部分。

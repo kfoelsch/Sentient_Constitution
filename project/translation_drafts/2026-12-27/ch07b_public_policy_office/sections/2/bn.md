@@ -26,9 +26,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলের অন্তর্ভুক্ত উপাদানগুলি:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): নীতির প্রতিশ্রুত প্রভাব লিখে রাখা হয় এবং বাস্তব ঘটনার সঙ্গে মেলানো হয়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): প্রস্তাব ও সিদ্ধান্ত গ্রহণকারী সংস্থার বাইরে মূল্যায়ন করা হয়;
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): প্রভাবিত সংবেদনশীল সত্তারা সিদ্ধান্তের আগে মূল্যায়ন পড়তে পারে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): নীতির প্রতিশ্রুত প্রভাব লিখে রাখা হয় এবং বাস্তব ঘটনার সঙ্গে মেলানো হয়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): প্রস্তাব ও সিদ্ধান্ত গ্রহণকারী সংস্থার বাইরে মূল্যায়ন করা হয়;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): প্রভাবিত সংবেদনশীল সত্তারা সিদ্ধান্তের আগে মূল্যায়ন পড়তে পারে;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): উভয় লক্ষ্য:
     - [বিকাশ](core_00.000_preamble.md#flourishing): নীতির দাবি দিয়ে নয়, কল্যাণে তার প্রভাব দিয়ে বিচার করা হয়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): ব্যর্থ নীতি শনাক্ত ও সংশোধন করা হয়;

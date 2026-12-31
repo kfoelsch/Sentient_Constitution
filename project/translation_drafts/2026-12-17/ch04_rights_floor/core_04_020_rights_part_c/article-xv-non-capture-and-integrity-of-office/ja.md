@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">根拠</span></strong></summary>
 
-- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
+- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
 </details>
 
 <br>
@@ -35,7 +35,7 @@
 - 責任：委員と任命権者は支配、手続操作、口実による解任に責任を負う。
 - 適時性：決定前の開示と回避、異議申立て時の救済。
 
-- 範囲：他者への決定、裁定、解釈権を行使する全機関、第XVI章のフォーラム、第XIV条の参加機関、およびこれらを設計、任命、交代、解任する権者と機関。 [covered body](definitions/governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
+- 範囲：他者への決定、裁定、解釈権を行使する全機関、第XVI章のフォーラム、第XIV条の参加機関、およびこれらを設計、任命、交代、解任する権者と機関。 [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
 - 第XVI条は同じ機関を外圧から守る。第XV-D条は私的機関やシステムを含め、すべての公職者、執行者、指定受託者にも及ぶ。 [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [XV-D](#article-xv-d-oath-of-office-and-stewardship)
 - 要件は実質的利害と依存度に応じる。開示、回避、操作、口実解任に関する最低基準は全機関に適用される。憲法フォーラムにはXXXI-CとXXXI-Dの最も厳格な保障が適用される。 [material stake](core_00.000_preamble.md#material-stake) · [XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) · [XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment)
 

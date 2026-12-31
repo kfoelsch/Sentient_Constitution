@@ -13,7 +13,7 @@
 
 - موضوع سجل المكانة؛
 - الطرف الذي يدعي المساهمة أو يتهم بالانتهاك الذي يتعلق به السجل؛ و
-- أي مكتب في [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) يسيطر ماديًا على تلك الأطراف أو تخضع له سيطرة مادية.
+- أي مكتب في [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) يسيطر ماديًا على تلك الأطراف أو تخضع له سيطرة مادية.
 
 إضافة إلى هذا الاستبعاد:
 

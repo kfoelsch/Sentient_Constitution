@@ -20,20 +20,20 @@
 
 *सरल शब्दों में, संस्था के प्रमाणन में चारों सीटों पर कौन होता है और यदि संस्था किसी सीट को अपने नियंत्रण में रखे तो क्या होता है।*
 
-यह खंड बताता है कि संस्थागत प्रमाणन [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) को कैसे लागू करता है और यह वह विवरण है जिसकी अपेक्षा [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) इस प्रक्रिया से करता है। संस्थागत प्रमाणन एक [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act) है, इसलिए हर प्रमाणन दौर में चार सीटें होती हैं। यह फ़ाइल कोई सीट नहीं जोड़ती और अध्याय छह का कोई नियम शिथिल नहीं करती। [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) इन प्रतिस्थापनों के साथ लागू होता है।
+यह खंड बताता है कि संस्थागत प्रमाणन [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) को कैसे लागू करता है और यह वह विवरण है जिसकी अपेक्षा [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) इस प्रक्रिया से करता है। संस्थागत प्रमाणन एक [Materially Binding Act](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) है, इसलिए हर प्रमाणन दौर में चार सीटें होती हैं। यह फ़ाइल कोई सीट नहीं जोड़ती और अध्याय छह का कोई नियम शिथिल नहीं करती। [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) इन प्रतिस्थापनों के साथ लागू होता है।
 
-- **[Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat):** संस्था का शासी प्राधिकार।
+- **[Initiating Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat):** संस्था का शासी प्राधिकार।
   - **भूमिका:** वह प्रमाणन माँगता है या प्रस्तावक है जिसे साक्ष्य देना होता है।
   - **आधार उत्पन्न होने पर खुला प्रमाणन दौर:** यह प्रमुख मंच के आदेश से खुलता है और शासी प्राधिकार प्रस्तावक रहता है।
-- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** परिणाम के लिए प्रमुख मंच और अपने निष्कर्ष के लिए प्रत्येक घटक प्राधिकार, जिन्हें [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) और अध्याय पंद्रह के अंतर्गत नियुक्त किया जाता है।
-  - **सीट का स्थान:** [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) इस सीट का स्थान तय नहीं करता।
+- **[Verify-or-Authorize Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat):** परिणाम के लिए प्रमुख मंच और अपने निष्कर्ष के लिए प्रत्येक घटक प्राधिकार, जिन्हें [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) और अध्याय पंद्रह के अंतर्गत नियुक्त किया जाता है।
+  - **सीट का स्थान:** [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) इस सीट का स्थान तय नहीं करता।
   - **संस्था क्या नहीं कर सकती:** अपने सत्यापन प्राधिकार को चुनना, नियुक्त करना, अपने नियंत्रण वाले माध्यम से वित्त देना या हटाना।
   - **इसे कौन रख सकता है:** संस्था के लिए काम करने वाला, उसके स्वामित्व में या उसके प्रति जवाबदेह कोई व्यक्ति उसके प्रमाणन की यह सीट नहीं रख सकता। हर धारक का ऐसा कोई हित नहीं होना चाहिए जिसे परिणाम तय करता हो।
   - **प्रणालियाँ:** यही नियम प्रणाली प्रमाणन पर लागू है ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification), *संचालक के बाहर*)।
-- **[Record Seat](definitions/governance_architecture.md#defa-s37-record-seat):** वह कार्यालय जिसे संस्थागत चार्टर का चार्टर भूमिका मानचित्र स्थान देता है।
+- **[Record Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat):** वह कार्यालय जिसे संस्थागत चार्टर का चार्टर भूमिका मानचित्र स्थान देता है।
   - **भूमिका:** यह संस्थागत प्रमाणन अभिलेख खोलता, संशोधित करता, सुरक्षित रखता और प्रकाशित करता है।
-  - **स्थान:** यह संस्था की [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) से बाहर रहता है।
-- **[Contest Seat](definitions/governance_architecture.md#defa-s31-contest-seat):** सक्षम समीक्षा या वैकल्पिक मंच के साथ प्रकाशित अभिलेख को चुनौती देने का मार्ग।
+  - **स्थान:** यह संस्था की [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) से बाहर रहता है।
+- **[Contest Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat):** सक्षम समीक्षा या वैकल्पिक मंच के साथ प्रकाशित अभिलेख को चुनौती देने का मार्ग।
   - **स्थान:** इसे उसी तरह और उसी सीमा से बाहर रखा जाता है।
 
 **स्व-स्थापन।** संस्था वह मानचित्र प्रकाशित करती है जो उसके अपने प्रमाणन के लिए अभिलेख और चुनौती सीटों का स्थान तय करता है।

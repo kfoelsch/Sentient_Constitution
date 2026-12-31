@@ -43,9 +43,9 @@
 
 **各項に適用される原則.** 第III-A条からIII-F条はそれぞれ第二章の三原則を各自の領域に適用する。
 
-- **公正なアクセス**（[§3.1 公正](core_02.000_values_principles.md#31-fairness)）：[保護される特性](definitions/community_and_fairness.md#defp-s33-protected-characteristics)、その[代理指標](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact)、恣意的な分類を理由に、本条が保護するものへの経路を遮断し、過度に高額にし、偏らせてはならない。
-- **アクセシビリティ**（[§5.2 平易な言葉によるアクセシビリティ](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)）：有感知者が必要な[アクセシビリティ](definitions/community_and_fairness.md#defp-i1-accessibility)を得て経路を理解し、実際に利用できなければならない。紙の上だけのアクセスでは足りない。
-- **制限**（[§7.1 制限の規律](core_02.000_values_principles.md#71-limitation-discipline)）：制限や異なる扱いは[必要](definitions/harm_and_proportionality.md#defa-i6-necessity)かつ[比例的](definitions/harm_and_proportionality.md#defa-i7-proportionality)であり、可能な限り可逆的で、監督の対象でなければならない。
+- **公正なアクセス**（[§3.1 公正](core_02.000_values_principles.md#31-fairness)）：[保護される特性](definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics)、その[代理指標](definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact)、恣意的な分類を理由に、本条が保護するものへの経路を遮断し、過度に高額にし、偏らせてはならない。
+- **アクセシビリティ**（[§5.2 平易な言葉によるアクセシビリティ](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)）：有感知者が必要な[アクセシビリティ](definitions/subcore_03.participation_community_and_fairness.md#defp-i1-accessibility)を得て経路を理解し、実際に利用できなければならない。紙の上だけのアクセスでは足りない。
+- **制限**（[§7.1 制限の規律](core_02.000_values_principles.md#71-limitation-discipline)）：制限や異なる扱いは[必要](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)かつ[比例的](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)であり、可能な限り可逆的で、監督の対象でなければならない。
 
 - 適法な資金調達と配分の仕組み。給付、現物・サービス提供、または混合方式を用い、単一の資金調達モデルは指定しない。
 - 資格、支援を受けるための居住場所、費用変動に伴う給付水準の更新に関する規則。
@@ -54,4 +54,4 @@
 
 **財政方針：** 手数料や課金は生存関連の資源への最低限のアクセスを損なってはならない。詳細な財政方針は本条の実施文書が定める。
 
-**依存システム：** 有感知者が大きく依存する一部のシステムは、生存必需品、身体維持・医療サービス、労働条件へのアクセスを支配する。それらを提供、配分、価格設定、ホスト、遮断しうる。これらには[サブコア 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)に基づく[システム整合認証](definitions/system_certification.md#defc-s81-system-alignment-certification)が適用される。その運用によって本条の権利最低基準を縮小してはならない。
+**依存システム：** 有感知者が大きく依存する一部のシステムは、生存必需品、身体維持・医療サービス、労働条件へのアクセスを支配する。それらを提供、配分、価格設定、ホスト、遮断しうる。これらには[サブコア 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)に基づく[システム整合認証](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)が適用される。その運用によって本条の権利最低基準を縮小してはならない。

@@ -26,13 +26,13 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 (O · M · A · C)</span></strong></summary>
 
-- [裁定と紛争解決](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
-- [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [適時な解決](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [Restorative Justice](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
-- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Transparency](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [裁定と紛争解決](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [手続的公正](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [適時な解決](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Restorative Justice](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-c)
+- [Auditability](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Contestability](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Transparency](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -48,7 +48,7 @@
 - 実際に利用できる権利衝突および修復的整合の経路による**参加**（**第XXX-B条**（*権利衝突の手続と修復的整合*））。
 - 理由を示した記録、比例的な是正、象徴的な修復での代替禁止による**説明責任**（**第XXX-B条**（*権利衝突の手続と修復的整合*））。
 
-適時性は上記の各要素を横断し、執行します。重大な問題は**第XXX-C条**（*[適時な解決](definitions/accountability_and_redress.md#defa-s123-timely-resolution)と遅延防止の最低基準*）に基づき、重大性に応じた期間内に進めなければなりません。審査、衝突解決、救済が適法な理由なく停滞する場合、形式上の参加、監督、説明責任の仕組みがあっても本条を満たしません（適時性、第五章）。
+適時性は上記の各要素を横断し、執行します。重大な問題は**第XXX-C条**（*[適時な解決](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution)と遅延防止の最低基準*）に基づき、重大性に応じた期間内に進めなければなりません。審査、衝突解決、救済が適法な理由なく停滞する場合、形式上の参加、監督、説明責任の仕組みがあっても本条を満たしません（適時性、第五章）。
 
 憲法上の権利最低基準に影響するセンティエント、システム、機関間の紛争は、次の性質を備えた手続で解決可能でなければなりません。
 - 透明であること。
@@ -57,11 +57,11 @@
 - 異議申立てが可能であること。
 - 実際に利用できること。
 
-憲法上の意味での[裁定と紛争解決](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution)は、**第五章**で「裁定と紛争解決」および「適時な解決」として定義され、「説明責任、異議申立て可能性、裁定と紛争解決、集団的説明責任の失敗、不可抗力」群に属します。
+憲法上の意味での[裁定と紛争解決](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution)は、**第五章**で「裁定と紛争解決」および「適時な解決」として定義され、「説明責任、異議申立て可能性、裁定と紛争解決、集団的説明責任の失敗、不可抗力」群に属します。
 
 採択された統治上の実施規則は、次を定めます。
 
 - エスカレーション。
 - 介入の比例性。
 - 緊急措置の境界。
-- 区分ごとの既定の期限。 [§](definitions/apex_timeliness_leg.md#timeliness-constitutional) [§](core_00.000_preamble.md#constitutional-tetrad) [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) [§](core_00.000_preamble.md#two-constitutional-aims) [§](core_00.000_preamble.md#material-stake) [§](definitions/apex_timeliness_leg.md#timeliness-constitutional) [§](definitions/apex_timeliness_leg.md#timeliness-constitutional-a) [§](definitions/apex_accountability_leg.md#accountability)
+- 区分ごとの既定の期限。 [§](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional) [§](core_00.000_preamble.md#constitutional-tetrad) [Chapter Sixteen §5.1](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden) [§](core_00.000_preamble.md#two-constitutional-aims) [§](core_00.000_preamble.md#material-stake) [§](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional) [§](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional-a) [§](definitions/subcore_03.apex_accountability_leg.md#accountability)

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">参照路径</span></strong></summary>
 
 - 上游文档： [第XXII条](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*信息领域完整性*).
-- 参阅： [公共监督基线披露](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- 参阅： [公共监督基线披露](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad): 本文承担的要素：
-    - [监督](definitions/apex_oversight_leg.md#oversight): 审查者和公众可核查系统的运行方式；
-    - [问责](definitions/apex_accountability_leg.md#accountability): 扣留开放数据必须说明理由且可受到质疑；
-    - [参与](definitions/apex_participation_leg.md#participation): 个体可获取参与所需的数据；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight): 审查者和公众可核查系统的运行方式；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability): 扣留开放数据必须说明理由且可受到质疑；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation): 个体可获取参与所需的数据；
   - [宪法两项目标](core_00.000_preamble.md#two-constitutional-aims): 本文服务的两项目标：
     - [繁荣发展](core_00.000_preamble.md#flourishing): 个体及时获得安全关键的信息；
     - [连续性](core_00.000_preamble.md#continuity): 紧急协调无需等待许可；

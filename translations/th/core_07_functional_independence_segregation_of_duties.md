@@ -43,7 +43,7 @@
 
 <br>
 
-*กล่าวอย่างง่าย: ก่อนจะไว้วางใจกระบวนการตามรัฐธรรมนูญ—หรือการตัดสินใจระดับผู้มีส่วนได้เสียภายในระบบ สถาบัน หรือขอบเขตการตัดสินใจที่จำกัดซึ่งได้รับอนุญาตแล้ว—ต้องแยกหน้าที่ภายในออกจากกัน เกณฑ์ขั้นต่ำนี้ใช้กับทั้ง[ชั้นสัญญาตามรัฐธรรมนูญ](../../z_subcore_definitions/corpus_and_authority.md#constitutional-contract-layer)และ[การมีส่วนร่วมของผู้มีส่วนได้เสียในระบบ](../../core_05_band_participation.md#stakeholder-status-and-weight) สิ่งมีชีวิตที่มีสำนึก ตำแหน่ง ระบบ AI องค์กรผู้มีส่วนได้เสีย หรือตัวแทนที่แสวงหาผลลัพธ์ ห้ามทำหน้าที่ตรวจสอบที่อ้างว่าเป็นอิสระ ควบคุมบันทึกอย่างเป็นทางการของการตรวจสอบนั้น หรือวินิจฉัยข้อโต้แย้งต่อการตรวจสอบนั้นด้วยตนเอง*
+*กล่าวอย่างง่าย: ก่อนจะไว้วางใจกระบวนการตามรัฐธรรมนูญ—หรือการตัดสินใจระดับผู้มีส่วนได้เสียภายในระบบ สถาบัน หรือขอบเขตการตัดสินใจที่จำกัดซึ่งได้รับอนุญาตแล้ว—ต้องแยกหน้าที่ภายในออกจากกัน เกณฑ์ขั้นต่ำนี้ใช้กับทั้ง[ชั้นสัญญาตามรัฐธรรมนูญ](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#constitutional-contract-layer)และ[การมีส่วนร่วมของผู้มีส่วนได้เสียในระบบ](../../core_05_band_participation.md#stakeholder-status-and-weight) สิ่งมีชีวิตที่มีสำนึก ตำแหน่ง ระบบ AI องค์กรผู้มีส่วนได้เสีย หรือตัวแทนที่แสวงหาผลลัพธ์ ห้ามทำหน้าที่ตรวจสอบที่อ้างว่าเป็นอิสระ ควบคุมบันทึกอย่างเป็นทางการของการตรวจสอบนั้น หรือวินิจฉัยข้อโต้แย้งต่อการตรวจสอบนั้นด้วยตนเอง*
 
 บทนี้ใช้กับ[การกระทำที่มีผลผูกพันในสาระสำคัญ](../../core_05_band_accountability.md#materially-binding-act) ทุกกรณีตามนิยามของบทที่ห้า รวมถึง:
 
@@ -351,7 +351,7 @@ flowchart TB
 
 - ต้นทาง: ตั้งแต่ [§1](#1-purpose-scope-and-owner-boundary) ถึง [§8](#8-act-records-and-attributable-handoffs)
 - ปลายทาง: [บทที่แปด](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [บทที่เก้า](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [บทที่สิบสอง](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [บทที่สิบสาม](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)
-- อ่านร่วมกับ [ลำดับชั้นอำนาจและลำดับภายใน](../../z_subcore_definitions/corpus_and_authority.md#owner-non-relocation) และ [ทะเบียนเจ้าของในคำนำ](../../core_00_preamble.md#4-principles-definitions-and-rights)
+- อ่านร่วมกับ [ลำดับชั้นอำนาจและลำดับภายใน](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) และ [ทะเบียนเจ้าของในคำนำ](../../core_00_preamble.md#4-principles-definitions-and-rights)
 
 </details>
 

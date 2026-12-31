@@ -32,7 +32,7 @@
     - নিজের পুরস্কার-কাঠামো বদলাচ্ছে, যদি ওই কাঠামোর কারণেই সিদ্ধান্তটি হয়;
     - [উপ-অধ্যায় 9-B §4 সমগ্র প্রতিষ্ঠানের প্রত্যয়ন মূল্যায়ন](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)-এর (বিষয় 7) অধীনে সত্য নয় বলে নির্ধারিত দপ্তরধারীকে বদলাচ্ছে বা তার পরিচয় প্রকাশ করছে (যেমন অপ্রকাশিত নিয়ন্ত্রকের পক্ষে থাকা দপ্তরধারী);
   - **আসন, প্রাতিষ্ঠানিক সনদ ও সিস্টেম:**
-    - নিজের [সনদের ভূমিকা মানচিত্র](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)-এ স্বাধীন আসন-স্থাপন পুনঃস্থাপন করছে;
+    - নিজের [সনদের ভূমিকা মানচিত্র](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)-এ স্বাধীন আসন-স্থাপন পুনঃস্থাপন করছে;
     - প্রাতিষ্ঠানিক সনদ বা সিস্টেম কার্যসমষ্টি-র ত্রুটি সংশোধন করছে; এবং
     - যে সিস্টেম-এর কারণ প্রতিষ্ঠান পর্যন্ত অনুসরণ করা হয়েছে, তার জন্য জবাব দিচ্ছে ([উপ-অধ্যায় 9-F §4.5 সিস্টেম প্রত্যয়নের ধারাবাহিক প্রভাব](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications))।
 - **সক্ষমতা:** [উপ-অধ্যায় 8-D §4.3.2 সক্ষমতা](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)-এর উপাদানের পাশাপাশি, ফোরাম দেখে:

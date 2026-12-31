@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*継続性：段階的劣化と故障形態の完全性の用語*),
       - **CJS-3.130 §21** (*継続性：対抗的堅牢性と濫用耐性の用語*).
   - [CS-19.305 §11 統合リスク統治（クラスA/B）](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*重大な分類記録の誠実性*).
-  - [存亡リスク](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [連鎖故障](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 本節の「システム的」](#cs-local-systemic-classification-language).
+  - [存亡リスク](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [連鎖故障](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 本節の「システム的」](#cs-local-systemic-classification-language).
 
 </details>
 

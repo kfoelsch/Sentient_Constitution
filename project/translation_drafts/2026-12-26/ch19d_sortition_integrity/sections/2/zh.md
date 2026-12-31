@@ -25,9 +25,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)：本文件承载的各项：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：选任失败、操纵与控制均可受质疑；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：抽签及其规则可审计；
-    - [参与](definitions/apex_participation_leg.md#participation)：任何合格感知主体均可中签并获履职支持；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：选任失败、操纵与控制均可受质疑；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：抽签及其规则可审计；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：任何合格感知主体均可中签并获履职支持；
   - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：抽签机构服务社区而非赞助者；
     - [连续性](core_00.000_preamble.md#continuity)：轮换和替换规则防止机构固化；

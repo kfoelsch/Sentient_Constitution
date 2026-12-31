@@ -25,9 +25,9 @@
 
 - پیشگفتار:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): ارکان این پرونده:
-    - [مشارکت](definitions/apex_participation_leg.md#participation): کار غیررسمی و بی‌مزد با همان معیار مدارک رسمی آستانه‌ها را برآورده می‌کند؛
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر وزن و نتیجه تأییدیه مبنای خود و امکان اعتراض را نشان می‌دهد؛
-    - [به‌موقع بودن](definitions/apex_timeliness_leg.md#timeliness): وزن‌ها خودکار محاسبه می‌شوند و انتظار برای تأیید دستی ندارند؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): کار غیررسمی و بی‌مزد با همان معیار مدارک رسمی آستانه‌ها را برآورده می‌کند؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر وزن و نتیجه تأییدیه مبنای خود و امکان اعتراض را نشان می‌دهد؛
+    - [به‌موقع بودن](definitions/subcore_03.apex_timeliness_leg.md#timeliness): وزن‌ها خودکار محاسبه می‌شوند و انتظار برای تأیید دستی ندارند؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این پرونده به آن‌ها خدمت می‌کند:
     - [شکوفایی](core_00.000_preamble.md#flourishing): موجودات بدون موانع غیرضروری به نقش‌هایی می‌رسند که برایشان آماده‌اند؛
     - [تداوم](core_00.000_preamble.md#continuity): نقش‌هایی که دیگران به آن‌ها متکی‌اند در اختیار موجودات آماده است؛

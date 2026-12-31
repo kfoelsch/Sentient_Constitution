@@ -14,7 +14,7 @@
 - **배제된 보관자와 보관:**
   - **배제된 보관자:** 다음을 한다.
     - **기록:** 아래 *귀속 기입*에 따라 요청과 충돌을 기록한다.
-    - **보존:** [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)에 따라 기록과 증거를 그대로 보존한다.
+    - **보존:** [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)에 따라 기록과 증거를 그대로 보존한다.
     - **개방 유지:** 공표된 이의 경로.
     - **기입하지 않음:** 충돌 기간의 새 버전.
   - **보관 이전:** 해당 기록은 전체 감사 추적과 함께 다음으로 이전된다.

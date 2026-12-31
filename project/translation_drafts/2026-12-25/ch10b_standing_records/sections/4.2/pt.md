@@ -28,5 +28,5 @@ Não ter Registro é o estado normal de ser consciente, instituição ou sistema
     - Guardião da via pode perguntar ao custodiante se efeito se aplica à via. Recebe resposta só sobre ela e não pode repassá-la.
     - Contratar ou nomear para função que não seja via condicionada não dá direito a resposta.
 - **Aviso:**
-  - Ao abrir Registro sobre sujeito, deve-se avisá-lo conforme a **seção 6**. Só necessidade documentada de [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation) ou Segurança justifica demora, por período limitado e fixo. O aviso permite contestar: quem ignora o Registro não pode contestá-lo ou corrigi-lo.
+  - Ao abrir Registro sobre sujeito, deve-se avisá-lo conforme a **seção 6**. Só necessidade documentada de [Preservação de provas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ou Segurança justifica demora, por período limitado e fixo. O aviso permite contestar: quem ignora o Registro não pode contestá-lo ou corrigi-lo.
 

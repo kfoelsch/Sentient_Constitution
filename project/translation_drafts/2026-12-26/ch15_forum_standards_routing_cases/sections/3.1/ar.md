@@ -22,7 +22,7 @@
    - نتائج اعتماد مواءمة النظم والمؤسسات، من الاعتماد المشروط إلى إعادة الاعتماد والسحب، بموجب [المتن الفرعي 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) و[المتن الفرعي 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) و[المتن الفرعي 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation). وتحدد أدوار المكونات في [المتن الفرعي 8-D §3.1 إشراف المنتدى وأدوار المكونات](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles).
    - الاعتماد **لا** يحل محل قياس المكانة ([المتن الفرعي 8-F §6 العلاقة بالمكانة](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)).
 
-2. **مسار المكانة** (الفصول العاشر إلى الرابع عشر، بتطبيق الفصول الثاني إلى الرابع ومعايير تنفيذ [المتن](definitions/corpus_and_authority.md#defi13-corpus) المخصصة في النزاعات)
+2. **مسار المكانة** (الفصول العاشر إلى الرابع عشر، بتطبيق الفصول الثاني إلى الرابع ومعايير تنفيذ [المتن](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) المخصصة في النزاعات)
    - التوجيه بحسب الرهان الأولي ومراجعة الموضوع حيث تسند والنقل والدمج وتنسيق الاعتماد وتسلسل الانتصاف لنزاعات المكانة.
    - تبقى سجلات المكانة والآثار وتوصيف سوء السلوك المضاد للدستور (ACMD) تحت الفصلين العاشر والرابع عشر. القضية المقدمة ليست مكانة بذاتها، ولا يجوز لسرد المنتدى أن يحل محل قياس المكانة في الفصل العاشر ([المتن الفرعي 10-B §4.7 حدود المنتدى](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 

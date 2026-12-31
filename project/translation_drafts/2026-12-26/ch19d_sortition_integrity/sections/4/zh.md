@@ -41,6 +41,6 @@
     - 控制；或
     - 程序扭曲。
 
-**宪法审议中的青年席位：**为审议本宪法修正案或[基础宪法选择](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)而抽签组成的机构须保留至少一个[青年席位](definitions/development_family_care.md#defp34-youth-seat)，因为宪法变更对年轻人的约束最久。该席位依与其余抽签相同的公布规则，从合格感知主体中单独抽取。
+**宪法审议中的青年席位：**为审议本宪法修正案或[基础宪法选择](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)而抽签组成的机构须保留至少一个[青年席位](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat)，因为宪法变更对年轻人的约束最久。该席位依与其余抽签相同的公布规则，从合格感知主体中单独抽取。
 
 <a id="5-operational-safeguards"></a>

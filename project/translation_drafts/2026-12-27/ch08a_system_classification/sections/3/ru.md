@@ -13,10 +13,10 @@
 
 - Источник: [Подкорпус 8-B Оценка сертификации согласованности системы](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - Читать вместе с:
-  - [Риск](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [Каскадный отказ](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [Существенное воздействие](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); и
-  - [Зависимость](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [Риск](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [Каскадный отказ](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [Существенное воздействие](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); и
+  - [Зависимость](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 

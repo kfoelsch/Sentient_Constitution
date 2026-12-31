@@ -13,7 +13,7 @@
 - 上流は[第7節](#7-procedural-test-3--authority-chain-and-custody-validity) 管理の有効性、[第22章§5.1](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters)（22.000 §5.1）採択者内部の階層。
 - 小項は[§12.1](#121-deliberate-adoption)～[§12.3](#123-joining-by-additional-parties)。
 - 下流は[第3節](#3-amendment-procedure-requirements) 通知と記録された発効。
-- 併読は**[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)（*制度分類の仕組み*）と[サブコア8-A ― システム分類](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**の§12.1が参照する分類、および[第3章 *コーパス*](definitions/corpus_and_authority.md#defi13-corpus)。
+- 併読は**[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)（*制度分類の仕組み*）と[サブコア8-A ― システム分類](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**の§12.1が参照する分類、および[第3章 *コーパス*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)。
 </details>
 
 <br>

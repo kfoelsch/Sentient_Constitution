@@ -25,9 +25,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): звенья, охватываемые файлом:
-    - [Участие](definitions/apex_participation_leg.md#participation): чувствующие существа видят, выгружают и удаляют свои данные;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): каждое использование данных можно отнести к названному участнику;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): системы высокого воздействия публикуют базовый уровень **типа O**, доступный проверке каждым;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): чувствующие существа видят, выгружают и удаляют свои данные;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): каждое использование данных можно отнести к названному участнику;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): системы высокого воздействия публикуют базовый уровень **типа O**, доступный проверке каждым;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит файл:
     - [Процветание](core_00.000_preamble.md#flourishing): чувствующие существа сохраняют контроль над своей личностью и данными;
     - [Преемственность](core_00.000_preamble.md#continuity): данные, важные для преемственности, сохраняются после завершения или изменения услуги;

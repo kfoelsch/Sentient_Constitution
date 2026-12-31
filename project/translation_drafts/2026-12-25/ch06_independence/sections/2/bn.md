@@ -23,8 +23,8 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্ক](core_00.000_preamble.md#constitutional-tetrad) — এই অধ্যায়ের বহন করা অঙ্গগুলি:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): কাজের প্রতিটি ধাপের দায় একটি আসনের;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): এক পক্ষ একই কাজ শুরু, অনুমোদন, নথিভুক্ত ও বিচার করতে পারে না.
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): কাজের প্রতিটি ধাপের দায় একটি আসনের;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): এক পক্ষ একই কাজ শুরু, অনুমোদন, নথিভুক্ত ও বিচার করতে পারে না.
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims) — এই অধ্যায়ের সেবায় দুই লক্ষ্য:
     - [সমুন্নতি](core_00.000_preamble.md#flourishing): ভুল ও মিথ্যা সচেতন সত্তার ক্ষতির আগে ধরা পড়ে;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): পৃথক দায়িত্ব দখল ও ধীর ক্ষয় কঠিন করে.

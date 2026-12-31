@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
 - மூல ஆதாரம்: [உறுப்புரை XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*ஏற்பு மாற்ற ஆளுகை, தொடர்ச்சி மற்றும் அடிப்படை மறுநிர்ணயம்*) and [உறுப்புரை XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*அங்கீகரிக்கப்பட்ட உணர்வுள்ள உயிர்களும் நிலப்பரப்புசாரா பங்கேற்பும்*).
-- இணைந்து படிக்கவும்: [ஏற்பு மாற்ற வாயில்](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- இணைந்து படிக்கவும்: [ஏற்பு மாற்ற வாயில்](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

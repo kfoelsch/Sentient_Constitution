@@ -16,9 +16,9 @@
 
 - 전문:
   - [헌법의 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 장이 담당하는 요소는 다음과 같다:
-    - [참여](definitions/apex_participation_leg.md#participation): 누구나 채택자를 구속하는 텍스트를 알 수 있다;
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 채택자는 자신이 채택한 정확한 텍스트에 책임진다;
-    - [감독](definitions/apex_oversight_leg.md#oversight): 채택된 텍스트가 공개되어 이 텍스트와 비교할 수 있다;
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 누구나 채택자를 구속하는 텍스트를 알 수 있다;
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 채택자는 자신이 채택한 정확한 텍스트에 책임진다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 채택된 텍스트가 공개되어 이 텍스트와 비교할 수 있다;
   - [헌법의 두 목적](core_00.000_preamble.md#two-constitutional-aims): 이 장이 기여하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 감각 존재는 자신에게 적용되는 보호를 안다;
     - [연속성](core_00.000_preamble.md#continuity): 명확한 채택 기록은 시간이 지나도 텍스트를 안정적으로 유지한다;

@@ -25,9 +25,9 @@ Una institución suele tener más poder que cualquier ser sintiente al que afect
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): las dimensiones que abarca este archivo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): la institución responde ante puestos que no controla;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): foros independientes dirigen y verifican cada parte de la revisión;
-    - [Participación](definitions/apex_participation_leg.md#participation): miembros, trabajadores, usuarios y comunidades afectados presentan pruebas, anónimamente cuando lo necesitan;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): la institución responde ante puestos que no controla;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): foros independientes dirigen y verifican cada parte de la revisión;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): miembros, trabajadores, usuarios y comunidades afectados presentan pruebas, anónimamente cuando lo necesitan;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambas metas, a las que sirve este archivo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): los seres sintientes pueden confiar en el estado certificado de una institución;
     - [Continuidad](core_00.000_preamble.md#continuity): las deficiencias se detectan y corrigen antes de propagarse a los sistemas de la institución;

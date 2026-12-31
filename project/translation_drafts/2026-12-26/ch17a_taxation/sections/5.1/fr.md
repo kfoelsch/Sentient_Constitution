@@ -19,7 +19,7 @@ Aucune assemblée, aucun exécutif ou office de recettes ne peut :
 - **Nuire à ce qui est protégé :**
   - **Taxer la survie :** imposer ou percevoir en laissant un être sensible sous le socle de [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survie*).
   - **Taxer un droit :** taxer le vote, la candidature, la pétition, le culte, la parole, la réunion pacifique ou la saisine d’un forum, ou les faire dépendre du paiement d’un impôt.
-  - **Taxer selon l’identité :** fixer impôt, taux ou avantage selon une caractéristique protégée par [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Non-discrimination*), y compris [Classe de substrat](definitions/sentience_and_personhood.md#substrate-class), ou selon opinion ou affiliation politique.
+  - **Taxer selon l’identité :** fixer impôt, taux ou avantage selon une caractéristique protégée par [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Non-discrimination*), y compris [Classe de substrat](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class), ou selon opinion ou affiliation politique.
   - **Créer un seuil au-delà de cent pour cent :** concevoir impôts et retraits d’aides de sorte qu’un gain supplémentaire appauvrisse l’être sensible.
 - **Cacher ou déformer le système :**
   - **Impôts et accords cachés :**

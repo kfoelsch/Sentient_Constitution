@@ -13,7 +13,7 @@
 - উৎস: নীতি, অধ্যায় 2 · [§3 প্রতিষ্ঠাকালীন উদ্দেশ্য: কল্যাণ](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) · [§4 নিরাপত্তা](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 সত্য](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12 সাংবিধানিক সংঘাত নিরসন](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§17 তত্ত্বাবধানের শৃঙ্খলায় শাসন](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 </details>
 
-<strong><span style="color: #2563eb;">সংজ্ঞা:</span></strong> [পরিবেশগত পূর্বশর্ত](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+<strong><span style="color: #2563eb;">সংজ্ঞা:</span></strong> [পরিবেশগত পূর্বশর্ত](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 
 *ধারা I হলো পৃথিবীকে অগ্রাধিকার দেওয়া অধিকারের ন্যূনতম স্তর। প্রতিটি সংবেদনশীল সত্তার বিকাশ ও ধারাবাহিকতা সম্ভব রাখতে পৃথিবীর জীবনধারণ সহায়ক ব্যবস্থা টিকতে হবে।*
 
@@ -29,4 +29,4 @@
 - **জবাবদিহি:** পরিবেশগত ক্ষতির দায়ীদের বস্তুগত ক্ষতি ও প্রতিকার এড়ানোর চেষ্টার জবাব দিতে হয়।
 - **সময়ানুবর্তিতা:** ধরা ও প্রতিকারে।
 
-অধ্যায় তিনে [পরিবেশগত পূর্বশর্ত](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions)ের অধীনে এই অবস্থাগুলো সংজ্ঞায়িত। সংজ্ঞাটি প্রাসঙ্গিক হলে অনুসরণযোগ্য নথি, স্বাধীন যাচাই, স্থিতিশীল সংজ্ঞা ও ফাঁকি রোধের জন্য উপকোর 3-A থেকে 3-C-ও প্রযোজ্য।
+অধ্যায় তিনে [পরিবেশগত পূর্বশর্ত](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions)ের অধীনে এই অবস্থাগুলো সংজ্ঞায়িত। সংজ্ঞাটি প্রাসঙ্গিক হলে অনুসরণযোগ্য নথি, স্বাধীন যাচাই, স্থিতিশীল সংজ্ঞা ও ফাঁকি রোধের জন্য উপকোর 3-A থেকে 3-C-ও প্রযোজ্য।

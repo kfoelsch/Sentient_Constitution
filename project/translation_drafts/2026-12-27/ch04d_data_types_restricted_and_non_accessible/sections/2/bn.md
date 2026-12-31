@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">উৎসের সূত্র</span></strong></summary>
 
 - মূল উৎস: [অনুচ্ছেদ VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*মনের আত্মমালিকানা*).
-- সঙ্গে পড়ুন: [**Def.C2** (*গোপনীয়তা (তথ্যগত)* — সমপর্যায়ের গুচ্ছের প্রধান)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- সঙ্গে পড়ুন: [**Def.C2** (*গোপনীয়তা (তথ্যগত)* — সমপর্যায়ের গুচ্ছের প্রধান)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -25,9 +25,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলে প্রযোজ্য অংশগুলো:
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): সংবেদনশীল সত্তারা তাঁদের তথ্য কে পাবে তা নির্ধারণ করেন;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিটি ব্যতিক্রম যুক্তিসহ নথিভুক্ত ও চ্যালেঞ্জযোগ্য;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): বিধিনিষেধ সময়সীমাবদ্ধ ও নিরীক্ষাযোগ্য;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): সংবেদনশীল সত্তারা তাঁদের তথ্য কে পাবে তা নির্ধারণ করেন;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিটি ব্যতিক্রম যুক্তিসহ নথিভুক্ত ও চ্যালেঞ্জযোগ্য;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): বিধিনিষেধ সময়সীমাবদ্ধ ও নিরীক্ষাযোগ্য;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইল উভয় লক্ষ্য পূরণে কাজ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সংবেদনশীল সত্তারা তথ্য প্রকাশ ও প্রভাবিত করা থেকে সুরক্ষিত;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): নিরাপত্তাসংবেদনশীল উপাদান ব্যবস্থাকে আক্রমণের মুখে ফেলে না;

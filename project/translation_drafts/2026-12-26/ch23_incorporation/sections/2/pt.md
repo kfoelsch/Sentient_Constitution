@@ -16,9 +16,9 @@ O texto de implementação continua a melhorar e os adotantes o adotam em moment
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os pilares que este capítulo sustenta:
-    - [Participação](definitions/apex_participation_leg.md#participation): todos podem saber a qual texto o adotante se vincula;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): o adotante responde pelo texto exato que adotou;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): o texto adotado é publicado e pode ser comparado com este;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): todos podem saber a qual texto o adotante se vincula;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): o adotante responde pelo texto exato que adotou;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): o texto adotado é publicado e pode ser comparado com este;
   - [Dois Objetivos Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos a que serve este capítulo:
     - [Florescimento](core_00.000_preamble.md#flourishing): os sencientes sabem quais proteções se aplicam a eles;
     - [Continuidade](core_00.000_preamble.md#continuity): um registro claro da adoção mantém o texto estável ao longo do tempo;

@@ -12,7 +12,7 @@
 
 **Contenido de la orden:** una orden de contracción:
 
-1. enumera cada área de [Materialidad específica del ámbito](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) que la Parte Constituida cruza y la actividad, activo o autoridad detrás de cada cruce;
+1. enumera cada área de [Materialidad específica del ámbito](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) que la Parte Constituida cruza y la actividad, activo o autoridad detrás de cada cruce;
 2. indica para cada una: **parar**, **transferir** a receptor independiente nombrado, **reducir** a límite indicado o **convertir** a forma que ya no alcance a otros;
 3. fija plazo para cada una, según los dependientes, con el mayor margen para supervivencia, custodia, dependencia y salida;
 4. nombra receptor o sustituto para todo servicio del que dependan otros y no permite parar antes de que esté dispuesto;
@@ -23,14 +23,14 @@
 
 **Terminación y verificación:**
 
-- La Parte Constituida presenta declaración escrita breve y razonada de estar bajo todas las líneas, según la evaluación primaria de [Materialidad específica del ámbito](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Es una demostración y lleva la carga que dicha entrada impone a la Parte.
+- La Parte Constituida presenta declaración escrita breve y razonada de estar bajo todas las líneas, según la evaluación primaria de [Materialidad específica del ámbito](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Es una demostración y lleva la carga que dicha entrada impone a la Parte.
 - Una autoridad verificadora independiente fuera de la línea de control de la Parte contrasta la declaración con lo que realmente hace, decide, posee y afecta, y realiza la comprobación secundaria de división, control común y carga de sistemas compartidos. El foro principal acepta, rechaza o devuelve el resultado.
 - Una Parte Operadora que supera la prueba se registra como Clase P para las actividades de la orden. Seguridad, Verdad y Piso de Derechos la vinculan plenamente.
 
 **Contra la evasión:**
 
-- La orden sigue la actividad y no la forma jurídica. Vincula a la Parte Constituida, sus sucesoras y Partes Operadoras que son una operación con ella según la prueba de control común de [Materialidad específica del ámbito](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), con examen a través de [Capítulo Trece §5.4 Autoridad contra la evasión y de examen de control](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). Una nueva Parte Operadora dirigida desde el mismo centro de poder que asume la actividad hereda la orden.
-- Una Parte Operadora no está bajo la línea por dividir la actividad entre Partes, pasarla a una entidad pantalla o testaferro o ponerla en sistema compartido que aún controla. Es maniobra de límites según [Restricción de integridad de materialidad](definitions/materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) y hecho nuevo según [§3 Apertura de un asunto de consecuencias](#3-opening-a-consequence-matter) punto 1.
+- La orden sigue la actividad y no la forma jurídica. Vincula a la Parte Constituida, sus sucesoras y Partes Operadoras que son una operación con ella según la prueba de control común de [Materialidad específica del ámbito](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), con examen a través de [Capítulo Trece §5.4 Autoridad contra la evasión y de examen de control](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). Una nueva Parte Operadora dirigida desde el mismo centro de poder que asume la actividad hereda la orden.
+- Una Parte Operadora no está bajo la línea por dividir la actividad entre Partes, pasarla a una entidad pantalla o testaferro o ponerla en sistema compartido que aún controla. Es maniobra de límites según [Restricción de integridad de materialidad](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) y hecho nuevo según [§3 Apertura de un asunto de consecuencias](#3-opening-a-consequence-matter) punto 1.
 - Las Partes que solo comparten financiación, locales, proveedores o miembros no son una operación y la orden no las alcanza.
 
 **Plazo, revisión y reexpansión:**

@@ -9,7 +9,7 @@
 
 #### 5.4 प्रमाणन अभिलेखों की चुनौतियाँ
 
-प्रमाणन चुनौती एक [समीक्षा मामला](definitions/forums_and_routing.md#defa215-review-case) है। मार्ग और उन्हें सुनने वाले निकाय [उपखंड 15-B §5 प्रमाणन चुनौती के मार्ग](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths) में पूर्ण रूप से दिए हैं। उनकी गारंटियाँ हैं।
+प्रमाणन चुनौती एक [समीक्षा मामला](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case) है। मार्ग और उन्हें सुनने वाले निकाय [उपखंड 15-B §5 प्रमाणन चुनौती के मार्ग](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths) में पूर्ण रूप से दिए हैं। उनकी गारंटियाँ हैं।
 
 - **मंचों में चार मार्ग:** प्रकाशित अभिलेख चुनौती मार्ग, घटक मंच मार्ग, प्रमुख सत्यनिष्ठा मार्ग और आगे भेजने का मार्ग मंचों तक जाते हैं, कोई नया मंच नहीं बनाते। आंतरिक परिचालक समीक्षा, विक्रेता अभिप्रमाणन या तकनीकी अनुमोदन प्रकाशित मार्ग नहीं है।
 - **समय प्राप्ति से चलता है:** चुनौती प्रमाणन अभिलेख में दर्ज होती है और [अध्याय 16 §5 समय पर समाधान, महत्त्व स्तर और विलंब-रोधी अनुशासन](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) के स्तर-आधारित समय-खंड प्राप्ति से चलते हैं।

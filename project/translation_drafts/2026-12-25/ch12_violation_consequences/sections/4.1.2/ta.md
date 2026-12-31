@@ -29,7 +29,7 @@
   - மீள்நிகழ்வு;
   - அலட்சியம்;
   - கடமை;
-  - [எதிர்க்கும் கடமை](definitions/capture_and_resistance.md#defa-i2-duty-to-resist); அல்லது
+  - [எதிர்க்கும் கடமை](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist); அல்லது
   - தவிர்ப்பு.
 - **தன்மை செய்யக்கூடியவை**
   - தனியாகச் சரிபார்க்கப்பட்டால் மட்டுமே அது வரம்பு, ஆய்வு, பாதுகாப்புகள், மறுஆய்வை வடிவமைக்கலாம்.

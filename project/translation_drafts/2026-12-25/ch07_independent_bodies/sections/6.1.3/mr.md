@@ -7,7 +7,7 @@
 
 ##### 6.1.3 एकमार्गी आकडेवारी
 
-[One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) नुसार कोणत्याही स्रोताची माहिती आकडेवारीत येते आणि जिचे वर्णन करते तिच्याविरुद्ध परत जात नाही.
+[One-Way Statistics Rule](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule) नुसार कोणत्याही स्रोताची माहिती आकडेवारीत येते आणि जिचे वर्णन करते तिच्याविरुद्ध परत जात नाही.
 
 - **माहितीचा प्रवाह:**
   - **आत येतो:** उल्लंघनाचे निष्कर्ष, प्रकरणांच्या नोंदी, अंमलबजावणीच्या कृती व घटना अहवालांसह कोणताही स्रोत आकडेवारी, संशोधन किंवा मोजणीत मोजला जाऊ शकतो.

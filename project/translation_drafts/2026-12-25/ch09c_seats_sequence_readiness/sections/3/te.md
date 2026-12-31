@@ -20,20 +20,20 @@
 
 *సరళంగా చెప్పాలంటే, సంస్థ ధ్రువీకరణలో నాలుగు స్థానాలను ఎవరు వహిస్తారు, సంస్థ తన నియంత్రణలో ఒక స్థానాన్ని ఉంచితే ఏమవుతుందో వివరిస్తుంది.*
 
-ఈ విభాగం సంస్థ ధ్రువీకరణలో [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) ఎలా వర్తిస్తుందో చూపుతుంది. ఇది [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) ఈ ప్రక్రియకు కోరే వివరణ కూడా. సంస్థ ధ్రువీకరణ ఒక [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act) కనుక ప్రతి ప్రక్రియలో నాలుగు స్థానాలు ఉంటాయి. ఈ ఫైలు కొత్త స్థానం జోడించదు, ఆరవ అధ్యాయం నియమాలను సడలించదు. [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) కింది మార్పులతో వర్తిస్తుంది.
+ఈ విభాగం సంస్థ ధ్రువీకరణలో [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) ఎలా వర్తిస్తుందో చూపుతుంది. ఇది [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) ఈ ప్రక్రియకు కోరే వివరణ కూడా. సంస్థ ధ్రువీకరణ ఒక [Materially Binding Act](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) కనుక ప్రతి ప్రక్రియలో నాలుగు స్థానాలు ఉంటాయి. ఈ ఫైలు కొత్త స్థానం జోడించదు, ఆరవ అధ్యాయం నియమాలను సడలించదు. [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) కింది మార్పులతో వర్తిస్తుంది.
 
-- **[Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat):** సంస్థ పాలనా అధికారం.
+- **[Initiating Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat):** సంస్థ పాలనా అధికారం.
   - **పాత్ర:** ధ్రువీకరణ కోరుతుంది లేదా సాక్ష్యాలు ఇవ్వాల్సిన ప్రతిపాదకంగా ఉంటుంది.
   - **కారణం వల్ల ప్రారంభమైన ధ్రువీకరణ ప్రక్రియ:** నాయకత్వ ఫోరం ఆదేశంతో ప్రారంభమవుతుంది, పాలనా అధికారం ప్రతిపాదకంగానే ఉంటుంది.
-- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** ఫలితానికి నాయకత్వ ఫోరం, తమ నిర్ధారణలకు ప్రతి అంశపు అధికారులు, [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) మరియు పదిహేనవ అధ్యాయం ప్రకారం నియమితులవుతారు.
-  - **స్థానం కేటాయింపు:** [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ఈ స్థానాన్ని కేటాయించదు.
+- **[Verify-or-Authorize Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat):** ఫలితానికి నాయకత్వ ఫోరం, తమ నిర్ధారణలకు ప్రతి అంశపు అధికారులు, [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) మరియు పదిహేనవ అధ్యాయం ప్రకారం నియమితులవుతారు.
+  - **స్థానం కేటాయింపు:** [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) ఈ స్థానాన్ని కేటాయించదు.
   - **సంస్థ చేయలేనివి:** తన ధ్రువీకరణ అధికారిని ఎంచుకోవడం, నియమించడం, తన నియంత్రణలోని మార్గం ద్వారా నిధులివ్వడం లేదా తొలగించడం.
   - **ఎవరు వహించవచ్చు:** సంస్థ కోసం పనిచేసేవారు, దాని యాజమాన్యంలో ఉన్నవారు లేదా దానికి జవాబుదారులు ఈ స్థానాన్ని వహించలేరు. ఫలితం నిర్ణయించే ప్రయోజనం ఎవరికీ ఉండకూడదు.
   - **వ్యవస్థలు:** వ్యవస్థ ధ్రువీకరణకూ ఇదే నియమం వర్తిస్తుంది ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification), *నిర్వాహకుడి వెలుపల*).
-- **[Record Seat](definitions/governance_architecture.md#defa-s37-record-seat):** సంస్థ చార్టరులోని చార్టర్ పాత్రల పటం కేటాయించే కార్యాలయం.
+- **[Record Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat):** సంస్థ చార్టరులోని చార్టర్ పాత్రల పటం కేటాయించే కార్యాలయం.
   - **పాత్ర:** సంస్థ ధ్రువీకరణ రికార్డును తెరుస్తుంది, సవరిస్తుంది, భద్రపరుస్తుంది, ప్రచురిస్తుంది.
-  - **స్థానం:** సంస్థ [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) వెలుపల ఉంటుంది.
-- **[Contest Seat](definitions/governance_architecture.md#defa-s31-contest-seat):** సమర్థ సమీక్ష లేదా ప్రత్యామ్నాయ ఫోరంతో ప్రచురిత రికార్డును సవాలు చేసే మార్గం.
+  - **స్థానం:** సంస్థ [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) వెలుపల ఉంటుంది.
+- **[Contest Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat):** సమర్థ సమీక్ష లేదా ప్రత్యామ్నాయ ఫోరంతో ప్రచురిత రికార్డును సవాలు చేసే మార్గం.
   - **స్థానం:** అదే విధంగా అదే రేఖ వెలుపల కేటాయిస్తారు.
 
 **స్వీయ కేటాయింపు.** సంస్థ తన ధ్రువీకరణలో రికార్డు, సవాలు స్థానాలను కేటాయించే పటాన్ని ప్రచురిస్తుంది.

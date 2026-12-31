@@ -7,4 +7,4 @@
 
 #### 6.6 Custodia de registros de legitimación
 
-Lo que el mapa debe declarar depende del tipo de [Registro de legitimación](definitions/standing.md#defa312-standing-record), porque cada tipo enfrenta conflictos de interés distintos (10-B §7, Custodia de registros y autoridad de apertura, *Dos tipos de registros de legitimación según el sujeto*). El Capítulo Diez aplica el piso de cuatro puestos a los propios registros. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)
+Lo que el mapa debe declarar depende del tipo de [Registro de legitimación](definitions/subcore_03.accountability_standing.md#defa312-standing-record), porque cada tipo enfrenta conflictos de interés distintos (10-B §7, Custodia de registros y autoridad de apertura, *Dos tipos de registros de legitimación según el sujeto*). El Capítulo Diez aplica el piso de cuatro puestos a los propios registros. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)

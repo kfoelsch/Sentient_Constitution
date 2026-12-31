@@ -10,7 +10,7 @@
 
 *Em termos simples, cada adotante publica quem ouve cada recurso. Questões constitucionais vão aos foros Constitucionais e erro constitucional manifesto de decisão de foro Constitucional vai a painel separado que corrige apenas esse erro.*
 
-Esta seção define quem revisa decisão de foro. As [ordens vinculantes](definitions/accountability_and_redress.md#defa-s14-binding-order) que o órgão revisor pode emitir e os registros de recurso e revisão secundária estão em **CF-15.420 §4.5** (*Resultados de recurso, reparações e registros de casos de foro revisáveis*).
+Esta seção define quem revisa decisão de foro. As [ordens vinculantes](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) que o órgão revisor pode emitir e os registros de recurso e revisão secundária estão em **CF-15.420 §4.5** (*Resultados de recurso, reparações e registros de casos de foro revisáveis*).
 
 **Atribuição do órgão revisor.** Documentos de adoção devem publicar qual órgão ouve cada recurso, revisão secundária, revisão emergencial e revisão por erro constitucional manifesto. A atribuição identifica o revisor por família de foro, tipo de painel, método de nomeação ou seleção e salvaguardas de independência. Salvo regra constitucional mais específica:
 

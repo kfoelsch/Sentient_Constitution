@@ -16,9 +16,9 @@
 
 - المقدمة:
 - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): أضلاع هذا الفصل:
-- [المشاركة](definitions/apex_participation_leg.md#participation): يختار أصحاب الحس مجالسهم ويمكنهم طرح الأسئلة للاقتراع ورؤية كل صوت؛
-- [المساءلة](definitions/apex_accountability_leg.md#accountability): يسأل الأعضاء والتنفيذيون عن أفعالهم في كل سجل إجراء ويمكن استبدالهم؛
-- [الرقابة](definitions/apex_oversight_leg.md#oversight): تسائل المجالس السلطة التنفيذية وتعزلها وتراجع المنتديات كل إجراء للمجلس؛
+- [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يختار أصحاب الحس مجالسهم ويمكنهم طرح الأسئلة للاقتراع ورؤية كل صوت؛
+- [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يسأل الأعضاء والتنفيذيون عن أفعالهم في كل سجل إجراء ويمكن استبدالهم؛
+- [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): تسائل المجالس السلطة التنفيذية وتعزلها وتراجع المنتديات كل إجراء للمجلس؛
 - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): يخدم الفصل الغايتين:
 - [الازدهار](core_00.000_preamble.md#flourishing): توضع القواعد العامة والميزانيات قريباً من المجتمعات التي تعيش في ظلها؛
 - [الاستمرارية](core_00.000_preamble.md#continuity): تنتهي الطوارئ المحددة الأنواع في وقتها وتستأنف الانتخابات، فيبقى الحكم الذاتي بعد الأزمات؛

@@ -22,7 +22,7 @@
 
 期限按以下方式适用：
 
-- **答复期限：**章程方须在相应 Tier 的 [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)受理目标内答复，自请求之日起计算。答复可为发布章程、告知计划发布日期、指明已发布的章程，或说明其活动低于所有[领域特定实质性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)界线，并提供该入口要求的书面说明。
+- **答复期限：**章程方须在相应 Tier 的 [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)受理目标内答复，自请求之日起计算。答复可为发布章程、告知计划发布日期、指明已发布的章程，或说明其活动低于所有[领域特定实质性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)界线，并提供该入口要求的书面说明。
 - **解决期限：**章程及与其相应的成立审查声明（[Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)）须在 [S15-B §7](#7-formation-check-office-holder-standing-and-authenticity)相应 Tier 的最终上限内提交，自请求之日起计算。尚无独立席位的章程方按该节规定，以声明形式连同证据提交。
 - **运营方声称其活动未达界线：**该请求同时构成该条目*挑战途径*所规定的分类挑战：
   - **期限继续计算：**挑战待决期间，解决期限仍继续计算。
@@ -35,4 +35,4 @@
   - **新证据：**出现有关越界的新证据。
 
 请求若表明发生上述任一情形，就不是重复请求，而是单独处理的新请求；其答复和解决期限自各自请求日计算，先前答复、认定和期限均不能替代或改变新请求的处理。
-- **此期间的范围：**缺少章程不意味着章程方没有边界。在章程发布前，适用其实际[系统边界](definitions/systems_institutions_charters.md#defc-s99-system-boundaries)及其类别；认证机构或论坛可依据观察到的实际运行重建范围。
+- **此期间的范围：**缺少章程不意味着章程方没有边界。在章程发布前，适用其实际[系统边界](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s99-system-boundaries)及其类别；认证机构或论坛可依据观察到的实际运行重建范围。

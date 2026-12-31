@@ -12,7 +12,7 @@
 Une décision contestée de ne pas poursuivre ou appliquer au titre de [§6.2 Refus d’application, suppression ou absence de poursuites](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) ne peut constitutionnellement fermer aucune des voies suivantes :
 - **Enquête et preuves :**
   - enquête indépendante ;
-  - [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - signalement protégé ;
 - **Audit et qualité pour agir :**
   - audit ;

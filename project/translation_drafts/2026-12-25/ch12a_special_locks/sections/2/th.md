@@ -25,9 +25,9 @@
 
 - อารัมภบท:
   - [หลักสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): หลักที่ไฟล์นี้รองรับ
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability): แต่ละข้อใช้เฉพาะข้อวินิจฉัยละเมิดยืนยันและระบุสิ่งที่ทำให้ยกเลิกได้
-    - [กำกับดูแล](definitions/apex_oversight_leg.md#oversight): ทบทวนแต่ละข้อภายนอกองค์กรที่คุ้มครองความเที่ยงตรง
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ไม่มีข้อใดปิดการพูด การรับฟัง หรือช่องทางโต้แย้งและเยียวยา
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): แต่ละข้อใช้เฉพาะข้อวินิจฉัยละเมิดยืนยันและระบุสิ่งที่ทำให้ยกเลิกได้
+    - [กำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): ทบทวนแต่ละข้อภายนอกองค์กรที่คุ้มครองความเที่ยงตรง
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): ไม่มีข้อใดปิดการพูด การรับฟัง หรือช่องทางโต้แย้งและเยียวยา
   - [จุดมุ่งหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่ไฟล์นี้รับใช้
     - [ความงอกงาม](core_00.000_preamble.md#flourishing): คุ้มครองผู้พึ่งพา ผู้มีส่วนได้เสีย และสาธารณะจากความเสียหายซ้ำ
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): เปลี่ยนชื่อหรือใช้ตัวแทนเพื่อเอาชนะเวที การรับรอง หรือคำสั่งยุบไม่ได้

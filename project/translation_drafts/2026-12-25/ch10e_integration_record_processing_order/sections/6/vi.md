@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
 - Liên kết thượng nguồn: [Tiểu lõi 10-F Tích hợp Địa vị](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
-- Đọc cùng: [Bảo toàn Bằng chứng](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- Đọc cùng: [Bảo toàn Bằng chứng](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 
 </details>
 

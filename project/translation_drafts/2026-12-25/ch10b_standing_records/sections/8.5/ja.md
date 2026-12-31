@@ -11,9 +11,9 @@
 
 地位記録は最初に保管したシステムより長く存続し、対象の有感主体には自ら持てることに利害がある。
 
-- **高いスロットの記録は必須記録である。** 貢献軸または違反軸のスロット5以上の記録（[Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)）は[Essential Record](definitions/forums_and_routing.md#defa24-essential-record)である。
+- **高いスロットの記録は必須記録である。** 貢献軸または違反軸のスロット5以上の記録（[Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)）は[Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)である。
   - **時期。** 保管者はスロット5以上にある各版について、最初にそのスロットを割り当てた版から物理バックアップを手配する（[§6.4 版管理](#64-versioning)）。システムが規則により行い、別の依頼は不要である。
-  - **場所。** [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)に基づく必須記録の物理バックアップとして、異なる地域の少なくとも三つの別の場所で、異なる保管者が保管する。記録保管者も対象者または保管者の[Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)内の者も保管しない（[§7.4 自己保管の禁止](#74-no-self-custody)）。
+  - **場所。** [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)に基づく必須記録の物理バックアップとして、異なる地域の少なくとも三つの別の場所で、異なる保管者が保管する。記録保管者も対象者または保管者の[Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)内の者も保管しない（[§7.4 自己保管の禁止](#74-no-self-custody)）。
   - **変わらないこと。** 保管者は引き続き[§7.3 記録保管者](#73-record-custodian)に基づき運用中の記録を持つ。別の場所に置くのはバックアップだけである。
 - **依頼による認証済みコピー。** 誰でも、どのスロットでも、自分についての各記録の認証済み物理コピーを保管者に求められる。
   - **コピーと費用。**

@@ -21,10 +21,10 @@ Um depósito no registrador errado é encaminhado e conserva a data. Não é rec
 
 **O que faz um registrador:**
 - Recebe a Carta com seu Mapa de Funções e declaração da verificação de formação e registra versão e data de depósito. Qualquer um pode depositar, inclusive Parte Operadora Classe P que escolha publicar.
-- Verifica apenas completude segundo o mínimo de [Capítulo Cinco §5 O que as Cartas do Sistema e Institucionais devem declarar](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state): cada item está presente, cada [Referência de Carta](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) resolve e quem deposita é a autoridade governante ou age por ela.
+- Verifica apenas completude segundo o mínimo de [Capítulo Cinco §5 O que as Cartas do Sistema e Institucionais devem declarar](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state): cada item está presente, cada [Referência de Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) resolve e quem deposita é a autoridade governante ou age por ela.
 - Dá recibo datado que indica completude ou lista o que falta.
 - Mantém registro público de depósitos, versões, emendas e datas de revisão. Os dois tipos compartilham um formato.
-- Recebe pedido sob [Capítulo Cinco §3.6 Se faltar uma Carta do Sistema ou Institucional](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) e relato interno de cruzamento sob [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) e os passa à triagem sob **CF-15.415 §4** (*Órgão de Triagem de Entrada*) sem julgar.
+- Recebe pedido sob [Capítulo Cinco §3.6 Se faltar uma Carta do Sistema ou Institucional](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) e relato interno de cruzamento sob [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) e os passa à triagem sob **CF-15.415 §4** (*Órgão de Triagem de Entrada*) sem julgar.
 
 **O que não faz:**
 - Não concede nem nega permissão para formar ou operar.

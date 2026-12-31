@@ -5,15 +5,15 @@
 <summary><strong><span style="color: #2563eb;">トレース</span></strong></summary>
 
 - 上位原則：第2章「原則」[§5 真実](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)、[§6 信頼](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity)、および[§12.2 認識論的開示の制約](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints)。
-- あわせて読む箇所：第3章の[信頼](definitions/stewardship_and_trust.md#defc41-trust)および[信頼性](definitions/stewardship_and_trust.md#defc43-trustworthiness)。不当な信頼に当たるものと、信頼性の評価方法を定める。
+- あわせて読む箇所：第3章の[信頼](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust)および[信頼性](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness)。不当な信頼に当たるものと、信頼性の評価方法を定める。
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義（O · M · A · C）</span></strong></summary>
 
-- [信頼](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [信頼性](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [真実（憲法上の制約）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [信頼](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [信頼性](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [真実（憲法上の制約）](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

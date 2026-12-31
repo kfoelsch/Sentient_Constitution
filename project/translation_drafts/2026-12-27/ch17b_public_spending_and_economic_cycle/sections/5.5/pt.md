@@ -10,5 +10,5 @@
 
 A despesa ajustável segue os indicadores, salvo decisão diferente da assembleia para uma rubrica específica.
 
-- **Por voto aberto:** a assembleia decide por voto publicado com razões, custo e data final não posterior ao encerramento do [ciclo de financiamento](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle).
+- **Por voto aberto:** a assembleia decide por voto publicado com razões, custo e data final não posterior ao encerramento do [ciclo de financiamento](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle).
 - **Nunca os essenciais:** nenhum voto deste parágrafo transfere um essencial para outro grupo.

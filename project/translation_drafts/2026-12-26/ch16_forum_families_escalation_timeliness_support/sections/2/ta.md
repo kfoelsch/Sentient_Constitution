@@ -16,10 +16,10 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பு நான்மம்](core_00.000_preamble.md#constitutional-tetrad): இவ்வத்தியாயம் தாங்கும் கூறுகள்:
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): உணர்வுள்ளவர் சரியான நிபுணத்துவமுள்ள மன்றத்தை அடையலாம்;
-    - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability): கடினக் கேள்விகள் பதிலளிக்க வேண்டிய மன்றத்துக்கு அனுப்பப்படுகின்றன;
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): ஆதரவும் மேலனுப்புதலும் மன்றங்களை நேர்மையாகவும் திறனுடனும் வைக்கின்றன;
-    - [நேரக் கடைப்பிடிப்பு](definitions/apex_timeliness_leg.md#timeliness): காலவரம்புகள் முடிவுகள் நேரத்தில் வருவதை உறுதிசெய்கின்றன;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): உணர்வுள்ளவர் சரியான நிபுணத்துவமுள்ள மன்றத்தை அடையலாம்;
+    - [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability): கடினக் கேள்விகள் பதிலளிக்க வேண்டிய மன்றத்துக்கு அனுப்பப்படுகின்றன;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): ஆதரவும் மேலனுப்புதலும் மன்றங்களை நேர்மையாகவும் திறனுடனும் வைக்கின்றன;
+    - [நேரக் கடைப்பிடிப்பு](definitions/subcore_03.apex_timeliness_leg.md#timeliness): காலவரம்புகள் முடிவுகள் நேரத்தில் வருவதை உறுதிசெய்கின்றன;
   - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இவ்வத்தியாயம் சேவை செய்யும் இரு நோக்கங்கள்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): உணர்வுள்ளோர் நம்பக்கூடிய முடிவுகளைப் பெறுகின்றனர்;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): வழக்குகளும் கேள்விகளும் மாறும்போதும் மன்றங்கள் திறனுடன் இருக்கின்றன;

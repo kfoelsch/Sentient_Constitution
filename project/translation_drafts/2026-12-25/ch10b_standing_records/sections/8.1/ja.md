@@ -20,7 +20,7 @@
 
 **陳述の評価方法**
 
-- **誠実さと正確さ。** 反対の兆候がなければ検証権者は陳述が[Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith)でなされたと読むが、誠実さは率直さに関わり、正確さは[Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)に基づく裏付けで確立する。
+- **誠実さと正確さ。** 反対の兆候がなければ検証権者は陳述が[Good Faith](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)でなされたと読むが、誠実さは率直さに関わり、正確さは[Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)に基づく裏付けで確立する。
 - **裏付けられた陳述。** 同時期のログ、旧版、監査、独立検証と一致する陳述は、それらの資料の重みを持つ。
 - **単独の陳述。** 単独の陳述は自己申告的な証言であり、それだけでは立証責任を満たさない。請求者、対象者、異議申立人またはその支配系統内の部局の陳述は、この目的上、自己証明である。
 - **欠落を説明する陳述。** なぜ記録をそのままにしたかを説明する陳述、例えば未検証だったため省いたという説明は、当時の記録の状態と未検証事項の証拠である。省かれた事実がその後検証されたかは、検証席が現在の資料で判断する。

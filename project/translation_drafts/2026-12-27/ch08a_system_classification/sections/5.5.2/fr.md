@@ -21,9 +21,9 @@ La Classe P présente deux configurations typiques : unité privée et activité
       - l’usage reste ordinaire et non perturbateur
       - il n’introduit aucun risque, charge ou dépendance externe non négligeable
       - il ne dépasse pas substantiellement les limites privées
-- **Configuration communautaire ordinaire :** un groupe qui donne, crée, enseigne, prend soin, accueille ou partage, où nul n’est tenu d’accepter, qui ne contrôle l’accès de personne à ce dont il a besoin et dont l’activité reste sous toute ligne de [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (un cercle de couture qui offre des courtepointes aux réfugiés nouvellement arrivés)
+- **Configuration communautaire ordinaire :** un groupe qui donne, crée, enseigne, prend soin, accueille ou partage, où nul n’est tenu d’accepter, qui ne contrôle l’accès de personne à ce dont il a besoin et dont l’activité reste sous toute ligne de [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (un cercle de couture qui offre des courtepointes aux réfugiés nouvellement arrivés)
 
 La portée du confinement dépend de la configuration :
 
 - **Unité privée :** le confinement inclut les dimensions informationnelles et comportementales afin que résultats, données ou effets ne se propagent pas indirectement à des systèmes plus larges
-- **Activité communautaire ordinaire :** une activité sous toute ligne de [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) n’est pas soumise à ce test de confinement
+- **Activité communautaire ordinaire :** une activité sous toute ligne de [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) n’est pas soumise à ce test de confinement

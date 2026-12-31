@@ -15,8 +15,8 @@
 
 - 序言:
   - [宪法四元](core_00.000_preamble.md#constitutional-tetrad) — 本章涉及的要素:
-    - [问责](definitions/apex_accountability_leg.md#accountability): 独立机构官员仍须对职权使用负责;
-    - [监督](definitions/apex_oversight_leg.md#oversight): 不受压力的机构能够检查掌权者;
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability): 独立机构官员仍须对职权使用负责;
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight): 不受压力的机构能够检查掌权者;
   - [两项宪法宗旨](core_00.000_preamble.md#two-constitutional-aims) — 本章服务的两项目标:
     - [繁盛](core_00.000_preamble.md#flourishing): 有感知存在获得可依赖的诚实结论和健全货币;
     - [延续](core_00.000_preamble.md#continuity): 独立性使公共职能在权力更替时持续;

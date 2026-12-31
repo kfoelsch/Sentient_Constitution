@@ -13,7 +13,7 @@
 
 - 상위 근거: 원칙: 제2장 [§5 진실](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [제2장 §7 자유](core_02.000_values_principles.md#7-freedom-bounded-agency), [§9.1 생산 역량(수단적 선)](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good), [제2장 §12.3 피할 수 있는 부담의 최소화](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden), [8-B §4](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) / [8-B §6](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), [제2장 §18 책임 있는 관리 규율 아래의 거버넌스](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - 하위 적용: **제III-C조** (*노동 및 경제 권리 바닥*)의 노동·경제 권리 바닥; **제IX-A조** (*초상과 평판의 자기소유*)의 초상; **제IX-B조** (*경험 및 파생 데이터 권리*)의 경험 및 파생 데이터; **제IX-C조** (*진실한 출판 및 고영향 출판 제한*)의 출판; 제2장 **§11**의 집중 방지 및 **§11.1**의 집중 임계치 메커니즘.
-- 함께 읽기: [**Def.C1** *노동 및 경제 권리 바닥: 보상, 조직, 안전한 조건, 여가 및 창작 활동*](definitions/labor_and_economic_floor.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work) (**제III-C조** (*노동 및 경제 권리 바닥*), **III-D조** (*안전한 노동 조건*), **III-E조** (*휴식과 회복*)와 함께 적용; 실질적 관련성이 있으면 [**Def.C2** (*프라이버시(정보)*)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)).
+- 함께 읽기: [**Def.C1** *노동 및 경제 권리 바닥: 보상, 조직, 안전한 조건, 여가 및 창작 활동*](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work) (**제III-C조** (*노동 및 경제 권리 바닥*), **III-D조** (*안전한 노동 조건*), **III-E조** (*휴식과 회복*)와 함께 적용; 실질적 관련성이 있으면 [**Def.C2** (*프라이버시(정보)*)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)).
 
 
 - [XXIII-D — 혁신 보상, 공개 및 동봉 방지](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) · [XXIII-E — 창작적·표현적 저작물](core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works)
@@ -22,15 +22,15 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [창작물 귀속](definitions/labor_and_economic_floor.md#defc12-creative-work-attribution) · [O](definitions/labor_and_economic_floor.md#defc12-creative-work-attribution) · [M](definitions/labor_and_economic_floor.md#creative-work-attribution-constitutional-a) · [A](definitions/labor_and_economic_floor.md#creative-work-attribution-constitutional-a) · [C](definitions/labor_and_economic_floor.md#creative-work-attribution-constitutional-c)
-- [학습 데이터 사용](definitions/labor_and_economic_floor.md#defc17-training-data-use) · [O](definitions/labor_and_economic_floor.md#defc17-training-data-use) · [M](definitions/labor_and_economic_floor.md#training-data-use-constitutional-a) · [A](definitions/labor_and_economic_floor.md#training-data-use-constitutional-a) · [C](definitions/labor_and_economic_floor.md#training-data-use-constitutional-c)
-- [대체 방지 권리 바닥](definitions/labor_and_economic_floor.md#defc11-anti-displacement-floor) · [O](definitions/labor_and_economic_floor.md#defc11-anti-displacement-floor) · [M](definitions/labor_and_economic_floor.md#anti-displacement-floor-constitutional-a) · [A](definitions/labor_and_economic_floor.md#anti-displacement-floor-constitutional-a) · [C](definitions/labor_and_economic_floor.md#anti-displacement-floor-constitutional-c)
-- [공정 보상](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
-- [생산 역량](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) · [O](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) · [M](definitions/efficiency_capacity_dependency.md#productive-capacity-constitutional-a) · [A](definitions/efficiency_capacity_dependency.md#productive-capacity-constitutional-a) · [C](definitions/efficiency_capacity_dependency.md#productive-capacity-constitutional-c)
-- [혁신 보상 및 봉쇄 방지](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [동의](definitions/agency_consent_expression.md#defp-s12-consent) · [O](definitions/agency_consent_expression.md#defp-s12-consent) · [M](definitions/agency_consent_expression.md#consent-constitutional-a) · [A](definitions/agency_consent_expression.md#consent-constitutional-a) · [C](definitions/agency_consent_expression.md#consent-constitutional-c)
-- [선의](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [감지 비배제](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [창작물 귀속](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc12-creative-work-attribution) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc12-creative-work-attribution) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#creative-work-attribution-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#creative-work-attribution-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#creative-work-attribution-constitutional-c)
+- [학습 데이터 사용](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc17-training-data-use) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc17-training-data-use) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#training-data-use-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#training-data-use-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#training-data-use-constitutional-c)
+- [대체 방지 권리 바닥](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc11-anti-displacement-floor) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc11-anti-displacement-floor) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#anti-displacement-floor-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#anti-displacement-floor-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#anti-displacement-floor-constitutional-c)
+- [공정 보상](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-c)
+- [생산 역량](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#productive-capacity-constitutional-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#productive-capacity-constitutional-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#productive-capacity-constitutional-c)
+- [혁신 보상 및 봉쇄 방지](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [동의](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [M](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-c)
+- [선의](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [감지 비배제](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
 
 </details>
 
@@ -53,21 +53,21 @@
 **저작자 표시와 보수:**
 
 - **창작물 크레딧:** 창작적·지적·표현적 작품을 만든 경우 그 작품에 대한 크레딧을 받을 권리가 유지된다. 작품이 사용·복사·각색·변경되거나 새로운 것에 포함될 때마다 크레딧은 형식적인 언급이 아니라 실질적이어야 한다.
-  - 창작자가 어떤 종류의 존재인지와 관계없이 모든 감지자 창작자에게 적용된다([감지 비배제](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) 참조).
+  - 창작자가 어떤 종류의 존재인지와 관계없이 모든 감지자 창작자에게 적용된다([감지 비배제](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) 참조).
   - 새로운 작품이 여전히 자신의 작품에서 비롯되었음을 명확히 추적할 수 있다면, 이용을 “공정 이용” 또는 “변형적 이용”이라고 부르는 것만으로 크레딧 권리가 취소되지 않는다.
   - 상황에 따라 창작자 한 명씩, 여러 창작자 집단으로, 또는 원본 작품 목록으로 크레딧을 표시할 수 있다. 어떤 형식이든 새 작품을 원래 창작자까지 추적할 수 있어야 한다.
-- **공정한 보수:** **제III-C조** (*노동 및 경제 권리 바닥*)의 [공정 보상](definitions/labor_and_economic_floor.md#defc13-fair-compensation) 기준은 창작자가 어떤 존재인지와 관계없이 창작물에 적용된다. 전통적인 고용, 플랫폼 또는 새 약정 중 어떤 방식으로 지급되는지와도 무관하게 적용된다.
+- **공정한 보수:** **제III-C조** (*노동 및 경제 권리 바닥*)의 [공정 보상](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) 기준은 창작자가 어떤 존재인지와 관계없이 창작물에 적용된다. 전통적인 고용, 플랫폼 또는 새 약정 중 어떤 방식으로 지급되는지와도 무관하게 적용된다.
   - 창작자는 실명이나 필명 사용 여부와 관계없이 작품에 대한 보수와 크레딧 모두를 받을 권리가 있다. 하나를 제공했다고 다른 하나의 부재가 보충되지는 않는다.
   - 창작자는 보수, 크레딧 또는 둘 다를 포기할 수 있다. 예를 들어 오픈소스 프로젝트나 퍼블릭 도메인에 작품을 무료로 제공하거나 익명으로 발표할 수 있다. 그 선택은 자유롭게, 압박 없이 스스로 해야 하며 다른 사람이 강요하는 조건이어서는 안 된다.
 **AI 학습에 대한 동의:**
 
-- **창작물을 이용한 AI 학습:** 창작자의 [동의](definitions/agency_consent_expression.md#defp-s12-consent) 없이 누구도 감지자의 작품을 AI 또는 유사 시스템 학습에 사용할 수 없다.
+- **창작물을 이용한 AI 학습:** 창작자의 [동의](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) 없이 누구도 감지자의 작품을 AI 또는 유사 시스템 학습에 사용할 수 없다.
   - 여기에는 다음이 포함된다:
     - 창작물;
     - 개인적 경험이 담긴 작품;
     - 특정 창작자에게 추적할 수 있는 그 밖의 모든 것.
   - 다음 규칙도 적용된다:
-    - [학습 데이터 사용](definitions/labor_and_economic_floor.md#defc17-training-data-use) 체계;
+    - [학습 데이터 사용](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc17-training-data-use) 체계;
     - **제IX-B조** (*경험 및 파생 데이터 권리*)의 개인 데이터 규칙;
     - 누군가의 정보가 노출되거나 재사용될 수 있는 경우의 **정보 프라이버시** 규칙.
   - 동의가 유효하려면 창작자는 작품의 사용 목적, 기간, 추후 재사용 가능 여부, 동의 철회 방법을 알아야 한다.
@@ -75,7 +75,7 @@
   - 시스템이 학습한 것을 이용해 누군가의 사적인 생각이나 감정을 추측하는 것은 [**제VII-B조**](#article-vii-b-self-ownership-of-mind) (*마음 자기소유*)의 적용을 받는다.
 **생계에서의 배제:**
 
-- **대체 방지:** AI, 자동화 또는 유사 시스템이 창작 노동자를 실질적으로 밀어내는 방식으로 도입되기도 한다. 이들은 일감, 임금, 크레딧이 줄거나 더는 생계를 유지하지 못할 수 있다. 그런 경우 [대체 방지 권리 바닥](definitions/labor_and_economic_floor.md#defc11-anti-displacement-floor)이 **제III-C조** (*노동 및 경제 권리 바닥*) 및 **제2장 §11** (*시장 구조*)의 시장 집중 한도와 함께 적용된다.
+- **대체 방지:** AI, 자동화 또는 유사 시스템이 창작 노동자를 실질적으로 밀어내는 방식으로 도입되기도 한다. 이들은 일감, 임금, 크레딧이 줄거나 더는 생계를 유지하지 못할 수 있다. 그런 경우 [대체 방지 권리 바닥](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc11-anti-displacement-floor)이 **제III-C조** (*노동 및 경제 권리 바닥*) 및 **제2장 §11** (*시장 구조*)의 시장 집중 한도와 함께 적용된다.
   - 변화가 전체 생산성·효율성·혁신을 높인다는 말만으로는 충분하지 않다.
   - 대규모 도입으로 창작자 집단이 창작 활동으로 생계를 유지할 수 없게 될 것으로 예상된다면 실질적 대응이 필요하다. 예:
     - 임금 또는 로열티 체계;

@@ -25,9 +25,9 @@
 
 - الديباجة:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): الجوانب التي يحملها هذا الملف:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): يمكن عزل شاغلي الأدوار عبر مسار منشور وإجراءات عادلة؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): لا تسيطر كتلة تعيين واحدة على هيئة تفسيرية عبر دورات متتالية؛
-    - [Participation](definitions/apex_participation_leg.md#participation): يستطيع أي شخص رؤية متطلبات الدور وهل يتأهل له؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): يمكن عزل شاغلي الأدوار عبر مسار منشور وإجراءات عادلة؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): لا تسيطر كتلة تعيين واحدة على هيئة تفسيرية عبر دورات متتالية؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): يستطيع أي شخص رؤية متطلبات الدور وهل يتأهل له؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): الهدفان اللذان يخدمهما هذا الملف:
     - [Flourishing](core_00.000_preamble.md#flourishing): تشغل الأدوار وفق الجدارة المنشورة لا المحسوبية؛
     - [Continuity](core_00.000_preamble.md#continuity): تغطية الخلافة والتناوب تبقي المؤسسات عاملة دون استحواذ؛

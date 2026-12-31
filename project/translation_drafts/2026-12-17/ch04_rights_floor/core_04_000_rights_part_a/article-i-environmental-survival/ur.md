@@ -13,7 +13,7 @@
 - ماخذ: اصول, باب 2 · [§3 بنیادی مقصد: فلاح](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) · [§4 حفاظت](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 سچائی](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12 آئینی تصادم کا حل](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§17 امانت کی پابندی کے تحت حکمرانی](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 </details>
 
-<strong><span style="color: #2563eb;">تعریفیں:</span></strong> [ماحولیاتی پیش شرائط](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+<strong><span style="color: #2563eb;">تعریفیں:</span></strong> [ماحولیاتی پیش شرائط](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 
 *دفعہ I سیارے کو ترجیح دینے والی حقوق کی کم از کم سطح ہے۔ زمین کے زندگی کو سہارا دینے والے نظام قائم رہیں تاکہ ہر حساس وجود کے لیے پھلنا پھولنا اور تسلسل ممکن رہے۔*
 
@@ -29,4 +29,4 @@
 - **جوابدہی:** ماحولیاتی نقصان کے ذمہ داروں کو مادی نقصان اور تدارک سے بچنے کی کوششوں کا جواب دینا ہوگا۔
 - **بروقت کارروائی:** کھوج اور تدارک میں۔
 
-باب سوم ان حالات کو [ماحولیاتی پیش شرائط](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) کے تحت بیان کرتا ہے۔ جب یہ تعریف صورت حال سے متعلق ہو تو قابل سراغ ریکارڈ، آزاد تصدیق، مستحکم تعریفوں اور گریز کی روک تھام کے لیے ذیلی مراکز 3-A تا 3-C بھی لاگو ہوتے ہیں۔
+باب سوم ان حالات کو [ماحولیاتی پیش شرائط](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) کے تحت بیان کرتا ہے۔ جب یہ تعریف صورت حال سے متعلق ہو تو قابل سراغ ریکارڈ، آزاد تصدیق، مستحکم تعریفوں اور گریز کی روک تھام کے لیے ذیلی مراکز 3-A تا 3-C بھی لاگو ہوتے ہیں۔

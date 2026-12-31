@@ -14,7 +14,7 @@
 - 상위:
   - [제2장 §17.9 민간 주요 역할](core_02.050_governance_incentive_application.md#179-private-primary-roles)(2.050 §17.9);
   - [제2장 §17.7 공개와 회피](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal)(2.050 §17.7).
-- 함께 읽기: [제2장 §11.1 시장 집중 문턱 기제(채택자 조정 가능)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable)(2.010 §11.1), [주요 역할](definitions/governance_architecture.md#defa-s35-primary-role), [중대한 통제선](definitions/governance_architecture.md#defa-s48-material-control-line).
+- 함께 읽기: [제2장 §11.1 시장 집중 문턱 기제(채택자 조정 가능)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable)(2.010 §11.1), [주요 역할](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role), [중대한 통제선](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
 </details>
 
 <br>

@@ -25,8 +25,8 @@ Ele geçirme, kanıtları manipüle etme ve piyasalar ya da bilgi üzerinde egem
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın kapsadığı unsurlar:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): tekrarlanan saldırı biçimlerine tutarlı yanıt verilir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): inceleyenler aynı örüntüyü aynı biçimde tanır;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): tekrarlanan saldırı biçimlerine tutarlı yanıt verilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): inceleyenler aynı örüntüyü aynı biçimde tanır;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): hissedebilenler aksi halde tekrarlanacak taktiklerden korunur;
     - [Süreklilik](core_00.000_preamble.md#continuity): örüntüleri erken tanımak korumaları aşındırmalarını önler;

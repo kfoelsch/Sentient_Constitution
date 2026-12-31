@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- Baca bersama: [Garis Kendali Material](definitions/governance_architecture.md#defa-s48-material-control-line); [Catatan Status](definitions/standing.md#defa312-standing-record).
+- Baca bersama: [Garis Kendali Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [Catatan Status](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi · Penilaian · Kepatuhan</span></strong></summary>
 
-- [Peta Peran Piagam](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [Piagam Sistem](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [Piagam Institusi](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [Peta Peran Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [Piagam Sistem](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [Piagam Institusi](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *Intinya: Piagam Sistem atau Piagam Institusi adalah tempat nama pemegang kursi dicantumkan. Dokumen itu memuat daftar terbitan tentang pihak yang boleh menduduki tiap kursi untuk tindakan dalam lingkupnya, sehingga suatu pihak tidak dapat memilih pemeriksanya sendiri. Aturan mengenai penempatan kursi yang sah tetap berada di Bab Enam. Penitipan catatan status yang aman bukan daftar terpisah; semuanya tercakup dalam peta yang sama.*
 
-Setiap Piagam Sistem atau Piagam Kelembagaan mempunyai [Peta Peran Piagam](definitions/systems_institutions_charters.md#defc-s92-charter-role-map): daftar yang dipublikasikan mengenai siapa yang memegang setiap kursi. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) mewajibkan setiap pengadopsi yang mengambil tindakan yang mengikat secara material dan menyatakan apa yang harus disebutkan. Bagian ini menjelaskan apa yang dilakukan oleh Piagam Sistem atau Piagam Kelembagaan.
+Setiap Piagam Sistem atau Piagam Kelembagaan mempunyai [Peta Peran Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map): daftar yang dipublikasikan mengenai siapa yang memegang setiap kursi. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) mewajibkan setiap pengadopsi yang mengambil tindakan yang mengikat secara material dan menyatakan apa yang harus disebutkan. Bagian ini menjelaskan apa yang dilakukan oleh Piagam Sistem atau Piagam Kelembagaan.

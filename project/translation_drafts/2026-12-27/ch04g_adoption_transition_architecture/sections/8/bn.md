@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">তেরো অধ্যায় §5.4</span></strong></summary>
 
 - সূত্র: [অনুচ্ছেদ XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*সংযম কর্তব্য, সেবা প্রদান কর্তব্য ও প্রয়োগ প্রস্তুতি*).
-- মূল সূত্র: [কার্যক্রম শুরু](definitions/system_certification.md#defc-i18-go-live).
+- মূল সূত্র: [কার্যক্রম শুরু](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
 
 </details>
 

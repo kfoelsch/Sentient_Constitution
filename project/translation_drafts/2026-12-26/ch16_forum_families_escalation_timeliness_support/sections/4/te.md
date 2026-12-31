@@ -23,7 +23,7 @@
 - 4వ విభాగంలో: [వేదికల మధ్య విషయం మారే మార్గాలు](#ways-a-matter-moves-between-forums) (*వేదికల మధ్య ఐదు మార్గాలు*); [తాత్కాలిక రక్షణ](#interim-protection) (*గుణదోష నిర్ణయం వరకు యథాతథ స్థితి, పలు వేదికల తాత్కాలిక ఆదేశాల ఘర్షణ సమన్వయం*); [పేర్కొన్న స్పృహగల జీవి మార్గంపై తాత్కాలిక నిలుపుదల](#interim-hold-on-a-named-sentients-pathway) (*నిర్దిష్ట ధృవీకృత వాస్తవాలు, పరిమితం, కాలబద్ధం, వాదార్హతపై ప్రభావం లేదు*).
 - కలిపి చదవండి:
   - [VI-B అధికరణం: స్పృహగల జీవి స్థితి నిర్ణయ కనీస ప్రమాణం](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [3వ అధ్యాయం — స్పృహగల జీవి స్థితి నిర్ణయం](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [3వ అధ్యాయం — స్పృహగల జీవి స్థితి నిర్ణయం](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [XVII-B అధికరణం](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*నిర్ణయ ప్రశ్నలు — అనుగుణత తీర్పులు, సాధారణ సిద్ధాంతం*); మరియు
   - [XXIX-A అధికరణం](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*న్యాయ ఉద్దేశం, పరిధి*) నుంచి [XXIX-B అధికరణం](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*14వ అధ్యాయం (రాజ్యాంగవిరుద్ధ దుష్ప్రవర్తన నిర్ధారణ) నిర్దేశాలతో ముడిపడిన సమీక్ష రక్షణలు*) వరకు.
 </details>

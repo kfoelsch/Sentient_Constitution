@@ -25,7 +25,7 @@
 **หลักที่รองรับ:**
 
 - อารัมภบท:
-  - [องค์ประกอบรัฐธรรมนูญสี่ด้าน](core_00.000_preamble.md#constitutional-tetrad): [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) และ [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight), เพราะพันธกรณีภายนอกที่ผูกพันยังเปิดเผยและตรวจสอบได้;
+  - [องค์ประกอบรัฐธรรมนูญสี่ด้าน](core_00.000_preamble.md#constitutional-tetrad): [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) และ [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight), เพราะพันธกรณีภายนอกที่ผูกพันยังเปิดเผยและตรวจสอบได้;
   - [จุดมุ่งหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): [ความรุ่งเรือง](core_00.000_preamble.md#flourishing) และ [ความต่อเนื่อง](core_00.000_preamble.md#continuity), เพราะผู้มีความรู้สึกยังมีความคุ้มครองและสิทธิเดินทางข้ามพรมแดนและการเปลี่ยนรัฐบาล;
 - หลักการบทที่สอง:
   - [การแยกหน้าที่](core_02.050_governance_incentive_application.md#173-separation-of-duties);

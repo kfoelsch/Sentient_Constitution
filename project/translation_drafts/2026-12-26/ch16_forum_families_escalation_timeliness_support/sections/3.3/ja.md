@@ -20,7 +20,7 @@
 **例示的事案。** この群は次についての異議を含む：
 - 制度的委任、許される行為、または課された機能；
 - 監督範囲の境界と採択文書に基づく分類。
-- [制度憲章](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)の範囲、制度憲章の改正権限、制度憲章と行動の不一致、または憲章の範囲外での運用。
+- [制度憲章](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)の範囲、制度憲章の改正権限、制度憲章と行動の不一致、または憲章の範囲外での運用。
 - **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)**（*制度設計、権力分立、権限の管理*）、**[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)**（*分類に伴う制度上の義務*）および関連する層に基づく制度上の義務の遵守と履行。
 - 共有の管轄横断または制度横断の標準の現地執行；
  採択者が別の採択者に寄せる信頼の程度について、その権限下のセンティエントが異議を申し立てる場合。相手の採択者による異議は含まない（[第13章 §3.4 採択者間と信頼水準にわたるゲートキーパーの確認](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)）。

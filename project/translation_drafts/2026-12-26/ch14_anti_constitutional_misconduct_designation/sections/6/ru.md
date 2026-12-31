@@ -57,8 +57,8 @@ ACMD применяется при выполнении обоих услови�
 
 Окончательная ACMD требует:
 
-- проверку по [строжайшая проверка](definitions/materiality_and_scrutiny.md#highest-scrutiny);
-- [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- проверку по [строжайшая проверка](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny);
+- [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - опубликованных контролей устранения;
 - соразмерных санкций или починки там, где подтверждено; и
 - соответствующие последствия для статуса по главе десятой.

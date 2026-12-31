@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 İtiraz Nereye Gider
 
-[Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) dayanan sınıflandırma bulgusuna mevcut yol üzerinden itiraz edilir, yeni ofis, forum veya ücret eklenmez:
+[Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) dayanan sınıflandırma bulgusuna mevcut yol üzerinden itiraz edilir, yeni ofis, forum veya ücret eklenmez:
 
 - **Bir Sistem İçin:** [CS-8.305 §7.4 Sistem Sınıflandırma Kaydına İtiraz](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **Bir Kurum İçin:**

@@ -8,7 +8,7 @@
 <a id="51-role-to-qualification-crosswalk"></a>
 #### 5.1 役割と資格の対応付け
 
-採用者は既存の免許、専門資格、司法・行政の資格証明、記録された実務経験を、[能力認定](definitions/standing.md#defa33-competency-clearance)を要する特定の憲法上の役割と条件付き経路に対応させる。まず基盤となる役割から始める：
+採用者は既存の免許、専門資格、司法・行政の資格証明、記録された実務経験を、[能力認定](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance)を要する特定の憲法上の役割と条件付き経路に対応させる。まず基盤となる役割から始める：
 
 - フォーラムの審理員と第七章の各局職員；
 - 認証評価者と監査人；および

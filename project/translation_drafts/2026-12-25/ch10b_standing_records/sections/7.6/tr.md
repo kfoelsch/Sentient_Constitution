@@ -14,7 +14,7 @@ Bazen belirlenmiş muhafız *Kendi kaydını tutmama* uyarınca tek Kayıttan d�
 - **Dışlanan muhafız ve muhafaza:**
   - **Dışlanan muhafız:** Muhafız:
     - **Kaydeder:** talep ve çatışmayı *Atfedilmiş girdi* uyarınca.
-    - **Korur:** Kaydı ve kanıtı [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation) uyarınca değiştirmeden.
+    - **Korur:** Kaydı ve kanıtı [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) uyarınca değiştirmeden.
     - **Açık tutar:** yayımlanmış itiraz yolunu.
     - **Girmez:** çatışma sürerken yeni sürüm.
   - **Muhafaza nereye gider:** Tam denetim iziyle şuna geçer:

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">حوالوں کا سراغ</span></strong></summary>
 
 - سابقہ حوالے: [§11.1](#111-effect-of-an-invalidity-finding) تعین کا اثر.
-- بعد کے حوالے: [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation); [اعتراض کا امکان](definitions/accountability_and_redress.md#defa-s17-contestability) تدارک کے راستے.
+- بعد کے حوالے: [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); [اعتراض کا امکان](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) تدارک کے راستے.
 </details>
 
 <br>
@@ -20,5 +20,5 @@
 
 بطلان کے تعین پر اختیار کرنے والے وقت کی حد والا اصلاحی منصوبہ شائع کریں گے جو
 - پہلے کے حاکم تحفظ یا زیادہ سخت قانونی تحفظ بحال کرے
-- [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation) اور جانچ کے سراغ کے تحت شواہد محفوظ کرے
+- [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) اور جانچ کے سراغ کے تحت شواہد محفوظ کرے
 - اثر اور انحصار کے متناسب قابل اعتراض تدارک کے راستے فراہم کرے

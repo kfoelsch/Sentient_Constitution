@@ -9,5 +9,5 @@
 
 ##### 4.7.1 论坛案件记录
 
-论坛就开放争议保存的文件是 [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) 定义的 [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record)，**并非**地位记录。
+论坛就开放争议保存的文件是 [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) 定义的 [**forum case record**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)，**并非**地位记录。
 

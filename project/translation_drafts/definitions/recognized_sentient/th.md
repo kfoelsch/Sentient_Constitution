@@ -5,8 +5,8 @@
 <details><summary><strong>ที่มาและการเชื่อมโยง</strong></summary>
 
 - หลักประกันขั้นต่ำด้านสิทธิ: [Article XXV-E](../core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*ผู้มีความรู้สึกนึกคิดที่ได้รับการรับรองและการมีส่วนร่วมที่ไม่ขึ้นกับอาณาเขต*).
-- องค์ประกอบของกลุ่ม: กลุ่มหัวข้อการเคลื่อนย้าย ที่พักพิง และการไม่ไร้รัฐ ([การรับรองกับการให้ที่พักพิง](../../../../z_subcore_definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)).
-- อ่านร่วมกับ [การไม่ไร้รัฐ](../../../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness), [การไม่กีดกันผู้มีความรู้สึกนึกคิด](../../../../z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion), และ [Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*สถานะการยืนหยัดและการมีส่วนร่วม*).
+- องค์ประกอบของกลุ่ม: กลุ่มหัวข้อการเคลื่อนย้าย ที่พักพิง และการไม่ไร้รัฐ ([การรับรองกับการให้ที่พักพิง](../../../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)).
+- อ่านร่วมกับ [การไม่ไร้รัฐ](../../../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness), [การไม่กีดกันผู้มีความรู้สึกนึกคิด](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion), และ [Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*สถานะการยืนหยัดและการมีส่วนร่วม*).
 </details>
 
 *กล่าวโดยง่าย ผู้มีความรู้สึกนึกคิดที่ชุมชนผู้รับรองซึ่งมีเขตแดน เป็นชุมชนเสมือน หรือเป็นสหพันธ์รับรอง ย่อมมีสิทธิขั้นพื้นฐานตามรัฐธรรมนูญ สถานะในการยื่นเรื่องและขอการเยียวยา และสามารถมีส่วนร่วมและสร้างคุณูปการได้ไม่ว่าจะอาศัยอยู่ที่ใด.*

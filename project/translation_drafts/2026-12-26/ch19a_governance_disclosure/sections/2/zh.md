@@ -25,9 +25,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)：本文件承载的各项：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：事件、冲突与制裁须针对所属机构报告；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：外部鉴证结果与监督行动须公布，不得仅留内部；
-    - [参与](definitions/apex_participation_leg.md#participation)：感知主体可在依赖或质疑前阅读机构所为；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：事件、冲突与制裁须针对所属机构报告；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：外部鉴证结果与监督行动须公布，不得仅留内部；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：感知主体可在依赖或质疑前阅读机构所为；
   - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：感知主体可看到机构是否服务于其利益；
     - [连续性](core_00.000_preamble.md#continuity)：历年报告显示问题是否得到修复或任其扩大；

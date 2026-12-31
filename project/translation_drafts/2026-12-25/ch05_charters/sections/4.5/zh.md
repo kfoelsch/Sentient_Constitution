@@ -10,7 +10,7 @@
 第四项限制针对指定行为，而非运营方的成立：
 
 - **不是运营方成立门槛：**[§7 成立审查](#7-formation-check-office-holder-standing-and-authenticity)不适用此项限制。
-- **限制的形式：**根据**第 XIII-D 条**（*执业许可和执业核准*），采纳方可依据技术论坛公布的风险认定，要求在为他人实施指定行为前取得[能力核准](definitions/standing.md#defa33-competency-clearance)。
+- **限制的形式：**根据**第 XIII-D 条**（*执业许可和执业核准*），采纳方可依据技术论坛公布的风险认定，要求在为他人实施指定行为前取得[能力核准](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance)。
   - **执业许可：**若行为做得不当会造成严重或不可逆损害，则须取得许可。
   - **执业核准：**若行为做得不当会造成实际但较轻损害，则须取得核准。
 - **适用对象：**实施该行为。它绝不阻止运营方成立、发布系统章程或机构章程，或继续运营。

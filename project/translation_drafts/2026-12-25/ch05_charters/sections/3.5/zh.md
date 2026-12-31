@@ -7,7 +7,7 @@
 
 #### 3.5 系统章程或机构章程的到期时间
 
-受本章约束的系统或机构按照以下时间表发布其[系统章程](definitions/systems_institutions_charters.md#defc-s911-system-charter)或[机构章程](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)：
+受本章约束的系统或机构按照以下时间表发布其[系统章程](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter)或[机构章程](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)：
 
 - **新系统或新机构：**开始上线或对他人行使权限之前。
 - **已经运营的系统或机构：**在下一次分类审查或认证时发布；或者在根据[§3.6 系统章程或机构章程缺失时](#36-if-a-system-charter-or-institutional-charter-is-missing)收到请求后的解决期限内发布，以先发生者为准。发布前处于违约状态。

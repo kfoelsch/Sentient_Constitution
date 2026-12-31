@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 上游：[第XXXIII-B条](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness)（*约束义务、交付义务与执行准备*）。
-- 参照阅读：[正式启用](definitions/system_certification.md#defc-i18-go-live)。
+- 参照阅读：[正式启用](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live)。
 
 </details>
 

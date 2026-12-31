@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- 함께 읽기: [실질적 통제선](definitions/governance_architecture.md#defa-s48-material-control-line); [지위 기록](definitions/standing.md#defa312-standing-record).
+- 함께 읽기: [실질적 통제선](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [지위 기록](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [헌장 역할 지도](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [시스템 헌장](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [기관 헌장](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [헌장 역할 지도](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [시스템 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [기관 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *쉽게 말하면, 시스템 헌장이나 기관 헌장은 의석 보유자를 이름으로 밝힌다. 적용 행위별로 각 의석을 누가 맡을 수 있는지 공개 목록을 두어 당사자가 자기 검증자를 직접 고르지 못하게 한다. 유효한 의석 배치의 기준은 제6장에 있다. 궤적 기록의 안전한 보관도 별도 목록이 아니라 같은 지도의 일부다.*
 
-모든 시스템 헌장 또는 기관 헌장에는 [헌장 역할 지도](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)가 있습니다. 각 좌석을 보유한 사람이 게시된 목록입니다. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution)는 실질적으로 구속력 있는 행위를 취하고 이름을 명시하는 모든 채택자에게 이를 요구합니다. 이 섹션에서는 시스템 헌장 또는 기관 헌장가 수행하는 작업에 대해 설명합니다.
+모든 시스템 헌장 또는 기관 헌장에는 [헌장 역할 지도](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)가 있습니다. 각 좌석을 보유한 사람이 게시된 목록입니다. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution)는 실질적으로 구속력 있는 행위를 취하고 이름을 명시하는 모든 채택자에게 이를 요구합니다. 이 섹션에서는 시스템 헌장 또는 기관 헌장가 수행하는 작업에 대해 설명합니다.

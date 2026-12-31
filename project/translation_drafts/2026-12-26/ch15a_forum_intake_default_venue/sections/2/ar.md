@@ -24,10 +24,10 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): تعتمد الأركان الأربعة على منتدى افتراضي ثابت:
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يستطيع الكائن الواعي إيجاد المنتدى دون خريطة محام;
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يعرف المنتدى القائد مسبقاً;
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): المكتب الذي يوجه القضية لا يفصل فيها;
-    - [حسن التوقيت](definitions/apex_timeliness_leg.md#timeliness): لا تتعطل القضية أثناء خلاف الأطراف على موضعها;
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يستطيع الكائن الواعي إيجاد المنتدى دون خريطة محام;
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يعرف المنتدى القائد مسبقاً;
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): المكتب الذي يوجه القضية لا يفصل فيها;
+    - [حسن التوقيت](definitions/subcore_03.apex_timeliness_leg.md#timeliness): لا تتعطل القضية أثناء خلاف الأطراف على موضعها;
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): [الاستمرارية](core_00.000_preamble.md#continuity), لأن النزاعات التي تبلغ المنتدى الصحيح مبكراً تسبب ضرراً دائماً أقل;
 - مبادئ الفصل الثاني:
   - [§3.1 الإنصاف](core_02.000_values_principles.md#31-fairness): المنتدى الافتراضي الثابت مسألة إنصاف أولاً;

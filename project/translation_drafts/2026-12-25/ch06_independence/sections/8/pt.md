@@ -15,9 +15,9 @@
 - Antecedentes: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Capítulo 16 §5.1 — Medidas de emergência e ônus da continuação](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [postura provisória padrão](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Posteriores: processos de incidentes, contenção, liberação, continuidade e revisão pós-evento nos textos de implementação designados.
 - Ler com:
-  - [Pontualidade](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [Preservação de Evidências](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [Autoridade de Continuidade Temporária](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [Pontualidade](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [Preservação de Evidências](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [Autoridade de Continuidade Temporária](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — Continuidade da governança quando seus órgãos estão comprometidos](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*comprometimento em larga escala e guardião de último recurso*);
   - [S6-A §6 — Catálogo de postos — arquétipos de funções de processo e limites operacionais](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

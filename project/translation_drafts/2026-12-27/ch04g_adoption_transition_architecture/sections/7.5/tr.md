@@ -10,5 +10,5 @@
 
 Önemli ölçüde uyumsuz eski sistem veya mülk uyumlu hale getirilemiyorsa ya da sorumlusu işbirliğini reddediyorsa:
 
-- **Düzeltme:** benimseyen taraf bunu [Varlık Düzeltmesi](definitions/reopening_and_review.md#defc-i4-asset-remediation) sürecine [Madde XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) uyarınca yönlendirir (*Uyumsuz mülk ve sistemler, gönüllü devretme teşvikleri*); ve
+- **Düzeltme:** benimseyen taraf bunu [Varlık Düzeltmesi](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) sürecine [Madde XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) uyarınca yönlendirir (*Uyumsuz mülk ve sistemler, gönüllü devretme teşvikleri*); ve
 - **Kötüye kullanım:** kalıcı anayasa karşıtı kullanım [Madde XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Mülk ve kaynakların anayasa karşıtı kullanımı*) ile yönetilir.

@@ -12,7 +12,7 @@
 
 - بالادست: [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate)؛ [Chapter Two §9.1](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (*ظرفیت تولیدی* به‌عنوان خیر ابزاری).
 - پایین‌دست: انضباط پیامدها و شاخص‌های جانشین از [§6](#6-voting-and-binding-collective-choice-protocols) تا [§7](#7-authorized-roles-competency-development-and-contribution) ادامه دارد؛ فصل سوم (*واگرایی شاخص*؛ *کارایی قانون اساسی*؛ *بار اجتناب‌پذیر*) طبق نام‌های متن اجرایی.
-- همراه با: [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) و تعریف‌های محدودکننده مرتبط در [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
+- همراه با: [*Productive Capacity*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity) و تعریف‌های محدودکننده مرتبط در [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 </details>
 
 <br>
@@ -21,6 +21,6 @@
 
 **ارزش** ایجاد و نگهداری پایدار پیامدهای قانون اساسی است. این پیامدها شامل شرایط مرتبط با بقا و حافظ کرامت، هماهنگی قابل اعتماد، یکپارچگی زیست‌محیطی و اطلاعاتی، عاملیت معنادار و **حفظ و گسترش پایدار ظرفیت تولیدی** طبق تعریف **فصل سوم** (*ظرفیت تولیدی*) و **فصل دوم**، بخش ۷.۱ است.
 
-ظرفیت تولیدی به‌عنوان **خیر ابزاری** در ارزش زیست‌بوم وارد می‌شود و از دیگر پیامدهای نام‌برده در این زیربخش پشتیبانی می‌کند. هم‌رتبه ایمنی، حقیقت یا کف حقوق در **فصل چهارم** نیست و حجم خام خروجی، بهره‌برداری، شمار افراد، درآمد یا شاخص‌های دیگری که از پیامدهای زیربنایی واگرا هستند آن را برآورده نمی‌کنند ([*Proxy Divergence*](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence)؛ [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)؛ [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+ظرفیت تولیدی به‌عنوان **خیر ابزاری** در ارزش زیست‌بوم وارد می‌شود و از دیگر پیامدهای نام‌برده در این زیربخش پشتیبانی می‌کند. هم‌رتبه ایمنی، حقیقت یا کف حقوق در **فصل چهارم** نیست و حجم خام خروجی، بهره‌برداری، شمار افراد، درآمد یا شاخص‌های دیگری که از پیامدهای زیربنایی واگرا هستند آن را برآورده نمی‌کنند ([*Proxy Divergence*](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence)؛ [*Constitutional Efficiency*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)؛ [*Avoidable Burden*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
 
 شاخص‌های جانشین، مالی یا غیرمالی، تنها وقتی می‌توانند راهنمای تصمیم باشند که به این پیامدها ردگیری‌پذیر بمانند و جای آنها را نگیرند.

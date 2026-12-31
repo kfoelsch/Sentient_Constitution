@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Hulu: [Pasal XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Tata Kelola Transisi Adopsi, Kesinambungan, dan Penetapan Ulang Dasar*).
-- Baca bersama: [Transisi Adopsi](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- Baca bersama: [Transisi Adopsi](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@ Menangani Transisi Adopsi sebagai satu daftar periksa linear gagal dalam praktik
 **Landasan:**
 
 - Mukadimah:
-  - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims) — [Kemakmuran](definitions/apex_flourishing_aim.md#flourishing-constitutional) dan [Kesinambungan](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims) — [Kemakmuran](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) dan [Kesinambungan](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad) — Partisipasi, Pengawasan, Akuntabilitas, dan Ketepatan Waktu;
 - Prinsip Bab Dua:
   - [§3 Tujuan Dasar: Kesejahteraan](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); dan

@@ -15,8 +15,8 @@
 
 - 前文:
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad) — 本章が扱う側面:
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): 独立機関の職員も職務の使い方に責任を負う;
-    - [監督](definitions/apex_oversight_leg.md#oversight): 圧力を受けない機関は権力者を検査できる;
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): 独立機関の職員も職務の使い方に責任を負う;
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): 圧力を受けない機関は権力者を検査できる;
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims) — 本章が資する二つの目的:
     - [繁栄](core_00.000_preamble.md#flourishing): 感覚ある存在は信頼できる誠実な結果と健全な通貨を得る;
     - [継続](core_00.000_preamble.md#continuity): 独立は権力交代時にも公共機能を保つ;

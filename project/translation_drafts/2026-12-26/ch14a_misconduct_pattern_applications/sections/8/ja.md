@@ -34,28 +34,28 @@
 - 主題の振り分け（必須併読）：[第12章 §4.5 特別ロック](core_12.000_violation_consequences.md#45-special-locks)（12.000 §4.5）（*同じ事実群に関する質問3の制限経路ロック — 一般ロック。審理の場の廉潔性が発動条件の場合のみ場のサービス*）；[サブコア10-F §4.4 処理順序](subcore_10.060_standing_integration.md#44-processing-order)（S10-F §4.4）（*反憲法的不正行為審査の入口*）。
 - 併読：
   - **説明責任と異議：**
-    - [説明責任](definitions/apex_accountability_leg.md#accountability),
-    - [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [妨害](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [異議申立て可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [妨害](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **取り込みと監査：**
-    - [解決経路の取り込み](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [監査可能性](definitions/transparency_and_audit.md#defo11-auditability),
+    - [解決経路の取り込み](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [監査可能性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **証拠と適時性：**
-    - [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)、および
-    - [適時の解決](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)、および
+    - [適時の解決](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義 (O · M · A · C)</span></strong></summary>
 
-- [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [妨害](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [解決経路の取り込み](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [監査可能性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [適時の解決](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [妨害](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [異議申立て可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [解決経路の取り込み](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [監査可能性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [適時の解決](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *平たく言えば、説明責任を実際に機能させる証拠、検証、審理の場、常設記録、救済の期間、異議経路への攻撃は、第七の指定基準ではない。検証された影響が既に上位の位置にある場合も、評価者は同じ六つの確認を行う。それ未満の通常の妨害は通常の常設記録手続にとどまる。*
 
-**説明責任妨害**は独立したACMD基準ではない。証拠の完全性、検証、審理手続、常設記録、救済期間、異議や救済の経路など、説明責任の仕組みを無効にする検証済みの**行為**を指す。構造的状態を指すことの多い[解決経路の取り込み](definitions/capture_and_resistance.md#capture-of-resolution-pathways)と区別する。本節はその無効化を生み、維持し、利用する行為を評価する。
+**説明責任妨害**は独立したACMD基準ではない。証拠の完全性、検証、審理手続、常設記録、救済期間、異議や救済の経路など、説明責任の仕組みを無効にする検証済みの**行為**を指す。構造的状態を指すことの多い[解決経路の取り込み](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways)と区別する。本節はその無効化を生み、維持し、利用する行為を評価する。
 
 **沈黙は妨害ではない：** [**第XI-D条**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence)（*沈黙の権利*）に基づく感覚主体の権利行使は、説明責任妨害ではない。記録や証拠の破壊、隠蔽、偽造は妨害である。
 

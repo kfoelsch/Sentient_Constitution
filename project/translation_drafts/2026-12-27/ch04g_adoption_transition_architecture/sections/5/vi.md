@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dẫn chiếu</span></strong></summary>
 
 - Nguồn: [Điều XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Nghĩa vụ Kiềm chế, Nghĩa vụ Cung cấp và Sẵn sàng Thực thi*) và [Điều XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Đóng góp, Ngưỡng Năng lực và Điều kiện Lộ trình Có cổng*).
-- Đọc cùng: [Ngưỡng Năng lực](definitions/standing.md#defa32-competency-bar) và [Xác nhận Năng lực](definitions/standing.md#defa33-competency-clearance).
+- Đọc cùng: [Ngưỡng Năng lực](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) và [Xác nhận Năng lực](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance).
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *Nói đơn giản, xã hội đã có bác sĩ, thẩm phán, kỹ sư, kiểm toán viên, hòa giải viên, người quản lý an toàn, và các chủ thể có cảm giác có năng lực chưa từng có bằng cấp con người cũ. Nỗ lực 2 đối chiếu năng lực với vai trò hiến định, bù khoảng trống bằng mô-đun bổ sung ngắn và chấp thuận tạm thời có hạn, mở lộ trình tương đương công bằng để xã hội không đình trệ và nhóm nghề cũ không khóa người khác ngoài cuộc.*
 
-**Nỗ lực 2** (*Đối chiếu và Bổ khuyết Năng lực cho Vai trò Hiến định*) giải quyết nút thắt nhân sự của **Nỗ lực 3** (*Xây Tổ chức Công Hiến định*), **Nỗ lực 4** (*Chuyển Tổ chức và Hệ thống Cũ*) và **Nỗ lực 5** (*Giữ Tổ chức và Hệ thống Mới Phù hợp từ Ngày Đầu*) mà không hạ chuẩn [Ngưỡng Năng lực](definitions/standing.md#defa32-competency-bar) theo [Điều XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Đóng góp, Ngưỡng Năng lực và Điều kiện Lộ trình Có cổng*).
+**Nỗ lực 2** (*Đối chiếu và Bổ khuyết Năng lực cho Vai trò Hiến định*) giải quyết nút thắt nhân sự của **Nỗ lực 3** (*Xây Tổ chức Công Hiến định*), **Nỗ lực 4** (*Chuyển Tổ chức và Hệ thống Cũ*) và **Nỗ lực 5** (*Giữ Tổ chức và Hệ thống Mới Phù hợp từ Ngày Đầu*) mà không hạ chuẩn [Ngưỡng Năng lực](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) theo [Điều XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Đóng góp, Ngưỡng Năng lực và Điều kiện Lộ trình Có cổng*).

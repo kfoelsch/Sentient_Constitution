@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">సంబంధాల జాడ</span></strong></summary>
 
-- ఎగువ సూచనలు: [అధ్యాయం ఇరవై ఒకటి §10.1 సవరణ సమయంలో ఆధిక్యత, సవాలు చేసే హక్కుల నిరంతరత](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) సవరణ సమయంలో ఆధిక్యత నిరంతరత; [మూడవ అధ్యాయం *అధికార శ్రేణి మరియు అంతర్గత క్రమం*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- ఎగువ సూచనలు: [అధ్యాయం ఇరవై ఒకటి §10.1 సవరణ సమయంలో ఆధిక్యత, సవాలు చేసే హక్కుల నిరంతరత](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) సవరణ సమయంలో ఆధిక్యత నిరంతరత; [మూడవ అధ్యాయం *అధికార శ్రేణి మరియు అంతర్గత క్రమం*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 - ఉపవిభాగాలు: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - దిగువ సూచనలు: [§6](#6-disputes-involving-external-legal-orders) బాహ్య న్యాయస్థానాలు, కాపాడిన అంతర్గత సమీక్ష మార్గాలు; [అధ్యాయం ఇరవై](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) అంతర్గత క్రమం పేరిట చేసే చర్యల్లో తిరోగమనం లేకపోవడం.
-- ఇవితో చదవాలి: §4.1 అమలు పాఠ్యంలోని పరస్పర సూచన ప్రకారం [మూడవ అధ్యాయం *అధికార శ్రేణి మరియు అంతర్గత క్రమం*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- ఇవితో చదవాలి: §4.1 అమలు పాఠ్యంలోని పరస్పర సూచన ప్రకారం [మూడవ అధ్యాయం *అధికార శ్రేణి మరియు అంతర్గత క్రమం*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 </details>
 
 <br>

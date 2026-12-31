@@ -16,8 +16,8 @@ Um sistema que nunca reconhece a contribuição ensina que o esforço não impor
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os componentes abrangidos por este capítulo:
-    - [Participação](definitions/apex_participation_leg.md#participation): os seres sencientes que contribuem veem seu bom trabalho reconhecido;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): a contribuição só é creditada quando verificada;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): os seres sencientes que contribuem veem seu bom trabalho reconhecido;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): a contribuição só é creditada quando verificada;
   - [Dois Fins Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os fins a que serve este capítulo:
     - [Florescimento](core_00.000_preamble.md#flourishing): o bom trabalho é incentivado sem permitir que compre o perdão de dano passado;
     - [Continuidade](core_00.000_preamble.md#continuity): recompensar a contribuição verificada fortalece os sistemas compartilhados de que todos dependem;

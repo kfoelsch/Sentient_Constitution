@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- Read with: [实质控制线](definitions/governance_architecture.md#defa-s48-material-control-line); [地位记录](definitions/standing.md#defa312-standing-record).
+- Read with: [实质控制线](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [地位记录](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [章程角色图](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [系统章程](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [机构章程](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [章程角色图](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [系统章程](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [机构章程](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *通俗地说：系统章程或机构章程是列明席位持有者的地方。它载有已发布清单，说明其涵盖行为中的各席位可由谁担任，防止一方自行挑选自己的检查者。席位安排是否有效仍由第六章规定。安全保管地位记录不是另设一张清单，而是同一张角色图的一部分。*
 
-每份系统章程或机构章程都须载有一张[章程角色图](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)，即公布每个席位持有者的清单。[6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution)要求所有采取实质约束行为的采纳方提供该图，并规定必须列明的事项。本节说明章程如何使用角色图。
+每份系统章程或机构章程都须载有一张[章程角色图](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)，即公布每个席位持有者的清单。[6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution)要求所有采取实质约束行为的采纳方提供该图，并规定必须列明的事项。本节说明章程如何使用角色图。

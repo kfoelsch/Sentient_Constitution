@@ -31,4 +31,4 @@
 
 <br>
 
-**治理权**是依本宪法作出或执行对有感者有实质影响的决定的权力。它必须基于采纳者选定并公布的[**有文档记录的正当性机制**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)。
+**治理权**是依本宪法作出或执行对有感者有实质影响的决定的权力。它必须基于采纳者选定并公布的[**有文档记录的正当性机制**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)。

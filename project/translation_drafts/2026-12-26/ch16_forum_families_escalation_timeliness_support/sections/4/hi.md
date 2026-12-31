@@ -23,7 +23,7 @@
 - खंड 4 में: [मामले के मंचों के बीच जाने के तरीके](#ways-a-matter-moves-between-forums) (*मंचों के बीच पाँच तरीके*); [अंतरिम संरक्षण](#interim-protection) (*गुण-दोष निर्णय तक स्थिति-यथावत और अनेक मंचों के अंतरिम आदेशों के टकराव का समन्वय*); [नामित सेंटिएंट के मार्ग पर अंतरिम रोक](#interim-hold-on-a-named-sentients-pathway) (*विशिष्ट सत्यापित तथ्य, संकीर्ण, समयबद्ध, वाद-पात्रता पर प्रभाव नहीं*)।
 - साथ पढ़ें:
   - [अनुच्छेद VI-B: सेंटिएंट स्थिति निर्णय का न्यूनतम आधार](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [अध्याय तीन — सेंटिएंट स्थिति निर्णय](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [अध्याय तीन — सेंटिएंट स्थिति निर्णय](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [अनुच्छेद XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*निर्णय के प्रश्न — संरेखण निर्णय और सामान्य सिद्धांत*); और
   - [अनुच्छेद XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*न्याय का उद्देश्य और दायरा*) से [अनुच्छेद XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*समीक्षा सुरक्षा उपाय जिनका संबंध अध्याय चौदह (असंवैधानिक कदाचार का पदनाम) के निर्धारणों से है*) तक।
 </details>

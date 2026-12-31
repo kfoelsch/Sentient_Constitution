@@ -25,9 +25,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)：本文件承载的各项：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：每笔赠与均可追溯至真实来源；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：独立席位决定身份保护申请并审查较高上限；
-    - [参与](definitions/apex_participation_leg.md#participation)：决定谁治理的是授权共同体而非外部资金；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：每笔赠与均可追溯至真实来源；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：独立席位决定身份保护申请并审查较高上限；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：决定谁治理的是授权共同体而非外部资金；
   - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：治理者向其服务的感知主体负责，而非资助者；
     - [连续性](core_00.000_preamble.md#continuity)：结果审查在新影响渠道固化前发现它们；

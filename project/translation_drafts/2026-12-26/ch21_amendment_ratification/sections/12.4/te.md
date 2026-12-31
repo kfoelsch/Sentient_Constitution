@@ -12,7 +12,7 @@
 
 - ఎగువన: [§12.2](#122-adoption-document) స్వీకరణ పత్రం.
 - దిగువ సూచనలు: [ఆర్టికల్ XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*దశల స్వీకరణ, హక్కుల కనీస ప్రమాణ కొనసాగింపు*) (స్వీకరణ పరివర్తన నమోదు విషయాలు, తుది తనిఖీ); [అధ్యాయం పదమూడు §3.4 స్వీకర్తల మధ్య తనిఖీలు మరియు నమ్మకం స్థాయిలు](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
-- కలిపి చదవాలి: [స్వీకరణ పరివర్తన రికార్డు](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) మరియు [స్వీకరణ చార్టర్](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- కలిపి చదవాలి: [స్వీకరణ పరివర్తన రికార్డు](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) మరియు [స్వీకరణ చార్టర్](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
 <br>

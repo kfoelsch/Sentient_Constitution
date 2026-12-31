@@ -16,8 +16,8 @@ Un système obtient davantage de ce qu’il récompense ([Ce que les systèmes r
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers portés par ce chapitre :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : un ordre contraignant n’est réputé exécuté que lorsque l’action ou l’abstention requise a effectivement eu lieu ;
-    - [Respect des délais](definitions/apex_timeliness_leg.md#timeliness) : les réparations ordonnées sont fournies sans retard indéfini ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : un ordre contraignant n’est réputé exécuté que lorsque l’action ou l’abstention requise a effectivement eu lieu ;
+    - [Respect des délais](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : les réparations ordonnées sont fournies sans retard indéfini ;
   - [Deux fins constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux fins servies par ce chapitre :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les sentients reçoivent les réparations qui leur sont dues ;
     - [Continuité](core_00.000_preamble.md#continuity) : nuire cesse de rapporter, ce qui protège les systèmes partagés ;

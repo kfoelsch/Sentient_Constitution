@@ -25,9 +25,9 @@ Loại cho biết dữ liệu là gì, còn quản trị quy định hệ thốn
 
 - Lời mở đầu:
   - [Bốn yếu tố hiến định](core_00.000_preamble.md#constitutional-tetrad): các yếu tố mà văn bản này đảm nhiệm:
-    - [Tham gia](definitions/apex_participation_leg.md#participation): cá nhân xem, xuất và xóa dữ liệu về mình;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mọi lần sử dụng dữ liệu đều quy được cho một chủ thể có tên;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): hệ thống tác động lớn công bố đường cơ sở **Loại O** để ai cũng kiểm tra được;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): cá nhân xem, xuất và xóa dữ liệu về mình;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mọi lần sử dụng dữ liệu đều quy được cho một chủ thể có tên;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): hệ thống tác động lớn công bố đường cơ sở **Loại O** để ai cũng kiểm tra được;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà văn bản này phục vụ:
     - [Phát triển thịnh vượng](core_00.000_preamble.md#flourishing): cá nhân tiếp tục kiểm soát danh tính và dữ liệu của mình;
     - [Tính liên tục](core_00.000_preamble.md#continuity): dữ liệu thiết yếu cho tính liên tục vẫn tồn tại sau khi dịch vụ kết thúc hoặc thay đổi;

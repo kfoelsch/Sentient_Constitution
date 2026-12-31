@@ -22,9 +22,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
-- بالادست: [§3](#3-four-seat-constitutional-requirement); [مادی داؤ](core_00.000_preamble.md#material-stake); [ضرورت](definitions/harm_and_proportionality.md#defa-i6-necessity); [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+- بالادست: [§3](#3-four-seat-constitutional-requirement); [مادی داؤ](core_00.000_preamble.md#material-stake); [ضرورت](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity); [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality).
 - زیردست: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-23.110 §4](corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md#cjs-23110-4-class-scaled-seat-staffing-and-competency-redundancy) (*طبقے کے مطابق نشست کی افرادی قوت اور اہلیت کی اضافی دستیابی*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*فعلی علیحدگی اور نشست کی تعیناتی*).
-- ساتھ پڑھیں: [قابل گریز بوجھ](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*تنزلی روکنے کا عمل*).
+- ساتھ پڑھیں: [قابل گریز بوجھ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*تنزلی روکنے کا عمل*).
 
 </details>
 

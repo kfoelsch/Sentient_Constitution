@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Vị trí trong tập văn bản (không có hiệu lực điều hành): cấu trúc tệp và quy tắc đọc</span></strong></summary>
 
-> Tệp này là **một phần của Hiến pháp các Thực thể Có cảm giác**: tệp [tiểu lõi](definitions/corpus_and_authority.md#subcore) gắn với [Chương Mười sáu Các nhóm diễn đàn, Chuyển cấp, Giải quyết kịp thời và Hỗ trợ](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support), có cùng hiệu lực với chương đó, chỉ ràng buộc khi đọc cùng phần lõi và phần còn lại của tiểu lõi như một văn bản. Đây là **Tiểu lõi 16-A**. Tệp được thêm ngày 15 tháng 12 năm 2026. Trước đó §3 đến §6 là §8, §11, §12 và §15 của **CF-15.440** (*Diễn đàn chuyên môn kỹ thuật và ban chuyên môn*).
+> Tệp này là **một phần của Hiến pháp các Thực thể Có cảm giác**: tệp [tiểu lõi](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) gắn với [Chương Mười sáu Các nhóm diễn đàn, Chuyển cấp, Giải quyết kịp thời và Hỗ trợ](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support), có cùng hiệu lực với chương đó, chỉ ràng buộc khi đọc cùng phần lõi và phần còn lại của tiểu lõi như một văn bản. Đây là **Tiểu lõi 16-A**. Tệp được thêm ngày 15 tháng 12 năm 2026. Trước đó §3 đến §6 là §8, §11, §12 và §15 của **CF-15.440** (*Diễn đàn chuyên môn kỹ thuật và ban chuyên môn*).
 >
 > **Thượng nguồn:** [Chương Mười sáu §3.2 Các lĩnh vực Diễn đàn Kỹ thuật](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 > **Đọc cùng:** [Chương Mười lăm §4 Nơi thụ lý mặc định và lợi ích chính](core_15.000_forum.md#4-default-venue-and-primary-stakes).

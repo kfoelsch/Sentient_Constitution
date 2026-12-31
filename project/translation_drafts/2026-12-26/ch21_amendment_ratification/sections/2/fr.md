@@ -16,9 +16,9 @@ Une Constitution immuable échouera, et une Constitution modifiable en silence r
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers portés par ce chapitre :
-    - [Participation](definitions/apex_participation_leg.md#participation) : tout changement est publié et contestable avant de prendre effet ;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : chaque changement est traçable à ceux qui l’ont proposé et approuvé ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : les changements sont examinés au grand jour ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : tout changement est publié et contestable avant de prendre effet ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : chaque changement est traçable à ceux qui l’ont proposé et approuvé ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : les changements sont examinés au grand jour ;
   - [Deux fins constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux fins servies par ce chapitre :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : la Constitution peut s’améliorer pour les êtres sensibles sans perdre leur confiance ;
     - [Continuité](core_00.000_preamble.md#continuity) : une voie équitable de changement maintient le texte vivant sans le briser ;

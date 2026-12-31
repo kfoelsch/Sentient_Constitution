@@ -18,9 +18,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · جائزہ · تعمیل</span></strong></summary>
 
-- [جدت کا انعام اور بندش کی مخالفت](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [مساوی عمر کی اکائیاں](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
-- [منصفانہ معاوضہ](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
+- [جدت کا انعام اور بندش کی مخالفت](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [مساوی عمر کی اکائیاں](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
+- [منصفانہ معاوضہ](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-c)
 
 </details>
 
@@ -28,12 +28,12 @@
 
 *کھلے لائسنس کے مرحلے میں فیس ایجاد سے بچنے والے وقت یا حاصل ہونے والے فائدے کی منصفانہ اجرت کے طور پر نکالی جاتی ہے۔ پیداوار بڑھانے والی ایجاد کا انعام زیادہ ہے۔ فیس تصدیق شدہ فائدے کا زیادہ سے زیادہ نصف ہو سکتی ہے اور استعمال پھیلنے پر اس کا حصہ کم ہوتا ہے، مگر موجد کی رضاکارانہ کمی یا معافی کے سوا ۱% سے کم نہیں ہوتا۔ یہ بازار کی ادائیگی کی آمادگی پر منحصر نہیں۔ اپنانے والا نصف سے کم حد رکھ سکتا ہے۔ فیس لینے پر موجد کے انتخاب کے تابع ۱% کی کم از کم حد لاگو ہے۔*
 
-آرٹیکل XXIII-F کے کھلے لائسنس کے مرحلے میں فیس ایجاد کے تصدیق شدہ آئینی فائدے کے تناسب میں ہونی چاہیے۔ [متحد متناسب LEQU پیمانہ — شراکت اور خلاف ورزی کے محور](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) کے مطابق شراکت کے محور پر اسے [مساوی عمر کی اکائیاں](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) میں ناپا جاتا ہے۔
+آرٹیکل XXIII-F کے کھلے لائسنس کے مرحلے میں فیس ایجاد کے تصدیق شدہ آئینی فائدے کے تناسب میں ہونی چاہیے۔ [متحد متناسب LEQU پیمانہ — شراکت اور خلاف ورزی کے محور](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) کے مطابق شراکت کے محور پر اسے [مساوی عمر کی اکائیاں](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) میں ناپا جاتا ہے۔
 
 - **وقت کی منصفانہ اجرت۔ تصدیق شدہ فائدے کو محسوس کرنے والی ہستیوں کے وقت کے طور پر منصفانہ اجرت پر قدر دے کر فیس میں بدلا جاتا ہے۔**
   - پیداوار کے فائدے میں صارفین کا بچایا گیا کام کا وقت یا بڑھایا گیا پیداواری وقت شمار ہوتا ہے۔
   - دوسرے فوائد میں LEQU پیمائش سے ملنے والا مساوی عمر کا وقت شمار ہوتا ہے۔
-  - اس وقت کی قدر ایسی اجرت پر لگائی جاتی ہے جو [منصفانہ معاوضہ](definitions/labor_and_economic_floor.md#defc13-fair-compensation) کو پورا کرے۔
+  - اس وقت کی قدر ایسی اجرت پر لگائی جاتی ہے جو [منصفانہ معاوضہ](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) کو پورا کرے۔
 
   ایجاد جتنا قابل تصدیق طور پر پیداوار یا فلاح بڑھاتی ہے، انعام اتنا ہی زیادہ ہوتا ہے۔
 

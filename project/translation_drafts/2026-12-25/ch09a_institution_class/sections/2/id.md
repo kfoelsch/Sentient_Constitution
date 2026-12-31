@@ -25,9 +25,9 @@ Suatu Institusi memutuskan banyak hal bagi mereka yang bergantung padanya, dan m
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dijalankan berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap kewenangan dapat ditelusuri ke kantor yang bertanggung jawab;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): setiap butir diuji terhadap operasi yang diamati, bukan pernyataan semata;
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): jalur keberatan dan partisipasi Institusi harus benar-benar berfungsi;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap kewenangan dapat ditelusuri ke kantor yang bertanggung jawab;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): setiap butir diuji terhadap operasi yang diamati, bukan pernyataan semata;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): jalur keberatan dan partisipasi Institusi harus benar-benar berfungsi;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Perkembangan Sejahtera](core_00.000_preamble.md#flourishing): makhluk sentien yang bergantung pada Institusi dapat mempercayai status tersertifikasinya;
     - [Kesinambungan](core_00.000_preamble.md#continuity): hal yang diberi imbalan oleh Institusi diuji terhadap bahaya jangka panjang serta hasil jangka pendek;

@@ -12,17 +12,17 @@
 
 - Önceki bağlantılar: [§1](#1-purpose-role-and-scope) *Amaç*.
 - Sonraki bağlantılar: [§3.2](#32-proposal-hearing-and-comment-window) öneri, dinleme ve görüş süresi.
-- Birlikte okuyun: [Üçüncü Bölüm *Külliyat*](definitions/corpus_and_authority.md#defi13-corpus) ve [*Alt Külliyat*](definitions/corpus_and_authority.md#subcore).
+- Birlikte okuyun: [Üçüncü Bölüm *Külliyat*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) ve [*Alt Külliyat*](definitions/subcore_03.integrative_corpus_and_authority.md#subcore).
 </details>
 
 <br>
 
 *Basitçe, tek usul ana metni, alt metni ve uygulama metnini değiştirir. Ana metin, uygulama düzenlemesi arasına sıkıştırılarak değiştirilemez.*
 
-Bu usul Anayasanın her düzeyini ve onun [Külliyat](definitions/corpus_and_authority.md#defi13-corpus) metnini değiştirir:
+Bu usul Anayasanın her düzeyini ve onun [Külliyat](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) metnini değiştirir:
 
 - **Ana dosyalar:** ana metindeki değişiklik bu Anayasanın değişikliğidir.
-- **Alt dosyalar:** [subcore](definitions/corpus_and_authority.md#subcore) dosyasındaki değişiklik bu Anayasanın değişikliğidir.
+- **Alt dosyalar:** [subcore](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) dosyasındaki değişiklik bu Anayasanın değişikliğidir.
 - **Uygulama metni:** külliyatta listelenen uygulama dosyası aynı usulle değiştirilir.
 
 Her böyle değişiklik, hakları etkiliyorsa **kısım 4** kapsamındaki sıkı inceleme dahil, bu bölüme bütünüyle uyar. Ana veya alt metin, uygulama metni düzenlemesi olarak değiştirilemez.

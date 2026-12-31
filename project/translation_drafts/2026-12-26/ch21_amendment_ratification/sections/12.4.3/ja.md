@@ -11,7 +11,7 @@
 次の規則は両文書に適用する。
 
 - **変更：**いずれかの文書の変更は日付付き新版として公表され、発効する。以前の版も利用可能なままとする。
-- **予定外の欠員：**記録管理者または部署窓口が空席となるか行動できない場合、[第6章§6.3 地図で未配置の席または職務不能の保有者](core_06.000_functional_independence_separation_of_duties.md#63-general-seat-vacancy-rule)に基づく欠員である。採択者は[クラス修復期間](definitions/accountability_and_redress.md#defa-s15-class-repair-window)内に後任を記した日付付き新版を公表し、その間は予備記録管理者（[サブコア10-B §9.4 予備記録管理者](subcore_10.020_standing_assessment.md#94-backup-record-custodian)）が当該採択者の関門確認に回答する。
+- **予定外の欠員：**記録管理者または部署窓口が空席となるか行動できない場合、[第6章§6.3 地図で未配置の席または職務不能の保有者](core_06.000_functional_independence_separation_of_duties.md#63-general-seat-vacancy-rule)に基づく欠員である。採択者は[クラス修復期間](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s15-class-repair-window)内に後任を記した日付付き新版を公表し、その間は予備記録管理者（[サブコア10-B §9.4 予備記録管理者](subcore_10.020_standing_assessment.md#94-backup-record-custodian)）が当該採択者の関門確認に回答する。
 - **審査：**採択憲章の公表後、採択者は記録管理者と部署窓口を含め、十二か月の各**採択憲章審査期間**に少なくとも一度確認し、日付付き新版として確認を公表する。
 
 ---

@@ -26,7 +26,7 @@
 - **差別禁止**：**第VI-C条**（*差別禁止*）に基づく
 - **アクセシビリティ**：**第VI-D条**（*アクセシビリティ*）に基づく
 
-これらの原則は、[第8章](definitions/system_certification.md#defc-s81-system-alignment-certification)に基づく継続的な[サブコア 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)の要件です。これは、センティエントを分類、順位付け、価格設定、選別、排除する、または誰がどの負担を負いどの利益を受けるかを決める、実質的な影響を持つすべてのシステムに適用されます。手段には、適格性規則、モデルの特徴、順位付けロジック、プラットフォーム方針、裁定・執行手続、その他これに類する意思決定方法が含まれます 認証は整合性を確認する。
+これらの原則は、[第8章](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)に基づく継続的な[サブコア 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)の要件です。これは、センティエントを分類、順位付け、価格設定、選別、排除する、または誰がどの負担を負いどの利益を受けるかを決める、実質的な影響を持つすべてのシステムに適用されます。手段には、適格性規則、モデルの特徴、順位付けロジック、プラットフォーム方針、裁定・執行手続、その他これに類する意思決定方法が含まれます 認証は整合性を確認する。
 
 これらの最低基準は[二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)に資します。
 

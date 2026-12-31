@@ -13,7 +13,7 @@
 - ارجاعات بالادست:
   - [§1](#1-purpose-role-and-scope) (*نقش پیوند و استناد در دامنه پذیرش*);
   - [فصل بیست و یکم](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000)(*زنجیره پذیرش ثبت‌شده*);
-  - [**پیکره**](definitions/corpus_and_authority.md#defi13-corpus) (*فهرست متن اجرایی و هویت پیکره اجرایی*) in
+  - [**پیکره**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*فهرست متن اجرایی و هویت پیکره اجرایی*) in
   - [فصل سوم](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 - ارجاعات پایین‌دست: [§4 تضمین‌ها](#4-safeguards) (*قواعد منع تغییر خاموش و دور زدن*)؛ [§5 چارچوب پذیرش و دامنه اختیار](#5-adoption-framing-and-scope-of-authority) (*زمان اثر پذیرش و چگونگی توصیف آن*)؛ فایل‌های تعیین‌شده **متن اجرایی** به عنوان نسخه‌های تثبیت‌شده؛ ارجاعات نام‌برده در §3.4 در [evidence/](evidence).
 - همراه با: [زیربخش‌های 3-A تا 3-C](subcore_03.010_definition_structure.md) (*انتظارات ردگیری و راستی‌آزمایی پشتیبان نگهداری*); [doc_architecture.md](doc_architecture.md) (*نقشه و فراداده نسخه مگر پس از پذیرش الزام‌آور نیست*).

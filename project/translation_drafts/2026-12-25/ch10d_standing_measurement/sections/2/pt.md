@@ -26,8 +26,8 @@ Sem escala comum, o mesmo dano poderia ser menor num lugar e grave noutro, e a m
 
 - Preâmbulo:
   - [Tríade Constitucional](core_00.000_preamble.md#constitutional-tetrad): componentes que este arquivo aplica:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): ajuda e dano são medidos igualmente para todos;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): escala comum permite ver se a medida foi aplicada com justiça;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): ajuda e dano são medidos igualmente para todos;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): escala comum permite ver se a medida foi aplicada com justiça;
   - [Duas Metas Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos atendidos por este arquivo:
     - [Florescimento](core_00.000_preamble.md#flourishing): casos semelhantes recebem medidas semelhantes, base do tratamento justo;
     - [Continuidade](core_00.000_preamble.md#continuity): escala estável torna medidas comparáveis entre anos;

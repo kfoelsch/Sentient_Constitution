@@ -21,10 +21,10 @@
 
 **หน้าที่นายทะเบียน:**
 - รับกฎบัตรระบบหรือสถาบันพร้อมแผนที่บทบาทและคำแถลงตรวจการจัดตั้ง บันทึกรุ่นและวันที่ยื่น ทุกคนยื่นได้ รวมฝ่ายดำเนินงาน Class P ที่เลือกเผยแพร่
-- ตรวจเฉพาะความครบถ้วนตามขั้นต่ำใน [บท 5 §5 ระบบและกฎบัตรสถาบันใดที่ต้องระบุ](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) ว่ามีทุกรายการ [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) ทุกจุดเข้าถึงได้ และผู้ยื่นเป็นผู้มีอำนาจปกครองหรือทำแทน
+- ตรวจเฉพาะความครบถ้วนตามขั้นต่ำใน [บท 5 §5 ระบบและกฎบัตรสถาบันใดที่ต้องระบุ](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) ว่ามีทุกรายการ [Charter Pointer](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) ทุกจุดเข้าถึงได้ และผู้ยื่นเป็นผู้มีอำนาจปกครองหรือทำแทน
 - ออกใบรับลงวันที่ว่าครบหรือขาดอะไร
 - เก็บทะเบียนสาธารณะของการยื่น รุ่น การแก้ไข และวันทบทวน นายทะเบียนทั้งสองชนิดใช้รูปแบบเดียวกัน
-- รับคำขอตาม [บท 5 §3.6 หากไม่มีกฎบัตรระบบหรือกฎบัตรสถาบัน](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) และรายงานคนในเรื่องข้ามเส้นตาม [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) แล้วส่งทั้งสองไปหน่วยคัดกรองตาม **CF-15.415 §4** (*หน่วยคัดกรองรับเรื่อง*) โดยไม่ตัดสิน
+- รับคำขอตาม [บท 5 §3.6 หากไม่มีกฎบัตรระบบหรือกฎบัตรสถาบัน](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) และรายงานคนในเรื่องข้ามเส้นตาม [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) แล้วส่งทั้งสองไปหน่วยคัดกรองตาม **CF-15.415 §4** (*หน่วยคัดกรองรับเรื่อง*) โดยไม่ตัดสิน
 
 **สิ่งที่นายทะเบียนไม่ทำ:**
 - ไม่ให้หรือระงับอนุญาตจัดตั้งหรือดำเนินงาน

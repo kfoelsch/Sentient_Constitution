@@ -15,13 +15,13 @@ Quy tắc đầy đủ nằm ở [Tiểu lõi 13-A — §3 Kiểm tra giữa cá
 **Câu hỏi và các mức tin cậy:**
 
 - **Cùng câu hỏi hẹp:** bên kiểm soát ở một bên thông qua hỏi người giữ hồ sơ của bên khác, qua đầu mối văn phòng trong Hiến chương Thông qua hoặc Hồ sơ Chuyển tiếp, cùng phép kiểm tra hẹp như ở nhà.
-- **Bốn mức tin cậy, mặc định công khai:** mỗi bên quyết định [Mức Tin cậy](definitions/inter_adopter_relations.md#defc-s114-level-of-trust) dành cho từng bên khác (công khai, thông báo, truy vấn hoặc chung), mặc định là công khai. Tin cậy một chiều trừ khi cả hai đồng ý khác.
+- **Bốn mức tin cậy, mặc định công khai:** mỗi bên quyết định [Mức Tin cậy](definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s114-level-of-trust) dành cho từng bên khác (công khai, thông báo, truy vấn hoặc chung), mặc định là công khai. Tin cậy một chiều trừ khi cả hai đồng ý khác.
 - <a id="34-lock-floor"></a>**Mức sàn hạn chế:** bất kể mức tin cậy, mỗi bên trả lời kiểm tra hạn chế từ bên kiểm soát của bất kỳ bên nào có Hiến chương Thông qua hoặc Hồ sơ Chuyển tiếp đã công bố, chỉ nêu hạn chế có áp dụng cho lộ trình ấy không. Hạn chế đã xác minh theo chủ thể mà không mang hồ sơ gốc.
 - **Điều không mức nào làm:** không mở rộng câu trả lời, công khai dữ liệu riêng, cho phép buộc chủ thể trình hồ sơ, hay chấm dứt quyền trực tiếp tiết lộ hồ sơ của chính họ.
 
 **Cách xác định mức tin cậy:**
 
-- **Ai quyết định và thế nào:** Diễn đàn Thể chế của bên thông qua quyết định tách khỏi vị trí giữ hồ sơ, dựa trên tư vấn kỹ thuật công bố. Việc đi khác tư vấn chịu [Giám sát Tăng cường](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) và quyết định được đăng trong Hiến chương Thông qua.
+- **Ai quyết định và thế nào:** Diễn đàn Thể chế của bên thông qua quyết định tách khỏi vị trí giữ hồ sơ, dựa trên tư vấn kỹ thuật công bố. Việc đi khác tư vấn chịu [Giám sát Tăng cường](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) và quyết định được đăng trong Hiến chương Thông qua.
 - **Hạ có thông báo:** mức được hạ với lý do công bố và thông báo cho bên kia, ngay nếu khẩn hoặc sau **thời hạn báo hạ** mười bốn ngày lịch. Việc hạ không chấm dứt hạn chế đang có hiệu lực.
 - **Quyết định và kiểm tra của mình:** bên kia không được khiếu nại mức tin cậy, nhưng chủ thể thuộc thẩm quyền bên quyết định có thể khiếu nại tại diễn đàn của bên ấy.
 

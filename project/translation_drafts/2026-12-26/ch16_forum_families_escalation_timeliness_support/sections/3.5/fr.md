@@ -51,7 +51,7 @@
 - Le forum d'**Intégrité** reste le forum directeur officiel du dossier de certification du système ou de l'institution, sauf si l'acheminement par enjeux primaires, la protection contre l'auto-jugement ou la certification attribue une question de composante ailleurs.
 - Si le système présente une exposition écologique matérielle, une dépendance aux conditions environnementales préalables, une charge de cycle de vie, un devoir de restauration ou un risque écologique raisonnablement prévisible, la décision de composante de la famille des forums de l'**Environnement** sur l'alignement environnemental (approbation ou objection) est requise avant certification finale, validation, recertification ou levée matérielle des conditions environnementales. La coordination directrice d'**Intégrité** ne doit rien finaliser tant qu'une objection opportune, une condition de correction ou une question environnementale à trancher reste sans réponse.
 - La certification et la validation doivent être fondées sur des preuves, contestables et traçables selon les **sous-noyaux 3-A à 3-C**, le **chapitre dix**, le **chapitre quatre** et **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*Fiche de certification de l'alignement du système*).
-- Les résultats et [ordres contraignants](definitions/accountability_and_redress.md#defa-s14-binding-order) peuvent inclure :
+- Les résultats et [ordres contraignants](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) peuvent inclure :
   - la reconnaissance ;
   - la reconnaissance conditionnelle ;
   - la remédiation ;

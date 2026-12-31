@@ -15,9 +15,9 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad):
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): प्रभावित सत्ताएँ भरोसा करने से पहले सीमाएँ पढ़ सकती हैं।
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): हर भूमिका का नामित पदधारी उसके लिए जवाबदेह है।
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): समीक्षक कार्य की तुलना वादे से कर सकते हैं।
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): प्रभावित सत्ताएँ भरोसा करने से पहले सीमाएँ पढ़ सकती हैं।
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): हर भूमिका का नामित पदधारी उसके लिए जवाबदेह है।
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): समीक्षक कार्य की तुलना वादे से कर सकते हैं।
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims):
     - [समृद्धि](core_00.000_preamble.md#flourishing): चेतन सत्ताएँ प्रकाशित सीमाओं का पालन करने वाली प्रणालियों और संस्थाओं पर भरोसा कर सकती हैं।
     - [निरंतरता](core_00.000_preamble.md#continuity): लिखित सीमाएँ बढ़ती प्रणाली या संस्था को उसके दायरे में रखती हैं।

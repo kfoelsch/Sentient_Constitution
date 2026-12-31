@@ -43,7 +43,7 @@
 
 <br>
 
-*بعبارة بسيطة: قبل الوثوق بإجراء دستوري — أو بقرار على مستوى أصحاب المصلحة داخل نظام أو مؤسسة أو مجال قرار محدود ومصرح به مسبقاً — يجب فصل المهام داخله. تنطبق هذه الأرضية على كل من [طبقة العقد الدستوري](../../z_subcore_definitions/corpus_and_authority.md#constitutional-contract-layer) و[مشاركة أصحاب المصلحة في النظام](../../core_05_band_participation.md#stakeholder-status-and-weight). ولا يجوز لكائن واعٍ أو منصب أو نظام ذكاء اصطناعي أو هيئة أصحاب مصلحة أو ممثل يسعى إلى نتيجة أن يجري أيضاً الفحص المفترض استقلاله، أو يتحكم في السجل الرسمي لذلك الفحص، أو يفصل في الاعتراض عليه.*
+*بعبارة بسيطة: قبل الوثوق بإجراء دستوري — أو بقرار على مستوى أصحاب المصلحة داخل نظام أو مؤسسة أو مجال قرار محدود ومصرح به مسبقاً — يجب فصل المهام داخله. تنطبق هذه الأرضية على كل من [طبقة العقد الدستوري](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#constitutional-contract-layer) و[مشاركة أصحاب المصلحة في النظام](../../core_05_band_participation.md#stakeholder-status-and-weight). ولا يجوز لكائن واعٍ أو منصب أو نظام ذكاء اصطناعي أو هيئة أصحاب مصلحة أو ممثل يسعى إلى نتيجة أن يجري أيضاً الفحص المفترض استقلاله، أو يتحكم في السجل الرسمي لذلك الفحص، أو يفصل في الاعتراض عليه.*
 
 ينطبق هذا الفصل على كل [فعل ملزم مادياً](../../core_05_band_accountability.md#materially-binding-act) كما يعرّفه الفصل الخامس، ويشمل:
 
@@ -351,7 +351,7 @@ flowchart TB
 
 - الأساس السابق: من [§1](#1-purpose-scope-and-owner-boundary) إلى [§8](#8-act-records-and-attributable-handoffs).
 - اللاحق: [الفصل الثامن](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification)؛ [الفصل التاسع](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement)؛ [الفصل الثاني عشر](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction)؛ [الفصل الثالث عشر](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- يُقرأ مع: [تسلسل الصلاحيات والتراتبية الداخلية](../../z_subcore_definitions/corpus_and_authority.md#owner-non-relocation) و[سجل المالكين في الديباجة](../../core_00_preamble.md#4-principles-definitions-and-rights).
+- يُقرأ مع: [تسلسل الصلاحيات والتراتبية الداخلية](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) و[سجل المالكين في الديباجة](../../core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

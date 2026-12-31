@@ -12,7 +12,7 @@
 
 - 上游：原则包括[第二章](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role)（2.040）的综合约束体系，以及[第四章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）至[第四章G部分](core_04.060_rights_part_g.md)（4.060）的基本权利底线。
 - 下游：[第3至7节](#3-authorization-and-legitimacy-of-governing-authority)（本章管护与集体选择要求）；[第8节](#8-continuity-of-public-functions-and-handover)（公共职能连续性）；[子核心10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)（S10-B）一般**贡献、违规与地位**测量（贡献轴与违规轴），包括所有数值影响栏；[第十四章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)（14.000）对符合条件的**违规轴第7、8或9栏**认定作最终反宪法不当行为指定。
-- 参见：[子核心3-A至3-C](subcore_03.010_definition_structure.md)（完整性、追溯、核实）；[第三章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)（3.000）（规范定义）；[治理架构、监督、依赖、去中心化、集中、市场结构与退出路径完整性](definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)（权力配置、监督设计、依赖、去中心化、集中、激励传导或退出路径分析实质影响合规时须共同援引的条目组）。
+- 参见：[子核心3-A至3-C](subcore_03.010_definition_structure.md)（完整性、追溯、核实）；[第三章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)（3.000）（规范定义）；[治理架构、监督、依赖、去中心化、集中、市场结构与退出路径完整性](definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration)（权力配置、监督设计、依赖、去中心化、集中、激励传导或退出路径分析实质影响合规时须共同援引的条目组）。
 </details>
 
 <br>

@@ -34,8 +34,8 @@
   - [第19章](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)（19.000）集団的変更の正統性の背景。
 - 小節：[§§ 3–12](#3-amendment-procedure-requirements) 改正手続、手続と文書管理の有効性審査（手続審査2～4）、批准。
 - 下流：
-  - 採択文書と版の管理は、第3章の[*コーパス*](definitions/corpus_and_authority.md#defi13-corpus)の定義に結び付く。
-  - [コーパスと権限体系](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) は関連する権限群を定義する（Def.I1）。
+  - 採択文書と版の管理は、第3章の[*コーパス*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)の定義に結び付く。
+  - [コーパスと権限体系](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) は関連する権限群を定義する（Def.I1）。
   - 無効性の是正は、所管する実施層と接続する。
 - 併読：[サブコア3-Aから3-C](subcore_03.010_definition_structure.md) 手続審査2と第3節で用いる公開、立証負担、追跡可能性の要件。
 </details>

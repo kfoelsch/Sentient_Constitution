@@ -23,7 +23,7 @@
 - Dans le §4 : [Voies de transfert d’une affaire entre forums](#ways-a-matter-moves-between-forums) (*les cinq passages entre forums*) ; [Protection provisoire](#interim-protection) (*statu quo en attendant le fond et coordination des conflits d’ordonnances provisoires entre forums*) ; [Suspension provisoire d’une voie d’un être sentient nommé](#interim-hold-on-a-named-sentients-pathway) (*faits précis vérifiés, portée étroite, durée limitée, aucun effet sur la trajectoire*).
 - À lire avec :
   - [Article V-E : Plancher d’adjudication du statut de sentience](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [Chapitre trois — Jugement du statut de sentience](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [Chapitre trois — Jugement du statut de sentience](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*questions à trancher — décisions d’alignement et doctrine générale*) ; et
   - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Objet et portée de la justice*) à [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*garanties de réexamen citées avec les désignations du chapitre quatorze (qualification des manquements anticonstitutionnels)*).
 </details>

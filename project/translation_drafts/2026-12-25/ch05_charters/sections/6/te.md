@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- దీనితో చదవండి: [భౌతిక నియంత్రణ రేఖ](definitions/governance_architecture.md#defa-s48-material-control-line); [స్థితి రికార్డు](definitions/standing.md#defa312-standing-record).
+- దీనితో చదవండి: [భౌతిక నియంత్రణ రేఖ](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [స్థితి రికార్డు](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [చార్టర్ పాత్ర మ్యాప్](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [సిస్టమ్ చార్టర్](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [సంస్థాగత చార్టర్](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [చార్టర్ పాత్ర మ్యాప్](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [సిస్టమ్ చార్టర్](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [సంస్థాగత చార్టర్](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *సాధారణ పరంగా: సిస్టమ్ చార్టర్ లేదా ఇన్స్టిట్యూషనల్ చార్టర్ అంటే సీట్లకు పేర్లు వస్తాయి. ఇది కవర్ చేసే చర్యల కోసం ప్రతి సీటును ఎవరు కలిగి ఉండవచ్చో ప్రచురించిన జాబితాను కలిగి ఉంటుంది, కాబట్టి ఒక పార్టీ దాని స్వంత చెకర్‌ని ఎంచుకోదు. చెల్లుబాటు అయ్యే సీటు ప్లేస్‌మెంట్‌గా పరిగణించబడే నియమాలు చాప్టర్ ఆరవలో ఉంటాయి. స్టాండింగ్ రికార్డ్‌లను సురక్షితంగా ఉంచడం అనేది ప్రత్యేక జాబితా కాదు: అదే మ్యాప్.*
 
-ప్రతి సిస్టమ్ చార్టర్ లేదా సంస్థాగత చార్టర్ a [చార్టర్ పాత్ర మ్యాప్](definitions/systems_institutions_charters.md#defc-s92-charter-role-map): ప్రతి సీటును కలిగి ఉన్నవారి జాబితా ప్రచురించబడింది. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) మెటీరియల్‌గా బైండింగ్ చర్యలు తీసుకునే మరియు దానికి ఏ పేరు పెట్టాలి అని చెప్పే ప్రతి అడాప్టర్ అవసరం. సిస్టమ్ చార్టర్ లేదా సంస్థాగత చార్టర్ దానితో ఏమి చేస్తుందో ఈ విభాగం చెబుతుంది.
+ప్రతి సిస్టమ్ చార్టర్ లేదా సంస్థాగత చార్టర్ a [చార్టర్ పాత్ర మ్యాప్](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map): ప్రతి సీటును కలిగి ఉన్నవారి జాబితా ప్రచురించబడింది. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) మెటీరియల్‌గా బైండింగ్ చర్యలు తీసుకునే మరియు దానికి ఏ పేరు పెట్టాలి అని చెప్పే ప్రతి అడాప్టర్ అవసరం. సిస్టమ్ చార్టర్ లేదా సంస్థాగత చార్టర్ దానితో ఏమి చేస్తుందో ఈ విభాగం చెబుతుంది.

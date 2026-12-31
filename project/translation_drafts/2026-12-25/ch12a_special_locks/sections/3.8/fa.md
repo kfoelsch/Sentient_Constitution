@@ -16,7 +16,7 @@
 - یافته نقض تأیید شده است؛
 - یافته نقض هنوز باز است یا آسیب به‌نحو معناداری اصلاح نشده است؛
 - یافته نقض رفتار آگاهانه یا عمدی از یکی از انواع زیر را نشان می‌دهد؛ و
-- و رفتار طبق تعریف [اهمیت اساسی](definitions/materiality_and_scrutiny.md#defo-s16-materiality) اساسی بوده است.
+- و رفتار طبق تعریف [اهمیت اساسی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) اساسی بوده است.
 
 **انواع رفتار مشمول:**
 

@@ -32,7 +32,7 @@
       - 通过设立检查或认证；
   - 无论采用何种手段，报复受保护的举报者或拒绝违法、违宪指令的感知主体，且举报或拒绝与该机构或企业有关；
 - **压制与奖励：**
-  - 压制、掩埋或拒收经机构或企业提交的[Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)报告，包括内部人员关于越过[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)界线的报告；或
+  - 压制、掩埋或拒收经机构或企业提交的[Protected Reporting (Whistleblowing)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)报告，包括内部人员关于越过[Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)界线的报告；或
   - 根据[Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards)收到通知后，明知而保留经机构或企业获得的不一致奖励。
 
 **锁定关闭的渠道**
@@ -47,7 +47,7 @@
 - **本身不限制：**
   - **其他机构与权益：**
     - 在受限渠道之外设立或领导机构或企业；
-    - 加入或在任何机构或企业（包括涉事者）工作、接受服务，或以不具治理、控制、所有权权力的角色成为其[利益相关者](definitions/collective_choice_and_association.md#defp-s61-stakeholder)；
+    - 加入或在任何机构或企业（包括涉事者）工作、接受服务，或以不具治理、控制、所有权权力的角色成为其[利益相关者](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder)；
   - **机构、持有权益与底线：**
     - 机构或企业本身的存在或运营，其他合法权力持有人可以领导；
     - 不带控制权、投票权或任命发言权的被动持有，但应从中支付的救济仍可追缴；或

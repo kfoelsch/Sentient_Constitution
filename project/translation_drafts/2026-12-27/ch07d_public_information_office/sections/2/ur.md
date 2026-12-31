@@ -30,9 +30,9 @@
 
 - تمہید:
   - [آئینی چار اصول](core_00.000_preamble.md#constitutional-tetrad):
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): اعداد ان لوگوں کے کنٹرول سے باہر بنتے ہیں جن کے کام کو بیان کرتے ہیں؛
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): طریقے اور اصلاحات جانچے جا سکتے ہیں؛
-    - [شرکت](definitions/apex_participation_leg.md#participation): صاحب شعور ہستیوں کو ایک ہی عوامی شواہد تک رسائی ہے؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): اعداد ان لوگوں کے کنٹرول سے باہر بنتے ہیں جن کے کام کو بیان کرتے ہیں؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): طریقے اور اصلاحات جانچے جا سکتے ہیں؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): صاحب شعور ہستیوں کو ایک ہی عوامی شواہد تک رسائی ہے؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): حالات اور تبدیلی کے شواہد خوش حالی اور تسلسل کی کوشش میں مدد دیتے ہیں؛
 - باب چہارم کے آرٹیکل:
   - [آرٹیکل II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*ڈیٹا کا انتظام اور نیٹ ورک پر انحصار*)؛

@@ -13,12 +13,12 @@
 **رسائی کی حالت:** بنیادی طور پر محدود ([Subcore 4-A §4 رسائی کی حالت کے درجے](subcore_04.010_data_types.md#4-access-posture-bands)؛ [Subcore 4-A §7 ڈیٹا کی درجہ بندی](subcore_04.010_data_types.md#7-data-classifications))۔
 
 **رازداری کے متعلقہ دائرے:**
-- [معلوماتی رازداری](definitions/privacy_and_information.md#defc22-privacy-informational) — ذاتی اور شباہت کی معلومات
-- [شناختی ڈیٹا کا تحفظ](definitions/privacy_and_information.md#defc21-identity-data-protection) — شناخت سے متعلق اخذ کردہ معلومات
-- [شباہت اور دستاویزی عکاسی کا رابطہ](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) اور [آرٹیکل IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*شباہت اور شہرت کی خود ملکیت*) — شباہت اور آواز
+- [معلوماتی رازداری](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — ذاتی اور شباہت کی معلومات
+- [شناختی ڈیٹا کا تحفظ](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — شناخت سے متعلق اخذ کردہ معلومات
+- [شباہت اور دستاویزی عکاسی کا رابطہ](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) اور [آرٹیکل IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*شباہت اور شہرت کی خود ملکیت*) — شباہت اور آواز
 - [آرٹیکل VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*جسم کی خود ملکیت*) — صحت، حیاتیاتی پیمائش اور بنیادی مادے سے منسلک ریکارڈ
 - [آرٹیکل IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*تجرباتی اور اخذ شدہ ڈیٹا کے حقوق*) — ہستی کے اپنے تعامل سے حاصل ڈیٹا
-- [نگرانی کی حد](definitions/privacy_and_information.md#defc24-surveillance-boundary) — ہستیوں کا اندراج، نگرانی اور سرگرمی کا سراغ
+- [نگرانی کی حد](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — ہستیوں کا اندراج، نگرانی اور سرگرمی کا سراغ
 
 **تعریف:** شناخت شدہ یا معقول طور پر قابل شناخت ہستی، بشمول فوت شدہ ہستی، کے بارے میں معلومات، اور ایسی معلومات جو اکیلے یا دیگر معقول طور پر دستیاب معلومات کے ساتھ اس سے منسلک ہو سکیں۔ اس میں ذاتی، تعلقاتی، رویے، صحت، مالیات، شناخت، نسبت اور شرکت کی معلومات اور ہستی کے بارے میں اخذ کردہ نتائج شامل ہیں۔ فرضی نام، نام ہٹانا، پہلے اشاعت یا حامل کی تبدیلی اس وقت تک قسم I کا برتاؤ ختم نہیں کرتے جب تک دوبارہ شناخت معقول طور پر ممکن ہو۔ شناخت اور تصدیق کا مواد، مثلاً اسناد، کلیدیں، دستخط اور شناخت کنندے، شناخت یا توثیق کا کام کرتے وقت **قسم K بھی** ہے ([§6 قسم K](#6-type-k-key--identity-and-verification-data))۔ مثالیں
 - **اسناد اور شناخت کنندے:**

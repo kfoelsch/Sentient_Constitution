@@ -154,7 +154,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">تعریف:</span></strong> [ضرورت](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+<strong><span style="color: #2563eb;">تعریف:</span></strong> [ضرورت](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
 
 *سادہ الفاظ میں: جائزہ لینے والے پہلے باب ہشتم اثر خانہ قبول کرتے ہیں، پھر جو ہوا اس کی ایک مربوط تصویر بناتے ہیں: ایک قسط، ایک مسلسل مہم، یا دوسرا متحد واقعہ۔ وہ چھ جانچ استعمال کرتے ہیں—ارادہ، ریکارڈ، واپسی اثر، حقیقی رکاوٹ، جبری قبضہ، اور تدارک کی عملی کالعدمیت—تاکہ فیصلہ کریں آئین مخالف نامزدگی لاگو ہوتی ہے یا نہیں۔ حقیقی مسودہ غلطی جو فوری ٹھیک ہو کچھ تبدیلی یا ریکارڈ مقدمات میں نامزدگی ہرا سکتی ہے، مگر حقیقی بغاوت راستے کو معاف نہیں کرتی۔ وہ نامزدگی کھیلنے کے لیے ایک اسکیم نہیں توڑ سکتے۔*
 
@@ -249,7 +249,7 @@
 حتمی نامزدگی کو چاہیے:
 
 - بلند جائزہ؛
-- [ثبوت کا تحفظ](definitions/transparency_and_audit.md#evidence-preservation)؛
+- [ثبوت کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation)؛
 - شائع شدہ تدارک کنٹرول؛
 - تصدیق پر متناسب پابندیاں یا مرمت؛ اور
 - مماثل باب نہم کیفیت نتائج۔
@@ -302,10 +302,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · جائزہ · اطاعت</span></strong></summary>
 
-- [تدارک اور اصلاح](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [بحالی انصاف](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-c)
-- [جوابدہی](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [تناسب](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
+- [تدارک اور اصلاح](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [بحالی انصاف](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-c)
+- [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [تناسب](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 

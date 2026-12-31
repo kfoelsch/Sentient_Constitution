@@ -25,9 +25,9 @@ Une règle de financement ne protège la sélection que si elle est difficile à
 
 - Préambule :
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) : les éléments portés par ce fichier :
-    - [Accountability](definitions/apex_accountability_leg.md#accountability) : chaque don est traçable jusqu’à sa source réelle,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight) : un siège indépendant décide des demandes d’identité protégée et révise tout plafond supérieur,
-    - [Participation](definitions/apex_participation_leg.md#participation) : la communauté autorisante décide qui gouverne, sans argent extérieur,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability) : chaque don est traçable jusqu’à sa source réelle,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight) : un siège indépendant décide des demandes d’identité protégée et révise tout plafond supérieur,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : la communauté autorisante décide qui gouverne, sans argent extérieur,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) : les deux objectifs servis par ce fichier :
     - [Flourishing](core_00.000_preamble.md#flourishing) : ceux qui gouvernent répondent aux êtres sensibles qu’ils servent, pas à leurs financeurs,
     - [Continuity](core_00.000_preamble.md#continuity) : la révision détecte les nouveaux canaux d’influence avant leur enracinement,

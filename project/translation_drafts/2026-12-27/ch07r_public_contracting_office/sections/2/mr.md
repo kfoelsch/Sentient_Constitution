@@ -26,7 +26,7 @@
 
 - प्रस्तावना:
   - [दोन मूलभूत प्रश्न](core_00.000_preamble.md#two-fundamental-questions): कारण सार्वजनिक पैशांनी प्रामाणिक वितरणाला बक्षीस द्यावे, जादा खर्च किंवा दोषांना पैसे देऊ नयेत;
-  - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability) आणि [देखरेख](definitions/apex_oversight_leg.md#oversight), कारण प्रत्येक बोली गुण, बदल आदेश आणि गुणवत्ता परिणाम सार्वजनिक राहतो;
+  - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability) आणि [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight), कारण प्रत्येक बोली गुण, बदल आदेश आणि गुणवत्ता परिणाम सार्वजनिक राहतो;
 - दुसऱ्या प्रकरणाची तत्त्वे:
   - [बाजार रचना](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [प्रकरण दोन §19.1.1 प्रोत्साहनांनी काय करावे](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

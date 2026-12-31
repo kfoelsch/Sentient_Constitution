@@ -25,9 +25,9 @@
 
 - دیباچہ:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): اس فائل میں شامل پہلو:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): کردار رکھنے والوں کو شائع شدہ راستے سے منصفانہ طریقے پر ہٹایا جا سکتا ہے؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): کوئی ایک تقرری دھڑا مسلسل دوروں میں تشریحی ادارے کو قابو نہیں کرتا؛
-    - [Participation](definitions/apex_participation_leg.md#participation): کوئی بھی کردار کی ضروریات اور اپنی اہلیت دیکھ سکتا ہے؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): کردار رکھنے والوں کو شائع شدہ راستے سے منصفانہ طریقے پر ہٹایا جا سکتا ہے؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): کوئی ایک تقرری دھڑا مسلسل دوروں میں تشریحی ادارے کو قابو نہیں کرتا؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): کوئی بھی کردار کی ضروریات اور اپنی اہلیت دیکھ سکتا ہے؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [Flourishing](core_00.000_preamble.md#flourishing): کردار شائع شدہ میرٹ پر بھرتے ہیں، سرپرستی پر نہیں؛
     - [Continuity](core_00.000_preamble.md#continuity): جانشینی کا انتظام اور گردش اداروں کو فعال اور قبضے سے محفوظ رکھتے ہیں؛

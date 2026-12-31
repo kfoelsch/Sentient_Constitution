@@ -23,7 +23,7 @@ Enquanto a validade estiver em dúvida, [Capítulo Vinte](core_19.000_non_regres
 
 - escrutínio elevado;
 - suspensão provisória quando materialmente necessária;
-- [Preservação de Evidências](definitions/transparency_and_audit.md#defo13-evidence-preservation); e
+- [Preservação de Evidências](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); e
 - publicação da reparação.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

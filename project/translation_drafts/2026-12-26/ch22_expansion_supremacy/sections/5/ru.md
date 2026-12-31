@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
-- Предшествующие ссылки: [Глава двадцать первая §10.1 Непрерывность верховенства и прав на оспаривание при поправках](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) непрерывность верховенства при поправках; [Глава третья *Структура полномочий и внутренняя иерархия*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- Предшествующие ссылки: [Глава двадцать первая §10.1 Непрерывность верховенства и прав на оспаривание при поправках](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) непрерывность верховенства при поправках; [Глава третья *Структура полномочий и внутренняя иерархия*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 - Подразделы: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - Последующие ссылки: [§6](#6-disputes-involving-external-legal-orders) внешние суды и сохранённые внутренние пути пересмотра; [Глава двадцатая](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) недопустимость регресса при манёврах внутренней иерархии.
-- Читайте вместе с: [Глава третья *Структура полномочий и внутренняя иерархия*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), на которую ссылается нормативный текст §4.1.
+- Читайте вместе с: [Глава третья *Структура полномочий и внутренняя иерархия*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), на которую ссылается нормативный текст §4.1.
 </details>
 
 <br>

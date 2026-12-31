@@ -34,9 +34,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [필요성](definitions/harm_and_proportionality.md#defa-i6-necessity) · [필요성](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [비례성](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [비례성](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [중](definitions/harm_and_proportionality.md#proportionality-a) · [중](definitions/harm_and_proportionality.md#proportionality-a) · [기음](definitions/harm_and_proportionality.md#proportionality-c)
-- [Use of Force](definitions/force_and_coercion.md#defa45-use-of-force) · [Use of Force](definitions/force_and_coercion.md#defa45-use-of-force) · [M](definitions/force_and_coercion.md#use-of-force-constitutional-a) · [A](definitions/force_and_coercion.md#use-of-force-constitutional-a) · [C](definitions/force_and_coercion.md#use-of-force-constitutional-c)
+- [필요성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [필요성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [비례성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [비례성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [중](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [중](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [기음](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Use of Force](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) · [Use of Force](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) · [M](definitions/subcore_03.accountability_force_and_coercion.md#use-of-force-constitutional-a) · [A](definitions/subcore_03.accountability_force_and_coercion.md#use-of-force-constitutional-a) · [C](definitions/subcore_03.accountability_force_and_coercion.md#use-of-force-constitutional-c)
 
 </details>
 
@@ -62,4 +62,4 @@
 
 XXVI-A는 공개 무력과 군사 권력, XXVI-B는 자율 치명 또는 강제 시스템, XXVI-C는 징집과 비상 무력의 정상화 및 책임, XXVI-D는 XXVII과 공유하는 행위 기록을 규율한다.
 
-**범위 밖:** 국가나 유사 권력이 처벌 또는 전투 밖의 의도적 결과로 생명을 빼앗는 것은 XXIX-B와 제3장의 비가역적 박탈 정의에 따라 절대 금지된다. 인간, 기계 또는 양자가 결정해도 이 조는 허용, 정당화, 확대하거나 법적 근거를 주지 않는다. 전투, 비상, 무력 또는 자동 결정이라 불러도 달라지지 않는다. 이런 처벌은 XXIX-B와 해당 정의만으로 판단하며 이 조로 해석하지 않는다. [비가역적 박탈](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)
+**범위 밖:** 국가나 유사 권력이 처벌 또는 전투 밖의 의도적 결과로 생명을 빼앗는 것은 XXIX-B와 제3장의 비가역적 박탈 정의에 따라 절대 금지된다. 인간, 기계 또는 양자가 결정해도 이 조는 허용, 정당화, 확대하거나 법적 근거를 주지 않는다. 전투, 비상, 무력 또는 자동 결정이라 불러도 달라지지 않는다. 이런 처벌은 XXIX-B와 해당 정의만으로 판단하며 이 조로 해석하지 않는다. [비가역적 박탈](definitions/subcore_03.accountability_force_and_coercion.md#defa44-irreversible-deprivation-measure)

@@ -7,4 +7,4 @@
 
 #### 6.6 Standing 기록 보관
 
-지도가 명시해야 할 사항은 [궤적 기록](definitions/standing.md#defa312-standing-record)의 종류에 따라 달라진다. 두 종류는 서로 다른 이해충돌을 겪기 때문이다(../../10-B §7 기록 보관 및 개시 권한, *대상에 따른 두 종류의 궤적 기록*). 제11장은 네 좌석 요건을 궤적 기록 자체에 적용한다. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)
+지도가 명시해야 할 사항은 [궤적 기록](definitions/subcore_03.accountability_standing.md#defa312-standing-record)의 종류에 따라 달라진다. 두 종류는 서로 다른 이해충돌을 겪기 때문이다(../../10-B §7 기록 보관 및 개시 권한, *대상에 따른 두 종류의 궤적 기록*). 제11장은 네 좌석 요건을 궤적 기록 자체에 적용한다. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)

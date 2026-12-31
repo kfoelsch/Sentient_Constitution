@@ -13,7 +13,7 @@ Tout organisme indépendant publie sa capacité de travail selon les conditions 
 
 - **Ce qui est publié :**
   - **Chiffres de capacité :** le travail entrant, le travail en cours, les effectifs et les délais constatés par rapport aux échéances sont publiés automatiquement à mesure que les registres changent, sans décision de publication, et utilisés tels quels pour la maîtrise statistique des processus ;
-  - **Seuil de capacité :** son [seuil de capacité](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) est le niveau au-delà duquel l’organisme ne peut plus accomplir son travail dans les délais et selon ses normes ; et
+  - **Seuil de capacité :** son [seuil de capacité](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) est le niveau au-delà duquel l’organisme ne peut plus accomplir son travail dans les délais et selon ses normes ; et
   - **Seuil d’alerte inférieur :** un niveau suffisamment inférieur au seuil de capacité évite qu’un renfort ou une transmission commence et cesse au gré de petites variations.
 - **Comment ils sont fixés :**
   - **Méthode publiée :** les deux seuils sont fixés par une méthode publiée à partir des chiffres propres à l’organisme, selon les méthodes de [la sous-structure 2-A — Surveillance des processus et maîtrise statistique](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) ;

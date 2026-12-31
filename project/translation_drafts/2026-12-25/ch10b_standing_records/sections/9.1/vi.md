@@ -21,10 +21,10 @@ Hồ sơ nộp nhầm cơ quan được chuyển và giữ ngày nộp. Không b
 
 **Cơ quan đăng ký làm gì:**
 - Nhận Hiến chương cùng Bản đồ Vai trò và tuyên bố kiểm tra hình thành, ghi phiên bản và ngày nộp. Ai cũng có thể nộp, kể cả Bên Vận hành Loại P chọn công bố.
-- Chỉ kiểm tra tính đầy đủ theo mức tối thiểu của [Chương Năm §5 Điều Hiến chương Hệ thống và Tổ chức phải nêu](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state), mỗi mục có mặt, mỗi [Tham chiếu Hiến chương](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) tra được và người nộp là thẩm quyền quản trị hay thay mặt họ.
+- Chỉ kiểm tra tính đầy đủ theo mức tối thiểu của [Chương Năm §5 Điều Hiến chương Hệ thống và Tổ chức phải nêu](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state), mỗi mục có mặt, mỗi [Tham chiếu Hiến chương](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) tra được và người nộp là thẩm quyền quản trị hay thay mặt họ.
 - Cấp biên nhận có ngày nêu đủ hay liệt kê phần thiếu.
 - Giữ sổ công khai về hồ sơ nộp, phiên bản, sửa đổi và ngày xem xét. Hai loại dùng chung định dạng.
-- Nhận yêu cầu theo [Chương Năm §3.6 Nếu thiếu Hiến chương Hệ thống hay Tổ chức](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) và báo cáo nội bộ về vượt ngưỡng theo [Tính Trọng yếu theo Lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), chuyển cho cơ quan phân tuyến theo **CF-15.415 §4** (*Cơ quan Phân tuyến Tiếp nhận*) mà không phán xét.
+- Nhận yêu cầu theo [Chương Năm §3.6 Nếu thiếu Hiến chương Hệ thống hay Tổ chức](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) và báo cáo nội bộ về vượt ngưỡng theo [Tính Trọng yếu theo Lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), chuyển cho cơ quan phân tuyến theo **CF-15.415 §4** (*Cơ quan Phân tuyến Tiếp nhận*) mà không phán xét.
 
 **Không làm gì:**
 - Không cấp hay từ chối phép hình thành hoặc hoạt động.

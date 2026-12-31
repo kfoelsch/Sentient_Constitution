@@ -15,9 +15,9 @@ Tout contrôle ultérieur, de certification, de statut ou de forum, demande si l
 
 - Préambule:
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad):
-    - [Participation](definitions/apex_participation_leg.md#participation): Les personnes touchées peuvent lire les limites avant de s’y fier.
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability): Chaque rôle est tenu par un titulaire nommé qui en répond.
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight): Les contrôleurs comparent les actes aux promesses.
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): Les personnes touchées peuvent lire les limites avant de s’y fier.
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability): Chaque rôle est tenu par un titulaire nommé qui en répond.
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight): Les contrôleurs comparent les actes aux promesses.
   - [Deux fins constitutionnelles](core_00.000_preamble.md#two-constitutional-aims):
     - [Épanouissement](core_00.000_preamble.md#flourishing): Les êtres sensibles peuvent se fier aux systèmes et institutions respectant leurs limites publiées.
     - [Continuité](core_00.000_preamble.md#continuity): Les limites écrites les maintiennent dans leur périmètre à mesure qu’ils grandissent.

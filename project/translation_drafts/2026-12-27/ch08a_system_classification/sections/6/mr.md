@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - पूर्वसंदर्भ: [उपप्रकरण 8-B प्रणाली सुसंगती प्रमाणन मूल्यमापन](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- यासोबत वाचा: [प्रणाली वर्गीकरण नोंद](definitions/system_certification.md#defc-s83-system-classification-record).
+- यासोबत वाचा: [प्रणाली वर्गीकरण नोंद](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@
 अवलंबित्वाचा प्रकार असा शोधा आणि नोंदवा:
 
 - **सर्वांत प्रबळ अवलंबित्व वापरा:** सामान्य, खालावलेल्या आणि विरोधात्मक परिस्थिती पाहा. अवलंबित्वाच्या साखळ्यांतून येणारे, प्रणालींच्या एकत्रित कार्यातून निर्माण होणारे किंवा अनेक प्रणालींमध्ये जमा होणारे अवलंबित्व समाविष्ट करा.
-- **प्रणाली वर्गाशेजारी नोंदवा:** [प्रणाली वर्गीकरण नोंद](definitions/system_certification.md#defc-s83-system-classification-record) मध्ये दोन्ही असले पाहिजेत. अक्षरे अनेकदा जुळतात, पण एक निष्कर्ष दुसऱ्याची जागा घेत नाही. उदाहरणार्थ, अतिशय मोठा उत्पादक केवळ स्वतःच्या जोखमीमुळे वर्ग A असू शकतो, तर खरेदीदार त्याच्यावर केवळ Dep-L स्तरावर अवलंबून असतात.
+- **प्रणाली वर्गाशेजारी नोंदवा:** [प्रणाली वर्गीकरण नोंद](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) मध्ये दोन्ही असले पाहिजेत. अक्षरे अनेकदा जुळतात, पण एक निष्कर्ष दुसऱ्याची जागा घेत नाही. उदाहरणार्थ, अतिशय मोठा उत्पादक केवळ स्वतःच्या जोखमीमुळे वर्ग A असू शकतो, तर खरेदीदार त्याच्यावर केवळ Dep-L स्तरावर अवलंबून असतात.
 - **त्याचा उपयोग:** अवलंबित्वाचा प्रकार अत्यावश्यक प्रणालीचा विश्वस्त कोण हे ठरवण्यास ([उपप्रकरण 9-A §6 विश्वस्त म्हणून वर्गीकरण](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) आणि एखाद्या घटकावर हलकी कर्तव्ये लागू करता येतील का हे ठरवण्यास मदत करतो ([CS-8.305 §7 वर्गीकरण शासन, प्रकटीकरण आणि आव्हान](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

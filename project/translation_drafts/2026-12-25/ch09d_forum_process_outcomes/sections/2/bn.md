@@ -26,10 +26,10 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলের স্তম্ভ:
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): প্রতিষ্ঠান দ্বারা প্রভাবিত সচেতন সত্তারা উদ্বেগ জানাতে ও প্রত্যয়নে আপত্তি তুলতে পারে;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিষ্ঠান নিয়ন্ত্রণ করে না এমন ফোরাম সিদ্ধান্ত নেয় এবং প্রাতিষ্ঠানিক প্রত্যয়ন নথিতে কারণ প্রকাশ করে;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): প্রতিষ্ঠান কখনো নিজের পর্যালোচক বেছে নেয় না;
-    - [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness): নির্ধারিত সময়ের মধ্যে পর্যালোচনা শেষ হয়;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): প্রতিষ্ঠান দ্বারা প্রভাবিত সচেতন সত্তারা উদ্বেগ জানাতে ও প্রত্যয়নে আপত্তি তুলতে পারে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিষ্ঠান নিয়ন্ত্রণ করে না এমন ফোরাম সিদ্ধান্ত নেয় এবং প্রাতিষ্ঠানিক প্রত্যয়ন নথিতে কারণ প্রকাশ করে;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): প্রতিষ্ঠান কখনো নিজের পর্যালোচক বেছে নেয় না;
+    - [সময়ানুবর্তিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness): নির্ধারিত সময়ের মধ্যে পর্যালোচনা শেষ হয়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইলের সেবায় উভয় লক্ষ্য:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সচেতন সত্তারা প্রত্যয়িত প্রতিষ্ঠানের ওপর আস্থা রাখতে পারে;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): স্বাধীন পর্যালোচনা দখলকৃত প্রতিষ্ঠানকে যৌথ ক্ষমতা ধরে রাখা থেকে বিরত রাখে;

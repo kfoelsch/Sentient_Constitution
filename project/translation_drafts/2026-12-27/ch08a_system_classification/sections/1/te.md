@@ -13,9 +13,9 @@
 
 - పైస్థాయి: [ఎనిమిదవ అధ్యాయం వ్యవస్థ అనుగుణత ధృవీకరణ](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [Subcore 8-B వ్యవస్థ అనుగుణత ధృవీకరణ మూల్యాంకనం](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - దీనితో చదవాలి
-  - [ప్రమాదం](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [గణనీయ ప్రభావం](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [ఆధారపడటం](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); మరియు
+  - [ప్రమాదం](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [గణనీయ ప్రభావం](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [ఆధారపడటం](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); మరియు
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*వ్యవస్థ వర్గీకరణ యంత్రాంగం*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [ఎనిమిదవ అధ్యాయం వ్యవస్థ అనుగుణత ధృవీకరణ](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification), [Subcore 8-B — వ్యవస్థ అనుగుణత ధృవీకరణ — మూల్యాంకనం](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) వ్యవస్థ వర్గీకరణను ధృవీకరణ, సమీక్షకు వర్తింపజేస్తాయి.
 - [మూడవ అధ్యాయం పునాది నిర్వచనాలు](core_03.000_definitions_home.md#chapter-three-foundational-definitions) *ప్రమాదం*, *గణనీయ ప్రభావం*, *ఆధారపడటం* పదాల ప్రామాణిక నిర్వచనాలను నిర్దేశిస్తుంది. ఆ అర్థాలతో వ్యవస్థలను ఎలా వర్గీకరించాలో ఈ Subcore నిర్దేశిస్తుంది.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*వ్యవస్థ వర్గీకరణ యంత్రాంగం*) వర్గీకరణను నమోదు చేయడం, వెల్లడించడం, ఆడిట్ చేయడం, సవాలు చేయడం కోసం ప్రక్రియలను నిర్దేశిస్తుంది. [రంగానికి ప్రత్యేకమైన గణనీయత](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) పై సవాలు ఎలా సాగాలో §9 (*తేలికపాటి వర్గీకరణ సవాలు ప్రక్రియ*) నిర్దేశిస్తుంది.
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*వ్యవస్థ వర్గీకరణ యంత్రాంగం*) వర్గీకరణను నమోదు చేయడం, వెల్లడించడం, ఆడిట్ చేయడం, సవాలు చేయడం కోసం ప్రక్రియలను నిర్దేశిస్తుంది. [రంగానికి ప్రత్యేకమైన గణనీయత](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) పై సవాలు ఎలా సాగాలో §9 (*తేలికపాటి వర్గీకరణ సవాలు ప్రక్రియ*) నిర్దేశిస్తుంది.
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*కీలక వ్యవస్థ సంరక్షణ*) సంరక్షకుల బాధ్యతలను నిర్దేశిస్తుంది. [Subcore 9-A §6 సంరక్షకుడిగా వర్గీకరణ](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) ఎవరు సంరక్షకులో నిర్ణయిస్తుంది.
 
 **Subcore పరిధి:** ఇందులో ఇవి ఉన్నాయి.

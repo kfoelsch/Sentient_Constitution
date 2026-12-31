@@ -26,10 +26,10 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): وہ ستون جنہیں یہ فائل سنبھالتی ہے:
-    - [شرکت](definitions/apex_participation_leg.md#participation): ادارے سے متاثرہ صاحبِ احساس ہستیاں خدشات اٹھا سکتی ہیں اور تصدیق پر اعتراض کر سکتی ہیں؛
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): ادارے کے اختیار سے باہر فورم فیصلہ کرتا ہے اور اس کی وجوہ ادارہ جاتی تصدیق کے ریکارڈ میں شائع ہوتی ہیں؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): ادارہ کبھی اپنا جائزہ لینے والا منتخب نہیں کرتا؛
-    - [بروقت عمل](definitions/apex_timeliness_leg.md#timeliness): جائزہ مقررہ مدت میں مکمل ہوتا ہے؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): ادارے سے متاثرہ صاحبِ احساس ہستیاں خدشات اٹھا سکتی ہیں اور تصدیق پر اعتراض کر سکتی ہیں؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ادارے کے اختیار سے باہر فورم فیصلہ کرتا ہے اور اس کی وجوہ ادارہ جاتی تصدیق کے ریکارڈ میں شائع ہوتی ہیں؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): ادارہ کبھی اپنا جائزہ لینے والا منتخب نہیں کرتا؛
+    - [بروقت عمل](definitions/subcore_03.apex_timeliness_leg.md#timeliness): جائزہ مقررہ مدت میں مکمل ہوتا ہے؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [فروغ](core_00.000_preamble.md#flourishing): صاحبِ احساس ہستیاں تصدیق شدہ ادارے پر بھروسا کر سکتی ہیں؛
     - [تسلسل](core_00.000_preamble.md#continuity): آزاد جائزہ زیرِ اثر آ چکے اداروں کو مشترکہ طاقت رکھنے سے روکتا ہے؛

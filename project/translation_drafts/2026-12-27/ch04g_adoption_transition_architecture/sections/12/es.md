@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Traza</span></strong></summary>
 
 - Fuente superior: [Artículo XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adopción por fases y continuidad del mínimo de derechos*), [Artículo XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Deberes de contención, deberes de prestación y preparación para la aplicación*), and [Artículo XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Vías de salida ante fallos, nuevo punto de referencia y trazabilidad*).
-- Leer con: [§11 Registro de consecución del mínimo de derechos](#11-rights-floor-attainment-ledger) and [Registro de contención](definitions/adoption_and_transition.md#defc-i45-restraint-record).
+- Leer con: [§11 Registro de consecución del mínimo de derechos](#11-rights-floor-attainment-ledger) and [Registro de contención](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record).
 
 </details>
 

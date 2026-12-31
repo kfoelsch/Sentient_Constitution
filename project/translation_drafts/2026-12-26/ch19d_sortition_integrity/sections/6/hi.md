@@ -28,11 +28,11 @@
   - **सभी के लिए जाँच योग्य लॉटरी:** निर्वाचन कार्यालय [Subcore 7-A §8 Public Draws](subcore_07.010_electoral_office.md#8-public-draws) के तहत सार्वजनिक यादृच्छिकता स्रोत से लॉटरी चलाता है। विधि और इनपुट पहले प्रकाशित होते हैं ताकि कोई भी परिणाम दोहरा सके।
 - **जवाबदेही और प्रतिनिधित्व:**
   - **कार्यकाल की जवाबदेही:** लॉटरी से चुने सदस्य बड़े निकाय के लिए पुनः चुनाव का सामना नहीं करते, इसलिए तंत्र ये सभी देता है।
-    - हर [materially binding act](definitions/governance_architecture.md#defa-s33-materially-binding-act) पर हर सदस्य का मत उसके कार्य अभिलेख में दर्ज होता है;
+    - हर [materially binding act](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) पर हर सदस्य का मत उसके कार्य अभिलेख में दर्ज होता है;
     - कार्यकाल के अंत में बड़े निकाय से स्वतंत्र स्थान हर सदस्य के आचरण की समीक्षा करता है और समीक्षा प्रकाशित होती है; और
     - कारण से हटाना [Subcore 18-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) के तहत उपलब्ध है।
   - **प्रभावित वर्ग:** लॉटरी किसी महत्वपूर्ण रूप से प्रभावित वर्ग को उच्च प्रभाव निर्णय के लिए [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*हितधारक प्रणाली सहभागिता और प्रतिनिधित्व*) द्वारा आवश्यक प्रतिनिधित्व मार्ग न दे तो तंत्र एक और स्तर, आरक्षित स्थान या प्रकाशित मार्ग से उसे जोड़ता है।
-  - **स्थायी सभा में संपर्क:** बड़ा निकाय स्थायी सभा हो तो [§4 Published Integrity Rules](#4-published-integrity-rules) का निजी संपर्क प्रतिबंध [**interested party**](definitions/governance_architecture.md#defa-s46-interested-party) के संपर्क पर लागू होता है। प्राधिकृत समुदाय का सदस्य अपने निजी तौर पर चयनित सदस्य से संपर्क कर सकता है और संपर्क खुले जानकारी अभिलेख में दर्ज होता है। [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*प्रभाव संपर्क और पैरवी की सीमाएँ*) के अन्य सभी न्यूनतम नियम सबसे कड़ाई से लागू होते हैं।
+  - **स्थायी सभा में संपर्क:** बड़ा निकाय स्थायी सभा हो तो [§4 Published Integrity Rules](#4-published-integrity-rules) का निजी संपर्क प्रतिबंध [**interested party**](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party) के संपर्क पर लागू होता है। प्राधिकृत समुदाय का सदस्य अपने निजी तौर पर चयनित सदस्य से संपर्क कर सकता है और संपर्क खुले जानकारी अभिलेख में दर्ज होता है। [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*प्रभाव संपर्क और पैरवी की सीमाएँ*) के अन्य सभी न्यूनतम नियम सबसे कड़ाई से लागू होते हैं।
 
 ---
 

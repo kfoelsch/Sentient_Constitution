@@ -13,7 +13,7 @@
 Mọi hội đồng quyết định theo các quy tắc sau:
 
 - **Công khai:** các phiên họp và tài liệu đều công khai, trừ bí mật nghiệp vụ có phạm vi hẹp và thời hạn theo mục 8.
-- **Ghi phiếu:** phiếu của từng thành viên về mọi [hành vi có tính ràng buộc thực chất](definitions/governance_architecture.md#defa-s33-materially-binding-act) được ghi trong Hồ sơ Hành vi.
+- **Ghi phiếu:** phiếu của từng thành viên về mọi [hành vi có tính ràng buộc thực chất](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) được ghi trong Hồ sơ Hành vi.
 - **Đa số:** quy tắc chung, ngân sách và việc chọn hoặc bãi nhiệm hành pháp được thông qua theo đa số thành viên. Hai phần ba thành viên là cần thiết cho:
   - mọi hành vi hạn chế một quyền;
   - mọi sự đồng thuận theo [Chương Hai mươi mốt §12 Phê chuẩn và thông qua](core_20.000_amendment_ratification.md#12-ratification-and-adoption);

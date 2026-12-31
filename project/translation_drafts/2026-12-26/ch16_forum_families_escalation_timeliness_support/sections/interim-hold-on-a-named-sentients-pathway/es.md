@@ -7,7 +7,7 @@
 
 #### Retención provisional de la vía de un sentiente identificado
 
-Esta subsección establece la [Suspensión provisional](definitions/accountability_and_redress.md#defa-s113-interim-hold), una medida entre una alegación y la constatación verificada de una infracción. Es protección provisional dirigida al ejercicio de un rol, autoridad, vía restringida o asunto identificado por un sentiente identificado. No constituye constatación de infracción, bloqueo ni sanción.
+Esta subsección establece la [Suspensión provisional](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold), una medida entre una alegación y la constatación verificada de una infracción. Es protección provisional dirigida al ejercicio de un rol, autoridad, vía restringida o asunto identificado por un sentiente identificado. No constituye constatación de infracción, bloqueo ni sanción.
 
 **Cuándo y cómo se emite una retención:**
 
@@ -45,13 +45,13 @@ Esta subsección establece la [Suspensión provisional](definitions/accountabili
 
 **Lo que una retención no hace:**
 
-- **Sin constatación de infracción ni efecto en la trayectoria:** Una retención no prueba la alegación ni permite inferencias adversas. No es un [Registro de trayectoria](definitions/standing.md#defa312-standing-record), un insumo del Capítulo Diez ni una designación del Capítulo Catorce, y solo el proceso de fondo verifica los hechos ([Subnúcleo 10-B §4.7 Límite del foro](subcore_10.020_standing_assessment.md#47-forum-boundary)).
+- **Sin constatación de infracción ni efecto en la trayectoria:** Una retención no prueba la alegación ni permite inferencias adversas. No es un [Registro de trayectoria](definitions/subcore_03.accountability_standing.md#defa312-standing-record), un insumo del Capítulo Diez ni una designación del Capítulo Catorce, y solo el proceso de fondo verifica los hechos ([Subnúcleo 10-B §4.7 Límite del foro](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **Sin reemisión:** Tras vencer o terminar una retención, no se emite otra sobre los mismos hechos o sustancialmente iguales sin hechos nuevos verificados.
 - **Bloqueo y tiempo:** Una retención nunca se convierte en bloqueo de trayectoria. Si el proceso de fondo verifica una infracción, las reglas del bloqueo se aplican desde la constatación, y el tiempo bajo retención en la misma vía restringida cuenta para el límite del bloqueo según [Capítulo Doce §4.6 Suspensiones y bloqueos provisionales](core_12.000_violation_consequences.md#46-interim-holds-and-locks).
 
 **Errores y publicación:**
 
-- **Si la retención fue errónea:** Una retención que vence sin constatación de infracción o es anulada se registra como tal. No se infiere nada adverso. El sentiente tiene derecho a [Reparación y remediación](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) por las pérdidas durante la retención, y un patrón de retenciones indebidas abre revisión de **Integridad**.
+- **Si la retención fue errónea:** Una retención que vence sin constatación de infracción o es anulada se registra como tal. No se infiere nada adverso. El sentiente tiene derecho a [Reparación y remediación](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) por las pérdidas durante la retención, y un patrón de retenciones indebidas abre revisión de **Integridad**.
 - **Publicación:** Para cada aplicación y período, el adoptante publica las retenciones emitidas, los asuntos de fondo abiertos, las retenciones vencidas sin constatación de infracción, las anuladas y la duración mediana, según el calendario de **CF-15.445** (*Desempeño de foros, requisitos de atrasos, oportunidad de publicación y accesibilidad*). Un patrón de retenciones vencidas sin uso o anuladas, o de retenciones repetidas sobre el mismo sentiente y asunto, es prueba para revisión de **Integridad**.
 
 **Dónde puede usarse una retención:**
@@ -61,7 +61,7 @@ Esta subsección establece la [Suspensión provisional](definitions/accountabili
   - la votación de gobernanza o la **Elección Constitucional Fundamental**, que solo puede afectar un bloqueo tras una infracción verificada;
   - el discurso, reunión, disenso, petición, denuncia protegida o defensa;
   - el Piso de Derechos o el acceso crítico para la supervivencia;
-  - el propio estatus de [Parte interesada](definitions/collective_choice_and_association.md#defp-s61-stakeholder);
+  - el propio estatus de [Parte interesada](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder);
   - la existencia o funcionamiento de una Parte Autorizada entera, para la que se nombra un administrador provisional si quedara sin titular legítimo y otros dependieran de ella;
   - la operación de una Parte Operativa por un sentiente que sea su único titular, que solo puede alcanzarse con los grados leves (divulgación y seguimiento o cotitular independiente), salvo que se demuestre daño a otros conforme al fundamento anterior; o
   - la propiedad general, distinta del peso, fondos o llaves concretos en disputa.

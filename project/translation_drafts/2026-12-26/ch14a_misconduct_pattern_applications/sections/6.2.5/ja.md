@@ -12,7 +12,7 @@
 [§6.2 執行拒否、抑圧または不訴追行為](#62-enforcement-refusal-suppression-or-non-prosecution-conduct)に基づく訴追や執行をしないという争われた判断は、次のいずれも憲法上閉ざすことができない。
 - **調査と証拠：**
   - 独立調査；
-  - [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)；
+  - [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)；
   - 保護対象の報告；
 - **監査と当事者適格：**
   - 監査；

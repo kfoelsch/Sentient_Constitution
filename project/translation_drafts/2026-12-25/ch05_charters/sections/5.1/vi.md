@@ -23,13 +23,13 @@
 
    - **Không phải là từ chối:** Việc loại bỏ một nhóm khỏi danh sách này không có nghĩa là nó nằm ngoài phạm vi áp dụng. Một người có tri giác mà Đảng đặc quyền ảnh hưởng nghiêm trọng sẽ được mọi Sàn Quyền bảo vệ cho dù tài liệu có nêu tên nó hay không và một danh sách hẹp hơn mức độ tin cậy thực sự sẽ được đọc so với mức độ tin cậy thực sự.
 
-6. **Giả định phân loại:** Lớp hoặc cấp quản lý có trách nhiệm được dựa vào, với [Con trỏ điều lệ](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) tới **CS-8.305** (cơ chế phân loại hệ thống), **8-A** (phân loại hệ thống) và **CS-19.305** (quản lý có trách nhiệm các hệ thống thiết yếu) khi áp dụng.
+6. **Giả định phân loại:** Lớp hoặc cấp quản lý có trách nhiệm được dựa vào, với [Con trỏ điều lệ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) tới **CS-8.305** (cơ chế phân loại hệ thống), **8-A** (phân loại hệ thống) và **CS-19.305** (quản lý có trách nhiệm các hệ thống thiết yếu) khi áp dụng.
 
-7. **[Bản đồ vai trò điều lệ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map):** cái Bản đồ vai trò điều lệ, hoặc Con trỏ điều lệ tới tài liệu đã xuất bản là Bản đồ vai trò điều lệ ([§6](#6-the-charter-role-map-and-standing-record-custody)).
+7. **[Bản đồ vai trò điều lệ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map):** cái Bản đồ vai trò điều lệ, hoặc Con trỏ điều lệ tới tài liệu đã xuất bản là Bản đồ vai trò điều lệ ([§6](#6-the-charter-role-map-and-standing-record-custody)).
 
 8. **Điều lệ ràng buộc sự lựa chọn của các bên liên quan:**
 
-   - **Khi nó được áp dụng:** khi sự bất đồng thực sự giữa những người bị ảnh hưởng đòi hỏi sự lựa chọn ràng buộc của các bên liên quan trong hệ thống. [Sự lựa chọn của các bên liên quan ràng buộc Def.P2](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) gọi đây là phạm vi nhập học của nó.
+   - **Khi nó được áp dụng:** khi sự bất đồng thực sự giữa những người bị ảnh hưởng đòi hỏi sự lựa chọn ràng buộc của các bên liên quan trong hệ thống. [Sự lựa chọn của các bên liên quan ràng buộc Def.P2](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice) gọi đây là phạm vi nhập học của nó.
 
    - **Nó chỉ ra điều gì:** live Charter Pointers tới ba bộ quy tắc đã được xuất bản: trình tự quyết định (lựa chọn được thực hiện như thế nào), quy tắc trọng số (ai được nói bao nhiêu) và quy tắc về quyền-xung đột-bản ghi (bản ghi phải hiển thị gì khi các quyền xung đột).
 
@@ -55,4 +55,4 @@
 
 - **Trước vận hành:** Thể chế phải có kế hoạch trước khi thực thi thẩm quyền thực chất với người khác, và lớp A, B, C đợi kết luận sẵn sàng. Sau thông báo và điều trần, kế hoạch thiếu hoặc vô lý phải sửa đúng hạn, nếu không là căn cứ giải thể theo Subcore 9-E §3.5. [Subcore 9-E §3.5](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)
 
-13. **Bản ghi loại dữ liệu hệ thống:** Với hệ thống có tác động thực chất, con trỏ Hiến chương tới bản ghi hiện hành hoặc bản công khai hiện hành. Bản ghi được duy trì độc lập và kiểm toán được theo Subcore 4-A. Công bố và thông tin bảo vệ theo CS-4.305 §8.2. Bản công khai không thay bản ghi. [con trỏ điều lệ](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) [Bản ghi loại dữ liệu hệ thống](definitions/system_certification.md#defc-s84-system-data-types-record) [4-A · Loại dữ liệu](subcore_04.010_data_types.md#subcore-4-a-data-types)
+13. **Bản ghi loại dữ liệu hệ thống:** Với hệ thống có tác động thực chất, con trỏ Hiến chương tới bản ghi hiện hành hoặc bản công khai hiện hành. Bản ghi được duy trì độc lập và kiểm toán được theo Subcore 4-A. Công bố và thông tin bảo vệ theo CS-4.305 §8.2. Bản công khai không thay bản ghi. [con trỏ điều lệ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) [Bản ghi loại dữ liệu hệ thống](definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record) [4-A · Loại dữ liệu](subcore_04.010_data_types.md#subcore-4-a-data-types)

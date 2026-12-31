@@ -16,10 +16,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [イノベーションへの報奨と囲い込み防止](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [システム的ロックイン](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [依存](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [先行技術](definitions/markets_incentives_innovation.md#defi-i12-prior-art) · [O](definitions/markets_incentives_innovation.md#defi-i12-prior-art) · [M](definitions/markets_incentives_innovation.md#prior-art-a) · [A](definitions/markets_incentives_innovation.md#prior-art-a) · [C](definitions/markets_incentives_innovation.md#prior-art-c)
+- [イノベーションへの報奨と囲い込み防止](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [システム的ロックイン](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [依存](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [先行技術](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#prior-art-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#prior-art-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#prior-art-c)
 </details>
 
 <br>
@@ -30,7 +30,7 @@
 
 - **開示が先：** 報奨には、独立した理解、監査、後日の再現に足る公的開示が必要である。ただし第2章および第XIX-A条に基づき正当化される一時的制限を除く。公的開示は説明が初めて秘密でない形で公衆に提供された時点をいう。秘密に保たれた発明は本条の排他権を得ない。
 
-- **[先行技術](definitions/markets_incentives_innovation.md#defi-i12-prior-art)** — 先行技術に含まれるものには排他的権利を与えてはならない。世界のどこでも既知、公開、使用または公に利用可能だったものを含み、書面、デジタル、口頭、伝統、先住民、共同体の知識を問わず、既知のものの些細または自明な変形も含む。
+- **[先行技術](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art)** — 先行技術に含まれるものには排他的権利を与えてはならない。世界のどこでも既知、公開、使用または公に利用可能だったものを含み、書面、デジタル、口頭、伝統、先住民、共同体の知識を問わず、既知のものの些細または自明な変形も含む。
   - 請求者は知っている関連先行技術を開示しなければならない。故意の隠蔽は排他請求を無効にする。
   - 誰でも権利付与の前後に先行技術を提出できる。検証された先行技術は請求を限定または取り消す。
   - 請求者の公開前に独自に機能的作品を構築し使用した者は、許可や料金なしに使用を続けられる。

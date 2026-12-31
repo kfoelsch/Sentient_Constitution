@@ -14,7 +14,7 @@ Parfois le gardien nommé est exclu par *Aucune auto-garde* d’un seul Registre
 - **Gardien exclu et garde :**
   - **Gardien exclu :** Il :
     - **Consigne :** la demande et le conflit selon *Inscription attribuée*.
-    - **Préserve :** le Registre et ses preuves inchangés selon [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+    - **Préserve :** le Registre et ses preuves inchangés selon [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
     - **Garde ouverte :** la voie de contestation publiée.
     - **N’inscrit pas :** de nouvelle version durant le conflit.
   - **Destination :** La garde passe avec toute sa piste à :

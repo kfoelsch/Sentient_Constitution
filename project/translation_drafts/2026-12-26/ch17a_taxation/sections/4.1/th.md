@@ -24,7 +24,7 @@
     - **ความเสี่ยงต่อระบบร่วม:** กิจกรรมที่เสี่ยงต่อระบบร่วม เช่น สถาบันการเงินใหญ่กู้เกินควร
     - **ผลิตภัณฑ์ที่เป็นอันตราย:** ส่วนความเสียหายที่ตกแก่ผู้มีความรู้สึกอื่นนอกจากผู้ซื้อ
     - **กิจกรรมที่ไม่ส่งเสริม:** กิจกรรมที่ผู้ใหญ่เลือกได้โดยชอบแต่สภาตัดสินใจไม่ส่งเสริม เก็บตามกฎใน [§4.3 ภาษีความเสียหาย](#43-taxes-on-harm):
-      - **การพนัน:** [เกมเสี่ยงโชค](definitions/markets_incentives_innovation.md#defa-s63-game-of-chance) การเดิมพัน และ [ตลาดสัญญาเหตุการณ์](definitions/markets_incentives_innovation.md#defa-s62-event-contract-market) ตาม [บทที่สอง §19.5 สิทธิเรียกร้องมีเงื่อนไข เกมเสี่ยงโชค และตลาดสัญญาเหตุการณ์](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) เก็บจากเงินที่ผู้ดำเนินการรับหักเงินรางวัลจ่าย
+      - **การพนัน:** [เกมเสี่ยงโชค](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s63-game-of-chance) การเดิมพัน และ [ตลาดสัญญาเหตุการณ์](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s62-event-contract-market) ตาม [บทที่สอง §19.5 สิทธิเรียกร้องมีเงื่อนไข เกมเสี่ยงโชค และตลาดสัญญาเหตุการณ์](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) เก็บจากเงินที่ผู้ดำเนินการรับหักเงินรางวัลจ่าย
       - **สารมึนเมา:** แอลกอฮอล์ ยาสูบและนิโคติน กัญชา และสารมึนเมาที่ขายได้โดยชอบ เก็บตามปริมาณสารออกฤทธิ์ เช่น แอลกอฮอล์หรือนิโคติน ไม่ใช่ราคา
 - **ผลได้ร่วมและรายได้:**
   - **ที่สาม: ผลได้ที่ไม่ได้ลงแรงจากของร่วมหรือหายาก** ([บทที่สอง §11 โครงสร้างตลาด](core_02.010_values_principles_continuity_aim.md#11-market-structure) และ [§3.1 ความเป็นธรรม](core_02.000_values_principles.md#31-fairness)):

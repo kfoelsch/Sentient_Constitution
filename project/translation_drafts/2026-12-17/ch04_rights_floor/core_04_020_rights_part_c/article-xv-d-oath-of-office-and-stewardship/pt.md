@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definições · Avaliação · Conformidade</span></strong></summary>
 
-- [Parte Operadora](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [Parte Operadora](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 Este subartigo vincula todo cargo público e função de guarda responsável perante outros à Constituição, sem vínculo a pessoa, proprietário, partido, facção ou governo.
 
 - Quem e quando: todo titular público, inclusive de fórum ou órgão independente, jura ou afirma antes de agir sustentar a Constituição e cumprir fielmente os deveres.
-- Quem detém poder de execução, inclusive delegado, como executar ordens vinculantes, investigar, aplicar bloqueios, deter, custodiar ou usar força, jura antes do primeiro uso. [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- Guardiões juram antes de atuar: representantes escolhidos para trabalhadores, membros, usuários ou comunidade em qualquer classe, titulares de Papel Primário em instituição C ou superior e guardiões com autoridade consequente sobre sistemas A, B ou C segundo 8-A. [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- Quem detém poder de execução, inclusive delegado, como executar ordens vinculantes, investigar, aplicar bloqueios, deter, custodiar ou usar força, jura antes do primeiro uso. [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- Guardiões juram antes de atuar: representantes escolhidos para trabalhadores, membros, usuários ou comunidade em qualquer classe, titulares de Papel Primário em instituição C ou superior e guardiões com autoridade consequente sobre sistemas A, B ou C segundo 8-A. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - Quem deve ambos os juramentos os faz juntos.
 - Sem juramento não há cargo, poder ou papel. O ato anterior não vincula e força ou restrição em seu nome é desfeita de imediato. Agente e autorizador violam, a confiança de boa-fé mantém a proteção das regras comuns de autoridade.
 
@@ -44,6 +44,6 @@ Natureza do juramento: as regras valem para cargo e guarda.
 - O representante promete também representar os interesses dos constituintes, não os seus, do proprietário ou da facção.
 
 - O executor promete respeitar os direitos de cada ser afetado, inclusive silêncio em XI-D, e usar força e restrição mínimas eficazes segundo 2 §12.1.5. [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- Sistema não senciente não jura. O ser que o dirige na execução e a Parte Operadora que o emprega juraram e respondem por seus atos. [Parte Operadora](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- Sistema não senciente não jura. O ser que o dirige na execução e a Parte Operadora que o emprega juraram e respondem por seus atos. [Parte Operadora](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 Guardião de IA senciente jura como os demais. Sistema não senciente não jura, seu diretor e a Parte Operadora respondem.

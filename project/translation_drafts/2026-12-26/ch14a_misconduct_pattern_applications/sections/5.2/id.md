@@ -22,26 +22,26 @@
 - Konteks integritas dan tata kelola: [Bab Lima belas](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) untuk penyaluran keluarga Integritas jika penetapan final Bab Empat Belas menjadi kepentingan utama; [Bab Sembilan belas](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) jika wewenang pemerintahan, pengelolaan, atau legitimasi peran terdistorsi secara material; [Bab Empat](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Lantai Hak jika perintah melawan hukum atau inkonstitusional memengaruhi hak terlindungi, keberatan, tinjauan, atau pemulihan.
 - Baca bersama:
   - **akuntabilitas:**
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability),
-    - [Kegagalan Akuntabilitas Kolektif](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure),
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [Kegagalan Akuntabilitas Kolektif](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure),
   - **Paksaan dan keberatan:**
-    - [Paksaan dan Manipulasi](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-    - [Kemampuan Mengajukan Keberatan](definitions/accountability_and_redress.md#defa-s17-contestability),
+    - [Paksaan dan Manipulasi](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+    - [Kemampuan Mengajukan Keberatan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
   - **Keadilan dan pelaporan:**
-    - [Keadilan Prosedural](definitions/community_and_fairness.md#defp-s31-procedural-fairness), dan
-    - [Pelaporan Terlindungi (Pelaporan Pelanggaran)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+    - [Keadilan Prosedural](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), dan
+    - [Pelaporan Terlindungi (Pelaporan Pelanggaran)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi (O · M · A · C)</span></strong></summary>
 
-- [Akuntabilitas](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Kegagalan Akuntabilitas Kolektif](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [Paksaan dan Manipulasi](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [Kemampuan Mengajukan Keberatan](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Keadilan Prosedural](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Pelaporan Terlindungi (Pelaporan Pelanggaran)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Kegagalan Akuntabilitas Kolektif](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [Paksaan dan Manipulasi](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [Kemampuan Mengajukan Keberatan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Keadilan Prosedural](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Pelaporan Terlindungi (Pelaporan Pelanggaran)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@ Hal berikut tidak mengeluarkan perilaku dari cakupan bila pelaku secara material
 Perilaku tercakup hanya bila memiliki salah satu dampak material berikut:
 
 - **Hak dan penguasaan:**
-  - Mengarahkan atau mendorong pelanggaran Lantai Hak **Bab Empat**, [Kendala Konstitusional](definitions/corpus_and_authority.md#defi12-constitutional-constraint), pemulihan mengikat, atau jalur pelaporan dan keberatan terlindungi.
-  - Menyimpangkan, mengakali, atau menekan penguasaan, verifikasi, publikasi, audit, pengungkapan, [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation), atau integritas catatan konstitusional.
+  - Mengarahkan atau mendorong pelanggaran Lantai Hak **Bab Empat**, [Kendala Konstitusional](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint), pemulihan mengikat, atau jalur pelaporan dan keberatan terlindungi.
+  - Menyimpangkan, mengakali, atau menekan penguasaan, verifikasi, publikasi, audit, pengungkapan, [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), atau integritas catatan konstitusional.
 - **Keberatan dan kemunduran:**
   - Menghalangi, menghambat, menunda, atau secara selektif melemahkan kemampuan menggugat, pengawasan, tinjauan, penegakan, atau jalur pemulihan.
   - Menghasilkan kemerosotan Lantai Hak, kemunduran material, pengambilalihan sistem, atau jalan memutar struktural setara.

@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Vị trí trong tập văn bản (không mang tính vận hành): cấu trúc tệp và quy tắc đọc</span></strong></summary>
 
-> Tệp này là **một phần của Sentient Constitution**: tệp [tiểu mục](definitions/corpus_and_authority.md#subcore) gắn với [Chương Bảy Các Cơ quan Độc lập](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), có cùng hiệu lực với chương đó, chỉ ràng buộc khi đọc cùng phần lõi và phần còn lại của tiểu mục như một văn bản. Đây là **Tiểu mục 7-F**. Được thêm ngày 2026-12-05.
+> Tệp này là **một phần của Sentient Constitution**: tệp [tiểu mục](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) gắn với [Chương Bảy Các Cơ quan Độc lập](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), có cùng hiệu lực với chương đó, chỉ ràng buộc khi đọc cùng phần lõi và phần còn lại của tiểu mục như một văn bản. Đây là **Tiểu mục 7-F**. Được thêm ngày 2026-12-05.
 >
 > **Nguồn:** [Chương Bảy §7.3 Các Văn phòng](core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3) (*Văn phòng An toàn Công*); [Chương Hai §4.1 Xử lý Rủi ro](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
 > **Đọc cùng:** [Tiểu mục 7-E Văn phòng Rủi ro Công](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), [Tiểu mục 7-D Văn phòng Thông tin Công](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) và [Tiểu mục 11-A — §4.5 Giấy phép và Chấp thuận Thực hành](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).

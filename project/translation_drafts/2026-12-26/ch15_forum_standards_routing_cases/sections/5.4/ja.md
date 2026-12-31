@@ -9,7 +9,7 @@
 
 #### 5.4 認証記録への異議
 
-認証への異議は[審査事件](definitions/forums_and_routing.md#defa215-review-case)である。各経路と担当は[副中核15-B §5 認証への異議経路](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths)に詳しい。保障は次のとおり。
+認証への異議は[審査事件](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)である。各経路と担当は[副中核15-B §5 認証への異議経路](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths)に詳しい。保障は次のとおり。
 
 - **審理の場への四経路。**公表された記録異議経路、構成要素の場の経路、主導廉潔性経路、上申経路は場への経路であり、新たな場ではない。内部運営者の審査、業者の証明、技術的承認は公表経路ではない。
 - **受領から起算。**異議は認証記録に記載し、[第16章§5 適時解決・重要度区分・遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)の階層別期間は受領から始まる。

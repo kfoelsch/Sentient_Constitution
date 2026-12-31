@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Source: [Article XXXIII-C](core_04.060_rights_part_g.md#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) (*Parcours, priorités et mesure de l’atteinte du socle des droits*) et [Article XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Instanciations existantes, préservation et exception des récompenses mal alignées*).
-- À lire avec: [Registre de transition d’adoption](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
+- À lire avec: [Registre de transition d’adoption](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record).
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *En termes simples : avant de réparer ou de remplacer les institutions et systèmes hérités, il faut voir clairement ce qui existe, qui détient le pouvoir réel, où se trouvent les plus grandes lacunes du socle des droits et où la communauté touche à des juridictions extérieures.*
 
-**Axe 1** (*Cartographier l’existant hérité*) établit la carte de référence commune publiée dans [Registre de transition d’adoption](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
+**Axe 1** (*Cartographier l’existant hérité*) établit la carte de référence commune publiée dans [Registre de transition d’adoption](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record).

@@ -10,7 +10,7 @@
 El cuarto límite se aplica a un acto identificado, no a la constitución de una Parte operadora:
 
 - **No es una barrera para constituir una Parte operadora:** la comprobación de formación de [§7, Comprobación de formación: legitimación y autenticidad de quienes ocupan cargos](#7-formation-check-office-holder-standing-and-authenticity) no aplica este límite.
-- **En qué consiste:** una [Acreditación de competencia](definitions/standing.md#defa33-competency-clearance) que el **Artículo XIII-D** (*Licencias y autorizaciones profesionales*) permite exigir a quien adopta la Constitución antes de realizar un acto identificado para otras personas, a partir de una determinación publicada de riesgo por un foro técnico.
+- **En qué consiste:** una [Acreditación de competencia](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance) que el **Artículo XIII-D** (*Licencias y autorizaciones profesionales*) permite exigir a quien adopta la Constitución antes de realizar un acto identificado para otras personas, a partir de una determinación publicada de riesgo por un foro técnico.
   - **Licencia profesional:** se exige para actos que, si se realizan mal, pueden causar un daño grave o irreversible.
   - **Autorización profesional:** se exige para actos que, si se realizan mal, pueden causar un daño real pero menor.
 - **A qué se aplica:** a la realización del acto. Nunca impide que una Parte operadora se constituya, publique su Carta de Sistema o Carta Institucional, u opere.

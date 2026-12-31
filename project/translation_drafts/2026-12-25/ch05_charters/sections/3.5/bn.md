@@ -7,7 +7,7 @@
 
 #### 3.5 সিস্টেম চার্টার বা প্রতিষ্ঠানিক চার্টার কখন দিতে হবে
 
-অন্তর্ভুক্ত সিস্টেম বা প্রতিষ্ঠান এই সময়সূচি অনুযায়ী তার [সিস্টেম চার্টার](definitions/systems_institutions_charters.md#defc-s911-system-charter) বা [প্রতিষ্ঠানিক চার্টার](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) প্রকাশ করে:
+অন্তর্ভুক্ত সিস্টেম বা প্রতিষ্ঠান এই সময়সূচি অনুযায়ী তার [সিস্টেম চার্টার](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) বা [প্রতিষ্ঠানিক চার্টার](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) প্রকাশ করে:
 
 - **নতুন সিস্টেম বা প্রতিষ্ঠান:** চালু হওয়ার বা অন্যদের ওপর কর্তৃত্ব প্রয়োগ শুরু করার আগে।
 - **যা ইতিমধ্যে চলছে:** পরবর্তী শ্রেণিবিন্যাস পর্যালোচনা বা প্রত্যয়নের সময়, অথবা [§3.6 সিস্টেম চার্টার বা প্রতিষ্ঠানিক চার্টার অনুপস্থিত থাকলে](#36-if-a-system-charter-or-institutional-charter-is-missing) অনুরোধের পর সমাধান-সময়ের মধ্যে—যেটি আগে হয়। প্রকাশ না করা পর্যন্ত এটি নিয়মভঙ্গের অবস্থায় থাকে।

@@ -8,7 +8,7 @@
 <a id="32-when-it-is-unclear"></a>
 #### 3.2 불명확한 경우
 
-둘 이상의 유형에 해당할 수 있으면 적용 가능한 보호 조치 중 **가장 강한 보호**를 따른다. 여전히 해당하는 유형 중 가장 강한 보호 유형을 사용하되 [중대한 영향](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)과 [비례성](definitions/harm_and_proportionality.md#defa-i7-proportionality)에 맞게 조정한다.
+둘 이상의 유형에 해당할 수 있으면 적용 가능한 보호 조치 중 **가장 강한 보호**를 따른다. 여전히 해당하는 유형 중 가장 강한 보호 유형을 사용하되 [중대한 영향](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)과 [비례성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)에 맞게 조정한다.
 
 **CJS-3.125 §12**의 *정당화 책임 및 제약 조건*에 따라 **정당한 근거를 문서화한 예외 결정**이 있을 때만 보호를 약화할 수 있다. 시스템은 원래 금지될 접근, 처리 또는 공개를 허용하기 위해 덜 제한적인 분류를 선택적으로 적용해서는 **안 된다**.
 

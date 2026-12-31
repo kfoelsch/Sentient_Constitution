@@ -8,7 +8,7 @@
 <a id="56-class-p-ordinary-community-activity"></a>
 #### 5.6 Classe P Atividade comunitária comum
 
-Um grupo comunitário comum permanece Classe P enquanto suas atividades ficarem abaixo de toda linha de [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Isso vale mesmo com muitos membros, reuniões frequentes e grande importância para quem recebe ajuda. Por exemplo, um círculo que doa colchas a refugiados recém-chegados é Classe P.
+Um grupo comunitário comum permanece Classe P enquanto suas atividades ficarem abaixo de toda linha de [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Isso vale mesmo com muitos membros, reuniões frequentes e grande importância para quem recebe ajuda. Por exemplo, um círculo que doa colchas a refugiados recém-chegados é Classe P.
 
 **O tamanho é motivo para verificar, não uma resposta.** Muitos membros ou reuniões frequentes são motivo para verificar se o grupo cruzou uma linha. Isso nunca determina por si só a classe do sistema.
 

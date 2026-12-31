@@ -30,9 +30,9 @@
 
 - 전문:
   - [헌법의 사중 원리](core_00.000_preamble.md#constitutional-tetrad):
-    - [감독](definitions/apex_oversight_leg.md#oversight): 수치는 그 수치가 설명하는 업무의 당사자 통제 밖에서 생산된다.
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 방법과 정정을 확인할 수 있다.
-    - [참여](definitions/apex_participation_leg.md#participation): 지각 있는 존재들은 동일한 공개 증거에 접근할 수 있다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 수치는 그 수치가 설명하는 업무의 당사자 통제 밖에서 생산된다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 방법과 정정을 확인할 수 있다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 지각 있는 존재들은 동일한 공개 증거에 접근할 수 있다.
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims): 조건과 변화에 관한 증거는 지각 있는 존재들이 번영과 지속을 추구하도록 돕는다.
 - 제4장 조항:
   - [제II-E조](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*데이터 취급과 네트워크 의존*);

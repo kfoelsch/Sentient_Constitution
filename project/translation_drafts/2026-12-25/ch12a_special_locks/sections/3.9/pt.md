@@ -14,7 +14,7 @@
 **Gatilho:** todas as condições seguintes devem ser verdadeiras:
 
 - uma constatação de violação foi verificada;
-- a constatação mostra uma ou mais falhas dos tipos seguintes na gestão de risco a outros material sob [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
+- a constatação mostra uma ou mais falhas dos tipos seguintes na gestão de risco a outros material sob [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
 - a falha prejudicou materialmente outros ou os colocou em perigo material; e
 - a constatação permanece aberta, o dano não foi reparado de modo relevante ou o prazo não terminou.
 
@@ -31,7 +31,7 @@ O bloqueio é obrigatório uma vez acionado e aplica-se igualmente a todo substr
 
 **O que o bloqueio fecha:**
 
-- **Em escala:** risco está *em escala* quando é material para outros sob [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) e seu portador é Classe C ou superior, ou pode causar [Dano irreversível](definitions/harm_and_proportionality.md#defa16-irreversible-harm) a alguém.
+- **Em escala:** risco está *em escala* quando é material para outros sob [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) e seu portador é Classe C ou superior, ou pode causar [Dano irreversível](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) a alguém.
 - **Via restringida:**
   - **Posições:** todo cargo, assento, função, contrato ou arranjo, em qualquer campo, pelo qual o sujeito possa decidir, aprovar, dirigir, fixar condições, aconselhar, auditar ou influenciar de outro modo como um risco material em escala para outros é tomado ou gerido;
   - **Expansão:** iniciar ou ampliar a tomada de risco material em escala, em qualquer campo, assumindo nova autoridade, formando, liderando, controlando ou possuindo Parte Operadora que o faça, ou por maior alcance, usuários, automação, velocidade ou alavancagem;

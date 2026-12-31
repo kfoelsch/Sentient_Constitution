@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Antecedente: [Artículo XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Integridad de la infosfera*).
-- Leer con: [Divulgación de la base de supervisión pública](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- Leer con: [Divulgación de la base de supervisión pública](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@ La apertura también protege. Los sintientes necesitan datos ambientales y de em
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): componentes aplicables en este archivo:
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): los revisores y el público pueden comprobar cómo se gestionan los sistemas;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): retener datos abiertos exige justificación y puede impugnarse;
-    - [Participación](definitions/apex_participation_leg.md#participation): los sintientes pueden acceder a los datos necesarios para participar;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): los revisores y el público pueden comprobar cómo se gestionan los sistemas;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): retener datos abiertos exige justificación y puede impugnarse;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): los sintientes pueden acceder a los datos necesarios para participar;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines, a los que sirve este archivo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): los sintientes reciben a tiempo información crítica para la seguridad;
     - [Continuidad](core_00.000_preamble.md#continuity): la coordinación en una emergencia no espera permiso;

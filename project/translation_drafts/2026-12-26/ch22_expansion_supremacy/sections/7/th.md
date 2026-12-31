@@ -17,7 +17,7 @@
   - [บทที่ยี่สิบสาม มาตรา 5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*รัฐธรรมนูญต้นแบบ ผู้รับรองได้ และความหมายของการไม่รับรองต่อการบังคับใช้*)
 - มาตราย่อย: [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks)
 - ส่วนถัดไป: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) ใช้เฉพาะภายในผลผูกพันจำกัดที่ระบุที่นี่ [บทที่ยี่สิบเอ็ด มาตรา 12](core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12) ยังคงเป็นกระบวนการรับรองเพียงทางเดียว
-- อ่านร่วมกับ: [ลำดับอำนาจและชั้นภายใน](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*ความเป็นกฎหมายสูงสุดภายในขอบเขตแหล่งที่มา การรับรอง และชั้นการกำกับที่ชอบ*) [บทที่ยี่สิบสาม มาตรา 5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*การรับรองบางส่วนต้องไม่ลดหน้าที่ด้านที่ดิน การปรึกษาหารือ หรือ FPIC ที่หน่วยงานมีอยู่แล้ว*)
+- อ่านร่วมกับ: [ลำดับอำนาจและชั้นภายใน](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*ความเป็นกฎหมายสูงสุดภายในขอบเขตแหล่งที่มา การรับรอง และชั้นการกำกับที่ชอบ*) [บทที่ยี่สิบสาม มาตรา 5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*การรับรองบางส่วนต้องไม่ลดหน้าที่ด้านที่ดิน การปรึกษาหารือ หรือ FPIC ที่หน่วยงานมีอยู่แล้ว*)
 </details>
 
 <br>

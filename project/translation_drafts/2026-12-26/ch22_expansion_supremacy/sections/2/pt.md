@@ -16,8 +16,8 @@ Novos direitos e salvaguardas mais fortes precisam de uma via simples de entrada
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os pilares sustentados por este capítulo:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): a Constituição não se esconde atrás de outra lei nem a sobrepõe secretamente;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): a relação com outras leis é declarada para que todos possam vê-la;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): a Constituição não se esconde atrás de outra lei nem a sobrepõe secretamente;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): a relação com outras leis é declarada para que todos possam vê-la;
   - [Dois Objetivos Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos servidos por este capítulo:
     - [Florescimento](core_00.000_preamble.md#flourishing): os sencientes mantêm suas proteções onde a Constituição se aplica;
     - [Continuidade](core_00.000_preamble.md#continuity): a Constituição pode crescer permanecendo íntegra;

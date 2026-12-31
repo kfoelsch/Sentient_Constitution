@@ -13,7 +13,7 @@
 
 Catatan Perkara Forum disimpan di tempat yang dapat dijangkau makhluk yang membutuhkannya dan tidak dapat dihapus oleh satu kegagalan saja.
 
-- Bagian publik Catatan Perkara Forum disimpan di [Perpustakaan Konstitusional](definitions/forums_and_routing.md#defa22-constitutional-library). Bagian terbatas disimpan utuh di [Arsip Konstitusional](definitions/forums_and_routing.md#defa21-constitutional-archive), dan setiap item tersegel meninggalkan penanda di Perpustakaan.
+- Bagian publik Catatan Perkara Forum disimpan di [Perpustakaan Konstitusional](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library). Bagian terbatas disimpan utuh di [Arsip Konstitusional](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive), dan setiap item tersegel meninggalkan penanda di Perpustakaan.
 - Penjaga yang independen dari forum pembuat entri menjaga Perpustakaan dan Arsip.
 - Saat perkara ditutup, tiap entri nonrutin mendapat cadangan fisik luring yang terpisah dari sistem forum. Entri rutin tidak memerlukannya, dan keraguan diputuskan sebagai nonrutin.
-- [Catatan Esensial](definitions/forums_and_routing.md#defa24-essential-record) menyimpan cadangan fisiknya di sedikitnya tiga tempat terpisah di wilayah berbeda. Catatan Kedudukan pada slot 5 ke atas adalah Catatan Esensial ([Subinti 10-B §8.5 Cadangan Fisik dan Salinan Bersertifikat](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).
+- [Catatan Esensial](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) menyimpan cadangan fisiknya di sedikitnya tiga tempat terpisah di wilayah berbeda. Catatan Kedudukan pada slot 5 ke atas adalah Catatan Esensial ([Subinti 10-B §8.5 Cadangan Fisik dan Salinan Bersertifikat](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).

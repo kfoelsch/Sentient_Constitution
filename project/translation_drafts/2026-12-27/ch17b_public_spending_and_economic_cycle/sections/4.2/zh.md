@@ -12,4 +12,4 @@
 
 - **在预算中列明：**每份预算列明每个项目所属的组，并说明每个被列为必需或稳定工作的项目的理由。没有说明理由的项目属于可调整支出。
 - **按影响判断：**按延后会造成什么后果分类，不按项目名称或收款方分类。
-- **核查：**[7-G 公共审计办公室](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)在每个[拨款周期](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle)核查一次分类，并公布每个错分的项目。议会应调整其类别或公开答复。
+- **核查：**[7-G 公共审计办公室](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)在每个[拨款周期](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle)核查一次分类，并公布每个错分的项目。议会应调整其类别或公开答复。

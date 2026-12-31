@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dẫn chiếu</span></strong></summary>
 
 - Nguồn: [Điều XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Áp dụng theo Giai đoạn và Tính Liên tục của Chuẩn Tối thiểu Quyền*), [Điều XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Nghĩa vụ Kiềm chế, Nghĩa vụ Cung cấp và Sẵn sàng Thực thi*) và [Điều XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Lối thoát khi Thất bại, Xác lập Lại Mốc và Khả năng Truy vết*).
-- Đọc cùng: [Hồ sơ Chuyển đổi Áp dụng](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) và [Tiêu chí Cổng Chuyển đổi Áp dụng](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- Đọc cùng: [Hồ sơ Chuyển đổi Áp dụng](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) và [Tiêu chí Cổng Chuyển đổi Áp dụng](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 

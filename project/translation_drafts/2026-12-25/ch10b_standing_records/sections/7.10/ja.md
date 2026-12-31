@@ -22,10 +22,10 @@
 
 一覧は閉じていない。他の種類も全試験を満たせば指定できる。未掲載の種類を初めて指定することは、通知と異議経路を伴うシステム・制度憲章の改正権限（**CI-6.205 §6.3**（*最低項目（形成様式）*）項目7）による改正である。既存種類の別機関の指定は保有者変更である。試験に従い決める。
 - **各席保有者の試験：** 保管者と代替者、開設権限者、異議席に適用する。ただし保管のみに関する試験は除く。
-  - **統制線外：** 対象、各請求者、各異議申立人の[Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)外に置く。任命、資金、懲戒、共同統治、共通統制が当該記録について実質的権力を与える場合は数えるが、会員資格のみは数えない。対象や請求者を当該行為について加入、懲戒、除名できる、またはその者から資金を得る機関は不適格である。ゆえに専門職団体はその権力を持つ場合、会員の行為の記録を保管できない。これは地位記録席のみを制限し、行為自体の席は[章 6 §7 比例的な規模調整と統合運営](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)（*共同専門実務*）に従う。
+  - **統制線外：** 対象、各請求者、各異議申立人の[Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)外に置く。任命、資金、懲戒、共同統治、共通統制が当該記録について実質的権力を与える場合は数えるが、会員資格のみは数えない。対象や請求者を当該行為について加入、懲戒、除名できる、またはその者から資金を得る機関は不適格である。ゆえに専門職団体はその権力を持つ場合、会員の行為の記録を保管できない。これは地位記録席のみを制限し、行為自体の席は[章 6 §7 比例的な規模調整と統合運営](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)（*共同専門実務*）に従う。
   - **席の分離：** 同一記録の三席のうち二席を同一機関が保有しない。検証と記入を兼ねない。
   - **相互・循環保有禁止：** 二採用者は同時にも同じ予定憲章審査内の交代でも相手の記録を保有できない。対象へ統制を戻す三者以上の循環も不適格である。
-  - **継続性：** 保持期間を公表し、[Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)に基づく監査経路を保存し、終了、離脱、交代時には全経路とともに移管する。
+  - **継続性：** 保持期間を公表し、[Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)に基づく監査経路を保存し、終了、離脱、交代時には全経路とともに移管する。
   - **異議経路：** 経路を公表し、受領当日に異議席へ送る。
   - **無料：** 対象や請求者に記録の料金を課さない。
   - **開示：** 行動前に資金提供者、統治者、憲章当事者、請求者、異議申立人との取引を公表し、外部者が他の試験を検証できるようにする。

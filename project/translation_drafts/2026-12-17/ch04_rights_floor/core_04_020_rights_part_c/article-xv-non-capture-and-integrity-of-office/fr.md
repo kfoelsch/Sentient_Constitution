@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
-- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
+- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
 </details>
 
 <br>
@@ -35,7 +35,7 @@ Cet Article établit les garanties d’indépendance des organes décisionnels s
 - Responsabilité : membres et autorités de nomination répondent de la captation, des manipulations et des révocations prétextuelles.
 - Délais : divulgation et récusation avant décision, recours lors d’une contestation.
 
-- Champ : tout organe exerçant autorité décisionnelle, juridictionnelle ou interprétative sur autrui, les familles de forums du Chapitre XVI, les organes de participation de XIV et les autorités et institutions qui les conçoivent, nomment, font tourner et révoquent. [covered body](definitions/governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
+- Champ : tout organe exerçant autorité décisionnelle, juridictionnelle ou interprétative sur autrui, les familles de forums du Chapitre XVI, les organes de participation de XIV et les autorités et institutions qui les conçoivent, nomment, font tourner et révoquent. [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
 - XVI protège les mêmes organes des pressions extérieures. XV-D couvre aussi chaque titulaire public, agent d’exécution et garant nommé, y compris dans les institutions et systèmes privés. [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [XV-D](#article-xv-d-oath-of-office-and-stewardship)
 - Les exigences varient selon l’enjeu matériel et la dépendance. Divulgation, récusation, manipulation et révocation prétextuelle sont soumises aux garanties minimales universelles. Les forums constitutionnels appliquent les garanties les plus strictes selon XXXI-C et XXXI-D. [material stake](core_00.000_preamble.md#material-stake) · [XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) · [XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment)
 

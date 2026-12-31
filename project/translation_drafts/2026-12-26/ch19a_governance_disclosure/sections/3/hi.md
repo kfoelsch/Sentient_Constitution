@@ -12,7 +12,7 @@
 
 - पूर्ववर्ती: [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)।
 - साथ पढ़ें:
-  - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
+  - [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions); और
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*पारदर्शिता, सहभागिता और सुलभ चुनौती एवं सेवा मार्ग*)।
 
@@ -36,7 +36,7 @@
   - बाहरी आश्वासन के परिणाम; और
   - दंड और पर्यवेक्षी कार्रवाई।
 
-**प्रकाशन स्थिति (Type O):** **वर्ग A**, **वर्ग B** और **वर्ग C** की संस्थाओं के लिए शासन प्रकटीकरण रिपोर्ट [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) का भाग है।
+**प्रकाशन स्थिति (Type O):** **वर्ग A**, **वर्ग B** और **वर्ग C** की संस्थाओं के लिए शासन प्रकटीकरण रिपोर्ट [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) का भाग है।
 
 - **Type O जारी करना:** [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) और [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) के तहत इसे **Type O** डेटा के रूप में प्रकाशित किया जाता है। जहाँ कानूनी प्रकाशन ढाँचा है वहाँ यह ऑनलाइन मुफ्त और बिना भुगतान अवरोध के उपलब्ध है;
 - **कानूनी विकल्प:** संरक्षित या गैर-आधारभूत मूल अभिलेख सीमित हों तो संस्था सबसे मजबूत संभव कानूनी **Type O** विकल्प प्रकाशित करती है; और

@@ -17,11 +17,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
 
-- [Zorunlu Tanıklık](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [O](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [M](definitions/truth_and_publication.md#compelled-testimony-a) · [A](definitions/truth_and_publication.md#compelled-testimony-a) · [C](definitions/truth_and_publication.md#compelled-testimony-c)
-- [Ticari Uyum](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/collective_choice_and_association.md#commercial-compliance-c)
-- [İşleten Taraf](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
-- [Gereklilik](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Orantılılık](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Zorunlu Tanıklık](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [M](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-c)
+- [Ticari Uyum](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-c)
+- [İşleten Taraf](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
+- [Gereklilik](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Orantılılık](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 <br>
@@ -32,19 +32,19 @@ Bu alt madde, [**Madde XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-o
 
 **Yükümlülüklerin kapsamı:**
 
-- **Zorunlu Tanıklık:** Forum davası, soruşturma, denetim veya belgelendirmede ya da kamu işlemlerini açıklaması gereken bir görevliden alınan [Zorunlu Tanıklık](definitions/truth_and_publication.md#defa-i1-compelled-testimony), yalnızca [**Madde XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Susma Hakkı*) izin verdiği şekilde istenebilir.
+- **Zorunlu Tanıklık:** Forum davası, soruşturma, denetim veya belgelendirmede ya da kamu işlemlerini açıklaması gereken bir görevliden alınan [Zorunlu Tanıklık](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony), yalnızca [**Madde XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Susma Hakkı*) izin verdiği şekilde istenebilir.
 - **Kayıtlar tanıklık değildir:** Susma hakkı, sentient'in o anda söylemeye zorlandığı şeyi korur. Önceden tutulmuş kayıtlar, [Bölüm Altı §9 Eylem Kayıtları ve Sorumluluğu Belirli Devirler](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) kapsamındaki eylem kayıtları ve sentient'in sözlerinden bağımsız biçimde var olan diğer deliller, kendi kuralları uyarınca edinilebilir.
-- **Gerekli açıklamalar ve yanıtlar:** Anayasanın zorunlu tuttuğu açıklamalar, örneğin [Ticari Uyum](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) gereği bildirilecek olgular veya belgelendirme beyanı, ve zorunlu yanıtlar, örneğin [Alt Çekirdek 7-E Kamu Risk Ofisi](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) uyarısına yanıt, yine verilmelidir.
+- **Gerekli açıklamalar ve yanıtlar:** Anayasanın zorunlu tuttuğu açıklamalar, örneğin [Ticari Uyum](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) gereği bildirilecek olgular veya belgelendirme beyanı, ve zorunlu yanıtlar, örneğin [Alt Çekirdek 7-E Kamu Risk Ofisi](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) uyarısına yanıt, yine verilmelidir.
 - **Bağlantı bir olgu olarak:** Bir sentient'in bağlantısına ilişkin soru, yalnızca bağlantının kendisi karara bağlanan konunun parçasıysa olgu sorusudur.
 
 **Bunlar neden zorunlu ifade değildir:**
 
 - **Mesaj değil, olgular:** Zorunlu Tanıklık dahil, olguları bildirmeye ilişkin hukuka uygun yükümlülük, [**Madde XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Susma Hakkı*) içindeki *Zorunlu ifade* kuralları uyarınca zorunlu ifade değildir. Her yükümlülük kendi kurallarına ve bu alt maddeye tabidir.
-- **Ticari Uyum:** [Ticari Uyum](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) koşulu zorunlu ifade değildir. Bu koşul:
+- **Ticari Uyum:** [Ticari Uyum](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) koşulu zorunlu ifade değildir. Bu koşul:
   - başkalarına bir şey sunma eylemine bağlanır;
   - yalnızca sunulan şey hakkında doğrulanabilir olgular ister;
   - sunulan şeyin, değerlendirmesi veya kaçınması kolay olmayan alıcılara bedensel ya da karşılaştırılabilir derecede ciddi zarar verme yönünde inandırıcı bir yol taşıdığına ilişkin yayımlanmış bulguya dayanır; ve
-  - [*Ticari Uyum*](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) tanımındaki dört sorunun tamamına “evet” yanıtı verir. İlk üçü (Sunma, Olgu ve Risk) yukarıdaki noktaları kapsar. Dördüncüsü (En Hafif) şunları sorar:
+  - [*Ticari Uyum*](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) tanımındaki dört sorunun tamamına “evet” yanıtı verir. İlk üçü (Sunma, Olgu ve Risk) yukarıdaki noktaları kapsar. Dördüncüsü (En Hafif) şunları sorar:
     - bu alıcıları koruyacak daha hafif bir önlem bulunmaması;
     - aynı kuralın bu tür bir sunum yapan her tarafa uygulanması; ve
     - koşula itiraz edilebilmesi ve koşulu koyan tarafın ispat yükünü taşımasıyla incelenebilmesi.
@@ -53,7 +53,7 @@ Bu alt madde, [**Madde XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-o
 
 **Kurum ve sistemlere ayrıcalık tanınmaz:**
 
-- **İşletim kayıtları edinilebilir:** Kurumların, [İşleten Tarafların](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) ve sistemlerin bu yükümlülüklere karşı ayrıcalığı yoktur: işletim kayıtları, günlükleri ve zorunlu açıklamaları edinilebilir. Bu taraflardan biri için çalışan sentient, [**Madde XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Susma Hakkı*) uyarınca kendisi adına yanıt vermeyi reddedebilir.
+- **İşletim kayıtları edinilebilir:** Kurumların, [İşleten Tarafların](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) ve sistemlerin bu yükümlülüklere karşı ayrıcalığı yoktur: işletim kayıtları, günlükleri ve zorunlu açıklamaları edinilebilir. Bu taraflardan biri için çalışan sentient, [**Madde XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Susma Hakkı*) uyarınca kendisi adına yanıt vermeyi reddedebilir.
 
 **Her yükümlülüğün sınırları:**
 

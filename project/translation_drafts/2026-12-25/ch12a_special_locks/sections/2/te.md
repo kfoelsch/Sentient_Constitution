@@ -25,9 +25,9 @@
 
 - ప్రస్తావన:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైలు కాపాడే స్తంభాలు.
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): ప్రతి నిరోధం ధృవీకరించిన ఉల్లంఘన నిర్ధారణకే వర్తించి తొలగింపు షరతులను పేర్కొంటుంది.
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): ప్రతి నిరోధం కాపాడే సంస్థ వెలుపల దాని సమీక్ష జరుగుతుంది.
-    - [భాగస్వామ్యం](definitions/apex_participation_leg.md#participation): ఏ నిరోధమూ మాట్లాడటం, వినిపించుకోవడం, సవాలు, పరిహార మార్గాలను మూసివేయదు.
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి నిరోధం ధృవీకరించిన ఉల్లంఘన నిర్ధారణకే వర్తించి తొలగింపు షరతులను పేర్కొంటుంది.
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): ప్రతి నిరోధం కాపాడే సంస్థ వెలుపల దాని సమీక్ష జరుగుతుంది.
+    - [భాగస్వామ్యం](definitions/subcore_03.apex_participation_leg.md#participation): ఏ నిరోధమూ మాట్లాడటం, వినిపించుకోవడం, సవాలు, పరిహార మార్గాలను మూసివేయదు.
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైలు సేవించే రెండు లక్ష్యాలు.
     - [సమృద్ధి](core_00.000_preamble.md#flourishing): ఆధారితులు, భాగస్వాములు, ప్రజలను అదే హాని పునరావృతం నుంచి కాపాడుతుంది.
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): పేరు మార్చి లేదా ప్రతినిధి ద్వారా వేదికలు, ధృవీకరణ, రద్దు ఆదేశాలను ఓడించలేరు.

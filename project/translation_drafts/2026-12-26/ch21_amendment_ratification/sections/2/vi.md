@@ -16,9 +16,9 @@ Hiến pháp không thể thay đổi sẽ thất bại, còn hiến pháp có t
 
 - Lời mở đầu:
   - [Bộ bốn hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành tố chương này thực hiện:
-    - [Sự tham gia](definitions/apex_participation_leg.md#participation): mọi thay đổi được công bố và mở cho phản đối trước khi có hiệu lực;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mỗi thay đổi truy xuất được người đề xuất và phê duyệt;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): thay đổi được rà soát công khai, không làm trong bóng tối;
+    - [Sự tham gia](definitions/subcore_03.apex_participation_leg.md#participation): mọi thay đổi được công bố và mở cho phản đối trước khi có hiệu lực;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mỗi thay đổi truy xuất được người đề xuất và phê duyệt;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): thay đổi được rà soát công khai, không làm trong bóng tối;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu chương này phục vụ:
     - [Phồn thịnh](core_00.000_preamble.md#flourishing): Hiến pháp có thể cải thiện cho các hữu thể có cảm nhận mà không mất lòng tin của họ;
     - [Tính liên tục](core_00.000_preamble.md#continuity): cách thay đổi công bằng giữ văn bản sống động mà không phá vỡ;

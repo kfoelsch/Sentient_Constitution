@@ -24,10 +24,10 @@ O foro inicial de um caso molda o desfecho, quais especialistas são ouvidos, qu
 
 - Preâmbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): os quatro componentes dependem de um foro padrão fixo:
-    - [Participação](definitions/apex_participation_leg.md#participation): um ser senciente pode encontrar o foro sem mapa de advogado;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): o foro líder é conhecido de antemão;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): o balcão que encaminha um caso não pode decidi-lo;
-    - [Tempestividade](definitions/apex_timeliness_leg.md#timeliness): o caso não fica parado enquanto as partes discutem onde cabe;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): um ser senciente pode encontrar o foro sem mapa de advogado;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): o foro líder é conhecido de antemão;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): o balcão que encaminha um caso não pode decidi-lo;
+    - [Tempestividade](definitions/subcore_03.apex_timeliness_leg.md#timeliness): o caso não fica parado enquanto as partes discutem onde cabe;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): [Continuidade](core_00.000_preamble.md#continuity), pois disputas que chegam cedo ao foro correto causam menos dano duradouro;
 - Princípios do Capítulo Dois:
   - [§3.1 Equidade](core_02.000_values_principles.md#31-fairness): um foro padrão fixo é antes de tudo questão de equidade;

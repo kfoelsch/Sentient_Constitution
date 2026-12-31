@@ -16,10 +16,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 규정 준수</span></strong></summary>
 
-- [혁신 보상 및 폐쇄 방지](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [체계적 잠금](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [의존성](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [선행기술](definitions/markets_incentives_innovation.md#defi-i12-prior-art) · [O](definitions/markets_incentives_innovation.md#defi-i12-prior-art) · [M](definitions/markets_incentives_innovation.md#prior-art-a) · [A](definitions/markets_incentives_innovation.md#prior-art-a) · [C](definitions/markets_incentives_innovation.md#prior-art-c)
+- [혁신 보상 및 폐쇄 방지](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [체계적 잠금](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [의존성](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [선행기술](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#prior-art-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#prior-art-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#prior-art-c)
 </details>
 
 <br>
@@ -30,7 +30,7 @@
 
 - **공개 우선:** 보상에는 독립적 이해, 감사 및 후속 재현에 충분한 공개가 필요합니다. 다만 제2장과 제XIX-A조에 따라 정당화되는 임시 제한은 허용됩니다. 공개란 설명이 비밀이 아닌 방식으로 대중에게 처음 제공되는 것입니다. 비밀로 유지한 발명은 이 조항에 따른 배타권을 얻지 못합니다.
 
-- **[선행기술](definitions/markets_incentives_innovation.md#defi-i12-prior-art)** — 이미 선행기술에 포함된 것에는 배타권을 부여할 수 없다. 어디서든 알려지거나 출판되거나 사용되거나 공개된 서면, 디지털, 구전, 전통, 원주민 또는 공동체 지식과 알려진 것의 사소하거나 자명한 변형이 포함된다.
+- **[선행기술](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art)** — 이미 선행기술에 포함된 것에는 배타권을 부여할 수 없다. 어디서든 알려지거나 출판되거나 사용되거나 공개된 서면, 디지털, 구전, 전통, 원주민 또는 공동체 지식과 알려진 것의 사소하거나 자명한 변형이 포함된다.
   - 청구인은 알고 있는 관련 선행기술을 공개해야 한다. 의도적으로 숨기면 배타권 청구는 무효가 된다.
   - 누구나 권리 부여 전후에 선행기술을 제출할 수 있다. 검증된 선행기술은 청구를 축소하거나 취소한다.
   - 청구인의 공개 전에 독립적으로 기능적 저작물을 만들고 사용한 사람은 허락이나 비용 없이 계속 사용할 수 있다.

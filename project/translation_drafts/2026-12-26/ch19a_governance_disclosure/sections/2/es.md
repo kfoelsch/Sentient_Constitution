@@ -25,9 +25,9 @@ El poder de gobernar es legítimo solo mientras quienes se ven afectados puedan 
 
 - Preámbulo:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): los elementos que lleva este archivo:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): los incidentes, conflictos y sanciones se atribuyen a la institución correspondiente,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): los resultados de aseguramiento externo y las acciones de supervisión se publican,
-    - [Participation](definitions/apex_participation_leg.md#participation): los seres sintientes pueden leer lo que hizo una institución antes de confiar en ella o impugnarla,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): los incidentes, conflictos y sanciones se atribuyen a la institución correspondiente,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): los resultados de aseguramiento externo y las acciones de supervisión se publican,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): los seres sintientes pueden leer lo que hizo una institución antes de confiar en ella o impugnarla,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ambos objetivos, a los que sirve este archivo:
     - [Flourishing](core_00.000_preamble.md#flourishing): los seres sintientes pueden ver si una institución les sirve,
     - [Continuity](core_00.000_preamble.md#continuity): los informes a lo largo del tiempo muestran si se corrigen los problemas o se dejan crecer,

@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [Chapitre 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [Chapitre 19](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- À lire avec: [Pile d'autorité et hiérarchie interne](definitions/corpus_and_authority.md#owner-non-relocation); [registre des titulaires du chapitre premier](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- À lire avec: [Pile d'autorité et hiérarchie interne](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [registre des titulaires du chapitre premier](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *En termes simples : les chapitres suivants indiquent à chaque processus ce qu'il faut évaluer, enregistrer, décider et remédier. Ce chapitre explique à ces processus comment le pouvoir doit être séparé pendant qu'ils le font.*

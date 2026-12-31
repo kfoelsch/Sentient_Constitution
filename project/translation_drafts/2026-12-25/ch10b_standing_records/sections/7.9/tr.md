@@ -19,7 +19,7 @@ Tam kurallar ve örnekler [Alt öz 10-A §6 Gayriresmî ve Küçük Kapsamlı Ka
   - **Grup gerekmez:** tek başına varlık kendi katkısı için kayıt isteyebilir; Şartsız veya Kurum olmayan grup üyelerini engellemez.
 - **Girdiler ve koltuklar:**
   - **Kendi malzemesi girdidir:** talepçinin anlatımı, günlükleri, fotoğrafları ve bir üyenin diğerinin payına dair beyanı doğrulama değil girdidir.
-  - **Koltuklar ayrı:** kimse aynı Kaydı doğrulayıp tutmaz; iki koltuk da talepçi veya onun [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line) olamaz; gayriresmî ihlal için de böyledir.
+  - **Koltuklar ayrı:** kimse aynı Kaydı doğrulayıp tutmaz; iki koltuk da talepçi veya onun [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) olamaz; gayriresmî ihlal için de böyledir.
 - **Sınırlar:**
   - **Biçimsel kurum engeli yok:** bağımsız kurul varken erişilemeyen kurum istemek [Bölüm On Bir §3.2 Yetkinlik Eşikleri ve Onayları](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) içindeki keyfî kapı bekçiliğidir.
   - **Sessizlik varsayılandır:** Kayıt gerekmez. [§4.2 Varsayılan Sessizliktir](#42-silence-is-the-default) uyarınca gayriresmî iş sırf mümkün diye kaydedilmez, görev ayrımı ancak Kayıt istendiğinde bağlar.

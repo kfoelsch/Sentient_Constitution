@@ -10,9 +10,9 @@
 
 *En termes simples : tout ce qu’un forum ou le processus de détermination du statut ordonne à quelqu’un doit être fait à partir d’un moment donné. Demander un réexamen ne le suspend pas, sauf décision du forum.*
 
-Cette section indique quels [ordres contraignants](definitions/accountability_and_redress.md#defa-s14-binding-order) doivent être exécutés et à partir de quel moment ils obligent.
+Cette section indique quels [ordres contraignants](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) doivent être exécutés et à partir de quel moment ils obligent.
 
-- **Ce qui constitue un ordre contraignant :** un [ordre contraignant](definitions/accountability_and_redress.md#defa-s14-binding-order) est l’un des éléments suivants qui impose d’agir ou de s’abstenir :
+- **Ce qui constitue un ordre contraignant :** un [ordre contraignant](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) est l’un des éléments suivants qui impose d’agir ou de s’abstenir :
   - **Directives relatives au statut et aux violations :**
     - un effet définitif sur le statut ([Chapitre Treize §3 Effet définitif sur le statut](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect)) ;
     - un ordre de réparation ou de correction ([Chapitre Douze §3.1 Réparation et correction](core_12.000_violation_consequences.md#31-remedy-and-correction)) ; et
@@ -21,4 +21,4 @@ Cette section indique quels [ordres contraignants](definitions/accountability_an
     - un ordre de forum, y compris une mesure provisoire ou d’urgence ([Chapitre Seize §6 Mesures d’urgence et charge de continuation](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)) ; et
     - un résultat de certification qui exige qu’un système ou une institution agisse.
 - **À partir de quand :** une mesure provisoire ou d’urgence oblige dès son émission. Tout autre ordre contraignant oblige à la date qu’il indique ou, à défaut, à la date où il devient définitif.
-- **Le réexamen ne suspend pas l’ordre :** une contestation, un appel ou un réexamen secondaire en cours ne suspend pas un ordre contraignant sauf si le forum saisi ordonne un [Gel](definitions/accountability_and_redress.md#defa-s112-freeze), avec des motifs explicites et une condition définie de levée (dans les limites contre les retards de l’[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) [*Socle de résolution en temps utile et de lutte contre les retards*]).
+- **Le réexamen ne suspend pas l’ordre :** une contestation, un appel ou un réexamen secondaire en cours ne suspend pas un ordre contraignant sauf si le forum saisi ordonne un [Gel](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze), avec des motifs explicites et une condition définie de levée (dans les limites contre les retards de l’[Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) [*Socle de résolution en temps utile et de lutte contre les retards*]).

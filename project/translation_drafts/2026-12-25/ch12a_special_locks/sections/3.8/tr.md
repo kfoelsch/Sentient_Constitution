@@ -16,7 +16,7 @@
 - ihlal bulgusu doğrulanmıştır;
 - bulgu hâlâ açıktır ya da zarar anlamlı biçimde giderilmemiştir;
 - bulgu aşağıdaki türlerden birinde bilinçli veya kasıtlı davranış gösterir; ve
-- davranış [Önemlilik](definitions/materiality_and_scrutiny.md#defo-s16-materiality) tanımına göre önemlidir.
+- davranış [Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) tanımına göre önemlidir.
 
 **Sayılan davranış türleri:**
 

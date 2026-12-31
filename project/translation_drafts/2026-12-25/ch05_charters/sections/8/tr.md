@@ -36,7 +36,7 @@
   - [Bölüm 6 §4](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
   - [12-C](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution);
   - **CJS-3.125 §15** .
-- Şununla okuyun: [Geçici Askı](definitions/accountability_and_redress.md#defa-s113-interim-hold); [Dondurma](definitions/accountability_and_redress.md#defa-s112-freeze); [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- Şununla okuyun: [Geçici Askı](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold); [Dondurma](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze); [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 </details>
 
 <br>

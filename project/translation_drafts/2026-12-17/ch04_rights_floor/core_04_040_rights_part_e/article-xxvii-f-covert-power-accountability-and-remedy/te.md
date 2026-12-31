@@ -17,9 +17,9 @@ status: AI-assisted draft; requires human review
 +<details>
 +<summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 +
-+- [ఆడిట్ చేయగలగడం](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-+- [క్రూరత్వం](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-+- [పరిహారం మరియు పునరుద్ధరణ](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
++- [ఆడిట్ చేయగలగడం](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
++- [క్రూరత్వం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
++- [పరిహారం మరియు పునరుద్ధరణ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
 +
 +</details>
 +
@@ -54,7 +54,7 @@ status: AI-assisted draft; requires human review
 +  - పునరుద్ధరణ చర్య.
 +
 +  రాజ్యాంగ ఉల్లంఘన గణనీయంగా నిరూపితమైనప్పుడు పరిహారాన్ని ఓడించడానికి రహస్యత్వాన్ని ఉపయోగించరాదు.
-+- **క్రూరత్వం సంభావ్యతను తప్పనిసరిగా నివేదించాలి:** రహస్య, గూఢచర్య లేదా భద్రతా చర్యకు సంబంధించి [క్రూరత్వం](definitions/harm_and_proportionality.md#defa13-cruelty), హింస, లేదా బలవంతపు దుర్వినియోగాన్ని గమనించే లేదా నమ్మదగిన అనుమాన కారణం కలిగిన సభ్యుడు, అధికారి, కాంట్రాక్టర్, నిర్వాహకుడు లేదా పర్యవేక్షణ సమీక్షకుడు, కార్యాచరణ కమాండ్ గొలుసుకు వెలుపల ఉన్న స్వతంత్ర పర్యవేక్షణ సంస్థ లేదా వేదికకు సంభావ్య ఉల్లంఘనగా వెంటనే నివేదించాలి. వర్గీకరణ లేదా రహస్య ఆదేశాలు అటువంటి నివేదికను నిలిపివేయడానికి ఎప్పటికీ సాకులు కావు; నివేదించే చైతన్య జీవికి [రక్షిత నివేదన (విసిల్‌బ్లోయింగ్)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) కింద రక్షణ ఉంటుంది.
++- **క్రూరత్వం సంభావ్యతను తప్పనిసరిగా నివేదించాలి:** రహస్య, గూఢచర్య లేదా భద్రతా చర్యకు సంబంధించి [క్రూరత్వం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty), హింస, లేదా బలవంతపు దుర్వినియోగాన్ని గమనించే లేదా నమ్మదగిన అనుమాన కారణం కలిగిన సభ్యుడు, అధికారి, కాంట్రాక్టర్, నిర్వాహకుడు లేదా పర్యవేక్షణ సమీక్షకుడు, కార్యాచరణ కమాండ్ గొలుసుకు వెలుపల ఉన్న స్వతంత్ర పర్యవేక్షణ సంస్థ లేదా వేదికకు సంభావ్య ఉల్లంఘనగా వెంటనే నివేదించాలి. వర్గీకరణ లేదా రహస్య ఆదేశాలు అటువంటి నివేదికను నిలిపివేయడానికి ఎప్పటికీ సాకులు కావు; నివేదించే చైతన్య జీవికి [రక్షిత నివేదన (విసిల్‌బ్లోయింగ్)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) కింద రక్షణ ఉంటుంది.
 +
 +---
 +

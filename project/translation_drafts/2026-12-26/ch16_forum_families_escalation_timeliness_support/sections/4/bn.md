@@ -23,7 +23,7 @@
 - §4-এর মধ্যে: [ফোরামগুলোর মধ্যে বিষয় চলাচলের পথ](#ways-a-matter-moves-between-forums) (*ফোরামের মধ্যে পাঁচ ধরনের স্থানান্তর*); [অন্তর্বর্তী সুরক্ষা](#interim-protection) (*মূল সিদ্ধান্ত পর্যন্ত বর্তমান অবস্থা ও ফোরামগুলোর অন্তর্বর্তী আদেশের সংঘাত সমন্বয়*); [নামযুক্ত সংবেদনশীল সত্তার পথ সাময়িক স্থগিত](#interim-hold-on-a-named-sentients-pathway) (*নির্দিষ্ট যাচাইকৃত তথ্য, সংকীর্ণ ও সময়বদ্ধ, অবস্থানে প্রভাবহীন*)।
 - সঙ্গে পড়ুন:
   - [অনুচ্ছেদ VI-B: সংবেদনশীলতার অবস্থা নির্ধারণের ন্যূনতম বিধান](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [তৃতীয় অধ্যায় — সংবেদনশীলতার অবস্থা নির্ধারণ](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [তৃতীয় অধ্যায় — সংবেদনশীলতার অবস্থা নির্ধারণ](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [অনুচ্ছেদ XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*সিদ্ধান্তের প্রশ্ন, সামঞ্জস্য সিদ্ধান্ত ও সাধারণ নীতি*); এবং
   - [অনুচ্ছেদ XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*ন্যায়ের লক্ষ্য ও পরিসর*) থেকে [অনুচ্ছেদ XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*চতুর্দশ অধ্যায়ের (সংবিধানবিরোধী অসদাচরণ নির্ধারণ) চিহ্নিতকরণের সঙ্গে উল্লিখিত পর্যালোচনা সুরক্ষা*) পর্যন্ত।
 </details>

@@ -11,7 +11,7 @@
 
 As verificações mínimas das instituições democráticas de [§3.2.3 Seleção competitiva, proteção da oposição e sucessão pacífica](#323-contested-selection-opposition-protection-and-peaceful-succession) abrangem toda autorização e todo desenho.
 
-- Essas verificações aplicam-se à [**Escolha Constitucional Fundacional**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (capítulo três (Definições fundamentais)) e a qualquer outra ação de autorização no âmbito do mecanismo.
+- Essas verificações aplicam-se à [**Escolha Constitucional Fundacional**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (capítulo três (Definições fundamentais)) e a qualquer outra ação de autorização no âmbito do mecanismo.
 - As verificações são **neutras quanto ao mecanismo**. Não impõem um único tipo de organização política e aplicam-se igualmente a desenhos representativos, por sorteio, de ratificação federada, de **tratado, pacto ou Carta Constitucional**, e híbridos.
 - Discordar ou protestar pacificamente contra os detentores do poder, conforme protegido pelo **Artigo XII-A** (*Assembleia, dissidência e protesto pacífico*) ([*Piso da dissidência e do protesto pacífico*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)), jamais deve privar alguém de sua participação na governança. Não deve
     - reduzir seu direito de votar na governança, candidatar-se a um cargo, exercê-lo, servir em um fórum ou participar de uma revogação, nem

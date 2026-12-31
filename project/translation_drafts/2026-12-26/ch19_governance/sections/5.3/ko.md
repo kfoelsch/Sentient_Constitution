@@ -16,7 +16,7 @@
   - [§5.2](#52-ecosystem-value-orientation);
   - [제7장 §3 기구의 독립성을 이루는 것](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)(7.000 §3).
 - 하위 연계: [제7장 §7 이 헌법이 창설하는 기구](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)(7.000 §7)에 열거된 독립 기구와 그 하위 코어 파일. [하위 코어 7-B 공공정책청](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do)과 [하위 코어 7-C 공공수탁관리청](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)을 포함한다.
-- 함께 읽기: [검토 및 시정 의무](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty), [전략적 수탁 관리 의무](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation), [대리 지표 괴리](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence).
+- 함께 읽기: [검토 및 시정 의무](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty), [전략적 수탁 관리 의무](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation), [대리 지표 괴리](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence).
 </details>
 
 <br>
@@ -26,7 +26,7 @@
 이 절의 수탁 관리 방향은 통치 기관이 통제하지 않는 공공기관을 활용한다. [제7장 §7 이 헌법이 창설하는 기구](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)가 다음 기능 중 하나에 독립 기구를 열거하면 통치 기관은 명시된 대로 그 작업을 활용한다.
 
 - **장기 전망과 지침:** 장기 전망과 수탁 관리 지침을 발행하는 기구는 [하위 코어 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)의 공공수탁관리청이다. 통치 기관의 공표 전략은 전망을 고려하며 지침에 대한 이유 있는 답변을 공개한다.
-- **정책 영향 평가:** 구속력 있는 정책안을 최종 결정 전에 평가하고 채택 후 검토하는 기구는 [하위 코어 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do)의 공공정책청이다. 검토는 [검토 및 시정 의무](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)의 입력이며 통치 기관은 해당 하위 코어 파일에 따라 각 중대한 발견에 답한다.
+- **정책 영향 평가:** 구속력 있는 정책안을 최종 결정 전에 평가하고 채택 후 검토하는 기구는 [하위 코어 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do)의 공공정책청이다. 검토는 [검토 및 시정 의무](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)의 입력이며 통치 기관은 해당 하위 코어 파일에 따라 각 중대한 발견에 답한다.
 - **공식 통계:** 공식 통계를 생산하는 [하위 코어 7-D 공공정보청](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office). [§5.1 수탁 관리 방향](#51-stewardship-direction)의 결과 지향 지표와 [§5.2 생태계 가치 지향](#52-ecosystem-value-orientation)의 대리 지표는 그 기구의 공표 수치에서 나오거나 대조할 수 있어야 한다.
 - **현재 위험:** 타인에게 미치는 중대한 위험을 감시하고 경고하는 [하위 코어 7-E 공공위험청](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office). 통치 기관은 공공기구를 지목한 각 경고에 해당 하위 코어 파일에 따라 답하고 전략에서 공공위험등록부를 고려한다.
 - **안전 자료:** 사건, 부상, 아차 사고 및 결과 보고를 수집하고 안전 통계를 공개하는 [하위 코어 7-F 공공안전청](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office). 통치 기관의 전략은 그 통계를 고려한다.

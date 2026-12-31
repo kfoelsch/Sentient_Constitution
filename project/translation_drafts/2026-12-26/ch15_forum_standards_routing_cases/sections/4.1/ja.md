@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 既に認可された制度、機関または判断領域内の通常の争いは二段階で進む。
 
-- まず異議と適正手続のための公表済み[システムへの利害関係者の参加](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)経路を使う。
+- まず異議と適正手続のための公表済み[システムへの利害関係者の参加](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)経路を使う。
 - 次の場合、本章は**第4節**により主要事項に合う審理の場へ送る。
   - 結果に依然争いがある。
   - 経路がない。

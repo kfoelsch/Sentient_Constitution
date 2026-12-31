@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">コーパス内の位置（非施行）：文書構造と読解規則</span></strong></summary>
 
-> 本書は**感覚主体憲法の一部**であり、[サブコア](definitions/corpus_and_authority.md#subcore)として[第19章 憲法契約、正当性、権限付与および受託管理](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)に付属する。同章と同じ効力を持ち、コアと他のサブコアと一つの文書として読まれる場合にのみ拘束力を持つ。これは**サブコア19-D**である。2026-11-21までは第27章第3.1.2節（*抽選の完全性と支配防止への利用*）の一部であった。
+> 本書は**感覚主体憲法の一部**であり、[サブコア](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)として[第19章 憲法契約、正当性、権限付与および受託管理](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)に付属する。同章と同じ効力を持ち、コアと他のサブコアと一つの文書として読まれる場合にのみ拘束力を持つ。これは**サブコア19-D**である。2026-11-21までは第27章第3.1.2節（*抽選の完全性と支配防止への利用*）の一部であった。
 >
 > **上流：**[第19章 第3.1.2節 抽選の完全性と支配防止への利用](core_18.000_governance.md#312-sortition-integrity-and-anti-capture-use)。
 > **下流：****[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)**（*利益相反の完全性、支配防止、腐敗防止*）、「[第7章 第3節 独立機関](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)」。

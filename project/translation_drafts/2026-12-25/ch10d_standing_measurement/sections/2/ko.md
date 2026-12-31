@@ -26,8 +26,8 @@
 
 - 전문:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담당하는 요소:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): 도움과 해악은 모두에게 같은 방식으로 측정한다;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): 공통 척도로 누구나 공정한 적용 여부를 볼 수 있다;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): 도움과 해악은 모두에게 같은 방식으로 측정한다;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): 공통 척도로 누구나 공정한 적용 여부를 볼 수 있다;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 지향하는 두 목표:
     - [Flourishing](core_00.000_preamble.md#flourishing): 유사 사안에 같은 척도를 쓰는 것이 공정 대우의 기반이다;
     - [Continuity](core_00.000_preamble.md#continuity): 안정된 척도로 연도별 측정을 비교할 수 있다;

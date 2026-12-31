@@ -22,11 +22,11 @@
   - 主题归路（必须并读）：[第十二章 §4.5 特别限制](core_12.000_violation_consequences.md#45-special-locks)（12.000 §4.5）（*质疑路径或信息领域淹没的问题3受限路径限制归路，仅一般限制*）。
   - 并读：
     - **信息领域与完整性：**
-      - [信息领域](definitions/privacy_and_information.md#defp-i5-info-sphere)、
-      - [认识完整性](definitions/truth_and_publication.md#defo21-epistemic-integrity)、
+      - [信息领域](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere)、
+      - [认识完整性](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)、
     - **真相、透明与定义：**
-      - [真相（宪法约束）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)，以及
-      - [透明](definitions/transparency_and_audit.md#defo17-transparency) 所在的
+      - [真相（宪法约束）](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)，以及
+      - [透明](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) 所在的
       - **第三章**。
 - **权利与实施背景：**
   - 权利与核实：**第四章**的[第XI-B条：普通表达](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression)和[第XVIII条：审计、透明与独立核实](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)提供权利底线和核实规范，保留认定审查归属。
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义（O · M · A · C）</span></strong></summary>
 
-- [认识完整性](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [信息领域](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [真相（宪法约束）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [透明](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [认识完整性](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [信息领域](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [真相（宪法约束）](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [透明](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 行为仅在具有以下任一实质影响时才属范围内。
 
 - **完整性与清晰度：**
-  - 削弱[认识完整性](definitions/truth_and_publication.md#defo21-epistemic-integrity)或[真实](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)的条件。
+  - 削弱[认识完整性](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)或[真实](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)的条件。
   - 以数量或模糊性淹没与决策相关的清晰度。
 - **质疑与纠正：**
   - 使人口规模上的实质主张无法实际受到质疑。
@@ -83,7 +83,7 @@
 - **垃圾信息、淹没与替代：**
   - 旨在耗尽人工审核、事实核查或审计能力的合成话语或垃圾信息。
   - 淹没用于治理通知、宪法公布或权利底线沟通的渠道。
-  - 在具有实质意义时，以数量、格式或注意力俘领取代决策所需清晰度，从而破坏**[透明](definitions/transparency_and_audit.md#defo17-transparency)**义务。
+  - 在具有实质意义时，以数量、格式或注意力俘领取代决策所需清晰度，从而破坏**[透明](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)**义务。
 
 **排除。**本款**不**将以下视为信息领域淹没：
 

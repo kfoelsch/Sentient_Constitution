@@ -25,7 +25,7 @@
 **ఆధారం:**
 
 - పీఠిక:
-  - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) and [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight), పర్యావరణ స్థితి, పునరుద్ధరణ ఫలితాలను బహిరంగంగా కొలిచి తనిఖీ చేస్తారు కాబట్టి;
+  - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability) and [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight), పర్యావరణ స్థితి, పునరుద్ధరణ ఫలితాలను బహిరంగంగా కొలిచి తనిఖీ చేస్తారు కాబట్టి;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): [కొనసాగింపు](core_00.000_preamble.md#continuity) and [సంపన్నత](core_00.000_preamble.md#flourishing), జీవ వ్యవస్థలు కోలుకుంటాయి, మాంద్యంలో జీవులకు గౌరవప్రదమైన పని దొరుకుతుంది కాబట్టి;
 - రెండో అధ్యాయం:
   - [§4 భద్రత](core_02.000_values_principles.md#4-safety-harm-constraint);

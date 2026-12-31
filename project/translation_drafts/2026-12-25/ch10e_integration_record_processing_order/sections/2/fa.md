@@ -25,9 +25,9 @@
 
 - مقدمه:
   - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌های این پرونده:
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر نتیجه سوابق جایگاه و قواعد مبنای خود را نام می‌برد؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): بازبینان می‌توانند هر گام، از جمله گام‌های دستی هنگام قطعی، را بازرسی کنند؛
-    - [به‌هنگامی](definitions/apex_timeliness_leg.md#timeliness): گام‌های تعیین‌شده خودکار اجرا می‌شوند و قطعی مهلت‌ها را متوقف نمی‌کند؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر نتیجه سوابق جایگاه و قواعد مبنای خود را نام می‌برد؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): بازبینان می‌توانند هر گام، از جمله گام‌های دستی هنگام قطعی، را بازرسی کنند؛
+    - [به‌هنگامی](definitions/subcore_03.apex_timeliness_leg.md#timeliness): گام‌های تعیین‌شده خودکار اجرا می‌شوند و قطعی مهلت‌ها را متوقف نمی‌کند؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این پرونده در خدمت آن‌هاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): حس‌مند دقیقاً می‌بیند چرا مسیر مشروط باز یا بسته است؛
     - [پیوستگی](core_00.000_preamble.md#continuity): هنگام خرابی فناوری تصمیم‌ها به همان شیوه ادامه می‌یابند؛

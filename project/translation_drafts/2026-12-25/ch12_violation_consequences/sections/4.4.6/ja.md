@@ -14,7 +14,7 @@
 
 **何をいつ遮断するか：**
 
-- **管理経路：**[影響経路](definitions/standing.md#defa36-influence-pathway)を二形式のいずれかで遮断する。
+- **管理経路：**[影響経路](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway)を二形式のいずれかで遮断する。
   - **記録上のみの制限**を既定とする。事件の公開フォーラム事件記録と、[第XVI-A条](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries)（*影響接触とロビー活動の境界*）に基づき記録・開示された接触を除き全経路を遮断する。私的経路、アクセス席、利益交換、偽装支持、圧力を禁じる。
   - **接触禁止制限：**指定団体、役職者、システムとの記録済み接触も遮断する。当人は公開事件記録への提出ができ、[§4.1.4 制限それ自体が制約しないもの](#414-what-a-lock-does-not-itself-restrict)の保障は維持する。
 - **認定：**主体の影響経路利用が違反の一部だったとの検証済み認定。

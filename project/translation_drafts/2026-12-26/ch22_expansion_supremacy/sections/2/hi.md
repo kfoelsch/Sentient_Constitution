@@ -16,8 +16,8 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): वे आधार जिनका यह अध्याय निर्वाह करता है:
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): संविधान अन्य कानून के पीछे नहीं छिपता या उसे गुप्त रूप से निष्प्रभावी नहीं करता;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): अन्य कानून से उसका संबंध सबके देखने के लिए बताया गया है;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): संविधान अन्य कानून के पीछे नहीं छिपता या उसे गुप्त रूप से निष्प्रभावी नहीं करता;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): अन्य कानून से उसका संबंध सबके देखने के लिए बताया गया है;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह अध्याय सेवा करता है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): जहाँ संविधान लागू हो वहाँ संवेदनक्षम प्राणी अपना संरक्षण बनाए रखते हैं;
     - [निरंतरता](core_00.000_preamble.md#continuity): संविधान अक्षुण्ण रहते हुए बढ़ सकता है;

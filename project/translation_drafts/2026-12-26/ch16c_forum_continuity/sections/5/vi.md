@@ -14,7 +14,7 @@ Trong mọi chế độ suy giảm hoặc khẩn cấp, hệ thống phải bả
 
 - tiếp nhận vụ khẩn;
 - thẩm quyền khắc phục tạm thời khẩn cấp;
-- định tuyến hay sàng lọc đủ xác định vụ Sàn Quyền, [Bảo toàn Chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation) và thiết yếu cho an toàn;
-- bảo toàn hồ sơ và chuỗi quản thủ theo [Bảo toàn Chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- định tuyến hay sàng lọc đủ xác định vụ Sàn Quyền, [Bảo toàn Chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) và thiết yếu cho an toàn;
+- bảo toàn hồ sơ và chuỗi quản thủ theo [Bảo toàn Chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - đường tranh tụng lệnh khẩn cấp;
 đường khôi phục rà soát diễn đàn thông thường khi khả thi.

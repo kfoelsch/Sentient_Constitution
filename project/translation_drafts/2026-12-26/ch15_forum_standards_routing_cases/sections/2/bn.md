@@ -16,10 +16,10 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): ফোরামে চারটি স্তম্ভ মেলে:
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): প্রভাবিত সচেতন সত্তার কথা শুনতে হবে;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): সিদ্ধান্তের জন্য কাউকে জবাব দিতে হবে;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): স্বাধীন সংস্থা কাজটি যাচাই করে;
-    - [সময়োপযোগিতা](definitions/apex_timeliness_leg.md#timeliness): অতি বিলম্বিত প্রতিকার কার্যকর নয়;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): প্রভাবিত সচেতন সত্তার কথা শুনতে হবে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): সিদ্ধান্তের জন্য কাউকে জবাব দিতে হবে;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): স্বাধীন সংস্থা কাজটি যাচাই করে;
+    - [সময়োপযোগিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness): অতি বিলম্বিত প্রতিকার কার্যকর নয়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): [ধারাবাহিকতা](core_00.000_preamble.md#continuity), অমীমাংসিত বিরোধ সচেতন সত্তাদের নির্ভরশীল যৌথ ব্যবস্থা ক্ষয় করে;
 - দ্বিতীয় অধ্যায়ের নীতি:
   - [§3.1 ন্যায্যতা](core_02.000_values_principles.md#31-fairness): সবার আগে ফোরামকে ন্যায্য হতে হবে, নইলে এসবের কোনোটিই টেকে না;

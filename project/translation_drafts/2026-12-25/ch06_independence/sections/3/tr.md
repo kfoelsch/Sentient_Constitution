@@ -78,10 +78,10 @@ Koltuk kutusundaki noktalı oklar tipik bir kayıt yaşam döngüsünü gösteri
 
 Maddi açıdan bağlayıcı her eylemde işlevsel olarak birbirinden ayrı dört koltuk bulunur. Beşinci Bölüm bunların kanonik anlamlarını verir; bu bölüm süreçler arası yerleşim ve bağdaşmazlık kurallarını belirler:
 
-1. **[Başlatan Koltuk](definitions/governance_architecture.md#defa-s32-initiating-seat)** — eylemi talep eder, önerir, işletir, ileri sürer veya başka şekilde başlatır.
-2. **[Doğrulama veya Yetkilendirme Koltuğu](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — kanıtı ve yetkiyi geçerli standarda göre denetler; eylemi doğrular, yetkilendirir, reddeder veya koşula bağlar.
-3. **[Kayıt Koltuğu](definitions/governance_architecture.md#defa-s37-record-seat)** — Doğrulama veya Yetkilendirme Koltuğunun belirlediği hususlara ilişkin [Eylem Kaydını](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) girer, sürümler, tutar, korur ve yayımlar.
-4. **[İtiraz Koltuğu](definitions/governance_architecture.md#defa-s31-contest-seat)** — itirazı alır ve inceler, yetkisi dâhilinde düzeltme veya sınırlama kararı verir ve yetkisi dışındaki sorunları yönlendirir.
+1. **[Başlatan Koltuk](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — eylemi talep eder, önerir, işletir, ileri sürer veya başka şekilde başlatır.
+2. **[Doğrulama veya Yetkilendirme Koltuğu](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — kanıtı ve yetkiyi geçerli standarda göre denetler; eylemi doğrular, yetkilendirir, reddeder veya koşula bağlar.
+3. **[Kayıt Koltuğu](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — Doğrulama veya Yetkilendirme Koltuğunun belirlediği hususlara ilişkin [Eylem Kaydını](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) girer, sürümler, tutar, korur ve yayımlar.
+4. **[İtiraz Koltuğu](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — itirazı alır ve inceler, yetkisi dâhilinde düzeltme veya sınırlama kararı verir ve yetkisi dışındaki sorunları yönlendirir.
 
 Bu koltuklar insan ve yapay zekâ emanetçileri için eşit şekilde geçerlidir. Bir sistem bir eylemi gerçekleştirir, onaylar ve ardından kendi günlüğünü kanıt olarak kullanırsa; başlatan, doğrulayan ve kayıt koltuklarını aynı anda işgal eder. Sürecin otomatikleştirilmesi denetimi bağımsız kılmaz.
 

@@ -24,7 +24,7 @@
     - **共有システムへのリスク：**大規模金融機関の過剰借入れなど共有システムを危険にさらす活動。
     - **有害製品：**製品の害のうち購入者以外の有感者に及ぶ部分。
     - **抑制対象活動：**成人が合法的に選べるが議会が抑制を決めた活動には[§4.3 害への課税](#43-taxes-on-harm)の抑制規則により課税する。
-      - **賭博：**[第二章 §19.5 条件付請求、偶然のゲーム、事象契約市場](definitions/markets_incentives_innovation.md#defa-s63-game-of-chance)による[偶然のゲーム](definitions/markets_incentives_innovation.md#defa-s62-event-contract-market)、賭け、[事象契約市場](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)は、運営者が受け取った賭金から支払った勝金を引いた額に課税する。
+      - **賭博：**[第二章 §19.5 条件付請求、偶然のゲーム、事象契約市場](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s63-game-of-chance)による[偶然のゲーム](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s62-event-contract-market)、賭け、[事象契約市場](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)は、運営者が受け取った賭金から支払った勝金を引いた額に課税する。
       - **酩酊物質：**アルコール、たばこ・ニコチン、大麻その他合法的に販売できる酩酊物質は、価格でなくアルコールやニコチン含有量など有効成分量で課税する。
 - **共有利益と所得：**
   - **第三：共有・希少物からの不労利益**（[第二章 §11 市場構造](core_02.010_values_principles_continuity_aim.md#11-market-structure)と[§3.1 公正](core_02.000_values_principles.md#31-fairness)）：

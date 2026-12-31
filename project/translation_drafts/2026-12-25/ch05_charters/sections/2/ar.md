@@ -15,9 +15,9 @@
 
 - التمهيد:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad):
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يمكن للمتأثرين قراءة الحدود قبل الاعتماد على النظام أو المؤسسة.
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يشغل كل دور صاحب منصب مسمى يُساءل عنه.
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): يقارن المراجعون ما جرى بما وُعد به.
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يمكن للمتأثرين قراءة الحدود قبل الاعتماد على النظام أو المؤسسة.
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يشغل كل دور صاحب منصب مسمى يُساءل عنه.
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): يقارن المراجعون ما جرى بما وُعد به.
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims):
     - [الازدهار](core_00.000_preamble.md#flourishing): يمكن للكائنات الواعية الاعتماد على أنظمة ومؤسسات تلتزم بحدودها المنشورة.
     - [الاستمرارية](core_00.000_preamble.md#continuity): تحافظ الحدود المكتوبة على نطاق النظام أو المؤسسة مع نموه.

@@ -43,7 +43,7 @@ Los hechos sobre el carácter de la conducta se registran como descriptores traz
 | Engaño, ocultación, evasión, repetición de la conducta tras recibir aviso, desprecio temerario, habilitación estructural (configurar las cosas para que el daño sea fácil o probable) o abuso de un desequilibrio importante de dependencia (explotar a quien depende mucho de uno) | Cada uno permanece como hecho de conducta registrado por separado. |
 | Violencia, coacción, manipulación o peligro para la libertad | Hecho de conducta separado que puede exigir salvaguardias más fuertes en cualquier puesto. |
 | Fallo negligente, consciente o temerario al manejar riesgo para otros | Se registra aparte y puede exigir salvaguardias más fuertes en cualquier puesto. El peligro mismo se mide como [LEQU en riesgo](#lequ-at-risk). |
-| [Crueldad](definitions/harm_and_proportionality.md#defa13-cruelty) (sufrimiento verificado como fin en sí mismo o daño gratuito o degradante más allá de lo necesario y proporcional) | Hecho de conducta separado. Puede exigir mayores salvaguardias y límites a reparaciones degradantes según [Capítulo Doce §3 Infracción, corrección y prevención](core_12.000_violation_consequences.md#3-violation-correction-and-prevention). |
+| [Crueldad](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) (sufrimiento verificado como fin en sí mismo o daño gratuito o degradante más allá de lo necesario y proporcional) | Hecho de conducta separado. Puede exigir mayores salvaguardias y límites a reparaciones degradantes según [Capítulo Doce §3 Infracción, corrección y prevención](core_12.000_violation_consequences.md#3-violation-correction-and-prevention). |
 
 **Responsabilidad y atribución:**
 

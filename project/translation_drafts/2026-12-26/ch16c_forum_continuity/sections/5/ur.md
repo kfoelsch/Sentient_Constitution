@@ -14,7 +14,7 @@
 
 - فوری معاملات کا داخلہ؛
 - ہنگامی عبوری تلافی کا اختیار؛
-- حقوق کی کم از کم حد، [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation) اور سلامتی کے لیے اہم معاملات کی شناخت کے لیے کافی راستہ بندی یا چھان بین؛
-- [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation) کے تحت ریکارڈ کا تحفظ اور تحویل کا سلسلہ؛
+- حقوق کی کم از کم حد، [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) اور سلامتی کے لیے اہم معاملات کی شناخت کے لیے کافی راستہ بندی یا چھان بین؛
+- [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) کے تحت ریکارڈ کا تحفظ اور تحویل کا سلسلہ؛
 - ہنگامی احکامات پر اعتراض کا راستہ؛
 - ممکن ہونے پر معمول کے فورم جائزے کی بحالی کا راستہ۔

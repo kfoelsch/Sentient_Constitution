@@ -23,7 +23,7 @@
 
 - 厳格な審査；
 - 実質的に必要な場合の暫定停止；
-- [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)、および
+- [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)、および
 - 是正の公表。
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

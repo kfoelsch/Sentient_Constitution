@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Proporcionalidad](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [Proporcionalidad](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Prohibición de la apatridia](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [Prohibición de la apatridia](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Proporcionalidad](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [Proporcionalidad](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Prohibición de la apatridia](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [Prohibición de la apatridia](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@ Las restricciones al movimiento, migración o refugio deben cumplir el capítulo
 
 - **Emergencias:** El capítulo dieciséis §5.1 exige límites temporales, fundamento individual, revisión proporcionada y restauración. Invocar en general seguridad fronteriza o capacidad no justifica restricciones duraderas. Solo subsisten si necesidad y proporcionalidad se demuestran y registran independientemente.
 
-- **Sin denegación indirecta:** Los mecanismos burocráticos, administrativos o de asignación se juzgan por su efecto real. Incumplen las demoras destinadas a agotar, la exclusión por credenciales contraria a la no exclusión de seres sintientes y la derivación a servicios no equivalentes. [No exclusión de seres sintientes](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **Sin denegación indirecta:** Los mecanismos burocráticos, administrativos o de asignación se juzgan por su efecto real. Incumplen las demoras destinadas a agotar, la exclusión por credenciales contraria a la no exclusión de seres sintientes y la derivación a servicios no equivalentes. [No exclusión de seres sintientes](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

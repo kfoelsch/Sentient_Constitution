@@ -13,12 +13,12 @@
 - Thượng nguồn: yêu cầu về quyền, hồ sơ và điều kiện chính đáng ở [§6.1](#61-entitlement-and-eligibility)–[§6.2](#62-records-gates-and-method-neutrality).
 - Hạ nguồn: kỷ luật xung đột quyền theo [Điều XXX-B: Thủ tục Xung đột Quyền và Tương thích Phục hồi](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) và [Chương Hai §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5); lộ trình phản đối và mở lại trong Chương Bốn.
 - Đọc cùng:
-  - [Def.P2 Lựa chọn Ràng buộc của Bên liên quan](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice), gồm
-  - [Lựa chọn Ràng buộc của Bên liên quan Yêu cầu Giải quyết Quyết định](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
-  - [Đại diện Bên liên quan và Giới hạn Trọng số (Lựa chọn Ràng buộc)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice), và
-  - [Hồ sơ Xung đột Quyền Bên liên quan (Lựa chọn Ràng buộc)](definitions/collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice); cũng đọc cùng
+  - [Def.P2 Lựa chọn Ràng buộc của Bên liên quan](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice), gồm
+  - [Lựa chọn Ràng buộc của Bên liên quan Yêu cầu Giải quyết Quyết định](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
+  - [Đại diện Bên liên quan và Giới hạn Trọng số (Lựa chọn Ràng buộc)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice), và
+  - [Hồ sơ Xung đột Quyền Bên liên quan (Lựa chọn Ràng buộc)](definitions/subcore_03.participation_collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice); cũng đọc cùng
   - [Chương Bốn: Quyền Nền tảng](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) về thiết kế quy trình ảnh hưởng quyền đáng kể và
-  - [Hành động Khẩn cấp Trước Thảo luận (Lựa chọn Tập thể Ràng buộc)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
+  - [Hành động Khẩn cấp Trước Thảo luận (Lựa chọn Tập thể Ràng buộc)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
 </details>
 
 <br>

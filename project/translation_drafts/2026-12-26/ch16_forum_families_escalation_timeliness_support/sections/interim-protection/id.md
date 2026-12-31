@@ -12,7 +12,7 @@ Subbagian ini mengatur perlindungan sementara selama perkara masih menunggu putu
 
 - Setiap keluarga yang berwenang atas perkara dapat mengeluarkan pemulihan sementara yang diperlukan untuk:
   - mencegah bahaya tak dapat dipulihkan yang segera terjadi;
-  - menjaga bukti menurut [Pelestarian bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - menjaga bukti menurut [Pelestarian bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - menjaga **Kapasitas Pemulihan Ekologis**;
   - menghentikan eskalasi material selama penyaluran, sertifikasi, atau peninjauan teknis diselesaikan; atau
   - menjaga **status quo** sambil menunggu **putusan pokok**.

@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">موضع المتن (غير إجرائي): بنية الملف وقواعد القراءة</span></strong></summary>
 
-> هذا الملف **جزء من دستور الكائنات الواعية**: هو ملف [subcore](definitions/corpus_and_authority.md#subcore) ملحق بـ[Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)، وله قوة الفصل نفسها، ولا يلزم إلا مع المتن وبقية القسم الفرعي، وتقرأ كلها كنص واحد. وهو **القسم الفرعي 19-B**. حتى 2026-11-21 كان نصه جزءًا من الفصل السابع والعشرين §3.2.4 (*حدود تمويل الاختيار*).
+> هذا الملف **جزء من دستور الكائنات الواعية**: هو ملف [subcore](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) ملحق بـ[Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)، وله قوة الفصل نفسها، ولا يلزم إلا مع المتن وبقية القسم الفرعي، وتقرأ كلها كنص واحد. وهو **القسم الفرعي 19-B**. حتى 2026-11-21 كان نصه جزءًا من الفصل السابع والعشرين §3.2.4 (*حدود تمويل الاختيار*).
 >
 > **المنبع:** [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_18.000_governance.md#324-selection-funding-boundaries).
 > **المصب:** [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*نزاهة التعارض ومنع الاستحواذ والفساد*) و[CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations).

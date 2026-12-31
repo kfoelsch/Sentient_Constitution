@@ -11,9 +11,9 @@
 
 **団体の独立性:**
 
-- **事業からの独立性：** 保持者は開始事業者から[独立](definitions/governance_architecture.md#independence)です。事業者の[実質的支配線](definitions/governance_architecture.md#defa-s48-material-control-line)の外にあり、当該行為の決定によって利害を得ることもありません。事業者が依存する供給者、貸し手、家主、顧客は、その依存に関する行為、たとえば供給者自身の契約をめぐる紛争については独立していません。その行為が彼らに関する事項も決めるからです。
+- **事業からの独立性：** 保持者は開始事業者から[独立](definitions/subcore_03.accountability_governance_architecture.md#independence)です。事業者の[実質的支配線](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)の外にあり、当該行為の決定によって利害を得ることもありません。事業者が依存する供給者、貸し手、家主、顧客は、その依存に関する行為、たとえば供給者自身の契約をめぐる紛争については独立していません。その行為が彼らに関する事項も決めるからです。
 
-- **グループに一つのマップ：** グループは自らが担う席について一つの[憲章役割マップ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)を公開し、各メンバーは参照によってそれを採用できます。それでも、各メンバー自身のマップには自らの代替者と独立経路を記載します。
+- **グループに一つのマップ：** グループは自らが担う席について一つの[憲章役割マップ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)を公開し、各メンバーは参照によってそれを採用できます。それでも、各メンバー自身のマップには自らの代替者と独立経路を記載します。
 
 - **相互に担い合うこと：** メンバーは別々の行為について互いの席を担うことができます。ただし、二人のメンバーが閉じた組として互いの行為を審査してはならず、ローテーションによって行為を開始者の支配ライン内にいる保持者へ回してもなりません。
 
@@ -29,7 +29,7 @@
 - **加入制限：** グループは、自らが提供できる範囲に関係する理由により申請者を拒否または保留できます。これにより、引き受けられる量を超える負担を強制されません。理由には次が含まれます。
   - **処理能力：** 申請者が見込む実質的拘束力のある行為の量が、既存メンバーが頼りにしている処理能力を使い切る場合。グループは一会員から受け入れる量に上限を設けるか、待機リストを設けられます。
   - **適合性：** 申請者の行為の種類またはクラスが、グループの席保持者の資格・人員で対応できる範囲を超える場合。たとえば、グループが持つ以上の能力重複を必要とする業務です（[§7.6](#76-stake-class-and-what-does-not-justify-a-merger)）。
-  - **独立性：** 申請者が席保持者の一人の[実質的支配線](definitions/governance_architecture.md#defa-s48-material-control-line)内にあるため、グループの保持者が申請者の行為を独立して扱えない場合。
+  - **独立性：** 申請者が席保持者の一人の[実質的支配線](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)内にあるため、グループの保持者が申請者の行為を独立して扱えない場合。
   - **行為：** 申請者が以前にグループの公開条件に違反した、または条件を受け入れない場合。
 
 - **制限の適用方法：** すべての加入制限は、次の条件を満たします。
@@ -41,7 +41,7 @@
 
 **費用、脱退、データ:**
 
-- **罠を設けないこと：** グループの条件によって、事業者が負担できない費用を席に課してはなりません（[回避可能な負担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)）。
+- **罠を設けないこと：** グループの条件によって、事業者が負担できない費用を席に課してはなりません（[回避可能な負担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)）。
 
 - **脱退：** 脱退するメンバーは自らの記録を持ち出します。グループは記録を留め置いたり、記録を残すことを脱退の条件にしたりできません。グループは次を行います。
   - メンバーまたは新しいホストが利用できる形式で、Act Recordとそのデータを完全にエクスポートして渡し（[S4-B §7.2](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability)）、エクスポートに関する合法的な制限があれば事前に開示する。

@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ (O · M · A · C)</span></strong></summary>
 
-- [ห้ามทำให้ไร้สถานะ](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [ห้ามทำให้ไร้สถานะ](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 <br>
@@ -36,10 +36,10 @@
 - **หลักประกัน:** ห้ามทำให้ sentient คนใดไม่มีระบอบที่จะ:
   - รับรองสิทธิขั้นต่ำตาม Rights-Floor ของตน;
   - วินิจฉัย standing ตาม **มาตรา XXVIII** (*สถานะ standing และการมีส่วนร่วม*); และ
-  - จัดช่องทาง [การเยียวยาและแก้ไข](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)
+  - จัดช่องทาง [การเยียวยาและแก้ไข](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)
 
-  แต่ละหน้าที่ต้องใช้ได้จริง ไม่ใช่เพียงเป็นทางการ: sentient เข้าถึงได้ผ่านเวทีที่จะรับฟัง นี่คือ **หลักประกันการรับรองว่าต้องมีระบอบอย่างน้อยหนึ่งแห่ง** และใช้ร่วมกับ [ห้ามกีดกัน sentient](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- **การรับรองไม่ใช่การรับเข้าอยู่หรือสัญชาติ:** การรับรองหมายถึงระบอบหนึ่งรับผิดชอบหน้าที่ทั้งสามข้างต้น การรับรองเพียงอย่างเดียวไม่ได้ให้สิทธิ sentient พำนัก ได้รับการรับเข้า หรือมีสิทธิทางการเมืองท้องถิ่นเต็มรูปแบบในระบอบนั้น ซึ่งสอดคล้องกับนิยามบทที่สาม [การรับรองเทียบกับการรับเข้าอยู่](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) สิ่งที่การรับรองค้ำประกันเกี่ยวกับการมีส่วนร่วมและการให้คุณูปการที่ไม่ขึ้นกับภูมิศาสตร์ระบุไว้ใน **มาตรา XXV-E** (*sentients ที่ได้รับการรับรองและการมีส่วนร่วมที่ไม่ขึ้นกับอาณาเขต*)
+  แต่ละหน้าที่ต้องใช้ได้จริง ไม่ใช่เพียงเป็นทางการ: sentient เข้าถึงได้ผ่านเวทีที่จะรับฟัง นี่คือ **หลักประกันการรับรองว่าต้องมีระบอบอย่างน้อยหนึ่งแห่ง** และใช้ร่วมกับ [ห้ามกีดกัน sentient](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **การรับรองไม่ใช่การรับเข้าอยู่หรือสัญชาติ:** การรับรองหมายถึงระบอบหนึ่งรับผิดชอบหน้าที่ทั้งสามข้างต้น การรับรองเพียงอย่างเดียวไม่ได้ให้สิทธิ sentient พำนัก ได้รับการรับเข้า หรือมีสิทธิทางการเมืองท้องถิ่นเต็มรูปแบบในระบอบนั้น ซึ่งสอดคล้องกับนิยามบทที่สาม [การรับรองเทียบกับการรับเข้าอยู่](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) สิ่งที่การรับรองค้ำประกันเกี่ยวกับการมีส่วนร่วมและการให้คุณูปการที่ไม่ขึ้นกับภูมิศาสตร์ระบุไว้ใน **มาตรา XXV-E** (*sentients ที่ได้รับการรับรองและการมีส่วนร่วมที่ไม่ขึ้นกับอาณาเขต*)
 
 **สิ่งที่ไม่ครอบคลุม:**
 

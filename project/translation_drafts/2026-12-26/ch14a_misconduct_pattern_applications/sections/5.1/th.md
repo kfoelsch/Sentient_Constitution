@@ -15,14 +15,14 @@
 - บริบทความสุจริตและธรรมาภิบาล: [บทที่สิบห้า](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) สำหรับส่งต่อกลุ่มความสุจริตเมื่อการกำหนดขั้นสุดท้ายบทที่สิบสี่เป็นประเด็นหลัก และ [บทที่สิบเก้า](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) เมื่ออำนาจปกครอง การคัดเลือก หรือความชอบธรรมผู้ดูแลบิดเบือนอย่างสำคัญ
 - อ่านร่วมกับ:
   - **ความรับผิดชอบและตรวจสอบ:**
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability) และ
-    - [ความสามารถตรวจสอบ](definitions/transparency_and_audit.md#defo11-auditability) การควบคุมผลประโยชน์ทับซ้อน,
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) และ
+    - [ความสามารถตรวจสอบ](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) การควบคุมผลประโยชน์ทับซ้อน,
   - **แรงจูงใจและกำกับดูแล:**
-    - [การจัดแรงจูงใจ](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) และ
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight-constitutional)
+    - [การจัดแรงจูงใจ](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) และ
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional)
   - **ความเป็นธรรมและการครอบงำ:**
-    - [ความเป็นธรรมเชิงกระบวนการ](definitions/community_and_fairness.md#defp-s31-procedural-fairness) และ
-    - [การครอบงำระบบ](definitions/capture_and_resistance.md#defc-s102-system-capture)
+    - [ความเป็นธรรมเชิงกระบวนการ](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) และ
+    - [การครอบงำระบบ](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture)
 - บริบทการดำเนินงาน: เมื่อเกี่ยวข้องสำคัญ การควบคุมตรวจสอบได้ด้านต้านทุจริตและอิทธิพลมิชอบของ [CJS-3.110 §6 — การประกันความสุจริตและการดำเนินงานความยืดหยุ่น](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) ที่รับรอง และการควบคุมธรรมาภิบาลแรงจูงใจและการดูแลทุนของ **[CS-19.305 — การดูแลระบบสำคัญ](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) และ [CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*การจัดสรรทรัพยากรและดูแลเงินทุน*) ที่รับรอง
 
 </details>
@@ -30,12 +30,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ (O · M · A · C)</span></strong></summary>
 
-- [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [ความสามารถตรวจสอบ](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [การจัดแรงจูงใจ](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [ความเป็นธรรมเชิงกระบวนการ](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [การครอบงำระบบ](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [ความสามารถตรวจสอบ](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [การจัดแรงจูงใจ](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [ความเป็นธรรมเชิงกระบวนการ](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [การครอบงำระบบ](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

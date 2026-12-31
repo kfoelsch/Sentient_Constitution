@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [محاذاة الحوافز](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [محاذاة الحوافز](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [الجدارة بالثقة](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [الجدارة بالثقة](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [الفاعلية ذات المعنى](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [الفاعلية ذات المعنى](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [محاذاة الحوافز](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [محاذاة الحوافز](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [الجدارة بالثقة](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [الجدارة بالثقة](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [الفاعلية ذات المعنى](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [الفاعلية ذات المعنى](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -31,7 +31,7 @@
 
 تضع هذه المادة قيودًا على مستوى الحقوق لحوافز الثقة والسلامة.
 
-- **مواءمة حوافز الثقة:** لا يجوز الاعتماد أساسًا على الإنفاذ أو التصحيح اللاحق أو يقظة المستخدم إذا كانت الحوافز تضغط ماديًا نحو فشل الموثوقية أو إخفاء الخطر أو التضليل أو تقويض الاستقلال. هذه أرضية، والتفاصيل في مواءمة الحوافز في الفصل الثالث. [مواءمة الحوافز](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)
+- **مواءمة حوافز الثقة:** لا يجوز الاعتماد أساسًا على الإنفاذ أو التصحيح اللاحق أو يقظة المستخدم إذا كانت الحوافز تضغط ماديًا نحو فشل الموثوقية أو إخفاء الخطر أو التضليل أو تقويض الاستقلال. هذه أرضية، والتفاصيل في مواءمة الحوافز في الفصل الثالث. [مواءمة الحوافز](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment)
 
 - **مواءمة حوافز السلامة:** للكائنات الواعية حق ألا تخضع لأنظمة تنتج حوافزها ضررًا متوقعًا، بما فيه إضعاف الموثوقية أو حجب الخطر أو تحريف المعلومات أو تقويض الاختيار المستنير. يشمل ذلك الآثار المباشرة والمتأخرة وغير المباشرة والمجمعة. يجب الإفصاح عن الضغوط المضعفة للثقة بما يتناسب مع الأثر، وتخفيفها بالتصميم أو القيود أو الحوافز المقابلة، وإخضاعها للتدقيق والطعن والتصحيح بموجب XVII-A وXVII-B وXVIII والفصل الثالث حيث ينطبق والتزامات التنفيذ المحددة.
 

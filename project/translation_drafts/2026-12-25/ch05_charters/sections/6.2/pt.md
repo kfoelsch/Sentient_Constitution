@@ -9,7 +9,7 @@
 
 O CAPÍTULO SEIS define os testes; o mapa apenas registra quem ocupa cada assento:
 
-- **[Linha de Controle Material](definitions/governance_architecture.md#defa-s48-material-control-line):** a cadeia real de poder em torno de um ato. A parte cujo ato está em questão é quem o inicia ou cuja atuação está sendo verificada, contestada ou registrada. Para aquele ato, uma parte controla um assento se puder dirigir, anular, recompensar, punir ou destituir o titular, ou atrasar seu trabalho. Os sencientes, órgãos e sistemas capazes de fazê-lo compõem a Linha de Controle Material daquela parte para o ato.
+- **[Linha de Controle Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line):** a cadeia real de poder em torno de um ato. A parte cujo ato está em questão é quem o inicia ou cuja atuação está sendo verificada, contestada ou registrada. Para aquele ato, uma parte controla um assento se puder dirigir, anular, recompensar, punir ou destituir o titular, ou atrasar seu trabalho. Os sencientes, órgãos e sistemas capazes de fazê-lo compõem a Linha de Controle Material daquela parte para o ato.
 
 - **Independência:** um assento que verifica um ato não é independente se a parte cujo ato está em questão puder controlá-lo ([6 §4](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)). Portanto, o mapa deve colocar o assento de registro, o de contestação e cada assento de verificação ou autorização fora da Linha de Controle Material dessa parte. Ela também não pode decidir sozinha quem ocupa esses assentos ([§6.5](#65-changing-seat-rules-and-seat-holders)).
 

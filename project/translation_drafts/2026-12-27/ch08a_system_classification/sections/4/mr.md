@@ -19,13 +19,13 @@
   - **प्रणाली वर्गातून निष्पन्न होणारी कर्तव्ये:** [§7 प्रत्येक प्रणाली वर्गाची कर्तव्ये](#7-duties-for-each-system-class); [§8 पुनर्वर्गीकरण](#8-reclassification).
 - **यासोबत वाचा:**
   - **व्याख्या:**
-    - [महत्त्वपूर्ण परिणाम](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [महत्त्व](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [वर्गीकरणानुसार शासन](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [महत्त्वपूर्ण परिणाम](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [महत्त्व](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [वर्गीकरणानुसार शासन](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **अंमलबजावणीतील संज्ञा:**
-      - [जोखीम](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [अवलंबित्व](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [साखळी अपयश](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [अस्तित्वाची जोखीम](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [प्रणालीगत](definitions/capture_and_resistance.md#defc-s103-systemic); [प्रणालीगत महत्त्व](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [प्रणाली वर्गीकरण नोंद](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [जोखीम](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [अवलंबित्व](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [साखळी अपयश](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [अस्तित्वाची जोखीम](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [प्रणालीगत](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [प्रणालीगत महत्त्व](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [प्रणाली वर्गीकरण नोंद](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **संबंधित विभाग:**
     - [प्रकरण सोळा §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*मंचाच्या महत्त्व पातळ्या A/B/C/L/P — केवळ अक्षरांचे साम्य*).
     - [उपप्रकरण 9-A §6 विश्वस्त म्हणून वर्गीकरण](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS परिणाम वर्ग आणि Dep-A / Dep-B नुसार चालतो; वर्ग C सशर्त आहे).

@@ -12,7 +12,7 @@
 
 - Sebelumnya: [§12.2](#122-adoption-document) dokumen adopsi.
 - Selanjutnya: [Pasal XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adopsi Bertahap dan Kesinambungan Batas Dasar Hak*) (isi Catatan Transisi Adopsi dan gerbang akhir); [Bab Tiga Belas §3.4 Pemeriksaan Penjaga Gerbang Antar Pengadopsi dan Tingkat Kepercayaan](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
-- Baca bersama: [Catatan Transisi Adopsi](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) dan [Piagam Adopsi](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- Baca bersama: [Catatan Transisi Adopsi](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) dan [Piagam Adopsi](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
 <br>

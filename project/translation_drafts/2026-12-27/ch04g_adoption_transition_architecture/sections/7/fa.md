@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">فصل سیزدهم §5.4</span></strong></summary>
 
 - ردپا: [ماده XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*مصادیق موجود، حفظ و استثنای پاداش‌های ناهمسو*) and [ماده XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*اموال و سامانه‌های نامنطبق و مشوق‌های واگذاری داوطلبانه*).
-- بالادست: [اصلاح دارایی](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- بالادست: [اصلاح دارایی](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

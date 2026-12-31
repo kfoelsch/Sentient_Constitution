@@ -25,9 +25,9 @@ Quy tắc tài trợ chỉ bảo vệ tuyển chọn khi khó lách. Nếu mỗi
 
 - Lời nói đầu:
   - [Bộ Bốn Hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành phần tệp này đảm nhiệm:
-    - [Trách nhiệm Giải trình](definitions/apex_accountability_leg.md#accountability): truy vết mỗi đóng góp tới nguồn thật;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): vị trí độc lập quyết định yêu cầu bảo vệ danh tính và rà soát trần cao hơn;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): cộng đồng ủy quyền quyết định ai quản trị, không phải tiền bên ngoài;
+    - [Trách nhiệm Giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): truy vết mỗi đóng góp tới nguồn thật;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): vị trí độc lập quyết định yêu cầu bảo vệ danh tính và rà soát trần cao hơn;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): cộng đồng ủy quyền quyết định ai quản trị, không phải tiền bên ngoài;
   - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu tệp phục vụ:
     - [Phồn vinh](core_00.000_preamble.md#flourishing): người quản trị chịu trách nhiệm với chủ thể phục vụ, không phải nhà tài trợ;
     - [Tính Liên tục](core_00.000_preamble.md#continuity): rà soát kết quả phát hiện kênh ảnh hưởng mới trước khi bén rễ;

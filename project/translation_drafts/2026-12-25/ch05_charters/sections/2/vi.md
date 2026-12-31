@@ -15,9 +15,9 @@ Mọi kiểm tra về sau, gồm chứng nhận, tư cách hay xem xét của di
 
 - Lời nói đầu:
   - [Bộ Tứ Hiến định](core_00.000_preamble.md#constitutional-tetrad):
-    - [Tham gia](definitions/apex_participation_leg.md#participation): Bên bị ảnh hưởng có thể đọc giới hạn trước khi dựa vào.
-    - [Trách nhiệm](definitions/apex_accountability_leg.md#accountability): Mỗi vai trò do người giữ chức được nêu tên và chịu trách nhiệm đảm nhiệm.
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): Người xem xét có thể so sánh việc làm với lời hứa.
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): Bên bị ảnh hưởng có thể đọc giới hạn trước khi dựa vào.
+    - [Trách nhiệm](definitions/subcore_03.apex_accountability_leg.md#accountability): Mỗi vai trò do người giữ chức được nêu tên và chịu trách nhiệm đảm nhiệm.
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): Người xem xét có thể so sánh việc làm với lời hứa.
   - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims):
     - [Phát triển](core_00.000_preamble.md#flourishing): Thực thể có cảm nhận có thể tin cậy hệ thống và thể chế giữ giới hạn công bố.
     - [Liên tục](core_00.000_preamble.md#continuity): Giới hạn bằng văn bản giữ hệ thống hay thể chế trong phạm vi khi phát triển.

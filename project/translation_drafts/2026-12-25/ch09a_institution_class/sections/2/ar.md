@@ -22,9 +22,9 @@
 **الأساس:**
 - المقدمة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الأركان التي يحملها هذا الملف:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): تُرد كل سلطة إلى مكتب مسؤول؛
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): يُختبر كل بند على أساس التشغيل المرصود لا الإفادة؛
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يجب أن تعمل مسارات الاعتراض والمشاركة في المؤسسة فعلياً؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): تُرد كل سلطة إلى مكتب مسؤول؛
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): يُختبر كل بند على أساس التشغيل المرصود لا الإفادة؛
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يجب أن تعمل مسارات الاعتراض والمشاركة في المؤسسة فعلياً؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما هذا الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): يستطيع الكائنون الواعون الذين يعتمدون على المؤسسة الوثوق بحالتها المعتمدة؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تُختبر مكافآت المؤسسة بحثاً عن الضرر البعيد المدى إلى جانب النتائج القصيرة الأجل؛

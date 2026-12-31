@@ -16,9 +16,9 @@
 <details>
 <summary><strong>Связи</strong></summary>
 
-- [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
-- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) · [O](definitions/forums_and_routing.md#defa24-essential-record) · [M](definitions/forums_and_routing.md#essential-record-a) · [A](definitions/forums_and_routing.md#essential-record-a) · [C](definitions/forums_and_routing.md#essential-record-c)
-- [Проверяемость](definitions/transparency_and_audit.md#defo11-auditability) · [Проверяемость](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
+- [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [M](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-c)
+- [Проверяемость](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [Проверяемость](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *Каждое применение безопасности, разведки, контрразведки, силы или автономного принуждения оставляет официальный акт с описанием действий, одобрения, обжалования и срока. Существенная запись хранится в нескольких регионах от уничтожения бедствием, изъятием или захватом. Чрезвычайность меняет порядок, секретность ограничивает доступ, а журналы исполнителя не заменяют запись.*
 
-Каждое решение одобрить, выполнить, продлить или прекратить применение исключительных полномочий по статьям XXVI и XXVII является материально обязательным актом. Сюда входят приказ о наблюдении или тайном сборе, открытие или продление контрразведывательного расследования, развертывание или применение силы и ввод автономной летальной системы либо средства принуждения. Каждому нужна запись не ниже требований главы шестой §9, показывающая: [запись акта](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
+Каждое решение одобрить, выполнить, продлить или прекратить применение исключительных полномочий по статьям XXVI и XXVII является материально обязательным актом. Сюда входят приказ о наблюдении или тайном сборе, открытие или продление контрразведывательного расследования, развертывание или применение силы и ввод автономной летальной системы либо средства принуждения. Каждому нужна запись не ниже требований главы шестой §9, показывающая: [запись акта](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 
 - что сделано, пределы и полномочие;
 - кто запросил, кто независимо одобрил и на каком основании, кто хранит запись;
@@ -35,7 +35,7 @@
 
 Существующая официальная запись подходит, если содержит все это, без отдельного дублирования.
 
-Существенная запись: физические резервные копии в разных регионах у независимых хранителей защищают от уничтожения одним бедствием, изъятием, законным приказом или захватом, с сохранением правил секретности и доступа. [существенная запись](definitions/forums_and_routing.md#defa24-essential-record)
+Существенная запись: физические резервные копии в разных регионах у независимых хранителей защищают от уничтожения одним бедствием, изъятием, законным приказом или захватом, с сохранением правил секретности и доступа. [существенная запись](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
 
 Чрезвычайность меняет порядок: при действии до одобрения по главе шестой §8 и главе семнадцатой §5.1 причина, объем, начало и срок немедленно записываются или как только это физически возможно. Продолжение требует независимого одобрения, также записываемого. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 

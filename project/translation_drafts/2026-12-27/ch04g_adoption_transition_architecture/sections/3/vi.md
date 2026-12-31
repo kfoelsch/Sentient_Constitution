@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dẫn chiếu</span></strong></summary>
 
 - Nguồn: [Điều XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Quản trị Chuyển đổi Áp dụng, Tính Liên tục và Xác lập Lại Mốc*) và [Điều XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Chủ thể có Cảm nhận được Công nhận và Tham gia Phi lãnh thổ*).
-- Đọc cùng: [Cổng Chuyển đổi Áp dụng](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- Đọc cùng: [Cổng Chuyển đổi Áp dụng](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

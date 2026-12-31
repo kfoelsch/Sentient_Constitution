@@ -23,9 +23,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [システムによる囲い込み](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [意味ある主体性](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
-- [依存](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [システムによる囲い込み](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [意味ある主体性](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
+- [依存](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
 </details>
 
 <br>
@@ -39,10 +39,10 @@
 - 他者のデータは同意または正当な例外がある場合のみ移転し、それ以外は留保・編集する。共同作品は4-Aに従い、各貢献者は既に共有された範囲で完全な複製を保持できる。
 - 安全、セキュリティ、制限調査のSは制限が正当で期限と審査がある間のみ留保できる。開示自体が重大な危険を生まなければ留保の存在と範囲を示す。統治・運用原資料Gは輸出権に変わらず、監査と公開監督基準Oを通じてアクセスできる。環境、緊急、生存調整EとOへのアクセスを狭めない。
 - 退出と移行は実用的でなければならない。契約前に示された継続・輸出経路で、受信側が使える文書化された形式と接続を用いて渡す。構造、メタデータ、関係、忠実性、出所と変換の追跡性を保持する。4-Aの型を伴い同じ保護を可能にし、変換、輸出、移転で型や保護を下げない。
-- 第3章のシステム固定化の定義に整合する。依存、結合、閉塞が問題となる場合は統治、監督、依存、分散、集中、市場構造、退出経路の完全性および採択された実施要件とともに読む。 [システムによる囲い込み](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [III](definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)
+- 第3章のシステム固定化の定義に整合する。依存、結合、閉塞が問題となる場合は統治、監督、依存、分散、集中、市場構造、退出経路の完全性および採択された実施要件とともに読む。 [システムによる囲い込み](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [III](definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration)
 
-繁栄：強制固定化、排除、代理拒否なしに選択、切替、調整でき、重大な影響には実用的可搬性と相互運用性を確保する。継続性：依存の深化や運営者変更後も義務が続き、罠の構造や無通知の条件縮小を固めない。 [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) · [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [§14](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)
+繁栄：強制固定化、排除、代理拒否なしに選択、切替、調整でき、重大な影響には実用的可搬性と相互運用性を確保する。継続性：依存の深化や運営者変更後も義務が続き、罠の構造や無通知の条件縮小を固めない。 [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) · [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [§14](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)
 
-参加は選択、切替、データ・身元を伴う移行、固定化や代理拒否への異議。監督は境界の文書化、原則公開規格、適時の移転、事前通知、移行経路の実効性審査。説明責任は固定化、可搬性妨害、退出や代替の阻害に及ぶ。XXX-Cに従い遅延、透明性欠如、手続障壁で退出や救済が不可能になる前に提供、通知、是正する。 [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake) · [§14](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in)
+参加は選択、切替、データ・身元を伴う移行、固定化や代理拒否への異議。監督は境界の文書化、原則公開規格、適時の移転、事前通知、移行経路の実効性審査。説明責任は固定化、可搬性妨害、退出や代替の阻害に及ぶ。XXX-Cに従い遅延、透明性欠如、手続障壁で退出や救済が不可能になる前に提供、通知、是正する。 [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake) · [§14](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in)
 
 XXVIIIの地位、能力制限、認定、地位固定だけで可搬性や退出を制限せず、個別の司法手続を代替しない。XXVも関係する場合、両者は互いを狭めず適用される。

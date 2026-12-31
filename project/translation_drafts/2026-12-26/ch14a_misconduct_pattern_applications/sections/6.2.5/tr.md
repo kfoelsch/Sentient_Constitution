@@ -12,7 +12,7 @@
 [§6.2 Uygulamayı Reddetme, Bastırma veya Kovuşturmama Davranışı](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) kapsamında kovuşturmama veya uygulamama yönündeki ihtilaflı karar anayasal olarak aşağıdakilerden hiçbirini kapatamaz:
 - **Soruşturma ve kanıt:**
   - bağımsız soruşturma;
-  - [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - korunan bildirim;
 - **Denetim ve dava ehliyeti:**
   - denetim;

@@ -6,7 +6,7 @@
 Việc thực thi phụ thuộc vào các bước kiểm tra thực tế, chứ không chỉ vào quy tắc trên giấy:
 
 - **Kiểm tra hệ thống có hoạt động hay không**
-  - **Hệ thống được xác minh trước khi đưa vào vận hành:** [Chứng nhận Căn chỉnh Hệ thống](definitions/system_certification.md#defc-s81-system-alignment-certification) và [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) bảo đảm các hệ thống có tác động vật chất đáng kể thực sự tuân thủ quy tắc trước khi có người dựa vào chúng ở quy mô lớn.
+  - **Hệ thống được xác minh trước khi đưa vào vận hành:** [Chứng nhận Căn chỉnh Hệ thống](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) và [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) bảo đảm các hệ thống có tác động vật chất đáng kể thực sự tuân thủ quy tắc trước khi có người dựa vào chúng ở quy mô lớn.
   - **Có thể phản đối và kiểm toán hệ thống không đáng tin cậy:** **Điều XVII** (*Quyền được có các Hệ thống Đáng tin cậy và Đáng tín nhiệm*) trao cho sentient quyền phản đối và kiểm toán các hệ thống ảnh hưởng đến họ.
 - **Phản đối quyết định và duy trì quyền tiếp cận**
   - **Sentient có thể phản đối quyết định chứng nhận:** Các Chương Tám đến Mười cũng cung cấp cách thức phản đối Hồ sơ Chứng nhận Hệ thống, yêu cầu rà soát của các bên liên quan và khả năng tiếp cận, duy trì trình tự giám sát, và phản đối các quyết định căn chỉnh không đứng vững.

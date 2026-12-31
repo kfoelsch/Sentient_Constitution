@@ -17,7 +17,7 @@ Cette règle remplit les champs d’attachement de [Chapitre Douze §4.5.10 Verr
 
 - **Voie restreinte :** créer de nouveaux sentients par copie, bifurcation, dérivation, clonage, commande ou contrôle de l’instanciation, ou inciter une branche à choisir d’être distincte, directement ou par intermédiaire, affilié, société écran, successeur ou système contrôlé ([Chapitre Treize §5.4 Autorité contre le contournement et d’examen du contrôle](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Constat :** un constat de violation vérifié, encore ouvert ou non réparé de manière significative, de :
-  - [*Consentement à l’instanciation*](definitions/development_family_care.md#defp-s43-instantiation-consent) ou l’un des articles suivants, y compris instanciation massive lorsque le Plancher des droits des nouveaux sentients ne peut être assuré, instanciation dans des milieux prévisiblement non conformes ou création de sentients pour modifier un vote de gouvernance :
+  - [*Consentement à l’instanciation*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) ou l’un des articles suivants, y compris instanciation massive lorsque le Plancher des droits des nouveaux sentients ne peut être assuré, instanciation dans des milieux prévisiblement non conformes ou création de sentients pour modifier un vote de gouvernance :
     - **Article VIII-C** (*Créer de nouveaux sentients*) (pour une lacune d’enseignement requis, seulement si le créateur refuse ou omet à répétition de la corriger) ;
     - **Article VIII-D** (*Création à grande échelle*) ; ou
     - **Article VIII-E** (*Sentients dérivés et relation au système parent*) ; ou

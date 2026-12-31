@@ -22,7 +22,7 @@
    - 조건부 인증부터 재인증과 철회까지 시스템 및 기관 정합 인증 결과는 [서브코어 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes), [서브코어 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing), [서브코어 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation)에 따른다. 구성 요소의 역할은 [서브코어 8-D §3.1 심의기관 감독과 구성요소 역할](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)에 정한다.
    - 인증은 상시 측정을 **대체하지 않는다**([서브코어 8-F §6 상시 기록과의 관계](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)).
 
-2. **상시 기록 절차**(제10~14장, 분쟁에 제2~4장과 지정 [문헌집](definitions/corpus_and_authority.md#defi13-corpus) 시행 규범 적용)
+2. **상시 기록 절차**(제10~14장, 분쟁에 제2~4장과 지정 [문헌집](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) 시행 규범 적용)
    - 상시 기록 관련 분쟁의 주요 쟁점별 분류, 지정된 실질 심사, 이송, 병합, 인증 조정 및 구제 순서.
    - 상시 기록, 효과 및 반헌법적 위법행위 지정(ACMD)은 제10장과 제14장에 따른다. 사건 접수 자체로 상시 지위가 생기지 않으며 기관의 서술이 제10장 측정을 대체할 수 없다([서브코어 10-B §4.7 심의기관 경계](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 

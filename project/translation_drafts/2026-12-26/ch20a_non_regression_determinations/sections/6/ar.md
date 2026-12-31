@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
 - في المنبع: [الفصل العشرون §3: حد عدم التراجع](core_19.000_non_regression.md#3-non-regression-floor).
-- يُقرأ مع: [التدقيق المشدد](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
+- يُقرأ مع: [التدقيق المشدد](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny).
 
 </details>
 
@@ -23,11 +23,11 @@
 
 - **الخطأ والمراجعة:**
   - **إثبات الخطأ:** الحماية بصيغتها تهزم غرضها بإضرار الفئة التي تحميها أو بتعارضها مع حد آخر للحقوق في الحالة نفسها. تثبت الآثار المسجلة الخطأ لا الحجة وحدها؛
-  - **المراجعة المستقلة:** راجع الخطأ وفق [التدقيق المشدد](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) مراجعون مستقلون عن المقترحين؛
+  - **المراجعة المستقلة:** راجع الخطأ وفق [التدقيق المشدد](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny) مراجعون مستقلون عن المقترحين؛
 - **حدود التغيير:**
   - **أضيق تغيير:** لا يزيل الخطأ تغيير أضيق؛
   - **حفظ الجوهر:** يحفظ التغيير جوهر الحماية ولا ينزل بفئة دون الحد الأدنى ولا يزيل الحماية أو يعكس اتجاهها؛ و
-  - **الأقلية لا تتضرر:** يجتاز التغيير قاعدة الموازنة في §3 (*الموازنة بين الفئات*)، فلا تسوء حال [الأقلية](definitions/community_and_fairness.md#defp-i7-minority).
+  - **الأقلية لا تتضرر:** يجتاز التغيير قاعدة الموازنة في §3 (*الموازنة بين الفئات*)، فلا تسوء حال [الأقلية](definitions/subcore_03.participation_community_and_fairness.md#defp-i7-minority).
 
 التغيير الذي لا يعد تصحيحًا يحكم عليه كسائر التغييرات. تسمية المقترح له تصحيحًا مدخل للقرار لا القرار ذاته.
 

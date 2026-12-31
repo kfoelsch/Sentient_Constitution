@@ -13,12 +13,12 @@
 - Referências anteriores: [§6.1](#61-entitlement-and-eligibility)–[§6.2](#62-records-gates-and-method-neutrality) requisitos de titularidade, registros e condições de legitimidade.
 - Referências posteriores: disciplina de conflitos de direitos sob [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) e [Chapter Two §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5). Vias de contestação e reabertura no Capítulo Quatro.
 - Ler com:
-  - [Def.P2 Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice), incluindo
-  - [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
-  - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice), e
-  - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice). Ler também com
+  - [Def.P2 Binding Stakeholder Choice](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice), incluindo
+  - [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
+  - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice), e
+  - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](definitions/subcore_03.participation_collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice). Ler também com
   - [Chapter Four: Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) para o desenho de processos que afetem materialmente direitos e
-  - [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
+  - [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
 </details>
 
 <br>

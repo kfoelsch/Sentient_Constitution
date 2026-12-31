@@ -15,14 +15,14 @@
 - ஒருமைப்பாடு மற்றும் ஆட்சிச் சூழல்: பதினான்காம் அத்தியாய இறுதி வகைப்பாடு முதன்மைப் பங்காக இருக்கும்போது ஒருமைப்பாட்டுக் குடும்ப வழிமுறைக்கு [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000), ஆட்சி அதிகாரம், தேர்வு அல்லது பொறுப்பாண்மைச் செல்லுபடி கணிசமாகத் திரிக்கப்படும்போது [இருபது அத்தியாயம்](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
 - இவற்றுடன் படிக்கவும்:
   - **பொறுப்பேற்பும் தணிக்கையும்:**
-    - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability),
-    - [தணிக்கைத் திறன்](definitions/transparency_and_audit.md#defo11-auditability), முரண்பாட்டுக் கட்டுப்பாடுகள்,
+    - [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [தணிக்கைத் திறன்](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), முரண்பாட்டுக் கட்டுப்பாடுகள்,
   - **ஊக்கங்களும் மேற்பார்வையும்:**
-    - [ஊக்கங்கள் சீரமைப்பு](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight-constitutional),
+    - [ஊக்கங்கள் சீரமைப்பு](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional),
   - **நியாயமும் கைப்பற்றலும்:**
-    - [நடைமுறை நியாயம்](definitions/community_and_fairness.md#defp-s31-procedural-fairness), மற்றும்
-    - [அமைப்புக் கைப்பற்றல்](definitions/capture_and_resistance.md#defc-s102-system-capture).
+    - [நடைமுறை நியாயம்](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), மற்றும்
+    - [அமைப்புக் கைப்பற்றல்](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 - செயலாக்கச் சூழல்: ஏற்கப்பட்ட [CJS-3.110 §6 — ஒருமைப்பாட்டு உறுதியும் மீள்திறன் செயல்பாடுகளும்](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) இன் ஊழல் எதிர்ப்பு, முறையற்ற செல்வாக்குத் தணிக்கைக் கட்டுப்பாடுகளும் **[CS-19.305 — முக்கிய அமைப்புப் பொறுப்பாண்மை](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** மற்றும் **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*வள ஒதுக்கீடும் நிதிப் பொறுப்பாண்மையும்*) இன் ஊக்க ஆட்சி, நிதிப் பொறுப்பாண்மைக் கட்டுப்பாடுகளும் கணிசமாகப் பொருந்தும் இடங்களில்.
 
 </details>
@@ -30,12 +30,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [தணிக்கைத் திறன்](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [ஊக்கங்கள் சீரமைப்பு](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [நடைமுறை நியாயம்](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [அமைப்புக் கைப்பற்றல்](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [தணிக்கைத் திறன்](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [ஊக்கங்கள் சீரமைப்பு](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [நடைமுறை நியாயம்](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [அமைப்புக் கைப்பற்றல்](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

@@ -19,13 +19,13 @@
   - **시스템 등급에 따른 사항:** [§7 시스템 등급별 의무](#7-duties-for-each-system-class); [§8 재분류](#8-reclassification).
 - **함께 읽기:**
   - **정의:**
-    - [중대한 영향](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [중대성](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [분류에 따른 거버넌스](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [중대한 영향](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [분류에 따른 거버넌스](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **구현 용어:**
-      - [위험](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [의존](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [연쇄 고장](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [존립 위험](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [시스템적](definitions/capture_and_resistance.md#defc-s103-systemic); [시스템적 중대성](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [시스템 분류 기록](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [위험](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [의존](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [연쇄 고장](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [존립 위험](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [시스템적](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [시스템적 중대성](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [시스템 분류 기록](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **관련 절:**
     - [제16장 §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*심판 기관 중대성 단계 A/B/C/L/P, 문자만 대응*).
     - [하위 핵심 9-A §6 관리자로서 분류](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS는 영향 등급과 Dep-A / Dep-B를 따르며 C등급은 조건부).

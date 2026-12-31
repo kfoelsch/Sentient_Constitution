@@ -22,26 +22,26 @@
 - 诚信与治理背景：最终第十四章认定为主要利害时，诚信类别归路见[第十五章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)（15.000）；治理权威、管理或角色正当性实质扭曲时见[第十九章](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)（19.000）；非法或反宪法命令影响受保护权利、质疑、审查或救济时，权利底线见[第四章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）。
 - 并读：
   - **问责：**
-    - [问责](definitions/apex_accountability_leg.md#accountability)、
-    - [集体问责失败](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure)、
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)、
+    - [集体问责失败](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure)、
   - **胁迫与质疑：**
-    - [胁迫与操纵](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)、
-    - [可质疑性](definitions/accountability_and_redress.md#defa-s17-contestability)、
+    - [胁迫与操纵](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation)、
+    - [可质疑性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)、
   - **公平与举报：**
-    - [程序公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness)，以及
-    - [受保护举报（揭弊）](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)。
+    - [程序公正](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness)，以及
+    - [受保护举报（揭弊）](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)。
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定义（O · M · A · C）</span></strong></summary>
 
-- [问责](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [集体问责失败](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [胁迫与操纵](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [可质疑性](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [程序公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [受保护举报（揭弊）](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [问责](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [集体问责失败](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [胁迫与操纵](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [可质疑性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [程序公正](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [受保护举报（揭弊）](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@
 行为仅在具有以下任一实质影响时才属范围内。
 
 - **权利与保管：**
-  - 指挥或诱导违反**第四章**权利底线、[宪法约束](definitions/corpus_and_authority.md#defi12-constitutional-constraint)、有约束力的救济或受保护举报和质疑路径。
-  - 扭曲、绕过或压制宪法保管、核实、公布、审计、披露、[证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)或记录完整性。
+  - 指挥或诱导违反**第四章**权利底线、[宪法约束](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint)、有约束力的救济或受保护举报和质疑路径。
+  - 扭曲、绕过或压制宪法保管、核实、公布、审计、披露、[证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)或记录完整性。
 - **质疑与倒退：**
   - 阻断、抑制、延迟或选择性削弱可质疑性、监督、审查、执行或救济路径。
   - 造成权利底线退化、实质倒退、系统俘获或同等结构性规避。

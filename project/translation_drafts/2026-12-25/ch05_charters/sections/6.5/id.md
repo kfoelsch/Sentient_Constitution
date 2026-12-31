@@ -21,7 +21,7 @@ Peta dapat diubah dengan dua cara, masing-masing melalui jalurnya sendiri:
 
   - Tujuannya adalah badan yang tidak dapat ditekan oleh dan tidak memihak subjek, penggugat atau penantang, serta menjaga catatan aman dan dapat digugat.
 
-  - Badan harus di luar Garis Kendali Material mereka, tidak memegang dua posisi pada catatan sama atau penginapan timbal balik atau melingkar, menjaga catatan dan jejak audit, meneruskan gugatan pada hari diterima, tanpa biaya, serta mengungkap pemberi dana dan pengelola. [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)
+  - Badan harus di luar Garis Kendali Material mereka, tidak memegang dua posisi pada catatan sama atau penginapan timbal balik atau melingkar, menjaga catatan dan jejak audit, meneruskan gugatan pada hari diterima, tanpa biaya, serta mengungkap pemberi dana dan pengelola. [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 
   - **Kursi kosong:** kursi yang benar-benar kosong ditangani menurut [§6.7](#67-gaps-in-the-map-for-operator-standing-records), bukan butir ini.
 

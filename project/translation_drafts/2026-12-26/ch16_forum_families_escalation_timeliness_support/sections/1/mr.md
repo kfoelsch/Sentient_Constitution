@@ -15,7 +15,7 @@
 **भूमिका:** या अध्यायाचे स्थान:
 - हा अध्याय [अध्याय 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) सोबत कार्य करतो. तो मंचांचे पर्यवेक्षण करतो, पूर्वनिर्धारित स्थळ ठरवतो, मंच प्रकरणे उघडतो आणि विषय मंचांदरम्यान हलवतो. दोन्ही अध्याय एकत्र वाचावेत.
 - [§5 वेळेवर निराकरण, महत्त्वाचे स्तर व विलंबविरोधी शिस्त](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) मधील कालमर्यादा हे इतर अध्याय संदर्भ देतात ते एकमेव वेळापत्रक आहे.
-- [बंधनकारक आदेश](definitions/accountability_and_redress.md#defa-s14-binding-order) कसे राबवायचे ते [अध्याय अठरा अंमलबजावणी](core_17.000_enforcement.md#chapter-eighteen-enforcement) मध्ये आहे.
+- [बंधनकारक आदेश](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) कसे राबवायचे ते [अध्याय अठरा अंमलबजावणी](core_17.000_enforcement.md#chapter-eighteen-enforcement) मध्ये आहे.
 
 **अध्यायाची व्याप्ती:** यात समाविष्ट आहेत:
 

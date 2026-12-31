@@ -10,5 +10,5 @@
 
 Lorsqu'un système ou bien hérité substantiellement non conforme ne peut devenir conforme ou que son responsable refuse de coopérer :
 
-- **Remise en conformité :** l'adoptant l'oriente vers [Remise en conformité des actifs](definitions/reopening_and_review.md#defc-i4-asset-remediation) selon [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Biens et systèmes non conformes et incitations à la remise volontaire*) ; et
+- **Remise en conformité :** l'adoptant l'oriente vers [Remise en conformité des actifs](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) selon [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Biens et systèmes non conformes et incitations à la remise volontaire*) ; et
 - **Mésusage :** le mésusage durable anticonstitutionnel reste régi par [Article XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Usage anticonstitutionnel des biens et ressources*).

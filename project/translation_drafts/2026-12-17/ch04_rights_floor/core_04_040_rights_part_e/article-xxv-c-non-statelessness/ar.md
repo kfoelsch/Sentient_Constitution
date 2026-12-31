@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
 
-- [حظر انعدام الصفة القانونية](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [حظر انعدام الصفة القانونية](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 </details>
 <br>
 
@@ -35,10 +35,10 @@
 - **الضمان:** لا يجوز جعل أي كائن حساس بلا نظام يقوم بما يلي:
   - الاعتراف بحدوده الأساسية للحقوق؛
   - الفصل في صفته بموجب **المادة XXVIII** (*صفة الصفة والمشاركة*)؛
-  - توفير مسارات [جبر الضرر والمعالجة](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
+  - توفير مسارات [جبر الضرر والمعالجة](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation).
 
-  يجب أن تكون كل وظيفة فعلية لا شكلية فحسب: يستطيع الكائن الحساس الوصول إليها عبر منتدى يستمع إليه. وهذا **حد أدنى للاعتراف يمنع انعدام النظام المسؤول**، ويسري بموجب [عدم استبعاد الكائنات الحساسة](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
-- **الاعتراف ليس استضافة أو مواطنة:** يعني الاعتراف أن نظامًا يتحمل مسؤولية الوظائف الثلاث أعلاه. ولا يمنح ذلك وحده الكائن الحساس حق الإقامة في هذا النظام أو الاستضافة لديه أو التمتع الكامل بحقوق المشاركة السياسية الإقليمية فيه، اتساقًا مع تعريف الفصل الثالث [الاعتراف مقابل الاستضافة](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting). ويرد في **المادة XXV-E** (*الكائنات الحساسة المعترف بها والمشاركة غير الإقليمية*) ما يضمنه الاعتراف للمشاركة والمساهمة المستقلتين عن الجغرافيا.
+  يجب أن تكون كل وظيفة فعلية لا شكلية فحسب: يستطيع الكائن الحساس الوصول إليها عبر منتدى يستمع إليه. وهذا **حد أدنى للاعتراف يمنع انعدام النظام المسؤول**، ويسري بموجب [عدم استبعاد الكائنات الحساسة](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- **الاعتراف ليس استضافة أو مواطنة:** يعني الاعتراف أن نظامًا يتحمل مسؤولية الوظائف الثلاث أعلاه. ولا يمنح ذلك وحده الكائن الحساس حق الإقامة في هذا النظام أو الاستضافة لديه أو التمتع الكامل بحقوق المشاركة السياسية الإقليمية فيه، اتساقًا مع تعريف الفصل الثالث [الاعتراف مقابل الاستضافة](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting). ويرد في **المادة XXV-E** (*الكائنات الحساسة المعترف بها والمشاركة غير الإقليمية*) ما يضمنه الاعتراف للمشاركة والمساهمة المستقلتين عن الجغرافيا.
 
 **ما لا يشمله هذا الضمان:**
 

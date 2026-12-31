@@ -14,7 +14,7 @@ Quy tắc điền các trường gắn kèm như sau
 
 **Hạn chế đóng gì và khi nào:**
 
-- **Lối có kiểm soát:** [Lối ảnh hưởng](definitions/standing.md#defa36-influence-pathway), được đóng theo một trong hai hình thức
+- **Lối có kiểm soát:** [Lối ảnh hưởng](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway), được đóng theo một trong hai hình thức
   - **Hạn chế chỉ trên hồ sơ**, mặc định: đóng mọi đường trừ Hồ sơ Vụ việc Diễn đàn đang mở và tiếp xúc được ghi, công bố theo [Điều XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Ranh giới Tiếp xúc Ảnh hưởng và Vận động hành lang*). Nó chặn kênh riêng, ghế tiếp cận, trao đổi lợi ích, tạo ủng hộ giả và áp lực.
   - **Hạn chế không tiếp xúc:** cũng đóng tiếp xúc được ghi với cơ quan, người giữ chức hay hệ thống nêu tên. Chủ thể vẫn có thể nộp vào Hồ sơ Vụ việc Diễn đàn đang mở và các bảo vệ tại [§4.1.4 Những gì hạn chế tự nó không giới hạn](#414-what-a-lock-does-not-itself-restrict) vẫn còn.
 - **Kết luận:** vi phạm đã xác minh trong đó việc dùng đường ảnh hưởng là một phần vi phạm.

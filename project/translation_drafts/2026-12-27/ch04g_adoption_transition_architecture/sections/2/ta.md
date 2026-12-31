@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
 - மூல விதி: [உறுப்புரை XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*ஏற்பு மாற்ற அரசியலமைப்பும் இடம்பெயர்வு ஆளுகையும்*).
-- இணைந்து படிக்கவும்: [ஏற்பு மாற்றம்](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- இணைந்து படிக்கவும்: [ஏற்பு மாற்றம்](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@
 **அத்தியாயம் இரண்டு கொள்கைகள்**
 
 - முன்னுரை:
-  - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims) — [செழிப்பு](definitions/apex_flourishing_aim.md#flourishing-constitutional) and [தொடர்ச்சி](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims) — [செழிப்பு](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) and [தொடர்ச்சி](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [அரசியலமைப்பு நாற்கூறு](core_00.000_preamble.md#constitutional-tetrad) — பங்கேற்பு, மேற்பார்வை, பொறுப்புடைமை மற்றும் காலமுறை;
 - அத்தியாயம் இரண்டு கொள்கைகள்:
   - [§3 அடிப்படை நோக்கம்: நல்வாழ்வு](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); and

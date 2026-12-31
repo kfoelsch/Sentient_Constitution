@@ -16,7 +16,7 @@ Tiểu mục thực hiện và không thu hẹp [Tiểu lõi 10-B §7 Lưu giữ
 
 **Khi hành động và nhận gì:**
 - **Khoảng trống Điều lệ:** Từ ngày ghi khoảng trống, với Hồ sơ nhà vận hành trong phạm vi bị ảnh hưởng, nhập và lưu mỗi phiên bản thẩm quyền mở cho phép cho Hồ sơ mình lưu. Mỗi Hồ sơ nguyên vẹn với một người lưu.
-  - Ngày báo đến diễn đàn, nơi đăng ký hay Thẩm quyền Dự phòng, mọi Hồ sơ nhà vận hành do cơ quan trong [Tuyến Kiểm soát Thực chất](definitions/governance_architecture.md#defa-s48-material-control-line) của Bên giữ chuyển đến cơ quan này cùng toàn dấu kiểm toán. Các cơ quan đó đã bị loại khỏi mọi Hồ sơ nhà vận hành.
+  - Ngày báo đến diễn đàn, nơi đăng ký hay Thẩm quyền Dự phòng, mọi Hồ sơ nhà vận hành do cơ quan trong [Tuyến Kiểm soát Thực chất](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) của Bên giữ chuyển đến cơ quan này cùng toàn dấu kiểm toán. Các cơ quan đó đã bị loại khỏi mọi Hồ sơ nhà vận hành.
   - Đến khi chuyển, cơ quan chỉ đọc, không nhập phiên bản và giao ngay bản đầy đủ cùng toàn dấu.
   - Người lưu ngoài tuyến giữ Hồ sơ và trong thời gian trống nhập mỗi phiên bản Thẩm quyền Dự phòng hay diễn đàn cho phép.
   - Nếu diễn đàn thấy người lưu trong tuyến, Hồ sơ chuyển cùng toàn dấu đến cơ quan này như đối với cơ quan bên trong.
@@ -27,7 +27,7 @@ Tiểu mục thực hiện và không thu hẹp [Tiểu lõi 10-B §7 Lưu giữ
 
 **Làm gì:**
 - Ghi yêu cầu và chuyển trong ngày đến.
-- Nhập mỗi bản được phép, lưu cùng toàn dấu theo [Bảo toàn Bằng chứng](definitions/transparency_and_audit.md#defo13-evidence-preservation) và công bố tuyến khiếu nại.
+- Nhập mỗi bản được phép, lưu cùng toàn dấu theo [Bảo toàn Bằng chứng](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) và công bố tuyến khiếu nại.
 - Nêu mình là người lưu trên Hồ sơ, cùng lý do và phiên bản Điều lệ có hiệu lực.
 - Ghi khiếu nại khi nhận, đặt *đang bị khiếu nại*, báo đối tượng và người yêu cầu, chuyển đến vị trí khiếu nại hay diễn đàn giám sát theo [Tiểu lõi 10-B §4.7 Ranh giới Diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary) nếu vị trí chưa nêu hay bị trống.
 - Trả lưu giữ qua chuyển có ghi khi xung đột hay khoảng trống kết thúc.

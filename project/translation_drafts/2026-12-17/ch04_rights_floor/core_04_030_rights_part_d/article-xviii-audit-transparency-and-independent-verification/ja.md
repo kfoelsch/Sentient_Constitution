@@ -12,7 +12,7 @@
 
 監査の三層は権利最低基準、再構成可能性という性質、監査手続である。システム整合性認証は三層を利用し、第四層ではない。附属文書は最低基準を狭めず手続を定める。
 
-[Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) · [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) · [CJS-3.110 §5](corpus_joint_structure/cjs_03.110_oversight_operations.md) · [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [implementation/STEWARD_ENTRY_DOORS.md](implementation/STEWARD_ENTRY_DOORS.md#audit)
+[Auditability](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) · [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) · [CJS-3.110 §5](corpus_joint_structure/cjs_03.110_oversight_operations.md) · [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [implementation/STEWARD_ENTRY_DOORS.md](implementation/STEWARD_ENTRY_DOORS.md#audit)
 
 </details>
 
@@ -20,9 +20,9 @@
 <summary><strong><span style="color: #2563eb;">併読</span></strong></summary>
 
 - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)
-- [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
-- [Article XVIII-D](#article-xviii-d-duties-to-give-facts) · [Compelled Testimony](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) · XVIII-D · XI-D
-- [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) · [Materiality under Uncertainty](definitions/materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty)
+- [System Alignment Certification](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+- [Article XVIII-D](#article-xviii-d-duties-to-give-facts) · [Compelled Testimony](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) · XVIII-D · XI-D
+- [Classification-Scaled Governance](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) · [Materiality under Uncertainty](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty)
 
 </details>
 
@@ -39,18 +39,18 @@
 - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)
 - [Article XXII](#article-xxii-info-sphere-integrity)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
-- [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification)
+- [System Alignment Certification](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義 (O · M · A · C)</span></strong></summary>
 
-- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Transparency](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/safety_resilience_emergency.md#risk-a) · [A](definitions/safety_resilience_emergency.md#risk-a) · [C](definitions/safety_resilience_emergency.md#risk-c)
+- [Auditability](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Transparency](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [Dependency](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [Risk](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 
 <br>
 
-*平易に言えば、システムが生活に実質的な影響を及ぼす場合、外部の人が検証できるだけの情報を見る権利がある。複数の独立した審査者が問題を発見し、修正できなければならない。監査は監督の一部であり、システム整合性認証はその重要な一類型である。記録の保存と引渡し、必要な開示、法律が求める証言には、沈黙の権利の保護が適用される。 [8-B](definitions/system_certification.md#defc-s81-system-alignment-certification)*
+*平易に言えば、システムが生活に実質的な影響を及ぼす場合、外部の人が検証できるだけの情報を見る権利がある。複数の独立した審査者が問題を発見し、修正できなければならない。監査は監督の一部であり、システム整合性認証はその重要な一類型である。記録の保存と引渡し、必要な開示、法律が求める証言には、沈黙の権利の保護が適用される。 [8-B](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)*
 
 本条は、[二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)に基づき、監査、透明性、独立検証の**憲法上の最低基準**を定めます。
 

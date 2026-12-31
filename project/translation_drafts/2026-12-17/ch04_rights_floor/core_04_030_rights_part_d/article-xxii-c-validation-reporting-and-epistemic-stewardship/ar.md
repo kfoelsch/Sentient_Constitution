@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
 
-- [البصمة البيئية](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/ecology_and_sustainability.md#ecological-footprint-c)
-- [الشفافية](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [الحقيقة (قيد دستوري)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [البصمة البيئية](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-c)
+- [الشفافية](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [الحقيقة (قيد دستوري)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -37,7 +37,7 @@
 
 عندما يُقيّد الإفصاح بموجب **الفصل الثاني §19** (*مواءمة الحوافز والاستحواذ على النظام*)، يجب أن تظل القيود ضيقة النطاق ومحددة المدة وقابلة للمراجعة.
 
-- **بيانات البصمة:** تنفذ التقارير بموجب هذا القسم الفرعي الشفافية بشأن [البصمة البيئية](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) كما هي معرفة في **الفصل الثالث**.
+- **بيانات البصمة:** تنفذ التقارير بموجب هذا القسم الفرعي الشفافية بشأن [البصمة البيئية](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) كما هي معرفة في **الفصل الثالث**.
   - يجب أن تتاح لجميع الكائنات ذات الإحساس تقارير شفافة صالحة لاتخاذ القرار.
   - يجب على أنظمة **الفئة A** و**الفئة B** و**الفئة C**، كما عُرّفت في **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*آليات تصنيف الأنظمة*) و[الفصل الفرعي 8-A — تصنيف الأنظمة](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**، توفير الوصول نفسه.
   - يجب أن تشمل التقارير استهلاك الطاقة والموارد والآثار المقدرة على العالم الطبيعي بما يكفي للمقارنة والتدقيق وأنشطة خفض البصمة.

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
 
 - ต้นทาง: [มาตรา XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*การกำกับการเปลี่ยนผ่านสู่การรับรอง ความต่อเนื่อง และการตั้งฐานใหม่*)
-- อ่านร่วมกับ: [การเปลี่ยนผ่านสู่การรับรอง](definitions/adoption_and_transition.md#defc-i2-adoption-transition)
+- อ่านร่วมกับ: [การเปลี่ยนผ่านสู่การรับรอง](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition)
 
 </details>
 
@@ -39,7 +39,7 @@
 **ฐาน:**
 
 - บทนำ:
-  - [จุดมุ่งหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims) — [ความเจริญงอกงาม](definitions/apex_flourishing_aim.md#flourishing-constitutional) และ [ความต่อเนื่อง](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [จุดมุ่งหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims) — [ความเจริญงอกงาม](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) และ [ความต่อเนื่อง](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [องค์ประกอบสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) — การมีส่วนร่วม การกำกับดูแล ความรับผิดรับชอบ และความทันเวลา;
 - หลักการบทที่สอง:
   - [§3 เป้าหมายพื้นฐาน: สุขภาวะ](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); และ

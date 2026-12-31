@@ -20,9 +20,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
-- بالادست: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [شفافیت](definitions/transparency_and_audit.md#defo17-transparency); [قابل آڈٹ ہونا](definitions/transparency_and_audit.md#defo11-auditability).
+- بالادست: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [شفافیت](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); [قابل آڈٹ ہونا](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability).
 - زیردست: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*فعلی علیحدگی اور نشست کی تعیناتی*); [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*مجاز کردار اور جواب دہی کی زنجیریں*); آٹھویں اور چودھویں باب کے ریکارڈ.
-- ساتھ پڑھیں: [سسٹم چارٹر](definitions/systems_institutions_charters.md#defc-s911-system-charter); [ادارہ جاتی چارٹر](definitions/systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 چارٹر رول کا نقشہ اور اسٹینڈنگ ریکارڈ کی تحویل](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
+- ساتھ پڑھیں: [سسٹم چارٹر](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter); [ادارہ جاتی چارٹر](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 چارٹر رول کا نقشہ اور اسٹینڈنگ ریکارڈ کی تحویل](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
 
 </details>
 

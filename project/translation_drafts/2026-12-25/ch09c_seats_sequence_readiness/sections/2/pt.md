@@ -25,9 +25,9 @@ Uma instituição costuma ser mais poderosa que qualquer ser senciente que afeta
 
 - Preâmbulo:
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): as dimensões que este arquivo abrange:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): a instituição responde perante assentos que não controla;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): fóruns independentes lideram e verificam cada parte da revisão;
-    - [Participação](definitions/apex_participation_leg.md#participation): membros, trabalhadores, usuários e comunidades afetados apresentam provas, anonimamente quando necessário;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): a instituição responde perante assentos que não controla;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): fóruns independentes lideram e verificam cada parte da revisão;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): membros, trabalhadores, usuários e comunidades afetados apresentam provas, anonimamente quando necessário;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambas as metas a que este arquivo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): seres sencientes podem confiar no status certificado de uma instituição;
     - [Continuidade](core_00.000_preamble.md#continuity): falhas são encontradas e corrigidas antes de se espalharem aos sistemas da instituição;

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">సంబంధాలు</span></strong></summary>
 
 - పైస్థాయి: [ఆర్టికల్ XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*స్వీకరణ మార్పు పాలన, కొనసాగింపు, పునఃప్రామాణీకరణ*).
-- చదవవలసినది: [స్వీకరణ మార్పు](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- చదవవలసినది: [స్వీకరణ మార్పు](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 కార్యం 5: మొదటి రోజు నుంచే కొత్త సంస్థలు, వ్యవస్థలను అనుసంధానించడం](#8-push-5-align-new-institutions-and-systems-from-day-one): కొత్త సంస్థలు, వ్యవస్థలు మొదటి నుంచే అనుగుణంగా ఉండేలా చూడడం;
 - **కార్యాల నిజాయితీని నిర్ధారించేవి:**
   - [§9 ఉమ్మడి సామర్థ్యం, కార్మిక బలం, పౌర సంసిద్ధత](#9-cross-cutting-capability-workforce-and-civic-readiness): అమలు సేవల విధులను అమలు చేయదగినవిగా ప్రకటించే ముందు అవసరమైన శిక్షణ, అక్షరాస్యత, ఆచరణాత్మక వినియోగ కనీస స్థాయి;
-  - [§10 ధృవీకరించిన దశలు, ప్రత్యామ్నాయ మార్గాలు, స్థిర స్థితి అప్పగింత](#10-verified-gates-off-ramps-and-steady-state-handoff): ఐదు కార్యాలు ధృవీకరించిన దశ నిర్ణయాలకు ఎలా దోహదపడతాయి, నిలిచినప్పుడు ప్రత్యామ్నాయ మార్గాలను ఎలా ప్రారంభిస్తాయి, చివరికి [స్వీకరణ చార్టర్](definitions/adoption_and_transition.md#defc-i1-adoption-charter) లో ఎలా ముగుస్తాయి;
+  - [§10 ధృవీకరించిన దశలు, ప్రత్యామ్నాయ మార్గాలు, స్థిర స్థితి అప్పగింత](#10-verified-gates-off-ramps-and-steady-state-handoff): ఐదు కార్యాలు ధృవీకరించిన దశ నిర్ణయాలకు ఎలా దోహదపడతాయి, నిలిచినప్పుడు ప్రత్యామ్నాయ మార్గాలను ఎలా ప్రారంభిస్తాయి, చివరికి [స్వీకరణ చార్టర్](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) లో ఎలా ముగుస్తాయి;
   - [§11 హక్కుల కనీస స్థాయి సాధన లెడ్జర్](#11-rights-floor-attainment-ledger): ప్రతి సాధన లెడ్జర్ ఏమి కొలవాలి, ఎలా ధృవీకరించాలి, ఒక రంగం ఎప్పుడు విఫలమవుతుంది, ఎలా ప్రచురించాలి అనే నియమాలు; మరియు
   - [§12 అమలు సంసిద్ధత, మధ్యంతర రక్షణ](#12-enforcement-readiness-and-interim-protection): హక్కుల కనీస స్థాయి అమలు చేయదగినదిగా ఎలా ప్రకటించాలి, అప్పటివరకు సచేతన జీవులను ఏమి రక్షిస్తుంది.

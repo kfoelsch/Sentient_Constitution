@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- साथ पढ़ें: [भौतिक नियंत्रण रेखा](definitions/governance_architecture.md#defa-s48-material-control-line); [स्थिति अभिलेख](definitions/standing.md#defa312-standing-record).
+- साथ पढ़ें: [भौतिक नियंत्रण रेखा](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [स्थिति अभिलेख](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [चार्टर भूमिका मानचित्र](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [प्रणाली चार्टर](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [संस्थागत चार्टर](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [चार्टर भूमिका मानचित्र](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [प्रणाली चार्टर](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [संस्थागत चार्टर](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *साधारण शब्दों में: प्रणाली या संस्थागत चार्टर में आसनों के नाम दिए जाते हैं। उसमें प्रकाशित सूची होती है कि उसके दायरे के कामों के लिए हर आसन कौन रख सकता है, ताकि कोई पक्ष अपना परीक्षक स्वयं न चुन सके। वैध आसन-नियुक्ति के नियम अध्याय छह में रहते हैं। प्रस्थिति अभिलेखों को सुरक्षित रखना अलग सूची नहीं है; वही मानचित्र इसका काम करता है।*
 
-प्रत्येक सिस्टम चार्टर या संस्थागत चार्टर में एक [चार्टर रोल मैप](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) होता है: प्रत्येक सीट किसके पास है इसकी एक प्रकाशित सूची। [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) के लिए प्रत्येक गोद लेने वाले से इसकी आवश्यकता होती है जो भौतिक रूप से बाध्यकारी कार्य करता है और कहता है कि उसे क्या नाम देना चाहिए। यह खंड बताता है कि सिस्टम चार्टर या संस्थागत चार्टर इसके साथ क्या करता है।
+प्रत्येक सिस्टम चार्टर या संस्थागत चार्टर में एक [चार्टर रोल मैप](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) होता है: प्रत्येक सीट किसके पास है इसकी एक प्रकाशित सूची। [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) के लिए प्रत्येक गोद लेने वाले से इसकी आवश्यकता होती है जो भौतिक रूप से बाध्यकारी कार्य करता है और कहता है कि उसे क्या नाम देना चाहिए। यह खंड बताता है कि सिस्टम चार्टर या संस्थागत चार्टर इसके साथ क्या करता है।

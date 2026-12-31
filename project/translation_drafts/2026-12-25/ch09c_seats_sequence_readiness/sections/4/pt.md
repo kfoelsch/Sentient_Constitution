@@ -41,7 +41,7 @@ A sequência de supervisão em [Subnúcleo 8-D §3.2 Sequência de supervisão](
     - **Fóruns constitucionais:** mantêm as questões de significado, validade e reparação estrutural.
 - **Sistemas são encaminhados, não decididos:**
   - **Destino:** uma questão componente pertencente a um Sistema vai para a etapa de certificação própria desse Sistema, não para a da Instituição.
-  - **O que o fórum principal pode fazer:** pode encaminhar a questão, enviá-la para decisão ou [congelar](definitions/accountability_and_redress.md#defa-s112-freeze), conforme prevê [Subnúcleo 8-D §3.2 Sequência de supervisão](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence).
+  - **O que o fórum principal pode fazer:** pode encaminhar a questão, enviá-la para decisão ou [congelar](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze), conforme prevê [Subnúcleo 8-D §3.2 Sequência de supervisão](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence).
     - **Encaminhar:** transferir a questão à família de fóruns competente.
     - **Enviar para decisão:** submetê-la a outro fórum como questão para decisão e aguardar a resposta. A matéria permanece com o fórum principal.
     - **Suspender:** pausá-la.

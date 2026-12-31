@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Определения · Оценка · Соблюдение</span></strong></summary>
 
-- [Согласие на инстанциацию](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [Согласие на инстанциацию](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@
   - как будут обеспечены основные права каждого, включая уход, энергию, вычисления, жилье и образование по потребности;
   - как поддержка продолжится при неудаче или уходе создателя, чтобы никто не зависел от него для выживания или работы;
   - как будут формироваться ценности и способности и кто обеспечит независимое представительство.
-- Кто проверяет: проверяющий находится вне [линия фактического контроля](definitions/governance_architecture.md#defa-s48-material-control-line) создателя и назначается форумом, рассматривающим дело по главе шестнадцатой (Стандарты, маршрутизация и дела форумов). Решение можно оспорить там же.
+- Кто проверяет: проверяющий находится вне [линия фактического контроля](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) создателя и назначается форумом, рассматривающим дело по главе шестнадцатой (Стандарты, маршрутизация и дела форумов). Решение можно оспорить там же.
 - Пределы проверки: учитываются только права, поддержка и независимость созданных существ, а соответствующий требованиям план должен быть одобрен. Нельзя предсказывать, спрашивать или учитывать чье-либо голосование либо ограничивать создание ради политического баланса.

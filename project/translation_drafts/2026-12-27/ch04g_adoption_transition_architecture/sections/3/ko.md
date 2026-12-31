@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">출처</span></strong></summary>
 
 - 상위: [제XXXIII조](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)(*채택 전환 거버넌스, 연속성 및 기준 재설정*)와 [제XXV-E조](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation)(*인정된 감각 주체와 비영토적 참여*).
-- 함께 읽기: [채택 전환 관문](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- 함께 읽기: [채택 전환 관문](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

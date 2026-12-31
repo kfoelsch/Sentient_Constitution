@@ -7,4 +7,4 @@
 
 #### 5.2 Penunjuk Piagam
 
-Piagam Sistem atau Piagam Institusi boleh menunjuk dokumen atau ketentuan terbitan lain (rangkaian aturan, Peta Peran Piagam, atau Piagam Sistem) sebagai pengganti penyalinan isinya. Setiap rujukan tersebut merupakan [Penunjuk Piagam](definitions/systems_institutions_charters.md#defc-s91-charter-pointer). Rujukan itu harus mengarah pada dokumen yang aktif, mutakhir, dan telah diterbitkan. Penunjuk Piagam yang mati atau kedaluwarsa dihitung sebagai butir yang hilang.
+Piagam Sistem atau Piagam Institusi boleh menunjuk dokumen atau ketentuan terbitan lain (rangkaian aturan, Peta Peran Piagam, atau Piagam Sistem) sebagai pengganti penyalinan isinya. Setiap rujukan tersebut merupakan [Penunjuk Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer). Rujukan itu harus mengarah pada dokumen yang aktif, mutakhir, dan telah diterbitkan. Penunjuk Piagam yang mati atau kedaluwarsa dihitung sebagai butir yang hilang.

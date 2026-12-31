@@ -20,7 +20,7 @@
     - [उपमूल 3-B, धारा 3 — परिभाषा अखंडता और बचाव-विरोधी सीमाएँ](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [उपमूल 3-C, धारा 3 — अनन्य प्रवर्तन और भार आवंटन](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [उपमूल 3-C, धारा 7 — अनुपालन साक्ष्य मानक](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- साथ पढ़ें: [उपमूल 3-N — पूर्वानुमेयता और युक्तिसंगत रूप से पूर्वानुमेय](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — उपमूल 3-A से 3-C में प्रत्येक ‘युक्तिसंगत रूप से पूर्वानुमेय’ का लागू अर्थ.
+- साथ पढ़ें: [उपमूल 3-N — पूर्वानुमेयता और युक्तिसंगत रूप से पूर्वानुमेय](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — उपमूल 3-A से 3-C में प्रत्येक ‘युक्तिसंगत रूप से पूर्वानुमेय’ का लागू अर्थ.
 
 </details>
 

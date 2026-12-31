@@ -30,9 +30,9 @@
 
 - आधीचे संदर्भ:
   - [प्रकरण वीस](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) अधोगती प्रतिबंध आणि मूलभूत चाचणी 1;
-  - [अधिकाराचा क्रम व अंतर्गत श्रेणीक्रम](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [अधिकाराचा क्रम व अंतर्गत श्रेणीक्रम](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) आणि संबंधित
-  - [पाठसंग्रह](definitions/corpus_and_authority.md#defi13-corpus) या सीमांशी संबंधित संकल्पना.
+  - [अधिकाराचा क्रम व अंतर्गत श्रेणीक्रम](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [अधिकाराचा क्रम व अंतर्गत श्रेणीक्रम](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) आणि संबंधित
+  - [पाठसंग्रह](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) या सीमांशी संबंधित संकल्पना.
 - उपविभाग:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - सोबत वाचा:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*न्याय हमी, भरपाई आणि पुनर्वसन*) प्रकरणातील नियम विविध अधिकारक्षेत्रांत निर्णय राबवण्यासाठी त्यांचा संदर्भ देतात तेथे;
   - [प्रकरण तेरा §5 — *अंमलबजावणीतील वास्तववाद*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) प्रकरण पंधराच्या §4.3 मध्ये संदर्भ आहे तेथे;
-  - [पाठसंग्रह आणि अधिकारक्रम](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** समूह, सोबत वाचा
-  - [पाठसंग्रह](definitions/corpus_and_authority.md#defi13-corpus) अभिरक्षा आणि स्वीकारासाठी).
+  - [पाठसंग्रह आणि अधिकारक्रम](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** समूह, सोबत वाचा
+  - [पाठसंग्रह](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) अभिरक्षा आणि स्वीकारासाठी).
 </details>
 
 <br>

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem: [Artigo XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Governança, continuidade e redefinição de referência na transição de adoção*).
-- Ler com: [Transição de adoção](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- Ler com: [Transição de adoção](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@ Na prática, tratar a transição de adoção como uma lista linear fracassa. Si
 **Fundamentos:**
 
 - Preâmbulo:
-  - [Dois objetivos constitucionais](core_00.000_preamble.md#two-constitutional-aims) — [Florescimento](definitions/apex_flourishing_aim.md#flourishing-constitutional) e [Continuidade](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [Dois objetivos constitucionais](core_00.000_preamble.md#two-constitutional-aims) — [Florescimento](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) e [Continuidade](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad) — Participação, supervisão, responsabilização e tempestividade;
 - Princípios do capítulo dois:
   - [§3 Objetivo fundamental: bem-estar](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); e

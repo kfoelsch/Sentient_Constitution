@@ -22,26 +22,26 @@
 - 公正性と統治の文脈：第14章の最終指定が主な利害なら公正性系統の経路は[第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)（15.000）、統治権限、管理または役割の正当性が実質的に歪む場合は[第19章](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)（19.000）、違法または反憲法的命令が保護権利、異議、審査、救済に影響する場合は[第4章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）の権利最低基準。
 - 併読：
   - **説明責任：**
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)、
-    - [集団的説明責任の失敗](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure)、
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)、
+    - [集団的説明責任の失敗](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure)、
   - **強制と異議：**
-    - [強制と操作](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)、
-    - [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability)、
+    - [強制と操作](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation)、
+    - [異議申立て可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)、
   - **公正と通報：**
-    - [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness)、および
-    - [保護された通報（内部告発）](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)。
+    - [手続的公正](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness)、および
+    - [保護された通報（内部告発）](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)。
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義（O · M · A · C）</span></strong></summary>
 
-- [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [集団的説明責任の失敗](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [強制と操作](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [保護された通報（内部告発）](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [集団的説明責任の失敗](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [強制と操作](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [異議申立て可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [手続的公正](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [保護された通報（内部告発）](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@
 次の実質的影響のいずれかがある場合に限り対象となる。
 
 - **権利と保管：**
-  - **第4章**の権利最低基準、[憲法上の制約](definitions/corpus_and_authority.md#defi12-constitutional-constraint)、拘束力ある救済、保護された通報・異議経路の違反を指示または誘発すること。
-  - 憲法上の保管、検証、公表、監査、開示、[証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)または記録完全性の歪曲、回避、抑圧。
+  - **第4章**の権利最低基準、[憲法上の制約](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint)、拘束力ある救済、保護された通報・異議経路の違反を指示または誘発すること。
+  - 憲法上の保管、検証、公表、監査、開示、[証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)または記録完全性の歪曲、回避、抑圧。
 - **異議と後退：**
   - 異議申立て可能性、監督、審査、執行、救済経路の阻止、萎縮、遅延、選択的弱体化。
   - 権利最低基準の劣化、実質的後退、制度捕捉または同等の構造的迂回を生むこと。

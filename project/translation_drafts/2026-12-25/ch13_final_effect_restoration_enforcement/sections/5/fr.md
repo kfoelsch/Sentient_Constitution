@@ -14,7 +14,7 @@
 
 Les conséquences de ce chapitre ne comptent que si des institutions réelles peuvent les exécuter. Cela applique [Chapitre Deux §6.1 Correction et réparation](core_02.000_values_principles.md#61-correction-and-remedy) aux effets de statut, y compris la réparation associée.
 
-- **Ce qu’est un système de réparation :** un [Système de réparation](definitions/accountability_and_redress.md#remedy-system) est une capacité durable et opérationnelle, pas une réparation sur papier. Il doit pouvoir :
+- **Ce qu’est un système de réparation :** un [Système de réparation](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system) est une capacité durable et opérationnelle, pas une réparation sur papier. Il doit pouvoir :
   - permettre aux sentients de contester un effet de statut et recevoir leurs dossiers ;
   - préserver dossiers et preuves ;
   - réexaminer les affaires ;

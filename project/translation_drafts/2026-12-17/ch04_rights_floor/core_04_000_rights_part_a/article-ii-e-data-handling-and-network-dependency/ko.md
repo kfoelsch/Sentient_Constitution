@@ -19,18 +19,18 @@
 - 함께 읽기: **[하위 핵심 4-A — 데이터 유형](subcore_04.010_data_types.md#subcore-4-a-data-types)**, 특히 [하위 핵심 4-B §7.2 연속성에 필수적인 수집과 내보내기 가능성](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability); 시스템 데이터 유형 기록은 다음에 따라 유지된다 [CS-4.305 §8 시스템 데이터 유형 기록 관리](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
 - 함께 읽기: **CJS-3.130 §17** (*상호운용성, 이동성 및 퇴출 무결성 조건*) · **CJS-3.130 §18** (*데이터 보존과 생애주기 무결성 조건*).
 - 함께 읽기: [제IX-B조](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*경험 및 파생 데이터 권리*) — 데이터 소유권과 동일 데이터에 대한 다른 감각적 존재의 몫.
-- 함께 읽기: **제XVIII조** (*감사, 투명성 및 독립 검증*) · [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation) — 삭제로 무력화해서는 안 되는 기록.
+- 함께 읽기: **제XVIII조** (*감사, 투명성 및 독립 검증*) · [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) — 삭제로 무력화해서는 안 되는 기록.
 - 함께 읽기: **제XXXIII-A조** (*단계적 채택과 권리 하한의 연속성*) ([잠재적 감각적 존재를 위해 삭제보다 보존 우선](core_04.060_rights_part_g.md#xxix-a-preservation-over-deletion)).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [의존](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [중요성](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [필요성](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [프라이버시(정보적)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [동의](definitions/agency_consent_expression.md#defp-s12-consent) · [O](definitions/agency_consent_expression.md#defp-s12-consent) · [M](definitions/agency_consent_expression.md#consent-constitutional-a) · [A](definitions/agency_consent_expression.md#consent-constitutional-a) · [C](definitions/agency_consent_expression.md#consent-constitutional-c)
+- [의존](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [중요성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [필요성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [프라이버시(정보적)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [동의](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [M](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-c)
 
 </details>
 
@@ -57,9 +57,9 @@
 삭제는 실질적이어야 한다. 데이터를 숨기거나 표시하거나 정지하더라도 계속 사용할 수 있으면 삭제가 아니다. 완전 삭제가 기술적으로 불가능하면 데이터를 되돌릴 수 없도록 비식별화해야 한다.
 
 운영자는 **필요성**이 다음 사유 중 하나에 따라 요구하는 경우에만 데이터를 보유할 수 있다.
-- **제XVIII조**(*감사, 투명성 및 독립 검증*)와 [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation)에 따른 증거 보존, 감사 또는 적법한 보존 조치;
+- **제XVIII조**(*감사, 투명성 및 독립 검증*)와 [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)에 따른 증거 보존, 감사 또는 적법한 보존 조치;
 - **제IX-B조**(*경험 및 파생 데이터 권리*)에 따른 다른 센티언트의 동일 데이터에 대한 고유 권리;
-- 이 헌법이 보존하도록 요구하는 공식 기록(예: [행위 기록](definitions/governance_architecture.md#defa-s34-materially-binding-act-record), [상시 기록](definitions/standing.md#defa312-standing-record), [귀속 무결성](definitions/accountability_and_redress.md#defa-s13-attribution-integrity)에 필요한 기록);
+- 이 헌법이 보존하도록 요구하는 공식 기록(예: [행위 기록](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record), [상시 기록](definitions/subcore_03.accountability_standing.md#defa312-standing-record), [귀속 무결성](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity)에 필요한 기록);
 - 신뢰할 수 있는 감응 지표가 기록에 남아 있는 경우 **제XXXIII-A조**(*단계적 채택과 권리 기준선의 연속성*)에 따른 보존 의무; 또는
 - 센티언트가 여전히 원하는 제품 기능. 이 경우 지속적인 **동의**가 있을 때만 데이터를 보유할 수 있다. 삭제 요청은 그 요청이 대상으로 하는 데이터에 대한 동의를 철회한다.
 

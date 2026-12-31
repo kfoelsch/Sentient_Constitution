@@ -9,7 +9,7 @@
 
 #### 5.6 الطعون في سجلات انتقال التبني
 
-الطعن في [سجل الانتقال إلى التبني](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) هو [قضية مراجعة](definitions/forums_and_routing.md#defa215-review-case). ترد القواعد الكاملة في [المتن الفرعي 15-B §7 الطعون في سجلات انتقال التبني](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). وضماناتها:
+الطعن في [سجل الانتقال إلى التبني](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) هو [قضية مراجعة](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). ترد القواعد الكاملة في [المتن الفرعي 15-B §7 الطعون في سجلات انتقال التبني](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). وضماناتها:
 
 - **ما يجوز الطعن فيه:** يجوز لكائن واع أو مؤسسة أو مجتمع أو هيئة رقابة متأثرة الطعن في قرار بوابة أو إعلان الجاهزية للإنفاذ أو قيد دفتر غير قابل للتحقق أو سلطة مؤقتة تجاوزت حدودها أو قيد مؤقت قدم بوصفه محسومًا.
 - **جلسة مستقلة:** لا يشغل مقعداً في المراجعة مكتب من خط المتبني نفسه أو مالك الدفتر أو سلطة انتقال التبني أو طرف أصدر القرار المطعون فيه.

@@ -16,8 +16,8 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): इस अध्याय द्वारा निभाए गए पक्ष:
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): हर परिणाम दिखाई देता है और उसका वापसी मार्ग बताया जाता है;
-    - [समयबद्धता](definitions/apex_timeliness_leg.md#timeliness): पुनर्स्थापन स्पष्ट मार्ग से होता है, छिपे स्थायी चिह्न के बिना;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): हर परिणाम दिखाई देता है और उसका वापसी मार्ग बताया जाता है;
+    - [समयबद्धता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): पुनर्स्थापन स्पष्ट मार्ग से होता है, छिपे स्थायी चिह्न के बिना;
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य, जिनकी यह अध्याय सेवा करता है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): चेतन हमेशा देख सकता है कि उसके लिए क्या खुला और बंद है;
     - [निरंतरता](core_00.000_preamble.md#continuity): स्थिति की बहाली चेतनों को साझा जीवन में पूर्ण भागीदारी लौटाती है;

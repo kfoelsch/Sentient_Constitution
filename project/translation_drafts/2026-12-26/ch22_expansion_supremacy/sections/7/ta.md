@@ -17,7 +17,7 @@
   - [அத்தியாயம் இருபத்துமூன்று §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*மாதிரி அரசியலமைப்பு; யார் ஏற்கலாம்; ஏற்காமை செயலாக்கத்திற்கு எதைக் குறிக்கும்*).
 - துணைப்பிரிவுகள்: [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks).
 - பிந்தைய: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) இங்கு கூறிய வரையறுக்கப்பட்ட கட்டுப்படுத்தும் விளைவுக்குள் மட்டுமே பொருந்தும்; [இருபத்தொன்றாம் அத்தியாயம் §12](core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12) மட்டுமே ஏற்பு நடைமுறை.
-- இவற்றுடன் படிக்கவும்: [அதிகார அடுக்கும் உள் படிநிலையும்](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*செல்லுபடியான மூலம், ஏற்பு, ஆளுகை அடுக்கு வரம்பிற்குள் மேலாதிக்கம்*); [அத்தியாயம் இருபத்துமூன்று §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*பகுதி ஏற்பு அமைப்பின் ஏற்கெனவே உள்ள நிலம், ஆலோசனை அல்லது FPIC கடமைகளைக் குறைக்கக்கூடாது*).
+- இவற்றுடன் படிக்கவும்: [அதிகார அடுக்கும் உள் படிநிலையும்](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*செல்லுபடியான மூலம், ஏற்பு, ஆளுகை அடுக்கு வரம்பிற்குள் மேலாதிக்கம்*); [அத்தியாயம் இருபத்துமூன்று §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*பகுதி ஏற்பு அமைப்பின் ஏற்கெனவே உள்ள நிலம், ஆலோசனை அல்லது FPIC கடமைகளைக் குறைக்கக்கூடாது*).
 </details>
 
 <br>

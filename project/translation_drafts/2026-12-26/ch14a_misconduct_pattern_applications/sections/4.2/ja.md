@@ -16,7 +16,7 @@
   - 下流：[§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation)（*違反軸段階7～9の指定*）、[§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd)（*最終ACMDを発行する専属権限*）。
 - 経路と読解：
   - 主題別経路（必須併読）：[第12章 §4.5 特別ロック](core_12.000_violation_consequences.md#45-special-locks)（12.000 §4.5）（*異議経路または情報圏氾濫の問い3制限経路ロック、一般ロックのみ*）。
-  - 異議経路の利用可能性と公表が実質的に関係する場合、**第3章**の[異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability)と[透明性](definitions/transparency_and_audit.md#defo17-transparency)と併読する。
+  - 異議経路の利用可能性と公表が実質的に関係する場合、**第3章**の[異議申立て可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)と[透明性](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)と併読する。
   - フォーラム運用：受付選別、統合、代表的取扱いは[第15章 §4](core_15.000_forum.md#4-default-venue-and-primary-stakes)（15.000 §4）から[§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)まで。
 - **別パターン：**
   - 別パターン：[§4.3](#43-info-sphere-zone-flooding)は情報圏の氾濫を扱う。
@@ -26,8 +26,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義（O · M · A · C）</span></strong></summary>
 
-- [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [異議申立て可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [手続的公正](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 

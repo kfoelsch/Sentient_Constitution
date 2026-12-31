@@ -10,7 +10,7 @@
 
 [§3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](#323-contested-selection-opposition-protection-and-peaceful-succession) లోని ప్రజాస్వామ్య సంస్థ కనీస తనిఖీలు ప్రతి అధికార ప్రదానానికి, ప్రతి రూపకల్పనకు వర్తిస్తాయి
 
-- ఈ కనీస తనిఖీలు [**Foundational Constitutional Choice**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (మూడవ అధ్యాయం (మౌలిక నిర్వచనాలు)), పద్ధతి పరిధిలోని ఇతర అధికార ప్రదాన చర్యలకూ వర్తిస్తాయి.
+- ఈ కనీస తనిఖీలు [**Foundational Constitutional Choice**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (మూడవ అధ్యాయం (మౌలిక నిర్వచనాలు)), పద్ధతి పరిధిలోని ఇతర అధికార ప్రదాన చర్యలకూ వర్తిస్తాయి.
 - కనీస తనిఖీలు **పద్ధతుల పట్ల తటస్థమైనవి**. అవి ఒకే పాలనా రకాన్ని నిర్దేశించవు. ప్రతినిధి, చీటీల ఎంపిక, సమాఖ్య ధ్రువీకరణ, **ఒప్పందం, సమాఖ్య ఒడంబడిక లేదా రాజ్యాంగ చార్టర్** నమూనాలకు, మిశ్రమ నమూనాలకు సమానంగా వర్తిస్తాయి.
 - [*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest) ప్రకారం **అధికరణం XII-A** (*సమావేశం, అసమ్మతి, శాంతియుత నిరసన*) రక్షించే అధికారులపై అసమ్మతి లేదా శాంతియుత నిరసన వల్ల ఎవరూ పాలనలో తమ భాగాన్ని కోల్పోరాదు. అది
     - పాలనా ఓటు హక్కు, పదవికి పోటీ చేయడం, పదవి నిర్వహించడం, వేదికలో సేవ చేయడం లేదా రీకాల్‌లో పాల్గొనే హక్కును తగ్గించరాదు; లేదా

@@ -25,7 +25,7 @@ La politique étrangère exige un exécutif responsable qui puisse négocier et 
 **Fondements:**
 
 - Préambule:
-  - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): [Responsabilité](definitions/apex_accountability_leg.md#accountability) et [Surveillance](definitions/apex_oversight_leg.md#oversight), parce que les engagements extérieurs contraignants restent publics et vérifiables;
+  - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) et [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight), parce que les engagements extérieurs contraignants restent publics et vérifiables;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims): [Épanouissement](core_00.000_preamble.md#flourishing) et [Continuité](core_00.000_preamble.md#continuity), parce que les êtres sensibles conservent leur protection et leurs droits de circulation au-delà des frontières et des changements de gouvernement;
 - Principes du chapitre deux:
   - [Séparation des devoirs](core_02.050_governance_incentive_application.md#173-separation-of-duties);

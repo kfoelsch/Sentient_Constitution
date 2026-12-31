@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ رسانی</span></strong></summary>
 
 - بنیادی حوالہ: [آرٹیکل XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*مرحلہ وار اپنانا اور حقوق کی کم از کم سطح کا تسلسل*), [آرٹیکل XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*ضبط کے فرائض، فراہمی کے فرائض اور نفاذ کی تیاری*), اور [آرٹیکل XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*ناکامی کے متبادل راستے، بنیاد کی نئی تعیین اور سراغ رسانی*).
-- اس کے ساتھ پڑھیں: [اپنانے کی منتقلی کا ریکارڈ](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) اور [اپنانے کی منتقلی کے مراحل کے معیار](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- اس کے ساتھ پڑھیں: [اپنانے کی منتقلی کا ریکارڈ](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) اور [اپنانے کی منتقلی کے مراحل کے معیار](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 

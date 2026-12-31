@@ -16,7 +16,7 @@
 - se ha verificado un hallazgo de infracción;
 - el hallazgo sigue abierto o el daño no se ha reparado de manera sustancial;
 - el hallazgo muestra conducta consciente o intencional de uno de los tipos siguientes; y
-- la conducta fue material según la definición de [Materialidad](definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+- la conducta fue material según la definición de [Materialidad](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality).
 
 **Tipos de conducta pertinentes:**
 

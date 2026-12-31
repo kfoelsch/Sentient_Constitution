@@ -10,8 +10,8 @@
 
 มาตรวัดแต่ละตัววัดอย่างต่อเนื่องว่าเศรษฐกิจห่างจากสภาพปกติเพียงใด
 
-- **ระดับชาติ:** [มาตรวัดเศรษฐกิจชาติ](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) ครอบคลุมผู้รับธรรมนูญทั้งหมด ไม่ว่าจะเรียกตนว่าชาติหรือไม่
-- **ระดับภูมิภาค:** [มาตรวัดเศรษฐกิจภูมิภาค](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) ครอบคลุมหนึ่งภูมิภาคเทียบกับสภาพปกติของตน ผู้รับที่มีภูมิภาคเก็บมาตรวัดหนึ่งตัวต่อภูมิภาค
+- **ระดับชาติ:** [มาตรวัดเศรษฐกิจชาติ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) ครอบคลุมผู้รับธรรมนูญทั้งหมด ไม่ว่าจะเรียกตนว่าชาติหรือไม่
+- **ระดับภูมิภาค:** [มาตรวัดเศรษฐกิจภูมิภาค](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) ครอบคลุมหนึ่งภูมิภาคเทียบกับสภาพปกติของตน ผู้รับที่มีภูมิภาคเก็บมาตรวัดหนึ่งตัวต่อภูมิภาค
 
 จุดกำกับสามจุดเดียวกันกำหนดมาตราส่วนของทุกตัว
 

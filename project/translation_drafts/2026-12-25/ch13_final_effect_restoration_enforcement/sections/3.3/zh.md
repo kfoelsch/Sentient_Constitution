@@ -30,7 +30,7 @@
 
 - **受害者及其他受保护者：** 除非受害者选择公开身份，公告不得识别受害者或受保护的举报者、证人。
   - 选择须知情且不受当事对象、论坛或任何一方施压，后续发布时可撤回。
-  - 受害者无法决定时，由其独立代表依[最佳利益标准](definitions/development_family_care.md#defp31-best-interest-standard)为其最佳利益作决定。
+  - 受害者无法决定时，由其独立代表依[最佳利益标准](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard)为其最佳利益作决定。
   - 选择公开身份者以受害者身份具名。
 - **发展中的有感知者：** 不公开对发展中有感知者的违规认定。应公开对负责的成年人、机构或系统的公告。
 

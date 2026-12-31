@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - ماخذ: [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)۔
-- ساتھ پڑھیں: [Def.P2 Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice)۔
+- ساتھ پڑھیں: [Def.P2 Binding Stakeholder Choice](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice)۔
 
 </details>
 
@@ -21,11 +21,11 @@
 
 جہاں اہم اختلاف کے لیے پہلے سے مجاز نظام، ادارے یا محدود فیصلہ جاتی دائرے میں **متعلقہ فریقوں کا پابند انتخاب** ضروری ہو، عمل کو باب سوم کی درج ذیل تعریفوں کی پابندی کرنی چاہیے، جن میں عملی تفصیل اور O/M/A/C کی تقسیم موجود ہے۔
 
-- **منظم ترتیب، پہلے مقامی مشاورت، متنوع جانچ، دوبارہ کھولنا:** [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process)۔
-- **متعلقہ فریقوں کی نمائندگی اور وزن کی حدود:** [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) ([Chapter Nineteen §6.1 Entitlement and Eligibility](core_18.000_governance.md#61-entitlement-and-eligibility) میں بھی حوالہ ہے)۔
-- **متعلقہ فریقوں کے حقوق کے ٹکراؤ کا ضابطہ:** [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice) کو **دفعہ XXX-B** (*حقوق کے ٹکراؤ کا طریقہ اور بحالی کی ہم آہنگی*) اور [Chapter Two §12.1.5 Constitutional Collision Record](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) کے ساتھ پڑھیں۔
-- **ہنگامی استثنا:** [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) کو ان کے ساتھ پڑھیں۔
-  - [Stakeholder Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency)؛
-  - جہاں حاکم اختیار کی اجازت متعلق ہو وہاں [Constitutional Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency)؛
-  - [Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency)؛ اور
+- **منظم ترتیب، پہلے مقامی مشاورت، متنوع جانچ، دوبارہ کھولنا:** [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process)۔
+- **متعلقہ فریقوں کی نمائندگی اور وزن کی حدود:** [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) ([Chapter Nineteen §6.1 Entitlement and Eligibility](core_18.000_governance.md#61-entitlement-and-eligibility) میں بھی حوالہ ہے)۔
+- **متعلقہ فریقوں کے حقوق کے ٹکراؤ کا ضابطہ:** [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](definitions/subcore_03.participation_collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice) کو **دفعہ XXX-B** (*حقوق کے ٹکراؤ کا طریقہ اور بحالی کی ہم آہنگی*) اور [Chapter Two §12.1.5 Constitutional Collision Record](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) کے ساتھ پڑھیں۔
+- **ہنگامی استثنا:** [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) کو ان کے ساتھ پڑھیں۔
+  - [Stakeholder Emergency and Contingency](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency)؛
+  - جہاں حاکم اختیار کی اجازت متعلق ہو وہاں [Constitutional Emergency and Contingency](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency)؛
+  - [Emergency and Contingency](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s52-emergency-and-contingency)؛ اور
   - **باب شانزدہم §6** (*ہنگامی اقدامات اور تسلسل کا بار*)۔

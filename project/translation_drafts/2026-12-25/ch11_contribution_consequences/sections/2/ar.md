@@ -16,8 +16,8 @@
 
 - التمهيد:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): أركان هذا الفصل:
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يرى الواعي المساهم أن عمله الجيد يحظى بالتقدير؛
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): لا تحتسب المساهمة إلا بعد التحقق منها؛
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يرى الواعي المساهم أن عمله الجيد يحظى بالتقدير؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): لا تحتسب المساهمة إلا بعد التحقق منها؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما الفصل:
     - [الازدهار](core_00.000_preamble.md#flourishing): يشجع العمل الجيد دون السماح له بشراء الإعفاء من الضرر السابق؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): مكافأة المساهمة المتحقق منها تبني الأنظمة المشتركة التي يعتمد عليها الجميع؛

@@ -35,7 +35,7 @@
 
 [اہم نظام کا نگران](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) کا کردار طے کرتا ہے کہ کون نگران ہے۔ یہ حصہ اس کردار کے لیے نظام کی سطح کے امتحانات شامل کرتا ہے۔ فرائض کی سختی [نگرانی کی اہمیت کی سطحیں](#7-stewardship-criticality-levels) میں طے ہوتی ہے۔
 
-امتحانات متاثرہ نظام کا [نظام کی درجہ بندی کا ریکارڈ](definitions/system_certification.md#defc-s83-system-classification-record) استعمال کرتے ہیں، یعنی اس کا **اثر کا درجہ** ([نظام کا درجہ طے کرنا](subcore_08.010_system_classification.md#4-finding-the-system-class)) اور **انحصار کی اقسام** ([انحصار کی اقسام](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))۔ یہ نظام کے درجے کا الگ پیمانہ نہیں بناتے۔ ملکیت اور سلسلے کے قواعد [نظام کے درجوں سے تعلق](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) میں ہیں۔
+امتحانات متاثرہ نظام کا [نظام کی درجہ بندی کا ریکارڈ](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) استعمال کرتے ہیں، یعنی اس کا **اثر کا درجہ** ([نظام کا درجہ طے کرنا](subcore_08.010_system_classification.md#4-finding-the-system-class)) اور **انحصار کی اقسام** ([انحصار کی اقسام](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))۔ یہ نظام کے درجے کا الگ پیمانہ نہیں بناتے۔ ملکیت اور سلسلے کے قواعد [نظام کے درجوں سے تعلق](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) میں ہیں۔
 
 ان میں سے کوئی ایک درست ہو تو تنظیم **اہم نظام کی نگران** ہے:
 

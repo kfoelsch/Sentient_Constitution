@@ -12,7 +12,7 @@
 
 - পূর্বসূত্র:
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) কঠোর পর্যালোচনা;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) পদ্ধতিগত পরীক্ষা ২ এবং [প্রস্তাব প্রকাশের অখণ্ডতা](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) পদ্ধতিগত পরীক্ষা ২ এবং [প্রস্তাব প্রকাশের অখণ্ডতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [দ্বিতীয় অধ্যায় §16.7 অংশীজনের স্বার্থ প্রতিনিধিত্বের কর্তব্য](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (ব্যবস্থার প্রভাবে থাকা ব্যক্তিদের প্রতি সংরক্ষকদের কর্তব্য);
   - [বিংশ অধ্যায় §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (20.000 §4)বিষয়গত পরীক্ষা ১ ও তার সিদ্ধান্তকারী.
 - পরবর্তী সূত্র: [§10](#10-provisional-effect-rule) অস্থায়ী কার্যকারিতা; [§3.3](#33-recorded-effectiveness) কার্যকারিতার নথিভুক্তি.

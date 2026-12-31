@@ -78,10 +78,10 @@ Las flechas punteadas dentro del recuadro de puestos muestran un ciclo habitual 
 
 Todo acto materialmente vinculante tiene cuatro puestos funcionalmente distintos. El Capítulo Tres aporta sus significados canónicos; esta sección establece las reglas transversales de asignación e incompatibilidad:
 
-1. **[Puesto Iniciador](definitions/governance_architecture.md#defa-s32-initiating-seat)** — solicita, propone, opera, reclama o de otro modo inicia el acto.
-2. **[Puesto de Verificación o Autorización](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — contrasta las pruebas y la autoridad con la norma aplicable y verifica, autoriza, deniega o condiciona el acto.
-3. **[Puesto de Registro](definitions/governance_architecture.md#defa-s37-record-seat)** — asienta, versiona, custodia, conserva y publica el [Registro de Acto](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) de lo que determinó el Puesto de Verificación o Autorización.
-4. **[Puesto de Impugnación](definitions/governance_architecture.md#defa-s31-contest-seat)** — recibe y revisa una impugnación, ordena correcciones o límites cuando está autorizado y remite cualquier asunto fuera de su autoridad.
+1. **[Puesto Iniciador](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — solicita, propone, opera, reclama o de otro modo inicia el acto.
+2. **[Puesto de Verificación o Autorización](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — contrasta las pruebas y la autoridad con la norma aplicable y verifica, autoriza, deniega o condiciona el acto.
+3. **[Puesto de Registro](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — asienta, versiona, custodia, conserva y publica el [Registro de Acto](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) de lo que determinó el Puesto de Verificación o Autorización.
+4. **[Puesto de Impugnación](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — recibe y revisa una impugnación, ordena correcciones o límites cuando está autorizado y remite cualquier asunto fuera de su autoridad.
 
 Estos puestos se aplican por igual a custodios humanos y de IA. Si un sistema realiza un acto, lo aprueba y luego usa su propio registro como prueba, ocupa a la vez los puestos iniciador, verificador y registrador. Automatizar el proceso no hace independiente la comprobación.
 

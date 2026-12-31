@@ -15,9 +15,9 @@
 - 上流: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [第16章 §5.1 — 緊急措置と継続の立証負担](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [既定の暫定方針](core_02.020_interaction_interpretation.md#default-interim-posture).
 - 下流：指定実施文書におけるインシデント、封じ込め、公開、継続および事後審査のプロセス。
 - 併読:
-  - [適時性](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [一時的継続権限](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [適時性](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [一時的継続権限](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — 統治機関が侵害された場合の統治の継続](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*広域規模の侵害と最後の手段としての管理者*);
   - [S6-A §6 — 席目録 — プロセス上の役割類型と運用上の境界](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

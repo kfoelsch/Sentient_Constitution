@@ -12,4 +12,4 @@
 
 - **إظهارها في الميزانية:** تُظهر كل ميزانية مجموعة كل بند، مع سبب تصنيف كل بند ضمن الضروريات أو العمل المستمر. وكل بند بلا سبب يُعد قابلًا للتعديل.
 - **الحكم بحسب الأثر:** يُصنف البند بحسب ما يحدث إذا أُجل، لا بحسب اسمه أو من يتلقاه.
-- **التحقق:** يتحقق [مكتب التدقيق العام 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) من التصنيف مرة في كل [دورة تمويل](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle)، وينشر كل بند وجده في المجموعة الخطأ. تنقل الجمعية البند أو تجيب علنًا.
+- **التحقق:** يتحقق [مكتب التدقيق العام 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) من التصنيف مرة في كل [دورة تمويل](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle)، وينشر كل بند وجده في المجموعة الخطأ. تنقل الجمعية البند أو تجيب علنًا.

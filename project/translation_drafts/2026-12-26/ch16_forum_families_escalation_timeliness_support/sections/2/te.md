@@ -16,10 +16,10 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ అధ్యాయం వహించే అంశాలు:
-    - [పాల్గొనడం](definitions/apex_participation_leg.md#participation): సంవేదనశీల సత్తా సరైన నైపుణ్యం ఉన్న వేదికను చేరగలదు;
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): కఠిన ప్రశ్నలు వాటికి జవాబివ్వాల్సిన వేదికకు పంపబడతాయి;
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): సహాయం, పైస్థాయికి పంపడం వేదికల నిజాయితీ, సామర్థ్యాన్ని కాపాడతాయి;
-    - [సమయపాలన](definitions/apex_timeliness_leg.md#timeliness): గడువులు నిర్ణయాలు సకాలంలో వచ్చేలా చేస్తాయి;
+    - [పాల్గొనడం](definitions/subcore_03.apex_participation_leg.md#participation): సంవేదనశీల సత్తా సరైన నైపుణ్యం ఉన్న వేదికను చేరగలదు;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): కఠిన ప్రశ్నలు వాటికి జవాబివ్వాల్సిన వేదికకు పంపబడతాయి;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): సహాయం, పైస్థాయికి పంపడం వేదికల నిజాయితీ, సామర్థ్యాన్ని కాపాడతాయి;
+    - [సమయపాలన](definitions/subcore_03.apex_timeliness_leg.md#timeliness): గడువులు నిర్ణయాలు సకాలంలో వచ్చేలా చేస్తాయి;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ అధ్యాయం సేవించే రెండు లక్ష్యాలు:
     - [వర్ధిల్లడం](core_00.000_preamble.md#flourishing): సంవేదనశీల సత్తాలకు నమ్మదగిన నిర్ణయాలు లభిస్తాయి;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): కేసుల సంఖ్య, ప్రశ్నలు మారినా వేదికలు సామర్థ్యాన్ని నిలుపుతాయి;

@@ -16,10 +16,10 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): నాలుగు అంశాలూ వేదికలో కలుస్తాయి.
-    - [పాల్గొనడం](definitions/apex_participation_leg.md#participation): ప్రభావిత సంవేదనశీలుని మాట వినాలి;
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): నిర్ణయానికి ఎవరో జవాబు చెప్పాలి;
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): స్వతంత్ర సంస్థ చేసిన పనిని తనిఖీ చేస్తుంది;
-    - [సమయపాలన](definitions/apex_timeliness_leg.md#timeliness): మరీ ఆలస్యమైన పరిహారం పరిహారం కాదు;
+    - [పాల్గొనడం](definitions/subcore_03.apex_participation_leg.md#participation): ప్రభావిత సంవేదనశీలుని మాట వినాలి;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): నిర్ణయానికి ఎవరో జవాబు చెప్పాలి;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): స్వతంత్ర సంస్థ చేసిన పనిని తనిఖీ చేస్తుంది;
+    - [సమయపాలన](definitions/subcore_03.apex_timeliness_leg.md#timeliness): మరీ ఆలస్యమైన పరిహారం పరిహారం కాదు;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): [కొనసాగింపు](core_00.000_preamble.md#continuity), ఎందుకంటే పరిష్కరించని వివాదాలు సంవేదనశీలులు ఆధారపడే ఉమ్మడి వ్యవస్థలను క్షీణింపజేస్తాయి;
 - రెండో అధ్యాయం సూత్రాలు:
   - [§3.1 న్యాయం](core_02.000_values_principles.md#31-fairness): అన్నిటికంటే వేదిక న్యాయంగా ఉండాలి, లేకపోతే ఇవేవీ నిలవవు;

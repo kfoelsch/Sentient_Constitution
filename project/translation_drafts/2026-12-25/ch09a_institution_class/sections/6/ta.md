@@ -35,7 +35,7 @@
 
 யார் பொறுப்பாளர் என்பதை [முக்கிய அமைப்பின் பொறுப்பாளர்](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) பங்கு தீர்மானிக்கிறது. இப்பகுதி அந்தப் பங்கிற்கான அமைப்பளவுச் சோதனைகளைச் சேர்க்கிறது. கடமைகள் எவ்வளவு கடினம் என்பது [பொறுப்பாண்மையின் முக்கியத்துவ நிலைகள்](#7-stewardship-criticality-levels) இல் கூறப்படுகிறது.
 
-சோதனைகள் பாதிக்கப்பட்ட அமைப்பின் [அமைப்பு வகைப்பாட்டுப் பதிவு](definitions/system_certification.md#defc-s83-system-classification-record) ஐப் பயன்படுத்துகின்றன. அதன் **தாக்க வகுப்பும்** ([அமைப்பு வகுப்பைக் கண்டறிதல்](subcore_08.010_system_classification.md#4-finding-the-system-class)) **சார்பு வகைகளும்** ([சார்பு வகைகள்](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)) இதில் அடங்கும். அவை தனியான அமைப்பு வகுப்பு அளவுகோலை உருவாக்குவதில்லை. உரிமை மற்றும் சங்கிலி விதிகள் [அமைப்பு வகுப்புகளுடனான தொடர்பு](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) இல் உள்ளன.
+சோதனைகள் பாதிக்கப்பட்ட அமைப்பின் [அமைப்பு வகைப்பாட்டுப் பதிவு](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) ஐப் பயன்படுத்துகின்றன. அதன் **தாக்க வகுப்பும்** ([அமைப்பு வகுப்பைக் கண்டறிதல்](subcore_08.010_system_classification.md#4-finding-the-system-class)) **சார்பு வகைகளும்** ([சார்பு வகைகள்](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)) இதில் அடங்கும். அவை தனியான அமைப்பு வகுப்பு அளவுகோலை உருவாக்குவதில்லை. உரிமை மற்றும் சங்கிலி விதிகள் [அமைப்பு வகுப்புகளுடனான தொடர்பு](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) இல் உள்ளன.
 
 பின்வருவனவற்றில் ஏதேனும் ஒன்று உண்மையானால் அமைப்பு **முக்கிய அமைப்பின் பொறுப்பாளர்** ஆகும்:
 

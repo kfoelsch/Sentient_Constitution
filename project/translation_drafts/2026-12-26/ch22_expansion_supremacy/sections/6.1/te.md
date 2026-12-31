@@ -12,7 +12,7 @@
 
 - ఎగువ సూచనలు: [§6](#6-disputes-involving-external-legal-orders) బాహ్య వివాదాల చట్రం.
 - దిగువ సూచనలు: బాహ్య ప్రక్రియ నెమ్మదిగా లేదా అసమర్థంగా ఉన్నప్పుడు [§6.2](#62-preserved-internal-review-pathways).
-- ఇవితో చదవాలి: రికార్డు పరిరక్షణకు వర్తించే [ఉపకేంద్రాలు 3-A నుంచి 3-C](subcore_03.010_definition_structure.md), [ఆధారాల పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation), [అధ్యాయం నాలుగు](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) లోని సత్యం, ఆడిట్ సామర్థ్య బాధ్యతలు.
+- ఇవితో చదవాలి: రికార్డు పరిరక్షణకు వర్తించే [ఉపకేంద్రాలు 3-A నుంచి 3-C](subcore_03.010_definition_structure.md), [ఆధారాల పరిరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), [అధ్యాయం నాలుగు](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) లోని సత్యం, ఆడిట్ సామర్థ్య బాధ్యతలు.
 </details>
 
 <br>

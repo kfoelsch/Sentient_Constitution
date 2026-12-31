@@ -27,9 +27,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): या फाइलने समाविष्ट केलेले भाग:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): गंभीर गैरवर्तन भरपाई होईपर्यंत पायाभूत आवाज रोखू शकते;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): आवाजेवरील प्रत्येक निर्बंध वैयक्तिक आणि आढावायोग्य आहे;
-    - [Participation](definitions/apex_participation_leg.md#participation): प्रत्येक निवासी संवेदनक्षम जीव पायाभूत प्रश्नांवर समान वजनाने मतदान करतो;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): गंभीर गैरवर्तन भरपाई होईपर्यंत पायाभूत आवाज रोखू शकते;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): आवाजेवरील प्रत्येक निर्बंध वैयक्तिक आणि आढावायोग्य आहे;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): प्रत्येक निवासी संवेदनक्षम जीव पायाभूत प्रश्नांवर समान वजनाने मतदान करतो;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांसाठी आहे:
     - [Flourishing](core_00.000_preamble.md#flourishing): जीवांना ज्या नियमांत ते राहतात त्यांत खरा सहभाग आहे;
     - [Continuity](core_00.000_preamble.md#continuity): सत्ताधाऱ्यांना रोवण्यासाठी मतदारसंघ पुन्हा घडवता येत नाही;

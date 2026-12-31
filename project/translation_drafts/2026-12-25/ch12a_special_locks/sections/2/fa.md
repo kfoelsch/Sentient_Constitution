@@ -25,9 +25,9 @@
 
 - پیشگفتار:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این پرونده حمل می‌کند.
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر قفل فقط به یافته نقض تأییدشده متصل می‌شود و آنچه رفعش می‌کند نام می‌برد؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): هر قفل بیرون از نهادی که سلامت آن را حفظ می‌کند بازبینی می‌شود؛
-    - [مشارکت](definitions/apex_participation_leg.md#participation): هیچ قفلی سخن گفتن، شنیده شدن یا مسیرهای اعتراض و جبران را قطع نمی‌کند؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر قفل فقط به یافته نقض تأییدشده متصل می‌شود و آنچه رفعش می‌کند نام می‌برد؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): هر قفل بیرون از نهادی که سلامت آن را حفظ می‌کند بازبینی می‌شود؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): هیچ قفلی سخن گفتن، شنیده شدن یا مسیرهای اعتراض و جبران را قطع نمی‌کند؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این پرونده در خدمت آن‌هاست.
     - [شکوفایی](core_00.000_preamble.md#flourishing): وابستگان، ذی‌نفعان و عموم از تکرار همان آسیب حفاظت می‌شوند؛
     - [تداوم](core_00.000_preamble.md#continuity): مجامع، گواهی و دستورهای انحلال با تغییر نام یا نماینده دور زده نمی‌شوند؛

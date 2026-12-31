@@ -21,9 +21,9 @@ P등급에는 사적 단위와 일반 공동체 활동이라는 두 전형적 �
       - 사용이 통상적이고 방해하지 않음
       - 사소하지 않은 외부 위험·부담·의존을 도입하지 않음
       - 사적 경계를 중대하게 넘지 않음
-- **일반 공동체 양상:** 주고, 만들고, 가르치고, 돌보고, 접대하거나 나누는 집단으로, 누구도 받도록 요구받지 않고 필요한 것에 대한 누구의 접근도 통제하지 않으며 활동이 [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준선 아래인 경우(새로 도착한 난민에게 이불을 주는 바느질 모임)
+- **일반 공동체 양상:** 주고, 만들고, 가르치고, 돌보고, 접대하거나 나누는 집단으로, 누구도 받도록 요구받지 않고 필요한 것에 대한 누구의 접근도 통제하지 않으며 활동이 [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준선 아래인 경우(새로 도착한 난민에게 이불을 주는 바느질 모임)
 
 억제 범위는 양상에 따라 다르다:
 
 - **사적 단위:** 억제는 정보 및 행동 차원을 포함하여 출력, 데이터 또는 효과가 더 넓은 시스템으로 간접 전파되지 않게 함
-- **일반 공동체 활동:** [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준선 아래인 활동에는 그 억제 시험을 적용하지 않음
+- **일반 공동체 활동:** [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준선 아래인 활동에는 그 억제 시험을 적용하지 않음

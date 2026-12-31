@@ -17,9 +17,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義（O · M · A · C）</span></strong></summary>
 
-- [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [地位ロック](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
-- [暫定保留](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
+- [手続的公正](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [地位ロック](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) · [O](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) · [M](definitions/subcore_03.accountability_standing.md#standing-lock-a) · [A](definitions/subcore_03.accountability_standing.md#standing-lock-a) · [C](definitions/subcore_03.accountability_standing.md#standing-lock-c)
+- [暫定保留](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-c)
 
 </details>
 
@@ -29,9 +29,9 @@
 
 地位制限（地位ロック）は確認済みの違反に限って生じる。確認済みの違反、懲戒を伴わない能力変更、または暫定的保護保留のいずれによる場合でも、ゲート付き経路へのアクセスが実質的に制限、限定または一時保留されるときは、次の審査規則が適用される。
 
-- **確認済み違反後の地位ロック：**違反認定の確認後の[地位ロック](definitions/standing.md#defa311-standing-lock)（[Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks)（*違反と地位ロック*））。
+- **確認済み違反後の地位ロック：**違反認定の確認後の[地位ロック](definitions/subcore_03.accountability_standing.md#defa311-standing-lock)（[Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks)（*違反と地位ロック*））。
 - **懲戒を伴わない能力変更：**再試験に不合格となった後、または職務に関連する能力の変化が確認された後に、資格認定が制限または撤回される場合で、違法行為が関与しないもの（[Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility)（*貢献、能力基準、ゲート付き経路の適格性*）；[第11章 §3.2 能力基準と資格認定](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)）。
-- **一時的な暫定保護：**案件がまだ係属中で、何も確認されていない段階の一時的保護制限（[第16章 §4 暫定的保護](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)）。特定の知覚存在によるゲート付き経路の利用については、[第16章 §4 特定の知覚存在の経路に対する暫定保留](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)に基づく[暫定保留](definitions/accountability_and_redress.md#defa-s113-interim-hold)を意味する。
+- **一時的な暫定保護：**案件がまだ係属中で、何も確認されていない段階の一時的保護制限（[第16章 §4 暫定的保護](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)）。特定の知覚存在によるゲート付き経路の利用については、[第16章 §4 特定の知覚存在の経路に対する暫定保留](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)に基づく[暫定保留](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)を意味する。
 
 いずれの場合も、制度は[**最小制約・期限付き・審査可能な制約の原則**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)を適用し、次を行わなければならない。
 

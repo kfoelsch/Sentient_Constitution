@@ -19,10 +19,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [이해관계자 가중치](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) · [O](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) · [M](definitions/collective_choice_and_association.md#stakeholder-weight-a) · [A](definitions/collective_choice_and_association.md#stakeholder-weight-a) · [C](definitions/collective_choice_and_association.md#stakeholder-weight-c)
-- [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [시스템 포획](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [이해관계자 가중치](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-weight-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-weight-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-weight-c)
+- [절차적 공정성](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [다툴 수 있음](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [시스템 포획](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 
@@ -33,8 +33,8 @@
 이 조항은 참여 가중치의 범위와 그 제약, 형식적 참여의 금지를 정합니다.
 
 - **범위:** **제X-B조**(*거버넌스 참여와 투표 자격*)와 함께 적용됩니다. 이 조항의 가중치 규칙은:
-  - **[이해관계자 가중치](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)**가 적용 규칙인 경우에 적용됩니다. 즉, **관련 시스템, 기관 또는 한정된 의사결정 영역**에 이미 권한이 부여된 **[거버넌스](definitions/governance_architecture.md#defa-s43-governance) 구조, 규칙, 권한 배분 및 절차** 안에서 권리에 실질적 영향을 미치는 결정에 적용됩니다.
-  - [**기초 헌법 선택**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)에 대해 영향·의존·이해관계 비례 **투표 가중치**를 **허용하지 않는다**(**Article X-B** (*통치 참여 및 투표 자격*); [**20 §6.1 권리 및 자격**](core_18.000_governance.md#61-entitlement-and-eligibility)).
+  - **[이해관계자 가중치](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight)**가 적용 규칙인 경우에 적용됩니다. 즉, **관련 시스템, 기관 또는 한정된 의사결정 영역**에 이미 권한이 부여된 **[거버넌스](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) 구조, 규칙, 권한 배분 및 절차** 안에서 권리에 실질적 영향을 미치는 결정에 적용됩니다.
+  - [**기초 헌법 선택**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)에 대해 영향·의존·이해관계 비례 **투표 가중치**를 **허용하지 않는다**(**Article X-B** (*통치 참여 및 투표 자격*); [**20 §6.1 권리 및 자격**](core_18.000_governance.md#61-entitlement-and-eligibility)).
 - **가중 참여의 제약:** 참여 가중치는 다음을 고려할 수 있습니다.
   - 영향;
   - 의존성;

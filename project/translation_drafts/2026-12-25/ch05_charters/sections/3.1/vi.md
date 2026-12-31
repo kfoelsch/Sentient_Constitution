@@ -7,11 +7,11 @@
 
 #### 3.1 Ai phải xuất bản
 
-Hệ thống Cấp L trở lên phải xuất bản và duy trì [Điều lệ hệ thống](definitions/systems_institutions_charters.md#defc-s911-system-charter). Tổ chức Cấp L trở lên phải xuất bản và duy trì một trong những tổ chức phù hợp với Hệ thống mà nó chạy:
+Hệ thống Cấp L trở lên phải xuất bản và duy trì [Điều lệ hệ thống](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter). Tổ chức Cấp L trở lên phải xuất bản và duy trì một trong những tổ chức phù hợp với Hệ thống mà nó chạy:
 
 | Những gì Tổ chức vận hành, quản lý hoặc kiểm soát vật chất | Những gì nó xuất bản |
 | --- | --- |
-| Chính xác là một Hệ thống cần có Điều lệ Hệ thống | Điều lệ hệ thống đó và không có tài liệu thứ hai. Nó đặt tên cho Tổ chức là người quản lý và phục vụ như là [Điều lệ tổ chức](definitions/systems_institutions_charters.md#defc-s96-institutional-charter): một tài liệu bao gồm cả hai. |
+| Chính xác là một Hệ thống cần có Điều lệ Hệ thống | Điều lệ hệ thống đó và không có tài liệu thứ hai. Nó đặt tên cho Tổ chức là người quản lý và phục vụ như là [Điều lệ tổ chức](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter): một tài liệu bao gồm cả hai. |
 | Nhiều hơn một hệ thống như vậy | Điều lệ tổ chức. Nó bao gồm mọi Điều lệ Hệ thống có hiệu lực đối với các Hệ thống đó và nêu rõ lý do Tổ chức vận hành các Hệ thống cụ thể đó ([§5 Những điều lệ về hệ thống và thể chế phải nêu rõ](#5-what-system-and-institutional-charters-must-state)). |
 | Không có hệ thống như vậy | Điều lệ của Tổ chức nêu rõ các mục riêng của Tổ chức từ [§5 Những điều lệ về hệ thống và thể chế phải nêu rõ](#5-what-system-and-institutional-charters-must-state) và không có Điều lệ hệ thống nào để đưa vào. |
 

@@ -25,9 +25,9 @@
 
 - บทนำ:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): หลักที่ไฟล์นี้ครอบคลุม:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): สถาบันรับผิดชอบต่อที่นั่งที่ตนควบคุมไม่ได้
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): คณะพิจารณาอิสระนำและตรวจสอบแต่ละส่วนของการทบทวน
-    - [Participation](definitions/apex_participation_leg.md#participation): สมาชิก คนงาน ผู้ใช้ และชุมชนที่ได้รับผลกระทบส่งหลักฐานโดยไม่เปิดเผยชื่อได้เมื่อจำเป็น
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): สถาบันรับผิดชอบต่อที่นั่งที่ตนควบคุมไม่ได้
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): คณะพิจารณาอิสระนำและตรวจสอบแต่ละส่วนของการทบทวน
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): สมาชิก คนงาน ผู้ใช้ และชุมชนที่ได้รับผลกระทบส่งหลักฐานโดยไม่เปิดเผยชื่อได้เมื่อจำเป็น
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่ไฟล์นี้รับใช้
     - [Flourishing](core_00.000_preamble.md#flourishing): ผู้มีความรู้สึกนึกคิดพึ่งพาสถานะรับรองของสถาบันได้
     - [Continuity](core_00.000_preamble.md#continuity): พบและแก้ไขข้อบกพร่องก่อนลามไปยังระบบของสถาบัน

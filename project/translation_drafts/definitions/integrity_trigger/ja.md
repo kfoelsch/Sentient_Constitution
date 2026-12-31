@@ -11,12 +11,12 @@ AI支援翻訳の草稿、未レビュー。英語の出典: `definitions/govern
   - [サブコア4-B §5 トリガーが不正行為となる場合](../../../../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
   - **CI-6.210** (*利益相反の完全性、乗っ取り防止、腐敗防止*); および
   - **CJS-3.110 §6** (*完全性の保証およびレジリエンス運用*).
-- クラスター構成要素: [ガバナンス構造、分権化、集中](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- クラスター構成要素: [ガバナンス構造、分権化、集中](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - 併読項目:
-  - [利害関係者](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party)、
-  - [独立性](../../../../z_subcore_definitions/governance_architecture.md#independence)、
-  - [システムの乗っ取り](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture)、および
-  - [乗っ取り防止](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s101-anti-capture).
+  - [利害関係者](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)、
+  - [独立性](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#independence)、
+  - [システムの乗っ取り](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture)、および
+  - [乗っ取り防止](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture).
 - 層: 前文§3.2に基づき、[憲法契約層(CCL)とステークホルダー・システム参加(SSP)](../../../../core_00.000_preamble.md#32-governance-layers)の双方に適用。
 </details>
 
@@ -29,11 +29,11 @@ AI支援翻訳の草稿、未レビュー。英語の出典: `definitions/govern
     - **抗弁にならないもの:** トリガーは、違反が検証されたとの認定でも、不正行為の指定でもない。
   - **対象外:** トリガーは、違反の検証済み認定、違反の恒久記録、または反憲法的不正行為の指定ではない。決定への不服、根拠の示されない苦情、または苦情の件数だけでは、それ自体トリガーにならない。
   - **依存関係:**
-    - [利害関係者](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party)
-    - [独立性](../../../../z_subcore_definitions/governance_architecture.md#independence)
+    - [利害関係者](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
+    - [独立性](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#independence)
 <a id="integrity-trigger-a"></a>
 - **測定と評価**
-  - **主な測定:** [説明責任の測定ファミリー](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability)と[監督の測定ファミリー](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)を併用し、トリガーが認識・記録され、独立した立場から調査されたかを検証する。
+  - **主な測定:** [説明責任の測定ファミリー](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability)と[監督の測定ファミリー](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)を併用し、トリガーが認識・記録され、独立した立場から調査されたかを検証する。
     **主な評価:** 次を評価する:
     1. 報告または兆候が適切なカテゴリーに分類され、明示された根拠が記録されたか;
     2. 関係する者から独立した立場、または完全性フォーラムが調査したか; および

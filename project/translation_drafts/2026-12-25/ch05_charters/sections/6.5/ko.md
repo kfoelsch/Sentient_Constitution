@@ -21,7 +21,7 @@
 
   - 목적은 대상, 청구인, 이의 제기자가 압박할 수 없고 그들을 편들지 않으며 기록을 안전하고 이의 제기 가능하게 보존하는 기관이 자리를 맡는 것이다.
 
-  - 그 기관은 이들의 실질 지배선 밖에 있어야 하고 같은 기록의 두 자리를 맡거나 상호·순환 겸임을 해서는 안 된다. 기록과 감사 추적을 보존하고 이의를 접수 당일 전달하며 수수료를 받지 않고 자금 제공자와 운영자를 공개한다. [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)
+  - 그 기관은 이들의 실질 지배선 밖에 있어야 하고 같은 기록의 두 자리를 맡거나 상호·순환 겸임을 해서는 안 된다. 기록과 감사 추적을 보존하고 이의를 접수 당일 전달하며 수수료를 받지 않고 자금 제공자와 운영자를 공개한다. [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 
   - **공석:** 실제 공석은 이 항목이 아니라 [§6.7](#67-gaps-in-the-map-for-operator-standing-records)에 따라 처리한다.
 

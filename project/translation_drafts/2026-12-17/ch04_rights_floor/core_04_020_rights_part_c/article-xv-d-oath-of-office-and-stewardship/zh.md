@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [运营方](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [运营方](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 本款将所有公职及对他人负责的受托角色与宪法相连，不与个人、所有者、政党、派系或政府相连。
 
 - 谁及何时：每位公职者，包括论坛或独立机构席位，须在行动前宣誓或确认维护宪法并忠实履职。
-- 执法权者，包括受委托执行约束命令、调查、锁定、拘留、看管或使用力量者，须在首次使用前宣誓。 [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- 受托者须在履职前宣誓，包括各类机构中由工人、成员、用户或社区选出的代表，C级及以上机构的主要角色持有者，以及依8-A对A、B、C级系统有重大权力的受托者。 [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- 执法权者，包括受委托执行约束命令、调查、锁定、拘留、看管或使用力量者，须在首次使用前宣誓。 [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- 受托者须在履职前宣誓，包括各类机构中由工人、成员、用户或社区选出的代表，C级及以上机构的主要角色持有者，以及依8-A对A、B、C级系统有重大权力的受托者。 [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - 须作两种誓言者应同时作出。
 - 宣誓前无职位、权力或角色。此前行为不约束任何人，以其名义施加的力量和限制须立即撤销。行为者和许可者均违规，善意依赖者受通常权力规则保护。
 
@@ -44,6 +44,6 @@
 - 代表还须承诺代表其选民利益，而非自己、所有者或派系利益。
 
 - 执法者承诺尊重每个受影响存在的权利，包括XI-D的沉默权，并依2 §12.1.5使用最少有效力量和限制。 [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- 无感知系统不能宣誓。指挥其执法的存在和部署它的运营方均已宣誓，并对其行为负责。 [运营方](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- 无感知系统不能宣誓。指挥其执法的存在和部署它的运营方均已宣誓，并对其行为负责。 [运营方](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 有感知AI受托者与其他人一样宣誓。无感知系统不宣誓，指挥者和运营方负责。

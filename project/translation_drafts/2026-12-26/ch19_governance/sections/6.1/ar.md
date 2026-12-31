@@ -14,7 +14,7 @@
 - المصب: المشاركة في الحكم والصفة في
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)،
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)؛ وآلية الاختيار الدستوري التأسيسي وأصحاب المصلحة في
-  - [Chapter Three — Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) وما يتصل به من
+  - [Chapter Three — Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) وما يتصل به من
   - مداخل [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) بوصفها مسارات النص النافذ؛
   - **الفصل الرابع عشر** (*سوء السلوك المناهض للدستور*) بشأن **التوصيف النهائي لسوء السلوك المناهض للدستور (ACMD)** في النتائج المؤهلة **لخانة محور المخالفات 7 أو 8 أو 9** وضمانات الإجراءات الواجبة المتصلة بشرط **سوء السلوك المناهض للدستور — جبر الضرر شرط مسبق** في هذا القسم.
 - يُقرأ مع:

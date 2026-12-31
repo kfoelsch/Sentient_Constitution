@@ -16,16 +16,16 @@
   - [§7.1](core_02.000_values_principles.md#71-limitation-discipline)
   - [§12.1.1](core_02.020_interaction_interpretation.md#1211-necessity)
 - తరువాత: అనుచ్ఛేదం XII-B · అనుచ్ఛేదం III-C · అనుచ్ఛేదం XXVII-E · అనుచ్ఛేదం XIV · అనుచ్ఛేదం XXVIII
-- దీనితో చదవండి: సభ · [బహిరంగ మరియు ఉమ్మడి స్థలాలు](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
+- దీనితో చదవండి: సభ · [బహిరంగ మరియు ఉమ్మడి స్థలాలు](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [సభ](definitions/collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/collective_choice_and_association.md#assembly-constitutional-c)
-- [బహిరంగ మరియు ఉమ్మడి స్థలాలు](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/collective_choice_and_association.md#public-and-shared-spaces-c)
-- [అవసరం](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [అనుపాతం](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [సభ](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-c)
+- [బహిరంగ మరియు ఉమ్మడి స్థలాలు](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-c)
+- [అవసరం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [అనుపాతం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -44,7 +44,7 @@
     - **ఆర్టికల్ XII-B** (*సంఘంలో బలవంతపు విధింపు నిషేధం మరియు సమ్మతి*)కు అనుగుణమైన సమన్వయ చర్య.
   - సబ్‌స్ట్రేట్ కారణంగా సమావేశాన్ని నిరాకరించడం, లేదా నిరాకరణకు ప్రత్యామ్నాయంగా పనిచేసే కేటాయింపు లేదా రన్‌టైమ్ ప్రవేశ-నిరోధ విధానాలు అననుసరణగా పరిగణించబడతాయి.
 
-ఈ హక్కు బహిరంగ, ఉమ్మడి, తెరచిన లేదా ఆధారపడేలా చేసే, వ్యక్తిగత లేదా మూసిన స్థలాల్లో బహిరంగ మరియు ఉమ్మడి స్థలాల ప్రకారం అమలవుతుంది. [బహిరంగ మరియు ఉమ్మడి స్థలాలు](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
+ఈ హక్కు బహిరంగ, ఉమ్మడి, తెరచిన లేదా ఆధారపడేలా చేసే, వ్యక్తిగత లేదా మూసిన స్థలాల్లో బహిరంగ మరియు ఉమ్మడి స్థలాల ప్రకారం అమలవుతుంది. [బహిరంగ మరియు ఉమ్మడి స్థలాలు](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**భిన్నాభిప్రాయం, శాంతియుత నిరసన కనిష్ఠ ప్రమాణం:** ఒంటరిగా లేదా కలసి, భౌతిక ప్రదేశాల్లో, డిజిటల్ మరియు నెట్‌వర్క్ ప్రదేశాల్లో, ఉమ్మడి కంప్యూటింగ్, రన్‌టైమ్ వాతావరణాల్లో భిన్నాభిప్రాయం చెప్పడం, శాంతియుతంగా నిరసించడం అన్ని సంవేదనశీలుల హక్కు. **స్వేచ్ఛ (పరిమిత కర్తృత్వం)** [అధ్యాయం రెండు §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
   - <a id="xi-d-what-dissent-includes"></a>అసమ్మతిలో సంస్థ, అధికారం, నిర్వాహకుడు లేదా సంరక్షకుడు, విధానం, నిర్ణయం, వ్యవస్థ లేదా వేదిక తీర్పు లేదా రాజ్యాంగంపైనే విభేదించడం, విమర్శ, అభ్యంతరం, వ్యతిరేకంగా సంఘటితం చేయడం, మార్పు ప్రచారం ఉంటాయి. అధ్యాయం ఇరవై ఒకటి ప్రకారం సవరణ వాదన కూడా ఉంటుంది.

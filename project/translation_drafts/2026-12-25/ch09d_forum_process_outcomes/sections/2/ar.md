@@ -26,10 +26,10 @@
 
 - التمهيد:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الركائز التي يحملها الملف:
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يستطيع الكائنون الواعيون المتأثرون بالمؤسسة إثارة المخاوف والطعن في اعتمادها؛
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يقرر محفل لا تتحكم فيه المؤسسة وينشر أسبابه في سجل الاعتماد المؤسسي؛
-    - [الإشراف](definitions/apex_oversight_leg.md#oversight): لا تختار المؤسسة مراجعها قط؛
-    - [الالتزام بالوقت](definitions/apex_timeliness_leg.md#timeliness): تنتهي المراجعة ضمن المهل المحددة؛
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يستطيع الكائنون الواعيون المتأثرون بالمؤسسة إثارة المخاوف والطعن في اعتمادها؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يقرر محفل لا تتحكم فيه المؤسسة وينشر أسبابه في سجل الاعتماد المؤسسي؛
+    - [الإشراف](definitions/subcore_03.apex_oversight_leg.md#oversight): لا تختار المؤسسة مراجعها قط؛
+    - [الالتزام بالوقت](definitions/subcore_03.apex_timeliness_leg.md#timeliness): تنتهي المراجعة ضمن المهل المحددة؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): يستطيع الكائنون الواعيون الوثوق بمؤسسة معتمدة؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تمنع المراجعة المستقلة المؤسسات الخاضعة للاستحواذ من حيازة سلطة مشتركة؛

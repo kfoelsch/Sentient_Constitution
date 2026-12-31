@@ -57,8 +57,8 @@
 
 இறுதி ACMD க்குப் பின்வருவன தேவை.
 
-- [உயர்ந்தபட்ச ஆய்வு](definitions/materiality_and_scrutiny.md#highest-scrutiny) இன் கீழ் ஆய்வு,
-- [ஆதாரப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation),
+- [உயர்ந்தபட்ச ஆய்வு](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny) இன் கீழ் ஆய்வு,
+- [ஆதாரப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation),
 - வெளியிடப்பட்ட திருத்தக் கட்டுப்பாடுகள்,
 - உறுதிப்படுத்தப்பட்டால் அளவான தடைகள் அல்லது சீரமைப்பு, மற்றும்
 - பத்தாம் அத்தியாயத்தின் அதற்கேற்ற நிலை விளைவுகள்.

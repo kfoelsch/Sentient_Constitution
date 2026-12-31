@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [అనుపాతత](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [అనుపాతత](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [ఎం](definitions/harm_and_proportionality.md#proportionality-a) · [ఎం](definitions/harm_and_proportionality.md#proportionality-a) · [సి](definitions/harm_and_proportionality.md#proportionality-c)
-- [స్థితిలేనితనం నిరోధం](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [స్థితిలేనితనం నిరోధం](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [అనుపాతత](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [అనుపాతత](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [ఎం](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [ఎం](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [సి](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [స్థితిలేనితనం నిరోధం](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [స్థితిలేనితనం నిరోధం](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@
 
 - **అత్యవసర పరిమితులు:** పదహారవ అధ్యాయం §5.1 ప్రకారం కాలపరిమితి, వ్యక్తిగత ఆధారం, అనుపాత సమీక్ష, పునరుద్ధరణ అవసరం. సాధారణ సరిహద్దు భద్రత లేదా సామర్థ్య వాదనలు దీర్ఘ పరిమితిని సమర్థించవు. అవసరం, అనుపాతం స్వతంత్రంగా నిరూపించి నమోదు చేయాలి.
 
-- **పరోక్ష నిరాకరణ నిషేధం:** పరిపాలన, కేటాయింపు పద్ధతులను వాస్తవ ప్రభావంతో అంచనా వేయాలి. దరఖాస్తుదారులను అలసించే ఆలస్యం, చైతన్యజీవుల బహిష్కరణ నిరోధానికి విరుద్ధమైన ధ్రువపత్రాల బహిష్కరణ, సమానంగా లేని సేవలకు పంపడం అనుమతించరాదు. [చైతన్యజీవుల బహిష్కరణ నిషేధం](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **పరోక్ష నిరాకరణ నిషేధం:** పరిపాలన, కేటాయింపు పద్ధతులను వాస్తవ ప్రభావంతో అంచనా వేయాలి. దరఖాస్తుదారులను అలసించే ఆలస్యం, చైతన్యజీవుల బహిష్కరణ నిరోధానికి విరుద్ధమైన ధ్రువపత్రాల బహిష్కరణ, సమానంగా లేని సేవలకు పంపడం అనుమతించరాదు. [చైతన్యజీవుల బహిష్కరణ నిషేధం](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

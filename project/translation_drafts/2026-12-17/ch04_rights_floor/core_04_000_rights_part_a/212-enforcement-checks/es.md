@@ -6,7 +6,7 @@
 El cumplimiento depende de controles reales, no solo de reglas escritas:
 
 - **Comprobar que los sistemas funcionan**
-  - **Los sistemas se verifican antes de entrar en servicio:** [Certificación de Alineación del Sistema](definitions/system_certification.md#defc-s81-system-alignment-certification) y el [Subnúcleo 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) garantizan que los sistemas con un impacto materialmente significativo cumplan realmente las reglas antes de que alguien dependa de ellos a gran escala.
+  - **Los sistemas se verifican antes de entrar en servicio:** [Certificación de Alineación del Sistema](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) y el [Subnúcleo 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) garantizan que los sistemas con un impacto materialmente significativo cumplan realmente las reglas antes de que alguien dependa de ellos a gran escala.
   - **Se pueden impugnar y auditar los sistemas poco fiables:** el **Artículo XVII** (*Derecho a sistemas fiables y dignos de confianza*) da a los sintientes el derecho a impugnar y auditar los sistemas que les afectan.
 - **Impugnar decisiones y mantener abierto el acceso**
   - **Los sintientes pueden cuestionar las decisiones de certificación:** los Capítulos Ocho a Diez también ofrecen vías para impugnar el Registro de Certificación del Sistema, exigir revisiones de las partes interesadas y de accesibilidad, mantener la secuencia de supervisión y cuestionar decisiones de alineación que no se sostengan.

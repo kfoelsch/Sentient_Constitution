@@ -22,11 +22,11 @@
   - Penyaluran topik (bacaan pendamping wajib): [Bab Dua Belas §4.5 Kunci Khusus](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*penyaluran kunci jalur terbatas Pertanyaan 3 untuk pembanjiran jalur keberatan atau infosfer, hanya kunci umum*).
   - Baca bersama:
     - **Infosfer dan integritas:**
-      - [Infosfer](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [Integritas Epistemik](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [Infosfer](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [Integritas Epistemik](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **Kebenaran, transparansi, dan definisi:**
-      - [Kebenaran (Kendala Konstitusional)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), dan
-      - [Transparansi](definitions/transparency_and_audit.md#defo17-transparency) in
+      - [Kebenaran (Kendala Konstitusional)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), dan
+      - [Transparansi](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) in
       - **Bab Tiga**.
 - **Konteks hak dan pelaksanaan:**
   - Hak dan verifikasi: [Pasal XI-B: Ekspresi Biasa](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) dan [Pasal XVIII: Audit, Transparansi, dan Verifikasi Independen](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) dalam **Bab Empat**. Keduanya menyediakan Lantai Hak dan disiplin verifikasi tanpa memindahkan tinjauan penetapan.
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi (O · M · A · C)</span></strong></summary>
 
-- [Integritas Epistemik](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [Infosfer](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [Kebenaran (Kendala Konstitusional)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [Transparansi](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Integritas Epistemik](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [Infosfer](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [Kebenaran (Kendala Konstitusional)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Transparansi](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@ Cara tersebut tercakup bila membebani jalur **infosfer** berikut:
 Perilaku tercakup hanya bila memiliki salah satu dampak material berikut:
 
 - **Integritas dan kejelasan:**
-  - Merusak kondisi [**Integritas Epistemik**](definitions/truth_and_publication.md#defo21-epistemic-integrity) atau [**Kebenaran**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint).
+  - Merusak kondisi [**Integritas Epistemik**](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) atau [**Kebenaran**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint).
   - Menenggelamkan kejelasan yang relevan bagi keputusan di bawah volume atau kekaburan.
 - **Keberatan dan koreksi:**
   - Menggagalkan kemampuan praktis menggugat klaim material pada skala populasi.
@@ -83,7 +83,7 @@ Berikut contoh cara dalam cakupan yang tidak terbatas pada daftar ini:
 - **Spam, pembanjiran, dan penggantian:**
   - Diskursus sintetis atau spam yang dirancang menguras kapasitas moderasi manusia, pemeriksaan fakta, atau audit.
   - Membanjiri saluran pemberitahuan tata kelola, publikasi konstitusional, atau komunikasi Lantai Hak.
-  - Mengganti kejelasan yang relevan bagi keputusan dengan volume, format, atau perebutan perhatian dengan cara yang menggagalkan kewajiban [**Transparansi**](definitions/transparency_and_audit.md#defo17-transparency) secara material.
+  - Mengganti kejelasan yang relevan bagi keputusan dengan volume, format, atau perebutan perhatian dengan cara yang menggagalkan kewajiban [**Transparansi**](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) secara material.
 
 **Pengecualian.** Subbagian ini **tidak** memperlakukan hal berikut sebagai pembanjiran zona infosfer:
 

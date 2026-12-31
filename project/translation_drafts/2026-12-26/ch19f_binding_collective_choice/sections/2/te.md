@@ -25,9 +25,9 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైలు మోసే అంశాలు:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ప్రతి బంధన ఎంపికకు తనిఖీ చేయగల రికార్డు ఉంటుంది,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ఫలితాలు స్వతంత్ర తనిఖీకి అందుబాటులో ఉంటాయి,
-    - [Participation](definitions/apex_participation_leg.md#participation): బంధన ఎంపికకు ముందు ప్రభావితులను వింటారు,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి బంధన ఎంపికకు తనిఖీ చేయగల రికార్డు ఉంటుంది,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ఫలితాలు స్వతంత్ర తనిఖీకి అందుబాటులో ఉంటాయి,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): బంధన ఎంపికకు ముందు ప్రభావితులను వింటారు,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): రెండు లక్ష్యాలు:
     - [Flourishing](core_00.000_preamble.md#flourishing): తమను బంధించే ఎంపికల్లో జీవులకు న్యాయమైన వాణి ఉంటుంది,
     - [Continuity](core_00.000_preamble.md#continuity): అన్ని పక్షాలూ నమ్మగల ప్రక్రియతో వివాదాలు పరిష్కారమవుతాయి,

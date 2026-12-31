@@ -31,7 +31,7 @@
 ऐसे प्रस्थिति अभिलेख में
 
 - **कौन अनुरोध कर सकता है:**
-  - अकेले कार्य करने वाले प्राणी को अपने योगदान का अभिलेख माँगने के लिए समूह, संस्था, [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) या [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) की आवश्यकता नहीं। उस स्थिति में
+  - अकेले कार्य करने वाले प्राणी को अपने योगदान का अभिलेख माँगने के लिए समूह, संस्था, [System Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) या [Institutional Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) की आवश्यकता नहीं। उस स्थिति में
     - **सीटें:**
       - **कौन माँगता है:** वह विषय और दावेदार के रूप में अपने अनुरोध की आरंभिक सीट रखता है।
       - **अपनी सामग्री:** उनका विवरण, लॉग और तस्वीरें इनपुट हैं, सत्यापन नहीं।
@@ -54,12 +54,12 @@
     - **गैर-प्रतिभागी:** लाभार्थी, पड़ोसी और अन्य गैर-प्रतिभागी [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents) के अंतर्गत सत्यापन सामग्री के रूप में पुष्टि देते हैं।
     - **समूह का अपना लॉग:** उसे रखने वाला प्राणी [Subcore 10-B §8.1 Recorder Statements Are Inputs](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs) के अंतर्गत अभिलेखक और गवाह है।
   - निर्भर निकाय का संरक्षक अलग सत्यापन प्राधिकारी द्वारा सत्यापित सामग्री दर्ज और रखता है
-    - **कौन दोनों में से कोई सीट नहीं रख सकता:** संरक्षक और सत्यापन प्राधिकारी न दावेदार हो सकते हैं, न दावेदार की [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) के भीतर।
+    - **कौन दोनों में से कोई सीट नहीं रख सकता:** संरक्षक और सत्यापन प्राधिकारी न दावेदार हो सकते हैं, न दावेदार की [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) के भीतर।
     - **एक निकाय, दो सीटें:** वही निर्भर निकाय प्रकाशित चार्टर भूमिका मानचित्र और लेखापरीक्षण व चुनौती योग्य स्वतंत्रता सुरक्षा के तहत दोनों सीटें रख सकता है।
     - **एक ही व्यक्ति कभी नहीं:** कोई प्राधिकारी, संरक्षक या प्राणी एक ही अभिलेख पर दोनों कर्तव्य नहीं कर सकता।
 - **समूह और उल्लंघन:**
   - समूह की अपनी स्थिति सदस्य के दावे की शर्त नहीं है
-    - **अनौपचारिक समूह:** [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) या [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) रहित समूह, या जो संस्था ही नहीं है, अपने सदस्यों को नहीं रोकता।
+    - **अनौपचारिक समूह:** [System Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) या [Institutional Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) रहित समूह, या जो संस्था ही नहीं है, अपने सदस्यों को नहीं रोकता।
     - **हर प्रतिभागी:** समूह के भीतर या बाहर किए काम की व्यक्तिगत दावेदार के रूप में मान्यता माँग सकता है।
     - **अभिलेख का दायरा:** यह प्रतिभागी के योगदान से संबंधित है, समूह की प्रस्थिति से नहीं।
     - **उदाहरण, रजाई सिलने का समूह:** नए शरणार्थियों को रजाइयाँ देने वाला समूह इसका उदाहरण है। हर सिलाई करने वाला स्वतंत्र निर्भर निकाय, जैसे रजाइयाँ पाने वाली एजेंसी, से सत्यापित प्रस्थिति अभिलेख माँग सकता है। समूह को इसके लिए प्रणाली या संस्थागत चार्टर नहीं चाहिए।
@@ -70,7 +70,7 @@
         - **वीडियो इनपुट है:** वीडियो बनाने वाला गवाह है। फुटेज इनपुट है, अपने आप सत्यापन नहीं और उसका अस्तित्व अपने आप कुछ नहीं खोलता ([Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default))।
         - **वीडियो में प्राणी:** वह विषय है। अभिलेख खुलने पर उसे बताया जाता है और वह कोई सीट नहीं भर सकता ([Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody))।
       - **सीटें:**
-        - **सत्यापन सीट:** अभिलेख पर भरोसा करने का प्रकाशित अधिकार रखने वाला स्वतंत्र निकाय, जैसे स्थानीय लाइसेंस या सुरक्षा निकाय, या [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) के अंतर्गत मंच। वीडियो बनाने वाला और बार का मालिक यदि दावेदार या दावेदार की [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) में हों तो बाहर रहते हैं।
+        - **सत्यापन सीट:** अभिलेख पर भरोसा करने का प्रकाशित अधिकार रखने वाला स्वतंत्र निकाय, जैसे स्थानीय लाइसेंस या सुरक्षा निकाय, या [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) के अंतर्गत मंच। वीडियो बनाने वाला और बार का मालिक यदि दावेदार या दावेदार की [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) में हों तो बाहर रहते हैं।
         - **प्रविष्टि, अभिरक्षा और चुनौती:** अलग संरक्षक अभिलेख दर्ज और रखता है। चुनौती [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) के अंतर्गत चुनौती सीट या मंच को जाती है, सत्यापन निकाय को वापस नहीं।
 - **अनुचित द्वारपालन:**
   - जहाँ स्वतंत्र निर्भर निकाय उपलब्ध है, वहाँ अनौपचारिक समूह की पहुँच से बाहर औपचारिक संस्था द्वारा सत्यापन की माँग करने वाली रोक या प्रक्रिया [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) का मनमाना द्वारपालन है, कर्तव्यों का पृथक्करण नहीं।

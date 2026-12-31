@@ -26,9 +26,9 @@
 
 - 前文。
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad): 本書が担う要素。
-    - [参加](definitions/apex_participation_leg.md#participation): 創作者は作品を公開するか、どのように、誰に公開するかを決める。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): すべての商業的な権利付与を記録し、その条件を執行できる。
-    - [監督](definitions/apex_oversight_leg.md#oversight): 権利付与の記録は確認できる。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation): 創作者は作品を公開するか、どのように、誰に公開するかを決める。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): すべての商業的な権利付与を記録し、その条件を執行できる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): 権利付与の記録は確認できる。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims): 本書が担う二つの目的。
     - [繁栄](core_00.000_preamble.md#flourishing): 本人は自由に創作し、作品の収益を分かち合う。
     - [継続性](core_00.000_preamble.md#continuity): 保有者が機能しなくなっても作品は利用可能なまま残る。

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Références</span></strong></summary>
 
 - En amont : [Évaluation de certification de l’alignement du système du Sous-noyau 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- À lire avec : [Dossier de classification du système](definitions/system_certification.md#defc-s83-system-classification-record).
+- À lire avec : [Dossier de classification du système](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@ Chaque système reçoit un ou plusieurs de ces types de dépendance :
 Déterminez et consignez le type de dépendance ainsi :
 
 - **Retenez la dépendance la plus forte constatée :** examinez les conditions normales, dégradées et adversariales. Incluez la dépendance passant par des chaînes, issue de systèmes agissant ensemble ou cumulée entre de nombreux systèmes.
-- **Consignez-le avec la classe du système :** le [Dossier de classification du système](definitions/system_certification.md#defc-s83-system-classification-record) doit indiquer les deux. Les lettres coïncident souvent, mais un résultat ne remplace jamais l’autre. Par exemple, un très grand fabricant peut être de Classe A par son seul risque, tandis que ses acheteurs ne dépendent de lui qu’au niveau Dep-L.
+- **Consignez-le avec la classe du système :** le [Dossier de classification du système](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) doit indiquer les deux. Les lettres coïncident souvent, mais un résultat ne remplace jamais l’autre. Par exemple, un très grand fabricant peut être de Classe A par son seul risque, tandis que ses acheteurs ne dépendent de lui qu’au niveau Dep-L.
 - **Où il intervient :** le type de dépendance aide à déterminer qui est responsable d’un système critique ([Sous-noyau 9-A §6 Classification comme responsable](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) et si un composant peut être soumis à des devoirs plus légers ([CS-8.305 §7 Gouvernance, divulgation et contestation de la classification](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

@@ -8,7 +8,7 @@
 <a id="55-timely-implementation"></a>
 #### 5.5 Pelaksanaan Tepat Waktu
 
-Dimulainya pemulihan, tonggak koreksi, peninjauan kunci, dan penilaian ulang harus memenuhi [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), dan **Pasal XXX-C** (*Penyelesaian Tepat Waktu dan Batas Minimum Antipenundaan*). Penundaan yang memperparah bahaya, menyembunyikan kegagalan pelaksanaan, atau menggagalkan peninjauan adalah fakta baru terverifikasi bagi Pertanyaan 3 dan dapat membenarkan pengamanan yang ditingkatkan tanpa mengubah slot asli Subinti 10-D.
+Dimulainya pemulihan, tonggak koreksi, peninjauan kunci, dan penilaian ulang harus memenuhi [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional), [Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), dan **Pasal XXX-C** (*Penyelesaian Tepat Waktu dan Batas Minimum Antipenundaan*). Penundaan yang memperparah bahaya, menyembunyikan kegagalan pelaksanaan, atau menggagalkan peninjauan adalah fakta baru terverifikasi bagi Pertanyaan 3 dan dapat membenarkan pengamanan yang ditingkatkan tanpa mengubah slot asli Subinti 10-D.
 
 Hak dan konsekuensi kedudukan hanya nyata jika makhluk sentien dapat menggunakannya, memverifikasinya, mendanai perbaikan praktis, memperoleh peninjauan tepat waktu, dan menegakkan kewajiban terhadap pelaku yang secara fungsional bertanggung jawab.
 

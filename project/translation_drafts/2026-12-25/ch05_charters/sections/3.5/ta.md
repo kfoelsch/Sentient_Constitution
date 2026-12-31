@@ -7,7 +7,7 @@
 
 #### 3.5 அமைப்பு அல்லது நிறுவன சாசனத்தை எப்போது சமர்ப்பிக்க வேண்டும்
 
-உள்ளடக்கப்படும் அமைப்போ நிறுவனமோ தன் [அமைப்பு சாசனத்தை](definitions/systems_institutions_charters.md#defc-s911-system-charter) அல்லது [நிறுவன சாசனத்தை](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) இந்த அட்டவணைப்படி வெளியிடும்:
+உள்ளடக்கப்படும் அமைப்போ நிறுவனமோ தன் [அமைப்பு சாசனத்தை](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) அல்லது [நிறுவன சாசனத்தை](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) இந்த அட்டவணைப்படி வெளியிடும்:
 
 - **புதிய அமைப்பு அல்லது நிறுவனம்:** அது செயல்பாட்டுக்கு வருவதற்கு அல்லது பிறர் மீது அதிகாரம் செலுத்தத் தொடங்குவதற்கு முன்.
 - **ஏற்கெனவே செயல்படுவது:** அடுத்த வகைப்பாட்டு மதிப்பாய்வு அல்லது சான்றளிப்பின்போது, அல்லது [§3.6](#36-if-a-system-charter-or-institutional-charter-is-missing) கோரிக்கைக்குப் பின் தீர்வுக் காலக்கெடுவுக்குள் — இவற்றில் எது முதலில் வருகிறதோ அது. வெளியிடும் வரை அது தவறுநிலையில் இருக்கும்.

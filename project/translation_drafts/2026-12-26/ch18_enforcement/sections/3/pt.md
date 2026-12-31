@@ -10,9 +10,9 @@
 
 *Em termos simples: tudo que um fórum ou o processo de determinação de condição ordenar a alguém deve ser feito a partir de um momento definido. Pedir revisão não suspende a execução, salvo se o fórum assim determinar.*
 
-Esta seção indica quais [ordens vinculantes](definitions/accountability_and_redress.md#defa-s14-binding-order) devem ser executadas e desde quando obrigam.
+Esta seção indica quais [ordens vinculantes](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) devem ser executadas e desde quando obrigam.
 
-- **O que conta como ordem vinculante:** uma [ordem vinculante](definitions/accountability_and_redress.md#defa-s14-binding-order) é qualquer dos seguintes elementos que exija agir ou deixar de agir:
+- **O que conta como ordem vinculante:** uma [ordem vinculante](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) é qualquer dos seguintes elementos que exija agir ou deixar de agir:
   - **Diretrizes de condição e violação:**
     - um efeito definitivo sobre a condição ([Capítulo Treze §3 Efeito definitivo sobre a condição](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect));
     - uma ordem de reparação ou correção ([Capítulo Doze §3.1 Reparação e correção](core_12.000_violation_consequences.md#31-remedy-and-correction)); e
@@ -21,4 +21,4 @@ Esta seção indica quais [ordens vinculantes](definitions/accountability_and_re
     - uma ordem de fórum, incluindo medida provisória ou de emergência ([Capítulo Dezesseis §6 Medidas de emergência e ônus de continuação](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)); e
     - um resultado de certificação que exija ação de um sistema ou instituição.
 - **Desde quando:** uma medida provisória ou de emergência obriga quando é emitida. Qualquer outra ordem vinculante obriga desde a data que indicar ou, se não indicar nenhuma, desde a data em que se tornar definitiva.
-- **A revisão não a suspende:** uma contestação, recurso ou revisão secundária pendente não suspende uma ordem vinculante, salvo se o fórum competente ordenar um [Congelamento](definitions/accountability_and_redress.md#defa-s112-freeze), com razões expressas e condição definida para seu levantamento (limitado pelas regras contra atrasos do [Artigo XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) [*Piso de resolução oportuna e contra atrasos*]).
+- **A revisão não a suspende:** uma contestação, recurso ou revisão secundária pendente não suspende uma ordem vinculante, salvo se o fórum competente ordenar um [Congelamento](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze), com razões expressas e condição definida para seu levantamento (limitado pelas regras contra atrasos do [Artigo XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) [*Piso de resolução oportuna e contra atrasos*]).

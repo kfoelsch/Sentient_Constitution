@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">جایگاه متن (غیرعملیاتی): ساختار فایل و قواعد خواندن</span></strong></summary>
 
-> این فایل **بخشی از قانون اساسی موجودات ذی‌شعور** است: فایل [subcore](definitions/corpus_and_authority.md#subcore) پیوست [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)، با همان نیروی فصل، که تنها همراه متن اصلی و باقی زیربخش الزام‌آور است و همه یک متن خوانده می‌شوند. این **زیربخش 19-C** است. تا 2026-11-21 متن آن بخشی از فصل بیست‌وهفتم §6.1 (*استحقاق و اهلیت*) بود و در 2026-11-22 باقی متن کامل §6.1 به اینجا منتقل شد و برای هر تضمین یک خط در فصل ماند.
+> این فایل **بخشی از قانون اساسی موجودات ذی‌شعور** است: فایل [subcore](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) پیوست [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)، با همان نیروی فصل، که تنها همراه متن اصلی و باقی زیربخش الزام‌آور است و همه یک متن خوانده می‌شوند. این **زیربخش 19-C** است. تا 2026-11-21 متن آن بخشی از فصل بیست‌وهفتم §6.1 (*استحقاق و اهلیت*) بود و در 2026-11-22 باقی متن کامل §6.1 به اینجا منتقل شد و برای هر تضمین یک خط در فصل ماند.
 >
 > **بالادست:** [Chapter Nineteen §6.1 Entitlement and Eligibility](core_18.000_governance.md#61-entitlement-and-eligibility).
 > **پایین‌دست:** [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) و [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) برای یافته‌های جبران و سابقه رسمی بازبینی‌پذیر.

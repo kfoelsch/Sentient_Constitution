@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight-constitutional) · [ఓ](definitions/apex_oversight_leg.md#oversight-constitutional) · [ఎం](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [ఎ](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [సి](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [పోటీతత్వం](definitions/accountability_and_redress.md#defa-s17-contestability) · [ఓ](definitions/accountability_and_redress.md#defa-s17-contestability) · [ఎం](definitions/accountability_and_redress.md#contestability-a) · [ఎ](definitions/accountability_and_redress.md#contestability-a) · [సి](definitions/accountability_and_redress.md#contestability-c)
-- [సిస్టమ్ క్యాప్చర్](definitions/capture_and_resistance.md#defc-s102-system-capture) · [ఓ](definitions/capture_and_resistance.md#defc-s102-system-capture) · [ఎం](definitions/capture_and_resistance.md#system-capture-a) · [ఎ](definitions/capture_and_resistance.md#system-capture-a) · [సి](definitions/capture_and_resistance.md#system-capture-c)
+- [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [ఓ](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [ఎం](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [ఎ](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [సి](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [పోటీతత్వం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [ఓ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [ఎం](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [ఎ](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [సి](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [సిస్టమ్ క్యాప్చర్](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [ఓ](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [ఎం](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [ఎ](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [సి](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

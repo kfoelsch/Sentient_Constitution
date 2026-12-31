@@ -22,11 +22,11 @@
   - 주제 배정(필수 함께 읽기): [제12장 §4.5 특별 제한](core_12.000_violation_consequences.md#45-special-locks)(12.000 §4.5)(*이의 경로 또는 정보 영역 범람의 질문 3 제한 경로 제한 배정, 일반 제한만*).
   - 함께 읽기:
     - **정보 영역과 온전성:**
-      - [정보 영역](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [인식적 온전성](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [정보 영역](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [인식적 온전성](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **진실, 투명성 및 정의:**
-      - [진실(헌법적 제약)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), 그리고
-      - [투명성](definitions/transparency_and_audit.md#defo17-transparency)이 속한
+      - [진실(헌법적 제약)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), 그리고
+      - [투명성](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)이 속한
       - **제3장**.
 - **권리와 이행 맥락:**
   - 권리와 검증: **제4장**의 [제XI-B조: 일상 표현](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) 및 [제XVIII조: 감사, 투명성 및 독립 검증](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification). 지정 심사를 옮기지 않고 권리 최저선과 검증 규율을 제공한다.
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의(O · M · A · C)</span></strong></summary>
 
-- [인식적 온전성](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [정보 영역](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [진실(헌법적 제약)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [투명성](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [인식적 온전성](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [정보 영역](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [진실(헌법적 제약)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [투명성](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 다음 중 하나의 중대한 영향이 있을 때만 범위에 든다.
 
 - **온전성과 명확성:**
-  - [인식적 온전성](definitions/truth_and_publication.md#defo21-epistemic-integrity) 또는 [진실](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) 조건 저하.
+  - [인식적 온전성](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) 또는 [진실](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) 조건 저하.
   - 결정에 중요한 명료성을 양이나 불투명성으로 묻음.
 - **이의와 시정:**
   - 인구 규모에서 중대한 주장에 대한 실질적 이의 제기 가능성을 무력화함.
@@ -83,7 +83,7 @@
 - **스팸, 범람 및 대체:**
   - 인간의 조정, 사실 확인 또는 감사 역량을 소진하도록 설계된 합성 담론이나 스팸.
   - 통치 통지, 헌법 공표 또는 권리 최저선 소통에 쓰이는 채널 범람.
-  - 중요한 경우 **[투명성](definitions/transparency_and_audit.md#defo17-transparency)** 의무를 무력화하는 방식으로 결정에 중요한 명료성을 양, 형식 또는 주의 포획으로 대체함.
+  - 중요한 경우 **[투명성](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)** 의무를 무력화하는 방식으로 결정에 중요한 명료성을 양, 형식 또는 주의 포획으로 대체함.
 
 **제외.** 이 항은 다음을 정보 영역 범람으로 다루지 **않는다**.
 

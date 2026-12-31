@@ -16,9 +16,9 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الركائز التي يحملها هذا الفصل:
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يمكن للجميع معرفة النص الذي يلزم المعتمد;
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يحاسب المعتمد على النص الذي اعتمده تحديدًا;
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): ينشر النص المعتمد ويمكن مقارنته بهذا النص;
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يمكن للجميع معرفة النص الذي يلزم المعتمد;
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يحاسب المعتمد على النص الذي اعتمده تحديدًا;
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): ينشر النص المعتمد ويمكن مقارنته بهذا النص;
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): كلا الهدفين اللذين يخدمهما الفصل:
     - [الازدهار](core_00.000_preamble.md#flourishing): تعرف الكائنات ذات الإحساس الحمايات التي تنطبق عليها;
     - [الاستمرارية](core_00.000_preamble.md#continuity): يحفظ سجل اعتماد واضح استقرار النص عبر الزمن;

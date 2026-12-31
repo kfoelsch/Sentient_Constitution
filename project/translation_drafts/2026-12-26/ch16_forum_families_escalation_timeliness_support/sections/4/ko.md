@@ -23,7 +23,7 @@
  - 제4절 내: [심의기관 간 사건 이동 방식](#ways-a-matter-moves-between-forums)(*포럼 간 다섯 이동*), [임시 보호](#interim-protection)(*본안 전 현상 유지와 여러 포럼의 임시 명령 충돌 조정*), [지정된 감응 주체의 경로에 대한 임시 보류](#interim-hold-on-a-named-sentients-pathway)(*특정 검증 사실, 제한적, 기한부, 당사자 적격에 영향 없음*).
 - 함께 읽기:
   - [제VI-B조: 감응 지위 판단의 최저선](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [제3장 — 감응 지위 판단](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [제3장 — 감응 지위 판단](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [제XVII-B조](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)(*판단 요청 — 정합성 판단과 일반 원칙*), 및
   - [제XXIX-A조](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)(*정의의 목적과 범위*)부터 [제XXIX-B조](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors)(*제14장 (반헌법적 위법행위 지정) 지정과 관련된 검토 안전장치*)까지.
 </details>

@@ -15,8 +15,8 @@ Nghĩa vụ văn phòng dựa trên các quy định sau.
 - Lời nói đầu:
   - [Hai Câu hỏi Nền tảng](core_00.000_preamble.md#two-fundamental-questions): hệ thống thất bại khi việc nêu hoặc giảm rủi ro cho người khác không được thưởng, còn đặt họ trước rủi ro họ chưa chấp nhận lại có lợi;
   - [Bộ tứ hiến định](core_00.000_preamble.md#constitutional-tetrad):
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): thiệt hại được đếm bên ngoài các cơ quan gây ra nó;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): mọi chủ thể có cảm giác có thể báo nguy hiểm và xem số liệu cho thấy gì;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): thiệt hại được đếm bên ngoài các cơ quan gây ra nó;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): mọi chủ thể có cảm giác có thể báo nguy hiểm và xem số liệu cho thấy gì;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): [Tính liên tục](core_00.000_preamble.md#continuity), vì thấy thiệt hại khi còn có thể ngăn, và [Phồn vinh](core_00.000_preamble.md#flourishing), vì kiểm tra nguy hiểm được nêu với thực tế trước khi dùng nó hạn chế ai;
 - Nguyên tắc Chương Hai (*Giá trị và Nguyên tắc*):
   - [§4.1 Xử lý Rủi ro](core_02.000_values_principles.md#41-engaging-risk);

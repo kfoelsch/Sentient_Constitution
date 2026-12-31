@@ -11,7 +11,7 @@
 
 Forum bekerja dengan empat jenis catatan dan tidak satu pun dengan sendirinya mengubah kedudukan seseorang:
 
-- [**catatan perkara forum**](definitions/forums_and_routing.md#defa25-forum-case-record) adalah berkas forum atas sengketa di hadapannya. Catatan ini melacak:
+- [**catatan perkara forum**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) adalah berkas forum atas sengketa di hadapannya. Catatan ini melacak:
   - klaim;
   - bukti;
   - pilihan pengarahan;
@@ -19,7 +19,7 @@ Forum bekerja dengan empat jenis catatan dan tidak satu pun dengan sendirinya me
   - pertanyaan untuk diputuskan; dan
   - temuan akhir perkara itu.
 - **Catatan Sertifikasi Sistem atau Institusi** menyatakan hasil sertifikasi dan batas ketergantungan padanya. Catatan itu disimpan menurut [subinti 8-F §3 Catatan Sertifikasi Sistem](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) dan [Subinti 9-F §3 Catatan Sertifikasi Institusional](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
-- **Catatan Kedudukan** adalah Catatan Kedudukan kontribusi atau pelanggaran Bab Sepuluh sebagaimana diwajibkan [Subinti 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (lihat [Catatan Standing](definitions/standing.md#defa312-standing-record)).
+- **Catatan Kedudukan** adalah Catatan Kedudukan kontribusi atau pelanggaran Bab Sepuluh sebagaimana diwajibkan [Subinti 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (lihat [Catatan Standing](definitions/subcore_03.accountability_standing.md#defa312-standing-record)).
 - **Catatan Transisi Adopsi** adalah catatan berjalan yang dipublikasikan pengadopsi tentang Transisi Adopsinya, gerbang, buku besar Batas Minimum Hak, dan wewenang sementara. Pengadopsi menyimpannya menurut [Pasal XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adopsi Bertahap dan Kesinambungan Batas Minimum Hak*). Forum hanya meninjaunya jika digugat menurut **bagian 5.6** dan tidak menyimpannya.
 
 Dua aturan ini memisahkan jenis catatan:

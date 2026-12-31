@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Source: [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Gouvernance, continuité et redéfinition de la référence de transition d’adoption*) et [Article XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Êtres sensibles reconnus et participation non territoriale*).
-- À lire avec: [Étape de transition d’adoption](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- À lire avec: [Étape de transition d’adoption](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

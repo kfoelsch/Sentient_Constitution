@@ -26,9 +26,9 @@ O tributo é a forma mais comum pela qual uma comunidade política toma algo dos
 
 - Preâmbulo:
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): os componentes que este arquivo incorpora:
-    - [Participação](definitions/apex_participation_leg.md#participation): assembleias escolhidas pela comunidade fixam tributos em público e cada contribuinte pode entender e contestar a exigência;
-    - [Prestação de contas](definitions/apex_accountability_leg.md#accountability): todo tributo e benefício é promulgado, registrado, custeado e justificado;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): a arrecadação é auditada, a aplicação revisável e os resultados medidos e publicados;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): assembleias escolhidas pela comunidade fixam tributos em público e cada contribuinte pode entender e contestar a exigência;
+    - [Prestação de contas](definitions/subcore_03.apex_accountability_leg.md#accountability): todo tributo e benefício é promulgado, registrado, custeado e justificado;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): a arrecadação é auditada, a aplicação revisável e os resultados medidos e publicados;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os fins que este arquivo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): tributos nunca atingem o necessário à sobrevivência e o custo de cumprir permanece baixo;
     - [Continuidade](core_00.000_preamble.md#continuity): receitas estáveis, adequadas e amplamente compartilhadas mantêm instituições públicas;

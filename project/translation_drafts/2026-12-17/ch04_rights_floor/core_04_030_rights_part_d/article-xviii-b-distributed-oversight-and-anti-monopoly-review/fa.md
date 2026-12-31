@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف · ارزیابی · انطباق</span></strong></summary>
 
-- [نظارت](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [م](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [الف](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [سی](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [قابل رقابت](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [م](definitions/accountability_and_redress.md#contestability-a) · [الف](definitions/accountability_and_redress.md#contestability-a) · [سی](definitions/accountability_and_redress.md#contestability-c)
-- [ضبط سیستم](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [م](definitions/capture_and_resistance.md#system-capture-a) · [الف](definitions/capture_and_resistance.md#system-capture-a) · [سی](definitions/capture_and_resistance.md#system-capture-c)
+- [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [م](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [الف](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [سی](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [قابل رقابت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [م](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [الف](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [سی](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [ضبط سیستم](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [م](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [الف](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [سی](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

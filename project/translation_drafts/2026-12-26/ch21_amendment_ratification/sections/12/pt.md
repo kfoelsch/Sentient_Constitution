@@ -13,7 +13,7 @@
 - Referências anteriores: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) validade de custódia; [Capítulo Vinte e Dois §5.1](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000 §5.1)hierarquia interna dos adotantes.
 - Subseções: [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties).
 - Referências posteriores: [§3](#3-amendment-procedure-requirements) aviso e vigência registrada.
-- Ler com: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*mecanismo de classificação de sistemas*) e [Subnúcleo 8-A — Classificação de Sistemas](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** classificação citada em §12.1; [Capítulo Três *Corpus*](definitions/corpus_and_authority.md#defi13-corpus).
+- Ler com: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*mecanismo de classificação de sistemas*) e [Subnúcleo 8-A — Classificação de Sistemas](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** classificação citada em §12.1; [Capítulo Três *Corpus*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 </details>
 
 <br>

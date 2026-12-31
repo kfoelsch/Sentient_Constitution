@@ -25,7 +25,7 @@ La política exterior requiere un ejecutivo responsable que pueda negociar y res
 **Se fundamenta en:**
 
 - Preámbulo:
-  - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability) y [Supervisión](definitions/apex_oversight_leg.md#oversight), porque los compromisos externos vinculantes siguen siendo públicos y verificables;
+  - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability) y [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight), porque los compromisos externos vinculantes siguen siendo públicos y verificables;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): [Prosperidad](core_00.000_preamble.md#flourishing) y [Continuidad](core_00.000_preamble.md#continuity), porque los seres sintientes conservan protección y derechos de circulación a través de fronteras y cambios de gobierno;
 - Principios del capítulo dos:
   - [Separación de deberes](core_02.050_governance_incentive_application.md#173-separation-of-duties);

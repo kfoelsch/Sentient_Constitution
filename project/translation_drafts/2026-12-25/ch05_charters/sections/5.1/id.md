@@ -23,13 +23,13 @@ Piagam Sistem menyatakan hal-hal berikut dalam bahasa lugas yang dapat dibaca ma
 
    - **Bukan cara untuk mengecualikan:** tidak mencantumkan suatu kelompok tidak mengeluarkannya dari lingkup. Makhluk sadar yang terdampak secara material tetap mendapatkan seluruh perlindungan Ambang Hak meski tidak disebutkan; daftar yang lebih sempit daripada ketergantungan nyata ditafsirkan sesuai ketergantungan nyata.
 
-6. **Asumsi klasifikasi:** Kelas atau tingkat pengelolaan yang dijadikan dasar, dengan [Penunjuk Piagam](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) ke **CS-8.305** (mekanisme klasifikasi sistem), **8-A** (klasifikasi sistem), dan **CS-19.305** (pengelolaan sistem kritis) jika berlaku.
+6. **Asumsi klasifikasi:** Kelas atau tingkat pengelolaan yang dijadikan dasar, dengan [Penunjuk Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) ke **CS-8.305** (mekanisme klasifikasi sistem), **8-A** (klasifikasi sistem), dan **CS-19.305** (pengelolaan sistem kritis) jika berlaku.
 
-7. **[Peta Peran Piagam](definitions/systems_institutions_charters.md#defc-s92-charter-role-map):** Peta Peran Piagam, atau Penunjuk Piagam ke dokumen terbitan yang menjadi Peta Peran Piagam ([§6](#6-the-charter-role-map-and-standing-record-custody)).
+7. **[Peta Peran Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map):** Peta Peran Piagam, atau Penunjuk Piagam ke dokumen terbitan yang menjadi Peta Peran Piagam ([§6](#6-the-charter-role-map-and-standing-record-custody)).
 
 8. **Penunjuk Piagam atas pilihan pemangku kepentingan yang mengikat:**
 
-   - **Kapan berlaku:** ketika perbedaan pendapat nyata di antara makhluk sadar terdampak memerlukan pilihan pemangku kepentingan yang mengikat di dalam Sistem. [Def.P2 Pilihan Pemangku Kepentingan yang Mengikat](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) menyebutnya lingkup penerimaan.
+   - **Kapan berlaku:** ketika perbedaan pendapat nyata di antara makhluk sadar terdampak memerlukan pilihan pemangku kepentingan yang mengikat di dalam Sistem. [Def.P2 Pilihan Pemangku Kepentingan yang Mengikat](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice) menyebutnya lingkup penerimaan.
 
    - **Yang dirujuk:** Penunjuk Piagam aktif ke tiga rangkaian aturan yang diterbitkan: urutan keputusan (cara pilihan dibuat), aturan pembobotan (siapa memperoleh seberapa besar suara), dan aturan Catatan Benturan-Hak Pemangku Kepentingan (apa yang harus ditunjukkan catatan tersebut saat hak berbenturan).
 
@@ -55,4 +55,4 @@ Kontak penegakan harus dapat dijangkau selama Pihak beroperasi. Kontak darurat h
 
 - **Sebelum operasi:** Institusi menyiapkan rencana sebelum menjalankan kewenangan material atas orang lain dan pada Kelas A, B, C menunggu temuan kesiapan. Setelah pemberitahuan dan sidang, rencana yang hilang atau tidak wajar harus diperbaiki dalam tenggat, jika tidak menjadi dasar pembubaran menurut Subcore 9-E §3.5. [Subcore 9-E §3.5](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)
 
-13. **Catatan Jenis Data Sistem:** untuk Sistem berdampak material, Penunjuk Piagam ke catatan terkini atau tampilan publiknya. Catatan tetap dipelihara secara independen dan dapat diaudit menurut Subcore 4-A. Pengungkapan dan informasi terlindungi mengikuti CS-4.305 §8.2. Tampilan publik tidak menggantikan catatan. [Penunjuk Piagam](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) [Catatan Jenis Data Sistem](definitions/system_certification.md#defc-s84-system-data-types-record) [4-A · Jenis Data](subcore_04.010_data_types.md#subcore-4-a-data-types)
+13. **Catatan Jenis Data Sistem:** untuk Sistem berdampak material, Penunjuk Piagam ke catatan terkini atau tampilan publiknya. Catatan tetap dipelihara secara independen dan dapat diaudit menurut Subcore 4-A. Pengungkapan dan informasi terlindungi mengikuti CS-4.305 §8.2. Tampilan publik tidak menggantikan catatan. [Penunjuk Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) [Catatan Jenis Data Sistem](definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record) [4-A · Jenis Data](subcore_04.010_data_types.md#subcore-4-a-data-types)

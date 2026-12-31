@@ -25,8 +25,8 @@
 
 - प्रस्तावना
   - [संवैधानिक चतुष्क](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल में शामिल अंग
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): हर मापन मार्ग और उसके स्रोत बताता है;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): समीक्षक हर जगह समान तालिकाओं से मापन जाँच सकते हैं;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): हर मापन मार्ग और उसके स्रोत बताता है;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): समीक्षक हर जगह समान तालिकाओं से मापन जाँच सकते हैं;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): इस फ़ाइल द्वारा समर्थित दोनों उद्देश्य
     - [Flourishing](core_00.000_preamble.md#flourishing): देखभाल, मरम्मत, शिक्षण और स्वायत्तता लाभ के मार्ग हैं;
     - [Continuity](core_00.000_preamble.md#continuity): पारिस्थितिकी और तत्परता दोनों अक्षों पर अपना अलग क्षेत्र हैं;

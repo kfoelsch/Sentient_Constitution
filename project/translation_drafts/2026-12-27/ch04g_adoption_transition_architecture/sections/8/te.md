@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">సంబంధాలు</span></strong></summary>
 
 - పైస్థాయి: [ఆర్టికల్ XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*నియంత్రణ విధులు, సేవల విధులు, అమలు సంసిద్ధత*).
-- చదవవలసినది: [ప్రారంభం](definitions/system_certification.md#defc-i18-go-live).
+- చదవవలసినది: [ప్రారంభం](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
 
 </details>
 

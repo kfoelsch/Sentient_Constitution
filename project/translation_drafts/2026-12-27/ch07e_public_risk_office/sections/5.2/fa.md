@@ -8,7 +8,7 @@
 <a id="52-warnings-and-naming"></a>
 #### 5.2 هشدارها و نام بردن
 
-دفتر هرگاه خطری معتبر و بااهمیت برای دیگران بیابد که به آن رسیدگی نمی‌شود، **هشدار** منتشر می‌کند. هرگاه خطر به‌طور معتبر از نوع [آسیب برگشت‌ناپذیر](definitions/harm_and_proportionality.md#defa16-irreversible-harm) یا [خطر وجودی](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) باشد و ممکن باشد پیش از اقدام بررسی عادی رخ دهد، **هشدار فوری** منتشر می‌کند. هر هشدار:
+دفتر هرگاه خطری معتبر و بااهمیت برای دیگران بیابد که به آن رسیدگی نمی‌شود، **هشدار** منتشر می‌کند. هرگاه خطر به‌طور معتبر از نوع [آسیب برگشت‌ناپذیر](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) یا [خطر وجودی](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) باشد و ممکن باشد پیش از اقدام بررسی عادی رخ دهد، **هشدار فوری** منتشر می‌کند. هر هشدار:
 
 - **یافته را بیان می‌کند:**
   - **خطر و عوامل:** خطر، علل ریشه‌ای و عوامل به‌هم‌پیوسته آن، و اینکه دفتر کدام عوامل بررسی‌شده را بااهمیت یا بی‌اهمیت دانسته است، همراه با دلایل؛

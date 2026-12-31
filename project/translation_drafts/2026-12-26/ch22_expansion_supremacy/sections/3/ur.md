@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">حوالوں کا سراغ</span></strong></summary>
 
 - سابقہ حوالے: [باب بائیسویں](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) باب کا خاکہ؛ [باب بیستم](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) عدم پسپائی (توسیع جوہری آزمائش 1 کی خلاف ورزی نہ کرے)۔
-- بعد میں: [باب اکیس §10.1 ترمیم کے دوران بالادستی اور اعتراض کے حقوق کا تسلسل](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) تبدیلی کے دوران تسلسل؛ [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*عملی متن میں باب دوم و سوم سے مطابقت کی جانچ سمیت*)۔
+- بعد میں: [باب اکیس §10.1 ترمیم کے دوران بالادستی اور اعتراض کے حقوق کا تسلسل](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) تبدیلی کے دوران تسلسل؛ [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*عملی متن میں باب دوم و سوم سے مطابقت کی جانچ سمیت*)۔
 - ساتھ پڑھیں: [باب چہارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) جب اضافے نئے حقوق یا طبقات سے متعلق ہوں۔
 </details>
 

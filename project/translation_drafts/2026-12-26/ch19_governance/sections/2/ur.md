@@ -16,10 +16,10 @@
 
 - تمہید:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): وہ ستون جن کی یہ باب پیروی کرتا ہے:
-    - [Participation](definitions/apex_participation_leg.md#participation): زیر حکمرانی لوگوں کی رائے ہو کہ کون اور کیسے حکومت کرے؛
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): حکمرانی کا اختیار حاصل، برقرار اور جواب دہ رکھنا لازم ہے؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): جواز جائزے کے لیے کھلا ہے، محض دعوی کافی نہیں؛
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): اختیار بروقت ختم یا تجدید ہوتا ہے، ہمیشہ نہیں رہتا؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): زیر حکمرانی لوگوں کی رائے ہو کہ کون اور کیسے حکومت کرے؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): حکمرانی کا اختیار حاصل، برقرار اور جواب دہ رکھنا لازم ہے؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): جواز جائزے کے لیے کھلا ہے، محض دعوی کافی نہیں؛
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): اختیار بروقت ختم یا تجدید ہوتا ہے، ہمیشہ نہیں رہتا؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [Flourishing](core_00.000_preamble.md#flourishing): حکمرانی کا اختیار صاحب احساس کے لیے ہے، ان پر نہیں؛
     - [Continuity](core_00.000_preamble.md#continuity): جائز حکمرانی مشترکہ نظاموں کو نسلوں تک مستحکم رکھتی ہے؛

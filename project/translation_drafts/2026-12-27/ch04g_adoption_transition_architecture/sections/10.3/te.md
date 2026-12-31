@@ -12,5 +12,5 @@
 
 - తాత్కాలిక నమోదులు, తాత్కాలిక అనుమతులు స్థిరీకరించబడతాయి లేదా భర్తీ చేయబడతాయి;
 - మధ్యంతర అధికారాలు ముగుస్తాయి;
-- [స్వీకరణ చార్టర్](definitions/adoption_and_transition.md#defc-i1-adoption-charter) ప్రచురించబడుతుంది; మరియు
-- [స్వీకరణ మార్పు రికార్డు](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) పూర్తి చరిత్ర చెక్కుచెదరకుండా భద్రపరచబడుతుంది.
+- [స్వీకరణ చార్టర్](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) ప్రచురించబడుతుంది; మరియు
+- [స్వీకరణ మార్పు రికార్డు](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) పూర్తి చరిత్ర చెక్కుచెదరకుండా భద్రపరచబడుతుంది.

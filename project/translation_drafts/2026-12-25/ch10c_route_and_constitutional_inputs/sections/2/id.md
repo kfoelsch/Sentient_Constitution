@@ -25,8 +25,8 @@ Catatan Kedudukan berpindah antarpengadopsi dan dampak terhadap kedudukan ditari
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap pengukuran menyebut rute dan sumber yang mendasarinya;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): penelaah dapat memeriksa pengukuran dengan tabel yang sama di mana pun;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap pengukuran menyebut rute dan sumber yang mendasarinya;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): penelaah dapat memeriksa pengukuran dengan tabel yang sama di mana pun;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Perkembangan](core_00.000_preamble.md#flourishing): perawatan, perbaikan, pengajaran, dan agensi dinamai sebagai rute manfaat;
     - [Kesinambungan](core_00.000_preamble.md#continuity): ekologi dan ketekunan menjadi ranah tersendiri pada kedua sumbu;

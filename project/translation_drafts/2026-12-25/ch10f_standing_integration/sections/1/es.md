@@ -23,7 +23,7 @@
 
 **Propósito:** El Subnúcleo 10-F responde la Pregunta 3 del proceso de posición: qué se sigue de los Registros de Posición verificados. [Subnúcleo 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) establece qué ocurrió (Pregunta 1). [Subnúcleo 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) mide cuán bueno o malo fue (Pregunta 2). Este archivo acepta ambos como fijos. Convierte los registros verificados en consecuencias aplicando la [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad) y los [Dos Objetivos Constitucionales](core_00.000_preamble.md#two-constitutional-aims).
 
-Una **[vía restringida](definitions/standing.md#defa35-gated-pathway)** es una función, privilegio o tipo de acceso específico que un efecto de posición puede abrir, limitar o cerrar, como votar sobre la gobernanza, ejercer autoridad institucional o servir en un foro. [Capítulo Doce §3.2 Prevención — Bloqueos generales de posición](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) enumera los tipos.
+Una **[vía restringida](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)** es una función, privilegio o tipo de acceso específico que un efecto de posición puede abrir, limitar o cerrar, como votar sobre la gobernanza, ejercer autoridad institucional o servir en un foro. [Capítulo Doce §3.2 Prevención — Bloqueos generales de posición](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) enumera los tipos.
 
 **Función:** Ubicación de este archivo
 

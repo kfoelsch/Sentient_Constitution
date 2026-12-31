@@ -13,12 +13,12 @@
 **Acceso:** restringido por defecto ([Subcore 4-A §4 Bandas de acceso](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 Clasificaciones de datos](subcore_04.010_data_types.md#7-data-classifications)).
 
 **Ámbitos de privacidad:**
-- [Privacidad (informativa)](definitions/privacy_and_information.md#defc22-privacy-informational) — información personal y de imagen
-- [Protección de datos de identidad](definitions/privacy_and_information.md#defc21-identity-data-protection) — inferencias vinculadas a la identidad
-- [Interfaz de imagen y representación documental](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) y [Artículo IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Propiedad de la propia imagen y reputación*) — imagen y voz
+- [Privacidad (informativa)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — información personal y de imagen
+- [Protección de datos de identidad](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — inferencias vinculadas a la identidad
+- [Interfaz de imagen y representación documental](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) y [Artículo IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Propiedad de la propia imagen y reputación*) — imagen y voz
 - [Artículo VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Propiedad del propio cuerpo*) — registros de salud, biométricos y vinculados al sustrato
 - [Artículo IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Derechos sobre datos experienciales y derivados*) — datos propios derivados de interacciones
-- [Límite de vigilancia](definitions/privacy_and_information.md#defc24-surveillance-boundary) — registro, monitoreo y seguimiento de actividad de sintientes
+- [Límite de vigilancia](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — registro, monitoreo y seguimiento de actividad de sintientes
 
 **Definición:** información sobre un sintiente identificado o razonablemente identificable, incluso fallecido, e información que pueda vincularse razonablemente a él sola o junto con otra información razonablemente disponible. Incluye información personal, relacional, conductual, sanitaria, financiera, de identidad, atribución y participación, e inferencias sobre un sintiente. Un seudónimo, la eliminación del nombre, la publicación previa o el cambio de titular no ponen fin al tratamiento de tipo I mientras sea razonablemente posible reidentificarlo. El material de identidad y verificación de los ejemplos, como credenciales, claves, firmas e identificadores, es **también tipo K** cuando cumple una función de identificación o autenticación ([§6 Tipo K](#6-type-k-key--identity-and-verification-data)). Incluye
 

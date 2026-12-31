@@ -25,7 +25,7 @@
 **आधार:**
 
 - प्रस्तावना:
-  - [संवैधानिक चौकडी](core_00.000_preamble.md#constitutional-tetrad): [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability) and [देखरेख](definitions/apex_oversight_leg.md#oversight), कारण पर्यावरणाची स्थिती व परिणाम सार्वजनिकपणे मोजले व तपासले जातात;
+  - [संवैधानिक चौकडी](core_00.000_preamble.md#constitutional-tetrad): [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability) and [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight), कारण पर्यावरणाची स्थिती व परिणाम सार्वजनिकपणे मोजले व तपासले जातात;
   - [दोन संवैधानिक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): [सातत्य](core_00.000_preamble.md#continuity) and [समृद्धी](core_00.000_preamble.md#flourishing), कारण सजीव व्यवस्था सावरतात आणि मंदीत जीवांना सन्मानाचे काम मिळते;
 - प्रकरण दोन:
   - [§4 सुरक्षा](core_02.000_values_principles.md#4-safety-harm-constraint);

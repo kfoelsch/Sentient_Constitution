@@ -16,8 +16,8 @@ Perlindungan paling sering hilang melalui langkah kecil, bukan pencabutan: defin
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa bab ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap perubahan yang melemahkan jaminan diperiksa dan harus dijustifikasi;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): setiap perubahan dibandingkan dengan jaminan Konstitusi;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap perubahan yang melemahkan jaminan diperiksa dan harus dijustifikasi;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): setiap perubahan dibandingkan dengan jaminan Konstitusi;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani bab ini:
     - [Kesejahteraan](core_00.000_preamble.md#flourishing): perlindungan yang diandalkan sentien tidak boleh diam-diam dicabut;
     - [Kesinambungan](core_00.000_preamble.md#continuity): jaminan tetap berlaku sepanjang waktu dan pergantian kekuasaan;

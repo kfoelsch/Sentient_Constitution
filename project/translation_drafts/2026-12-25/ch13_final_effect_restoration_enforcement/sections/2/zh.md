@@ -16,8 +16,8 @@
 
 - 序言：
   - [宪法四原则](core_00.000_preamble.md#constitutional-tetrad)：本章承担的要素：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：每项后果均可见且有明确恢复途径；
-    - [及时性](definitions/apex_timeliness_leg.md#timeliness)：恢复循明确途径进行，不留下隐蔽的永久标记；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：每项后果均可见且有明确恢复途径；
+    - [及时性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：恢复循明确途径进行，不留下隐蔽的永久标记；
   - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims)：本章服务的两个目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：有感知者始终能看到哪些途径开放或关闭；
     - [延续](core_00.000_preamble.md#continuity)：恢复地位使有感知者重新充分参与共同生活；

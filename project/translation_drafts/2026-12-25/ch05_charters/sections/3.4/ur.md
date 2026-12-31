@@ -7,11 +7,11 @@
 
 #### 3.4 کلاس P: اختیاری چارٹر، اور جب ان کی ضرورت پڑ جائے۔
 
-کلاس P آپریٹنگ پارٹی کو شائع کرنے کی ترغیب دی جاتی ہے۔ [سسٹم چارٹر](definitions/systems_institutions_charters.md#defc-s911-system-charter) (ایک نظام کے لیے) یا [ادارہ جاتی چارٹر](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (ایک سے زیادہ سسٹم کے لیے، یا کوئی نہیں) جو اس کے چلنے کے لیے فٹ بیٹھتا ہے۔ اس میں مواد کی فہرست استعمال ہو سکتی ہے۔ [§5 کون سا نظام اور ادارہ جاتی چارٹر بیان کرنا ضروری ہے۔](#5-what-system-and-institutional-charters-must-state) اور سیٹ کا نقشہ [§6 چارٹر رول میپ اور اسٹینڈنگ ریکارڈ کی تحویل](#6-the-charter-role-map-and-standing-record-custody) ایک ٹیمپلیٹ کے طور پر. کسی کو شائع کرنا اس باب کے عمل کے تحت کوئی فرض نہیں بناتا:
+کلاس P آپریٹنگ پارٹی کو شائع کرنے کی ترغیب دی جاتی ہے۔ [سسٹم چارٹر](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) (ایک نظام کے لیے) یا [ادارہ جاتی چارٹر](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (ایک سے زیادہ سسٹم کے لیے، یا کوئی نہیں) جو اس کے چلنے کے لیے فٹ بیٹھتا ہے۔ اس میں مواد کی فہرست استعمال ہو سکتی ہے۔ [§5 کون سا نظام اور ادارہ جاتی چارٹر بیان کرنا ضروری ہے۔](#5-what-system-and-institutional-charters-must-state) اور سیٹ کا نقشہ [§6 چارٹر رول میپ اور اسٹینڈنگ ریکارڈ کی تحویل](#6-the-charter-role-map-and-standing-record-custody) ایک ٹیمپلیٹ کے طور پر. کسی کو شائع کرنا اس باب کے عمل کے تحت کوئی فرض نہیں بناتا:
 
 - کوئی مقررہ تاریخ نہیں ([§3.5 جب سسٹم چارٹر یا ادارہ جاتی چارٹر واجب الادا ہے۔](#35-when-a-system-charter-or-institutional-charter-is-due));
 - کوئی تشکیل کی جانچ نہیں ([§7 فارمیشن چیک: آفس ہولڈر اسٹینڈنگ اور صداقت](#7-formation-check-office-holder-standing-and-authenticity));
-- کوئی ضرورت نہیں [چارٹر رول کا نقشہ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ([§6 چارٹر رول میپ اور اسٹینڈنگ ریکارڈ کی تحویل](#6-the-charter-role-map-and-standing-record-custody))، اگرچہ یہ اپنے رضاکارانہ نظام چارٹر یا ادارہ جاتی چارٹر کے ساتھ رکھ سکتا ہے یا اسے خود شائع کر سکتا ہے۔ اور
+- کوئی ضرورت نہیں [چارٹر رول کا نقشہ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) ([§6 چارٹر رول میپ اور اسٹینڈنگ ریکارڈ کی تحویل](#6-the-charter-role-map-and-standing-record-custody))، اگرچہ یہ اپنے رضاکارانہ نظام چارٹر یا ادارہ جاتی چارٹر کے ساتھ رکھ سکتا ہے یا اسے خود شائع کر سکتا ہے۔ اور
 - کوئی ضروری ترمیم یا جائزہ سائیکل نہیں ([§9 ترمیم، جائزہ، اور دائرہ کار کی غلط ترتیب](#9-amendment-review-and-scope-misalignment))۔
 
 اگر ان میں سے کوئی بھی ہوتا ہے تو اشاعت اختیاری ہونا بند ہو جاتی ہے۔

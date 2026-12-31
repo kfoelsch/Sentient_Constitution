@@ -12,7 +12,7 @@
 
 - Thượng nguồn
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) thẩm tra cao;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Kiểm định Thủ tục 2 và [Toàn vẹn Công bố Đề xuất](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Kiểm định Thủ tục 2 và [Toàn vẹn Công bố Đề xuất](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [Chương Hai §16.7 Nghĩa vụ Đại diện Lợi ích Bên liên quan](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (nghĩa vụ của người quản lý đối với những người chịu ảnh hưởng của hệ thống);
   - [Chương Hai mươi §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) Kiểm định Thực chất 1 và chủ thể quyết định.
 - Tiếp theo, [§10](#10-provisional-effect-rule) hiệu lực tạm thời và [§3.3](#33-recorded-effectiveness) việc có hiệu lực được ghi nhận.

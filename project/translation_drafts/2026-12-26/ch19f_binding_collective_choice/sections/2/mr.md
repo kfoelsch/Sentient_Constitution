@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): या फाइलमधील आधार:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): प्रत्येक बंधनकारक निवड तपासता येणारी निकाल नोंद ठेवते;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): निकाल स्वतंत्र पडताळणीसाठी खुले असतात;
-    - [Participation](definitions/apex_participation_leg.md#participation): बंधनकारक निवडीपूर्वी प्रभावित लोकांचे ऐकले जाते;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रत्येक बंधनकारक निवड तपासता येणारी निकाल नोंद ठेवते;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): निकाल स्वतंत्र पडताळणीसाठी खुले असतात;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): बंधनकारक निवडीपूर्वी प्रभावित लोकांचे ऐकले जाते;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांना सेवा देते:
     - [Flourishing](core_00.000_preamble.md#flourishing): संवेदनक्षम जीवांना त्यांना बांधणाऱ्या निवडीत न्याय्य मताधिकार असतो;
     - [Continuity](core_00.000_preamble.md#continuity): सर्व बाजूंना विश्वासार्ह प्रक्रियेतून वाद मिटतात;

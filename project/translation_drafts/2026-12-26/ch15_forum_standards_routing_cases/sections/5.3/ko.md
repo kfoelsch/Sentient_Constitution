@@ -11,7 +11,7 @@
 
 기관은 네 유형의 기록을 다루며 어느 것도 자체로 누구의 상시 지위를 바꾸지 않는다.
 
-- [**심의기관 사건 기록**](definitions/forums_and_routing.md#defa25-forum-case-record)은 기관이 심리하는 분쟁의 파일이다. 이 기록은 다음을 추적한다.
+- [**심의기관 사건 기록**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)은 기관이 심리하는 분쟁의 파일이다. 이 기록은 다음을 추적한다.
   - 청구;
   - 증거;
   - 분류 선택;
@@ -19,7 +19,7 @@
   - 결정 질문 및
   - 해당 사건의 최종 판단.
 - **시스템 또는 기관 인증 기록**은 인증 결과와 의존 한계를 밝힌다. [서브코어 8-F §3 체계 인증 기록](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record)과 [서브코어 9-F §3 기관 인증 기록](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record)에 따라 보관한다.
-- **상시 기록**은 [서브코어 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened)에 따른 제10장의 **기여 상시 기록** 또는 **위반 상시 기록**이다([지위 기록](definitions/standing.md#defa312-standing-record) 참조).
+- **상시 기록**은 [서브코어 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened)에 따른 제10장의 **기여 상시 기록** 또는 **위반 상시 기록**이다([지위 기록](definitions/subcore_03.accountability_standing.md#defa312-standing-record) 참조).
 - **채택 전환 기록**은 관문, 권리 최저선 장부, 잠정 권한을 담은 채택자의 공개 연속 기록이다. 채택자는 [제XXXIII-A조](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)(*단계적 채택과 권리 최저선 연속성*)에 따라 보관한다. 기관은 **제5.6절** 이의에서만 심사하며 보관하지 않는다.
 
 이 두 규칙은 기록 유형을 구분한다.

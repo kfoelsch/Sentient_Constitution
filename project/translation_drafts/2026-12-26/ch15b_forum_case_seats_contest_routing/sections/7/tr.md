@@ -19,7 +19,7 @@
 
 *Yalın ifadeyle, benimseyenin geçişinde neye itiraz edilebileceği, kimin dinlediği ve mercinin neleri yapıp yapamayacağı.*
 
-[Benimseme Geçiş Kaydı](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) itirazı bir [İnceleme Davası](definitions/forums_and_routing.md#defa215-review-case)’dır. Benimseyen, Benimseme Geçiş Kaydını [Madde XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Aşamalı Benimseme ve Haklar Tabanı Sürekliliği*) uyarınca tutar ve yayımlar; bu bölüm görevi değiştirmez. Etkilenen duyarlı varlık, kurum, topluluk veya gözetim organı şunlara itiraz edebilir:
+[Benimseme Geçiş Kaydı](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) itirazı bir [İnceleme Davası](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)’dır. Benimseyen, Benimseme Geçiş Kaydını [Madde XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Aşamalı Benimseme ve Haklar Tabanı Sürekliliği*) uyarınca tutar ve yayımlar; bu bölüm görevi değiştirmez. Etkilenen duyarlı varlık, kurum, topluluk veya gözetim organı şunlara itiraz edebilir:
 
 - **Eşikler ve hazırlık:**
   - eşik kararını, ölçütlerini veya dayandığı kanıtı;
@@ -56,4 +56,4 @@ Merci itiraz edilen kararı veya girdiyi ve ona nasıl dayanıldığını incele
 
 Merci planı, eşik ölçütlerini veya hedefi **belirlememeli**, sabit Haklar Tabanı hedefini düşürmemeli ya da Benimseme Geçişini yeniden yürütmemelidir. Bekleyen itiraz, yürürlük tarihinden itibaren bağlayıcı kısıtlama görevlerini askıya almaz; **On altıncı Bölüm §5** (*Zamanında Çözüm, Önem Kademeleri ve Gecikmeyi Önleme Disiplini*) süreleri alındığında başlar.
 
-**Benimseme Şartı girdileri:** Benimseyenin [Benimseme Şartı](definitions/adoption_and_transition.md#defc-i1-adoption-charter) girdisine, örneğin kayıt koruyucusu, eşik denetimi bağlantısı veya merci yetkisi atamasına itiraz, dinleyen merci ve yetkileri dahil bu bölüme uyar. Benimseyenin verdiği güven düzeyine itiraz burada dinlenmez; bunu [On Üçüncü Bölüm §3.4 Benimseyenler ve Güven Düzeyleri Arasında Eşik Denetimleri](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) düzenler.
+**Benimseme Şartı girdileri:** Benimseyenin [Benimseme Şartı](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) girdisine, örneğin kayıt koruyucusu, eşik denetimi bağlantısı veya merci yetkisi atamasına itiraz, dinleyen merci ve yetkileri dahil bu bölüme uyar. Benimseyenin verdiği güven düzeyine itiraz burada dinlenmez; bunu [On Üçüncü Bölüm §3.4 Benimseyenler ve Güven Düzeyleri Arasında Eşik Denetimleri](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) düzenler.

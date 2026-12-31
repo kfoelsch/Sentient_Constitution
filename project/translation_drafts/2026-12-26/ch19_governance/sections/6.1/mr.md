@@ -14,7 +14,7 @@
 - पुढील संदर्भ: शासन सहभाग आणि पात्रता यांत
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status); पायाभूत घटनात्मक निवड आणि हितधारक यंत्रणा यांत
-  - [Chapter Three — Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) आणि संबंधित
+  - [Chapter Three — Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) आणि संबंधित
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) नोंदी कार्यकारी मजकुराचे मार्ग म्हणून;
   - **चौदावा अध्याय** (*घटनाविरोधी गैरवर्तन*) पात्र **उल्लंघन अक्षातील जागा 7, 8 किंवा 9** निष्कर्षांवरील **अंतिम घटनाविरोधी गैरवर्तन निर्धारण (ACMD)** आणि या उपविभागातील **घटनाविरोधी गैरवर्तन — भरपाई पूर्वअट** यांच्याशी संबंधित योग्य प्रक्रियेचे संरक्षण.
 - सोबत वाचा:

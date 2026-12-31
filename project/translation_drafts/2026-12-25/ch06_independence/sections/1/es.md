@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Antecedentes: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [Supervisión](definitions/apex_oversight_leg.md#oversight-constitutional); [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability).
+- Antecedentes: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional); [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability).
 - Consecuencias: [§3](#3-four-seat-constitutional-requirement) – [§10](#10-relationship-to-later-processes).
 - Leer con:
   - [S3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification);
@@ -21,17 +21,17 @@
 
 <br>
 
-*En términos sencillos: antes de confiar en un proceso constitucional —o en una decisión de nivel de las partes interesadas dentro de un sistema, institución o ámbito de decisión acotado y ya autorizado— hay que separar las funciones que lo componen. Este piso se aplica tanto a la [Capa de Contrato Constitucional](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) como a la [Participación de las Partes Interesadas en el Sistema](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). Un senciente, cargo, sistema de IA, órgano de partes interesadas o representante que busca un resultado no puede también aportar la supuesta comprobación independiente, controlar el registro oficial de esa comprobación ni decidir la impugnación de esta.*
+*En términos sencillos: antes de confiar en un proceso constitucional —o en una decisión de nivel de las partes interesadas dentro de un sistema, institución o ámbito de decisión acotado y ya autorizado— hay que separar las funciones que lo componen. Este piso se aplica tanto a la [Capa de Contrato Constitucional](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) como a la [Participación de las Partes Interesadas en el Sistema](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). Un senciente, cargo, sistema de IA, órgano de partes interesadas o representante que busca un resultado no puede también aportar la supuesta comprobación independiente, controlar el registro oficial de esa comprobación ni decidir la impugnación de esta.*
 
 **Propósito:** El Capítulo Seis separa las funciones de un acto materialmente vinculante mediante cuatro puestos: solicitar o actuar, comprobar, conservar el registro oficial y conocer la impugnación.
 
 **Función:**
 
-- Se aplica tanto a la [Capa de Contrato Constitucional](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) como a la [Participación de las Partes Interesadas en el Sistema](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight).
+- Se aplica tanto a la [Capa de Contrato Constitucional](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) como a la [Participación de las Partes Interesadas en el Sistema](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight).
 - El [Capítulo Tres](core_03.000_definitions_home.md#chapter-three-foundational-definitions) define sus términos, incluido el Acto Materialmente Vinculante.
 - Cada proceso constitucional posterior debe explicar cómo asigna y utiliza los cuatro puestos. Un capítulo posterior puede añadir requisitos más estrictos de separación, recusación, custodia, panel o revisión, y no puede restringir este capítulo, según §10.
 
-**Alcance del capítulo:** Este capítulo se aplica a todo [Acto Materialmente Vinculante](definitions/governance_architecture.md#defa-s33-materially-binding-act), según lo define el Capítulo Tres, incluidos
+**Alcance del capítulo:** Este capítulo se aplica a todo [Acto Materialmente Vinculante](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act), según lo define el Capítulo Tres, incluidos
 
 - una decisión;
 - una autorización o certificación;
@@ -57,4 +57,4 @@ Los puestos de este capítulo definen quién puede hacer qué respecto de un act
 
 Los requisitos generales de independencia para un organismo denominado Organismo Independiente figuran en [Capítulo Siete](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
 
-**Fuera de alcance:** Este capítulo no se aplica a una Parte Operadora de Clase P. Sus actos permanecen dentro de su [unidad privada](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit), una sola persona sintiente, un hogar o un círculo privado acotado al que todos sus miembros eligieron pertenecer. Una Parte Operadora cuyos actos otros deban seguir o puedan considerar resueltos es al menos de Clase L según CS-8.305 y Subcore 8-A. Una sola persona sintiente con un ordenador no necesita un segundo titular. El requisito rige desde el día en que la Parte Operadora realiza un Acto Materialmente Vinculante.
+**Fuera de alcance:** Este capítulo no se aplica a una Parte Operadora de Clase P. Sus actos permanecen dentro de su [unidad privada](definitions/subcore_03.oversight_materiality_and_scrutiny.md#domain-specific-materiality-private-unit), una sola persona sintiente, un hogar o un círculo privado acotado al que todos sus miembros eligieron pertenecer. Una Parte Operadora cuyos actos otros deban seguir o puedan considerar resueltos es al menos de Clase L según CS-8.305 y Subcore 8-A. Una sola persona sintiente con un ordenador no necesita un segundo titular. El requisito rige desde el día en que la Parte Operadora realiza un Acto Materialmente Vinculante.

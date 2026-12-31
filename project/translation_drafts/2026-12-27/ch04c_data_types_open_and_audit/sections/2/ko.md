@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">참조 경로</span></strong></summary>
 
 - 상위 문서: [제XXII조](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*정보 영역의 온전성*).
-- 함께 읽기: [공공 감독 기준 공개](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- 함께 읽기: [공공 감독 기준 공개](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@
 
 - 전문:
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): 이 문서가 담당하는 요소:
-    - [감독](definitions/apex_oversight_leg.md#oversight): 심사자와 대중은 시스템 운영을 확인할 수 있다;
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 공개 데이터의 보류는 정당화해야 하며 이의를 제기할 수 있다;
-    - [참여](definitions/apex_participation_leg.md#participation): 개인은 참여에 필요한 데이터에 접근할 수 있다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 심사자와 대중은 시스템 운영을 확인할 수 있다;
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 공개 데이터의 보류는 정당화해야 하며 이의를 제기할 수 있다;
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 개인은 참여에 필요한 데이터에 접근할 수 있다;
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims): 이 문서가 담당하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 개인은 안전에 중요한 정보를 제때 받는다;
     - [연속성](core_00.000_preamble.md#continuity): 긴급 상황의 조정은 허가를 기다리지 않는다;

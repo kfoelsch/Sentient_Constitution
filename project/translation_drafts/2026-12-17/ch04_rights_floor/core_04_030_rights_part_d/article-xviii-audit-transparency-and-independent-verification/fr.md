@@ -12,7 +12,7 @@
 
 Les trois niveaux de l’audit sont le plancher des droits, la propriété de reconstructibilité et le processus. La certification d’alignement utilise ces niveaux sans constituer un quatrième niveau. Les annexes décrivent le processus sans réduire le plancher.
 
-[Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) · [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) · [CJS-3.110 §5](corpus_joint_structure/cjs_03.110_oversight_operations.md) · [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [implementation/STEWARD_ENTRY_DOORS.md](implementation/STEWARD_ENTRY_DOORS.md#audit)
+[Auditability](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) · [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) · [CJS-3.110 §5](corpus_joint_structure/cjs_03.110_oversight_operations.md) · [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [implementation/STEWARD_ENTRY_DOORS.md](implementation/STEWARD_ENTRY_DOORS.md#audit)
 
 </details>
 
@@ -20,9 +20,9 @@ Les trois niveaux de l’audit sont le plancher des droits, la propriété de re
 <summary><strong><span style="color: #2563eb;">À lire avec</span></strong></summary>
 
 - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad)
-- [Certification d'alignement du système](definitions/system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
-- [Article XVIII-D](#article-xviii-d-duties-to-give-facts) · [Compelled Testimony](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) · XVIII-D · XI-D
-- [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) · [Materiality under Uncertainty](definitions/materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty)
+- [Certification d'alignement du système](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+- [Article XVIII-D](#article-xviii-d-duties-to-give-facts) · [Compelled Testimony](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) · XVIII-D · XI-D
+- [Classification-Scaled Governance](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) · [Materiality under Uncertainty](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty)
 
 </details>
 
@@ -39,18 +39,18 @@ Les trois niveaux de l’audit sont le plancher des droits, la propriété de re
 - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)
 - [Article XXII](#article-xxii-info-sphere-integrity)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
-- [Certification d'alignement du système](definitions/system_certification.md#defc-s81-system-alignment-certification)
+- [Certification d'alignement du système](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions (O · M · A · C)</span></strong></summary>
 
-- [Auditabilité](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Transparence](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Matérialité](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [Dépendance](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [Risque](definitions/safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/safety_resilience_emergency.md#risk-a) · [A](definitions/safety_resilience_emergency.md#risk-a) · [C](definitions/safety_resilience_emergency.md#risk-c)
+- [Auditabilité](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Transparence](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Matérialité](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [Dépendance](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [Risque](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-c)
 
 </details>
 
@@ -66,7 +66,7 @@ Les trois niveaux de l’audit sont le plancher des droits, la propriété de re
 
 <br>
 
-*En termes simples, lorsqu’un système affecte réellement votre vie, vous avez le droit d’en voir assez pour qu’un tiers puisse le vérifier. Plusieurs examinateurs indépendants doivent pouvoir détecter et corriger les problèmes. L’audit relève de la surveillance. La certification d’alignement du système en est une forme importante. Les dossiers doivent être conservés et remis, les divulgations requises faites et les témoignages légalement exigés fournis, sous réserve du droit au silence. [8-B](definitions/system_certification.md#defc-s81-system-alignment-certification)*
+*En termes simples, lorsqu’un système affecte réellement votre vie, vous avez le droit d’en voir assez pour qu’un tiers puisse le vérifier. Plusieurs examinateurs indépendants doivent pouvoir détecter et corriger les problèmes. L’audit relève de la surveillance. La certification d’alignement du système en est une forme importante. Les dossiers doivent être conservés et remis, les divulgations requises faites et les témoignages légalement exigés fournis, sous réserve du droit au silence. [8-B](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)*
 
 Le présent Article fixe des **seuils constitutionnels** applicables à l’audit, à la transparence et à la vérification indépendante au regard des [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) :
 

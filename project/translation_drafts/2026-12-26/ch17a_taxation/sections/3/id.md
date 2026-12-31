@@ -20,7 +20,7 @@
 
 *Sederhananya: sebelum mengesahkan atau mempertahankan pajak, majelis harus dapat menjawab ya pada setiap pertanyaan ini secara tertulis.*
 
-Setiap pajak dan setiap perubahannya harus melalui uji berikut. Majelis menyatakan dalam [Catatan Undang-undang](definitions/governance_architecture.md#act-record) bagaimana pajak memenuhi tiap uji:
+Setiap pajak dan setiap perubahannya harus melalui uji berikut. Majelis menyatakan dalam [Catatan Undang-undang](definitions/subcore_03.accountability_governance_architecture.md#act-record) bagaimana pajak memenuhi tiap uji:
 
 - **Adil dan terbuka:**
   - **Sah dan terbuka:**

@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ร่องรอย</span></strong></summary>
 
-- ส่วนก่อนหน้า: [บทที่ยี่สิบเอ็ด มาตรา 10.1 ความต่อเนื่องของความเป็นกฎหมายสูงสุดและสิทธิคัดค้านระหว่างแก้ไข](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) ความต่อเนื่องของความเป็นกฎหมายสูงสุดระหว่างแก้ไข [บทที่สาม *ชั้นอำนาจและลำดับชั้นภายใน*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)
+- ส่วนก่อนหน้า: [บทที่ยี่สิบเอ็ด มาตรา 10.1 ความต่อเนื่องของความเป็นกฎหมายสูงสุดและสิทธิคัดค้านระหว่างแก้ไข](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) ความต่อเนื่องของความเป็นกฎหมายสูงสุดระหว่างแก้ไข [บทที่สาม *ชั้นอำนาจและลำดับชั้นภายใน*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)
 - มาตราย่อย: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation)
 - ส่วนถัดไป: [§6](#6-disputes-involving-external-legal-orders) ศาลภายนอกและช่องทางทบทวนภายในที่คงไว้ [บทที่ยี่สิบ](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) การไม่ถดถอยในการใช้ลำดับชั้นภายใน
-- อ่านร่วมกับ: [บทที่สาม *ชั้นอำนาจและลำดับชั้นภายใน*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) ตามการอ้างข้ามจากข้อความที่มีผล §4.1
+- อ่านร่วมกับ: [บทที่สาม *ชั้นอำนาจและลำดับชั้นภายใน*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) ตามการอ้างข้ามจากข้อความที่มีผล §4.1
 </details>
 
 <br>

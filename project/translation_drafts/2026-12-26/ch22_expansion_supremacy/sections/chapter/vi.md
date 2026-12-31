@@ -30,9 +30,9 @@
 
 - Thượng nguồn
   - [Chương Hai mươi](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) không thụt lùi và Phép kiểm tra Nội dung 1;
-  - [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), và các khái niệm liên quan đến
-  - ranh giới của [Bộ văn bản](definitions/corpus_and_authority.md#defi13-corpus).
+  - [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), và các khái niệm liên quan đến
+  - ranh giới của [Bộ văn bản](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 - Các tiểu mục:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - Đọc cùng:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*Bảo đảm công lý, bồi hoàn và phục hồi*) khi các quy tắc của chương viện dẫn để thi hành quyết định liên thẩm quyền;
   - [Chương Mười Ba mục 5 — *Tính thực tế của thực thi*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) khi được dẫn ở Chương Mười Lăm mục 4.3;
-  - [Bộ văn bản và Hệ thống Thẩm quyền](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (cụm **Def.I1** — đọc cùng
-  - [Bộ văn bản](definitions/corpus_and_authority.md#defi13-corpus) về lưu giữ và thông qua).
+  - [Bộ văn bản và Hệ thống Thẩm quyền](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (cụm **Def.I1** — đọc cùng
+  - [Bộ văn bản](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) về lưu giữ và thông qua).
 </details>
 
 <br>

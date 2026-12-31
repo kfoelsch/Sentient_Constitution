@@ -15,16 +15,16 @@
   - [अध्याय दो §3.3 अपमानजनक प्रक्रिया-विरोध](core_02.000_values_principles.md#33-anti-degrading-process) (2.000 §3.3), और
   - [§20 एकीकृत अनुप्रयोग](core_02.050_governance_incentive_application.md#20-integrated-application)।
 - आगे की व्यवस्था: [अध्याय बारह §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*उल्लंघन, सुधार और रोकथाम*); [अनुच्छेद XXIX-B](#article-xxix-b-restriction-floors) (*प्रतिबंध के न्यूनतम मानक*)।
-- साथ पढ़ें: [क्रूरता](definitions/harm_and_proportionality.md#defa13-cruelty) (*अध्याय तीन क्रूरता-विरोधी न्यूनतम मानक देता है: पीड़ा अपने आप में उद्देश्य नहीं हो सकती*)।
+- साथ पढ़ें: [क्रूरता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) (*अध्याय तीन क्रूरता-विरोधी न्यूनतम मानक देता है: पीड़ा अपने आप में उद्देश्य नहीं हो सकती*)।
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
 
-- [निर्णयन और विवाद समाधान](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
-- [क्रूरता](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [प्रतितोष और उपचार](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [निर्णयन और विवाद समाधान](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [क्रूरता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
+- [प्रतितोष और उपचार](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
 
 </details>
 <br>
@@ -38,5 +38,5 @@
   - प्रतिपूर्ति, उपचार और आचरण या प्रणालियों में बदलाव के जरिए सुधार सुनिश्चित करना;
   - जहाँ संभव हो, पुनर्वास, सुरक्षा-उपाय और अन्य टिकाऊ नियंत्रणों से पुनरावृत्ति रोकना;
   - श्रेय और परिणाम सही पक्षों को देना — आधिकारिक अभिलेख में साक्ष्य के आधार पर — **उप-मूल 10-B और 10-D** (*स्थिति-अभिलेख और स्थिति-मापन*) के अनुसार।
-- **क्रूरता-विरोधी न्यूनतम मानक:** न्याय का प्रशासन पीड़ा को अपने आप में उद्देश्य बनाकर नहीं किया जा सकता। अध्याय तीन में इस मानक का आधार [क्रूरता](definitions/harm_and_proportionality.md#defa13-cruelty) है।
+- **क्रूरता-विरोधी न्यूनतम मानक:** न्याय का प्रशासन पीड़ा को अपने आप में उद्देश्य बनाकर नहीं किया जा सकता। अध्याय तीन में इस मानक का आधार [क्रूरता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) है।
 <a id="article-xxix-b-restriction-floors"></a>

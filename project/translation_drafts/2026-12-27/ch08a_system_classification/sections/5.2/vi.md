@@ -14,7 +14,7 @@ Hệ thống Lớp B thường là hạ tầng, lớp điều khiển hoặc đ�
 
 **Lớp B — ngưỡng** (ít nhất Lớp B theo bất kỳ một lộ trình nào)
 - **Lộ trình rủi ro:** LEQU hằng năm gặp rủi ro đạt dải Lớp B của [§4.1 Đường rủi ro](#41-risk-line)
-- **Lộ trình rủi ro sinh tồn:** hệ thống đóng góp đáng kể vào [Rủi ro sinh tồn](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) **đáng tin cậy**, dù kết quả ít có khả năng đến đâu (về áp lực môi trường, xem [§4.1 Đường rủi ro](#41-risk-line)). Hệ thống chỉ ở Lớp B và ngoài Lớp A khi mọi điều sau đúng với mọi đường nhân quả như vậy.
+- **Lộ trình rủi ro sinh tồn:** hệ thống đóng góp đáng kể vào [Rủi ro sinh tồn](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) **đáng tin cậy**, dù kết quả ít có khả năng đến đâu (về áp lực môi trường, xem [§4.1 Đường rủi ro](#41-risk-line)). Hệ thống chỉ ở Lớp B và ngoài Lớp A khi mọi điều sau đúng với mọi đường nhân quả như vậy.
   - **Cần thêm một hỏng hóc:** kết quả còn cần ít nhất một hỏng hóc độc lập với hệ thống và không phát sinh từ chính hỏng hóc của hệ thống
   - **Biện pháp bảo vệ độc lập có thể ngăn chặn:** đã chứng minh biện pháp bảo vệ ngoài quyền kiểm soát của Bên Vận hành có thể ngăn kết quả trước khi thiệt hại không thể đảo ngược. Nếu mất biện pháp đó hoặc không còn chứng minh được hiệu quả, hệ thống thuộc Lớp A
   - **Đánh giá cùng nhau:** cả hai điểm vẫn đúng khi đánh giá chung các hệ thống cùng kiểm soát hoặc có thể hỏng do cùng nguyên nhân
@@ -36,5 +36,5 @@ Mẫu hình điển hình của hệ thống Lớp B:
 
 **Không thuộc Lớp B khi:**
 
-- kết quả rủi ro dưới Lớp B, bên phụ thuộc có thể tiếp tục ở cấu hình suy giảm/thay thế và hệ thống không đóng góp đáng kể vào rủi ro đáng tin cậy [Rủi ro sinh tồn](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
-- đường sống còn không thể thay thế, hoặc [Rủi ro sinh tồn](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) đáng tin cậy đáp ứng lộ trình rủi ro sinh tồn của [§5.1 Lớp A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) → **A**
+- kết quả rủi ro dưới Lớp B, bên phụ thuộc có thể tiếp tục ở cấu hình suy giảm/thay thế và hệ thống không đóng góp đáng kể vào rủi ro đáng tin cậy [Rủi ro sinh tồn](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
+- đường sống còn không thể thay thế, hoặc [Rủi ro sinh tồn](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) đáng tin cậy đáp ứng lộ trình rủi ro sinh tồn của [§5.1 Lớp A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) → **A**

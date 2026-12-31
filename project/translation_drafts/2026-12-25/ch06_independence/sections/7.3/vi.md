@@ -11,9 +11,9 @@ Một doanh nghiệp do một hoặc vài thực thể có tri giác điều hà
 
 **Tính độc lập của nhóm:**
 
-- **Độc lập với doanh nghiệp:** Người nắm giữ vị trí phải [độc lập](definitions/governance_architecture.md#independence) với doanh nghiệp khởi xướng. Người đó ở ngoài [Ranh giới kiểm soát thực chất](definitions/governance_architecture.md#defa-s48-material-control-line) của doanh nghiệp và không có lợi ích nào từ điều hành vi đó quyết định. Nhà cung cấp, bên cho vay, chủ nhà hoặc khách hàng mà doanh nghiệp phụ thuộc không độc lập đối với hành vi liên quan đến sự phụ thuộc đó, chẳng hạn tranh chấp về chính hợp đồng của nhà cung cấp, vì hành vi cũng quyết định vấn đề ảnh hưởng đến họ.
+- **Độc lập với doanh nghiệp:** Người nắm giữ vị trí phải [độc lập](definitions/subcore_03.accountability_governance_architecture.md#independence) với doanh nghiệp khởi xướng. Người đó ở ngoài [Ranh giới kiểm soát thực chất](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) của doanh nghiệp và không có lợi ích nào từ điều hành vi đó quyết định. Nhà cung cấp, bên cho vay, chủ nhà hoặc khách hàng mà doanh nghiệp phụ thuộc không độc lập đối với hành vi liên quan đến sự phụ thuộc đó, chẳng hạn tranh chấp về chính hợp đồng của nhà cung cấp, vì hành vi cũng quyết định vấn đề ảnh hưởng đến họ.
 
-- **Một bản đồ chung cho nhóm:** Nhóm công bố một [Sơ đồ vai trò của Hiến chương](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) cho các vị trí mà nhóm đảm nhiệm, và mỗi thành viên có thể tiếp nhận bản đồ đó bằng cách dẫn chiếu. Bản đồ riêng của từng thành viên vẫn nêu người thay thế và tuyến độc lập của mình.
+- **Một bản đồ chung cho nhóm:** Nhóm công bố một [Sơ đồ vai trò của Hiến chương](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) cho các vị trí mà nhóm đảm nhiệm, và mỗi thành viên có thể tiếp nhận bản đồ đó bằng cách dẫn chiếu. Bản đồ riêng của từng thành viên vẫn nêu người thay thế và tuyến độc lập của mình.
 
 - **Phục vụ lẫn nhau:** Các thành viên có thể đảm nhiệm vị trí của nhau trong những hành vi khác nhau. Hai thành viên không được kiểm tra hành vi của nhau như một cặp khép kín; việc luân phiên cũng không được chuyển một hành vi đến người nắm giữ nằm trong đường kiểm soát của người khởi xướng.
 
@@ -29,7 +29,7 @@ Một doanh nghiệp do một hoặc vài thực thể có tri giác điều hà
 - **Giới hạn tiếp nhận:** Nhóm có thể từ chối hoặc hoãn tiếp nhận một ứng viên vì lý do gắn với năng lực phục vụ của nhóm, để nhóm không bị buộc nhận quá khả năng. Các lý do gồm:
   - **Năng lực:** khối lượng hành vi ràng buộc trọng yếu dự kiến của ứng viên sẽ dùng hết năng lực mà các thành viên hiện tại trông cậy. Nhóm có thể giới hạn khối lượng nhận từ mỗi thành viên hoặc lập danh sách chờ;
   - **Mức độ phù hợp:** loại hoặc cấp của hành vi ứng viên nằm ngoài năng lực chuyên môn và nhân sự của người nắm giữ vị trí trong nhóm, chẳng hạn công việc cần mức dự phòng năng lực cao hơn nhóm có ([§7.6](#76-stake-class-and-what-does-not-justify-a-merger));
-  - **Tính độc lập:** người nắm giữ vị trí của nhóm không thể xử lý hành vi của ứng viên một cách độc lập vì ứng viên nằm trong [Ranh giới kiểm soát thực chất](definitions/governance_architecture.md#defa-s48-material-control-line) của một người trong số họ; và
+  - **Tính độc lập:** người nắm giữ vị trí của nhóm không thể xử lý hành vi của ứng viên một cách độc lập vì ứng viên nằm trong [Ranh giới kiểm soát thực chất](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) của một người trong số họ; và
   - **Hành vi:** ứng viên trước đây đã vi phạm các điều khoản nhóm công bố hoặc không chấp nhận các điều khoản đó.
 
 - **Cách áp dụng giới hạn:** Mọi giới hạn tiếp nhận:
@@ -41,7 +41,7 @@ Một doanh nghiệp do một hoặc vài thực thể có tri giác điều hà
 
 **Chi phí, rời nhóm và dữ liệu:**
 
-- **Không gài bẫy:** Điều khoản của nhóm không được khiến vị trí trở thành một khoản chi phí mà doanh nghiệp không thể gánh nổi ([Gánh nặng có thể tránh](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+- **Không gài bẫy:** Điều khoản của nhóm không được khiến vị trí trở thành một khoản chi phí mà doanh nghiệp không thể gánh nổi ([Gánh nặng có thể tránh](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
 
 - **Rời nhóm:** Thành viên rời đi mang theo hồ sơ của mình. Nhóm không được giữ lại hồ sơ hoặc yêu cầu thành viên bỏ hồ sơ mới được rời đi. Nhóm:
   - cung cấp cho thành viên bản xuất đầy đủ Act Record và dữ liệu bên trong ở định dạng mà thành viên hoặc đơn vị lưu trữ mới có thể sử dụng ([S4-B §7.2](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability)), đồng thời thông báo trước mọi giới hạn hợp pháp đối với việc xuất;

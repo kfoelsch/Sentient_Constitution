@@ -26,9 +26,9 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): इस फाइल के आधार:
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): नीति के वादा किए प्रभाव लिखकर वास्तविक घटनाओं से जाँचे जाते हैं;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): मूल्यांकन प्रस्ताव और निर्णय करने वाले निकाय से बाहर होता है;
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): प्रभावित चेतन जीव निर्णय से पहले मूल्यांकन पढ़ सकते हैं;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): नीति के वादा किए प्रभाव लिखकर वास्तविक घटनाओं से जाँचे जाते हैं;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): मूल्यांकन प्रस्ताव और निर्णय करने वाले निकाय से बाहर होता है;
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): प्रभावित चेतन जीव निर्णय से पहले मूल्यांकन पढ़ सकते हैं;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य:
     - [समृद्धि](core_00.000_preamble.md#flourishing): नीति को कल्याण पर उसके प्रभाव से आँका जाता है, दावे से नहीं;
     - [निरंतरता](core_00.000_preamble.md#continuity): विफल नीतियाँ खोजकर सुधारी जाती हैं;

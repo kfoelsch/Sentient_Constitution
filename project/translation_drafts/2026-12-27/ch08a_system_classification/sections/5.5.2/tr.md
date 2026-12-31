@@ -21,9 +21,9 @@ P Sınıfının iki tipik örüntüsü vardır: özel birim ve olağan topluluk 
       - kullanım olağan kalır ve aksatıcı olmaz
       - kayda değer dış risk, yük veya bağımlılık doğurmaz
       - özel sınırları önemli ölçüde aşmaz
-- **Olağan topluluk örüntüsü:** veren, üreten, öğreten, bakım sağlayan, ağırlayan veya paylaşan bir grup, kimse verdiklerini kabul etmek zorunda değildir, grup kimsenin ihtiyacına erişimini denetlemez ve faaliyeti [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) her çizgisinin altında kalır (yeni gelen mültecilere yorgan veren bir dikiş topluluğu)
+- **Olağan topluluk örüntüsü:** veren, üreten, öğreten, bakım sağlayan, ağırlayan veya paylaşan bir grup, kimse verdiklerini kabul etmek zorunda değildir, grup kimsenin ihtiyacına erişimini denetlemez ve faaliyeti [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) her çizgisinin altında kalır (yeni gelen mültecilere yorgan veren bir dikiş topluluğu)
 
 Sınırlamanın kapsamı örüntüye bağlıdır:
 
 - **Özel birim:** sınırlama, çıktıların, verilerin veya etkilerin daha geniş sistemlere dolaylı yayılmaması için bilgi ve davranış boyutlarını içerir
-- **Olağan topluluk faaliyeti:** [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) her çizgisinin altındaki faaliyet bu sınırlama testine tabi değildir
+- **Olağan topluluk faaliyeti:** [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) her çizgisinin altındaki faaliyet bu sınırlama testine tabi değildir

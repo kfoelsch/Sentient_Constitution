@@ -22,11 +22,11 @@
   - ارجاع موضوعی (مطالعه همراه الزامی): [فصل دوازدهم §۴.۵ قفل‌های ویژه](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*ارجاع قفل مسیر مشروط پرسش ۳ برای اشباع مسیر اعتراض یا فضای اطلاعاتی، فقط قفل‌های عمومی*).
   - همراه بخوانید:
     - **فضای اطلاعاتی و یکپارچگی:**
-      - [فضای اطلاعاتی](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [یکپارچگی معرفتی](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [فضای اطلاعاتی](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [یکپارچگی معرفتی](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **حقیقت، شفافیت و تعریف‌ها:**
-      - [حقیقت (قید قانون اساسی)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), و
-      - [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) in
+      - [حقیقت (قید قانون اساسی)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), و
+      - [شفافیت](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) in
       - **فصل سوم**.
 - **زمینه حقوق و اجرا:**
   - حقوق و راستی‌آزمایی: [ماده XI-B: بیان عادی](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) و [ماده XVIII: ممیزی، شفافیت و راستی‌آزمایی مستقل](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) در **فصل چهارم**. این‌ها کف حقوق و انضباط راستی‌آزمایی را بدون انتقال بازبینی تعیین فراهم می‌کنند.
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
 
-- [یکپارچگی معرفتی](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [فضای اطلاعاتی](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [حقیقت (قید قانون اساسی)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [یکپارچگی معرفتی](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [فضای اطلاعاتی](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [حقیقت (قید قانون اساسی)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [شفافیت](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 رفتار فقط وقتی در دامنه است که یکی از آثار مادی زیر را داشته باشد:
 
 - **یکپارچگی و وضوح:**
-  - فرسایش شرایط [**یکپارچگی معرفتی**](definitions/truth_and_publication.md#defo21-epistemic-integrity) یا [**حقیقت**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint).
+  - فرسایش شرایط [**یکپارچگی معرفتی**](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) یا [**حقیقت**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint).
   - دفن کردن وضوح مرتبط با تصمیم زیر حجم یا ابهام.
 - **اعتراض و اصلاح:**
   - خنثی کردن اعتراض‌پذیری عملی ادعاهای مادی در مقیاس جمعیت.
@@ -83,7 +83,7 @@
 - **هرزنامه، اشباع و جایگزینی:**
   - گفت‌وگوی ساختگی یا هرزنامه طراحی‌شده برای فرسودن ظرفیت تعدیل انسانی، بررسی واقعیت یا ممیزی.
   - اشباع کانال‌های اطلاع حکمرانی، انتشار قانون اساسی یا ارتباطات کف حقوق.
-  - جایگزینی وضوح مرتبط با تصمیم با حجم، قالب‌بندی یا جذب توجه، به‌گونه‌ای که تعهدات [**شفافیت**](definitions/transparency_and_audit.md#defo17-transparency) را در موارد مادی خنثی کند.
+  - جایگزینی وضوح مرتبط با تصمیم با حجم، قالب‌بندی یا جذب توجه، به‌گونه‌ای که تعهدات [**شفافیت**](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) را در موارد مادی خنثی کند.
 
 **استثناها.** این زیربخش موارد زیر را اشباع فضای اطلاعاتی **نمی‌داند**:
 

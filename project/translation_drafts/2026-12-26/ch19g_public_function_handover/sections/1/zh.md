@@ -48,4 +48,4 @@
 - 是否解散机构或对其命令施加后果，属于审理该事项的论坛职权；以及
 - 紧急小组的权力，由[第十六章§7 升级链、能力与紧急继任](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession)规定。
 
-**资金周期：** 本文件以资金周期计算的所有时限均采用[第十九章§8 公共职能连续性与移交](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle)中为期一年的[资金周期](core_18.000_governance.md#8-continuity-of-public-functions-and-handover)。
+**资金周期：** 本文件以资金周期计算的所有时限均采用[第十九章§8 公共职能连续性与移交](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle)中为期一年的[资金周期](core_18.000_governance.md#8-continuity-of-public-functions-and-handover)。

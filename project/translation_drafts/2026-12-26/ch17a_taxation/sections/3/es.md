@@ -20,7 +20,7 @@
 
 *En términos sencillos: antes de promulgar o mantener un impuesto, la asamblea debe poder responder por escrito que sí a cada pregunta.*
 
-Todo impuesto y todo cambio tributario debe superar estas pruebas. La asamblea indica en su [Registro de Actos](definitions/governance_architecture.md#act-record) cómo las supera:
+Todo impuesto y todo cambio tributario debe superar estas pruebas. La asamblea indica en su [Registro de Actos](definitions/subcore_03.accountability_governance_architecture.md#act-record) cómo las supera:
 
 - **Justo y abierto:**
   - **Lícito y abierto:**

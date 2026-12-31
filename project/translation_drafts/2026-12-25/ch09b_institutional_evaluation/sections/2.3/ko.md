@@ -11,7 +11,7 @@
 
 최초 기관 인증 기록은 채택 문서가 해당 기관 등급에 대해 정한 기간 안에 작성해야 합니다.
 
-- **새 기관:** 기간은 [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 따라 다른 이들에게 처음으로 실질적 영향을 미친 날부터 시작하며, 최초 인증은 잠정 인증입니다.
+- **새 기관:** 기간은 [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 따라 다른 이들에게 처음으로 실질적 영향을 미친 날부터 시작하며, 최초 인증은 잠정 인증입니다.
 - **통지에 따라 재분류된 등급 P 기관:** 기간은 새 기관과 마찬가지로 [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)에 따른 통지일에 시작합니다. 이미 끝난 채택 전환 기간으로부터 시작하지 않습니다.
 - **이미 운영 중인 기관:** 기간은 [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window)(*단계적 채택과 권리 바닥의 연속성*)에 따른 채택 전환 기간이며, [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due)의 기본 규칙과 일치합니다.
 - **기간을 놓친 경우:** 아래의 면책 사유가 없는데 최초 인증 절차를 거치지 않은 채 기간이 끝난 기관은 기록하고 시정해야 할 결함이 생기며, 기간 만료로 해당 절차가 열립니다. 이미 운영 중인 등급 L 이상 기관에는 아래의 이정표 실패도 적용됩니다. 관문은 없으므로 기관은 운영을 중단하거나 운영에서 배제되지 않습니다([§2.2 No Permission and No Gate on Forming or Running](#22-no-permission-and-no-gate-on-forming-or-running)).

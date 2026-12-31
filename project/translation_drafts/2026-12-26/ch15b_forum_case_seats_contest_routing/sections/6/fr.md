@@ -19,7 +19,7 @@
 
 *En termes simples, comment contester un registre de position, ce qui peut être allégué, ce que le forum peut faire et où va chaque type de contestation.*
 
-Une contestation de registre de position est une [Affaire en réexamen](definitions/forums_and_routing.md#defa215-review-case). Le registre peut être contesté avant ou après tout dépôt, comme suit :
+Une contestation de registre de position est une [Affaire en réexamen](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Le registre peut être contesté avant ou après tout dépôt, comme suit :
 
 - **Présentation d’une contestation :**
   - Une contestation soulevée sur le registre avant tout dépôt, auprès du dépositaire, de l’autorité d’ouverture ou de tout bureau de l’institution, est consignée au registre, marquée *en contestation* et orientée par le dépositaire selon [Sous-noyau 10-B §8.3 Contestation reçue du registre de position](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record). Les délais par niveau du **Chapitre Seize §5** (*Résolution en temps utile, niveaux de matérialité et discipline anti-retard*) courent dès réception, et le **registre d’affaire de forum** s’ouvre lorsque la contestation atteint le forum.

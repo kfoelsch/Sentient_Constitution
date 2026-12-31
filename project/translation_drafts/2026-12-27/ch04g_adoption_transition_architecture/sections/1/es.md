@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Origen: [Artículo XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Gobernanza, continuidad y reajuste de referencia en la transición de adopción*).
-- Leer junto con: [Transición de adopción](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- Leer junto con: [Transición de adopción](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 Esfuerzo 5: Alinear las nuevas instituciones y sistemas desde el primer día](#8-push-5-align-new-institutions-and-systems-from-day-one): mantener alineados los nuevos sistemas e instituciones desde el inicio;
 - **Qué mantiene la integridad de los esfuerzos:**
   - [§9 Capacidad transversal, fuerza laboral y preparación cívica](#9-cross-cutting-capability-workforce-and-civic-readiness): el mínimo de formación, alfabetización y uso práctico exigido antes de declarar exigibles las obligaciones de prestación;
-  - [§10 Hitos verificados, vías de salida y entrega al estado estable](#10-verified-gates-off-ramps-and-steady-state-handoff): cómo los cinco esfuerzos orientan decisiones verificadas, activan vías de salida cuando se estancan y culminan en la [Carta de Adopción](definitions/adoption_and_transition.md#defc-i1-adoption-charter);
+  - [§10 Hitos verificados, vías de salida y entrega al estado estable](#10-verified-gates-off-ramps-and-steady-state-handoff): cómo los cinco esfuerzos orientan decisiones verificadas, activan vías de salida cuando se estancan y culminan en la [Carta de Adopción](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter);
   - [§11 Registro de cumplimiento del piso de derechos](#11-rights-floor-attainment-ledger): las reglas de cada registro, incluidos qué mide, cómo se verifica, cuándo falla un ámbito y cómo se publica; y
   - [§12 Preparación para la aplicación y protección provisional](#12-enforcement-readiness-and-interim-protection): cómo se declara exigible un piso de derechos y qué protege a los seres sintientes hasta entonces.

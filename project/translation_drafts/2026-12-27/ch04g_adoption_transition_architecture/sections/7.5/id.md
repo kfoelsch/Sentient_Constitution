@@ -10,5 +10,5 @@
 
 Jika sistem atau properti lama yang secara material tidak patuh tidak dapat dibuat patuh, atau pengelolanya menolak bekerja sama:
 
-- **remediasi:** pihak pengadopsi mengarahkannya ke [Remediasi Aset](definitions/reopening_and_review.md#defc-i4-asset-remediation) menurut [Pasal XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Properti dan Sistem yang Tidak Patuh; Insentif Pengalihan Sukarela*); dan
+- **remediasi:** pihak pengadopsi mengarahkannya ke [Remediasi Aset](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) menurut [Pasal XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Properti dan Sistem yang Tidak Patuh; Insentif Pengalihan Sukarela*); dan
 - **penyalahgunaan:** penyalahgunaan antikonstitusional permanen tetap diatur oleh [Pasal XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Penggunaan Properti dan Sumber Daya yang Antikonstitusional*).

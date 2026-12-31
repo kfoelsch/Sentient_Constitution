@@ -10,7 +10,7 @@
 O órgão mantém uma reserva que o protege de falhas fiscais do pagador e paga aumentos de trabalho.
 
 - **Quanto:**
-  - **Mínimo:** a reserva contém ao menos o piso do órgão por um [ciclo de financiamento](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle). Depois de atingir o mínimo pela primeira vez, ficar abaixo dele é insuficiência do financiamento;
+  - **Mínimo:** a reserva contém ao menos o piso do órgão por um [ciclo de financiamento](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle). Depois de atingir o mínimo pela primeira vez, ficar abaixo dele é insuficiência do financiamento;
   - **Meta:** a meta publicada é por padrão o piso de três ciclos. O texto designador pode fixar meta maior, nunca menor; e
   - **Na meta:** atingida a meta, cessam as contribuições programadas. Só recomeçam para restaurar a reserva após saque ou atingir meta maior quando o piso sobe. Os rendimentos permanecem na reserva.
 - **Constituição e restauração:**

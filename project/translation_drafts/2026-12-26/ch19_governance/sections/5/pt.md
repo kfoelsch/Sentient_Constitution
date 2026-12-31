@@ -16,21 +16,21 @@
   - [5.1](#51-stewardship-direction),
   - [5.2](#52-ecosystem-value-orientation), e
   - [5.3](#53-public-institutions-supporting-stewardship); definições canônicas dos requisitos de custódia em
-  - [*Obrigação de custódia estratégica*](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
-  - [*Dever de revisão e correção*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty),
-  - [*Dever de redução de encargos*](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), e
-  - [*Falha de custódia*](definitions/stewardship_and_trust.md#defc37-stewardship-failure), lido por meio do
-  - [**Def.C3** grupo composto de custódia](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), incluindo referências cruzadas a
+  - [*Obrigação de custódia estratégica*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
+  - [*Dever de revisão e correção*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty),
+  - [*Dever de redução de encargos*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), e
+  - [*Falha de custódia*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure), lido por meio do
+  - [**Def.C3** grupo composto de custódia](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), incluindo referências cruzadas a
   - [Capítulo Dois §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) e (
-  - [*Encargo evitável*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
-  - [*Capacidade produtiva*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity);
-  - [*Eficiência constitucional*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) quando aplicável.
+  - [*Encargo evitável*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
+  - [*Capacidade produtiva*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity);
+  - [*Eficiência constitucional*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) quando aplicável.
 - Ler com:
   - [Capítulo Quatro](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Piso de Direitos;
   - [Capítulo Três](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) for
-  - [*Capacidade produtiva*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity),
-  - [*Eficiência constitucional*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
-  - [*Encargo evitável*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden), e as definições dos deveres de custódia citadas no texto.
+  - [*Capacidade produtiva*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity),
+  - [*Eficiência constitucional*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
+  - [*Encargo evitável*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden), e as definições dos deveres de custódia citadas no texto.
 </details>
 
 <br>
@@ -43,9 +43,9 @@ Esses compromissos incluem o **Objetivo Fundacional: Bem-estar** (Capítulo Dois
 
 Esse alinhamento se aplica ao longo do tempo, dos níveis de classificação e das fronteiras federadas, **dentro do escopo da elaboração autorizada de regras** segundo a seção 3 deste capítulo.
 
-Os requisitos de custódia desta seção constam do **Capítulo Três** sob os títulos seguintes e vinculam aqui os responsáveis dentro desse escopo autorizado. **Obrigação de custódia estratégica** e **Falha de custódia** são lidas juntas pelo grupo composto [**Custódia, disciplina de governança e capacidade dos sistemas compartilhados**](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity).
+Os requisitos de custódia desta seção constam do **Capítulo Três** sob os títulos seguintes e vinculam aqui os responsáveis dentro desse escopo autorizado. **Obrigação de custódia estratégica** e **Falha de custódia** são lidas juntas pelo grupo composto [**Custódia, disciplina de governança e capacidade dos sistemas compartilhados**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity).
 
-- [**Obrigação de custódia estratégica**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-- [**Dever de revisão e correção**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-- [**Dever de redução de encargos**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
-- [**Falha de custódia**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [**Obrigação de custódia estratégica**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**Dever de revisão e correção**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**Dever de redução de encargos**](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**Falha de custódia**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)

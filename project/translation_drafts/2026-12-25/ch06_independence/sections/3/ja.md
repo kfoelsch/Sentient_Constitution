@@ -78,10 +78,10 @@ flowchart TB
 
 重大な拘束力を持つ行為には、機能的に区別された四つの席がある。各席の標準的な意味は第五章が定め、本節はプロセス横断的な配置と両立しない組合せの規則を定める：
 
-1. **[開始席](definitions/governance_architecture.md#defa-s32-initiating-seat)** — 行為を申請、提案、運用、主張、またはその他の方法で開始する。
-2. **[検証・認可席](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — 適用される基準に照らして証拠と権限を確認し、行為を検証、認可、拒否または条件付けする。
-3. **[記録席](definitions/governance_architecture.md#defa-s37-record-seat)** — 検証・認可席の決定内容を[行為記録](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)に記入し、版管理、保持、保全および公開を行う。
-4. **[異議申立て席](definitions/governance_architecture.md#defa-s31-contest-seat)** — 異議を受理・審査し、権限の範囲で訂正や制限を命じ、権限外の問題を適切な経路に回付する。
+1. **[開始席](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — 行為を申請、提案、運用、主張、またはその他の方法で開始する。
+2. **[検証・認可席](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — 適用される基準に照らして証拠と権限を確認し、行為を検証、認可、拒否または条件付けする。
+3. **[記録席](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — 検証・認可席の決定内容を[行為記録](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)に記入し、版管理、保持、保全および公開を行う。
+4. **[異議申立て席](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — 異議を受理・審査し、権限の範囲で訂正や制限を命じ、権限外の問題を適切な経路に回付する。
 
 これらの席は、人間とAIのスチュワードに等しく適用される。システムが行為を実行して承認し、自らのログを証拠として用いるなら、開始、検証、記録の三席を同時に担っている。プロセスを自動化しても確認が独立するわけではない。
 

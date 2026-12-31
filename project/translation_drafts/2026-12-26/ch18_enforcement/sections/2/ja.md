@@ -16,8 +16,8 @@
 
 - 前文：
   - [憲法上の四要素](core_00.000_preamble.md#constitutional-tetrad)のうち本章が担うもの：
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：要求された行為または不作為が実際に生じて初めて命令は執行されたとみなす。
-    - [適時性](definitions/apex_timeliness_leg.md#timeliness)：命じられた救済を無期限に遅らせず提供する。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：要求された行為または不作為が実際に生じて初めて命令は執行されたとみなす。
+    - [適時性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：命じられた救済を無期限に遅らせず提供する。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)のうち、本章が仕える両目的：
     - [繁栄](core_00.000_preamble.md#flourishing)：有感者が受けるべき救済を受ける。
     - [継続性](core_00.000_preamble.md#continuity)：害が利益を生まなくなり、共有システムが守られる。

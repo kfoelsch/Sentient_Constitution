@@ -32,7 +32,7 @@
     - సొంత బహుమతి నిర్మాణమే నిర్ధారణకు కారణమైతే దాన్ని మార్చడం;
     - [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (అంశం 7) ప్రకారం అసలైన పాత్ర పోషించని పదవీధారిని మార్చడం లేదా వెల్లడించడం, ఉదాహరణకు వెల్లడించని నియంత్రకుడికి ప్రతినిధిగా నిలిచేవారిని;
   - **స్థానాలు, సంస్థ చార్టర్, వ్యవస్థలు**
-    - తన [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)లో స్వతంత్ర స్థాన కేటాయింపును పునరుద్ధరించడం;
+    - తన [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)లో స్వతంత్ర స్థాన కేటాయింపును పునరుద్ధరించడం;
     - సంస్థ చార్టర్ లేదా వ్యవస్థల పోర్ట్‌ఫోలియోను సరిచేయడం; మరియు
     - కారణ నిర్ధారణ సంస్థకు తిరిగి చేరిన ఏ వ్యవస్థకైనా జవాబివ్వడం ([Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **సామర్థ్యం:** [Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)లోని అంశాలతో పాటు ఫోరంలు కింది వాటిని చూస్తాయి.

@@ -29,9 +29,9 @@
 
 - الديباجة:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): الأركان التي يحملها الملف:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): لا يستخدم التجميد أو الحجز أو القوة إلا وفق قواعد صارمة قابلة للمراجعة؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): تراقب هذه التدابير القوية عن كثب لقوتها؛
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): لا تستخدم إلا للمدة اللازمة؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): لا يستخدم التجميد أو الحجز أو القوة إلا وفق قواعد صارمة قابلة للمراجعة؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): تراقب هذه التدابير القوية عن كثب لقوتها؛
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): لا تستخدم إلا للمدة اللازمة؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): الهدفان اللذان يخدمهما الملف:
     - [Flourishing](core_00.000_preamble.md#flourishing): تحمى الكائنات من شخص ما زال خطراً؛
     - [Continuity](core_00.000_preamble.md#continuity): استرداد المستحق يتيح إصلاح الضرر؛

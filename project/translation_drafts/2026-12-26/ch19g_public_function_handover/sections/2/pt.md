@@ -25,9 +25,9 @@ Esta Constituição dá a muitas instituições prazos para agir e afirma que pe
 
 - Preâmbulo:
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad):
-    - [Oportunidade](definitions/apex_timeliness_leg.md#timeliness): a function keeps running when the body that holds it cannot;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
+    - [Oportunidade](definitions/subcore_03.apex_timeliness_leg.md#timeliness): a function keeps running when the body that holds it cannot;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
   - [Dois objetivos constitucionais](core_00.000_preamble.md#two-constitutional-aims): [Continuidade](core_00.000_preamble.md#continuity), because public functions survive the failure of the bodies that hold them;
 - Princípios do Capítulo Dois:
   - [§15.7 Escalonamento de prazos perdidos](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);

@@ -16,8 +16,8 @@
 
 - อารัมภบท
   - [หลักสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่บทนี้รับผิดชอบ:
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): นับว่าปฏิบัติตามคำสั่งเมื่อการกระทำหรือการงดเว้นที่กำหนดเกิดขึ้นจริงเท่านั้น;
-    - [ความทันเวลา](definitions/apex_timeliness_leg.md#timeliness): ส่งมอบการเยียวยาที่สั่งโดยไม่ถ่วงอย่างไม่มีกำหนด;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): นับว่าปฏิบัติตามคำสั่งเมื่อการกระทำหรือการงดเว้นที่กำหนดเกิดขึ้นจริงเท่านั้น;
+    - [ความทันเวลา](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ส่งมอบการเยียวยาที่สั่งโดยไม่ถ่วงอย่างไม่มีกำหนด;
   - [เป้าหมายสองประการตามรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims) ทั้งสองเป้าหมายที่บทนี้รับใช้:
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing): ผู้มีความรู้สึกได้รับการเยียวยาที่พึงได้รับ;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): การทำร้ายไม่ให้ผลตอบแทนอีก จึงคุ้มครองระบบร่วมกัน;

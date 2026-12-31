@@ -25,9 +25,9 @@ Pemungutan suara yang mengikat hanya seadil aturannya. Jika setiap pengadopsi da
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap pilihan yang mengikat meninggalkan catatan hasil yang dapat diperiksa;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): hasil terbuka untuk verifikasi independen;
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): mereka yang terdampak didengar sebelum pilihan mengikat;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap pilihan yang mengikat meninggalkan catatan hasil yang dapat diperiksa;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): hasil terbuka untuk verifikasi independen;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): mereka yang terdampak didengar sebelum pilihan mengikat;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): makhluk berkesadaran memiliki suara yang adil dalam pilihan yang mengikat mereka;
     - [Kesinambungan](core_00.000_preamble.md#continuity): sengketa diselesaikan melalui proses yang dapat dipercaya semua pihak;

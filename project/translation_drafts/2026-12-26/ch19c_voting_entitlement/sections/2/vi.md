@@ -27,9 +27,9 @@ Phần duy nhất bên thông qua được chỉnh là [§7.2 Phiếu thứ hai 
 
 - Lời nói đầu:
   - [Bộ Bốn Hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành phần tệp này đảm nhiệm:
-    - [Trách nhiệm Giải trình](definitions/apex_accountability_leg.md#accountability): hành vi nghiêm trọng có thể giữ tiếng nói nền tảng tới khi bồi hoàn;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): mọi hạn chế tiếng nói được cá thể hóa và rà soát được;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): mỗi chủ thể cư trú bỏ phiếu ngang nhau về câu hỏi nền tảng;
+    - [Trách nhiệm Giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): hành vi nghiêm trọng có thể giữ tiếng nói nền tảng tới khi bồi hoàn;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): mọi hạn chế tiếng nói được cá thể hóa và rà soát được;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): mỗi chủ thể cư trú bỏ phiếu ngang nhau về câu hỏi nền tảng;
   - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu tệp phục vụ:
     - [Phồn vinh](core_00.000_preamble.md#flourishing): chủ thể thực sự có tiếng nói về quy tắc mình sống theo;
     - [Tính Liên tục](core_00.000_preamble.md#continuity): không thể định hình lại cử tri để củng cố người cầm quyền;

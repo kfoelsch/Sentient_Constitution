@@ -26,9 +26,9 @@ Les politiques sont souvent adoptées sur la base de prévisions que personne ne
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les composantes couvertes par ce fichier :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : les effets promis sont consignés et comparés aux faits ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : l’évaluation est faite hors de l’organisme qui propose et décide ;
-    - [Participation](definitions/apex_participation_leg.md#participation) : les êtres sensibles concernés peuvent lire l’évaluation avant la décision ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : les effets promis sont consignés et comparés aux faits ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : l’évaluation est faite hors de l’organisme qui propose et décide ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : les êtres sensibles concernés peuvent lire l’évaluation avant la décision ;
   - [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux finalités :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les politiques sont jugées sur leurs effets sur le bien-être, non sur leurs prétentions ;
     - [Continuité](core_00.000_preamble.md#continuity) : les politiques défaillantes sont détectées et corrigées ;

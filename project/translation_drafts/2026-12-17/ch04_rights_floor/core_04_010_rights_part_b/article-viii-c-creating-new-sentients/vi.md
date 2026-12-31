@@ -11,15 +11,15 @@
 
 - Thượng nguồn: Các nguyên tắc: [Chương Hai §7 Tự do](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 Kỷ luật giới hạn](core_02.000_values_principles.md#71-limitation-discipline), và [§12.1.5 Nguyên tắc hạn chế ít nhất, có giới hạn thời gian và có thể rà soát](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 - Liên hệ sau: **VIII-D** (*Tạo lập quy mô lớn*), **VIII-E** (*Hữu thể phái sinh và quan hệ với hệ thống mẹ*), **X-B** (*Tham gia quản trị và quyền biểu quyết*).
-- Đọc cùng: **VIII-C**; [*Sự phái sinh, khởi tạo và quan hệ với hệ thống cha*](definitions/development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [Gia đình, chăm sóc, tự chủ sinh sản và khởi tạo](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · Đồng thuận khởi tạo.
+- Đọc cùng: **VIII-C**; [*Sự phái sinh, khởi tạo và quan hệ với hệ thống cha*](definitions/subcore_03.participation_development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [Gia đình, chăm sóc, tự chủ sinh sản và khởi tạo](definitions/subcore_03.participation_development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · Đồng thuận khởi tạo.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Đồng thuận khởi tạo](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
-- [Chuẩn lợi ích tốt nhất](definitions/development_family_care.md#defp31-best-interest-standard) · [O](definitions/development_family_care.md#defp31-best-interest-standard) · [M](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/development_family_care.md#best-interest-standard-constitutional-c)
-- [Năng lực tăng tiến](definitions/development_family_care.md#defp33-graduated-capability) · [O](definitions/development_family_care.md#defp33-graduated-capability) · [M](definitions/development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/development_family_care.md#graduated-capability-constitutional-c)
+- [Đồng thuận khởi tạo](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
+- [Chuẩn lợi ích tốt nhất](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [O](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [M](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-c)
+- [Năng lực tăng tiến](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [O](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [M](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-c)
 
 </details>
 
@@ -35,7 +35,7 @@
   - các quy tắc về đồng thuận và không áp đặt tại **Điều XII-B** (*Không áp đặt và đồng thuận trong liên kết*), áp dụng cho người có quyền đồng thuận thay mặt hữu tri mới:
     - hữu tri mới không thể đồng ý với việc tự tạo ra mình, vì vậy người có thẩm quyền phải đồng thuận thay cho hữu tri ấy;
     - người đồng thuận phải hành động vì lợi ích tốt nhất của hữu tri mới và trao cho hữu tri ấy nhiều tiếng nói hơn khi năng lực phát triển, theo **Điều VIII-F** (*Hữu tri đang phát triển, lợi ích tốt nhất và năng lực tăng tiến*);
-  - *Đồng thuận khởi tạo* tại **Chương Ba**. [Đồng thuận khởi tạo](definitions/development_family_care.md#defp-s43-instantiation-consent)
+  - *Đồng thuận khởi tạo* tại **Chương Ba**. [Đồng thuận khởi tạo](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 
   Những cách tạo thuộc phạm vi này không tuân thủ khi không thể bảo đảm Sàn Quyền của Chương Bốn cho các hữu tri được tạo ra:
   - khởi tạo hàng loạt;
@@ -46,7 +46,7 @@
 
 **Lá phiếu và lòng trung thành:**
 
-- Tạo hữu thể hoặc thúc đẩy các nhánh chọn độc lập để thay đổi kết quả bỏ phiếu quản trị là vi phạm của người tạo theo định nghĩa đồng thuận tạo lập tại Chương Ba. Quyền của hữu thể được tạo không giảm. [Đồng thuận khởi tạo](definitions/development_family_care.md#defp-s43-instantiation-consent)
+- Tạo hữu thể hoặc thúc đẩy các nhánh chọn độc lập để thay đổi kết quả bỏ phiếu quản trị là vi phạm của người tạo theo định nghĩa đồng thuận tạo lập tại Chương Ba. Quyền của hữu thể được tạo không giảm. [Đồng thuận khởi tạo](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 - Người tạo không được huấn luyện, điều chỉnh hay chỉ dẫn hữu thể mới ưu tiên lợi ích của mình hoặc ủng hộ ứng viên, đảng hay phe trong một cuộc bỏ phiếu. Rà soát chỉ được xem phương pháp của người tạo, không được thử, dự đoán hay phán xét phiếu của hữu thể. Vi phạm của người tạo tự nó không giảm phiếu của họ.
 
 **Dạy hữu thể mới:**
@@ -60,4 +60,4 @@ Vi phạm đã xác minh của Điều này hoặc VIII-D, theo giới hạn v�
   **Thai kỳ và sinh nở thông thường** — dù có chủ ý hay ngoài ý muốn — không phải là trường hợp không tuân thủ *Đồng thuận khởi tạo*. Thay vào đó:
   - lựa chọn có sinh sản hay không thuộc phạm vi **Điều VIII-B** (*Tự chủ sinh sản và dòng dõi*);
   - việc chăm sóc trẻ sau khi sinh chịu sự điều chỉnh của **Điều VIII-F** (*Hữu tri đang phát triển, lợi ích tốt nhất và năng lực tăng tiến*) và *Chuẩn lợi ích tốt nhất* tại **Chương Ba**;
-  - ép buộc ai đó mang thai hoặc tiếp tục mang thai là không tuân thủ **Điều VIII-B**, không phải *Đồng thuận khởi tạo*. [Chuẩn lợi ích tốt nhất](definitions/development_family_care.md#defp31-best-interest-standard)
+  - ép buộc ai đó mang thai hoặc tiếp tục mang thai là không tuân thủ **Điều VIII-B**, không phải *Đồng thuận khởi tạo*. [Chuẩn lợi ích tốt nhất](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard)

@@ -41,7 +41,7 @@
     - **헌법 심의기구:** 의미, 유효성, 구조적 구제 문제를 담당한다.
 - **시스템 문제는 회부**
   - **회부처:** 한 시스템에 속하는 구성요소 문제는 해당 시스템 자체 인증 절차로 가며 기관 절차로 가지 않는다.
-  - **주도 기구가 할 수 있는 일:** [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence)에 따라 문제를 회부하거나 결정을 요청하거나 [freeze](definitions/accountability_and_redress.md#defa-s112-freeze)할 수 있다.
+  - **주도 기구가 할 수 있는 일:** [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence)에 따라 문제를 회부하거나 결정을 요청하거나 [freeze](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze)할 수 있다.
     - **회부:** 문제를 해당 심의기구 계열에 넘긴다.
     - **결정 요청:** 다른 심의기구에 결정할 질문으로 보내고 답을 기다린다. 사건은 주도 심의기구에 남는다.
     - **정지:** 일시 중단한다.

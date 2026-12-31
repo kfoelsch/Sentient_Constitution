@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Первоисточник: [Статья XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Управление, непрерывность и пересмотр исходной базы перехода при принятии*) и [Статья XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Признанные чувствующие существа и нетерриториальное участие*).
-- Читать вместе с: [Контрольный этап перехода при принятии](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- Читать вместе с: [Контрольный этап перехода при принятии](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

@@ -13,10 +13,10 @@
 
 - Nguồn: [Tiểu mục 8-B Đánh giá chứng nhận sự phù hợp hệ thống](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - Đọc cùng:
-  - [Rủi ro](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [Hỏng hóc dây chuyền](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [Tác động trọng yếu](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); và
-  - [Sự phụ thuộc](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [Rủi ro](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [Hỏng hóc dây chuyền](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [Tác động trọng yếu](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); và
+  - [Sự phụ thuộc](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 

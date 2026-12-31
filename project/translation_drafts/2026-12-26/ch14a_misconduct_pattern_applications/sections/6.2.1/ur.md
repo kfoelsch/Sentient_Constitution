@@ -50,8 +50,8 @@
 - **نفاذ اور تحفظ:**
   - دیوانی نفاذ؛
   - حفاظتی اقدام؛
-  - [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **تلافی، تالے اور مماثل امور:**
-  - تلافی کی پیروی، فراہمی یا نفاذ ([تلافی کا نظام](definitions/accountability_and_redress.md#remedy-system))؛
-  - [حیثیت کا تالا](definitions/standing.md#defa311-standing-lock) کا اطلاق یا نفاذ؛ یا
+  - تلافی کی پیروی، فراہمی یا نفاذ ([تلافی کا نظام](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system))؛
+  - [حیثیت کا تالا](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) کا اطلاق یا نفاذ؛ یا
   - جواب دہی کا مماثل اقدام۔

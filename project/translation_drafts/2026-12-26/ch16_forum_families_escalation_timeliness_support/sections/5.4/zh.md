@@ -29,7 +29,7 @@
   - 无里程碑理由而以自造延误、程序叠加、择场或记录碎片化拖长解决；
   - 将指控当作已核实地位输入以争取时间（[子核心10-B第4.5节核实输入门槛](subcore_10.020_standing_assessment.md#45-verified-input-gate)）；
   - 以受限证据状态或访问争议为较慢设定、较长期限或继续的理由（受限证据不减慢时钟）；
-  - 通过延误、不透明或裁决者偏见造成[解决路径俘获](definitions/capture_and_resistance.md#capture-of-resolution-pathways)；
+  - 通过延误、不透明或裁决者偏见造成[解决路径俘获](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways)；
   - 损害仍在持续时，将已达处理量、结案或案卷目标视为及时解决；
   - 违反第二章[§9.2 宪法效率](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency)的效率主张，其做法为：
     - 跳过事实核查；

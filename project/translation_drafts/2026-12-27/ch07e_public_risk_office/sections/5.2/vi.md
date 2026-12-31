@@ -8,7 +8,7 @@
 <a id="52-warnings-and-naming"></a>
 #### 5.2 Cảnh báo và nêu tên
 
-Văn phòng công bố **cảnh báo** khi phát hiện rủi ro đáng tin cậy, đáng kể đối với người khác mà chưa được xử lý. Văn phòng công bố **cảnh báo khẩn cấp** khi có căn cứ tin rằng rủi ro là [Tổn hại không thể đảo ngược](definitions/harm_and_proportionality.md#defa16-irreversible-harm) hoặc [Rủi ro hiện sinh](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) và có thể xảy ra trước khi việc xem xét thông thường kịp có tác dụng. Mỗi cảnh báo
+Văn phòng công bố **cảnh báo** khi phát hiện rủi ro đáng tin cậy, đáng kể đối với người khác mà chưa được xử lý. Văn phòng công bố **cảnh báo khẩn cấp** khi có căn cứ tin rằng rủi ro là [Tổn hại không thể đảo ngược](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) hoặc [Rủi ro hiện sinh](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) và có thể xảy ra trước khi việc xem xét thông thường kịp có tác dụng. Mỗi cảnh báo
 
 - **Nêu kết luận:**
   - **Rủi ro và các yếu tố:** rủi ro, nguyên nhân gốc và các yếu tố phụ thuộc lẫn nhau, cùng những yếu tố đã xem xét mà văn phòng đánh giá là đáng kể hoặc không đáng kể và lý do;

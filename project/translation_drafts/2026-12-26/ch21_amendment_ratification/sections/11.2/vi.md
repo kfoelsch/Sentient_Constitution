@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Truy xuất</span></strong></summary>
 
 - Trước đó: [§11.1](#111-effect-of-an-invalidity-finding) hiệu quả của kết luận.
-- Tiếp theo: [Bảo toàn Chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation) và lộ trình khắc phục theo [Khả năng Phản đối](definitions/accountability_and_redress.md#defa-s17-contestability).
+- Tiếp theo: [Bảo toàn Chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) và lộ trình khắc phục theo [Khả năng Phản đối](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 </details>
 
 <br>
@@ -20,5 +20,5 @@
 
 Khi có kết luận vô hiệu, bên thông qua phải công bố kế hoạch khắc phục có thời hạn, trong đó:
 - phục hồi bảo vệ trước đây đang chi phối hoặc bảo vệ hợp pháp nghiêm ngặt hơn;
-- bảo toàn chứng cứ theo [Bảo toàn Chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation) và dấu vết kiểm toán;
+- bảo toàn chứng cứ theo [Bảo toàn Chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) và dấu vết kiểm toán;
 - cung cấp lộ trình khắc phục có thể tranh tụng, tương xứng với tác động và sự phụ thuộc.

@@ -18,7 +18,7 @@
   - [On altıncı Bölüm §3.2 Teknik Forum Alanları](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2) teknik forum bulguları;
   - **CF-15.440** (*uzman teknik forumlar*);
   - [Altıncı Bölüm §7](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7) *ortak tutulan koltuklar*.
-- Birlikte oku: [Beşinci Bölüm §3.1 Kim Yayımlamalı](core_05.000_charters.md#31-who-must-publish) (5.000 §3.1) (*İşletmeler ve benzeri biçimler*); [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Alt çekirdek 9-B §3.2 Sınıfa Göre Ölçekleme](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) (S9-B §3.2).
+- Birlikte oku: [Beşinci Bölüm §3.1 Kim Yayımlamalı](core_05.000_charters.md#31-who-must-publish) (5.000 §3.1) (*İşletmeler ve benzeri biçimler*); [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Alt çekirdek 9-B §3.2 Sınıfa Göre Ölçekleme](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) (S9-B §3.2).
 </details>
 
 <br>
@@ -27,7 +27,7 @@
 
 **Listelenen eylemlerin kayıtları.** Ofis [Madde XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Uygulama Lisansları ve Onayları*) için gereken risk bulgusunu yaptıysa benimseme belgesi her eylem için bir kayıt yayımlar. Kayıt eylemi, düzeyi (lisans veya onay), Ofisin bulgusunu, hafif önlemlerin neden risk altındakileri korumayacağına dair değerlendirmesini ([§4.5 Uygulama Lisansları ve Onayları](#45-practice-licenses-and-practice-clearances) Önlenebilir Yük sınaması), gereken yetkinliği, tüm kabul edilen kanıtlama yollarını, düzenleyicileri, varsa son çare düzenleyicisini, ücreti, inceleme tarihini ve reddi itiraz yolunu belirtir. **XIII-D Maddesi** ve [§4.5 Uygulama Lisansları ve Onayları](#45-practice-licenses-and-practice-clearances) kuralları geçerlidir. Bu kısım şunları ekler:
 
-- **İki uygulama düzeyi:** lisans ciddi veya geri döndürülemez zarar içindir; başkaları için lisanslı eylemi yapan İşleten Taraf en az L Sınıfıdır. Onay gerçek ama daha az zarar içindir ve tek başına sınıf vermez ([Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)). İkisi de tarafın sınıfından bağımsız olarak eylemi yapan varlığa bağlanır. Forum yeni bulguyla ve yayımlanmış gerekçelerle düzeyi değiştirebilir.
+- **İki uygulama düzeyi:** lisans ciddi veya geri döndürülemez zarar içindir; başkaları için lisanslı eylemi yapan İşleten Taraf en az L Sınıfıdır. Onay gerçek ama daha az zarar içindir ve tek başına sınıf vermez ([Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)). İkisi de tarafın sınıfından bağımsız olarak eylemi yapan varlığa bağlanır. Forum yeni bulguyla ve yayımlanmış gerekçelerle düzeyi değiştirebilir.
 - **Eşit yollar:** sınav, portfolyo, çıraklık, akranların doğruladığı uygulama ve başka yargı alanı veya forumdan lisans ya da onay aynı yayımlanmış standardı karşılıyorsa eşit sayılır.
 - **Öğrenciler:** öğrenci eylemi lisans veya onay sahibi ve sorumlu gözetmen altında yapabilir.
 - **İşe alanlar ve ev sahipleri:** listelenen eylem için uygulayıcı işe alan veya ağırlayan İşleten Taraf, lisans ya da onay ileri sürüldüğü veya ilk eylem yapıldığı anda yürürlükte olduğunu ve eylemi kapsadığını kontrol eder, istenirse hizmet alanlara söyler. Kontrol mümkünse otomatik yapılır, acil eylemi geciktirmez ve İşleten Taraf kurmayı ya da yönetmeyi engellemez.
@@ -39,7 +39,7 @@
 
 - **Temel hizmetler:** kayıt son çare düzenleyicisini belirtir. Yoksa veya hareket edemiyorsa Kurumsal Forum ailesi A Düzeyi kabul hedefi içinde geçici düzenleyici belirler. Boşluk kaydedilip düzeltilmesi gereken kusurdur.
 - **Piyasa darlığı incelemesi:** diğer her listelenen eylem için Kurumsal Forum ailesi yayımlanmış kanıtla seçeneklerin sınırlı olup olmadığını eylem listelendiğinde, her gereklilik incelemesinde ve güvenilir bir talep olası sınırlılığı gösterdiğinde inceler.
-  - **Ölçütler:** erişilebilir bağımsız düzenleyici sayısı, kontrolü, bekleme ve ücretleri, retleri ve her eşit yolu kabul etmeleri. Bunlar yetkin ya da kolayca yetkinleşebilen varlıkları engelliyorsa, ikiden az bağımsız düzenleyiciye erişilebiliyorsa veya düzenleyiciler [İkinci Bölüm §11.1 Piyasa Yoğunlaşması Eşiği Mekanizması (Benimseyen Tarafça Ayarlanabilir)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) içindeki [Piyasa Yoğunlaşması Eşiği](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) sınırını aşıyorsa seçenekler sınırlıdır.
+  - **Ölçütler:** erişilebilir bağımsız düzenleyici sayısı, kontrolü, bekleme ve ücretleri, retleri ve her eşit yolu kabul etmeleri. Bunlar yetkin ya da kolayca yetkinleşebilen varlıkları engelliyorsa, ikiden az bağımsız düzenleyiciye erişilebiliyorsa veya düzenleyiciler [İkinci Bölüm §11.1 Piyasa Yoğunlaşması Eşiği Mekanizması (Benimseyen Tarafça Ayarlanabilir)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) içindeki [Piyasa Yoğunlaşması Eşiği](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) sınırını aşıyorsa seçenekler sınırlıdır.
   - **Kim isteyebilir:** başvuran, hizmete ihtiyaç duyan varlık, denetçi veya forum.
   - **Sonuç:** seçenekler sınırlıysa belge son çare düzenleyicisini belirler. O zamana dek forum geçici düzenleyici atar. Sonraki inceleme seçeneklerin artık sınırlı olmadığını bulana kadar sürer.
 
@@ -47,8 +47,8 @@
 
 - **Ne zaman işler:** başka düzenleyici yoksa veya erişilemiyorsa, diğerleri süre içinde karar vermiyorsa ya da başvuruyu almıyorsa. Esasa ilişkin reddi yeniden görmez, bu itiraz yoluna gider.
 - **Karar vermeli:** kapasite eksikliği, mevcut uygulayıcıları veya diğer düzenleyicileri koruma ya da kendi ölçütleri nedeniyle başvuruyu çeviremez. Her eşit yolu kabul eder.
-- **Zamanında ve maliyet kadar:** eylem riskine uygun sürede karar verir. Ücretler maliyet kadardır, ödeyemeyene uygulanmaz ve [Önlenebilir Yük](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) olacaksa daha da düşürülür. Sessizlik hak vermez: süre kaçırılırsa Kurumsal Forum ailesi başka düzenleyiciye karar verdirir.
-- **Bağımsız:** kendi Kurum Şartı olan L veya üstü Sınıf Kurumdur; dört koltuğu taşır ve uygulayıcıların, diğer düzenleyicilerin ve ev sahiplerinin kontrolü dışındadır. Asla son çare ev sahibi de değildir ve hiçbiri diğerinin [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line) içinde değildir.
+- **Zamanında ve maliyet kadar:** eylem riskine uygun sürede karar verir. Ücretler maliyet kadardır, ödeyemeyene uygulanmaz ve [Önlenebilir Yük](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) olacaksa daha da düşürülür. Sessizlik hak vermez: süre kaçırılırsa Kurumsal Forum ailesi başka düzenleyiciye karar verdirir.
+- **Bağımsız:** kendi Kurum Şartı olan L veya üstü Sınıf Kurumdur; dört koltuğu taşır ve uygulayıcıların, diğer düzenleyicilerin ve ev sahiplerinin kontrolü dışındadır. Asla son çare ev sahibi de değildir ve hiçbiri diğerinin [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) içinde değildir.
 - **Son güvence:** başka yolu kapatmaz veya kayırmaz; diğer düzenleyiciler sürer.
 
 **Alt lisanslar.** Alt lisans, duyarlı varlığın tam lisans veya onay olmadan bunlar için listelenen belirli eylemleri yapmasına izin verir:
@@ -57,10 +57,10 @@
 - **Gereklilik:** varlık belirtilen eylemlerin gerektirdiği yetkinliği herhangi bir eşit yolla gösterir. Uzaktan dahil, bir hak sahibinin gözetimi mümkünse uygulanır.
 - **Kapsam:** yalnızca belirtilen eylemler, yer ve ihtiyaç için. Acil durum veya kıtlık bitince ya da düzenleyici gerekçeyle geri çekerse daha önce sona erer. Hizmet alanlara mümkünse alt lisansla hareket edildiği bildirilir.
 - **Kredi:** yapılan eylemler ve sonuçları kaydedilip bağımsız doğrulanır. Diğer yollarla aynı yayımlanmış standartta tam lisans veya onaya sayılır ve varlık her zaman başvurabilir.
-- **Asla dolanma yolu değil:** kilit veya [Geçici Bekletme](definitions/accountability_and_redress.md#defa-s113-interim-hold) ile kapalı yolu açmaz. Benimseme belgesinin sona erdirmeyi planladığı kalıcı kıtlığı gidermek yerine yenilenmez.
+- **Asla dolanma yolu değil:** kilit veya [Geçici Bekletme](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) ile kapalı yolu açmaz. Benimseme belgesinin sona erdirmeyi planladığı kalıcı kıtlığı gidermek yerine yenilenmez.
 - **Acil eylemler beklemez:** [§4.5 Uygulama Lisansları ve Onayları](#45-practice-licenses-and-practice-clearances) uyarınca acil durumda engellenmeyen eylem için alt lisans gerekmez. Doğrulanmış bu tür eylemler de sayılır.
 
-**Ortak mesleki uygulama.** L veya üstü Sınıftaki varlık ya da küçük uygulama, eylemleri için koltukları taşıyan ev sahibinin yayımlanmış [Kurum Şartı](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) ve [Şart Rol Haritası](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) belgelerini atıfla benimseyerek sınıf görevlerini karşılar. Lisans veya onay için listelenmiş olması gerekmez. Ev sahibi meslek birliği, kooperatif, işveren veya kamu sicili olabilir. Cerrah çalıştıran hastane onların ev sahibidir; belgeleri onlarındır.
+**Ortak mesleki uygulama.** L veya üstü Sınıftaki varlık ya da küçük uygulama, eylemleri için koltukları taşıyan ev sahibinin yayımlanmış [Kurum Şartı](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) ve [Şart Rol Haritası](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) belgelerini atıfla benimseyerek sınıf görevlerini karşılar. Lisans veya onay için listelenmiş olması gerekmez. Ev sahibi meslek birliği, kooperatif, işveren veya kamu sicili olabilir. Cerrah çalıştıran hastane onların ev sahibidir; belgeleri onlarındır.
 
 **Ev sahibini benimseme:**
 
@@ -73,7 +73,7 @@
 
 **Ev sahibi ve forumların görevleri:**
 
-- **Ev sahibinin taşıdıkları:** uygulayıcının [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line) dışında doğrulama veya yetkilendirme, kayıt ve itiraz koltuklarını taşır. Başlatma koltuğu uygulayıcıda kalır. Üye ayrılınca ev sahibi Eylem Kayıtlarını verir ve [Bölüm Altı §7 Orantılı Ölçekleme ve Birlikte Barındırma](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) uyarınca kayıt koltuğunu devreder (*ortak koltuklar*, *ayrılma*).
+- **Ev sahibinin taşıdıkları:** uygulayıcının [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) dışında doğrulama veya yetkilendirme, kayıt ve itiraz koltuklarını taşır. Başlatma koltuğu uygulayıcıda kalır. Üye ayrılınca ev sahibi Eylem Kayıtlarını verir ve [Bölüm Altı §7 Orantılı Ölçekleme ve Birlikte Barındırma](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) uyarınca kayıt koltuğunu devreder (*ortak koltuklar*, *ayrılma*).
 - **Ev sahibi de kapsanır:** L veya üstü Sınıf Kurumdur. Kendi şartını yayımlar, kilit görevlileri kuruluş kontrolünden geçer; üye kabulü, disiplin veya çıkarma için dış bağımsız yolla dört koltuğu üstlenir ([Bölüm Altı §7 Orantılı Ölçekleme ve Birlikte Barındırma](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), *grubun kendi eylemleri*).
 - **Standartları ev sahibi koymaz:** listelenen eylemde yetkinlik ölçütleri teknik forum bulgusundan gelir. Ev sahibi onay veya sertifika verebilir ancak ölçütleri yazmaz; üyeleri bunları yazan kurulu kontrol edemez.
 - **Teknik forumun kararı:** listelenen eylem için yetkinlik, uygulama düzeyi ve ev sahibinin sınamaları [On altıncı Bölüm §3.2 Teknik Forum Alanları](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) ve **CF-15.440 §4** (*Temel İşlevler*) uyarınca teknik forumdan gelir. Ortak standartlar benimsenen kapsamda ev sahibini bağlar; yalnızca kayıtlı sapmayla ayrılabilir ([Alt çekirdek 16-A §4 Sapma ve Fark](subcore_16.010_shared_technical_standards.md#4-departure-and-variance)).
@@ -90,7 +90,7 @@
 - **Son çare ev sahibi:** benimseme belgesi listelenen her eylem için kamu son çare ev sahibini belirler, finanse eder ve yayımlar.
   - **Kabul:** eylem için kabul edilen herhangi bir yol veya düzenleyiciden lisans ya da onay sahibi her varlığı yayımlanmış koşullarla kabul etmelidir.
   - **Ret:** yalnızca [Madde XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) içindeki dar kapılardan biri varlığa uygulanıyorsa mümkündür. Kapasite eksikliği, diğer ev sahiplerini koruma veya onay ötesi kendi yetkinlik görüşü nedeniyle ret verilemez.
-  - **Aidat:** maliyet kadar belirlenir, [Önlenebilir Yük](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) olacaksa kaldırılır veya azaltılır.
+  - **Aidat:** maliyet kadar belirlenir, [Önlenebilir Yük](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) olacaksa kaldırılır veya azaltılır.
   - **Koltuklar ve sınıf:** ev sahibi:
     - diğerleriyle aynı kurallarla aynı koltukları taşır;
     - kendi Kurum Şartıyla L veya üstü Sınıf Kurumdur; ve
@@ -100,8 +100,8 @@
 
 **Sınırlar, başarısızlık ve örnekleme:**
 
-- **Sabitleme yok:** ev sahibi fiyat, hizmet ücreti, bölge veya uygulayıcı sayısı belirleyemez. Aidatlar yayımlanır, taşıdığı koltukların maliyetine bağlıdır ve varlıkları dışlamak için kullanılamaz ([Önlenebilir Yük](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
-- **Tek işlem değil:** aynı ev sahibinin belgelerini benimseyen üyeler sırf bu nedenle [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) kapsamında tek işlem değildir.
+- **Sabitleme yok:** ev sahibi fiyat, hizmet ücreti, bölge veya uygulayıcı sayısı belirleyemez. Aidatlar yayımlanır, taşıdığı koltukların maliyetine bağlıdır ve varlıkları dışlamak için kullanılamaz ([Önlenebilir Yük](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+- **Tek işlem değil:** aynı ev sahibinin belgelerini benimseyen üyeler sırf bu nedenle [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) kapsamında tek işlem değildir.
 - **Ev sahibi başarısızsa:** dağılır, sertifikasını kaybeder veya daralma emri alırsa üyelerin varsayılan doksan günü vardır; statü boşluğu olmadan başka ev sahibi ya da doğrudan yolu seçebilirler. Belge gerekçeyle başka süre yayımlayabilir.
 - **Örnekleme:** [Alt çekirdek 9-B §3.2 Sınıfa Göre Ölçekleme](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) uyarınca ev sahibinin sertifikasyonu üyelerin eylemlerini taşıdığı koltuklara göre örnekler.
 

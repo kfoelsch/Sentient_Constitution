@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [অধ্যায় 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [অধ্যায় 19](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- সঙ্গে পড়ুন: [কর্তৃত্বের স্তর ও অভ্যন্তরীণ শ্রেণিবিন্যাস](definitions/corpus_and_authority.md#owner-non-relocation); [প্রথম অধ্যায়ের দায়িত্বের নিবন্ধন](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- সঙ্গে পড়ুন: [কর্তৃত্বের স্তর ও অভ্যন্তরীণ শ্রেণিবিন্যাস](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [প্রথম অধ্যায়ের দায়িত্বের নিবন্ধন](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *সহজ ভাষায়: পরবর্তী অধ্যায়গুলো প্রতিটি প্রক্রিয়াকে বলে কী মূল্যায়ন, নথিভুক্ত, সিদ্ধান্ত ও প্রতিকার করতে হবে। এই অধ্যায় বলে, তা করার সময় ক্ষমতা কীভাবে পৃথক রাখতে হবে।*

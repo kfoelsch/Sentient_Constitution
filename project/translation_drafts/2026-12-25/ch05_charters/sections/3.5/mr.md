@@ -7,7 +7,7 @@
 
 #### 3.5 प्रणाली सनद किंवा संस्थात्मक सनद कधी देय आहे
 
-समाविष्ट प्रणाली किंवा संस्था खालील वेळापत्रकानुसार [प्रणाली सनद](definitions/systems_institutions_charters.md#defc-s911-system-charter) किंवा [संस्थात्मक सनद](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) प्रकाशित करते.
+समाविष्ट प्रणाली किंवा संस्था खालील वेळापत्रकानुसार [प्रणाली सनद](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) किंवा [संस्थात्मक सनद](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) प्रकाशित करते.
 
 - **नवीन प्रणाली किंवा संस्था:** कार्यान्वित होण्यापूर्वी किंवा इतरांवर अधिकार वापरण्यापूर्वी.
 - **आधीपासून कार्यरत:** पुढील वर्गीकरण-परीक्षण किंवा प्रमाणीकरणाच्या वेळी, किंवा [§3.6 प्रणाली सनद किंवा संस्थात्मक सनद नसल्यास](#36-if-a-system-charter-or-institutional-charter-is-missing) विनंतीनंतरच्या निराकरण-कालखंडात—यांपैकी जे आधी येईल. सनद प्रकाशित करेपर्यंत ती नियमभंगात असते.

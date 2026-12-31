@@ -40,4 +40,4 @@
   - “비실질적 재구성” 또는
   - “편집상 압축.”
 
-  **[제20장 제5절](core_20.000_non_regression.md#5-anti-evasion-clause)**의 우회 금지 **규칙**이 적용된다. 유효한 개정 없이 작업 텍스트가 채택 판본에서 벗어나면 **명확히 채택된 기준본**과 [최대한의 보호 효과](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect)가 **[제2장 §14.4.3 편입 계층](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)**에 따라 **제20장과 제21장**에 맞게 공식 기록이 고쳐질 때까지 지배한다.
+  **[제20장 제5절](core_20.000_non_regression.md#5-anti-evasion-clause)**의 우회 금지 **규칙**이 적용된다. 유효한 개정 없이 작업 텍스트가 채택 판본에서 벗어나면 **명확히 채택된 기준본**과 [최대한의 보호 효과](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect)가 **[제2장 §14.4.3 편입 계층](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)**에 따라 **제20장과 제21장**에 맞게 공식 기록이 고쳐질 때까지 지배한다.

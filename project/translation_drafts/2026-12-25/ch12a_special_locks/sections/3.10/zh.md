@@ -17,7 +17,7 @@
 
 - **受限渠道：** 通过复制、分支、衍生、克隆、委托或控制实例化，或诱使分支选择独立来创造新感知主体，包括直接或经中介、关联方、空壳、继承者或受控系统实施（[第十三章§5.4 防规避与穿透权力](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)）。
 - **认定：** 经核实的违规认定，仍未结案或未得到实质修复，涉及以下任一情形：
-  - [*实例化同意*](definitions/development_family_care.md#defp-s43-instantiation-consent)或下列任一条款，包括无法满足新主体权利底线的大规模实例化、在可预见不合规环境中实例化，或为改变治理投票而创造主体：
+  - [*实例化同意*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)或下列任一条款，包括无法满足新主体权利底线的大规模实例化、在可预见不合规环境中实例化，或为改变治理投票而创造主体：
     - **第VIII-C条**（*创造新感知主体*）（对于所需教学的缺口，仅限创造者拒绝纠正或反复未能纠正时）；
     - **第VIII-D条**（*大规模创造*）；或
     - **第VIII-E条**（*衍生感知主体与母系统关系*）；或

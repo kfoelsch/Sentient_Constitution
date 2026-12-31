@@ -11,9 +11,9 @@
 
 Kayıt ilk tutan sistemi aşar ve hakkında olduğu duyarlının onu tutabilmesinde çıkarı vardır.
 
-- **Yüksek koltuklar Temel Kayıttır:** Katkı veya İhlal Ekseninde 5 ve üstü koltuktaki Kayıt ([Alt öz 10-D §6.1 Tablo 1 — Koltuk Görüntüleme Etiketleri](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) bir [Temel Kayıt](definitions/forums_and_routing.md#defa24-essential-record) olur.
+- **Yüksek koltuklar Temel Kayıttır:** Katkı veya İhlal Ekseninde 5 ve üstü koltuktaki Kayıt ([Alt öz 10-D §6.1 Tablo 1 — Koltuk Görüntüleme Etiketleri](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) bir [Temel Kayıt](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) olur.
   - **Ne zaman:** Muhafız, ilk atayan sürümden başlayarak 5 veya üstü koltuktaki her sürümün fiziksel yedeğini düzenler ([§6.4 Sürümleme](#64-versioning)). Sistem ayrı talep olmadan kural gereği yapar.
-  - **Nerede:** Yedekler [Alt öz 16-D §4 Saklama Sınıfları ve Fiziksel Yedek](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) uyarınca Temel Kayıt yedeği olarak farklı bölgelerde en az üç ayrı yerde farklı muhafızlarca tutulur. Kayıt muhafızı veya onun ya da öznenin [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line) tutamaz ([§7.4 Kendi Kaydını Tutmama](#74-no-self-custody)).
+  - **Nerede:** Yedekler [Alt öz 16-D §4 Saklama Sınıfları ve Fiziksel Yedek](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) uyarınca Temel Kayıt yedeği olarak farklı bölgelerde en az üç ayrı yerde farklı muhafızlarca tutulur. Kayıt muhafızı veya onun ya da öznenin [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) tutamaz ([§7.4 Kendi Kaydını Tutmama](#74-no-self-custody)).
   - **Değişmeyen:** Muhafız çalışma Kaydını [§7.3 Kayıt Muhafızı](#73-record-custodian) uyarınca tutmayı sürdürür. Yalnız yedek başka yerde tutulur.
 - **Talep üzerine onaylı kopya:** Her duyarlı, herhangi bir koltuktaki kendisi hakkındaki her Kaydın onaylı fiziksel kopyasını muhafızdan isteyebilir.
   - **Kopya ve maliyeti:**

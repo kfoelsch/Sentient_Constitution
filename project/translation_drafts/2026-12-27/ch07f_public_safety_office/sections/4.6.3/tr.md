@@ -12,5 +12,5 @@ Beklenen risk bir sayıyı açıklar. Zararı mazur göstermez:
 
 - **Ciddi zarar öne çıkar:** her ölüm ve ölüme veya kalıcı engelliliğe yol açabilecek her yaralanma, grup ne olursa olsun nedenleriyle kaydedilir.
 - **Beceri için gerekli olan:** büro, hatalı donanım, gözetim eksikliği, bitkinlik veya küçük düşürmeyi amaçlayan bir alıştırma gibi becerinin gerektirmediği bir tehlikeden doğan her zararı ayrı gösterir.
-- **Kötü muamelenin beklenen oranı yoktur:** [taciz ve zorbalık](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) dahil kötü muamele hiçbir grupta öğrenmenin normal bir parçası sayılmaz. Buna gelenek, disiplin veya sertleştirme demek hiçbir şeyi değiştirmez.
+- **Kötü muamelenin beklenen oranı yoktur:** [taciz ve zorbalık](definitions/subcore_03.accountability_harm_and_proportionality.md#defa14-harassment-and-bullying) dahil kötü muamele hiçbir grupta öğrenmenin normal bir parçası sayılmaz. Buna gelenek, disiplin veya sertleştirme demek hiçbir şeyi değiştirmez.
 - **Zaman içinde karşılaştırma:** daha güvenli yöntemlerin işe yaradığı gösterildikçe grubun beklenen riski gözden geçirilir, böylece dünün zararı yarının izin verilen payına dönüşmez.

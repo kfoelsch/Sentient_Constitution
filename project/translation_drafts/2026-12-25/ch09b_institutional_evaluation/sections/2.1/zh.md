@@ -9,7 +9,7 @@
 
 #### 2. 认证对象
 
-本文件适用于L类及以上机构，类别依照[§3.1 Institution Class](#31-institution-class)确定。没有运行任何系统的机构也包括在内。此类机构没有可引用的系统认证记录，其类别由自身影响决定。机构的**系统组合**是其运营、管理或实质控制的系统集合（[Portfolio](definitions/efficiency_capacity_dependency.md#defc-i33-portfolio)）。
+本文件适用于L类及以上机构，类别依照[§3.1 Institution Class](#31-institution-class)确定。没有运行任何系统的机构也包括在内。此类机构没有可引用的系统认证记录，其类别由自身影响决定。机构的**系统组合**是其运营、管理或实质控制的系统集合（[Portfolio](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i33-portfolio)）。
 
 - **按类别：**
 - **Class A、B、C和L：**流程适用，并依照[§3.2 Scaling by Class](#32-scaling-by-class)按类别调整。

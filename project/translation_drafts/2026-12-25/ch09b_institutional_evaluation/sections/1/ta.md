@@ -26,10 +26,10 @@
   - [துணைப்பிரிவு 9-D §4](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes);
   - [துணைப்பிரிவு 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening).
 - உடன் படிக்கவும்:
-  - [நிறுவனம்](definitions/systems_institutions_charters.md#defc-s95-institution);
-  - [நிறுவன சாசனம்](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
-  - [அமைப்பு சாசனம்](definitions/systems_institutions_charters.md#defc-s911-system-charter);
-  - [வணிகத் தொடக்கம்](definitions/collective_choice_and_association.md#defp-s22-business-creation).
+  - [நிறுவனம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution);
+  - [நிறுவன சாசனம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter);
+  - [அமைப்பு சாசனம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter);
+  - [வணிகத் தொடக்கம்](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation).
 
 </details>
 

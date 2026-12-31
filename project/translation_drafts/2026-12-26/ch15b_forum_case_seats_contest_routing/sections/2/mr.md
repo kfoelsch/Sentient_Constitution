@@ -24,10 +24,10 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलने समर्थित घटक:
-    - [सहभाग](definitions/apex_participation_leg.md#participation): संवेदनक्षम जीवाला संस्थेविना दाखल करता येते आणि प्रत्येक आक्षेप कुठे जातो हे कळते;
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): स्वतःच्या निष्कर्षावरील आक्षेप कोणी ऐकत नाही;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): ताबा व प्रक्रिया अपयश पर्यायासह सचोटी मंचाकडे जातात;
-    - [समयोचितता](definitions/apex_timeliness_leg.md#timeliness): प्रत्येक आक्षेप मिळाल्यापासून स्तर कालमर्यादा सुरू होते;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): संवेदनक्षम जीवाला संस्थेविना दाखल करता येते आणि प्रत्येक आक्षेप कुठे जातो हे कळते;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): स्वतःच्या निष्कर्षावरील आक्षेप कोणी ऐकत नाही;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): ताबा व प्रक्रिया अपयश पर्यायासह सचोटी मंचाकडे जातात;
+    - [समयोचितता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): प्रत्येक आक्षेप मिळाल्यापासून स्तर कालमर्यादा सुरू होते;
   - [दोन संवैधानिक ध्येये](core_00.000_preamble.md#two-constitutional-aims): या फाइलने साधली जाणारी दोन्ही उद्दिष्टे:
     - [भरभराट](core_00.000_preamble.md#flourishing): चुकीच्या किंवा गैरवापरलेल्या स्थान नोंदी दुरुस्त करता येतात;
     - [सातत्य](core_00.000_preamble.md#continuity): स्वीकार संक्रमण पुन्हा न चालवता प्रामाणिक ठेवले जाते;

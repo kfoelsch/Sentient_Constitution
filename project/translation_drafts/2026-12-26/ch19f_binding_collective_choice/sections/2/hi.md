@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल के आधार:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): हर बाध्यकारी चुनाव जाँच योग्य परिणाम रिकॉर्ड छोड़ता है;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): परिणाम स्वतंत्र सत्यापन के लिए खुले हैं;
-    - [Participation](definitions/apex_participation_leg.md#participation): बाध्यकारी चुनाव से पहले प्रभावित लोगों को सुना जाता है;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): हर बाध्यकारी चुनाव जाँच योग्य परिणाम रिकॉर्ड छोड़ता है;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): परिणाम स्वतंत्र सत्यापन के लिए खुले हैं;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): बाध्यकारी चुनाव से पहले प्रभावित लोगों को सुना जाता है;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य जिनकी यह फ़ाइल सेवा करती है:
     - [Flourishing](core_00.000_preamble.md#flourishing): संवेदनशील प्राणियों की उन्हें बाँधने वाले चुनावों में निष्पक्ष राय होती है;
     - [Continuity](core_00.000_preamble.md#continuity): विवाद ऐसी प्रक्रिया से सुलझते हैं जिस पर सभी पक्ष भरोसा कर सकें;

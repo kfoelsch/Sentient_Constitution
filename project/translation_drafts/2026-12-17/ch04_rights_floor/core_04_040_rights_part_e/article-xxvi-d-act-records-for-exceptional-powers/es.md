@@ -16,9 +16,9 @@
 <details>
 <summary><strong>Vínculos</strong></summary>
 
-- [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
-- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) · [O](definitions/forums_and_routing.md#defa24-essential-record) · [M](definitions/forums_and_routing.md#essential-record-a) · [A](definitions/forums_and_routing.md#essential-record-a) · [C](definitions/forums_and_routing.md#essential-record-c)
-- [Auditabilidad](definitions/transparency_and_audit.md#defo11-auditability) · [Auditabilidad](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
+- [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [M](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-c)
+- [Auditabilidad](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [Auditabilidad](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *Todo uso de seguridad, inteligencia, contraespionaje, fuerza o poder coercitivo autónomo deja un Registro de Acto oficial que muestra lo hecho, quién lo aprobó, cómo impugnarlo y cuándo vence. Cada uno es un Registro Esencial con copias en varias regiones frente a desastres, incautación o captura. Las emergencias alteran el orden, el secreto limita el acceso y los registros del actor no lo sustituyen.*
 
-Cada decisión de aprobar, ejecutar, prolongar o terminar el uso de poderes excepcionales de los Artículos XXVI y XXVII es un acto materialmente vinculante. Incluye órdenes de vigilancia o recopilación encubierta, apertura o prórroga de investigaciones de contraespionaje, despliegue o uso de fuerza y puesta en uso de sistemas letales autónomos o herramientas coercitivas. Cada acto requiere un Registro de Acto que cumpla como mínimo el Capítulo Seis §9. Debe mostrar: [Registro de Acto](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
+Cada decisión de aprobar, ejecutar, prolongar o terminar el uso de poderes excepcionales de los Artículos XXVI y XXVII es un acto materialmente vinculante. Incluye órdenes de vigilancia o recopilación encubierta, apertura o prórroga de investigaciones de contraespionaje, despliegue o uso de fuerza y puesta en uso de sistemas letales autónomos o herramientas coercitivas. Cada acto requiere un Registro de Acto que cumpla como mínimo el Capítulo Seis §9. Debe mostrar: [Registro de Acto](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 
 - qué se hizo, su alcance y la autoridad que lo permitió;
 - quién lo solicitó, quién lo aprobó independientemente y con qué fundamento, y quién custodia el registro;
@@ -35,7 +35,7 @@ Cada decisión de aprobar, ejecutar, prolongar o terminar el uso de poderes exce
 
 Un registro oficial existente puede servir si contiene todo ello, sin duplicación separada.
 
-Registro Esencial: cada registro requerido tiene copias físicas en regiones separadas bajo custodios independientes para impedir que un solo desastre, incautación, orden legal o captura lo borre, respetando los límites de secreto y acceso. [Registro Esencial](definitions/forums_and_routing.md#defa24-essential-record)
+Registro Esencial: cada registro requerido tiene copias físicas en regiones separadas bajo custodios independientes para impedir que un solo desastre, incautación, orden legal o captura lo borre, respetando los límites de secreto y acceso. [Registro Esencial](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
 
 Las emergencias cambian el orden: si se actúa antes de aprobar según el Capítulo Seis §8 y el Capítulo Dieciséis §5.1, se registran de inmediato, o tan pronto como sea físicamente posible, motivo, alcance, inicio y vencimiento. Continuar exige aprobación independiente, también registrada. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 

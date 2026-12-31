@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*Foro: formación, mapa de estructura y estructura de salas*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*salvaguardas de integridad, operaciones contra la captura y apoyo contra el autojuzgamiento*) decisiones de alineación;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*diseño institucional, separación de poderes y custodia de autoridad*) para los deberes institucionales y el lenguaje de alcance supervisado reflejados en la familia institucional;
-  - [Capítulo Tres — Corpus](definitions/corpus_and_authority.md#defi13-corpus) (*designación de archivos de implementación y términos de custodia para reglas institucionales incorporadas*).
+  - [Capítulo Tres — Corpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*designación de archivos de implementación y términos de custodia para reglas institucionales incorporadas*).
 - Dentro del §3:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

@@ -16,8 +16,8 @@
 
 पूर्वकथन:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): यह अध्याय इन अंगों को आगे बढ़ाता है:
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): योगदान देने वाले संवेदनशील प्राणी देखते हैं कि उनका अच्छा काम मायने रखता है;
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): योगदान को सत्यापन के बाद ही श्रेय मिलता है;
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): योगदान देने वाले संवेदनशील प्राणी देखते हैं कि उनका अच्छा काम मायने रखता है;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): योगदान को सत्यापन के बाद ही श्रेय मिलता है;
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य, जिनकी यह अध्याय सेवा करता है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): अच्छे काम को प्रोत्साहन मिलता है, पर उससे पिछली हानि नहीं खरीदी जा सकती;
     - [निरंतरता](core_00.000_preamble.md#continuity): सत्यापित योगदान को मान्यता देना उन साझा प्रणालियों को बनाता है जिन पर सभी निर्भर हैं।

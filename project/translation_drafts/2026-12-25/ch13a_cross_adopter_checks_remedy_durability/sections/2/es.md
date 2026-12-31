@@ -25,9 +25,9 @@ Dos adoptantes que confían entre sí sienten la tentación de compartir más de
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los componentes que abarca este archivo.
-    - [Responsabilidad](definitions/apex_accountability_leg.md#accountability): los bloqueos y reparaciones verificados siguen al actor responsable entre fronteras.
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): se publican las decisiones de confianza y las desviaciones del consejo técnico reciben un escrutinio reforzado.
-    - [Puntualidad](definitions/apex_timeliness_leg.md#timeliness): los sistemas de reparación cuentan con personal y fondos para cumplir los plazos de sus niveles.
+    - [Responsabilidad](definitions/subcore_03.apex_accountability_leg.md#accountability): los bloqueos y reparaciones verificados siguen al actor responsable entre fronteras.
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): se publican las decisiones de confianza y las desviaciones del consejo técnico reciben un escrutinio reforzado.
+    - [Puntualidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): los sistemas de reparación cuentan con personal y fondos para cumplir los plazos de sus niveles.
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este archivo.
     - [Prosperidad](core_00.000_preamble.md#flourishing): el daño se repara y no solo se castiga, y los datos privados siguen siendo privados.
     - [Continuidad](core_00.000_preamble.md#continuity): la capacidad de reparación perdura y los adoptantes pueden cooperar y fusionarse después.

@@ -41,7 +41,7 @@
    - [Subcore 8-B §4.3 Time-Consistency Constraint](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint) వర్తిస్తుంది. భద్రత, సత్యం లేదా శ్రేయస్సుకు ఊహించగల మధ్యకాలిక లేదా దీర్ఘకాలిక హాని పరిష్కరించనప్పుడు సమీపకాల కొలతలు, స్థానిక అనుసరణ, స్వల్పకాలిక సామర్థ్యం సరిపోవు. ఆ మూల్యంతో స్వల్పకాలిక ఫలితాలకు చెల్లించే నిర్మాణం నిర్ధారణ అంశం.
    - ప్రోత్సాహక సమగ్రతపై సంస్థాగత విధులు **CI-4.215** (*వనరుల సంరక్షణ మరియు ప్రోత్సాహక సమగ్రత*)లో ఉంటాయి. వాటిని ఇక్కడ పునరుక్తి చేయకుండా సూచిస్తారు.
 5. **పాత్రల పటం మరియు సంరక్షణ:**
-   - [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) పేర్కొన్న పదవులు ఉండాలి, చెప్పిన విధంగా భర్తీ చేయాలి లేదా ప్రత్యామ్నాయాలు ఉండాలి. సంస్థ విషయంగా ఉన్న ఏ సంస్థాగత ధ్రువీకరణ రికార్డు విషయంలోనైనా అవి సంస్థ నుంచి [independent](definitions/governance_architecture.md#independence) అయి ఉండాలి.
+   - [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) పేర్కొన్న పదవులు ఉండాలి, చెప్పిన విధంగా భర్తీ చేయాలి లేదా ప్రత్యామ్నాయాలు ఉండాలి. సంస్థ విషయంగా ఉన్న ఏ సంస్థాగత ధ్రువీకరణ రికార్డు విషయంలోనైనా అవి సంస్థ నుంచి [independent](definitions/subcore_03.accountability_governance_architecture.md#independence) అయి ఉండాలి.
    - స్వతంత్ర మార్గాన్ని వాస్తవంగా ఉపయోగించగలగాలి.
    - భర్తీ చేయని స్థానం, పనిచేయని పదవి, సంస్థ సొంత అధికార శ్రేణిలోని రికార్డు సంరక్షకుడు నిర్ధారణ అంశాలు.
 6. **సూచించిన ప్రతి వ్యవస్థ ధ్రువీకరణ ప్రస్తుత చెల్లుబాటు:**
@@ -54,7 +54,7 @@
        - పదవీధారుని వాస్తవంగా ఎవరు నిర్దేశిస్తారు
        - దేనికి వేతనం, పదోన్నతి లభిస్తాయి
        - ఆ విధిలో ధృవీకరించగలిగిన విధంగా ఏమి చేశారు
-       - [protected report](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) చేసిన లేదా చట్టవిరుద్ధమైన, రాజ్యాంగవిరుద్ధమైన ఆదేశాన్ని తిరస్కరించిన ఎవరైనా, పదవీధారుతో సహా, దానివల్ల శిక్షించబడ్డారా ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist))
+       - [protected report](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) చేసిన లేదా చట్టవిరుద్ధమైన, రాజ్యాంగవిరుద్ధమైన ఆదేశాన్ని తిరస్కరించిన ఎవరైనా, పదవీధారుతో సహా, దానివల్ల శిక్షించబడ్డారా ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist))
      - పరిధిలోని పదవిని నిర్వహించని సిబ్బందిని ఒక్కొక్కరిగా తనిఖీ చేయరు. [Chapter Five §7.6 Staff Safeguards Check](core_05.000_charters.md#76-staff-safeguards-check) వారిని కవర్ చేస్తుంది. ఫోరాలు అదే విధంగా గమనించిన నిర్వహణతో పరీక్షిస్తాయి. ప్రశ్నలు ఇవి:
        - నియామకం, వేతనం, పదోన్నతి, తొలగింపు నియమాలు ప్రకటించిన ఉద్దేశానికి వ్యతిరేకంగా పనిచేయడాన్ని ప్రోత్సహించకుండా ఉన్నాయా
        - రక్షిత నివేదిక మార్గం ఉందా, దాన్ని ఉపయోగించిన లేదా చట్టవిరుద్ధమైన లేదా రాజ్యాంగవిరుద్ధమైన ఆదేశాన్ని తిరస్కరించిన సిబ్బందికి శిక్ష పడలేదా

@@ -9,7 +9,7 @@
 
 第六章制定检验标准，角色图只记录席位由谁担任：
 
-- **[实质控制线](definitions/governance_architecture.md#defa-s48-material-control-line)：**围绕一项行为的真实权力链。被审查行为所属的一方，是发起行为的一方，或其行为正在被核验、挑战或记录的一方。若针对该行为，该方可以指挥、推翻决定、奖惩或撤换持有人，或拖延其工作，则该方控制该席位。能够如此行事的感知者、办公室和系统，共同构成该方在该行为中的实质控制线。
+- **[实质控制线](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)：**围绕一项行为的真实权力链。被审查行为所属的一方，是发起行为的一方，或其行为正在被核验、挑战或记录的一方。若针对该行为，该方可以指挥、推翻决定、奖惩或撤换持有人，或拖延其工作，则该方控制该席位。能够如此行事的感知者、办公室和系统，共同构成该方在该行为中的实质控制线。
 
 - **独立性：**若被审查行为所属的一方可以控制负责检查该行为的席位，该席位就不独立（[6 §4](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)）。因此，记录席、异议席以及每个核验或授权席都须置于该方的实质控制线之外。该方也不得仅凭自身决定更换这些席位的持有人（[§6.5](#65-changing-seat-rules-and-seat-holders)）。
 

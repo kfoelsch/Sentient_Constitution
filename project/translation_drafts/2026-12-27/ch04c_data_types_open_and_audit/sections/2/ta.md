@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">மூலத் தொடர்பு</span></strong></summary>
 
 - மேல்நிலை மூலம்: [பிரிவு XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*தணிக்கை, வெளிப்படைத்தன்மை மற்றும் சுயாதீனச் சரிபார்ப்பு*).
-- இவற்றுடன் படிக்கவும்: [பொது மேற்பார்வை அடிப்படை வெளியீடு](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- இவற்றுடன் படிக்கவும்: [பொது மேற்பார்வை அடிப்படை வெளியீடு](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@
 
 - முகவுரை:
   - [அரசியலமைப்பு நான்கிணை](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு ஆதரிக்கும் தூண்கள்:
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): அதிக தாக்கமுள்ள அமைப்புகள் எவரும் சரிபார்க்கக்கூடிய வகை O அடிப்படையை வெளியிடுகின்றன;
-    - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): தரவின் ஒவ்வொரு பயன்பாட்டிற்கும் பெயரிடப்பட்ட செயற்பாட்டாளர் பொறுப்பாவார்;
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): உயிர்கள் தம் தரவைப் பார்த்து, ஏற்றுமதி செய்து, நீக்கலாம்;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): அதிக தாக்கமுள்ள அமைப்புகள் எவரும் சரிபார்க்கக்கூடிய வகை O அடிப்படையை வெளியிடுகின்றன;
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): தரவின் ஒவ்வொரு பயன்பாட்டிற்கும் பெயரிடப்பட்ட செயற்பாட்டாளர் பொறுப்பாவார்;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): உயிர்கள் தம் தரவைப் பார்த்து, ஏற்றுமதி செய்து, நீக்கலாம்;
   - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு ஆதரிக்கும் இரு நோக்கங்கள்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): பாதுகாப்புக்கு முக்கியமான தகவல் உயிர்களை நேரத்தில் அடைகிறது;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): அவசர ஒருங்கிணைப்பு அனுமதிக்காகக் காத்திருப்பதில்லை;

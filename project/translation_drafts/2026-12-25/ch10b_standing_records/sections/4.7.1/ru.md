@@ -9,5 +9,5 @@
 
 ##### 4.7.1 Запись дела форума
 
-Собственный файл форума по открытому спору — [**запись дела форума**](definitions/forums_and_routing.md#defa25-forum-case-record), определённая в [Глава Пятнадцать §5 Дела форумов: приём, места, записи и оспаривания](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). Это **не** Реестр статуса.
+Собственный файл форума по открытому спору — [**запись дела форума**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record), определённая в [Глава Пятнадцать §5 Дела форумов: приём, места, записи и оспаривания](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). Это **не** Реестр статуса.
 

@@ -16,8 +16,8 @@ Un système qui ne reconnaît jamais la contribution enseigne que l’effort ne 
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les éléments repris par ce chapitre :
-    - [Participation](definitions/apex_participation_leg.md#participation) : les êtres sentients qui contribuent voient leur bon travail compter ;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : la contribution n’est créditée que si elle est vérifiée ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : les êtres sentients qui contribuent voient leur bon travail compter ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : la contribution n’est créditée que si elle est vérifiée ;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : les deux buts servis par ce chapitre :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : le bon travail est encouragé sans permettre d’acheter l’oubli du préjudice passé ;
     - [Continuité](core_00.000_preamble.md#continuity) : récompenser la contribution vérifiée renforce les systèmes communs dont tous dépendent ;

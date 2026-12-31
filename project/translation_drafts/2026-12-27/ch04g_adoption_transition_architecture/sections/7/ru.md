@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Глава Тринадцать §5.4</span></strong></summary>
 
 - След: [Статья XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Существующие воплощения, сохранение и исключение несогласованных вознаграждений*) and [Статья XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Несоответствующее имущество и системы, стимулы добровольной передачи*).
-- Источник: [Восстановление активов](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- Источник: [Восстановление активов](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

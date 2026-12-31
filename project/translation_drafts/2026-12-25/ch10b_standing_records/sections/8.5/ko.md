@@ -11,9 +11,9 @@
 
 지위 기록은 처음 보유한 시스템보다 오래 존속하며 대상 감각 주체에게는 이를 보유할 이해가 있다.
 
-- **높은 슬롯의 기록은 필수 기록이다.** 기여 축 또는 위반 축의 슬롯 5 이상인 기록([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels))은 [Essential Record](definitions/forums_and_routing.md#defa24-essential-record)이다.
+- **높은 슬롯의 기록은 필수 기록이다.** 기여 축 또는 위반 축의 슬롯 5 이상인 기록([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels))은 [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)이다.
   - **시기.** 보관자는 슬롯을 처음 부여한 버전부터 슬롯 5 이상인 각 버전의 물리 백업을 마련한다([§6.4 버전 관리](#64-versioning)). 시스템이 규칙에 따라 하며 별도 요청은 없다.
-  - **장소.** [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)에 따라 필수 기록의 물리 백업은 서로 다른 지역의 적어도 세 별도 장소에서 서로 다른 보관자가 보유한다. 기록 보관자나 대상자 또는 보관자의 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)에 속한 누구도 이를 보유하지 않는다([§7.4 자기 보관 금지](#74-no-self-custody)).
+  - **장소.** [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)에 따라 필수 기록의 물리 백업은 서로 다른 지역의 적어도 세 별도 장소에서 서로 다른 보관자가 보유한다. 기록 보관자나 대상자 또는 보관자의 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)에 속한 누구도 이를 보유하지 않는다([§7.4 자기 보관 금지](#74-no-self-custody)).
   - **그대로인 사항.** 보관자는 [§7.3 기록 보관자](#73-record-custodian)에 따라 작업 중인 기록을 계속 보유한다. 백업만 다른 곳에 둔다.
 - **요청에 따른 인증 사본.** 누구나 어느 슬롯에서든 자신에 관한 각 기록의 인증된 물리 사본을 보관자에게 요청할 수 있다.
   - **사본과 비용.**

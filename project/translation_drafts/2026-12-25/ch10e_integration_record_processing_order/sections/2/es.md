@@ -25,9 +25,9 @@ Las garantías del Subnúcleo 10-F dependen del orden de los pasos y de lo que m
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad): los componentes que abarca este archivo:
-    - [Responsabilidad](definitions/apex_accountability_leg.md#accountability): cada resultado identifica los Registros y reglas en que se basa;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): los revisores pueden inspeccionar cada paso, incluidos los manuales durante una interrupción;
-    - [Oportunidad](definitions/apex_timeliness_leg.md#timeliness): los pasos establecidos se ejecutan automáticamente y una interrupción no detiene los plazos;
+    - [Responsabilidad](definitions/subcore_03.apex_accountability_leg.md#accountability): cada resultado identifica los Registros y reglas en que se basa;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): los revisores pueden inspeccionar cada paso, incluidos los manuales durante una interrupción;
+    - [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): los pasos establecidos se ejecutan automáticamente y una interrupción no detiene los plazos;
   - [Dos Objetivos Constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos objetivos a los que sirve este archivo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): un ser sintiente puede ver por qué una vía condicionada está abierta o cerrada;
     - [Continuidad](core_00.000_preamble.md#continuity): las decisiones siguen ejecutándose igual cuando falla la tecnología;

@@ -55,9 +55,9 @@ flowchart TB
 
 - 전문:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 구현하는 요소
-    - [Participation](definitions/apex_participation_leg.md#participation): 기관의 영향을 받는 사람은 기관 평가에서 우려를 제기할 수 있다.
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): 기관은 실제로 결정하는 사항과 보유한 권한에 따라 평가받는다.
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): 등급이 높을수록 심사의 독립성도 높아진다.
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): 기관의 영향을 받는 사람은 기관 평가에서 우려를 제기할 수 있다.
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): 기관은 실제로 결정하는 사항과 보유한 권한에 따라 평가받는다.
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): 등급이 높을수록 심사의 독립성도 높아진다.
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목적
     - [Flourishing](core_00.000_preamble.md#flourishing): 결정이 영향을 받는 감응적 존재에게 이로운 기관만 인증한다.
     - [Continuity](core_00.000_preamble.md#continuity): 평가는 공유 시스템을 위협하기 전에 약점을 찾아낸다.

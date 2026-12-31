@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- Прочтите с помощью: [Линия материального контроля](definitions/governance_architecture.md#defa-s48-material-control-line); [Запись о статусе](definitions/standing.md#defa312-standing-record).
+- Прочтите с помощью: [Линия материального контроля](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [Запись о статусе](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary> <strong> <span style="color: #2563eb;"> Определения · Оценка · Соответствие </span> </strong> </summary>
 
-- [Карта ролей устава ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [Устав системы ](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [Устав учреждения ](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [Карта ролей устава ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [Устав системы ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [Устав учреждения ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *Проще говоря: в Уставе системы или Институциональном уставе места получают имена. В нем публикуется список тех, кто может занимать каждое место за действия, которые он охватывает, поэтому партия не может выбрать свою собственную шашку. Правила относительно того, что считается действительным местом, остаются в восьмой главе. Обеспечение безопасности постоянных записей — это не отдельный список: это одна и та же карта.*
 
-Каждый системный устав или институциональный устав содержит [Уставную карту ролей ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map): опубликованный список лиц, занимающих каждое место. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) требует этого от каждого усыновителя, который предпринимает материально обязательные действия и говорит то, что он должен назвать. В этом разделе говорится, что с этим делает Устав системы или Институциональный устав.
+Каждый системный устав или институциональный устав содержит [Уставную карту ролей ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map): опубликованный список лиц, занимающих каждое место. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) требует этого от каждого усыновителя, который предпринимает материально обязательные действия и говорит то, что он должен назвать. В этом разделе говорится, что с этим делает Устав системы или Институциональный устав.

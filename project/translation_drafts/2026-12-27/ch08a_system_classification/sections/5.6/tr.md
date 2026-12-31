@@ -8,7 +8,7 @@
 <a id="56-class-p-ordinary-community-activity"></a>
 #### 5.6 P Sınıfı Olağan Topluluk Faaliyeti
 
-Olağan bir topluluk grubu, yaptıkları [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) her çizgisinin altında kaldıkça P Sınıfında kalır. Çok üyesi olsa, sık buluşsa ve yardım ettikleri için büyük önem taşısa bile bu geçerlidir. Örneğin yeni gelen mültecilere yorgan veren bir dikiş topluluğu P Sınıfıdır.
+Olağan bir topluluk grubu, yaptıkları [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) her çizgisinin altında kaldıkça P Sınıfında kalır. Çok üyesi olsa, sık buluşsa ve yardım ettikleri için büyük önem taşısa bile bu geçerlidir. Örneğin yeni gelen mültecilere yorgan veren bir dikiş topluluğu P Sınıfıdır.
 
 **Büyüklük kontrol nedenidir, yanıt değildir.** Çok üye veya sık toplantı, grubun bir çizgiyi aşıp aşmadığını kontrol etme nedenidir. Tek başına sistem sınıfını asla belirlemez.
 

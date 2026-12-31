@@ -26,8 +26,8 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பு நான்மை](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு ஏற்கும் கூறுகள்:
-    - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): அளவீட்டின் விளைவுகள் நியாயமானவை, வரிசையானவை, அதனுடன் தொடர்பறியக்கூடியவை;
-    - [காலந்தவறாமை](definitions/apex_timeliness_leg.md#timeliness): விளைவுகள் முடிவற்ற தாமதமின்றி நிர்ணய வரிசையில் வருகின்றன;
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): அளவீட்டின் விளைவுகள் நியாயமானவை, வரிசையானவை, அதனுடன் தொடர்பறியக்கூடியவை;
+    - [காலந்தவறாமை](definitions/subcore_03.apex_timeliness_leg.md#timeliness): விளைவுகள் முடிவற்ற தாமதமின்றி நிர்ணய வரிசையில் வருகின்றன;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவைசெய்யும் இரு நோக்கங்கள்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): உதவியும் தீங்கும் தனித்தனியே உள்ளதால் புகழுக்குப் பின்னால் தீங்கை மறைக்க முடியாது;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): கணிக்கக்கூடிய வரிசை காலப்போக்கில் நிலை மாறித்திரிவதைத் தடுக்கிறது;

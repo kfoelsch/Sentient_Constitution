@@ -55,9 +55,9 @@ flowchart TB
 
 - 前文
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本ファイルが担う要素
-    - [Participation](definitions/apex_participation_leg.md#participation)：機関の影響を受ける者は、その評価で懸念を提起できる。
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：機関は実際に何を決定し、何を保有しているかによって評価される。
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：分類が高いほど、審査の独立性も高くなる。
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation)：機関の影響を受ける者は、その評価で懸念を提起できる。
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：機関は実際に何を決定し、何を保有しているかによって評価される。
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：分類が高いほど、審査の独立性も高くなる。
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが資する二つの目的
     - [Flourishing](core_00.000_preamble.md#flourishing)：その決定が影響を受ける知覚主体に資する機関だけが認証される。
     - [Continuity](core_00.000_preamble.md#continuity)：評価は共有システムを脅かす前に弱点を発見する。

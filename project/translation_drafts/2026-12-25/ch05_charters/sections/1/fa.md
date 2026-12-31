@@ -26,7 +26,7 @@
 
 سه فصل همچون یک زنجیره کار می‌کنند:
 
-- می‌گوید طرف تشکیل‌شده مدعی انجام چه کاری است و هنگام عمل چه کسی می‌تواند هر جایگاه را داشته باشد ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- می‌گوید طرف تشکیل‌شده مدعی انجام چه کاری است و هنگام عمل چه کسی می‌تواند هر جایگاه را داشته باشد ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - می‌گوید این جایگاه‌ها چگونه باید جدا بمانند ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - سیستم و جداگانه نهاد را گواهی می‌کند، هر یک یک عمل الزام‌آور با استفاده از جایگاه‌هاست. یافته‌ها را به منشور سیستم یا نهادی بازمی‌گرداند. ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

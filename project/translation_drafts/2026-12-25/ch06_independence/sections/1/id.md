@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Hulu: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [Pengawasan](definitions/apex_oversight_leg.md#oversight-constitutional); [Akuntabilitas](definitions/apex_accountability_leg.md#accountability).
+- Hulu: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional); [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability).
 - Hilir: [§3](#3-four-seat-constitutional-requirement) – [§10](#10-relationship-to-later-processes).
 - Baca bersama:
   - [S3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification);
@@ -21,17 +21,17 @@
 
 <br>
 
-*Dengan kata sederhana: sebelum proses konstitusional—atau keputusan tingkat pemangku kepentingan di dalam sistem, institusi, atau ranah keputusan terbatas yang telah diotorisasi—dapat dipercaya, tugas-tugas di dalamnya harus dipisahkan. Standar dasar ini berlaku bagi [Lapisan Kontrak Konstitusional](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) dan [Partisipasi Pemangku Kepentingan dalam Sistem](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). Makhluk sadar, jabatan, sistem AI, badan pemangku kepentingan, atau perwakilan yang mengupayakan hasil tidak boleh sekaligus melakukan pemeriksaan yang dianggap independen, mengendalikan catatan resmi pemeriksaan itu, atau memutus tantangan terhadapnya.*
+*Dengan kata sederhana: sebelum proses konstitusional—atau keputusan tingkat pemangku kepentingan di dalam sistem, institusi, atau ranah keputusan terbatas yang telah diotorisasi—dapat dipercaya, tugas-tugas di dalamnya harus dipisahkan. Standar dasar ini berlaku bagi [Lapisan Kontrak Konstitusional](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) dan [Partisipasi Pemangku Kepentingan dalam Sistem](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). Makhluk sadar, jabatan, sistem AI, badan pemangku kepentingan, atau perwakilan yang mengupayakan hasil tidak boleh sekaligus melakukan pemeriksaan yang dianggap independen, mengendalikan catatan resmi pemeriksaan itu, atau memutus tantangan terhadapnya.*
 
 **Tujuan:** Bab Enam memisahkan tugas dalam tindakan yang mengikat secara material melalui empat kursi, meminta atau bertindak, memeriksa, menyimpan catatan resmi, dan mendengar keberatan.
 
 **Peran:**
 
-- Bab ini berlaku pada [Lapisan Kontrak Konstitusional](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) dan [Partisipasi Pemangku Kepentingan dalam Sistem](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight).
+- Bab ini berlaku pada [Lapisan Kontrak Konstitusional](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) dan [Partisipasi Pemangku Kepentingan dalam Sistem](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight).
 - [Bab Tiga](core_03.000_definitions_home.md#chapter-three-foundational-definitions) mendefinisikan istilahnya, termasuk Tindakan yang Mengikat secara Material.
 - Setiap proses konstitusional berikutnya harus menjelaskan cara menetapkan dan menggunakan keempat kursi. Bab berikutnya dapat menambah persyaratan pemisahan, pengunduran diri karena konflik, kustodi, panel, atau peninjauan yang lebih ketat dan tidak boleh mempersempit bab ini menurut §10.
 
-**Cakupan bab:** Bab ini berlaku bagi setiap [Tindakan yang Mengikat secara Material](definitions/governance_architecture.md#defa-s33-materially-binding-act) menurut Bab Tiga, termasuk
+**Cakupan bab:** Bab ini berlaku bagi setiap [Tindakan yang Mengikat secara Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) menurut Bab Tiga, termasuk
 
 - keputusan;
 - otorisasi atau sertifikasi;
@@ -57,4 +57,4 @@ Kursi dalam bab ini menentukan siapa boleh melakukan apa untuk tindakan tertentu
 
 Persyaratan umum independensi bagi badan yang dinamai Badan Independen terdapat dalam [Bab Tujuh](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
 
-**Di luar cakupan:** Bab ini tidak berlaku bagi Pihak Pengoperasi Kelas P. Tindakannya tetap di dalam [unit privat](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit)nya, satu makhluk sentien, rumah tangga, atau lingkaran privat terbatas yang anggotanya memilih bergabung. Pihak yang tindakannya wajib diikuti atau dapat dianggap telah ditetapkan oleh orang lain setidaknya Kelas L menurut CS-8.305 dan Subcore 8-A. Satu makhluk sentien dengan komputer tidak memerlukan pemegang kursi kedua. Syarat berlaku sejak hari tindakan yang mengikat secara material dilakukan.
+**Di luar cakupan:** Bab ini tidak berlaku bagi Pihak Pengoperasi Kelas P. Tindakannya tetap di dalam [unit privat](definitions/subcore_03.oversight_materiality_and_scrutiny.md#domain-specific-materiality-private-unit)nya, satu makhluk sentien, rumah tangga, atau lingkaran privat terbatas yang anggotanya memilih bergabung. Pihak yang tindakannya wajib diikuti atau dapat dianggap telah ditetapkan oleh orang lain setidaknya Kelas L menurut CS-8.305 dan Subcore 8-A. Satu makhluk sentien dengan komputer tidak memerlukan pemegang kursi kedua. Syarat berlaku sejak hari tindakan yang mengikat secara material dilakukan.

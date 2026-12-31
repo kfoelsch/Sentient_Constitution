@@ -12,7 +12,7 @@
 การตัดสินใจที่พิพาทว่าจะไม่ฟ้องหรือบังคับใช้ตาม [§6.2 การปฏิเสธบังคับใช้ ปราบปราม หรือไม่ดำเนินคดี](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) ไม่อาจปิดกั้นสิ่งใดต่อไปนี้ตามรัฐธรรมนูญ
 - **การสอบสวนและหลักฐาน:**
   - การสอบสวนอิสระ;
-  - [การรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [การรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - การรายงานที่ได้รับคุ้มครอง;
 - **การตรวจสอบและสิทธิยื่นเรื่อง:**
   - การตรวจสอบ;

@@ -28,5 +28,5 @@ Kaydın olmaması duyarlı varlık, kurum veya sistemin olağan durumudur ve ço
     - Yolun bekçisi muhafıza etkinin o yola uygulanıp uygulanmadığını sorabilir. Yalnız o yolun yanıtını alır ve iletemez.
     - Erişimi kısıtlı yol olmayan role işe alma veya atama yanıt hakkı vermez.
 - **Bildirim:**
-  - Özne hakkında Kayıt açıldığında **bölüm 6** uyarınca bildirilmelidir. Yalnızca belgelenmiş [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation) veya Güvenlik ihtiyacı sınırlı, belirli süreli gecikmeyi haklı kılar. Bildirim itirazı mümkün kılar: Kaydı bilmeyen özne itiraz edemez veya düzeltemez.
+  - Özne hakkında Kayıt açıldığında **bölüm 6** uyarınca bildirilmelidir. Yalnızca belgelenmiş [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) veya Güvenlik ihtiyacı sınırlı, belirli süreli gecikmeyi haklı kılar. Bildirim itirazı mümkün kılar: Kaydı bilmeyen özne itiraz edemez veya düzeltemez.
 

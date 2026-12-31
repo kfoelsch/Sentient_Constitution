@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [தணிக்கை செய்யத்தக்க தன்மை](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [முன்கணிக்கத்தன்மை](definitions/truth_and_publication.md#defo22-foreseeability) · [O](definitions/truth_and_publication.md#defo22-foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [தணிக்கை செய்யத்தக்க தன்மை](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [முன்கணிக்கத்தன்மை](definitions/subcore_03.oversight_truth_and_publication.md#defo22-foreseeability) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defo22-foreseeability) · [M](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-diligence-c)
 
 </details>
 

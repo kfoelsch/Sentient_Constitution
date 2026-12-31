@@ -11,7 +11,7 @@ Pemeriksaan pembentukan menetapkan jabatan yang dicakup, pihak yang tidak dicaku
 
 - **Jabatan tercakup:**
   - setiap jabatan dalam otoritas pengatur, termasuk semua jabatan yang memegang kewenangan amendemen sebagaimana disebutkan dalam [§5 Hal yang Wajib Dinyatakan Piagam Sistem dan Piagam Institusi](#5-what-system-and-institutional-charters-must-state) (butir 7);
-  - setiap jabatan yang disebutkan [Peta Peran Piagam](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) sebagai pemegang kursi, pengganti, atau jalur independen ([§6](#6-the-charter-role-map-and-standing-record-custody)); dan
+  - setiap jabatan yang disebutkan [Peta Peran Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) sebagai pemegang kursi, pengganti, atau jalur independen ([§6](#6-the-charter-role-map-and-standing-record-custody)); dan
   - jabatan, delegasi, atau kontraktor lain yang tindakannya mengikat pihak lain secara material dalam lingkup piagam atau mengendalikan catatan resmi, kunci, atau dana yang menjadi tumpuan lingkup piagam tersebut.
 - **Staf lain:** tidak diperiksa satu per satu; mereka tercakup dalam pemeriksaan perlindungan staf di bawah.
 - **Semua jenis wadah:** pemeriksaan pembentukan berlaku sama terlepas dari jenis wadah pemegangnya. Jika pemegang jabatan tercakup adalah Sistem, pemeriksaan dilakukan atas operator atau pengelola Sistem tersebut—karena kepentingan dan kendalinya yang relevan—serta Catatan Sertifikasi Sistem milik Sistem itu.

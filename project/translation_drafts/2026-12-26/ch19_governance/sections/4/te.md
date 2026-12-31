@@ -13,8 +13,8 @@
 - పూర్వ సంబంధాలు:
   - [§3](#3-authorization-and-legitimacy-of-governing-authority) అధికార ప్రదాన ప్రాతిపదిక;
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) నిర్వచన దృక్కోణాలు
-  - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity),
-  - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality), సమాఖ్య సందర్భాల్లో సంబంధిత నిర్వచనాలు.
+  - [Epistemic Integrity](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
+  - [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality), సమాఖ్య సందర్భాల్లో సంబంధిత నిర్వచనాలు.
 - తదుపరి సంబంధం: చట్టబద్ధత సమృద్ధి [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) తో ముడిపడి ఉంటుంది. కనిపించే సమగ్రత వర్తించే చోట [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) కింద **అక్షాలు I / II** మూల్యాంకనానికి ఆధారం.
 - కలిపి చదవాలి: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) లోని నిర్వచనాల అనుసరణ, గమనించగలగడం, ధ్రువీకరణ అవసరాలు.
 </details>

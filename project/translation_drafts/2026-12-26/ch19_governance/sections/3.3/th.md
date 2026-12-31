@@ -32,7 +32,7 @@
         - อำนาจที่เบี่ยงเบนสำคัญหรือถูกครอบงำ
         - การปฏิเสธเส้นทางสืบอำนาจโดยสันติ หรือ
         - ภัยต่อ **เกณฑ์ขั้นต่ำสิทธิ** ซึ่งจัดการตาม **บทที่สี่** และกระบวนการดำเนินงานที่รับรอง
-    - **ข้อกำหนดเป็นขั้น:** ข้อความดำเนินงานที่กำหนดอาจตั้งเกณฑ์ลดลงเมื่อวาระผ่านไป หากตรงกับ [**ความเป็นธรรมเชิงสาระ**](definitions/community_and_fairness.md#defp-s35-substantive-fairness) [**ความจำเป็น**](definitions/harm_and_proportionality.md#defa-i6-necessity) และ [**ความได้สัดส่วน**](definitions/harm_and_proportionality.md#defa-i7-proportionality) ตาม **บทที่สอง** และ **บทที่สามรวมซับคอร์**
+    - **ข้อกำหนดเป็นขั้น:** ข้อความดำเนินงานที่กำหนดอาจตั้งเกณฑ์ลดลงเมื่อวาระผ่านไป หากตรงกับ [**ความเป็นธรรมเชิงสาระ**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) [**ความจำเป็น**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) และ [**ความได้สัดส่วน**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) ตาม **บทที่สอง** และ **บทที่สามรวมซับคอร์**
 - **ความเป็นธรรมเชิงกระบวนการ:** กระบวนการประเภทถอดถอนต้องตรงตาม
     - ข้อกำหนด **บทที่สี่** ที่ใช้ได้ในกลุ่ม **มาตรา XIV** (*การมีส่วนร่วม การแทน และกระบวนการที่ชอบธรรมของระบบผู้มีส่วนได้เสีย*) และ
     - **มาตรา XIV-C** (*บทบาทภายใน ความรับผิดชอบ และข้อกำหนดกระบวนการที่ชอบธรรม*) เมื่อใช้กระบวนการบทบาทภายใน

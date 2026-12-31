@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Antecedente: [Artículo VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Propiedad de sí sobre la mente*).
-- Leer con: [**Def.C2** (*Privacidad (informativa)* — cabecera del grupo de nivel par)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- Leer con: [**Def.C2** (*Privacidad (informativa)* — cabecera del grupo de nivel par)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -25,9 +25,9 @@ La exposición de datos restringidos suele ser irreversible. Una clave filtrada 
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): componentes aplicables en este archivo:
-    - [Participación](definitions/apex_participation_leg.md#participation): los sintientes deciden quién accede a sus datos;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): toda excepción se justifica, registra y puede impugnarse;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): las restricciones tienen plazo y son auditables;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): los sintientes deciden quién accede a sus datos;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): toda excepción se justifica, registra y puede impugnarse;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): las restricciones tienen plazo y son auditables;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines, a los que sirve este archivo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): los sintientes están protegidos de la exposición y manipulación;
     - [Continuidad](core_00.000_preamble.md#continuity): el material sensible para la seguridad no expone sistemas a ataques;

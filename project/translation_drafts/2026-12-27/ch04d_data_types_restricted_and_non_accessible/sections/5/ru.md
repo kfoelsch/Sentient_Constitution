@@ -13,12 +13,12 @@
 **Доступ:** ограничен по умолчанию ([подъядро 4-A §4 Уровни доступа](subcore_04.010_data_types.md#4-access-posture-bands); [подъядро 4-A §7 Классификации данных](subcore_04.010_data_types.md#7-data-classifications)).
 
 **Основания конфиденциальности:**
-- [Конфиденциальность (информационная)](definitions/privacy_and_information.md#defc22-privacy-informational) — личные сведения и изображение
-- [Защита данных идентичности](definitions/privacy_and_information.md#defc21-identity-data-protection) — выводы, связанные с личностью
-- [Интерфейс изображения и документального отображения](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) и [Статья IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Самопринадлежность изображения и репутации*) — изображение и голос
+- [Конфиденциальность (информационная)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — личные сведения и изображение
+- [Защита данных идентичности](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — выводы, связанные с личностью
+- [Интерфейс изображения и документального отображения](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) и [Статья IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Самопринадлежность изображения и репутации*) — изображение и голос
 - [Статья VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Самопринадлежность тела*) — медицинские, биометрические и связанные с субстратом записи
 - [Статья IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Права на данные опыта и производные данные*) — собственные данные существа, полученные из взаимодействий
-- [Граница наблюдения](definitions/privacy_and_information.md#defc24-surveillance-boundary) — журналирование, мониторинг и отслеживание деятельности чувствующих существ
+- [Граница наблюдения](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — журналирование, мониторинг и отслеживание деятельности чувствующих существ
 
 **Определение:** сведения об установленном или разумно идентифицируемом чувствующем существе, включая умершее, и сведения, которые можно разумно связать с ним отдельно или вместе с другими разумно доступными сведениями. Сюда входят личные, относящиеся к отношениям, поведенческие, медицинские, финансовые сведения, данные личности, атрибуции и участия, а также выводы о существе. Псевдоним, удаление имени, прежняя публикация или смена держателя не прекращают режим типа I, пока повторная идентификация разумно возможна. Материалы идентификации и проверки, включая удостоверения, ключи, подписи и идентификаторы, относятся **также к типу K**, когда служат идентификации или аутентификации ([§6 Тип K](#6-type-k-key--identity-and-verification-data)). Они включают
 

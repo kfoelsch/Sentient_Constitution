@@ -18,16 +18,16 @@
     - [Pasal VI-C: Nondiskriminasi](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - [Pasal VII-A: Kepemilikan Tubuh Sendiri](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) ketika inferensi intim menyangkut integritas tubuh
     - [Pasal XVIII-A: Kemampuan Audit dan Bukti Teramati](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) untuk jalur bukti dan pengamatan terkait pemrosesan sinyal intim.
-- Komponen kelompok: [kelompok bergantung Nondiskriminasi, Karakteristik Dilindungi, Martabat, Pembatasan Sinyal Intim, dan Status Pasal VII-E](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- Komponen kelompok: [kelompok bergantung Nondiskriminasi, Karakteristik Dilindungi, Martabat, Pembatasan Sinyal Intim, dan Status Pasal VII-E](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Baca bersama:
-  - [Karakteristik Dilindungi](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Proksi Karakteristik Dilindungi dan Dampak Tidak Setara](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
-  - [Persetujuan](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent),
-  - [Persetujuan Seksual](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual),
-  - [Pemaksaan dan Manipulasi](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-  - [Martabat dan Kedudukan Moral Setara](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [Keadilan Substantif](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), dan
-  - [Batas Keadaan Internal Dilindungi dan Larangan Pengelakan Tipe N](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+  - [Karakteristik Dilindungi](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics),
+  - [Proksi Karakteristik Dilindungi dan Dampak Tidak Setara](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
+  - [Persetujuan](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent),
+  - [Persetujuan Seksual](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s13-consent-sexual),
+  - [Pemaksaan dan Manipulasi](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+  - [Martabat dan Kedudukan Moral Setara](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Keadilan Substantif](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), dan
+  - [Batas Keadaan Internal Dilindungi dan Larangan Pengelakan Tipe N](../../../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 </details>
 
 <br>
@@ -60,7 +60,7 @@ Dalam bahasa sederhana, media intim, riwayat seksual, dan inferensi intim serupa
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **Cara mengukur dan menilai**
-  - **Ukuran utama:** [Keluarga pengukuran partisipasi](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Dapatkah makhluk berperasaan terdampak berpartisipasi secara adil, dengan suara, akses, pembahasan jujur, pembelajaran, dan privasi? Tanyakan apakah hal berikut terjadi tanpa pembenaran terbatas atau prasyarat yang diwajibkan:
+  - **Ukuran utama:** [Keluarga pengukuran partisipasi](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Dapatkah makhluk berperasaan terdampak berpartisipasi secara adil, dengan suara, akses, pembahasan jujur, pembelajaran, dan privasi? Tanyakan apakah hal berikut terjadi tanpa pembenaran terbatas atau prasyarat yang diwajibkan:
     - media intim, sinyal riwayat seksual, inferensi serupa, atau status nyata atau dipersepsikan atas layanan seksual komersial dipakai untuk menyaring:
       - pekerjaan;
       - perumahan;
@@ -71,13 +71,13 @@ Dalam bahasa sederhana, media intim, riwayat seksual, dan inferensi intim serupa
       - akses serupa; atau
     - aturan “netral” yang terutama membebani perilaku dilindungi Pasal VII-E.
 
-    **Penilaian utama:** perlakukan proses yang mengambil, mengindeks, menyimpulkan dari, atau memberi skor pada media intim atau sinyal riwayat seksual, termasuk untuk pekerjaan, kedudukan, reputasi, atau penyaringan serupa, sebagai penggunaan berisiko tinggi atas diskriminasi dan kerugian akibat penyalahgunaan informasi. Diperlukan pembenaran terbatas menurut [Kebutuhan](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) dan [Proporsionalitas](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality). Proses harus selaras dengan:
+    **Penilaian utama:** perlakukan proses yang mengambil, mengindeks, menyimpulkan dari, atau memberi skor pada media intim atau sinyal riwayat seksual, termasuk untuk pekerjaan, kedudukan, reputasi, atau penyaringan serupa, sebagai penggunaan berisiko tinggi atas diskriminasi dan kerugian akibat penyalahgunaan informasi. Diperlukan pembenaran terbatas menurut [Kebutuhan](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) dan [Proporsionalitas](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality). Proses harus selaras dengan:
     - Pasal VII-A (Kepemilikan Tubuh Sendiri);
     - Pasal XVIII-A (Kemampuan Audit dan Bukti Teramati);
     - [Subcore 4-A — Tipe Data](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) dan [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (tipe dan penanganan informasi);
-    - [Martabat dan Kedudukan Moral Setara](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
-    - [Kemungkinan Menggugat](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability);
-    - [Transparansi](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency); dan
+    - [Martabat dan Kedudukan Moral Setara](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
+    - [Kemungkinan Menggugat](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+    - [Transparansi](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); dan
     - Pasal VI-C (Nondiskriminasi).
 
     Beri perhatian khusus pada status nyata atau dipersepsikan dari pekerjaan layanan seksual komersial dalam Pasal VII-E saat menentukan akses ke:

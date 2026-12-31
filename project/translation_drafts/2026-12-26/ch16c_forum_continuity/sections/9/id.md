@@ -13,7 +13,7 @@
 Jika kapasitas tidak cukup bagi operasi biasa, forum harus mengutamakan:
 
 - perkara dengan kehilangan nyawa segera atau bahaya tak dapat dipulihkan;
-- kebutuhan [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation) yang mungkin mustahil bila ditunda;
+- kebutuhan [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) yang mungkin mustahil bila ditunda;
 - penahanan, penyitaan, pengecualian, atau tindakan koersif sebanding yang memerlukan peninjauan dalam **jendela peninjauan segera** ([Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Antipenundaan](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Peninjauan segera*));
 - perkara ketidakmampuan membentuk panel dan larangan mengadili diri sendiri yang menghalangi ajudikasi pokok yang sah;
 - perkara yang penundaannya dapat diperkirakan menghapus pemulihan praktis.

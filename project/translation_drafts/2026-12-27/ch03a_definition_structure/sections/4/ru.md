@@ -20,7 +20,7 @@
     - [Подраздел 3-B, раздел 3 — Целостность определений и ограничения обхода](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [Подраздел 3-C, раздел 3 — Исключительное применение и распределение бремени](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [Подраздел 3-C, раздел 7 — Стандарт доказательств соблюдения](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- Читать вместе с: [Подраздел 3-N — Предвидимость и разумно предвидимое](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — действующее значение каждого «разумно предвидимого» в подразделах 3-A–3-C.
+- Читать вместе с: [Подраздел 3-N — Предвидимость и разумно предвидимое](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — действующее значение каждого «разумно предвидимого» в подразделах 3-A–3-C.
 
 </details>
 

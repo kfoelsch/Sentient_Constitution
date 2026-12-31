@@ -55,9 +55,9 @@ Pada sisi Sistem:
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dijalankan berkas ini:
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): mereka yang terdampak oleh institusi dapat mengemukakan kekhawatiran dalam evaluasinya;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): institusi dinilai dari apa yang sungguh diputuskan dan dipegangnya;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): semakin tinggi kelasnya, semakin independen peninjauannya;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): mereka yang terdampak oleh institusi dapat mengemukakan kekhawatiran dalam evaluasinya;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): institusi dinilai dari apa yang sungguh diputuskan dan dipegangnya;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): semakin tinggi kelasnya, semakin independen peninjauannya;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Perkembangan Sejahtera](core_00.000_preamble.md#flourishing): sertifikasi hanya diberikan kepada institusi yang keputusannya melayani makhluk sentien yang terdampak;
     - [Kesinambungan](core_00.000_preamble.md#continuity): evaluasi menemukan kelemahan sebelum mengancam sistem bersama;

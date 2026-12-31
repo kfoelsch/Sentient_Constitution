@@ -11,6 +11,6 @@
 
 | **伤害路线描述符** | **问题2测量内容** |
 | --- | --- |
-| **生态不当行为** | 根据[生态恢复能力](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity)的损失（生态系统受害后再生的能力）对 LEQU 损失加权。可与暴力路线（暴力不当行为）叠加。 |
+| **生态不当行为** | 根据[生态恢复能力](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity)的损失（生态系统受害后再生的能力）对 LEQU 损失加权。可与暴力路线（暴力不当行为）叠加。 |
 | **疏忽不当行为** | 将义务、可预见性和可预防性与影响槽位分开记录。 |
 

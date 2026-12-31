@@ -8,4 +8,4 @@
 <a id="81-born-compliant-design"></a>
 #### 8.1 Desain Patuh sejak Lahir
 
-Setiap lembaga baru, sistem baru, atau perluasan material yang diluncurkan setelah dokumen pengadopsian berlaku harus memenuhi Piagam Sistem atau Piagam Kelembagaan yang berlaku, Standar Minimum Hak, dan persyaratan sertifikasi sebelum [Mulai Operasi](definitions/system_certification.md#defc-i18-go-live).
+Setiap lembaga baru, sistem baru, atau perluasan material yang diluncurkan setelah dokumen pengadopsian berlaku harus memenuhi Piagam Sistem atau Piagam Kelembagaan yang berlaku, Standar Minimum Hak, dan persyaratan sertifikasi sebelum [Mulai Operasi](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).

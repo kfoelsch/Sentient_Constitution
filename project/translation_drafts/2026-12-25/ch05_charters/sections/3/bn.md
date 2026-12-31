@@ -13,32 +13,32 @@
 - পূর্বসূত্র:
   - [§4](#4-the-right-to-form-and-five-narrow-limits);
   - [উপাদান বাজি](core_00.000_preamble.md#material-stake);
-  - [সমানুপাতিকতা](definitions/harm_and_proportionality.md#defa-i7-proportionality); অধ্যায়ের শুরুতে মালিকানার দাবি;
+  - [সমানুপাতিকতা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality); অধ্যায়ের শুরুতে মালিকানার দাবি;
   - [অধ্যায় দুই §17 তত্ত্বাবধানের শৃঙ্খলায় শাসন](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
-  - [তদারকি](definitions/apex_oversight_leg.md#oversight-constitutional);
-  - [জবাবদিহিতা](definitions/apex_accountability_leg.md#accountability).
+  - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional);
+  - [জবাবদিহিতা](definitions/subcore_03.apex_accountability_leg.md#accountability).
 - পরবর্তী প্রয়োগ: [§5](#5-what-system-and-institutional-charters-must-state); [S8-B §3 সিস্টেম শ্রেণি মূল্যায়ন](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (S8-B §3) (*শ্রেণি ও প্রত্যয়নের গভীরতা*); [S9-B §3.1 প্রতিষ্ঠানের শ্রেণি](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1) (*প্রতিষ্ঠানের শ্রেণি*); **CS-8.305** (*সিস্টেম শ্রেণিবিন্যাস ব্যবস্থা*) ও **S8-A** (*সিস্টেম শ্রেণিবিন্যাস*) শ্রেণির তালিকার জন্য.
 - সঙ্গে পড়ুন:
   - **CI-6.205 §6** (*সিস্টেম ও প্রাতিষ্ঠানিক চার্টারের বিষয়বস্তু, পর্যালোচনা ও গঠন টেমপ্লেট*);
   - [S10-B §9.1 প্রাতিষ্ঠানিক ও স্থানীয় নিবন্ধক](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars);
   - **CI-8.210** (*শ্রেণিবিন্যাস-সংযুক্ত প্রাতিষ্ঠানিক দায়িত্ব*);
-  - [সিস্টেম চার্টার](definitions/systems_institutions_charters.md#defc-s911-system-charter);
-  - [প্রতিষ্ঠানিক চার্টার](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
+  - [সিস্টেম চার্টার](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter);
+  - [প্রতিষ্ঠানিক চার্টার](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter);
   - [XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*প্রাতিষ্ঠানিক গঠন ও ব্যবসা সৃষ্টি*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা (O · M · A · C)</span></strong></summary>
 
-- [সিস্টেম চার্টার](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [প্রতিষ্ঠানিক চার্টার](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
-- [শ্রেণিবিন্যাস অনুযায়ী শাসন](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
+- [সিস্টেম চার্টার](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [প্রতিষ্ঠানিক চার্টার](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
+- [শ্রেণিবিন্যাস অনুযায়ী শাসন](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
 <br>
 
-*সিস্টেম বা প্রতিষ্ঠান সীমার মধ্যে থেকেছে কি না বিচার করার আগে সীমা সবার পড়ার মতো লিখতে হবে। [ক্ষেত্র-নির্দিষ্ট বস্তুগততার](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)-এর নয়টি ক্ষেত্রে যেকোনোটিতে অন্যদের ওপর বস্তুগত প্রভাবশালী সিস্টেমের প্রকাশিত চার্টার চাই। প্রতিষ্ঠান তার পরিচালিত সিস্টেম অনুযায়ী চার্টার প্রকাশ করে। Class P-তে তা ঐচ্ছিক, যেমন শরণার্থীদের কম্বল দেওয়া সেলাই দল।*
+*সিস্টেম বা প্রতিষ্ঠান সীমার মধ্যে থেকেছে কি না বিচার করার আগে সীমা সবার পড়ার মতো লিখতে হবে। [ক্ষেত্র-নির্দিষ্ট বস্তুগততার](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)-এর নয়টি ক্ষেত্রে যেকোনোটিতে অন্যদের ওপর বস্তুগত প্রভাবশালী সিস্টেমের প্রকাশিত চার্টার চাই। প্রতিষ্ঠান তার পরিচালিত সিস্টেম অনুযায়ী চার্টার প্রকাশ করে। Class P-তে তা ঐচ্ছিক, যেমন শরণার্থীদের কম্বল দেওয়া সেলাই দল।*
 
 সিস্টেম বা প্রাতিষ্ঠানিক চার্টার হলো চার্টারভুক্ত পক্ষের প্রকাশিত পরিসর, অর্থাৎ কী করার কর্তৃত্ব দাবি করে, কী করে না এবং কাজের সময় কে কোন আসনে থাকে। অধ্যায় ছয়ের আসন এই পরিসরে বসে এবং অধ্যায় আটের প্রত্যয়ন বাস্তব পরিচালনার সঙ্গে তা মেলায়। Class L বা ঊর্ধ্বে প্রকাশ বাধ্যতামূলক, Class P-তে স্বেচ্ছাধীন। প্রকাশের দায় থাকলে সঠিক রাখার দায়ও আছে।
 

@@ -16,4 +16,4 @@
 - **行为：**持有者在相同职能中经核实的作为，包括经核实的隐瞒、报复举报者或规避同类审查记录，也包括[§7.5 持有者曾说过什么](#75-what-a-holder-has-said)所述经核实的言论。
   - 持有者没有记录，不等于有不良记录；不得因首次创立组织者没有既往经历而判定其未通过真实性审查。
   - 没有记录意味着无既往经历可供考察，因此成立审查应看持有者当下承诺并采取的行动：书面同意章程方不得采取的行动界限，接受独立方核查，并在不同意针对自己的认定时使用异议途径。
-- **受保护的发声权：**持有者有可用途径拒绝违法或违宪指令（[2 §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)），并就宪法不合规、实质伤害、安全或真实性失误、腐败、俘获、滥用、报复或阻挠强制审查的合理怀疑作出受保护的报告（[受保护的报告（举报）](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)）。章程方不得因持有者善意使用任一途径而惩罚其。
+- **受保护的发声权：**持有者有可用途径拒绝违法或违宪指令（[2 §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)），并就宪法不合规、实质伤害、安全或真实性失误、腐败、俘获、滥用、报复或阻挠强制审查的合理怀疑作出受保护的报告（[受保护的报告（举报）](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)）。章程方不得因持有者善意使用任一途径而惩罚其。

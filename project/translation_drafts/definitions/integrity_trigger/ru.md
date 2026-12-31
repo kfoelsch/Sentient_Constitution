@@ -11,12 +11,12 @@
   - [Подкорпус 4-B §5 Когда сигнал становится нарушением](../../../../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
   - **CI-6.210** (*добросовестность при конфликте интересов, предотвращение захвата и противодействие коррупции*); и
   - **CJS-3.110 §6** (*операции по обеспечению добросовестности и устойчивости*).
-- Компонент кластера: [Архитектура управления, децентрализация и концентрация](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Компонент кластера: [Архитектура управления, децентрализация и концентрация](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Читать вместе с:
-  - [Заинтересованная сторона](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Независимость](../../../../z_subcore_definitions/governance_architecture.md#independence),
-  - [Захват системы](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture), и
-  - [Противодействие захвату](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s101-anti-capture).
+  - [Заинтересованная сторона](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party),
+  - [Независимость](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#independence),
+  - [Захват системы](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture), и
+  - [Противодействие захвату](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture).
 - Уровень: действует как в [Слое конституционного договора (CCL), так и в системе участия заинтересованных сторон (SSP)](../../../../core_00.000_preamble.md#32-governance-layers), согласно Преамбуле §3.2.
 </details>
 
@@ -29,11 +29,11 @@
     - **Не является защитой:** Сигнал не представляет собой подтвержденный вывод о нарушении или признание неправомерного поведения.
   - **За пределами охвата:** Сигнал не является подтвержденным выводом о нарушении, постоянной записью о нарушении или признанием антиконституционного неправомерного поведения. Несогласие с решением, жалоба без указанного основания или количество жалоб сами по себе не являются сигналом.
   - **Зависит от:**
-    - [Заинтересованная сторона](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party)
-    - [Независимость](../../../../z_subcore_definitions/governance_architecture.md#independence)
+    - [Заинтересованная сторона](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
+    - [Независимость](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#independence)
 <a id="integrity-trigger-a"></a>
 - **Измерение и оценка**
-  - **Основная мера:** [Семейство показателей подотчетности](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) и [семейство показателей надзора](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — используются совместно, чтобы проверить, были ли сигналы распознаны, зарегистрированы и расследованы независимой инстанцией.
+  - **Основная мера:** [Семейство показателей подотчетности](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) и [семейство показателей надзора](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — используются совместно, чтобы проверить, были ли сигналы распознаны, зарегистрированы и расследованы независимой инстанцией.
     **Основная оценка:** Оценить, выполнено ли следующее:
     1. сообщение или признак отнесено к правильной категории, а указанное основание записано;
     2. проверку провела инстанция, независимая от затронутых лиц, или Форум добросовестности; и

@@ -12,8 +12,8 @@
 İtiraz geldiği andan itibaren şu şekilde işlenir:
 
 - **Durum ve yönlendirme:**
-  - [*İtiraz altında*](definitions/accountability_and_redress.md#defa-s124-under-challenge) bir durumdur, askıya alma değildir. Kayıt incelenebilir kalır, önceki sürümler korunur ve itirazlı sürüme 10-F etkisi için dayanma yalnız itiraz koltuğu veya forum emrederse durur.
-  - **Kaydet, durumu koy, bildir, yönlendir:** [İtiraz Edilebilirlik](definitions/accountability_and_redress.md#defa-s17-contestability) forumda başlamaz. Etkilenen taraf Kayda, sürüme veya iddia edilen etkiye muhafıza, açma yetkilisine ya da kurumun herhangi bir ofisine itiraz ettiğinde muhafız alır almaz:
+  - [*İtiraz altında*](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s124-under-challenge) bir durumdur, askıya alma değildir. Kayıt incelenebilir kalır, önceki sürümler korunur ve itirazlı sürüme 10-F etkisi için dayanma yalnız itiraz koltuğu veya forum emrederse durur.
+  - **Kaydet, durumu koy, bildir, yönlendir:** [İtiraz Edilebilirlik](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) forumda başlamaz. Etkilenen taraf Kayda, sürüme veya iddia edilen etkiye muhafıza, açma yetkilisine ya da kurumun herhangi bir ofisine itiraz ettiğinde muhafız alır almaz:
     - **Kaydet:** itirazı *Atıflı Giriş* uyarınca kaydeder;
     - **Durum:** **6.1** uyarınca inceleme durumunu *itiraz altında* yapar;
     - **Bildir:** özneye ve varsa talepçiye bildirir; ve

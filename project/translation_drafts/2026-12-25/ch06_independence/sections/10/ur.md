@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [باب 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [باب 19](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- ساتھ پڑھیں: [اختیار کا سلسلہ اور داخلی درجہ بندی](definitions/corpus_and_authority.md#owner-non-relocation); [پہلے باب کا ذمہ داری رجسٹر](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- ساتھ پڑھیں: [اختیار کا سلسلہ اور داخلی درجہ بندی](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [پہلے باب کا ذمہ داری رجسٹر](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *سادہ الفاظ میں: بعد کے ابواب ہر کارروائی کو بتاتے ہیں کہ کیا جانچنا، درج، فیصلہ اور ازالہ کرنا ہے۔ یہ باب بتاتا ہے کہ ایسا کرتے ہوئے طاقت کو کیسے الگ رکھا جائے۔*

@@ -22,7 +22,7 @@ L급 이상(또는 새로 그 등급에 오른) 헌장 당사자가 시스템 �
 
 기간은 다음과 같이 적용한다.
 
-- **응답 기간:** 헌장 당사자는 요청일부터 계산하여 [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)에 해당 티어별로 정한 접수 목표인 응답 기간 안에 응답한다. 시스템 헌장 또는 기관 헌장을 공표하거나 공표 예정일을 밝히거나, 이미 공표한 헌장을 안내하거나, [영역별 중요성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준 미만이라고 답하고 해당 항목이 요구하는 서면 입증 자료를 제출한다.
+- **응답 기간:** 헌장 당사자는 요청일부터 계산하여 [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)에 해당 티어별로 정한 접수 목표인 응답 기간 안에 응답한다. 시스템 헌장 또는 기관 헌장을 공표하거나 공표 예정일을 밝히거나, 이미 공표한 헌장을 안내하거나, [영역별 중요성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준 미만이라고 답하고 해당 항목이 요구하는 서면 입증 자료를 제출한다.
 - **해결 기간:** 요청일부터 [Subcore 15-B §3](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)의 해당 Tier 최종 한계 안에, 함께 제출할 성립 심사 선언과 함께 헌장을 제출한다([§7 성립 심사: 직책 보유자의 standing과 진정성](#7-formation-check-office-holder-standing-and-authenticity)). 아직 독립 의석이 없는 헌장 당사자는 해당 절의 규정대로 증거를 붙인 선언으로 제출한다.
 - **경계 아래라고 하는 운영 주체:** 요청은 해당 항목의 *이의 제기 경로*에 따른 분류 이의도 된다.
   - **기간의 진행:** 이의가 계류 중에도 해결 기간은 계속 진행한다.
@@ -35,4 +35,4 @@ L급 이상(또는 새로 그 등급에 오른) 헌장 당사자가 시스템 �
   - **새 증거:** 경계 초과에 대한 새 증거가 제시된다.
 
   위 사항 중 하나를 제시하는 요청은 반복 요청이 아니다. 이전 요청과 별개로 처리되는 신규 요청이다. 자체 요청일을 기준으로 별도의 답변 기간과 해결 기간이 시작하며, 이전 답변·판단·기간이 이를 충족하거나 변경하지 않는다.
-- **그동안의 범위:** 시스템 헌장 또는 기관 헌장이 없다는 이유로 헌장 당사자를 무제한으로 취급해서는 안 된다. 헌장이 생길 때까지 실제 [시스템 경계](definitions/systems_institutions_charters.md#defc-s99-system-boundaries)와 등급이 적용되며, 인증 기관이나 포럼은 관찰된 운영에서 범위를 재구성할 수 있다.
+- **그동안의 범위:** 시스템 헌장 또는 기관 헌장이 없다는 이유로 헌장 당사자를 무제한으로 취급해서는 안 된다. 헌장이 생길 때까지 실제 [시스템 경계](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s99-system-boundaries)와 등급이 적용되며, 인증 기관이나 포럼은 관찰된 운영에서 범위를 재구성할 수 있다.

@@ -23,8 +23,8 @@
 
 - پیشگفتار:
   - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad) — ارکان مورد استفاده این فصل:
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر گام عمل بر عهده جایگاهی پاسخگو است;
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): هیچ طرفی نمی‌تواند همان عمل را آغاز، تأیید، ثبت و داوری کند.
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر گام عمل بر عهده جایگاهی پاسخگو است;
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): هیچ طرفی نمی‌تواند همان عمل را آغاز، تأیید، ثبت و داوری کند.
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims) — دو هدفی که این فصل در خدمت آنهاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): خطا و دروغ پیش از آسیب به موجودات آگاه کشف می‌شود;
     - [تداوم](core_00.000_preamble.md#continuity): وظایف جدا تصرف و فرسایش تدریجی را دشوار می‌کنند.

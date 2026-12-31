@@ -12,7 +12,7 @@
 
 - ส่วนก่อนหน้า: [§6](#6-disputes-involving-external-legal-orders) กรอบข้อพิพาทภายนอก
 - ส่วนถัดไป: [§6.2](#62-preserved-internal-review-pathways) เมื่อกระบวนการภายนอกล่าช้าหรือไม่เพียงพอ
-- อ่านร่วมกับ: หน้าที่ด้านความจริงและการตรวจสอบได้ใน [ซับคอร์ 3-A ถึง 3-C](subcore_03.010_definition_structure.md), [การเก็บรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation) และ [บทที่สี่](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) ตามที่ใช้กับการเก็บรักษาบันทึก
+- อ่านร่วมกับ: หน้าที่ด้านความจริงและการตรวจสอบได้ใน [ซับคอร์ 3-A ถึง 3-C](subcore_03.010_definition_structure.md), [การเก็บรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) และ [บทที่สี่](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) ตามที่ใช้กับการเก็บรักษาบันทึก
 </details>
 
 <br>

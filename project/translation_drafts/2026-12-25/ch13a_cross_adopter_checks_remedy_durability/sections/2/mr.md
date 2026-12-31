@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलमधील घटक
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): पडताळलेली कुलपे व निवारणे सीमापार जबाबदार घटकासोबत जातात;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): विश्वासाचे निर्णय प्रकाशित होतात व तांत्रिक सल्ल्यापासून विचलनाला अधिक काटेकोर तपासणी होते;
-    - [समयोचितता](definitions/apex_timeliness_leg.md#timeliness): निवारण प्रणालींना त्यांच्या स्तरांच्या कालमर्यादा पाळण्यासाठी कर्मचारी व निधी मिळतो;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): पडताळलेली कुलपे व निवारणे सीमापार जबाबदार घटकासोबत जातात;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): विश्वासाचे निर्णय प्रकाशित होतात व तांत्रिक सल्ल्यापासून विचलनाला अधिक काटेकोर तपासणी होते;
+    - [समयोचितता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): निवारण प्रणालींना त्यांच्या स्तरांच्या कालमर्यादा पाळण्यासाठी कर्मचारी व निधी मिळतो;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांसाठी आहे ती
     - [भरभराट](core_00.000_preamble.md#flourishing): हानीची दुरुस्ती होते आणि केवळ शिक्षा होत नाही, तसेच डेटा खाजगी राहतो;
     - [सातत्य](core_00.000_preamble.md#continuity): निवारण क्षमता टिकते आणि स्वीकारकर्ते सहकार्य व नंतर विलीनीकरण करू शकतात;

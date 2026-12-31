@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">참조</span></strong></summary>
 
 - 선행: [제22장](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) 장의 틀, [제20장](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)(20.000) 후퇴 금지(확대는 실체 심사 1을 위반해서는 안 된다).
-- 후속: [제21장 제10.1절 개정 중 최고규범성과 이의 제기권의 지속](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment)(21.000 §10.1)은 변경 중 지속성, [권한 체계와 내부 위계](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)(*규범 본문에서 제2장과 제3장과의 정합성 확인 포함*).
+- 후속: [제21장 제10.1절 개정 중 최고규범성과 이의 제기권의 지속](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment)(21.000 §10.1)은 변경 중 지속성, [권한 체계와 내부 위계](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)(*규범 본문에서 제2장과 제3장과의 정합성 확인 포함*).
 - 함께 읽기: 추가가 새 권리나 집단과 관련되는 경우 [제4장](core_04.000_rights_part_a.md#chapter-four-foundational-rights)(4.000).
 </details>
 

@@ -25,7 +25,7 @@
 **आधार:**
 
 - प्रस्तावना:
-  - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability) आणि [देखरेख](definitions/apex_oversight_leg.md#oversight), कारण बंधनकारक बाह्य वचने सार्वजनिक आणि पडताळण्याजोगी राहतात;
+  - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability) आणि [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight), कारण बंधनकारक बाह्य वचने सार्वजनिक आणि पडताळण्याजोगी राहतात;
   - [दोन संवैधानिक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): [समृद्धी](core_00.000_preamble.md#flourishing) आणि [सातत्य](core_00.000_preamble.md#continuity), कारण सीमा आणि सरकारबदलांपलीकडे संवेदनक्षम जीवांचे संरक्षण व हालचालीचे अधिकार टिकतात;
 - दुसऱ्या प्रकरणाची तत्त्वे:
   - [कर्तव्यांचे विभाजन](core_02.050_governance_incentive_application.md#173-separation-of-duties);

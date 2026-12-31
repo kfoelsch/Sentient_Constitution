@@ -7,11 +7,11 @@
 
 #### 3.1 Siapa yang wajib menerbitkan
 
-Sistem Kelas L atau lebih tinggi wajib menerbitkan dan memelihara [Piagam Sistem](definitions/systems_institutions_charters.md#defc-s911-system-charter). Institusi Kelas L atau lebih tinggi wajib menerbitkan dan memelihara piagam yang sesuai dengan Sistem yang dijalankannya:
+Sistem Kelas L atau lebih tinggi wajib menerbitkan dan memelihara [Piagam Sistem](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter). Institusi Kelas L atau lebih tinggi wajib menerbitkan dan memelihara piagam yang sesuai dengan Sistem yang dijalankannya:
 
 | Yang dioperasikan, dikelola secara bertanggung jawab, atau dikendalikan secara material oleh Institusi | Yang diterbitkan |
 |---|---|
-| Tepat satu Sistem yang memerlukan Piagam Sistem | Piagam Sistem itu saja, tanpa dokumen kedua. Piagam tersebut menamai Institusi sebagai pengelola yang bertanggung jawab dan juga berfungsi sebagai [Piagam Institusi](definitions/systems_institutions_charters.md#defc-s96-institutional-charter): satu dokumen mencakup keduanya. |
+| Tepat satu Sistem yang memerlukan Piagam Sistem | Piagam Sistem itu saja, tanpa dokumen kedua. Piagam tersebut menamai Institusi sebagai pengelola yang bertanggung jawab dan juga berfungsi sebagai [Piagam Institusi](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter): satu dokumen mencakup keduanya. |
 | Lebih dari satu Sistem demikian | Piagam Institusi. Piagam itu memuat setiap Piagam Sistem yang berlaku bagi Sistem tersebut dan menjelaskan alasan Institusi menjalankan Sistem-Sistem itu ([§5 Hal yang Wajib Dinyatakan dalam Piagam Sistem dan Piagam Institusi](#5-what-system-and-institutional-charters-must-state)). |
 | Tidak ada Sistem demikian | Piagam Institusi yang menyatakan butir-butir milik Institusi sendiri dari [§5 Hal yang Wajib Dinyatakan dalam Piagam Sistem dan Piagam Institusi](#5-what-system-and-institutional-charters-must-state), tanpa Piagam Sistem untuk disertakan. |
 

@@ -21,9 +21,9 @@
   - 指定主体に自らの記憶、知覚、判断を疑わせ、または信頼を損なうための不誠実な発言。
   - 指定主体、団体、場所に対する脅迫や実力行使の呼びかけ。
   - 詐欺、保管・検証記録の偽造、情報圏の氾濫を目的に故意に広めた指定虚偽主張。
-- **認定：**[嫌がらせといじめ](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying)、[残虐性](definitions/harm_and_proportionality.md#defa13-cruelty)、[強制と操作](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)（ガスライティングを含む）、[心理的害](definitions/harm_and_proportionality.md#defa17-psychological-harm)その他第3章の該当定義に基づき、本人の表現が害の手段となった検証済み違反認定。単に不快、動揺を招く、批判的、不人気、または[厳しい内容](definitions/agency_consent_expression.md#defp43-hard-content)というだけでは認定にならない。
+- **認定：**[嫌がらせといじめ](definitions/subcore_03.accountability_harm_and_proportionality.md#defa14-harassment-and-bullying)、[残虐性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty)、[強制と操作](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation)（ガスライティングを含む）、[心理的害](definitions/subcore_03.accountability_harm_and_proportionality.md#defa17-psychological-harm)その他第3章の該当定義に基づき、本人の表現が害の手段となった検証済み違反認定。単に不快、動揺を招く、批判的、不人気、または[厳しい内容](definitions/subcore_03.participation_agency_consent_expression.md#defp43-hard-content)というだけでは認定にならない。
 - **形式の選択：**
-  - 発言内容による制限のため、**第XI-B条**（*通常の表現*）の[最高度の審査](definitions/materiality_and_scrutiny.md#highest-scrutiny)を満たす必要がある。検証済み違反認定がその審査の証拠となる。
+  - 発言内容による制限のため、**第XI-B条**（*通常の表現*）の[最高度の審査](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny)を満たす必要がある。検証済み違反認定がその審査の証拠となる。
   - 行為に応じて最小限に限定する。害を受けた主体との接触禁止を、他者への発言制限に先立てる。
   - 影響経路制限または到達範囲・規模制限（[§4.4.6 影響経路の制限](#446-influence-pathway-locks)、[§4.4.7 能力制限](#447-capacity-locks)）でリスクを封じられる場合、それを用いる（[§4.2 比例性と調整](#42-proportionality-and-calibration)）。
 

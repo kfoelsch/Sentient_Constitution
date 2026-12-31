@@ -25,9 +25,9 @@
 
 - 序言
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本文件承担的各项支柱
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：每项权限都可追溯到须承担责任的职位。
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：每个项目依据观察到的运营而非声明进行测试。
-    - [Participation](definitions/apex_participation_leg.md#participation)：机构的质疑和参与渠道必须实际有效。
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：每项权限都可追溯到须承担责任的职位。
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：每个项目依据观察到的运营而非声明进行测试。
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation)：机构的质疑和参与渠道必须实际有效。
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两个目标
     - [Flourishing](core_00.000_preamble.md#flourishing)：依赖机构的感知者能够信任其认证地位。
     - [Continuity](core_00.000_preamble.md#continuity)：机构奖励的行为须同时接受长期危害和短期结果的测试。

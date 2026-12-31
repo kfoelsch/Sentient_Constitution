@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Origen: [Artículo XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adopción gradual y continuidad del piso de derechos*), [Artículo XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Deberes de contención, prestación y preparación para la aplicación*), y [Artículo XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Vías de salida ante fallos, reajuste de referencia y trazabilidad*).
-- Leer junto con: [Registro de transición de adopción](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) y [Criterios de hito de la transición de adopción](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- Leer junto con: [Registro de transición de adopción](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) y [Criterios de hito de la transición de adopción](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 

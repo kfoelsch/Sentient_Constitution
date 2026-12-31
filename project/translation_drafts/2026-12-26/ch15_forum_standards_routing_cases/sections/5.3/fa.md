@@ -11,7 +11,7 @@
 
 مرجع با چهار نوع سابقه کار می‌کند و هیچ‌یک به‌تنهایی جایگاه کسی را تغییر نمی‌دهد:
 
-- [**سابقه پرونده مرجع**](definitions/forums_and_routing.md#defa25-forum-case-record) پرونده مرجع درباره اختلاف پیش روی آن است. این سابقه موارد زیر را پیگیری می‌کند:
+- [**سابقه پرونده مرجع**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) پرونده مرجع درباره اختلاف پیش روی آن است. این سابقه موارد زیر را پیگیری می‌کند:
   - ادعاها؛
   - شواهد؛
   - گزینش‌های ارجاع؛
@@ -19,7 +19,7 @@
   - پرسش‌های نیازمند رأی؛ و
   - یافته‌های نهایی آن پرونده.
 - **سابقه گواهی نظام یا نهاد** نتیجه گواهی و حدود اتکای آن را بیان می‌کند و طبق [زیرمتن 8-F §3 سابقه گواهی نظام](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) و [خرده‌هسته 9-F §3 سابقه گواهی نهادی](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record) نگهداری می‌شود.
-- **سابقه جایگاه** سابقه جایگاه مشارکت یا نقض فصل دهم است، طبق [زیرمتن 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (بنگرید به [سابقه جایگاه](definitions/standing.md#defa312-standing-record)).
+- **سابقه جایگاه** سابقه جایگاه مشارکت یا نقض فصل دهم است، طبق [زیرمتن 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (بنگرید به [سابقه جایگاه](definitions/subcore_03.accountability_standing.md#defa312-standing-record)).
 - **سابقه گذار پذیرش** سابقه منتشرشده و جاری پذیرنده از گذار پذیرش، دروازه‌ها، دفتر کف حقوق و اختیار موقت آن است. پذیرنده آن را طبق [ماده XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*پذیرش مرحله‌ای و تداوم کف حقوق*) نگه می‌دارد. مرجع فقط در اعتراض طبق **بخش ۵.۶** آن را بازبینی می‌کند و خود آن را نگه نمی‌دارد.
 
 این دو قاعده انواع سوابق را جدا نگه می‌دارند:

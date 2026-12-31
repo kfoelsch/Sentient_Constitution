@@ -11,9 +11,9 @@ Una empresa dirigida por una sola entidad sintiente o por unas pocas puede asign
 
 **Independencia del grupo:**
 
-- **Independiente de la empresa:** El titular es [independiente](definitions/governance_architecture.md#independence) de la empresa iniciadora. Está fuera de la [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line) de la empresa, y lo que decida el acto no le otorga interés alguno. Un proveedor, prestamista, arrendador o cliente del que dependa la empresa no es independiente en un acto relacionado con esa dependencia, como una disputa sobre el propio contrato del proveedor, porque el acto también decide algo que le afecta.
+- **Independiente de la empresa:** El titular es [independiente](definitions/subcore_03.accountability_governance_architecture.md#independence) de la empresa iniciadora. Está fuera de la [Línea de Control Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) de la empresa, y lo que decida el acto no le otorga interés alguno. Un proveedor, prestamista, arrendador o cliente del que dependa la empresa no es independiente en un acto relacionado con esa dependencia, como una disputa sobre el propio contrato del proveedor, porque el acto también decide algo que le afecta.
 
-- **Un mapa para el grupo:** El grupo publica un [Mapa de funciones de la Carta](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) para los puestos que alberga, y cada miembro puede adoptarlo por referencia. El mapa propio de cada miembro sigue nombrando a su sustituto y su vía independiente.
+- **Un mapa para el grupo:** El grupo publica un [Mapa de funciones de la Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) para los puestos que alberga, y cada miembro puede adoptarlo por referencia. El mapa propio de cada miembro sigue nombrando a su sustituto y su vía independiente.
 
 - **Prestarse servicio mutuamente:** Los miembros pueden ocupar los puestos de los demás en actos distintos. Dos miembros no pueden revisar los actos del otro como una pareja cerrada, y una rotación no puede encaminar un acto a un titular situado dentro de la línea de control de quien lo inicia.
 
@@ -29,7 +29,7 @@ Una empresa dirigida por una sola entidad sintiente o por unas pocas puede asign
 - **Límites de admisión:** El grupo puede rechazar o aplazar a un solicitante por una razón relacionada con lo que puede atender, para no verse obligado a asumir más de lo que puede sostener. Entre esas razones figuran:
   - **Capacidad:** el volumen previsto de actos materialmente vinculantes del solicitante agotaría la capacidad de la que dependen los miembros actuales. El grupo puede limitar el volumen que acepta de cada miembro o mantener una lista de espera;
   - **Adecuación:** el tipo o la clase de actos del solicitante quedan fuera de lo que los titulares del grupo están cualificados y dotados para atender, por ejemplo, trabajos que requieren más redundancia de competencias de la que tiene el grupo ([§7.6](#76-stake-class-and-what-does-not-justify-a-merger));
-  - **Independencia:** los titulares del grupo no podrían atender los actos del solicitante de forma independiente porque este se encuentra dentro de la [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line) de uno de ellos; y
+  - **Independencia:** los titulares del grupo no podrían atender los actos del solicitante de forma independiente porque este se encuentra dentro de la [Línea de Control Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) de uno de ellos; y
   - **Conducta:** el solicitante ya ha incumplido las condiciones publicadas del grupo o no las aceptará.
 
 - **Aplicación de los límites:** Todo límite de admisión:
@@ -41,7 +41,7 @@ Una empresa dirigida por una sola entidad sintiente o por unas pocas puede asign
 
 **Costos, salida y datos:**
 
-- **Sin trampas:** Las condiciones del grupo no pueden hacer que el puesto tenga un costo que la empresa no pueda soportar ([Carga Evitable](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+- **Sin trampas:** Las condiciones del grupo no pueden hacer que el puesto tenga un costo que la empresa no pueda soportar ([Carga Evitable](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
 
 - **Salida:** El miembro que se marcha se lleva sus registros. El grupo no puede retenerlos ni condicionar la salida a dejarlos atrás. El grupo:
   - entrega al miembro una exportación completa de sus Registros de Actos y de los datos que contienen, en un formato utilizable por el miembro o por un nuevo anfitrión ([S4-B §7.2](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability)), e informa de antemano cualquier límite legal a la exportación;

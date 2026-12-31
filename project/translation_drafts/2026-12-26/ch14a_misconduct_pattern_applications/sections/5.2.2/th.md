@@ -14,17 +14,17 @@
   - กฎ การกระทำ หรือการเปลี่ยนแปลงชอบตามรัฐธรรมนูญนี้หรือไม่;
   - กระบวนการรัฐธรรมนูญ เช่น ทบทวน เผยแพร่ กำกับ ทำงานจริงอย่างไร;
 - **พื้นและโต้แย้ง:**
-  - พื้นสิทธิ**บทที่สี่** หรือ [ข้อจำกัดตามรัฐธรรมนูญ](definitions/corpus_and_authority.md#defi12-constitutional-constraint) อื่น;
-  - [ความสามารถโต้แย้ง](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - พื้นสิทธิ**บทที่สี่** หรือ [ข้อจำกัดตามรัฐธรรมนูญ](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) อื่น;
+  - [ความสามารถโต้แย้ง](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
 - **เยียวยา บันทึก และกำลัง:**
-  - การเข้าถึงเยียวยา ([ระบบเยียวยา](definitions/accountability_and_redress.md#remedy-system));
-  - [ความสมบูรณ์บันทึก](definitions/accountability_and_redress.md#defa-s118-record-integrity) หรือ [การรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation) หรือ
-  - [การใช้กำลัง](definitions/force_and_coercion.md#defa45-use-of-force) หรือ [การบังคับและบิดเบือน](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) ที่มุ่งต่ออำนาจรัฐธรรมนูญ
+  - การเข้าถึงเยียวยา ([ระบบเยียวยา](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [ความสมบูรณ์บันทึก](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) หรือ [การรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) หรือ
+  - [การใช้กำลัง](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) หรือ [การบังคับและบิดเบือน](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) ที่มุ่งต่ออำนาจรัฐธรรมนูญ
 
 ในกรณีนั้นใช้ทุกข้อต่อไปนี้
 
 - ส่งเรื่องทบทวนความประพฤติมิชอบที่ขัดรัฐธรรมนูญ
-- ใช้หน้าที่ [การรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation)
+- ใช้หน้าที่ [การรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)
 - ใช้การคุ้มครองรายงานที่ได้รับการคุ้มครอง
 - ใช้การควบคุมชั่วคราวเมื่อจำเป็นเพื่อป้องกันอันตรายต่อเนื่อง
 

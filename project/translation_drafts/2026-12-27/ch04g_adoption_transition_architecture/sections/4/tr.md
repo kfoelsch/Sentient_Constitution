@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İzlenebilirlik</span></strong></summary>
 
 - Kaynak: [Madde XXXIII-C](core_04.060_rights_part_g.md#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) (*Haklar tabanına ulaşma yolu, öncelikler ve ölçüm*) ve [Madde XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Mevcut örnekler, koruma ve uyumsuz ödüller istisnası*).
-- Birlikte okuyun: [Benimseme geçiş kaydı](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
+- Birlikte okuyun: [Benimseme geçiş kaydı](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record).
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *Yalın ifadeyle: eski kurum ve sistemleri düzeltmeden ya da değiştirmeden önce neyin var olduğunu, gerçek gücün kimde bulunduğunu, haklar tabanındaki en büyük eksiklerin nerede olduğunu ve topluluğun dış yargı alanlarıyla nerede temas ettiğini açıkça görmek gerekir.*
 
-**Çaba 1** (*Devralınan yapıyı haritalandırma*) [Benimseme geçiş kaydı](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) içinde yayımlanan ortak başlangıç haritasını oluşturur.
+**Çaba 1** (*Devralınan yapıyı haritalandırma*) [Benimseme geçiş kaydı](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) içinde yayımlanan ortak başlangıç haritasını oluşturur.

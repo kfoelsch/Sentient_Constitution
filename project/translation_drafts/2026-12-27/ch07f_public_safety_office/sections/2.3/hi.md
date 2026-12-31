@@ -15,8 +15,8 @@
 - प्रस्तावना:
   - [दो मूलभूत प्रश्न](core_00.000_preamble.md#two-fundamental-questions): व्यवस्था तब विफल होती है जब दूसरों के जोखिम को उजागर करने या घटाने का लाभ नहीं मिलता और बिना सहमति जोखिम में डालने का लाभ मिलता है;
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad):
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): हानि की गिनती उसे पैदा करने वाले निकायों से बाहर होती है;
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): कोई भी व्यक्ति खतरे की सूचना देकर आँकड़े देख सकता है;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): हानि की गिनती उसे पैदा करने वाले निकायों से बाहर होती है;
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): कोई भी व्यक्ति खतरे की सूचना देकर आँकड़े देख सकता है;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): [निरंतरता](core_00.000_preamble.md#continuity), क्योंकि हानि को रोकना संभव रहते ही देखा जाता है, [समृद्धि](core_00.000_preamble.md#flourishing), क्योंकि किसी को सीमित करने से पहले दावे वाले खतरे को वास्तविकता से परखा जाता है;
 - अध्याय दो के (*मूल्य और सिद्धांत*) सिद्धांत:
   - [§4.1 जोखिम का सामना](core_02.000_values_principles.md#41-engaging-risk);

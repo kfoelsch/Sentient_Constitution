@@ -27,9 +27,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)：本文件承载的各项：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：严重不当行为可使基础声音暂缓至恢复原状；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：每项声音限制均个别化且可审查；
-    - [参与](definitions/apex_participation_leg.md#participation)：每个居住的感知主体对基础问题以同等权重投票；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：严重不当行为可使基础声音暂缓至恢复原状；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：每项声音限制均个别化且可审查；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：每个居住的感知主体对基础问题以同等权重投票；
   - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：感知主体对自身生活所依规则有真实发言权；
     - [连续性](core_00.000_preamble.md#continuity)：不得重塑选民以固化掌权者；

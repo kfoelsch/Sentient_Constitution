@@ -10,7 +10,7 @@
 
 *Nói đơn giản, mỗi bên tiếp nhận công bố ai nghe từng loại kháng cáo. Câu hỏi hiến định đến diễn đàn Hiến định, còn lỗi hiến định hiển nhiên trong phán quyết của diễn đàn đó đến hội đồng riêng chỉ sửa lỗi ấy.*
 
-Mục này xác định ai rà soát quyết định diễn đàn. Các [lệnh ràng buộc](definitions/accountability_and_redress.md#defa-s14-binding-order) mà cơ quan rà soát có thể ban hành và hồ sơ kháng cáo, rà soát thứ cấp nằm tại **CF-15.420 §4.5** (*Kết quả Kháng cáo, Biện pháp Khắc phục và Hồ sơ Vụ việc Diễn đàn Có thể Rà soát*).
+Mục này xác định ai rà soát quyết định diễn đàn. Các [lệnh ràng buộc](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) mà cơ quan rà soát có thể ban hành và hồ sơ kháng cáo, rà soát thứ cấp nằm tại **CF-15.420 §4.5** (*Kết quả Kháng cáo, Biện pháp Khắc phục và Hồ sơ Vụ việc Diễn đàn Có thể Rà soát*).
 
 **Phân công cơ quan rà soát.** Văn bản tiếp nhận phải công bố cơ quan nghe từng kháng cáo, rà soát thứ cấp, rà soát khẩn cấp và rà soát lỗi hiến định hiển nhiên. Phân công phải xác định bên rà soát theo nhóm diễn đàn, loại hội đồng, cách bổ nhiệm hoặc lựa chọn và bảo đảm độc lập. Trừ khi có quy tắc hiến định cụ thể hơn:
 

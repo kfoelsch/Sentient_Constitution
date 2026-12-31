@@ -14,7 +14,7 @@
 
  - 未重新授权的无限期紧急场所模式；
  - 集中长期控制权的紧急法定人数使用；
- - 依[证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)的案卷身份或保管链丧失；
+ - 依[证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)的案卷身份或保管链丧失；
  - 无后续复核路径的紧急命令；
  - 以连续性启动规避回避、防自审或公布义务；
  - 由被替代或受损类别控制的类别俘获恢复；

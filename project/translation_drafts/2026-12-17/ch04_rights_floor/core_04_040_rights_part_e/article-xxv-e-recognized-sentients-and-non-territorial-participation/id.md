@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi (O · M · A · C)</span></strong></summary>
 
-- [Sentien yang Diakui](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-- [Non-Statelessness](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-- [Non-Eksklusi Sentience](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
+- [Sentien yang Diakui](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-c)
+- [Non-Statelessness](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Non-Eksklusi Sentience](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *Dalam kata sederhana: suatu komunitas tidak perlu menguasai tanah untuk mengadopsi Konstitusi ini dan mengakui sentien. Di mana pun Anda tinggal secara fisik atau apa pun substrat tempat Anda berjalan, tersedia jalur nyata untuk memperoleh pengakuan, berpartisipasi, berkontribusi, membangun kedudukan, dan memperoleh pemulihan yang adil tanpa terhalang geografi.*
 
-[Sentien yang Diakui](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) adalah setiap sentien yang diakui oleh rezim pengadopsi—teritorial, virtual, atau federatif—sebagai pemegang perlindungan Lantai Hak dasar, adjudikasi kedudukan, dan jalur pemulihan berdasarkan Konstitusi ini, tanpa memandang lokasi fisik atau substrat.
+[Sentien yang Diakui](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) adalah setiap sentien yang diakui oleh rezim pengadopsi—teritorial, virtual, atau federatif—sebagai pemegang perlindungan Lantai Hak dasar, adjudikasi kedudukan, dan jalur pemulihan berdasarkan Konstitusi ini, tanpa memandang lokasi fisik atau substrat.
 
 **Partisipasi virtual dan independen dari geografi:**
 
@@ -34,7 +34,7 @@
 - **Berpartisipasi dan berkontribusi dari mana saja:** Setiap sentien yang diakui memiliki jalur nyata yang independen dari geografi untuk:
   - ikut serta dalam kehidupan komunitas nonteritorial, musyawarah, dan perkumpulan sukarela;
   - menyumbangkan pekerjaan, riset, pengelolaan, dan keahlian, serta memperoleh kedudukan kontribusi dan izin kompetensi berdasarkan **Pasal XXVIII** (*Kedudukan dan Status Partisipasi*); dan
-  - mengakses forum independen serta [Pemulihan dan Remediasi](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
+  - mengakses forum independen serta [Pemulihan dan Remediasi](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation).
 
   Batas fisik, kewarganegaraan negara luar, ketiadaan tempat tinggal fisik, atau substrat tidak boleh digunakan untuk menghalangi sentien meminta pengakuan, berpartisipasi, atau berkontribusi dalam komunitas pengadopsi virtual atau nonteritorial.
 - **Partisipasi nonteritorial dibanding hak suara teritorial lokal:** Pengakuan menjamin kedudukan Lantai Hak dasar, jalur kontribusi, dan partisipasi komunitas nonteritorial. Jika rezim pengadopsi juga mengatur wilayah fisik (seperti tanah, infrastruktur lokal, atau tempat tinggal fisik), rezim tersebut boleh mengaitkan pemungutan suara teritorial yang murni lokal atau penyelenggaraan fisik dengan kepentingan lokal atau tempat tinggal berdasarkan **Pasal X-B** (*Partisipasi Pemerintahan dan Hak Memilih*) dan [Subcore 18-C Hak Memilih](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement), tanpa mengurangi hak dasar, kredit kontribusi, atau partisipasi nonteritorial sentien yang diakui.

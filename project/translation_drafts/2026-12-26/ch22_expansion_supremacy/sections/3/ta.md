@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">தொடர்புத் தடம்</span></strong></summary>
 
 - முந்தைய மேற்கோள்கள்: [அத்தியாயம் இருபத்திரண்டு](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) அத்தியாயச் சட்டகம்; [அத்தியாயம் இருபது](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) பின்னடைவு தவிர்ப்பு (விரிவாக்கம் சாரமான சோதனை 1 ஐ மீறக்கூடாது).
-- பிந்தைய: [இருபத்தொன்றாம் அத்தியாயம் §10.1 திருத்தத்தின்போது உயர்நிலை மற்றும் எதிர்ப்பு உரிமைகளின் தொடர்ச்சி](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) மாற்றத்தின்போது தொடர்ச்சி; [அதிகார அடுக்கும் உள் படிநிலையும்](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*செயல்பாட்டு உரையில் இரண்டாம், மூன்றாம் அத்தியாயங்களுடனான இணக்கச் சோதனைகள் உட்பட*).
+- பிந்தைய: [இருபத்தொன்றாம் அத்தியாயம் §10.1 திருத்தத்தின்போது உயர்நிலை மற்றும் எதிர்ப்பு உரிமைகளின் தொடர்ச்சி](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) மாற்றத்தின்போது தொடர்ச்சி; [அதிகார அடுக்கும் உள் படிநிலையும்](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*செயல்பாட்டு உரையில் இரண்டாம், மூன்றாம் அத்தியாயங்களுடனான இணக்கச் சோதனைகள் உட்பட*).
 - இவற்றுடன் படிக்கவும்: [அத்தியாயம் நான்கு](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) சேர்க்கைகள் புதிய உரிமைகள் அல்லது வகைகளைச் சாரும்போது.
 </details>
 

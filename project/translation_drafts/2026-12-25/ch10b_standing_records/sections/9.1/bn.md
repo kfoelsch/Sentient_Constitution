@@ -21,10 +21,10 @@
 
 **নিবন্ধকের কাজ:**
 - ব্যবস্থা বা প্রতিষ্ঠানের সনদের সঙ্গে ভূমিকা মানচিত্র ও গঠন পরীক্ষার বিবৃতি নেন এবং সংস্করণ ও দাখিলের তারিখ লেখেন। যে কেউ দাখিল করতে পারেন, প্রকাশ বেছে নেওয়া শ্রেণি P-এর পরিচালনাকারী পক্ষও।
-- [অধ্যায় 5 §5 সিস্টেম ও প্রতিষ্ঠানিক চার্টারে কী বলতে হবে](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)-এর ন্যূনতম শর্তে শুধু পূর্ণতা দেখেন। প্রতিটি আবশ্যিক বিষয় আছে, প্রতিটি [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) সঠিক স্থানে পৌঁছায় এবং দাখিলকারী পরিচালন কর্তৃপক্ষ বা তার পক্ষে কাজ করছেন কি না দেখেন।
+- [অধ্যায় 5 §5 সিস্টেম ও প্রতিষ্ঠানিক চার্টারে কী বলতে হবে](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)-এর ন্যূনতম শর্তে শুধু পূর্ণতা দেখেন। প্রতিটি আবশ্যিক বিষয় আছে, প্রতিটি [Charter Pointer](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) সঠিক স্থানে পৌঁছায় এবং দাখিলকারী পরিচালন কর্তৃপক্ষ বা তার পক্ষে কাজ করছেন কি না দেখেন।
 - তারিখযুক্ত রসিদে দাখিল সম্পূর্ণ কি না জানান বা অনুপস্থিত বিষয় তালিকাভুক্ত করেন।
 - দাখিল, সংস্করণ, সংশোধন ও পর্যালোচনার তারিখের প্রকাশ্য নিবন্ধন রাখেন। দুই ধরনের নিবন্ধক একই বিন্যাস ব্যবহার করেন।
-- [অধ্যায় 5 §3.6 সিস্টেম চার্টার বা প্রতিষ্ঠানিক চার্টার অনুপস্থিত থাকলে](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) অনুসারে অনুরোধ ও [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) অনুসারে সীমা অতিক্রমের অভ্যন্তরীণ প্রতিবেদন নেন এবং বিচার না করে **CF-15.415 §4** (*গ্রহণ বাছাই সংস্থা*) অনুসারে পাঠান।
+- [অধ্যায় 5 §3.6 সিস্টেম চার্টার বা প্রতিষ্ঠানিক চার্টার অনুপস্থিত থাকলে](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) অনুসারে অনুরোধ ও [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) অনুসারে সীমা অতিক্রমের অভ্যন্তরীণ প্রতিবেদন নেন এবং বিচার না করে **CF-15.415 §4** (*গ্রহণ বাছাই সংস্থা*) অনুসারে পাঠান।
 
 **নিবন্ধক যা করেন না:**
 - গঠন বা পরিচালনার অনুমতি দেন না বা আটকান না।

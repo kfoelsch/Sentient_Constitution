@@ -6,7 +6,7 @@
 L’application repose sur des contrôles réels, pas seulement sur des règles écrites :
 
 - **Vérifier que les systèmes fonctionnent**
-  - **Les systèmes sont vérifiés avant leur mise en service :** la [Certification d’alignement du système](definitions/system_certification.md#defc-s81-system-alignment-certification) et le [Sous-cœur 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) garantissent que les systèmes ayant un impact matériel important respectent effectivement les règles avant que quiconque s’y fie à grande échelle.
+  - **Les systèmes sont vérifiés avant leur mise en service :** la [Certification d’alignement du système](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) et le [Sous-cœur 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) garantissent que les systèmes ayant un impact matériel important respectent effectivement les règles avant que quiconque s’y fie à grande échelle.
   - **Les systèmes peu fiables peuvent être contestés et audités :** l’**Article XVII** (*Droit à des systèmes fiables et dignes de confiance*) donne aux sentients le droit de contester et d’auditer les systèmes qui les affectent.
 - **Contester les décisions et maintenir l’accès**
   - **Les sentients peuvent contester les décisions de certification :** les chapitres Huit à Dix offrent aussi des moyens de contester le Registre de certification du système, de demander un examen par les parties prenantes et un examen de l’accessibilité, de maintenir l’ordre de supervision et de contester les décisions d’alignement qui ne résistent pas à l’examen.

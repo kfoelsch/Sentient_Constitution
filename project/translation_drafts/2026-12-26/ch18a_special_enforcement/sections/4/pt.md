@@ -19,7 +19,7 @@
 
 <br>
 
-O congelamento, a apreensão, a tomada e a recuperação de dinheiro, fundos e outros bens servem à [reparação](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): garantir o que é devido aos seres sencientes prejudicados por uma violação e impedir que bens sejam transferidos ou usados para causar mais danos. O texto integral está no [Subnúcleo 18-B §3 Dinheiro, Bens e Apreensão](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Suas garantias são
+O congelamento, a apreensão, a tomada e a recuperação de dinheiro, fundos e outros bens servem à [reparação](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation): garantir o que é devido aos seres sencientes prejudicados por uma violação e impedir que bens sejam transferidos ou usados para causar mais danos. O texto integral está no [Subnúcleo 18-B §3 Dinheiro, Bens e Apreensão](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Suas garantias são
 
 - **Congelamentos e limites:**
   - **Primeiro o congelamento, com prazo final:** o congelamento precede qualquer apreensão e não dura além do limite máximo do nível do caso ([Subnúcleo 18-B §3.1 Congelamentos](subcore_18.020_special_enforcement_procedure.md#31-freezes)).

@@ -14,7 +14,7 @@
 
 이 장의 결과는 실제 기관이 실행할 수 있을 때만 유효하다. 이는 [제2장 §6.1 시정과 구제](core_02.000_values_principles.md#61-correction-and-remedy)을 지위 효과와 그에 따른 구제에 적용한다.
 
-- **구제 체계란:** [구제 체계](definitions/accountability_and_redress.md#remedy-system)은 지속적으로 작동하는 역량이다. 다음을 할 수 있어야 한다.
+- **구제 체계란:** [구제 체계](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system)은 지속적으로 작동하는 역량이다. 다음을 할 수 있어야 한다.
   - 지성체가 지위 효과에 이의를 제기하도록 하고 사건을 접수한다.
   - 기록과 증거를 보존한다.
   - 사건을 심사한다.

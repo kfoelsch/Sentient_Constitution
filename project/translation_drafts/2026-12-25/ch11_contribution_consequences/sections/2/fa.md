@@ -16,8 +16,8 @@
 
 - پیشگفتار:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): ارکان این فصل:
-    - [مشارکت](definitions/apex_participation_leg.md#participation): موجودات مشارکت‌کننده می‌بینند که کار خوبشان ارزش دارد؛
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): مشارکت تنها پس از تأیید اعتبار می‌گیرد؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): موجودات مشارکت‌کننده می‌بینند که کار خوبشان ارزش دارد؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): مشارکت تنها پس از تأیید اعتبار می‌گیرد؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این فصل به آن‌ها خدمت می‌کند:
     - [شکوفایی](core_00.000_preamble.md#flourishing): کار خوب تشویق می‌شود بی‌آنکه بتواند گذشت از آسیب گذشته را بخرد؛
     - [تداوم](core_00.000_preamble.md#continuity): پاداش مشارکت تأییدشده نظام‌های مشترکی را می‌سازد که همه به آن‌ها وابسته‌اند؛

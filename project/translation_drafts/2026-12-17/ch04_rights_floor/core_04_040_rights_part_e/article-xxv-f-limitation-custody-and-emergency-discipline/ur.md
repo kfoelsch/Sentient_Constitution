@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [ایم](definitions/harm_and_proportionality.md#proportionality-a) · [ایم](definitions/harm_and_proportionality.md#proportionality-a) · [سی](definitions/harm_and_proportionality.md#proportionality-c)
-- [بے حیثیت ہونے سے تحفظ](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [بے حیثیت ہونے سے تحفظ](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [ایم](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [ایم](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [سی](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [بے حیثیت ہونے سے تحفظ](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [بے حیثیت ہونے سے تحفظ](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@
 
 - **ہنگامی حدود:** باب سولہ §5.1 وقت کی حد، انفرادی بنیاد، متناسب جائزہ اور بحالی چاہتا ہے۔ سرحدی سلامتی یا گنجائش کے عمومی دعوے دیرپا پابندی کا جواز نہیں۔ ضرورت اور تناسب آزادانہ ثابت اور درج کیے جائیں۔
 
-- **بالواسطہ انکار کی ممانعت:** دفتری، انتظامی اور تخصیصی طریقوں کو حقیقی اثر پر جانچا جائے۔ دعوے داروں کو تھکانے والی تاخیر، حساس ہستیوں کو خارج نہ کرنے کے اصول کے خلاف اسناد سے اخراج اور غیر مساوی خدمات کی طرف بھیجنا ناقابل قبول ہے۔ [حساس ہستیوں کو خارج نہ کرنا](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **بالواسطہ انکار کی ممانعت:** دفتری، انتظامی اور تخصیصی طریقوں کو حقیقی اثر پر جانچا جائے۔ دعوے داروں کو تھکانے والی تاخیر، حساس ہستیوں کو خارج نہ کرنے کے اصول کے خلاف اسناد سے اخراج اور غیر مساوی خدمات کی طرف بھیجنا ناقابل قبول ہے۔ [حساس ہستیوں کو خارج نہ کرنا](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

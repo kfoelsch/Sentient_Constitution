@@ -29,7 +29,7 @@ Các quy tắc này xác định tần suất rà soát và điều gì được
   - tự tạo trì hoãn, chồng lớp thủ tục, chọn diễn đàn có lợi hoặc phân mảnh hồ sơ để kéo dài giải quyết mà không có lý do theo mốc;
   - coi cáo buộc là đầu vào tư cách đã xác minh để kéo dài thời gian ([Tiểu lõi 10-B §4.5 Cửa Kiểm tra Đầu vào Đã xác minh](subcore_10.020_standing_assessment.md#45-verified-input-gate));
   - coi trạng thái chứng cứ bị hạn chế hoặc tranh chấp tiếp cận là lý do dùng cột chậm hơn, thời hạn dài hơn hay tiếp tục (chứng cứ hạn chế không làm chậm thời hạn);
-  - [Chiếm đường dẫn giải quyết](definitions/capture_and_resistance.md#capture-of-resolution-pathways) qua trì hoãn, thiếu minh bạch hoặc thiên kiến của người giải quyết;
+  - [Chiếm đường dẫn giải quyết](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) qua trì hoãn, thiếu minh bạch hoặc thiên kiến của người giải quyết;
   - coi mục tiêu lưu lượng, đóng hoặc xử lý hồ sơ đã đạt là giải quyết kịp thời trong khi thiệt hại vẫn tiếp diễn;
   - tuyên bố hiệu quả trái [§9.2 Hiệu quả hiến pháp](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) của Chương Hai mà:
     - bỏ xác minh sự kiện;

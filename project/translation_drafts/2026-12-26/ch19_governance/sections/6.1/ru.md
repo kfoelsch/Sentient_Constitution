@@ -14,7 +14,7 @@
 - Последующие ссылки: участие в управлении и статус в
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status), механизмы основополагающего конституционного выбора и участия заинтересованных сторон в
-  - [Chapter Three — Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) и связанных положениях
+  - [Chapter Three — Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) и связанных положениях
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) как пути к действующему тексту.
   - **Глава четырнадцать** (*Антиконституционное неправомерное поведение*) о **финальном признании антиконституционного неправомерного поведения (ACMD)** при соответствующих выводах по **позициям 7, 8 или 9 оси нарушений** и процессуальных гарантиях, связанных с положением **антиконституционное неправомерное поведение — предварительное условие реституции** этого подраздела.
 - Читать вместе с

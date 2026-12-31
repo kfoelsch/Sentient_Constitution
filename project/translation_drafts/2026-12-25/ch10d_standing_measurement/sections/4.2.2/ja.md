@@ -43,7 +43,7 @@
 | 欺瞞、隠蔽、回避、通知後の行為の反復、無謀な軽視、構造的助長（害が容易または起こりやすいよう仕組むこと）、または大きな依存関係の不均衡の悪用（強く依存する人を利用すること） | それぞれを別個の行為事実として記録する。 |
 | 暴力、強制、操作、自由への危険 | 別に記録し、スロットにかかわらず強い保護を要し得る。 |
 | 他者のリスク対応における過失、認識ある失敗、無謀 | 別に記録し、スロットにかかわらず強い保護を要し得る。危険自体は[LEQU at risk](#lequ-at-risk)として測る。 |
-| [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty)（苦痛そのものを目的とする検証済み行為、または必要性と比例性を超える無益・屈辱的な害） | 行為事実を別に固定する。[Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)に基づき強い保護と屈辱的救済の制限を要し得る。 |
+| [Cruelty](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty)（苦痛そのものを目的とする検証済み行為、または必要性と比例性を超える無益・屈辱的な害） | 行為事実を別に固定する。[Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)に基づき強い保護と屈辱的救済の制限を要し得る。 |
 
 **責任と帰属：**
 

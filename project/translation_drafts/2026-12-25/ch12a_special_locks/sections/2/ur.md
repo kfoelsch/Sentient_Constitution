@@ -25,9 +25,9 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس فائل کے اجزا
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): ہر پابندی صرف تصدیق شدہ نتیجے پر لگتی ہے اور بتاتی ہے کہ کیا اسے اٹھائے گا؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): ہر پابندی اس ادارے سے باہر جانچی جاتی ہے جس کی سالمیت محفوظ کرتی ہے؛
-    - [شرکت](definitions/apex_participation_leg.md#participation): کوئی پابندی بولنا، سنا جانا یا اعتراض اور تلافی کے راستے بند نہیں کرتی؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر پابندی صرف تصدیق شدہ نتیجے پر لگتی ہے اور بتاتی ہے کہ کیا اسے اٹھائے گا؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): ہر پابندی اس ادارے سے باہر جانچی جاتی ہے جس کی سالمیت محفوظ کرتی ہے؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): کوئی پابندی بولنا، سنا جانا یا اعتراض اور تلافی کے راستے بند نہیں کرتی؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): زیر کفالت، مفاد رکھنے والے اور عوام اسی نقصان کی تکرار سے محفوظ ہوتے ہیں؛
     - [تسلسل](core_00.000_preamble.md#continuity): فورم، سند اور تحلیل کے احکام نام بدلنے یا نمائندے سے ناکام نہیں کیے جا سکتے؛

@@ -26,10 +26,10 @@ Le Sous-noyau 9-B établit ce qui est évalué dans une institution. Celle-ci a 
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les dimensions couvertes par ce fichier :
-    - [Participation](definitions/apex_participation_leg.md#participation) : les êtres sentients touchés par l’institution peuvent soulever des préoccupations et contester sa certification ;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : un forum que l’institution ne contrôle pas décide et ses motifs sont publiés dans le Registre de certification institutionnelle ;
-    - [Supervision](definitions/apex_oversight_leg.md#oversight) : une institution ne choisit jamais son propre examinateur ;
-    - [Respect des délais](definitions/apex_timeliness_leg.md#timeliness) : l’examen se termine dans les délais fixés ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : les êtres sentients touchés par l’institution peuvent soulever des préoccupations et contester sa certification ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : un forum que l’institution ne contrôle pas décide et ses motifs sont publiés dans le Registre de certification institutionnelle ;
+    - [Supervision](definitions/subcore_03.apex_oversight_leg.md#oversight) : une institution ne choisit jamais son propre examinateur ;
+    - [Respect des délais](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : l’examen se termine dans les délais fixés ;
   - [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux finalités auxquelles ce fichier contribue :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les êtres sentients peuvent faire confiance à une institution certifiée ;
     - [Continuité](core_00.000_preamble.md#continuity) : l’examen indépendant empêche les institutions capturées de détenir un pouvoir partagé ;

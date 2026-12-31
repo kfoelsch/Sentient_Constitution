@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*contenu minimal ; statut de révision*);
     - [§6.4](#64-versioning) (*gestion des versions*);
   - **Éléments de preuve :**
-    - [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*chaîne de garde des preuves*).
+    - [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*chaîne de garde des preuves*).
 - Volets de la Tétrade : **responsabilité** (un acteur nommé répond de chaque entrée) ; **surveillance** (nul ne vérifie sa propre affirmation). Finalités principales : **Épanouissement** et **Continuité**.
 - Lire avec :
   - **Preuves et bonne foi :**
     - [Sous-noyau 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*norme de preuve appliquée par le siège de vérification aux déclarations du rédacteur et des parties*);
-    - [Bonne foi](definitions/truth_and_publication.md#defa-i4-good-faith) (*présomption de franchise, non d’exactitude*);
+    - [Bonne foi](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*présomption de franchise, non d’exactitude*);
   - **Contestation :**
-    - [Contestabilité](definitions/accountability_and_redress.md#defa-s17-contestability) and
+    - [Contestabilité](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) and
     - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*une contestation du Registre est consignée et acheminée avant tout dépôt*);
     - [Chapitre Quinze §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*contestations des Registres une fois au forum*);
   - **Délais et copies :**

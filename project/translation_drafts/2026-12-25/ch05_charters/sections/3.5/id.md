@@ -7,7 +7,7 @@
 
 #### 3.5 Kapan Piagam Sistem atau Piagam Institusi harus diterbitkan
 
-Sistem atau Institusi yang tercakup menerbitkan [Piagam Sistem](definitions/systems_institutions_charters.md#defc-s911-system-charter) atau [Piagam Institusi](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) menurut jadwal ini:
+Sistem atau Institusi yang tercakup menerbitkan [Piagam Sistem](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) atau [Piagam Institusi](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) menurut jadwal ini:
 
 - **Sistem atau Institusi baru:** sebelum mulai beroperasi atau menjalankan kewenangan atas pihak lain.
 - **Yang sudah beroperasi:** pada tinjauan klasifikasi atau sertifikasi berikutnya, atau dalam tenggat penyelesaian setelah permintaan berdasarkan [§3.6](#36-if-a-system-charter-or-institutional-charter-is-missing), mana yang lebih dahulu. Sampai piagam diterbitkan, pihak itu berada dalam keadaan lalai.

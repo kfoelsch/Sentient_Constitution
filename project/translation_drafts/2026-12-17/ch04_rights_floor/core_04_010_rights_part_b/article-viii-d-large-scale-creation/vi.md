@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Đồng thuận khởi tạo](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [Đồng thuận khởi tạo](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@
   - cách bảo đảm quyền của từng hữu thể, gồm chăm sóc, năng lượng, tính toán, nhà ở và giáo dục theo nhu cầu;
   - cách tiếp tục hỗ trợ nếu người tạo thất bại hoặc rút lui để không ai phụ thuộc họ để sống hay vận hành;
   - giá trị và năng lực của họ được hình thành thế nào và ai đại diện độc lập.
-- Người rà soát: phải ở ngoài [ranh giới kiểm soát thực chất](definitions/governance_architecture.md#defa-s48-material-control-line) của người tạo và do diễn đàn thụ lý theo Chương Mười lăm (Tiêu chuẩn, chuyển tuyến và vụ việc diễn đàn) bổ nhiệm. Có thể khiếu nại quyết định tại đó.
+- Người rà soát: phải ở ngoài [ranh giới kiểm soát thực chất](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) của người tạo và do diễn đàn thụ lý theo Chương Mười lăm (Tiêu chuẩn, chuyển tuyến và vụ việc diễn đàn) bổ nhiệm. Có thể khiếu nại quyết định tại đó.
 - Phạm vi rà soát: chỉ xét quyền, hỗ trợ và tính độc lập của hữu thể được tạo, và phải chấp thuận kế hoạch đạt yêu cầu. Không được dự đoán, hỏi hay cân nhắc ai sẽ bỏ phiếu thế nào hoặc hạn chế tạo lập để giữ cân bằng chính trị.

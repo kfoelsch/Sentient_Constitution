@@ -25,9 +25,9 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الأركان التي يحملها هذا الملف:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): تسمي كل نتيجة سجلات المكانة والقواعد التي تستند إليها؛
-    - [الإشراف](definitions/apex_oversight_leg.md#oversight): يستطيع المراجعون فحص كل خطوة، بما فيها الخطوات اليدوية أثناء الانقطاع؛
-    - [الالتزام بالوقت](definitions/apex_timeliness_leg.md#timeliness): تنفذ الخطوات المحسومة تلقائيًا ولا يوقف الانقطاع المهل؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): تسمي كل نتيجة سجلات المكانة والقواعد التي تستند إليها؛
+    - [الإشراف](definitions/subcore_03.apex_oversight_leg.md#oversight): يستطيع المراجعون فحص كل خطوة، بما فيها الخطوات اليدوية أثناء الانقطاع؛
+    - [الالتزام بالوقت](definitions/subcore_03.apex_timeliness_leg.md#timeliness): تنفذ الخطوات المحسومة تلقائيًا ولا يوقف الانقطاع المهل؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): يستطيع الكائن الواعي أن يرى بدقة لماذا يكون المسار المقيد مفتوحًا أو مغلقًا؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تستمر القرارات بالطريقة نفسها عند تعطل التقنية؛

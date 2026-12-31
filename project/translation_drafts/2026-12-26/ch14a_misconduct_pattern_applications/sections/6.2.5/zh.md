@@ -12,7 +12,7 @@
 依[§6.2 拒绝执行、压制或不予起诉行为](#62-enforcement-refusal-suppression-or-non-prosecution-conduct)作出的有争议的不诉或不执法决定，不能合宪地关闭以下任何途径。
 - **调查与证据：**
   - 独立调查；
-  - [证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)；
+  - [证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)；
   - 受保护报告；
 - **审计与诉讼资格：**
   - 审计；

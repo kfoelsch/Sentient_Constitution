@@ -12,14 +12,14 @@
 
 - Referências anteriores: [§1](#validity-floor) regra do piso de validade; [§5](#5-burden-of-justification-and-public-traceability) conteúdo da justificação.
 - Referências posteriores: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) custódia do Teste Procedimental 3; [§3.2](#32-proposal-hearing-and-comment-window) prazo de proposta e comentários.
-- Ler com: [Integridade da Publicação da Proposta](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*teste geral aplicado nesta seção*); [Subnúcleo 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) requisitos de ônus e rastreabilidade citados no texto operativo.
+- Ler com: [Integridade da Publicação da Proposta](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*teste geral aplicado nesta seção*); [Subnúcleo 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) requisitos de ônus e rastreabilidade citados no texto operativo.
 </details>
 
 <br>
 
 *Em termos simples: o Teste Procedimental 2 pergunta se foi publicada uma proposta real com detalhes e tempo suficientes para as partes afetadas responderem. Rascunhos paralelos e reescritas de última hora que ninguém pode revisar não passam.*
 
-Uma emenda proposta é inválida salvo se sua publicação satisfizer [Integridade da Publicação da Proposta](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity). Para uma emenda:
+Uma emenda proposta é inválida salvo se sua publicação satisfizer [Integridade da Publicação da Proposta](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity). Para uma emenda:
 
 - **Elementos:** a publicação inclui texto proposto exato, escopo da emenda, disposições afetadas, impactos esperados, justificação da **seção 5** e vias de contestação.
 - **Prazo de resposta:** é o prazo de comentários da emenda da **seção 3.2**; mudar a redação o reinicia conforme a subseção.

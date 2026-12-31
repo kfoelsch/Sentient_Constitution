@@ -16,8 +16,8 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பின் நான்குமை](core_00.000_preamble.md#constitutional-tetrad): இவ்வத்தியாயம் கையாளும் கூறுகள்:
-    - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability): சரிபார்க்கப்பட்ட தீங்கை ஏற்படுத்தியவர் அதைச் சரிசெய்ய வேண்டும்;
-    - [காலத்தன்மை](definitions/apex_timeliness_leg.md#timeliness): தீங்கு பரவும் முன் சரிசெய்தலும் தடுப்பும் முதலில்;
+    - [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability): சரிபார்க்கப்பட்ட தீங்கை ஏற்படுத்தியவர் அதைச் சரிசெய்ய வேண்டும்;
+    - [காலத்தன்மை](definitions/subcore_03.apex_timeliness_leg.md#timeliness): தீங்கு பரவும் முன் சரிசெய்தலும் தடுப்பும் முதலில்;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இவ்வத்தியாயம் சேவையாற்றும் இரு நோக்கங்கள்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): இயன்றவரை பாதிக்கப்பட்டோர் ஈடுபெறுவர்;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): தீங்கு மீண்டும் நிகழ்வதைத் தடுப்பது பகிர்ந்த அமைப்புகளைக் காக்கிறது;

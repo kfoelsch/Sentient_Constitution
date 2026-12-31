@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dẫn chiếu</span></strong></summary>
 
 - Văn bản cấp trên: [Điều VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Quyền sở hữu tâm trí*).
-- Đọc cùng: [**Def.C2** (*Quyền riêng tư (thông tin)* — đầu nhóm ngang cấp)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- Đọc cùng: [**Def.C2** (*Quyền riêng tư (thông tin)* — đầu nhóm ngang cấp)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -26,9 +26,9 @@ Việc lộ dữ liệu hạn chế thường không thể đảo ngược. Khó
 
 - Lời mở đầu:
   - [Bốn yếu tố hiến định](core_00.000_preamble.md#constitutional-tetrad): các yếu tố mà văn bản này đảm nhiệm:
-    - [Tham gia](definitions/apex_participation_leg.md#participation): sentients decide who reaches data about them;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): sentients decide who reaches data about them;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà văn bản này phục vụ:
     - [Phát triển thịnh vượng](core_00.000_preamble.md#flourishing): sentients are protected from exposure and manipulation;
     - [Tính liên tục](core_00.000_preamble.md#continuity): security-sensitive material does not expose systems to attack;

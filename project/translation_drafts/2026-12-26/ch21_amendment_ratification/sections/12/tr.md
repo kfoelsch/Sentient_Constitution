@@ -13,7 +13,7 @@
 - Önceki bağlantılar: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) muhafaza geçerliliği; [Yirmi İkinci Bölüm §5.1](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000 §5.1)benimseyenlerin iç hiyerarşisi.
 - Alt bölümler: [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties).
 - Sonraki bağlantılar: [§3](#3-amendment-procedure-requirements) bildirim ve kayıtlı yürürlük.
-- Birlikte okuyun: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*sistem sınıflandırma mekanizması*) ve [Alt Külliyat 8-A — Sistem Sınıflandırması](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** §12.1’de anılan sınıflandırma; [Üçüncü Bölüm *Külliyat*](definitions/corpus_and_authority.md#defi13-corpus).
+- Birlikte okuyun: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*sistem sınıflandırma mekanizması*) ve [Alt Külliyat 8-A — Sistem Sınıflandırması](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** §12.1’de anılan sınıflandırma; [Üçüncü Bölüm *Külliyat*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 </details>
 
 <br>

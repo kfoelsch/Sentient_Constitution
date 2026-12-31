@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">సంబంధాలు</span></strong></summary>
 
 - పైస్థాయి: [ఆర్టికల్ XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*స్వీకరణ మార్పు పాలన, కొనసాగింపు, పునఃప్రామాణీకరణ*).
-- చదవవలసినది: [స్వీకరణ మార్పు](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- చదవవలసినది: [స్వీకరణ మార్పు](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@
 **ఆధారం:**
 
 - పీఠిక:
-  - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims) — [వర్ధిల్లడం](definitions/apex_flourishing_aim.md#flourishing-constitutional) మరియు [కొనసాగింపు](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims) — [వర్ధిల్లడం](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) మరియు [కొనసాగింపు](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad) — పాల్గొనడం, పర్యవేక్షణ, జవాబుదారీతనం, సమయపాలన;
 - రెండవ అధ్యాయం సూత్రాలు:
   - [§3 ప్రాథమిక లక్ష్యం: శ్రేయస్సు](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); మరియు

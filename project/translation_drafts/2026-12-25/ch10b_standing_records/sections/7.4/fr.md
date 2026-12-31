@@ -13,7 +13,7 @@ Ne peuvent agir comme autorité d’ouverture ou gardien d’un Registre :
 
 - le sujet du Registre ;
 - une partie revendiquant la contribution ou alléguant la violation ; et
-- tout bureau de la [Ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line) qui contrôle matériellement ces parties ou qu’elles contrôlent matériellement.
+- tout bureau de la [Ligne de contrôle matériel](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) qui contrôle matériellement ces parties ou qu’elles contrôlent matériellement.
 
 Au-delà de cette exclusion :
 

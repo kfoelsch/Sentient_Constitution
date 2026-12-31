@@ -7,11 +7,11 @@
 
 #### 3.4 Sınıf P: isteğe bağlı kiralamalar ve gerekli olduklarında
 
-P Sınıfı Operasyon Grubunun aşağıdakileri yayınlaması teşvik edilir: [Sistem Şartı](definitions/systems_institutions_charters.md#defc-s911-system-charter) (tek bir sistem için) veya [Kurumsal Tüzük](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (birden fazla sistem için veya hiçbiri için) çalıştırdığı şeye uygun. İçerik listesini kullanabilir [§5 Sistem ve Kurumsal Şartlarda Hangi Şartların Belirtilmesi Gerekiyor?](#5-what-system-and-institutional-charters-must-state) ve koltuk haritası [§6 Şartın Rol Haritası ve Daimi Kayıtlı Saklama](#6-the-charter-role-map-and-standing-record-custody) şablon olarak. Birini yayınlamak bu bölümün süreci kapsamında hiçbir görev yaratmaz:
+P Sınıfı Operasyon Grubunun aşağıdakileri yayınlaması teşvik edilir: [Sistem Şartı](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) (tek bir sistem için) veya [Kurumsal Tüzük](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (birden fazla sistem için veya hiçbiri için) çalıştırdığı şeye uygun. İçerik listesini kullanabilir [§5 Sistem ve Kurumsal Şartlarda Hangi Şartların Belirtilmesi Gerekiyor?](#5-what-system-and-institutional-charters-must-state) ve koltuk haritası [§6 Şartın Rol Haritası ve Daimi Kayıtlı Saklama](#6-the-charter-role-map-and-standing-record-custody) şablon olarak. Birini yayınlamak bu bölümün süreci kapsamında hiçbir görev yaratmaz:
 
 - son tarih yok ([§3.5 Sistem Sözleşmesinin veya Kurumsal Sözleşmenin vadesi geldiğinde](#35-when-a-system-charter-or-institutional-charter-is-due));
 - formasyon kontrolü yok ([§7 Formasyon Kontrolü: Ofis Sahibinin Duruşu ve Özgünlük](#7-formation-check-office-holder-standing-and-authenticity));
-- gerekli değil [Charter Rol Haritası](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ([§6 Şartın Rol Haritası ve Daimi Kayıtlı Saklama](#6-the-charter-role-map-and-standing-record-custody)), ancak gönüllü Sistem Şartı veya Kurumsal Şartı ile birlikte bir tane tutabilir veya kendi başına yayınlayabilir; Ve
+- gerekli değil [Charter Rol Haritası](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) ([§6 Şartın Rol Haritası ve Daimi Kayıtlı Saklama](#6-the-charter-role-map-and-standing-record-custody)), ancak gönüllü Sistem Şartı veya Kurumsal Şartı ile birlikte bir tane tutabilir veya kendi başına yayınlayabilir; Ve
 - gerekli değişiklik veya inceleme döngüsü yoktur ([§9 Değişiklik, İnceleme ve Kapsam Uyumsuzluğu](#9-amendment-review-and-scope-misalignment)).
 
 Bunlardan herhangi birinin gerçekleşmesi durumunda yayınlama isteğe bağlı olmaktan çıkar.

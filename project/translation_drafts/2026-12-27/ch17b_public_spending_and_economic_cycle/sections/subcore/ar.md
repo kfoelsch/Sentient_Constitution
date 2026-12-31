@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">موضع الملف في المتن (غير ملزم): بنية الملف وقواعد القراءة</span></strong></summary>
 
-> هذا الملف جزء من دستور الكائنات الواعية. وهو ملف [نواة فرعية](definitions/corpus_and_authority.md#subcore) ملحق بـ[الفصل السابع عشر المجالس](core_17.000_assemblies.md#chapter-seventeen-assemblies) وله قوة الفصل نفسها، ولا يُلزم إلا مع النواة وبقية النواة الفرعية عند قراءتها نصًا واحدًا. وهو النواة الفرعية 17-B التي تلي 17-A، وقد أضيف في 27 ديسمبر 2026.
+> هذا الملف جزء من دستور الكائنات الواعية. وهو ملف [نواة فرعية](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) ملحق بـ[الفصل السابع عشر المجالس](core_17.000_assemblies.md#chapter-seventeen-assemblies) وله قوة الفصل نفسها، ولا يُلزم إلا مع النواة وبقية النواة الفرعية عند قراءتها نصًا واحدًا. وهو النواة الفرعية 17-B التي تلي 17-A، وقد أضيف في 27 ديسمبر 2026.
 >
 > **المراجع السابقة:** [الفصل السابع عشر §3 ما تقرره المجالس](core_17.000_assemblies.md#3-what-assemblies-decide) (*يعتمد الميزانية*); [المادة III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*البقاء*).
 >

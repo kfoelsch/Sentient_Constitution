@@ -8,7 +8,7 @@
 <a id="32-when-it-is-unclear"></a>
 #### 3.2 Açık olmadığında
 
-Birden çok tür uyuyorsa uygulanabilir **en koruyucu** güvenceler geçerlidir. Hâlâ uyan en koruyucu türü [Maddi Etki](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) ve [Orantılılık](definitions/harm_and_proportionality.md#defa-i7-proportionality) ölçüsünde kullanın.
+Birden çok tür uyuyorsa uygulanabilir **en koruyucu** güvenceler geçerlidir. Hâlâ uyan en koruyucu türü [Maddi Etki](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) ve [Orantılılık](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) ölçüsünde kullanın.
 
 Daha zayıf korumaya yalnızca **CJS-3.125 §12** (*gerekçelendirme yükü ve kısıt koşulları*) uyarınca **gerekçeli ve belgeli istisnayla** izin verilir. Sistemler, başka türlü yasak olan erişim, işleme veya açıklamayı sağlamak için daha az kısıtlayıcı sınıfları seçerek uygulamamalıdır.
 

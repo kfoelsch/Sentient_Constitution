@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংকলনে স্থান (বাধ্যতামূলক নয়): ফাইলের গঠন ও পাঠের নিয়ম</span></strong></summary>
 
-> এই ফাইল সংবেদনশীল সত্তাদের সংবিধানের অংশ। এটি [সপ্তদশ অধ্যায় সভাসমূহ](core_17.000_assemblies.md#chapter-seventeen-assemblies)-এর সঙ্গে যুক্ত একটি [উপমূল](definitions/corpus_and_authority.md#subcore), ওই অধ্যায়ের সমান শক্তিসম্পন্ন। মূল অংশ ও উপমূলের বাকি অংশের সঙ্গে এক পাঠ হিসেবে পড়লেই এটি বাধ্য করে। এটি 17-A-এর পরের উপমূল 17-B। এটি ২৭ ডিসেম্বর ২০২৬-এ যোগ করা হয়।
+> এই ফাইল সংবেদনশীল সত্তাদের সংবিধানের অংশ। এটি [সপ্তদশ অধ্যায় সভাসমূহ](core_17.000_assemblies.md#chapter-seventeen-assemblies)-এর সঙ্গে যুক্ত একটি [উপমূল](definitions/subcore_03.integrative_corpus_and_authority.md#subcore), ওই অধ্যায়ের সমান শক্তিসম্পন্ন। মূল অংশ ও উপমূলের বাকি অংশের সঙ্গে এক পাঠ হিসেবে পড়লেই এটি বাধ্য করে। এটি 17-A-এর পরের উপমূল 17-B। এটি ২৭ ডিসেম্বর ২০২৬-এ যোগ করা হয়।
 >
 > **পূর্বসূত্র:** [সপ্তদশ অধ্যায় §3 সভাগুলি যা নির্ধারণ করে](core_17.000_assemblies.md#3-what-assemblies-decide) (*বাজেট গ্রহণ করে*); [অনুচ্ছেদ III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*বেঁচে থাকা*).
 >

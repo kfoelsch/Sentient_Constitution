@@ -18,9 +18,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definições · Avaliação · Conformidade</span></strong></summary>
 
-- [Recompensa à inovação e antienclausuramento](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [Unidades de Vida Equivalente](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
-- [Compensação Justa](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
+- [Recompensa à inovação e antienclausuramento](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [Unidades de Vida Equivalente](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
+- [Compensação Justa](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-c)
 
 </details>
 
@@ -28,12 +28,12 @@
 
 *Na fase de licenciamento aberto, a taxa é calculada como salário justo pelo tempo que a invenção poupa ou pelo benefício que traz. Invenções que elevam a produtividade rendem mais. A taxa pode tomar no máximo metade do ganho verificado e uma parcela menor quanto mais difundido for o uso, nunca menos de 1%, salvo se o inventor cobrar menos ou dispensá-la. Ela independe do que o mercado aceite pagar. Um adotante pode fixar um limite inferior à metade. O mínimo de 1% vale quando há cobrança, salvo escolha do inventor.*
 
-Na fase de licenciamento aberto do Artigo XXIII-F, a taxa deve ser proporcional ao benefício constitucional verificado que a invenção traz, medido em [Unidades de Vida Equivalente](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) no Eixo de Contribuição segundo [Escala LEQU proporcional unificada — Eixos de Contribuição e Violação](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+Na fase de licenciamento aberto do Artigo XXIII-F, a taxa deve ser proporcional ao benefício constitucional verificado que a invenção traz, medido em [Unidades de Vida Equivalente](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) no Eixo de Contribuição segundo [Escala LEQU proporcional unificada — Eixos de Contribuição e Violação](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
 
 - **Salário justo pelo tempo. O benefício verificado é convertido em taxa ao ser avaliado como tempo senciente a um salário justo.**
   - Para ganhos de produtividade, conta o tempo de trabalho poupado ou o tempo produtivo acrescentado aos usuários.
   - Para outros benefícios, conta o tempo de vida equivalente dado pela medida LEQU.
-  - Esse tempo é avaliado a um salário que cumpra [Compensação Justa](definitions/labor_and_economic_floor.md#defc13-fair-compensation).
+  - Esse tempo é avaliado a um salário que cumpra [Compensação Justa](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation).
 
   Quanto mais a invenção aumentar de modo verificável a produtividade ou o bem-estar, maior a recompensa.
 

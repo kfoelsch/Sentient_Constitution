@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">மூலத் தொடர்பு</span></strong></summary>
 
 - மேல்நிலை மூலம்: [பிரிவு VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*மனதின் சுய உடைமை*).
-- இவற்றுடன் படிக்கவும்: [**Def.C2** (*தகவல் தனியுரிமை* — இணைநிலைக் குழுத் தலைப்பு)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- இவற்றுடன் படிக்கவும்: [**Def.C2** (*தகவல் தனியுரிமை* — இணைநிலைக் குழுத் தலைப்பு)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -26,9 +26,9 @@
 
 - முகவுரை:
   - [அரசியலமைப்பு நான்கிணை](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு ஆதரிக்கும் தூண்கள்:
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): பங்கேற்பு.
-    - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): தரவின் ஒவ்வொரு பயன்பாட்டிற்கும் பெயரிடப்பட்ட செயற்பாட்டாளர் பொறுப்பாவார்.
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): கட்டுப்பாடுகளுக்குக் காலவரம்பு உண்டு, அவை தணிக்கைக்குரியவை.
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): பங்கேற்பு.
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): தரவின் ஒவ்வொரு பயன்பாட்டிற்கும் பெயரிடப்பட்ட செயற்பாட்டாளர் பொறுப்பாவார்.
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): கட்டுப்பாடுகளுக்குக் காலவரம்பு உண்டு, அவை தணிக்கைக்குரியவை.
   - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு ஆதரிக்கும் இரு நோக்கங்கள்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): உயிர்கள் தம் அடையாளத்தையும் தரவையும் கட்டுப்படுத்துகின்றன.
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): சேவை முடிந்தாலும் மாறினாலும் தொடர்ச்சிக்கு முக்கியமான தரவு நீடிக்கிறது.

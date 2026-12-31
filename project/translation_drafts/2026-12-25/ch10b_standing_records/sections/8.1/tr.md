@@ -20,7 +20,7 @@
 
 **Beyan nasıl tartılır:**
 
-- **İyi niyet ve doğruluk:** Yetkili aksi işaret yoksa beyanı [İyi niyet](definitions/truth_and_publication.md#defa-i4-good-faith) ile sunulmuş okur. İyi niyet samimiyetle ilgilidir, doğruluk ise [Alt öz 3-C §7 Uyum Kanıtı Standardı](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) uyarınca destekleyici kanıtla belirlenir.
+- **İyi niyet ve doğruluk:** Yetkili aksi işaret yoksa beyanı [İyi niyet](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) ile sunulmuş okur. İyi niyet samimiyetle ilgilidir, doğruluk ise [Alt öz 3-C §7 Uyum Kanıtı Standardı](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) uyarınca destekleyici kanıtla belirlenir.
 - **Desteklenen beyanlar:** Dönemin günlükleri, önceki sürümler, denetimler veya bağımsız doğrulamayla uyuşan beyan bu malzemelerin ağırlığını taşır.
 - **Tek başına beyanlar:** Tek başına beyan bir tasdiktir ve ispat yükünü karşılamaz. Talepçi, özne, itirazcı veya kontrol hatlarındaki ofisin beyanı bu amaçla öz tasdiktir.
 - **Eksikliği açıklayan beyanlar:** Beyan Kaydın *neden* öyle bırakıldığını, örneğin bir öğenin doğrulanmadığını açıklıyorsa o zamanki duruma ve doğrulanmamış olana kanıttır. Eksik olgunun sonradan doğrulanıp doğrulanmadığını bugünkü malzemeyle doğrulama koltuğu belirler.

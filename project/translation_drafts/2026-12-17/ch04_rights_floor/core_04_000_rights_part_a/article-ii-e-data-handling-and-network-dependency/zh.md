@@ -19,18 +19,18 @@
 - 参见： **[子核心 4-A — 数据类型](subcore_04.010_data_types.md#subcore-4-a-data-types)**, 尤其是 [子核心 4-B §7.2 连续性关键收集与可导出性](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability); 系统数据类型记录依下列规定保存 [CS-4.305 §8 系统数据类型记录治理](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
 - 参见： **CJS-3.130 §17** (*互操作性、可携带性和退出完整性条款*) · **CJS-3.130 §18** (*数据保留与生命周期完整性条款*).
 - 参见： [第IX-B条](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*体验数据及衍生数据权利*) — 数据所有权及其他有感知者在同一数据中的份额.
-- 参见： **第XVIII条** (*审计、透明度与独立核验*) · [证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation) — 删除不得破坏的记录.
+- 参见： **第XVIII条** (*审计、透明度与独立核验*) · [证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) — 删除不得破坏的记录.
 - 参见： **第XXXIII-A条** (*分阶段采纳与权利底线连续性*) ([对可能具有感知能力者优先保全而非删除](core_04.060_rights_part_g.md#xxix-a-preservation-over-deletion)).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定义 (O · M · A · C)</span></strong></summary>
 
-- [依赖](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [重要性](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [隐私（信息性）](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [同意](definitions/agency_consent_expression.md#defp-s12-consent) · [O](definitions/agency_consent_expression.md#defp-s12-consent) · [M](definitions/agency_consent_expression.md#consent-constitutional-a) · [A](definitions/agency_consent_expression.md#consent-constitutional-a) · [C](definitions/agency_consent_expression.md#consent-constitutional-c)
+- [依赖](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [重要性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [隐私（信息性）](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [同意](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [M](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-c)
 
 </details>
 
@@ -57,9 +57,9 @@
 删除必须是真正删除：隐藏、标记或暂停数据但仍可使用，不算删除。如果技术上无法完全删除，必须对数据作不可逆的去标识化处理。
 
 只有在**必要性**为以下某一理由所要求时，运营者才可保留数据：
-- 根据**第XVIII条**（*审计、透明度与独立核验*）及[证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)进行证据保全、审计或合法保留；
+- 根据**第XVIII条**（*审计、透明度与独立核验*）及[证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)进行证据保全、审计或合法保留；
 - 根据**第IX-B条**（*体验数据及衍生数据权利*），另一有感知者对同一数据享有自身权利；
-- 本宪法要求保存的官方记录，例如[行为记录](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)、[常设记录](definitions/standing.md#defa312-standing-record)，以及[归属完整性](definitions/accountability_and_redress.md#defa-s13-attribution-integrity)所需记录；
+- 本宪法要求保存的官方记录，例如[行为记录](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)、[常设记录](definitions/subcore_03.accountability_standing.md#defa312-standing-record)，以及[归属完整性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity)所需记录；
 - 当可信的感知指标已记录在案时，根据**第XXXIII-A条**（*分阶段采纳与权利底线连续性*）承担保全义务；或
 - 有感知者仍希望使用的产品功能，但只能在其持续**同意**下保留数据。删除请求会撤回对其涵盖数据的该项同意。
 

@@ -26,9 +26,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইল যে ভিত্তিগুলো বহন করে
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিটি বাধ্যতামূলক নির্বাচন যাচাইযোগ্য ফলের নথি রাখে;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): ফল স্বাধীন যাচাইয়ের জন্য উন্মুক্ত;
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): বাধ্যতামূলক নির্বাচনের আগে প্রভাবিতদের শোনা হয়;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিটি বাধ্যতামূলক নির্বাচন যাচাইযোগ্য ফলের নথি রাখে;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): ফল স্বাধীন যাচাইয়ের জন্য উন্মুক্ত;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): বাধ্যতামূলক নির্বাচনের আগে প্রভাবিতদের শোনা হয়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইল যে দুটি লক্ষ্য পূরণ করে
     - [বিকাশ](core_00.000_preamble.md#flourishing): সংবেদনশীল সত্তারা তাদের বাধ্য করে এমন নির্বাচনে ন্যায্য মত দেওয়ার সুযোগ পায়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): সব পক্ষ আস্থা রাখতে পারে এমন প্রক্রিয়ায় বিরোধ মেটে;

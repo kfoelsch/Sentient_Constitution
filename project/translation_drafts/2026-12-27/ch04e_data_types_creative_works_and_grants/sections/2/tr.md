@@ -25,9 +25,9 @@ Eserleri kopyalamak kolay, geri almak zordur. Açık türler olmadan bir sistem,
 
 - Giriş:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın kapsadığı kollar:
-    - [Katılım](definitions/apex_participation_leg.md#participation): yaratıcılar eserin açıklanıp açıklanmayacağına, nasıl ve kime açıklanacağına karar verir;
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): her ticari izin kaydedilir ve koşulları uygulanabilir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): izin kayıtları denetlenebilir;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): yaratıcılar eserin açıklanıp açıklanmayacağına, nasıl ve kime açıklanacağına karar verir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her ticari izin kaydedilir ve koşulları uygulanabilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): izin kayıtları denetlenebilir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Gelişme](core_00.000_preamble.md#flourishing): duyarlı varlıklar özgürce yaratır ve eserlerinin kazancını paylaşır;
     - [Süreklilik](core_00.000_preamble.md#continuity): eserler erişilebilir kalır ve tutan başarısız olduğunda kaybolmaz;

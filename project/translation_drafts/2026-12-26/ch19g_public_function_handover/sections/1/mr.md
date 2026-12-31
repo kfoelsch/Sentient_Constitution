@@ -48,4 +48,4 @@
 - संस्था विसर्जित करणे किंवा तिच्यावर परिणामाचा आदेश देणे हे प्रकरण ऐकणाऱ्या मंचाचे काम आहे; आणि
 - [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) ने ठरवलेले आणीबाणी पॅनेलचे अधिकार.
 
-**निधीचक्र:** या फाइलमध्ये चक्रांत मोजलेली प्रत्येक मुदत [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) चे एक वर्षाचे [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) वापरते.
+**निधीचक्र:** या फाइलमध्ये चक्रांत मोजलेली प्रत्येक मुदत [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) चे एक वर्षाचे [funding cycle](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) वापरते.

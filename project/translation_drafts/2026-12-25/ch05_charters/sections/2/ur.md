@@ -15,9 +15,9 @@
 
 - تمہید:
   - [آئینی چارگانہ](core_00.000_preamble.md#constitutional-tetrad):
-    - [شرکت](definitions/apex_participation_leg.md#participation): متاثرہ ہستیاں انحصار سے پہلے حدود پڑھ سکتی ہیں۔
-    - [جوابدہی](definitions/apex_accountability_leg.md#accountability): ہر کردار کا نامزد عہدے دار اس کا جواب دہ ہے۔
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): جائزہ لینے والے عمل کا وعدے سے موازنہ کرتے ہیں۔
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): متاثرہ ہستیاں انحصار سے پہلے حدود پڑھ سکتی ہیں۔
+    - [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر کردار کا نامزد عہدے دار اس کا جواب دہ ہے۔
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): جائزہ لینے والے عمل کا وعدے سے موازنہ کرتے ہیں۔
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims):
     - [نشوونما](core_00.000_preamble.md#flourishing): حساس ہستیاں شائع حدود پر قائم نظاموں اور اداروں پر بھروسا کر سکتی ہیں۔
     - [تسلسل](core_00.000_preamble.md#continuity): تحریری حدود بڑھتے نظام یا ادارے کو دائرے میں رکھتی ہیں۔

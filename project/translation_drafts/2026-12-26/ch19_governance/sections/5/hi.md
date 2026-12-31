@@ -15,21 +15,21 @@
   - [5.1](#51-stewardship-direction),
   - [5.2](#52-ecosystem-value-orientation), और
   - [5.3](#53-public-institutions-supporting-stewardship); संरक्षकता आवश्यकताओं की प्रामाणिक परिभाषाएँ
-  - [*Strategic Stewardship Obligation*](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
-  - [*Review and Correction Duty*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty),
-  - [*Burden-Reduction Duty*](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), और
-  - [*Stewardship Failure*](definitions/stewardship_and_trust.md#defc37-stewardship-failure), जिन्हें साथ में पढ़ें
-  - [**Def.C3** stewardship compound cluster](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), जिसमें पारस्परिक संदर्भ हैं
+  - [*Strategic Stewardship Obligation*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
+  - [*Review and Correction Duty*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty),
+  - [*Burden-Reduction Duty*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), और
+  - [*Stewardship Failure*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure), जिन्हें साथ में पढ़ें
+  - [**Def.C3** stewardship compound cluster](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), जिसमें पारस्परिक संदर्भ हैं
   - [Chapter Two §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) और (
-  - [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
-  - [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity);
-  - [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) जहाँ लागू हो।
+  - [*Avoidable Burden*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
+  - [*Productive Capacity*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity);
+  - [*Constitutional Efficiency*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) जहाँ लागू हो।
 - साथ पढ़ें:
   - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) अधिकारों का न्यूनतम स्तर;
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) में
-  - [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity),
-  - [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
-  - [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden), और पाठ में नामित संरक्षकता-कर्तव्य की परिभाषाएँ।
+  - [*Productive Capacity*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity),
+  - [*Constitutional Efficiency*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
+  - [*Avoidable Burden*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden), और पाठ में नामित संरक्षकता-कर्तव्य की परिभाषाएँ।
 </details>
 
 <br>
@@ -42,9 +42,9 @@
 
 यह अनुरूपता समय, वर्गीकरण स्तरों और संघीय सीमाओं के पार **अधिकृत नियम-निर्माण के दायरे में** इस अध्याय के खंड 3 के तहत लागू होती है।
 
-इस खंड की संरक्षकता आवश्यकताएँ **अध्याय तीन** में निम्न शीर्षकों में हैं और अधिकृत दायरे में संरक्षकों पर बाध्यकारी हैं। **रणनीतिक संरक्षकता दायित्व** और **संरक्षकता विफलता** को [Stewardship, Governance Discipline, and Shared-System Capacity](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) समूह के माध्यम से साथ पढ़ें।
+इस खंड की संरक्षकता आवश्यकताएँ **अध्याय तीन** में निम्न शीर्षकों में हैं और अधिकृत दायरे में संरक्षकों पर बाध्यकारी हैं। **रणनीतिक संरक्षकता दायित्व** और **संरक्षकता विफलता** को [Stewardship, Governance Discipline, and Shared-System Capacity](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) समूह के माध्यम से साथ पढ़ें।
 
-- [**Strategic Stewardship Obligation**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-- [**Review and Correction Duty**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-- [**Burden-Reduction Duty**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
-- [**Stewardship Failure**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [**Strategic Stewardship Obligation**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**Review and Correction Duty**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**Burden-Reduction Duty**](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**Stewardship Failure**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)

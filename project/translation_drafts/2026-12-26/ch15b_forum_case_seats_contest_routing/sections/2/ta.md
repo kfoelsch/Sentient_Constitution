@@ -24,10 +24,10 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பு நாற்கூறு](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு முன்னெடுக்கும் கூறுகள்:
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): உணர்வுடையோர் நிறுவனம் தேவையின்றிப் பதிவுசெய்து ஒவ்வோர் எதிர்ப்பும் எங்கு செல்லும் என அறியலாம்;
-    - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability): தன் கண்டறிதலுக்கு எதிரான மறுப்பை எவரும் கேட்கக்கூடாது;
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): கைப்பற்றலும் நடைமுறைத் தோல்வியும் மாற்றுடன் நேர்மை மன்றத்துக்குச் செல்கின்றன;
-    - [காலத்தன்மை](definitions/apex_timeliness_leg.md#timeliness): ஒவ்வோர் எதிர்ப்பும் பெறப்பட்டதிலிருந்து அடுக்குக் காலவரம்பு தொடங்குகிறது;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): உணர்வுடையோர் நிறுவனம் தேவையின்றிப் பதிவுசெய்து ஒவ்வோர் எதிர்ப்பும் எங்கு செல்லும் என அறியலாம்;
+    - [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability): தன் கண்டறிதலுக்கு எதிரான மறுப்பை எவரும் கேட்கக்கூடாது;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): கைப்பற்றலும் நடைமுறைத் தோல்வியும் மாற்றுடன் நேர்மை மன்றத்துக்குச் செல்கின்றன;
+    - [காலத்தன்மை](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ஒவ்வோர் எதிர்ப்பும் பெறப்பட்டதிலிருந்து அடுக்குக் காலவரம்பு தொடங்குகிறது;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவைசெய்யும் இரு நோக்கங்கள்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): தவறான அல்லது தவறாகப் பயன்படுத்தப்பட்ட நிலைப் பதிவுகளைத் திருத்தலாம்;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): ஏற்பு மாற்றம் மீண்டும் நடத்தப்படாமல் நேர்மையாகப் பேணப்படுகிறது;

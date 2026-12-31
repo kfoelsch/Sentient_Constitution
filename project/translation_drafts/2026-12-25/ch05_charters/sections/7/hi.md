@@ -45,9 +45,9 @@
   - [8-B §4.1](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) (S8-B §4.1);
   - **CI-6.205 §6** .
 - साथ पढ़ें:
-  - [भौतिक नियंत्रण रेखा](definitions/governance_architecture.md#defa-s48-material-control-line);
-  - [स्थिति अभिलेख](definitions/standing.md#defa312-standing-record);
-  - [संरक्षित रिपोर्टिंग](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing);
+  - [भौतिक नियंत्रण रेखा](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line);
+  - [स्थिति अभिलेख](definitions/subcore_03.accountability_standing.md#defa312-standing-record);
+  - [संरक्षित रिपोर्टिंग](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing);
   - [अध्याय 2 §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (2.040 §16.5);
   - [19-E §3](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
   - **CI-6.210** .

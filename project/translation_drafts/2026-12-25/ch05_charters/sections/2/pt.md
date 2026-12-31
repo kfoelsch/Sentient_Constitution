@@ -15,9 +15,9 @@ Toda verificação posterior de certificação, status ou fórum pergunta se o s
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad):
-    - [Participação](definitions/apex_participation_leg.md#participation): Os afetados podem ler os limites antes de depender deles.
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): Cada papel tem um titular nomeado que responde por ele.
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): Revisores comparam o feito com o prometido.
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): Os afetados podem ler os limites antes de depender deles.
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): Cada papel tem um titular nomeado que responde por ele.
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): Revisores comparam o feito com o prometido.
   - [Dois Fins Constitucionais](core_00.000_preamble.md#two-constitutional-aims):
     - [Florescimento](core_00.000_preamble.md#flourishing): Seres sencientes podem confiar em sistemas e instituições que respeitam os limites publicados.
     - [Continuidade](core_00.000_preamble.md#continuity): Limites escritos mantêm o sistema ou instituição dentro do âmbito enquanto cresce.

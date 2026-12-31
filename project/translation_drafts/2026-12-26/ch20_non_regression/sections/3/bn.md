@@ -12,12 +12,12 @@
 
 - উজানে:
   - ন্যূনতম সীমার উৎস: [অধ্যায় দুই](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000) সীমাবদ্ধতা, [উপকেন্দ্র ৩-এ থেকে ৩-সি](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [অধ্যায় চার](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) ও [অধ্যায় উনিশ](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); সমন্বিত সংজ্ঞা —
-  - [নিরাপত্তা (সাংবিধানিক সীমা)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [সত্য (সাংবিধানিক সীমা)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [জ্ঞানগত সততা](definitions/truth_and_publication.md#defo21-epistemic-integrity) (নিম্নোক্তের অধীনে প্রামাণ্য O/M/A/C)
-  - [সত্য ও জ্ঞানগত সততা](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
-  - [মর্যাদা ও সমান নৈতিক অবস্থান](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [অর্থবহ কর্তৃত্ব](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) এবং কার্যকর পাঠে উল্লিখিত সংশ্লিষ্ট ন্যূনতম সীমা (
+  - [নিরাপত্তা (সাংবিধানিক সীমা)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [সত্য (সাংবিধানিক সীমা)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [জ্ঞানগত সততা](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) (নিম্নোক্তের অধীনে প্রামাণ্য O/M/A/C)
+  - [সত্য ও জ্ঞানগত সততা](definitions/subcore_03.oversight_truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [মর্যাদা ও সমান নৈতিক অবস্থান](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [অর্থবহ কর্তৃত্ব](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) এবং কার্যকর পাঠে উল্লিখিত সংশ্লিষ্ট ন্যূনতম সীমা (
   - [অধ্যায় তিনের সংজ্ঞা](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - ভাটিতে: মৌলিক পরীক্ষা ১-এর তালিকা [§4](#4-substantive-test-1--substantive-non-regression-validity); কৌশলে এড়ানো প্রতিরোধ [§5](#5-anti-evasion-clause)।
 - পড়ুন: অধিকার ন্যূনতম সীমার বিশদে [অধ্যায় চার](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000); পরোক্ষ সংকোচনের সম্ভাব্য উপায় যাচাই, অবস্থানের শর্ত ও পর্যবেক্ষণযোগ্যতার জন্য [উপকেন্দ্র ৩-এ থেকে ৩-সি](subcore_03.010_definition_structure.md)।

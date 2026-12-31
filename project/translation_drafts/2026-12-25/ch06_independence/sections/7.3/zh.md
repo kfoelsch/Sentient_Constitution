@@ -11,9 +11,9 @@
 
 **团体的独立性:**
 
-- **独立于企业：**席位持有人须[独立](definitions/governance_architecture.md#independence)于发起企业。其应处于企业的[实质控制线](definitions/governance_architecture.md#defa-s48-material-control-line)之外，且该行为的决定不得使其获得利益。企业所依赖的供应商、贷款方、房东或客户，对于涉及该依赖关系的行为并不独立，例如有关供应商自身合同的争议，因为该行为也会决定涉及他们的事项。
+- **独立于企业：**席位持有人须[独立](definitions/subcore_03.accountability_governance_architecture.md#independence)于发起企业。其应处于企业的[实质控制线](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)之外，且该行为的决定不得使其获得利益。企业所依赖的供应商、贷款方、房东或客户，对于涉及该依赖关系的行为并不独立，例如有关供应商自身合同的争议，因为该行为也会决定涉及他们的事项。
 
-- **团体使用一份地图：**团体为其承接的席位公布一份[章程角色图](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)，每位成员都可通过引用采用该地图。但每位成员自己的地图仍须指定其替代人和独立路径。
+- **团体使用一份地图：**团体为其承接的席位公布一份[章程角色图](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)，每位成员都可通过引用采用该地图。但每位成员自己的地图仍须指定其替代人和独立路径。
 
 - **相互履职：**成员可以在不同事项中担任彼此的席位。两名成员不得组成封闭对子互相核查对方的行为，轮换安排也不得将某项行为交给处于其发起者控制线内的席位持有人。
 
@@ -29,7 +29,7 @@
 - **准入限制：**团体可基于与其服务能力相关的理由拒绝或暂缓申请者，以免被迫承担超出其能力范围的事项。此类理由包括：
   - **能力：**申请者预计的实质性约束行为数量会耗尽现有成员所依赖的能力。团体可限制接受任一成员委托的数量，或设置等候名单；
   - **适配性：**申请者的行为类型或类别超出团体席位持有人的资质和人员配置能力，例如需要团体所不具备的更多能力冗余的工作（[§7.6](#76-stake-class-and-what-does-not-justify-a-merger)）；
-  - **独立性：**申请者处于其中一名席位持有人的[实质控制线](definitions/governance_architecture.md#defa-s48-material-control-line)之内，因此团体持有人无法独立处理申请者的行为；以及
+  - **独立性：**申请者处于其中一名席位持有人的[实质控制线](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)之内，因此团体持有人无法独立处理申请者的行为；以及
   - **行为：**申请者此前违反过团体公布的条款，或不愿接受这些条款。
 
 - **限制的适用方式：**每项准入限制：
@@ -41,7 +41,7 @@
 
 **费用、退出与数据:**
 
-- **不得设陷：**团体条款不得使席位成为企业无力承担的成本（[可避免的负担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)）。
+- **不得设陷：**团体条款不得使席位成为企业无力承担的成本（[可避免的负担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)）。
 
 - **退出：**成员退出时带走自己的记录。团体不得扣留记录，也不得要求成员留下记录才能退出。团体必须：
   - 向成员完整导出其行为记录及其中的数据，采用成员或新托管方可用的格式（[S4-B §7.2](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability)），并预先披露对导出的任何合法限制；

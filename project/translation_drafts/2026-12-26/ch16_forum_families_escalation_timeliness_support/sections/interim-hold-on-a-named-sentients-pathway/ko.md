@@ -7,7 +7,7 @@
 
 #### 지정된 감응 주체의 경로에 대한 임시 보류
 
-이 하위 절은 주장과 검증된 위반 판단 사이의 조치인 [임시 보류](definitions/accountability_and_redress.md#defa-s113-interim-hold)을 정한다. 지정된 감응 주체 한 명의 지정 역할, 권한, 제한 경로 또는 사안의 행사에 대한 임시 보호다. 위반 판단, 잠금 또는 처벌이 아니다.
+이 하위 절은 주장과 검증된 위반 판단 사이의 조치인 [임시 보류](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)을 정한다. 지정된 감응 주체 한 명의 지정 역할, 권한, 제한 경로 또는 사안의 행사에 대한 임시 보호다. 위반 판단, 잠금 또는 처벌이 아니다.
 
 **보류의 시기와 방법:**
 
@@ -45,13 +45,13 @@
 
 **보류가 하지 않는 것:**
 
-- **위반 판단 및 지위 효과 없음:** 보류는 혐의가 사실이라는 증거가 아니며 불리한 추론을 뒷받침하지 않는다. [지위 기록](definitions/standing.md#defa312-standing-record)이나 제10장 입력, 제14장 지정이 아니고 본안 절차만 사실을 검증한다([서브코어 10-B §4.7 심의기관 경계](subcore_10.020_standing_assessment.md#47-forum-boundary)).
+- **위반 판단 및 지위 효과 없음:** 보류는 혐의가 사실이라는 증거가 아니며 불리한 추론을 뒷받침하지 않는다. [지위 기록](definitions/subcore_03.accountability_standing.md#defa312-standing-record)이나 제10장 입력, 제14장 지정이 아니고 본안 절차만 사실을 검증한다([서브코어 10-B §4.7 심의기관 경계](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **재발령 금지:** 보류 만료 또는 종료 후 새로 검증된 사실 없이 동일하거나 실질적으로 동일한 사실에 새 보류를 발령하지 않는다.
 - **잠금과 시간:** 보류는 지위 잠금으로 전환되지 않는다. 본안에서 위반이 확인되면 판단 시점부터 잠금 규칙이 적용되며 같은 통제 경로의 보류 기간은 [제12장 §4.6 임시 보류와 잠금](core_12.000_violation_consequences.md#46-interim-holds-and-locks)에 따라 잠금 기간에 산입한다.
 
 **오류와 공표:**
 
- - **보류가 잘못된 경우:** 위반 판단 없이 만료되거나 취소된 보류는 그 사실을 기록한다. 불리한 추론은 없다. 감응 주체는 보류 중 손실에 대해 [구제 및 시정](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)을 받을 권리가 있으며 잘못된 보류의 패턴은 **무결성** 심사를 연다.
+ - **보류가 잘못된 경우:** 위반 판단 없이 만료되거나 취소된 보류는 그 사실을 기록한다. 불리한 추론은 없다. 감응 주체는 보류 중 손실에 대해 [구제 및 시정](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)을 받을 권리가 있으며 잘못된 보류의 패턴은 **무결성** 심사를 연다.
 - **공표:** 채택자는 적용 분야와 기간마다 **CF-15.445**(*포럼 성과, 적체 요건, 공표 적시성 및 접근성*) 일정에 따라 발령된 보류, 열린 본안 사건, 위반 판단 없이 만료된 보류, 취소된 보류 및 기간 중앙값을 공개한다. 사용 없이 만료되거나 취소된 보류 또는 같은 주체와 사건에 대한 반복 보류 패턴은 **무결성** 심사의 증거다.
 
 **보류를 사용할 수 있는 범위:**
@@ -61,7 +61,7 @@
   - 거버넌스 투표 또는 **기초 헌법 선택**. 검증된 위반 판단 후 잠금만 미칠 수 있다.
   - 발언, 집회, 반대, 청원, 보호받는 신고 또는 방어.
   - 권리 최저선 또는 생존 필수 접근.
-  - [이해관계자](definitions/collective_choice_and_association.md#defp-s61-stakeholder) 지위 자체.
+  - [이해관계자](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) 지위 자체.
   - 전체 인가 당사체의 존속 또는 운영. 적법 보유자가 없어지고 타인이 의존한다면 임시 관리자를 지정한다.
   - 해당 감응 주체가 유일한 보유자인 운영 당사체의 운영. 위 근거로 타인 피해가 입증되지 않으면 가벼운 단계(공개와 감시 또는 독립 공동 보유자)만 적용된다.
   - 다투는 특정 가중치, 자금 또는 열쇠와 구별되는 일반 재산.

@@ -23,7 +23,7 @@ Este apartado implementa sin restringir [Capítulo Dieciséis §3.5 Foros de int
 - Comprueba solo integridad y que presenta el auditor, la parte auditada o un foro o certificador que posee el resultado.
 - Da recibo fechado que indica integridad o enumera lo faltante.
 - Etiqueta cada registro oficial por clase de acceso según [Subnúcleo 16-D §3 Clases de acceso](subcore_16.040_forum_record_retention_custody.md#3-access-classes) y mantiene un registro. El resultado es público por defecto. Toda restricción se justifica según esa sección y deja vía de revisión posterior.
-- Remite sin juzgar al órgano de triaje todo hallazgo de posible cruce según [Materialidad específica del dominio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), desvío u ocultación de fondos o recursos, conflicto no divulgado o recompensa desalineada, según **CF-15.415 §4** (*Órgano de triaje de admisión*).
+- Remite sin juzgar al órgano de triaje todo hallazgo de posible cruce según [Materialidad específica del dominio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), desvío u ocultación de fondos o recursos, conflicto no divulgado o recompensa desalineada, según **CF-15.415 §4** (*Órgano de triaje de admisión*).
 - Avisa a los foros de **Integridad** que certifican, validan o recertifican a la parte auditada para que el Registro de Certificación cite el resultado.
 
 **Qué no hace:**
@@ -39,7 +39,7 @@ Este apartado implementa sin restringir [Capítulo Dieciséis §3.5 Foros de int
 
 **Salvaguardias:**
 - **El recibo no avala:** El control es administrativo. Un foro no queda vinculado.
-- **Sin archivar en silencio:** El registrador ingresa el resultado en el registro dentro de siete días de recibirlo. No puede retenerlo, demorarlo ni ocultarlo. El informe del auditor sobre acceso denegado u obstrucción es [Denuncia protegida (alerta)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+- **Sin archivar en silencio:** El registrador ingresa el resultado en el registro dentro de siete días de recibirlo. No puede retenerlo, demorarlo ni ocultarlo. El informe del auditor sobre acceso denegado u obstrucción es [Denuncia protegida (alerta)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 - **Sin barreras:** Demora, error o rechazo nunca detienen a la parte auditada. Auditoría ausente o tardía es defecto que registrar y corregir. La parte o el auditor pueden impugnar según **CF-15.415 §4** (*Órgano de triaje de admisión*).
 - **Sin dirigir:** No puede usar financiación, tarifas o clasificación para dirigir partes hacia un auditor o foro favorecido.
 - **Sin juzgarse:** Personal que recibió el resultado no integra el panel de fondo de disputas sobre finanzas o recursos de la parte (**CF-15.425** (*Salvaguardias de integridad, operaciones contra captura y apoyo contra autojuicio*)).

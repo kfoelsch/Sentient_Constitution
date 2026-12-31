@@ -16,7 +16,7 @@
   - [زیربخش 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) و [فصل چهاردهم](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) متولیان مرجع.
 - پایین‌دست: متن اجرا برای سازوکار اجرای بازبینی.
 - همراه با:
-  - [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [فصل اول — ثبت متولیان قانون اساسی](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000)؛
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) درباره مسیر تغییر و ادغام؛
   - [فصل بیست‌ویکم](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) برای آزمون‌های رویه‌ای که طبقه‌بندی جایگاه را تکرار نمی‌کنند.

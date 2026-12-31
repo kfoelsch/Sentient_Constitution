@@ -16,8 +16,8 @@
 
 - تمہید:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): وہ ستون جن کی یہ باب پیروی کرتا ہے:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): حکم تبھی نافذ سمجھا جاتا ہے جب مطلوب عمل یا اجتناب واقعی ہو؛
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): حکم شدہ ازالہ غیر معینہ تاخیر کے بغیر ملتا ہے؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): حکم تبھی نافذ سمجھا جاتا ہے جب مطلوب عمل یا اجتناب واقعی ہو؛
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): حکم شدہ ازالہ غیر معینہ تاخیر کے بغیر ملتا ہے؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [Flourishing](core_00.000_preamble.md#flourishing): صاحب احساس کو اس کا واجب ازالہ ملتا ہے؛
     - [Continuity](core_00.000_preamble.md#continuity): نقصان سے فائدہ ختم ہوتا ہے اور مشترکہ نظام محفوظ رہتے ہیں؛

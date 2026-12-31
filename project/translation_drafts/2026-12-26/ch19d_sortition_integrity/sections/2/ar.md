@@ -25,9 +25,9 @@
 
 - الديباجة:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): الجوانب التي يحملها هذا الملف:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): يمكن الطعن في فشل الاختيار والتلاعب والاستحواذ؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): السحب وقواعده قابلة للتدقيق؛
-    - [Participation](definitions/apex_participation_leg.md#participation): يجوز سحب أي كائن واعٍ مؤهل، مع دعم خدمته؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): يمكن الطعن في فشل الاختيار والتلاعب والاستحواذ؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): السحب وقواعده قابلة للتدقيق؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): يجوز سحب أي كائن واعٍ مؤهل، مع دعم خدمته؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): الهدفان اللذان يخدمهما هذا الملف:
     - [Flourishing](core_00.000_preamble.md#flourishing): الهيئات المختارة بالقرعة تخدم المجتمع لا أصحاب النفوذ؛
     - [Continuity](core_00.000_preamble.md#continuity): قواعد التناوب والاستبدال تمنع ترسخ الهيئات؛

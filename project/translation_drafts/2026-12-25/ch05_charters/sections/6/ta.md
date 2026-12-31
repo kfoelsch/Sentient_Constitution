@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- இதனுடன் வாசிக்க: [பொருள்சார் கட்டுப்பாட்டு வரி](definitions/governance_architecture.md#defa-s48-material-control-line); [நிலைப் பதிவு](definitions/standing.md#defa312-standing-record).
+- இதனுடன் வாசிக்க: [பொருள்சார் கட்டுப்பாட்டு வரி](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [நிலைப் பதிவு](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [சாசனப் பங்கு வரைபடம்](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [அமைப்பு சாசனம்](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [நிறுவன சாசனம்](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [சாசனப் பங்கு வரைபடம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [அமைப்பு சாசனம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [நிறுவன சாசனம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *எளிய சொற்களில்: ஒவ்வொரு இருக்கையையும் யார் வகிக்கலாம் என்பதைப் பெயரிட்டு வெளியிடும் இடம் அமைப்பு அல்லது நிறுவன சாசனம். அது உள்ளடக்கும் செயல்களுக்கான இருக்கை வகிப்போர் பட்டியல் அதில் இருக்கும்; ஆகவே ஒரு தரப்பு தன் சொந்தச் சரிபார்ப்பவரைத் தேர்ந்தெடுக்க முடியாது. செல்லுபடியாகும் இடமமைப்பு எது என்பதை நிர்ணயிக்கும் விதிகள் அத்தியாயம் எட்டில் தொடர்கின்றன. நிலைத்தடப் பதிவுகளைப் பாதுகாப்பது தனிப் பட்டியல் அல்ல; அதே வரைபடத்தின் ஒரு பகுதிதான்.*
 
-ஒவ்வொரு அமைப்பு அல்லது நிறுவன சாசனமும் [சாசனப் பங்கு வரைபடத்தைக்](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) கொண்டிருக்கும்: ஒவ்வொரு இருக்கையையும் யார் வகிக்கிறார்கள் என்பதைக் காட்டும் வெளியிடப்பட்ட பட்டியல். பொருண்மையாகக் கட்டுப்படுத்தும் செயல்களை மேற்கொள்ளும் ஒவ்வொரு ஏற்றுக்கொள்ளுநரும் இதைக் கொண்டிருக்க வேண்டும் என [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) கோருகிறது; அதில் என்ன பெயரிடப்பட வேண்டும் என்பதையும் அது கூறுகிறது. அமைப்பு அல்லது நிறுவன சாசனம் அந்த வரைபடத்தை எவ்வாறு கையாள வேண்டும் என்பதை இப்பிரிவு கூறுகிறது.
+ஒவ்வொரு அமைப்பு அல்லது நிறுவன சாசனமும் [சாசனப் பங்கு வரைபடத்தைக்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) கொண்டிருக்கும்: ஒவ்வொரு இருக்கையையும் யார் வகிக்கிறார்கள் என்பதைக் காட்டும் வெளியிடப்பட்ட பட்டியல். பொருண்மையாகக் கட்டுப்படுத்தும் செயல்களை மேற்கொள்ளும் ஒவ்வொரு ஏற்றுக்கொள்ளுநரும் இதைக் கொண்டிருக்க வேண்டும் என [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) கோருகிறது; அதில் என்ன பெயரிடப்பட வேண்டும் என்பதையும் அது கூறுகிறது. அமைப்பு அல்லது நிறுவன சாசனம் அந்த வரைபடத்தை எவ்வாறு கையாள வேண்டும் என்பதை இப்பிரிவு கூறுகிறது.

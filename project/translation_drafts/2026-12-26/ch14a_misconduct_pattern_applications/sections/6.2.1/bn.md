@@ -50,8 +50,8 @@
 - **প্রয়োগ ও সুরক্ষা:**
   - দেওয়ানি প্রয়োগ;
   - সুরক্ষামূলক পদক্ষেপ;
-  - [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **প্রতিকার, বিধিনিষেধ ও অনুরূপ বিষয়:**
-  - প্রতিকার চাওয়া, প্রদান বা প্রয়োগ ([প্রতিকার ব্যবস্থা](definitions/accountability_and_redress.md#remedy-system));
-  - [অবস্থানের বিধিনিষেধ](definitions/standing.md#defa311-standing-lock) সংযুক্ত বা প্রয়োগ করা; অথবা
+  - প্রতিকার চাওয়া, প্রদান বা প্রয়োগ ([প্রতিকার ব্যবস্থা](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [অবস্থানের বিধিনিষেধ](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) সংযুক্ত বা প্রয়োগ করা; অথবা
   - তুলনীয় জবাবদিহির পদক্ষেপ।

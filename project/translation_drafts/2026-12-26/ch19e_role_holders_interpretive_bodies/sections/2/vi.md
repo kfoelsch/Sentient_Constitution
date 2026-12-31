@@ -25,9 +25,9 @@ Người giữ vai trò quyết định cách dùng quyền. Nếu tiêu chí, l
 
 - Lời nói đầu:
   - [Bộ Bốn Hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành phần tệp này đảm nhiệm:
-    - [Trách nhiệm Giải trình](definitions/apex_accountability_leg.md#accountability): có thể cách chức qua lộ trình công bố có thủ tục đúng;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): không khối bổ nhiệm đơn lẻ nào kiểm soát cơ quan diễn giải qua các chu kỳ;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): ai cũng thấy yêu cầu vai trò và mình có đủ chuẩn không;
+    - [Trách nhiệm Giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): có thể cách chức qua lộ trình công bố có thủ tục đúng;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): không khối bổ nhiệm đơn lẻ nào kiểm soát cơ quan diễn giải qua các chu kỳ;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): ai cũng thấy yêu cầu vai trò và mình có đủ chuẩn không;
   - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu tệp phục vụ:
     - [Phồn vinh](core_00.000_preamble.md#flourishing): vai trò theo năng lực công bố, không theo bảo trợ;
     - [Tính Liên tục](core_00.000_preamble.md#continuity): kế nhiệm và luân chuyển giúp thiết chế hoạt động, không bị chi phối;

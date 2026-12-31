@@ -12,8 +12,8 @@
 Keberatan ditangani menurut ketentuan ini sejak diterima
 
 - **Status dan penerusan:**
-  - **Status, bukan penangguhan:** [*Sedang digugat*](definitions/accountability_and_redress.md#defa-s124-under-challenge) adalah status, bukan penangguhan: Catatan Status tetap dapat diperiksa, versi sebelumnya tetap berlaku, dan penggunaan versi yang digugat untuk akibat Bab Tiga Belas hanya dihentikan jika kursi pemeriksa gugatan atau forum memerintahkannya.
-  - **Catat, tetapkan status, beri tahu, alihkan:** [Kemampuan untuk menggugat](definitions/accountability_and_redress.md#defa-s17-contestability) tidak baru dimulai saat perkara tiba di forum. Ketika pihak terdampak menyanggah Catatan Status, suatu versi, atau akibat yang diklaim darinya — kepada kustodian, kewenangan pembukaan catatan, atau kantor institusi mana pun — kustodian, saat menerimanya:
+  - **Status, bukan penangguhan:** [*Sedang digugat*](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s124-under-challenge) adalah status, bukan penangguhan: Catatan Status tetap dapat diperiksa, versi sebelumnya tetap berlaku, dan penggunaan versi yang digugat untuk akibat Bab Tiga Belas hanya dihentikan jika kursi pemeriksa gugatan atau forum memerintahkannya.
+  - **Catat, tetapkan status, beri tahu, alihkan:** [Kemampuan untuk menggugat](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) tidak baru dimulai saat perkara tiba di forum. Ketika pihak terdampak menyanggah Catatan Status, suatu versi, atau akibat yang diklaim darinya — kepada kustodian, kewenangan pembukaan catatan, atau kantor institusi mana pun — kustodian, saat menerimanya:
     - **Mencatat:** mencatat gugatan pada Catatan Status berdasarkan *Entri teratribusi* di atas;
     - **Status:** mengatur status peninjauan menurut **bagian 6.1** menjadi *dalam keberatan*;
     - **Memberi tahu:** memberi tahu subjek dan setiap pihak pengklaim; dan

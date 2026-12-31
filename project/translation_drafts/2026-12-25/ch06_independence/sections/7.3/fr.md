@@ -11,9 +11,9 @@ Une entreprise dirigée par une seule entité sentiente ou par quelques-unes peu
 
 **Indépendance du groupe:**
 
-- **Indépendance à l’égard de l’entreprise :** Le titulaire est [indépendant](definitions/governance_architecture.md#independence) de l’entreprise initiatrice. Il se situe hors de la [Ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line) de l’entreprise, et la décision prise dans le cadre de l’acte ne lui confère aucun intérêt. Un fournisseur, prêteur, bailleur ou client dont dépend l’entreprise n’est pas indépendant pour un acte portant sur cette dépendance, par exemple un litige sur son propre contrat de fournisseur, car l’acte décide aussi quelque chose qui le concerne.
+- **Indépendance à l’égard de l’entreprise :** Le titulaire est [indépendant](definitions/subcore_03.accountability_governance_architecture.md#independence) de l’entreprise initiatrice. Il se situe hors de la [Ligne de contrôle matériel](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) de l’entreprise, et la décision prise dans le cadre de l’acte ne lui confère aucun intérêt. Un fournisseur, prêteur, bailleur ou client dont dépend l’entreprise n’est pas indépendant pour un acte portant sur cette dépendance, par exemple un litige sur son propre contrat de fournisseur, car l’acte décide aussi quelque chose qui le concerne.
 
-- **Une carte pour le groupe :** Le groupe publie une [Carte des rôles de la Charte](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) pour les sièges qu’il héberge, et chaque membre peut l’adopter par référence. La carte propre à chaque membre nomme néanmoins son suppléant et sa voie indépendante.
+- **Une carte pour le groupe :** Le groupe publie une [Carte des rôles de la Charte](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) pour les sièges qu’il héberge, et chaque membre peut l’adopter par référence. La carte propre à chaque membre nomme néanmoins son suppléant et sa voie indépendante.
 
 - **Se rendre mutuellement service :** Les membres peuvent occuper les sièges les uns des autres pour des actes différents. Deux membres ne peuvent pas vérifier réciproquement leurs actes en formant un binôme fermé, et une rotation ne peut pas acheminer un acte vers un titulaire placé sous la ligne de contrôle de son initiateur.
 
@@ -29,7 +29,7 @@ Une entreprise dirigée par une seule entité sentiente ou par quelques-unes peu
 - **Limites d’admission :** Le groupe peut refuser ou différer l’admission d’un candidat pour un motif lié à ce qu’il est en mesure de prendre en charge, afin de ne jamais être contraint d’assumer plus qu’il ne peut porter. Ces motifs comprennent :
   - **Capacité :** le volume prévu d’actes matériellement contraignants du candidat épuiserait la capacité sur laquelle comptent les membres actuels. Le groupe peut plafonner le volume accepté d’un membre ou tenir une liste d’attente ;
   - **Adéquation :** le type ou la classe d’actes du candidat dépasse les qualifications et les effectifs des titulaires du groupe, par exemple un travail exigeant davantage de redondance des compétences que le groupe n’en possède ([§7.6](#76-stake-class-and-what-does-not-justify-a-merger)) ;
-  - **Indépendance :** les titulaires du groupe ne pourraient pas traiter les actes du candidat en toute indépendance, car celui-ci se trouve dans la [Ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line) de l’un d’eux ; et
+  - **Indépendance :** les titulaires du groupe ne pourraient pas traiter les actes du candidat en toute indépendance, car celui-ci se trouve dans la [Ligne de contrôle matériel](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) de l’un d’eux ; et
   - **Conduite :** le candidat a déjà enfreint les conditions publiées du groupe ou refuse de les accepter.
 
 - **Application des limites :** Chaque limite d’admission :
@@ -41,7 +41,7 @@ Une entreprise dirigée par une seule entité sentiente ou par quelques-unes peu
 
 **Coût, départ et données:**
 
-- **Pas de piège :** Les conditions du groupe ne peuvent pas rendre le siège d’un coût que l’entreprise ne peut supporter ([Charge évitable](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+- **Pas de piège :** Les conditions du groupe ne peuvent pas rendre le siège d’un coût que l’entreprise ne peut supporter ([Charge évitable](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
 
 - **Départ :** Le membre qui part emporte ses dossiers. Le groupe ne peut les retenir ni subordonner le départ à leur abandon. Le groupe :
   - fournit au membre une exportation complète de ses Act Records et des données qu’ils contiennent, dans un format utilisable par le membre ou un nouvel hébergeur ([S4-B §7.2](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability)), et indique à l’avance toute limite légale à l’exportation ;

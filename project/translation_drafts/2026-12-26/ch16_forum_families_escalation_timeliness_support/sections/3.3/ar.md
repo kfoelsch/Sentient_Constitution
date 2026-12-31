@@ -20,7 +20,7 @@
 **مسائل إيضاحية.** تشمل هذه الأسرة طعونًا في:
 - الولاية المؤسسية أو الفعل المسموح أو الوظيفة المكلَّفة؛
 - حدود النطاق الخاضع للإشراف والتصنيف بموجب الوثائق المعتمدة؛
-- نطاق [الميثاق المؤسسي](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) وسلطة تعديل ميثاق المؤسسة أو عدم تطابقه مع سلوكها أو العمل خارج نطاق الميثاق؛
+- نطاق [الميثاق المؤسسي](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) وسلطة تعديل ميثاق المؤسسة أو عدم تطابقه مع سلوكها أو العمل خارج نطاق الميثاق؛
 - الامتثال للواجبات المؤسسية والأداء بموجب **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*التصميم المؤسسي وفصل السلطات وحفظ السلطة*) و**[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*الالتزامات المؤسسية المرتبطة بالتصنيف*) والطبقات ذات الصلة؛
 - الإنفاذ المحلي لمعايير مشتركة عبر الاختصاص أو عبر المؤسسات؛
 - مستوى الثقة الذي يمنحه متبنٍ لمتبنٍ آخر، حين يطعن فيه كائن حساس خاضع لسلطة المتبني الأول وليس المتبني الآخر ([الفصل الثالث عشر §3.4 فحوص حراس البوابة عبر المتبنين ومستويات الثقة](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust))؛

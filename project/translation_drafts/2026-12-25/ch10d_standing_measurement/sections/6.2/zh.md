@@ -49,9 +49,9 @@
 
 - **衡量对象：** 经核实行为对他人造成的危险，或有义务控制却未控制的危险。未造成伤害的暴力企图同样衡量。
 - **量级：** 伤害发生的可能性乘以会波及的数量，再乘以每个主体会损失的 LEQU。根据当时已知或应知情况判断，并说明不确定性。
-- **不可逆或灾难性结果：** 若行为人明知或鲁莽行事，其现实可发生的结果（并非仅可想象）为[Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm)或灾难性伤害，处于风险的 LEQU 不得低于该类最坏结果会损失的 LEQU。一般过失仅按预期损失衡量。
+- **不可逆或灾难性结果：** 若行为人明知或鲁莽行事，其现实可发生的结果（并非仅可想象）为[Irreversible Harm](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)或灾难性伤害，处于风险的 LEQU 不得低于该类最坏结果会损失的 LEQU。一般过失仅按预期损失衡量。
 - **对于过程：** 过程的**年度风险 LEQU** 是过程每种失败或致害方式按年计算的同一乘积之和。
-  - **最坏结果：** 若过程的现实结果是[Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm)或灾难性伤害，该值不得低于此类最坏结果所损失的 LEQU。
+  - **最坏结果：** 若过程的现实结果是[Irreversible Harm](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)或灾难性伤害，该值不得低于此类最坏结果所损失的 LEQU。
   - **适用之处：** [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk)适用此规则，并列明共同生存性因果路径和环境压力两项例外。
 
 **如何计入：**

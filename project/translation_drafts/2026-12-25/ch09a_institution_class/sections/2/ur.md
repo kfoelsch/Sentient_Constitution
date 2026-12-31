@@ -22,9 +22,9 @@
 **بنیاد:**
 - دیباچہ:
   - [آئینی چہار رکنی ساخت](core_00.000_preamble.md#constitutional-tetrad): اس فائل میں شامل ستون:
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): ہر اختیار کا سراغ جواب دہ عہدے تک ملتا ہے؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): ہر نکتہ محض تصدیقی بیان کی بجائے مشاہدہ شدہ عمل پر جانچا جاتا ہے؛
-    - [شرکت](definitions/apex_participation_leg.md#participation): ادارے میں اعتراض اور شرکت کے راستوں کو حقیقت میں کام کرنا چاہیے؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر اختیار کا سراغ جواب دہ عہدے تک ملتا ہے؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): ہر نکتہ محض تصدیقی بیان کی بجائے مشاہدہ شدہ عمل پر جانچا جاتا ہے؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): ادارے میں اعتراض اور شرکت کے راستوں کو حقیقت میں کام کرنا چاہیے؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [نشوونما](core_00.000_preamble.md#flourishing): ادارے پر انحصار کرنے والی شعوری ہستیاں اس کی توثیق شدہ حیثیت پر بھروسا کر سکتی ہیں؛
     - [تسلسل](core_00.000_preamble.md#continuity): ادارہ جس چیز کو انعام دیتا ہے اسے طویل مدتی نقصان اور قلیل مدتی نتائج دونوں کے لیے جانچا جاتا ہے؛

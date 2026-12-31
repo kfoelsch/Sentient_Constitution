@@ -16,8 +16,8 @@ Chỉ trừng phạt sẽ để chủ thể bị hại chưa được khắc ph�
 
 - Lời nói đầu:
   - [Bộ bốn hiến pháp](core_00.000_preamble.md#constitutional-tetrad): các trụ cột chương này thể hiện:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): người gây thiệt hại đã xác minh phải khắc phục;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): sửa chữa và phòng ngừa đi trước khi thiệt hại lan rộng;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): người gây thiệt hại đã xác minh phải khắc phục;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): sửa chữa và phòng ngừa đi trước khi thiệt hại lan rộng;
   - [Hai mục tiêu hiến pháp](core_00.000_preamble.md#two-constitutional-aims): hai mục tiêu chương này phục vụ:
     - [Phát triển hưng thịnh](core_00.000_preamble.md#flourishing): bên bị hại được khôi phục khi có thể;
     - [Tính liên tục](core_00.000_preamble.md#continuity): ngăn thiệt hại tái diễn bảo vệ các hệ thống chung;

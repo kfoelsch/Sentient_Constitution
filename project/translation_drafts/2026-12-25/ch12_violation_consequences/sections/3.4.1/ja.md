@@ -19,6 +19,6 @@
   - 資金源。および
   - 開始日。
 - **不要なもの：**救済の完了。開始済みの救済記録が必要である。
-- **対象外：**[第16章§4 暫定保護](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)の暫定保護措置（[暫定停止](definitions/accountability_and_redress.md#defa-s113-interim-hold)を含む）は制限ではないため、開始済み救済記録を要しない。
+- **対象外：**[第16章§4 暫定保護](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)の暫定保護措置（[暫定停止](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)を含む）は制限ではないため、開始済み救済記録を要しない。
 - <a id="341-special-locks-urgency-bridge"></a>**特別制限：**この前提条件は[§4.5 特別制限](#45-special-locks)の特別制限にも適用する。救済記録を待つと重大な害が生じ得る場合は先に制限を付けられるが、同じ検証済み違反認定の救済記録を**速やかな審査期間**（[第16章§5 迅速な解決、重要性区分、遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)）内に開始しなければならない。そうしなければ次の規定により制限は不備となる。付与決定には待てなかった害を記録する。
 - **不備のある制限：**開始済み救済記録なしに付けた制限は不備であり、[第16章§5 迅速な解決、重要性区分、遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)の区分別期間内に是正するか暫定保護の範囲に限定しなければならない。

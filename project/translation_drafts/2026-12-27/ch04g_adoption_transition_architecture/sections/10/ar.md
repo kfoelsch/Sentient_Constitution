@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">المسار</span></strong></summary>
 
 - المصدر الأعلى: [المادة XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*التبني المرحلي واستمرارية الحد الأدنى للحقوق*) and [المادة XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*مخارج الإخفاق وإعادة تحديد الأساس وقابلية التتبع*).
-- اقرأ مع: [معايير مراجعة انتقال التبني](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) and [ميثاق التبني](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- اقرأ مع: [معايير مراجعة انتقال التبني](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) and [ميثاق التبني](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 
 </details>
 

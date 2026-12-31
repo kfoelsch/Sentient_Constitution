@@ -24,10 +24,10 @@ Le forum initial d’une affaire façonne son issue, les experts entendus, les p
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): les quatre composantes dépendent d’un forum par défaut fixe:
-    - [Participation](definitions/apex_participation_leg.md#participation): un être sentient peut trouver le forum sans guide d’avocat;
-    - [Redevabilité](definitions/apex_accountability_leg.md#accountability): le forum chef de file est connu à l’avance;
-    - [Supervision](definitions/apex_oversight_leg.md#oversight): le guichet qui oriente une affaire ne peut la trancher;
-    - [Célérité](definitions/apex_timeliness_leg.md#timeliness): l’affaire ne stagne pas pendant que les parties discutent du forum compétent;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): un être sentient peut trouver le forum sans guide d’avocat;
+    - [Redevabilité](definitions/subcore_03.apex_accountability_leg.md#accountability): le forum chef de file est connu à l’avance;
+    - [Supervision](definitions/subcore_03.apex_oversight_leg.md#oversight): le guichet qui oriente une affaire ne peut la trancher;
+    - [Célérité](definitions/subcore_03.apex_timeliness_leg.md#timeliness): l’affaire ne stagne pas pendant que les parties discutent du forum compétent;
   - [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims): [Continuité](core_00.000_preamble.md#continuity), car les différends orientés tôt vers le bon forum causent moins de dommages durables;
 - Principes du Chapitre Deux :
   - [§3.1 Équité](core_02.000_values_principles.md#31-fairness): un forum par défaut fixe relève d’abord de l’équité;

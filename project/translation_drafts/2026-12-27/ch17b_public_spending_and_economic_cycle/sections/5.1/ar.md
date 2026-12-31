@@ -10,8 +10,8 @@
 
 يقيس كل مقياس باستمرار مدى ابتعاد الاقتصاد عن حالته الطبيعية.
 
-- **وطني:** يغطي [المقياس الاقتصادي الوطني](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) الجهة المتبنية كلها سواء سمت نفسها أمة أم لا.
-- **إقليمي:** يغطي [المقياس الاقتصادي الإقليمي](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) إقليما واحدا مقارنة بحالته الطبيعية الخاصة. وتحتفظ كل جهة متبنية لها أقاليم بمقياس لكل منها.
+- **وطني:** يغطي [المقياس الاقتصادي الوطني](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) الجهة المتبنية كلها سواء سمت نفسها أمة أم لا.
+- **إقليمي:** يغطي [المقياس الاقتصادي الإقليمي](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) إقليما واحدا مقارنة بحالته الطبيعية الخاصة. وتحتفظ كل جهة متبنية لها أقاليم بمقياس لكل منها.
 
 تحدد العلامات الثلاث نفسها تدريج كل مقياس.
 

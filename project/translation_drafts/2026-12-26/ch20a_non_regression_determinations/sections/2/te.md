@@ -25,8 +25,8 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైలు మోసే స్తంభాలు:
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): మార్పును ప్రతిపాదించే లేదా దానివల్ల నష్టపోయే సంస్థ వెలుపల రక్షణ బలహీనతను నిర్ణయించాలి;
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): ప్రతి నిర్ధారణను కారణాలతో ప్రచురించాలి, సమీక్షకు అవకాశం ఉండాలి;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): మార్పును ప్రతిపాదించే లేదా దానివల్ల నష్టపోయే సంస్థ వెలుపల రక్షణ బలహీనతను నిర్ణయించాలి;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి నిర్ధారణను కారణాలతో ప్రచురించాలి, సమీక్షకు అవకాశం ఉండాలి;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): రెండు లక్ష్యాలు:
     - [వికాసం](core_00.000_preamble.md#flourishing): జీవులు ఆధారపడే రక్షణలను బలహీన వర్గానికి నష్టం కలిగేలా వదులుకోరాదు;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): అధికార మార్పులలోనూ కనీస ప్రమాణం నిలుస్తుంది;

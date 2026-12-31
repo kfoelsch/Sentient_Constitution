@@ -32,4 +32,4 @@
 
 <br>
 
-**Yönetme yetkisi** bu Anayasa uyarınca duyarlı varlıkları önemli ölçüde etkileyen kararları verme veya uygulatma gücüdür. Benimseyen tarafın seçip yayımladığı bir [**belgelenmiş meşruiyet mekanizması**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)na dayanmalıdır.
+**Yönetme yetkisi** bu Anayasa uyarınca duyarlı varlıkları önemli ölçüde etkileyen kararları verme veya uygulatma gücüdür. Benimseyen tarafın seçip yayımladığı bir [**belgelenmiş meşruiyet mekanizması**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)na dayanmalıdır.

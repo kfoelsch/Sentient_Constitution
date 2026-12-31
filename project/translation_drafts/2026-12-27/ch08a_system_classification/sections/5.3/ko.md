@@ -20,7 +20,7 @@ C등급 시스템은 영향이 넓지만 중요 기능은 없이도 지속될 �
 **C등급 — 기준** (어느 한 경로로 최소 C등급)
 - **위험 경로** (하나면 충분함):
   - **연간 위험:** 위험에 노출된 연간 LEQU가 다음의 C등급 범위에 도달한다 [§4.1 위험선](#41-risk-line)
-  - **시스템적 위험:** 분산·조정된 사용은 시스템적 [위험](definitions/safety_resilience_emergency.md#defc-s65-risk)을 초래하며 [§4 여기서의 “시스템적”](#cs-local-systemic-classification-language)의 입장을 따른다
+  - **시스템적 위험:** 분산·조정된 사용은 시스템적 [위험](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk)을 초래하며 [§4 여기서의 “시스템적”](#cs-local-systemic-classification-language)의 입장을 따른다
 - **조정 경로:** 인구 집단이나 기관 전반에서 **조정 결과를 실질적으로 형성함**(지역 무관)
 - **의존도 경로:** 더 큰 인구 집단, 조직 또는 시스템이 **광범위하고 지속적이며 대체하기 어려운** 방식으로 의존함
 - **광범위 영향 경로** (둘 다 성립해야 함):
@@ -31,7 +31,7 @@ C등급 시스템은 영향이 넓지만 중요 기능은 없이도 지속될 �
 
 - **위험 경로:**
   - **연간 위험:** 시스템이 무엇을 만들거나 하든 수치만으로 결정됨
-  - **시스템적 위험:** 분산 또는 조정된 사용으로 영역 간 [연쇄 고장](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) 역량을 갖는 시스템은 고장이 억제되지 않더라도 **최소 C등급**이다. C등급을 확정하기 전에 [§5.2 B등급](#52-class-b-critical-high-dependency-systemically-significant-systems) 시험을 적용한다
+  - **시스템적 위험:** 분산 또는 조정된 사용으로 영역 간 [연쇄 고장](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) 역량을 갖는 시스템은 고장이 억제되지 않더라도 **최소 C등급**이다. C등급을 확정하기 전에 [§5.2 B등급](#52-class-b-critical-high-dependency-systemically-significant-systems) 시험을 적용한다
 - **조정 경로:** 시스템이 **제한적이고 대체 가능한** 맥락을 넘어 타 주체의 조정, 교환 또는 정보 인식을 조직·중재·형성한다. 다음 중 하나면 해당한다:
   - **대규모로** 의사 결정, 가시성 또는 상호작용 양상에 영향을 줌
   - 제한된 지역 맥락을 **넘어** 공유 조정 규범, 기대 또는 의존을 만듦

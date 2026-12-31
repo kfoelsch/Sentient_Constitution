@@ -32,7 +32,7 @@
     - mudar sua própria estrutura de recompensas quando ela causou o achado;
     - substituir ou revelar um titular de cargo considerado não autêntico (por exemplo, quem serve de fachada a um controlador não revelado), segundo [Subnúcleo 9-B §4 Avaliação de certificação de toda a instituição](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (item 7);
   - **Assentos, Carta Institucional e sistemas:**
-    - restaurar uma posição independente dos assentos em seu [Mapa de cargos da Carta](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+    - restaurar uma posição independente dos assentos em seu [Mapa de cargos da Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map);
     - corrigir sua Carta Institucional ou seu portfólio de sistemas; e
     - responder por qualquer sistema cuja causa identificada remonte à instituição ([Subnúcleo 9-F §4.5 Propagação das certificações de sistemas](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **Capacidade:** além dos fatores de [Subnúcleo 8-D §4.3.2 Capacidade](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), os fóruns examinam se:

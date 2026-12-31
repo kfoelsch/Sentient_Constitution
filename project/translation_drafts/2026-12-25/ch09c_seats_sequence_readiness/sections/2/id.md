@@ -25,9 +25,9 @@ Institusi sering lebih berkuasa daripada setiap makhluk sentien yang terdampak o
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dijalankan berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): Institusi bertanggung jawab kepada kursi yang tidak dikendalikannya;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): forum independen memimpin dan memverifikasi setiap bagian peninjauan;
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): anggota, pekerja, pengguna, dan komunitas terdampak mengajukan bukti, secara anonim jika diperlukan;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): Institusi bertanggung jawab kepada kursi yang tidak dikendalikannya;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): forum independen memimpin dan memverifikasi setiap bagian peninjauan;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): anggota, pekerja, pengguna, dan komunitas terdampak mengajukan bukti, secara anonim jika diperlukan;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Perkembangan Sejahtera](core_00.000_preamble.md#flourishing): makhluk sentien dapat mengandalkan status tersertifikasi suatu Institusi;
     - [Kesinambungan](core_00.000_preamble.md#continuity): kegagalan ditemukan dan diperbaiki sebelum menyebar ke Sistem Institusi;

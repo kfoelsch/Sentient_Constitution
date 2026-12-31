@@ -25,8 +25,8 @@
 
 - 前文：
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad)：本書が担う要素。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：変更が保護を弱めるかは、提案する機関や不利益を受ける機関の外で判断する。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：各決定は理由とともに公表され、審査に開かれる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：変更が保護を弱めるかは、提案する機関や不利益を受ける機関の外で判断する。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：各決定は理由とともに公表され、審査に開かれる。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)：両目的：
     - [繁栄](core_00.000_preamble.md#flourishing)：感覚主体が依拠する保護を弱いクラスの不利益と引き換えにしてはならない。
     - [継続性](core_00.000_preamble.md#continuity)：下限は権力が変わっても保たれる。

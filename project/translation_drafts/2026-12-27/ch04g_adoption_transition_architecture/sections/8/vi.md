@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dẫn chiếu</span></strong></summary>
 
 - Nguồn: [Điều XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Nghĩa vụ Kiềm chế, Nghĩa vụ Cung cấp và Sẵn sàng Thực thi*).
-- Đọc cùng: [Đưa vào Vận hành](definitions/system_certification.md#defc-i18-go-live).
+- Đọc cùng: [Đưa vào Vận hành](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
 
 </details>
 

@@ -7,7 +7,7 @@
 
 #### 3.5 جب سسٹم چارٹر یا ادارہ جاتی چارٹر واجب الادا ہے۔
 
-ایک احاطہ شدہ نظام یا ادارہ اسے شائع کرتا ہے۔ [سسٹم چارٹر](definitions/systems_institutions_charters.md#defc-s911-system-charter) یا [ادارہ جاتی چارٹر](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) اس شیڈول پر:
+ایک احاطہ شدہ نظام یا ادارہ اسے شائع کرتا ہے۔ [سسٹم چارٹر](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) یا [ادارہ جاتی چارٹر](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) اس شیڈول پر:
 
 - **ایک نیا نظام یا ادارہ:** اس سے پہلے کہ یہ زندہ ہو جائے یا دوسروں پر اختیار استعمال کرنا شروع کر دے۔
 - **ایک جو پہلے سے کام کر رہا ہے:** اس کے اگلے درجہ بندی کے جائزے یا سرٹیفیکیشن پر، یا اس کے تحت درخواست کے بعد ریزولوشن ونڈو کے اندر [§3.6 اگر سسٹم چارٹر یا ادارہ جاتی چارٹر غائب ہے۔](#36-if-a-system-charter-or-institutional-charter-is-missing)جو بھی پہلے آئے۔ یہ پہلے سے طے شدہ ہے جب تک کہ ایسا نہ ہو۔

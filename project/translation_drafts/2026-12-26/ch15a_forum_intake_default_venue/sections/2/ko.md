@@ -24,10 +24,10 @@
 
 - 전문:
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): 네 요소 모두 고정된 기본 관할에 의존한다.
-    - [참여](definitions/apex_participation_leg.md#participation): 감각 주체는 변호사 안내 없이 기관을 찾을 수 있다.
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 주된 기관을 미리 안다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 분류 창구는 사건을 결정할 수 없다.
-    - [적시성](definitions/apex_timeliness_leg.md#timeliness): 관할 다툼으로 사건이 지연되지 않는다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 감각 주체는 변호사 안내 없이 기관을 찾을 수 있다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 주된 기관을 미리 안다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 분류 창구는 사건을 결정할 수 없다.
+    - [적시성](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 관할 다툼으로 사건이 지연되지 않는다.
   - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims): [연속성](core_00.000_preamble.md#continuity), 적절한 기관에 일찍 간 분쟁은 지속 피해가 적다.
 - 제2장 원칙:
   - [§3.1 공정성](core_02.000_values_principles.md#31-fairness): 고정 기본 관할은 우선 공정성의 문제다.

@@ -12,7 +12,7 @@
 
 - পূর্বসূত্র: [§12.2](#122-adoption-document) গ্রহণ নথি.
 - পরবর্তী সূত্র: [অনুচ্ছেদ XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*পর্যায়ক্রমিক গ্রহণ ও অধিকারের ন্যূনতম স্তরের ধারাবাহিকতা*) (গ্রহণ রূপান্তর নথির বিষয়বস্তু ও চূড়ান্ত ধাপ); [ত্রয়োদশ অধ্যায় §3.4 গ্রহণকারী ও আস্থার স্তর জুড়ে যাচাইকারীর পরীক্ষা](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
-- সঙ্গে পড়ুন: [গ্রহণ রূপান্তর নথি](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) এবং [গ্রহণ সনদ](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- সঙ্গে পড়ুন: [গ্রহণ রূপান্তর নথি](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) এবং [গ্রহণ সনদ](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
 <br>

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">İz sürme</span></strong></summary>
 
 - Üst kaynak: [XXII. Madde](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Bilgi Alanının Bütünlüğü*).
-- Birlikte okuyun: [Kamusal Gözetim Tabanının Açıklanması](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- Birlikte okuyun: [Kamusal Gözetim Tabanının Açıklanması](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@ Açıklık da koruma sağlar. Duyarlı varlıklar harekete geçmek için çevre 
 
 - Giriş:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın kapsadığı kollar:
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): inceleyenler ve halk sistemlerin nasıl yönetildiğini denetleyebilir;
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): açık verileri alıkoymak gerekçelendirilmeli ve itiraz edilebilir olmalıdır;
-    - [Katılım](definitions/apex_participation_leg.md#participation): duyarlı varlıklar katılım için gereken verilere erişebilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): inceleyenler ve halk sistemlerin nasıl yönetildiğini denetleyebilir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): açık verileri alıkoymak gerekçelendirilmeli ve itiraz edilebilir olmalıdır;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): duyarlı varlıklar katılım için gereken verilere erişebilir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Gelişme](core_00.000_preamble.md#flourishing): duyarlı varlıklar güvenlik için kritik bilgiyi zamanında alır;
     - [Süreklilik](core_00.000_preamble.md#continuity): acil durumda eşgüdüm izin beklemez;

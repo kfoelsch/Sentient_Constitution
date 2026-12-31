@@ -10,7 +10,7 @@
 
 *平易に言えば、先の章は何が起き、何が続くかを決め、フォーラムの章は紛争の裁定者を定める。本章はその後、全ての命令が誰かによって期限内に執行され、回避されないことを確保する。*
 
-**目的：**第十八章（執行）は、地位決定手続、フォーラム審査、認証過程の[拘束力ある命令](definitions/accountability_and_redress.md#defa-s14-binding-order)の執行方法を定め、実際に履行されて初めて執行とみなす。
+**目的：**第十八章（執行）は、地位決定手続、フォーラム審査、認証過程の[拘束力ある命令](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)の執行方法を定め、実際に履行されて初めて執行とみなす。
 
 **役割：**本章の位置。
 

@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi · Penilaian · Kepatuhan</span></strong></summary>
 
-- [Pihak Pengoperasi](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [Pihak Pengoperasi](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 Subpasal ini mengikat jabatan publik dan peran wali yang bertanggung jawab kepada orang lain pada Konstitusi, bukan individu, pemilik, partai, faksi atau pemerintah.
 
 - Siapa dan kapan: setiap pemegang jabatan publik, termasuk kursi forum atau badan independen, bersumpah atau menegaskan sebelum bertindak untuk menjaga Konstitusi dan menjalankan tugas dengan setia.
-- Pemegang kuasa penegakan, termasuk delegasi seperti menjalankan perintah mengikat, menyelidiki, mengunci, menahan, menjaga atau menggunakan kekuatan, bersumpah sebelum penggunaan pertama. [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- Sebelum bertugas, wali bersumpah: wakil terpilih atau ditempatkan bagi pekerja, anggota, pengguna atau komunitas di semua kelas, pemegang Peran Utama di lembaga C ke atas dan wali berwenang penting atas sistem A, B atau C menurut 8-A. [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- Pemegang kuasa penegakan, termasuk delegasi seperti menjalankan perintah mengikat, menyelidiki, mengunci, menahan, menjaga atau menggunakan kekuatan, bersumpah sebelum penggunaan pertama. [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- Sebelum bertugas, wali bersumpah: wakil terpilih atau ditempatkan bagi pekerja, anggota, pengguna atau komunitas di semua kelas, pemegang Peran Utama di lembaga C ke atas dan wali berwenang penting atas sistem A, B atau C menurut 8-A. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - Yang diwajibkan dua sumpah mengambil keduanya bersama.
 - Tanpa sumpah tiada jabatan, kuasa atau peran. Tindakan sebelumnya tidak mengikat dan kekuatan atau batasan atas namanya segera dibatalkan. Pelaku dan pemberi izin melanggar, kepercayaan beritikad baik dilindungi aturan kewenangan biasa.
 
@@ -44,6 +44,6 @@ Sifat sumpah: aturan berlaku untuk sumpah jabatan dan perwalian.
 - Wakil juga berjanji mewakili kepentingan konstituennya, bukan diri, pemilik atau faksi.
 
 - Janji penegak: menghormati hak setiap makhluk yang terkena tindakan, termasuk diam menurut XI-D, dan memakai kekuatan dan batasan minimum efektif menurut 2 §12.1.5. [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- Sistem tak berperasaan tidak dapat bersumpah. Makhluk yang mengarahkannya dalam penegakan dan Pihak Pengoperasi yang mengerahkan telah bersumpah dan bertanggung jawab atas tindakannya. [Pihak Pengoperasi](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- Sistem tak berperasaan tidak dapat bersumpah. Makhluk yang mengarahkannya dalam penegakan dan Pihak Pengoperasi yang mengerahkan telah bersumpah dan bertanggung jawab atas tindakannya. [Pihak Pengoperasi](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 Wali AI berperasaan bersumpah seperti yang lain. Sistem tak berperasaan tak bersumpah, pengarah dan Pihak Pengoperasi bertanggung jawab.

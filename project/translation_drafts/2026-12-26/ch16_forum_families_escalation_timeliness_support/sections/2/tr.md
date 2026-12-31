@@ -16,10 +16,10 @@ Farklı uyuşmazlıklar farklı uzmanlık gerektirir ve bazı sorular onları il
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu bölümün taşıdığı öğeler:
-    - [Katılım](definitions/apex_participation_leg.md#participation): duyarlı bir varlık uygun uzmanlığa sahip foruma ulaşabilir;
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): zor sorular bunları yanıtlamakla yükümlü bir foruma iletilir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): destek ve üst düzeye taşıma forumların dürüst ve yetkin kalmasını sağlar;
-    - [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness): süreler kararların zamanında verilmesini sağlar;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): duyarlı bir varlık uygun uzmanlığa sahip foruma ulaşabilir;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): zor sorular bunları yanıtlamakla yükümlü bir foruma iletilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): destek ve üst düzeye taşıma forumların dürüst ve yetkin kalmasını sağlar;
+    - [Zamanındalık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): süreler kararların zamanında verilmesini sağlar;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bölümün hizmet ettiği iki amaç:
     - [Gelişip serpilme](core_00.000_preamble.md#flourishing): duyarlı varlıklar güvenebilecekleri kararlar alır;
     - [Süreklilik](core_00.000_preamble.md#continuity): dava yükü ve sorular değişirken forumlar yetkin kalır;

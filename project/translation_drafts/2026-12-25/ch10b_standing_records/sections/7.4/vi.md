@@ -13,7 +13,7 @@ Không được làm thẩm quyền mở hay người lưu Hồ sơ:
 
 - chủ thể Hồ sơ;
 - bên tuyên bố đóng góp hay cáo buộc vi phạm trong Hồ sơ; và
-- mọi cơ quan trong [Tuyến Kiểm soát Thực chất](definitions/governance_architecture.md#defa-s48-material-control-line) kiểm soát trọng yếu hoặc chịu kiểm soát trọng yếu của các bên đó.
+- mọi cơ quan trong [Tuyến Kiểm soát Thực chất](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) kiểm soát trọng yếu hoặc chịu kiểm soát trọng yếu của các bên đó.
 
 Ngoài loại trừ đó:
 

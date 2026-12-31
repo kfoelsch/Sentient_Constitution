@@ -26,10 +26,10 @@
   - [उपप्रकरण 9-D §4](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes);
   - [उपप्रकरण 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening).
 - सोबत वाचा:
-  - [संस्थेचे](definitions/systems_institutions_charters.md#defc-s95-institution);
-  - [संस्थात्मक सनद](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
-  - [प्रणाली सनद](definitions/systems_institutions_charters.md#defc-s911-system-charter);
-  - [व्यवसायनिर्मिती](definitions/collective_choice_and_association.md#defp-s22-business-creation).
+  - [संस्थेचे](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution);
+  - [संस्थात्मक सनद](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter);
+  - [प्रणाली सनद](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter);
+  - [व्यवसायनिर्मिती](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation).
 
 </details>
 

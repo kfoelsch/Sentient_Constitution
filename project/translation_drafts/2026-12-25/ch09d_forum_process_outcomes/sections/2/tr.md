@@ -26,10 +26,10 @@ Alt öz 9-B kurumun hangi ölçütlerle değerlendirileceğini belirler. Kurum o
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın kapsadığı öğeler:
-    - [Katılım](definitions/apex_participation_leg.md#participation): kurumdan etkilenen duyarlı varlıklar kaygılarını dile getirebilir ve sertifikasyona itiraz edebilir;
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): kurumun kontrol etmediği bir forum karar verir ve gerekçeleri Kurumsal Sertifikasyon Kaydında yayımlanır;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): kurum kendi inceleyenini asla seçmez;
-    - [Zamanında olma](definitions/apex_timeliness_leg.md#timeliness): inceleme belirlenen sürelerde tamamlanır;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): kurumdan etkilenen duyarlı varlıklar kaygılarını dile getirebilir ve sertifikasyona itiraz edebilir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): kurumun kontrol etmediği bir forum karar verir ve gerekçeleri Kurumsal Sertifikasyon Kaydında yayımlanır;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): kurum kendi inceleyenini asla seçmez;
+    - [Zamanında olma](definitions/subcore_03.apex_timeliness_leg.md#timeliness): inceleme belirlenen sürelerde tamamlanır;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlıklar sertifikalı bir kuruma güvenebilir;
     - [Süreklilik](core_00.000_preamble.md#continuity): bağımsız inceleme ele geçirilmiş kurumların ortak gücü elinde tutmasını önler;

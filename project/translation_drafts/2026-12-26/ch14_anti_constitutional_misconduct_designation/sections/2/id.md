@@ -16,8 +16,8 @@ Pelanggaran dapat bersifat serius secara mandiri dan juga menyerang sistem perli
 
 - Premble:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): kaki-kaki yang dibawa oleh bab ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): mereka yang menyerang perlindungan yang diandalkan semua orang harus bertanggung jawab atasnya;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): penunjukan perilaku tidak etis anti-konstitusional bersifat sempit dan membawa perlindungan ekstra terhadap penyalahgunaan;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): mereka yang menyerang perlindungan yang diandalkan semua orang harus bertanggung jawab atasnya;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): penunjukan perilaku tidak etis anti-konstitusional bersifat sempit dan membawa perlindungan ekstra terhadap penyalahgunaan;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan tersebut, yang dilayani oleh bab ini:
     - [Bersemangat](core_00.000_preamble.md#flourishing): perlindungan yang diandalkan oleh setiap makhluk hidup dilindungi;
     - [Kontinuitas](core_00.000_preamble.md#continuity): menamai kerusakan paling parah melindungi ketertiban konstitusional seiring waktu;

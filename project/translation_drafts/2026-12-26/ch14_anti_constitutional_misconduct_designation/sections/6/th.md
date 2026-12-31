@@ -57,8 +57,8 @@ ACMD ใช้บังคับเมื่อทั้งสองข้อต
 
 ACMD ขั้นสุดท้ายต้องมี
 
-- การทบทวนตาม [การตรวจสอบเข้มงวดสูงสุด](definitions/materiality_and_scrutiny.md#highest-scrutiny);
-- [การรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- การทบทวนตาม [การตรวจสอบเข้มงวดสูงสุด](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny);
+- [การรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - การควบคุมการแก้ไขที่เผยแพร่;
 - มาตรการลงโทษหรือซ่อมแซมตามสัดส่วนเมื่อยืนยันแล้ว และ
 - ผลต่อสถานะตามบทที่สิบ

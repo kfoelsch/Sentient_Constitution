@@ -7,7 +7,7 @@
 
 #### 3.5 زمان سررسید منشور سیستم یا نهادی
 
-سیستم یا نهاد مشمول، [منشور سیستم](definitions/systems_institutions_charters.md#defc-s911-system-charter) یا [منشور نهادی](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) خود را طبق این برنامه منتشر می‌کند:
+سیستم یا نهاد مشمول، [منشور سیستم](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) یا [منشور نهادی](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) خود را طبق این برنامه منتشر می‌کند:
 
 - **سیستم یا نهاد تازه:** پیش از آغاز فعالیت یا شروع اعمال اختیار بر دیگران.
 - **واحدی که هم‌اکنون فعال است:** در بازبینی بعدی طبقه‌بندی یا گواهی، یا در مهلت حل‌وفصل پس از درخواست طبق [§۳.۶ نبود منشور سیستم یا نهادی](#36-if-a-system-charter-or-institutional-charter-is-missing)، هرکدام زودتر باشد. تا آن زمان تخلف از مهلت است.

@@ -31,4 +31,4 @@
 
 <br>
 
-**حکمرانی کا اختیار** اس آئین کے تحت صاحب احساس پر نمایاں اثر ڈالنے والے فیصلے کرنے یا نافذ کرنے کی طاقت ہے۔ یہ اپنانے والے کی منتخب اور شائع کردہ [**documented legitimacy mechanism**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) پر قائم ہونا چاہیے۔
+**حکمرانی کا اختیار** اس آئین کے تحت صاحب احساس پر نمایاں اثر ڈالنے والے فیصلے کرنے یا نافذ کرنے کی طاقت ہے۔ یہ اپنانے والے کی منتخب اور شائع کردہ [**documented legitimacy mechanism**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) پر قائم ہونا چاہیے۔

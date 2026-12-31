@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
 - முன்னோடி: [துணை அத்தியாயம் 9-B §3.1 நிறுவன வகுப்பு](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class); [துணை அத்தியாயம் 8-A அமைப்பு வகைப்பாடு](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
-- உடன் வாசிக்கவும்: [துறை சார்ந்த முக்கியத்துவம்](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [துணை அத்தியாயம் 9-F §4.2 மீண்டும் திறப்பதற்கான தூண்டுதல்கள்](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers).
+- உடன் வாசிக்கவும்: [துறை சார்ந்த முக்கியத்துவம்](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [துணை அத்தியாயம் 9-F §4.2 மீண்டும் திறப்பதற்கான தூண்டுதல்கள்](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers).
 
 </details>
 
@@ -27,7 +27,7 @@
      - பிற உணர்வுள்ள உயிர்கள் உயிர்வாழ்வதற்கான அத்தியாவசியங்கள், கல்வி, பாதுகாப்பு, வாழ்வாதாரம், உரிமைகள் அல்லது நிலை ஆகியவற்றைப் பெறுவது குறித்து அது எடுக்கும் முடிவுகள் மற்றும்
      - நிதி, பதிவுகள், உறுப்புரிமைகள், நிலைப் பதிவுகளின் காவல் அல்லது மன்றம், சான்றளிப்பாளர், பதிவேடு அலுவலகம் ஆகியவற்றின் பணி போன்ற அது வைத்திருப்பவை.
    - **அது முக்கியமானதா:**
-     - பிறர் பின்பற்ற வேண்டிய அல்லது முடிவானவை என நம்பியிருக்கக்கூடிய [முக்கியமாகப் பிணைக்கும் செயல்கள்](definitions/governance_architecture.md#defa-s33-materially-binding-act) மேற்கொள்வது உட்பட, [துறை சார்ந்த முக்கியத்துவம்](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) இன் எந்தத் துறையிலாவது அதன் சொந்தச் செயல்பாடு முக்கியமானதா;
+     - பிறர் பின்பற்ற வேண்டிய அல்லது முடிவானவை என நம்பியிருக்கக்கூடிய [முக்கியமாகப் பிணைக்கும் செயல்கள்](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) மேற்கொள்வது உட்பட, [துறை சார்ந்த முக்கியத்துவம்](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) இன் எந்தத் துறையிலாவது அதன் சொந்தச் செயல்பாடு முக்கியமானதா;
      - ஏதேனும் ஒரு துறையில் முக்கியமான நிறுவனம் **CS-8.305** (*அமைப்பு வகைப்பாட்டு முறை*) மற்றும் **துணை அத்தியாயம் 8-A** (*அமைப்பு வகைப்பாடு*) படி குறைந்தது L வகுப்பாகும் மற்றும்
      - பிறர் விரும்பினால் ஏற்கவோ மறுக்கவோ கூடிய, அவர்களுக்குத் தேவையானவற்றைப் பெறுவதை கட்டுப்படுத்தாத உதவி, பொருட்கள், உழைப்பு அல்லது சேவைகளை வழங்குவது எவரையும் பிணைப்பதில்லை. அது நடத்தை, முக்கியமாகப் பிணைக்கும் செயல் அல்ல. பிற காரணிகள் வழியாக மட்டுமே அது கணக்கில் வரும்.
    - **எவ்வளவு சார்பு உள்ளது:**
@@ -35,5 +35,5 @@
      - முக்கியக் கட்டுப்பாட்டு எல்லையின் பொருளில் அதன் அதிகாரம் எவ்வளவு குவிந்துள்ளது மற்றும்
      - அதன் முடிவுகளை எவ்வளவு திருப்ப முடியும்.
    - **அது பிறர்மீது எவ்வளவு இடரைச் சுமத்துகிறது:** [துணை அத்தியாயம் 8-A §4.1 இர் எல்லை](subcore_08.010_system_classification.md#risk-line) ஓர் அமைப்பின் செயல்முறைகளைப் போலவே நிறுவனத்தின் சொந்தச் செயல்முறைகளுக்கும் பொருந்தும். அது [துணை அத்தியாயம் 2-A §3 செயல்முறையின் இடரை அளவிடுதல்](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) படி அளவிடப்படுகிறது.
-3. **பொதுக் கட்டுப்பாடு:** [துறை சார்ந்த முக்கியத்துவம்](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) இன் தொகுப்பு விதிப்படி ஒரே செயல்பாடாக உள்ள இயக்கத் தரப்புகள் நடைமுறையில் ஒரே நிறுவனமாகச் செயல்பட்டால் ஒன்றாக வகைப்படுத்தப்படுகின்றன. இது [முக்கியக் கட்டுப்பாட்டு எல்லை](definitions/governance_architecture.md#defa-s48-material-control-line) இன் வரம்பில் பொதுவான நடைமுறைக் கட்டுப்பாடு, வெறும் நிதியுதவி மட்டும் அல்ல. எந்தப் பகுதியும் L வகுப்பை அடையாதபடி இயக்கத் தரப்பையோ அதன் தொகுப்பையோ அதிகாரத்தையோ பிரிப்பது [துணை அத்தியாயம் 3-B §4.1 பொதுவான தவிர்ப்பு முறைகள்](subcore_03.020_definition_integrity.md#41-common-evasion-patterns) படி வரம்பையும் எல்லையையும் தவிர்ப்பதாகும்.
+3. **பொதுக் கட்டுப்பாடு:** [துறை சார்ந்த முக்கியத்துவம்](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) இன் தொகுப்பு விதிப்படி ஒரே செயல்பாடாக உள்ள இயக்கத் தரப்புகள் நடைமுறையில் ஒரே நிறுவனமாகச் செயல்பட்டால் ஒன்றாக வகைப்படுத்தப்படுகின்றன. இது [முக்கியக் கட்டுப்பாட்டு எல்லை](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) இன் வரம்பில் பொதுவான நடைமுறைக் கட்டுப்பாடு, வெறும் நிதியுதவி மட்டும் அல்ல. எந்தப் பகுதியும் L வகுப்பை அடையாதபடி இயக்கத் தரப்பையோ அதன் தொகுப்பையோ அதிகாரத்தையோ பிரிப்பது [துணை அத்தியாயம் 3-B §4.1 பொதுவான தவிர்ப்பு முறைகள்](subcore_03.020_definition_integrity.md#41-common-evasion-patterns) படி வரம்பையும் எல்லையையும் தவிர்ப்பதாகும்.
 4. **மறுவகைப்பாடு:** [துணை அத்தியாயம் 9-F §4.2 மீண்டும் திறப்பதற்கான தூண்டுதல்கள்](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) இன் தூண்டுதல்களின்போது வகுப்பு மீண்டும் மதிப்பிடப்படுகிறது. நிறுவனச் சான்றளிப்புப் பதிவில் வகைப்பாடும் அதன் காரணங்களும் கூறப்படுகின்றன.

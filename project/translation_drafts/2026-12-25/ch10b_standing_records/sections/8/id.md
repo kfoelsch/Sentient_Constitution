@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*isi minimum; status peninjauan*);
     - [§6.4](#64-versioning) (*pemberian versi*);
   - **Bukti:**
-    - [Preservasi Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*rantai kustodi bukti*).
+    - [Preservasi Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*rantai kustodi bukti*).
 - Pilar Tetrad: **pertanggungjawaban** (pelaku bernama bertanggung jawab atas setiap entri); **pengawasan** (tidak ada pihak yang memverifikasi klaimnya sendiri). Tujuan utama: **Berkembang** dan **Kesinambungan**.
 - Baca bersama:
   - **Bukti dan iktikad baik:**
     - [Subkor 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*standar bukti yang diterapkan posisi verifikasi pada pernyataan pencatat dan pihak*)
-    - [Itikad Baik](definitions/truth_and_publication.md#defa-i4-good-faith) (*praduga keterusterangan, bukan ketepatan*);
+    - [Itikad Baik](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*praduga keterusterangan, bukan ketepatan*);
   - **Keberatan:**
-    - [Dapat digugat](definitions/accountability_and_redress.md#defa-s17-contestability) dan
+    - [Dapat digugat](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) dan
     - [Pasal XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*keberatan pada catatan dicatat dan diteruskan sebelum pengajuan apa pun*)
     - [Bab Lima belas §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*keberatan atas catatan setelah tiba di forum*)
   - **Waktu dan salinan:**

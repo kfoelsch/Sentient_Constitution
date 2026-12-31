@@ -23,7 +23,7 @@
 
 **উদ্দেশ্য:** উপমূল 10-F অবস্থান প্রক্রিয়ার প্রশ্ন 3-এর উত্তর দেয়, যাচাইকৃত অবস্থান নথি থেকে কী ঘটে। [উপমূল 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) কী ঘটেছে স্থির করে (প্রশ্ন 1)। [উপমূল 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) তা কতটা ভালো বা মন্দ ছিল মাপে (প্রশ্ন 2)। এই ফাইল উভয়কে স্থির ধরে [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad) ও [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims) প্রয়োগ করে যাচাইকৃত নথিকে পরিণতিতে রূপ দেয়।
 
-**[শর্তাধীন পথ](definitions/standing.md#defa35-gated-pathway)** হলো নির্দিষ্ট ভূমিকা, বিশেষাধিকার বা প্রবেশের ধরন যা অবস্থানের প্রভাব খুলতে, সীমিত করতে বা বন্ধ করতে পারে, যেমন শাসনে ভোট দেওয়া, প্রতিষ্ঠানে কর্তৃত্ব রাখা বা ফোরামে কাজ করা। [দ্বাদশ অধ্যায় §3.2 প্রতিরোধ — সাধারণ অবস্থান তালা](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) ধরনগুলো তালিকাভুক্ত করে।
+**[শর্তাধীন পথ](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)** হলো নির্দিষ্ট ভূমিকা, বিশেষাধিকার বা প্রবেশের ধরন যা অবস্থানের প্রভাব খুলতে, সীমিত করতে বা বন্ধ করতে পারে, যেমন শাসনে ভোট দেওয়া, প্রতিষ্ঠানে কর্তৃত্ব রাখা বা ফোরামে কাজ করা। [দ্বাদশ অধ্যায় §3.2 প্রতিরোধ — সাধারণ অবস্থান তালা](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) ধরনগুলো তালিকাভুক্ত করে।
 
 **ভূমিকা:** এই ফাইলের অবস্থান
 

@@ -26,7 +26,7 @@
 - **不歧视：**依照**第六-C条**（*不歧视*）
 - **无障碍：**依照**第六-D条**（*无障碍*）
 
-这些原则是任何对有感知者进行分类、排序、定价、筛选或排斥，或决定由谁承担何种负担、获得何种利益的重大影响系统，依照[子核 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)持续接受[系统一致性认证](definitions/system_certification.md#defc-s81-system-alignment-certification)的要求；无论其通过资格规则、模型特征、排序逻辑、平台政策、裁决或执法流程，还是其他类似决策方式实现 认证用于核验一致性。
+这些原则是任何对有感知者进行分类、排序、定价、筛选或排斥，或决定由谁承担何种负担、获得何种利益的重大影响系统，依照[子核 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)持续接受[系统一致性认证](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)的要求；无论其通过资格规则、模型特征、排序逻辑、平台政策、裁决或执法流程，还是其他类似决策方式实现 认证用于核验一致性。
 
 这些底线服务于[两项宪法目标](core_00.000_preamble.md#two-constitutional-aims)：
 

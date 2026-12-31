@@ -12,7 +12,7 @@ La formule est appliquée selon ces conditions:
 
 - **Changement progressif:**
   - **Aucune perte soudaine:** Le poids diminue par degrés lorsqu’un écart se ferme ou qu’un écosystème se rétablit, pour ne pas punir une région qui réussit.
-  - **Évaluation dans le temps:** Les montants sont comparés sur chaque [cycle de financement](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), pas chaque année. Les travaux supplémentaires envoyés à une région en récession au titre de la section 6 sont présentés séparément.
+  - **Évaluation dans le temps:** Les montants sont comparés sur chaque [cycle de financement](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle), pas chaque année. Les travaux supplémentaires envoyés à une région en récession au titre de la section 6 sont présentés séparément.
 - **Destination:**
   - **Selon le motif donné:** Les fonds accordés pour un écart économique servent à le réduire et atteignent la moitié aux revenus inférieurs. Les fonds environnementaux servent à la protection et à la réparation. La région montre les résultats des deux.
   - **Ajout, sans substitution:** Une région ne réduit pas ses propres dépenses au même titre parce que ces fonds arrivent.

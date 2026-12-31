@@ -11,7 +11,7 @@
 
 వేదిక నాలుగు రకాల రికార్డులతో పనిచేస్తుంది. ఏదీ స్వయంగా ఎవరి శాశ్వత స్థితినీ మార్చదు.
 
-- [**వేదిక కేసు రికార్డు**](definitions/forums_and_routing.md#defa25-forum-case-record) వేదిక ముందు ఉన్న వివాదపు పత్రం. ఆ కేసు రికార్డు కింది వాటిని నమోదు చేస్తుంది.
+- [**వేదిక కేసు రికార్డు**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) వేదిక ముందు ఉన్న వివాదపు పత్రం. ఆ కేసు రికార్డు కింది వాటిని నమోదు చేస్తుంది.
   - దావాలు;
   - సాక్ష్యాలు;
   - మార్గ ఎంపికలు;
@@ -19,7 +19,7 @@
   - నిర్ణయ ప్రశ్నలు; మరియు
   - ఆ కేసులో తుది నిర్ధారణలు.
 - **వ్యవస్థ లేదా సంస్థ ధృవీకరణ రికార్డు** ఫలితం, దానిపై ఆధారపడే పరిమితులను తెలుపుతుంది. [సబ్‌కోర్ 8-F §3 వ్యవస్థ ధృవీకరణ రికార్డు](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record), [సబ్‌కోర్ 9-F §3 సంస్థ ధృవీకరణ రికార్డు](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record) ప్రకారం ఉంచుతారు.
-- **శాశ్వత రికార్డు** [ఉపమూలం 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) కోరే 10వ అధ్యాయపు **సహకార శాశ్వత రికార్డు** లేదా **ఉల్లంఘన శాశ్వత రికార్డు** ([స్థానం రికార్డు](definitions/standing.md#defa312-standing-record) చూడండి).
+- **శాశ్వత రికార్డు** [ఉపమూలం 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) కోరే 10వ అధ్యాయపు **సహకార శాశ్వత రికార్డు** లేదా **ఉల్లంఘన శాశ్వత రికార్డు** ([స్థానం రికార్డు](definitions/subcore_03.accountability_standing.md#defa312-standing-record) చూడండి).
 - **ఆమోద మార్పు రికార్డు** ఆమోదకుడి మార్పులోని అర్హత ద్వారాలు, హక్కుల కనీస స్థాయి లెడ్జర్, తాత్కాలిక అధికారపు ప్రకటిత నిరంతర రికార్డు. ఆమోదకుడు [అధికరణం XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*దశలవారీ స్వీకరణ, హక్కుల కనీస స్థాయి కొనసాగింపు*) ప్రకారం ఉంచుతాడు. వేదిక **5.6వ విభాగం** సవాలుపైనే సమీక్షిస్తుంది, నిర్వహించదు.
 
 ఈ రెండు నియమాలు రికార్డు రకాలను వేరు ఉంచుతాయి.

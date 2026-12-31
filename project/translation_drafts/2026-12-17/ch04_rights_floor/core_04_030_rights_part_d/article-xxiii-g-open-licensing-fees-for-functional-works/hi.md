@@ -18,9 +18,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [नवाचार पुरस्कार और बंदीकरण विरोध](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [समतुल्य जीवन इकाइयाँ](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
-- [उचित पारिश्रमिक](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
+- [नवाचार पुरस्कार और बंदीकरण विरोध](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [समतुल्य जीवन इकाइयाँ](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
+- [उचित पारिश्रमिक](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-c)
 
 </details>
 
@@ -28,12 +28,12 @@
 
 *खुले लाइसेंस के चरण में शुल्क आविष्कार से बचाए गए समय या मिले लाभ का उचित वेतन के रूप में आकलन है। उत्पादकता बढ़ाने वाले आविष्कार को अधिक पुरस्कार मिलता है। शुल्क सत्यापित लाभ के अधिकतम आधे तक हो सकता है और उपयोग बढ़ने पर उसका हिस्सा घटता है, पर आविष्कारक स्वेच्छा से कम न करे या माफ न करे तो 1% से नीचे नहीं जाता। यह बाजार की भुगतान इच्छा पर निर्भर नहीं है। अपनाने वाला आधे से कम सीमा रख सकता है। शुल्क लेने पर 1% की न्यूनतम सीमा आविष्कारक की पसंद के अधीन लागू होती है।*
 
-अनुच्छेद XXIII-F के खुले लाइसेंस चरण में शुल्क आविष्कार के सत्यापित संवैधानिक लाभ के अनुपात में होना चाहिए। [एकीकृत आनुपातिक LEQU पैमाना — योगदान और उल्लंघन अक्ष](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) के अनुसार योगदान अक्ष पर इसे [समतुल्य जीवन इकाइयाँ](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) में मापा जाता है।
+अनुच्छेद XXIII-F के खुले लाइसेंस चरण में शुल्क आविष्कार के सत्यापित संवैधानिक लाभ के अनुपात में होना चाहिए। [एकीकृत आनुपातिक LEQU पैमाना — योगदान और उल्लंघन अक्ष](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) के अनुसार योगदान अक्ष पर इसे [समतुल्य जीवन इकाइयाँ](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) में मापा जाता है।
 
 - **समय का उचित वेतन। सत्यापित लाभ को संवेदनशील प्राणियों के समय के रूप में उचित वेतन पर मूल्य देकर शुल्क में बदला जाता है।**
   - उत्पादकता के लाभ में उपयोगकर्ताओं के बचाए गए काम के समय या जोड़े गए उत्पादक समय को गिना जाता है।
   - अन्य लाभों में LEQU माप से प्राप्त समतुल्य जीवनकाल का समय गिना जाता है।
-  - उस समय का मूल्य [उचित पारिश्रमिक](definitions/labor_and_economic_floor.md#defc13-fair-compensation) को पूरा करने वाले वेतन पर लगाया जाता है।
+  - उस समय का मूल्य [उचित पारिश्रमिक](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) को पूरा करने वाले वेतन पर लगाया जाता है।
 
   आविष्कार जितना सत्यापित रूप से उत्पादकता या कल्याण बढ़ाता है, पुरस्कार उतना ही अधिक होता है।
 

@@ -15,4 +15,4 @@
 - 保管者身份；以及
 - 以足以证明来源及适用范围的形式关联采纳文件。
 
-采纳链中的采纳记录和上述所需保管记录均为[必要记录](definitions/forums_and_routing.md#defa24-essential-record)。每项均须在不同地区至少三个独立地点设有离线实体备份，由不同保管者持有。
+采纳链中的采纳记录和上述所需保管记录均为[必要记录](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)。每项均须在不同地区至少三个独立地点设有离线实体备份，由不同保管者持有。

@@ -14,7 +14,7 @@
 - उत्तरवर्ती: शासन सहभागिता और स्थिति इन में
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status); मूलभूत संवैधानिक चयन और हितधारक तंत्र इन में
-  - [Chapter Three — Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) और संबंधित
+  - [Chapter Three — Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) और संबंधित
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) की प्रविष्टियाँ प्रवर्तक पाठ के मार्ग के रूप में;
   - **अध्याय चौदह** (*संविधान-विरोधी कदाचार*) में पात्र **उल्लंघन अक्ष के स्थान 7, 8 या 9** के निष्कर्षों पर **अंतिम संविधान-विरोधी कदाचार निर्धारण (ACMD)** तथा इस उपखंड के **संविधान-विरोधी कदाचार — प्रतिपूर्ति पूर्वशर्त** से जुड़े उचित प्रक्रिया संरक्षण।
 - साथ पढ़ें:

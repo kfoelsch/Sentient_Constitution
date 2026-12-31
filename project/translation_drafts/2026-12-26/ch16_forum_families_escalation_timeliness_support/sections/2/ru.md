@@ -16,10 +16,10 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): элементы, поддерживаемые этой главой:
-    - [Участие](definitions/apex_participation_leg.md#participation): чувствующий субъект может обратиться на форум с нужной экспертизой;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): сложные вопросы передаются форуму, обязанному на них ответить;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): поддержка и передача дел сохраняют честность и способность форумов действовать;
-    - [Своевременность](definitions/apex_timeliness_leg.md#timeliness): сроки обеспечивают своевременность решений;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): чувствующий субъект может обратиться на форум с нужной экспертизой;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): сложные вопросы передаются форуму, обязанному на них ответить;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): поддержка и передача дел сохраняют честность и способность форумов действовать;
+    - [Своевременность](definitions/subcore_03.apex_timeliness_leg.md#timeliness): сроки обеспечивают своевременность решений;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит глава:
     - [Благополучие](core_00.000_preamble.md#flourishing): чувствующие субъекты получают решения, на которые могут положиться;
     - [Преемственность](core_00.000_preamble.md#continuity): форумы сохраняют способность действовать при изменении нагрузки и вопросов;

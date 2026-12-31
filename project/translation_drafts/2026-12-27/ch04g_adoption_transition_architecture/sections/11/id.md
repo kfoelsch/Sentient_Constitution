@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Hulu: [Pasal XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adopsi Bertahap dan Kesinambungan Standar Minimum Hak*), [Pasal XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Kewajiban Menahan Diri, Kewajiban Penyampaian, dan Kesiapan Penegakan*), dan [Pasal XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Jalur Keluar saat Gagal, Penetapan Ulang Acuan, dan Keterlacakan*).
-- Baca bersama: [Catatan Transisi Adopsi](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) dan [Kriteria Gerbang Transisi Adopsi](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- Baca bersama: [Catatan Transisi Adopsi](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) dan [Kriteria Gerbang Transisi Adopsi](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 

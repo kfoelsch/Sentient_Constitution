@@ -25,7 +25,7 @@
 **根拠:**
 
 - 前文:
-  - [憲法上の四要素](core_00.000_preamble.md#constitutional-tetrad): [説明責任](definitions/apex_accountability_leg.md#accountability) および [監督](definitions/apex_oversight_leg.md#oversight), 拘束力ある対外約束が公に検証可能であり続けるため;
+  - [憲法上の四要素](core_00.000_preamble.md#constitutional-tetrad): [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability) および [監督](definitions/subcore_03.apex_oversight_leg.md#oversight), 拘束力ある対外約束が公に検証可能であり続けるため;
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims): [繁栄](core_00.000_preamble.md#flourishing) および [継続性](core_00.000_preamble.md#continuity), 国境や政権交代を越えて有感存在が保護と移動の権利を保つため;
 - 第2章の原則:
   - [職務の分離](core_02.050_governance_incentive_application.md#173-separation-of-duties);

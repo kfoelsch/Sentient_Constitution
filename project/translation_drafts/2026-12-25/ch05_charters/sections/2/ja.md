@@ -15,9 +15,9 @@
 
 - 前文:
   - [憲法上の四つの義務](core_00.000_preamble.md#constitutional-tetrad):
-    - [参加](definitions/apex_participation_leg.md#participation): 影響を受ける存在は依拠する前に限界を読める。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): 各役割には責任を負う明示された役職者がいる。
-    - [監督](definitions/apex_oversight_leg.md#oversight): 審査者は実際の行為と約束を比較できる。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation): 影響を受ける存在は依拠する前に限界を読める。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): 各役割には責任を負う明示された役職者がいる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): 審査者は実際の行為と約束を比較できる。
   - [二つの憲法目的](core_00.000_preamble.md#two-constitutional-aims):
     - [繁栄](core_00.000_preamble.md#flourishing): 存在は公開された限界を守るシステムや機関に依拠できる。
     - [継続性](core_00.000_preamble.md#continuity): 書かれた限界は成長するシステムや機関をその範囲内に保つ。

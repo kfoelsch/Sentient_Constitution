@@ -48,4 +48,4 @@
 - কোনো সংস্থা বিলুপ্ত হবে কি না বা তার বিরুদ্ধে পরিণতি নির্ধারণ, যা সংশ্লিষ্ট ফোরামের বিষয়; এবং
 - [ষোড়শ অধ্যায় §7 উত্তরণ রেখা, সক্ষমতা ও জরুরি উত্তরাধিকার](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) নির্ধারিত জরুরি প্যানেলের ক্ষমতা।
 
-**অর্থায়ন চক্র:** চক্রে গণনা করা সব সময়সীমায় [ঊনবিংশ অধ্যায় §8 সরকারি কার্যের ধারাবাহিকতা ও হস্তান্তর](core_18.000_governance.md#8-continuity-of-public-functions-and-handover)-এর এক বছরের [অর্থায়ন চক্র](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) ব্যবহৃত হয়।
+**অর্থায়ন চক্র:** চক্রে গণনা করা সব সময়সীমায় [ঊনবিংশ অধ্যায় §8 সরকারি কার্যের ধারাবাহিকতা ও হস্তান্তর](core_18.000_governance.md#8-continuity-of-public-functions-and-handover)-এর এক বছরের [অর্থায়ন চক্র](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) ব্যবহৃত হয়।

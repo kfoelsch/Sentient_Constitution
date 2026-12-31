@@ -7,4 +7,4 @@
 
 #### 6.6 نگهداری سوابق احراز صلاحیت
 
-آنچه نقشه باید بگوید به نوع [سابقهٔ ردپا](definitions/standing.md#defa312-standing-record) بستگی دارد، چون دو نوع سابقه با تعارض منافع متفاوت روبه‌رو هستند (../../10-B §7 نگهداری سابقه و اختیار گشودن آن، *دو نوع سابقهٔ ردپا بر پایهٔ موضوع*). فصل یازدهم الزام چهار جایگاه را بر خود سوابق ردپا اعمال می‌کند. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)
+آنچه نقشه باید بگوید به نوع [سابقهٔ ردپا](definitions/subcore_03.accountability_standing.md#defa312-standing-record) بستگی دارد، چون دو نوع سابقه با تعارض منافع متفاوت روبه‌رو هستند (../../10-B §7 نگهداری سابقه و اختیار گشودن آن، *دو نوع سابقهٔ ردپا بر پایهٔ موضوع*). فصل یازدهم الزام چهار جایگاه را بر خود سوابق ردپا اعمال می‌کند. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)

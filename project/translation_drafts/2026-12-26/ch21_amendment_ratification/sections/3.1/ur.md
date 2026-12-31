@@ -12,17 +12,17 @@
 
 - سابقہ حوالے: [§1](#1-purpose-role-and-scope) *مقصد*.
 - بعد کے حوالے: [§3.2](#32-proposal-hearing-and-comment-window) تجویز، سماعت اور تبصرے کی مدت.
-- ساتھ پڑھیں: [باب سوم *مجموعۂ متون*](definitions/corpus_and_authority.md#defi13-corpus) اور [*ذیلی متن*](definitions/corpus_and_authority.md#subcore).
+- ساتھ پڑھیں: [باب سوم *مجموعۂ متون*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) اور [*ذیلی متن*](definitions/subcore_03.integrative_corpus_and_authority.md#subcore).
 </details>
 
 <br>
 
 *سادہ الفاظ میں: ایک طریقہ بنیادی فائلوں، ذیلی متن اور نفاذی متن میں ترمیم کرتا ہے۔ نفاذی ترمیم کے ذریعے بنیادی متن کو چھپ کر نہیں بدلا جا سکتا۔*
 
-یہ طریقہ آئین کی ہر سطح اور اس کے [مجموعۂ متون](definitions/corpus_and_authority.md#defi13-corpus) میں ترمیم کرتا ہے:
+یہ طریقہ آئین کی ہر سطح اور اس کے [مجموعۂ متون](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) میں ترمیم کرتا ہے:
 
 - **بنیادی فائلیں:** بنیادی متن میں تبدیلی اس آئین کی ترمیم ہے۔
-- **ذیلی متن کی فائلیں:** [ذیلی حصہ](definitions/corpus_and_authority.md#subcore) کی فائل میں تبدیلی اس آئین کی ترمیم ہے۔
+- **ذیلی متن کی فائلیں:** [ذیلی حصہ](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) کی فائل میں تبدیلی اس آئین کی ترمیم ہے۔
 - **نفاذی متن:** مجموعۂ متون میں درج نفاذی فائل کی ترمیم اسی طریقے سے ہوتی ہے۔
 
 ایسی ہر تبدیلی پورے باب کی پابند ہے، جس میں حقوق پر اثر کی صورت میں **دفعہ 4** کی کڑی جانچ شامل ہے۔ نفاذی متن کی تدوین سے بنیادی یا ذیلی متن نہیں بدلا جا سکتا۔

@@ -20,9 +20,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
 
-- [लेखापरीक्षणक्षमता](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [अवलंबित्व](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [प्रणाली सीमा अखंडता](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [O](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [M](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [A](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [C](definitions/systems_institutions_charters.md#system-boundary-integrity-c)
+- [लेखापरीक्षणक्षमता](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [अवलंबित्व](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [प्रणाली सीमा अखंडता](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-boundary-integrity-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-boundary-integrity-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-boundary-integrity-c)
 
 </details>
 
@@ -43,4 +43,4 @@
   - **[CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*समजण्यायोग्यता आणि जटिलता व्यवस्थापन*) — *समजण्यायोग्यता आणि जटिलता व्यवस्थापन***;
   - स्वीकारलेल्या सादरीकरण आणि स्थापत्य अंमलबजावणी आवश्यकता.
 
-  CS-4.315 (*समजण्यायोग्यता आणि जटिलता व्यवस्थापन*) आणि समाविष्ट अंमलबजावणी यांत संघर्ष असल्यास, [सर्वाधिक संरक्षणात्मक परिणाम](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) देणारी लागू आवश्यकता प्राधान्याने लागू होईल.
+  CS-4.315 (*समजण्यायोग्यता आणि जटिलता व्यवस्थापन*) आणि समाविष्ट अंमलबजावणी यांत संघर्ष असल्यास, [सर्वाधिक संरक्षणात्मक परिणाम](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) देणारी लागू आवश्यकता प्राधान्याने लागू होईल.

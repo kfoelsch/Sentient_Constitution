@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Ler com</span></strong></summary>
 
-- [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+- [System Alignment Certification](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 
 </details>
 
@@ -28,10 +28,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definições (O · M · A · C)</span></strong></summary>
 
-- [Trustworthiness](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [Trust](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [O](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [M](definitions/safety_resilience_emergency.md#wellbeing-a) · [A](definitions/safety_resilience_emergency.md#wellbeing-a) · [C](definitions/safety_resilience_emergency.md#wellbeing-c)
-- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Trustworthiness](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [Trust](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [Wellbeing](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-c)
+- [Dependency](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
 
 </details>
 
@@ -55,7 +55,7 @@ Sencientes têm direito a interagir com sistemas confiáveis e fidedignos em gra
 
 Duas salvaguardas atuam em conjunto para garantir esse direito: a certificação torna o sistema digno dessa confiança, e os direitos dos sencientes o mantêm honesto.
 
-**A certificação constrói confiança pelo lado do sistema:** quando um sistema importante afeta de forma real a maneira como sencientes dependem dele, aplica-se a [Certificação de Alinhamento do Sistema](definitions/system_certification.md#defc-s81-system-alignment-certification) nos termos do [Capítulo Oito](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation). Ela verifica se sencientes podem confiar:
+**A certificação constrói confiança pelo lado do sistema:** quando um sistema importante afeta de forma real a maneira como sencientes dependem dele, aplica-se a [Certificação de Alinhamento do Sistema](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) nos termos do [Capítulo Oito](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation). Ela verifica se sencientes podem confiar:
 
 - no que o sistema diz que faz;
 - em seus limites e riscos;

@@ -29,7 +29,7 @@ Un verrou se rattache comme suit :
   - récurrence ;
   - négligence ;
   - devoir ;
-  - [devoir de résister](definitions/capture_and_resistance.md#defa-i2-duty-to-resist) ; ou
+  - [devoir de résister](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist) ; ou
   - évasion.
 - **Ce que le caractère peut faire :**
   - Il peut façonner la portée, l’examen, les garanties et le réexamen, mais seulement s’il est vérifié séparément.

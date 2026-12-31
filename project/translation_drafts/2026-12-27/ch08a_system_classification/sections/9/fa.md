@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- بالادست: [اهمیت خاص حوزه](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)؛ [فصل پنجم §3 چه زمانی منشورهای سامانه و نهاد لازم‌اند](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- بالادست: [اهمیت خاص حوزه](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)؛ [فصل پنجم §3 چه زمانی منشورهای سامانه و نهاد لازم‌اند](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - همراه با این بخوانید: [CS-8.305 §7.4 اعتراض به سابقه رده‌بندی سامانه](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record)؛ [زیرمجموعه 9-F §5 به چالش کشیدن گواهی](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
 
 </details>

@@ -50,8 +50,8 @@
 - **บังคับใช้และคุ้มครอง:**
   - การบังคับใช้ทางแพ่ง;
   - การคุ้มครอง;
-  - [การรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [การรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **เยียวยา ล็อก และที่คล้ายกัน:**
-  - การแสวงหา ให้ หรือบังคับการเยียวยา ([ระบบเยียวยา](definitions/accountability_and_redress.md#remedy-system));
-  - การแนบหรือบังคับใช้ [การล็อกสถานะ](definitions/standing.md#defa311-standing-lock); หรือ
+  - การแสวงหา ให้ หรือบังคับการเยียวยา ([ระบบเยียวยา](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - การแนบหรือบังคับใช้ [การล็อกสถานะ](definitions/subcore_03.accountability_standing.md#defa311-standing-lock); หรือ
   - การดำเนินการเพื่อความรับผิดที่เทียบเคียงได้

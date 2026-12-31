@@ -7,7 +7,7 @@
 
 #### 6.1 图必须说明的事项
 
-凡实施实质约束行为的L类或以上采纳者，都须维护一份已公布、可审计且可质疑的[章程角色图](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)，列明：
+凡实施实质约束行为的L类或以上采纳者，都须维护一份已公布、可审计且可质疑的[章程角色图](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)，列明：
 
 - 哪条流程、哪个办公室、哪个角色或哪个程序承载每个席位；
 - 该配置适用的行为和范围；

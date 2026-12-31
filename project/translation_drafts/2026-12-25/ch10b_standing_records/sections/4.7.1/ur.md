@@ -9,5 +9,5 @@
 
 ##### 4.7.1 فورم مقدمے کا ریکارڈ
 
-کھلے تنازعے پر فورم کی اپنی فائل [**فورم مقدمے کا ریکارڈ**](definitions/forums_and_routing.md#defa25-forum-case-record) ہے جس کی تعریف [سولہواں باب §5 فورم مقدمات: اندراج، نشستیں، ریکارڈ اور اعتراضات](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) میں ہے۔ یہ **حیثیتی ریکارڈ نہیں**۔
+کھلے تنازعے پر فورم کی اپنی فائل [**فورم مقدمے کا ریکارڈ**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) ہے جس کی تعریف [سولہواں باب §5 فورم مقدمات: اندراج، نشستیں، ریکارڈ اور اعتراضات](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) میں ہے۔ یہ **حیثیتی ریکارڈ نہیں**۔
 

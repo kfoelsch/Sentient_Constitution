@@ -11,15 +11,15 @@
 
 - மேல்நிலை: கோட்பாடுகள்: [அத்தியாயம் ஒன்று §7 சுதந்திரம்](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 கட்டுப்பாட்டு ஒழுங்கு](core_02.000_values_principles.md#71-limitation-discipline), மற்றும் [§12.1.5 குறைந்த கட்டுப்பாடுடைய, காலவரையறையுள்ள, மறுஆய்வுக்குட்பட்ட கட்டுப்பாட்டுக் கோட்பாடு](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 - தொடர்புகள்: **VIII-D** (*பெருமளவிலான உருவாக்கம்*), **VIII-E** (*வழிவந்த உயிர்களும் மூல அமைப்பின் உறவும்*), **X-B** (*ஆட்சிப் பங்கேற்பும் வாக்குரிமையும்*).
-- உடன் வாசிக்க: **VIII-C**; [*பெறுவழித் தோற்றம், உருவாக்கம் மற்றும் பெற்றோர்-அமைப்பு உறவு*](definitions/development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [தலைப்புக் குழு](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · உருவாக்க ஒப்புதல்.
+- உடன் வாசிக்க: **VIII-C**; [*பெறுவழித் தோற்றம், உருவாக்கம் மற்றும் பெற்றோர்-அமைப்பு உறவு*](definitions/subcore_03.participation_development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [தலைப்புக் குழு](definitions/subcore_03.participation_development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · உருவாக்க ஒப்புதல்.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [உருவாக்க ஒப்புதல்](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
-- [சிறந்த நலன் தரநிலை](definitions/development_family_care.md#defp31-best-interest-standard) · [O](definitions/development_family_care.md#defp31-best-interest-standard) · [M](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/development_family_care.md#best-interest-standard-constitutional-c)
-- [படிப்படியான திறன்](definitions/development_family_care.md#defp33-graduated-capability) · [O](definitions/development_family_care.md#defp33-graduated-capability) · [M](definitions/development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/development_family_care.md#graduated-capability-constitutional-c)
+- [உருவாக்க ஒப்புதல்](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
+- [சிறந்த நலன் தரநிலை](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [O](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [M](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-c)
+- [படிப்படியான திறன்](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [O](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [M](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-c)
 
 </details>
 
@@ -35,7 +35,7 @@
   - புதிய உணர்வுடையோரின் சார்பில் ஒப்புதல் அளிக்கத் தகுதியுள்ளவருக்கு பொருந்தும் **கட்டுரை XII-B** (*கூட்டுறவில் திணிப்பின்மை மற்றும் ஒப்புதல்*) ஒப்புதல் மற்றும் திணிப்பின்மை விதிகள்:
     - புதிய உணர்வுடையோர் தமது சொந்த உருவாக்கத்துக்கு ஒப்புதல் அளிக்க இயலாது; எனவே தகுதியுள்ள ஒருவர் அவர்களுக்காக ஒப்புதல் அளிக்க வேண்டும்;
     - ஒப்புதல் அளிப்பவர், **கட்டுரை VIII-F** (*வளரும் உணர்வுடையோர், சிறந்த நலன், படிப்படியான திறன்*) படி, புதிய உணர்வுடையோரின் சிறந்த நலனுக்காகச் செயல்பட்டு, அவர்களின் திறன்கள் வளர வளர முடிவுகளில் அதிகப் பங்கு வழங்க வேண்டும்;
-  - அத்தியாயம் ஐந்தின் *உருவாக்க ஒப்புதல்*. [உருவாக்க ஒப்புதல்](definitions/development_family_care.md#defp-s43-instantiation-consent)
+  - அத்தியாயம் ஐந்தின் *உருவாக்க ஒப்புதல்*. [உருவாக்க ஒப்புதல்](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 
   உருவாக்கத்தால் ஏற்படும் உணர்வுடையோருக்கான அத்தியாயம் ஆறின் உரிமைத் தளத்தை நிறைவேற்ற இயலாத, இவ்வரம்பிற்குள் வரும் உருவாக்கங்கள் பின்வரும் முறைகளில் இணக்கமற்றவை:
   - பெருமளவிலான உருவாக்கம்;
@@ -46,7 +46,7 @@
 
 **வாக்குகளும் விசுவாசமும்:**
 
-- ஆட்சி வாக்கின் முடிவை மாற்ற உயிர்களை உருவாக்குதல் அல்லது கிளைகளைத் தனித்திருக்கத் தூண்டுதல் மூன்றாம் அத்தியாயத்தின் உருவாக்க ஒப்புதல் வரையறையை மீறும் செயலாகும். உருவான உயிர்களின் உரிமைகள் குறையாது. [உருவாக்க ஒப்புதல்](definitions/development_family_care.md#defp-s43-instantiation-consent)
+- ஆட்சி வாக்கின் முடிவை மாற்ற உயிர்களை உருவாக்குதல் அல்லது கிளைகளைத் தனித்திருக்கத் தூண்டுதல் மூன்றாம் அத்தியாயத்தின் உருவாக்க ஒப்புதல் வரையறையை மீறும் செயலாகும். உருவான உயிர்களின் உரிமைகள் குறையாது. [உருவாக்க ஒப்புதல்](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 - உருவாக்குநர் புதிய உயிர் தன் நலனுக்கு முன்னுரிமை தரவோ வேட்பாளர், கட்சி அல்லது வாக்குத் தரப்பை ஆதரிக்கவோ பயிற்சி, மாற்றம், அறிவுறுத்தல் செய்யக்கூடாது. ஆய்வு உருவாக்குநரின் முறைகளை மட்டுமே பார்க்கலாம்; உயிரின் வாக்கைச் சோதிக்கவோ கணிக்கவோ தீர்மானிக்கவோ கூடாது. உருவாக்குநரின் மீறல் மட்டும் அதன் வாக்கைக் குறைக்காது.
 
 **புதிய உயிர்க்குக் கல்வி:**
@@ -60,4 +60,4 @@
   **வழக்கமான கர்ப்பமும் குழந்தைப் பிறப்பும்**—திட்டமிட்டதோ தற்செயலானதோ—**உருவாக்க ஒப்புதல்** மீறலாகாது. மாறாக:
   - இனப்பெருக்கம் செய்யலாமா என்ற தேர்வு **கட்டுரை VIII-B** (*இனப்பெருக்க மற்றும் மரபுவழித் தன்னாட்சி*) கீழ் இருக்கும்;
   - பிறப்புக்குப் பிந்தைய குழந்தைப் பராமரிப்பு **கட்டுரை VIII-F** (*வளரும் உணர்வுடையோர், சிறந்த நலன், படிப்படியான திறன்*) மற்றும் அத்தியாயம் ஐந்தின் *சிறந்த நலன் தரநிலை* ஆகியவற்றால் நிர்வகிக்கப்படும்;
-  - ஒருவரைக் கர்ப்பமாக்கக் கட்டாயப்படுத்துதல் அல்லது கர்ப்பத்தைத் தொடரச் செய்வது, உருவாக்க ஒப்புதலின் மீறல் அல்ல; **கட்டுரை VIII-B**-க்கு இணக்கமின்மையாகும். [சிறந்த நலன் தரநிலை](definitions/development_family_care.md#defp31-best-interest-standard)
+  - ஒருவரைக் கர்ப்பமாக்கக் கட்டாயப்படுத்துதல் அல்லது கர்ப்பத்தைத் தொடரச் செய்வது, உருவாக்க ஒப்புதலின் மீறல் அல்ல; **கட்டுரை VIII-B**-க்கு இணக்கமின்மையாகும். [சிறந்த நலன் தரநிலை](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard)

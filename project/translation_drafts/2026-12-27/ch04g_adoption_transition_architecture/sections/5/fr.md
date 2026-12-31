@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Source: [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Obligations de retenue, de prestation et préparation à l’application*) et [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, seuils de compétence et admissibilité aux parcours conditionnels*).
-- À lire avec: [Seuil de compétence](definitions/standing.md#defa32-competency-bar) et [Validation de compétence](definitions/standing.md#defa33-competency-clearance).
+- À lire avec: [Seuil de compétence](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) et [Validation de compétence](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance).
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *En termes simples : une société compte déjà des médecins, juges, ingénieurs, auditeurs, médiateurs et responsables de la sécurité, ainsi que des êtres sensibles capables qui n’ont jamais détenu de diplômes humains hérités. Axe 2 (Associer et adapter les qualifications aux rôles constitutionnels) associe les qualifications existantes aux rôles constitutionnels, comble les lacunes par de courts modules de mise à niveau et des validations provisoires limitées dans le temps, et ouvre des voies d’équivalence équitables pour éviter la paralysie de la société et l’exclusion par les anciens corps professionnels.*
 
-**Axe 2** (*Associer et adapter les qualifications aux rôles constitutionnels*) résout le blocage des effectifs de **Axe 3** (*Créer des institutions publiques constitutionnelles*), **Axe 4** (*Assurer la transition des institutions et systèmes hérités*) et **Axe 5** (*Aligner les nouvelles institutions et les nouveaux systèmes dès le premier jour*) sans abaisser les normes de [Seuil de compétence](definitions/standing.md#defa32-competency-bar) selon [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, seuils de compétence et admissibilité aux parcours conditionnels*).
+**Axe 2** (*Associer et adapter les qualifications aux rôles constitutionnels*) résout le blocage des effectifs de **Axe 3** (*Créer des institutions publiques constitutionnelles*), **Axe 4** (*Assurer la transition des institutions et systèmes hérités*) et **Axe 5** (*Aligner les nouvelles institutions et les nouveaux systèmes dès le premier jour*) sans abaisser les normes de [Seuil de compétence](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) selon [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, seuils de compétence et admissibilité aux parcours conditionnels*).

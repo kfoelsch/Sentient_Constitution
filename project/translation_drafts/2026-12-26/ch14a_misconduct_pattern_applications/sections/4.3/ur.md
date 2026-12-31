@@ -22,11 +22,11 @@
   - موضوع کی رہنمائی (ساتھ پڑھنا لازم): [باب دوازدہم §4.5 خصوصی پابندیاں](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*اعتراض کے راستے یا معلوماتی دائرے کو بھرنے کے لیے سوال 3 کے مشروط راستے کے تالے کی رہنمائی، صرف عمومی تالے*).
   - ساتھ پڑھیں:
     - **معلوماتی دائرہ اور سالمیت:**
-      - [معلوماتی دائرہ](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [علمی سالمیت](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [معلوماتی دائرہ](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [علمی سالمیت](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **سچ، شفافیت اور تعریفیں:**
-      - [سچ (آئینی قید)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), اور
-      - [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) in
+      - [سچ (آئینی قید)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), اور
+      - [شفافیت](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) in
       - **باب سوم**.
 - **حقوق اور نفاذ کا سیاق:**
   - حقوق اور تصدیق: **باب چہارم** میں [آرٹیکل XI-B: عام اظہار](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) اور [آرٹیکل XVIII: آڈٹ، شفافیت اور آزاد تصدیق](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)۔ یہ تعین کا جائزہ منتقل کیے بغیر حقوق کی کم از کم حد اور تصدیق کا نظم فراہم کرتے ہیں۔
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
 
-- [علمی سالمیت](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [معلوماتی دائرہ](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [سچ (آئینی قید)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [علمی سالمیت](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [معلوماتی دائرہ](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [سچ (آئینی قید)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [شفافیت](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 یہ طرز عمل صرف تب دائرے میں ہے جب اس کا درج ذیل میں سے کوئی اہم اثر ہو۔
 
 - **سالمیت اور وضاحت:**
-  - [**علمی سالمیت**](definitions/truth_and_publication.md#defo21-epistemic-integrity) یا [**سچائی**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) کی حالتوں کو گھٹانا۔
+  - [**علمی سالمیت**](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) یا [**سچائی**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) کی حالتوں کو گھٹانا۔
   - فیصلے سے متعلق وضاحت کو کثرت یا ابہام میں دبانا۔
 - **اعتراض اور اصلاح:**
   - آبادی کے پیمانے پر اہم دعووں کی عملی اعتراض پذیری ناکام کرنا۔
@@ -83,7 +83,7 @@
 - **بے جا مواد، بھرمار اور متبادل:**
   - انسانی اعتدال، حقائق کی جانچ یا آڈٹ کی صلاحیت ختم کرنے کے لیے بنائی گئی مصنوعی گفتگو یا بے جا مواد۔
   - حکمرانی کی اطلاع، آئینی اشاعت یا حقوق کی کم از کم حد کے پیغامات کے چینل بھر دینا۔
-  - فیصلے سے متعلق وضاحت کی جگہ کثرت، انداز یا توجہ کھینچنا رکھ کر [**شفافیت**](definitions/transparency_and_audit.md#defo17-transparency) کی ذمہ داریوں کو اہم طور پر ناکام کرنا۔
+  - فیصلے سے متعلق وضاحت کی جگہ کثرت، انداز یا توجہ کھینچنا رکھ کر [**شفافیت**](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) کی ذمہ داریوں کو اہم طور پر ناکام کرنا۔
 
 **استثنا۔** یہ ذیلی حصہ درج ذیل کو معلوماتی دائرے کی بھرمار **نہیں** سمجھتا۔
 

@@ -34,8 +34,8 @@
   - [On Dokuzuncu Bölüm](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) ortak değişimin meşruiyet bağlamı.
 - Alt bölümler: [§§ 3–12](#3-amendment-procedure-requirements) değişiklik usulü, usul ve muhafaza geçerliliği testleri (Testler 2–4) ve onaylama.
 - Sonraki bağlantılar:
-  - Benimseme belgeleri ve sürümün muhafazası, Bölüm Üç'teki [*Külliyat*](definitions/corpus_and_authority.md#defi13-corpus) tanımına bağlıdır.
-  - [Külliyat ve Yetki Hiyerarşisi](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) ilgili yetki kümesini tanımlar (Def.I1).
+  - Benimseme belgeleri ve sürümün muhafazası, Bölüm Üç'teki [*Külliyat*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) tanımına bağlıdır.
+  - [Külliyat ve Yetki Hiyerarşisi](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) ilgili yetki kümesini tanımlar (Def.I1).
   - Geçersizliğin giderilmesi ilgili uygulama katmanlarıyla bağlantılıdır.
 - Birlikte okuyun: [Alt Çekirdekler 3-A ile 3-C](subcore_03.010_definition_structure.md) Usul Testi 2 ve §3'te kullanılan yayımlama, ispat yükü ve izlenebilirlik koşulları.
 </details>

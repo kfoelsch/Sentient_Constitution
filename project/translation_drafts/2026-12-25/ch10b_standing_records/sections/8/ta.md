@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*குறைந்தபட்ச உள்ளடக்கம்; மதிப்பாய்வு நிலை*);
     - [§6.4](#64-versioning) (*பதிப்பாக்கம்*);
   - **சான்றுகள்:**
-    - [சான்றுப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*சான்றுக்கான காவல் சங்கிலி*).
+    - [சான்றுப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*சான்றுக்கான காவல் சங்கிலி*).
 - நான்மத்தின் உறுப்பு(கள்): **பொறுப்புக்கூறல்** (ஒவ்வொரு பதிவுக்கும் பெயரிடப்பட்ட செயற்பாட்டாளர் பதிலளிக்கிறார்); **மேற்பார்வை** (எந்தத் தரப்பும் தன் சொந்தக் கோரிக்கையைச் சரிபார்க்காது). முதன்மை நோக்கம்(கள்): **செழிப்பு** மற்றும் **தொடர்ச்சி**.
 - இதனுடன் படிக்கவும்:
   - **சான்றுகளும் நன்னம்பிக்கையும்:**
     - [துணைப்பிரிவு 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*பதிவாளர் மற்றும் தரப்புக் கூற்றுகளுக்குச் சரிபார்ப்பு இடம் பயன்படுத்தும் சான்றுத் தரம்*)
-    - [நல்ல நம்பிக்கை](definitions/truth_and_publication.md#defa-i4-good-faith) (*வெளிப்படைத்தன்மைக்கான முன்னூகம்; துல்லியத்திற்கானதல்ல*);
+    - [நல்ல நம்பிக்கை](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*வெளிப்படைத்தன்மைக்கான முன்னூகம்; துல்லியத்திற்கானதல்ல*);
   - **முறையீடு:**
-    - [சவால் செய்யக்கூடிய தன்மை](definitions/accountability_and_redress.md#defa-s17-contestability) மற்றும்
+    - [சவால் செய்யக்கூடிய தன்மை](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) மற்றும்
     - [உறுப்புரை XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*பதிவில் எழுப்பிய முறையீடு எந்தத் தாக்கலுக்கும் முன் பதிவு செய்யப்பட்டு அனுப்பப்படும்*)
     - [பதினைந்தாம் அத்தியாயம் §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*மன்றத்தை அடைந்த பதிவுகளின் முறையீடுகள்*)
   - **காலமும் பிரதிகளும்:**

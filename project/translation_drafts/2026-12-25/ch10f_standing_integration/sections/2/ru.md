@@ -26,8 +26,8 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): составляющие, за которые отвечает файл:
-    - [Подотчётность](definitions/apex_accountability_leg.md#accountability): последствия измерения справедливы, упорядочены и прослеживаются до него;
-    - [Своевременность](definitions/apex_timeliness_leg.md#timeliness): последствия следуют в установленном порядке без неопределённой задержки;
+    - [Подотчётность](definitions/subcore_03.apex_accountability_leg.md#accountability): последствия измерения справедливы, упорядочены и прослеживаются до него;
+    - [Своевременность](definitions/subcore_03.apex_timeliness_leg.md#timeliness): последствия следуют в установленном порядке без неопределённой задержки;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит файл:
     - [Процветание](core_00.000_preamble.md#flourishing): помощь и вред раздельны, чтобы заслуги не скрывали вред;
     - [Непрерывность](core_00.000_preamble.md#continuity): предсказуемый порядок предотвращает дрейф статуса со временем;

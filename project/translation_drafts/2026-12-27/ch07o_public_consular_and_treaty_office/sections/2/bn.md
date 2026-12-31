@@ -25,7 +25,7 @@
 **ভিত্তি:**
 
 - প্রস্তাবনা:
-  - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): [জবাবদিহি](definitions/apex_accountability_leg.md#accountability) ও [তদারকি](definitions/apex_oversight_leg.md#oversight), কারণ বাধ্যতামূলক বহিঃঅঙ্গীকার প্রকাশ্য ও যাচাইযোগ্য থাকে;
+  - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability) ও [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight), কারণ বাধ্যতামূলক বহিঃঅঙ্গীকার প্রকাশ্য ও যাচাইযোগ্য থাকে;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): [সমৃদ্ধি](core_00.000_preamble.md#flourishing) ও [ধারাবাহিকতা](core_00.000_preamble.md#continuity), কারণ সীমান্ত ও সরকার পরিবর্তন পেরিয়েও অনুভূতিসম্পন্ন সত্তারা সুরক্ষা ও চলাচলের অধিকার রাখেন;
 - দ্বিতীয় অধ্যায়ের নীতি:
   - [কর্তব্যের পৃথকীকরণ](core_02.050_governance_incentive_application.md#173-separation-of-duties);

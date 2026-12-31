@@ -23,7 +23,7 @@ Geçerlilik şüpheliyken [Bölüm Yirmi](core_19.000_non_regression.md#chapter-
 
 - yüksek düzeyde inceleme;
 - maddi olarak gerekliyse geçici askıya alma;
-- [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation) ve
+- [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ve
 - giderimin yayımlanması.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

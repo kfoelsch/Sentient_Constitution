@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживание</span></strong></summary>
 
 - Исходный источник: [Статья XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Поэтапное принятие и непрерывность минимального уровня прав*), [Статья XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Обязанности сдерживания, предоставления и готовность к применению*), and [Статья XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Выходы при сбое, пересмотр базового уровня и прослеживаемость*).
-- Читать вместе с: [§11 Реестр достижения минимального уровня прав](#11-rights-floor-attainment-ledger) and [Запись о сдерживании](definitions/adoption_and_transition.md#defc-i45-restraint-record).
+- Читать вместе с: [§11 Реестр достижения минимального уровня прав](#11-rights-floor-attainment-ledger) and [Запись о сдерживании](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record).
 
 </details>
 

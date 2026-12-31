@@ -7,7 +7,7 @@
 
 ### Pasal XXXII: Evolusi Konstitusional dan Larangan Pengukuhan
 
-<strong><span style="color: #2563eb;">Definisi:</span></strong> [Tata kelola](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">Definisi:</span></strong> [Tata kelola](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *Secara sederhana: **Pasal XXXII** (*Evolusi Konstitusional dan Larangan Pengukuhan*) menetapkan batas agar tata cara kita mengatur diri sendiri tidak dikunci secara permanen. Aturan mengenai siapa yang memutuskan, cara sentien berpartisipasi, pembobotan suara, dan aliran dana harus terus membuktikan bahwa aturan tersebut tetap melayani Konstitusi — aturan itu tidak boleh dibekukan hanya karena sudah lama, akrab, atau nyaman bagi mereka yang sedang berkuasa. Ketika Konstitusi itu sendiri berkembang, perubahan harus berlangsung terbuka dengan alasan yang dinyatakan — bukan melalui jalan pintas keadaan darurat atau siasat penerapan yang tersembunyi. Peninjauan harus dipercepat ketika muncul tanda penguasaan, pengecualian, atau kegagalan.*
 

@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Трассировка</span></strong></summary>
 
-- Вышестоящие связи: [Специфическая для области существенность](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Глава пять §3 Когда требуются уставы систем и институтов](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- Вышестоящие связи: [Специфическая для области существенность](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Глава пять §3 Когда требуются уставы систем и институтов](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - Читать вместе с: [Глава шесть §7 Соразмерное масштабирование и совместное размещение](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -20,7 +20,7 @@
 
 *Проще говоря: малое предприятие ведет свои дела. Конституционные места нужны ему только для действия, пересекающего границу, а многократно применяемая политика учитывается один раз.*
 
-Малое предприятие, которым управляет одно или несколько чувствующих существ, решает свои дела без назначения на конституционные места, кроме случаев пересечения действием границы по [Специфическая для области существенность](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality):
+Малое предприятие, которым управляет одно или несколько чувствующих существ, решает свои дела без назначения на конституционные места, кроме случаев пересечения действием границы по [Специфическая для области существенность](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality):
 
 - **Собственные решения:** они не являются существенно обязывающими актами, если предприятие не может формировать условия рынка, а его контрагенты могут отказаться:
   - что оно производит или продает;

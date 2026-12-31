@@ -9,7 +9,7 @@
 
 #### 1.1 Đối tượng được chứng nhận
 
-Tổ chức từ Lớp L trở lên thuộc phạm vi Chương này; lớp được xác định theo [§3.1 Phân loại thể chế](#31-institution-class). Điều đó bao gồm cả Tổ chức không vận hành Hệ thống nào: Tổ chức không có Hồ sơ Chứng nhận Hệ thống để dẫn chiếu, và lớp được xác định từ tác động của chính Tổ chức. **Danh mục Hệ thống** của Tổ chức là tập hợp các Hệ thống mà Tổ chức vận hành, quản trị có trách nhiệm hoặc kiểm soát trọng yếu ([Danh mục Hệ thống](definitions/efficiency_capacity_dependency.md#defc-i33-portfolio)).
+Tổ chức từ Lớp L trở lên thuộc phạm vi Chương này; lớp được xác định theo [§3.1 Phân loại thể chế](#31-institution-class). Điều đó bao gồm cả Tổ chức không vận hành Hệ thống nào: Tổ chức không có Hồ sơ Chứng nhận Hệ thống để dẫn chiếu, và lớp được xác định từ tác động của chính Tổ chức. **Danh mục Hệ thống** của Tổ chức là tập hợp các Hệ thống mà Tổ chức vận hành, quản trị có trách nhiệm hoặc kiểm soát trọng yếu ([Danh mục Hệ thống](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i33-portfolio)).
 
 - **Theo hạng:**
   - **Hạng A, B, C và L:** quy trình áp dụng, được điều chỉnh theo hạng theo [§3.2 Điều chỉnh theo phân loại](#32-scaling-by-class).

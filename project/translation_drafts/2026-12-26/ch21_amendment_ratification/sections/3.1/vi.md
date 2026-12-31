@@ -12,17 +12,17 @@
 
 - Nguồn: [§1](#1-purpose-role-and-scope) *Mục đích*.
 - Hạ nguồn: [§3.2](#32-proposal-hearing-and-comment-window) đề xuất, điều trần và cửa sổ bình luận.
-- Đọc cùng: [Chương Ba *Bộ văn bản*](definitions/corpus_and_authority.md#defi13-corpus) và [*Phần lõi phụ*](definitions/corpus_and_authority.md#subcore).
+- Đọc cùng: [Chương Ba *Bộ văn bản*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) và [*Phần lõi phụ*](definitions/subcore_03.integrative_corpus_and_authority.md#subcore).
 </details>
 
 <br>
 
 *Nói đơn giản, một thủ tục sửa đổi các tệp lõi, phần lõi phụ và văn bản thực thi. Không thể lén sửa văn bản lõi qua một lần sửa văn bản thực thi.*
 
-Thủ tục này sửa đổi mọi tầng của Hiến pháp và [Bộ văn bản](definitions/corpus_and_authority.md#defi13-corpus):
+Thủ tục này sửa đổi mọi tầng của Hiến pháp và [Bộ văn bản](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus):
 
 - **Tệp lõi:** thay đổi phần lõi là sửa đổi Hiến pháp này.
-- **Tệp lõi phụ:** thay đổi tệp [phần lõi phụ](definitions/corpus_and_authority.md#subcore) là sửa đổi Hiến pháp này.
+- **Tệp lõi phụ:** thay đổi tệp [phần lõi phụ](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) là sửa đổi Hiến pháp này.
 - **Văn bản thực thi:** tệp thực thi được liệt kê trong Bộ văn bản được sửa theo cùng thủ tục.
 
 Mọi thay đổi như vậy phải theo đầy đủ chương này, kể cả rà soát nghiêm ngặt theo **mục 4** khi ảnh hưởng quyền. Không được sửa văn bản lõi hay lõi phụ dưới dạng sửa văn bản thực thi.

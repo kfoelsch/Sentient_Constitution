@@ -19,9 +19,9 @@
   - pay ağırlıklı oy;
   - bağlayıcı paydaş seçimine katılım;
   - paydaş temsil yetkisi; ve
-  - [Paydaş Ağırlığı](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) ve [Bağlayıcı Paydaş Seçimi](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) kapsamında etkilenen sistem, kurum veya sınırlı karar alanındaki benzer katılım yolları.
+  - [Paydaş Ağırlığı](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) ve [Bağlayıcı Paydaş Seçimi](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice) kapsamında etkilenen sistem, kurum veya sınırlı karar alanındaki benzer katılım yolları.
 - **Tek başına kısıtlamaz:**
-  - [Paydaş](definitions/collective_choice_and_association.md#defp-s61-stakeholder) statüsünü veya varlığın maddi olarak etkilendiğinin tanınmasını;
+  - [Paydaş](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) statüsünü veya varlığın maddi olarak etkilendiğinin tanınmasını;
   - [Bölüm On dokuz §6.1 Hak ve uygunluk](core_18.000_governance.md#61-entitlement-and-eligibility) kapsamındaki **yönetişim oylaması** yolunu, **Temel Anayasal Seçimi** veya benzer meşruiyet mekanizmalı bağlayıcı kolektif seçimi;
   - Haklar Tabanı asgarilerini, yaşam için kritik erişimi veya anayasal olarak gerekli denetim, itiraz ve giderim yollarını.
 

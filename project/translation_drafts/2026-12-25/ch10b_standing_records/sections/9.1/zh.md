@@ -21,10 +21,10 @@
 
 **登记员的职责。**
 - 接收系统或机构章程及其角色图和设立检查声明，记录版本与递交日期。任何人均可递交，包括选择公布的 Class P 运营方。
-- 仅依[章 5 §5 系统章程和机构章程必须载明的事项](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)的最低要求检查完整性，确认必备项齐全、每个[Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)均可解析且递交者为治理机关或其代理。
+- 仅依[章 5 §5 系统章程和机构章程必须载明的事项](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)的最低要求检查完整性，确认必备项齐全、每个[Charter Pointer](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer)均可解析且递交者为治理机关或其代理。
 - 出具注明日期的收据，说明齐全或列出缺项。
 - 公开登记备案、版本、修订和审查日期，两类登记员使用同一格式。
-- 接收[章 5 §3.6 系统章程或机构章程缺失时](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)下的请求和内部人依[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)报告的越线事项，均不作判断，转交受理分流机构依 **CF-15.415 §4**（*受理分流机构*）转送。
+- 接收[章 5 §3.6 系统章程或机构章程缺失时](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)下的请求和内部人依[Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)报告的越线事项，均不作判断，转交受理分流机构依 **CF-15.415 §4**（*受理分流机构*）转送。
 
 **登记员不做什么。**
 - 不授予或扣留设立或运营许可。

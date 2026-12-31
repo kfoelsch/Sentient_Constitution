@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [உருவாக்க ஒப்புதல்](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [உருவாக்க ஒப்புதல்](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@
   - பராமரிப்பு, ஆற்றல், கணினி வளம், வீடு, கல்வி உள்ளிட்ட ஒவ்வொருவரின் தேவைக்கேற்ப உரிமைகள் எவ்வாறு நிறைவேற்றப்படும்;
   - உருவாக்குநர் தோல்வியுற்றாலோ விலகினாலோ ஆதரவு எவ்வாறு தொடரும், யாரும் வாழ்வதற்கோ இயங்குவதற்கோ அவரைச் சாராதிருக்கும் வகையில்;
   - மதிப்புகளும் திறன்களும் எவ்வாறு உருவாகும், சுயாதீனமாக யார் பிரதிநிதித்துவம் செய்வார்.
-- ஆய்வாளர்: உருவாக்குநரின் [பொருள்சார் கட்டுப்பாட்டுக் கோடு](definitions/governance_architecture.md#defa-s48-material-control-line) வெளியே இருக்க வேண்டும்; பதினாறாம் அத்தியாயத்தின்படி (தரநிலைகள், வழிமாற்றம், மன்ற வழக்குகள்) வழக்கைக் கேட்கும் மன்றம் அவரை நியமிக்கும். முடிவை அங்கே எதிர்க்கலாம்.
+- ஆய்வாளர்: உருவாக்குநரின் [பொருள்சார் கட்டுப்பாட்டுக் கோடு](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) வெளியே இருக்க வேண்டும்; பதினாறாம் அத்தியாயத்தின்படி (தரநிலைகள், வழிமாற்றம், மன்ற வழக்குகள்) வழக்கைக் கேட்கும் மன்றம் அவரை நியமிக்கும். முடிவை அங்கே எதிர்க்கலாம்.
 - ஆய்வின் வரம்பு: உருவாக்கப்பட்டோரின் உரிமைகள், ஆதரவு, சுதந்திரம் மட்டுமே கருதப்படும்; தகுதியான திட்டத்தை அங்கீகரிக்க வேண்டும். யாருடைய வாக்கையும் கணிக்கவோ கேட்கவோ மதிப்பிடவோ கூடாது; அரசியல் சமநிலைக்காக உருவாக்கத்தைக் கட்டுப்படுத்தவும் கூடாது.

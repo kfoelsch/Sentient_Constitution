@@ -25,9 +25,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলে বহন করা স্তম্ভগুলো:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিটি ফল তার ভিত্তি অবস্থান নথি ও নিয়মের নাম জানায়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): পর্যালোচকেরা বিভ্রাটে হাতে করা ধাপসহ প্রতিটি ধাপ পরীক্ষা করতে পারেন;
-    - [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness): স্থির ধাপগুলো স্বয়ংক্রিয়ভাবে চলে এবং বিভ্রাট সময়সীমা থামায় না;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিটি ফল তার ভিত্তি অবস্থান নথি ও নিয়মের নাম জানায়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): পর্যালোচকেরা বিভ্রাটে হাতে করা ধাপসহ প্রতিটি ধাপ পরীক্ষা করতে পারেন;
+    - [সময়ানুবর্তিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness): স্থির ধাপগুলো স্বয়ংক্রিয়ভাবে চলে এবং বিভ্রাট সময়সীমা থামায় না;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইলের সেবিত দুটি লক্ষ্য:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সত্তা ঠিক কেন শর্তাধীন পথ খোলা বা বন্ধ তা দেখতে পারেন;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): প্রযুক্তি ব্যর্থ হলেও সিদ্ধান্ত একইভাবে চলে;

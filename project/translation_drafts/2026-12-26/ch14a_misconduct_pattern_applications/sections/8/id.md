@@ -34,28 +34,28 @@
 - Pengarahan topik (wajib dibaca bersama): [Bab Dua Belas §4.5 Kunci Khusus](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Pengarahan kunci jalur berpagar Pertanyaan 3 untuk keluarga fakta yang sama — kunci umum; Layanan Forum hanya jika integritas forum terpicu*); [Subinti 10-F §4.4 Urutan Pemrosesan](subcore_10.060_standing_integration.md#44-processing-order) (S10-F §4.4) (*Gerbang Tinjauan Pelanggaran Antikonstitusional*).
 - Baca bersama:
   - **Akuntabilitas dan keberatan:**
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability),
-    - [Kemampuan Mengajukan Keberatan](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [Penghalangan](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [Kemampuan Mengajukan Keberatan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [Penghalangan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **Penguasaan dan audit:**
-    - [Penguasaan Jalur Penyelesaian](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [Kemampuan Audit](definitions/transparency_and_audit.md#defo11-auditability),
+    - [Penguasaan Jalur Penyelesaian](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [Kemampuan Audit](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **Bukti dan ketepatan waktu:**
-    - [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation), dan
-    - [Penyelesaian Tepat Waktu](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), dan
+    - [Penyelesaian Tepat Waktu](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi (O · M · A · C)</span></strong></summary>
 
-- [Akuntabilitas](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Penghalangan](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [Kemampuan Mengajukan Keberatan](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Penguasaan Jalur Penyelesaian](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [Kemampuan Audit](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [Penyelesaian Tepat Waktu](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Penghalangan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [Kemampuan Mengajukan Keberatan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Penguasaan Jalur Penyelesaian](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [Kemampuan Audit](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [Penyelesaian Tepat Waktu](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *Singkatnya: menyerang perangkat yang membuat pertanggungjawaban nyata, seperti bukti, verifikasi, forum, Catatan Kedudukan, jangka pemulihan, atau jalur keberatan, bukan kriteria penetapan ketujuh. Jika dampak terverifikasi sudah berada pada slot atas, penilai tetap menjalankan enam pemeriksaan yang sama. Penghalangan biasa di bawah slot itu tetap dalam alur kedudukan biasa.*
 
-**Penghalangan akuntabilitas** bukan kriteria ACMD tersendiri. Istilah ini menunjuk **perilaku** terverifikasi yang melumpuhkan perangkat pertanggungjawaban, yaitu integritas bukti, verifikasi, proses forum, Catatan Kedudukan, jangka pemulihan, atau jalur keberatan dan ganti rugi. Bedakan dari [Pengambilalihan Jalur Penyelesaian](definitions/capture_and_resistance.md#capture-of-resolution-pathways) yang sering menunjuk kondisi struktural. Bagian ini menilai perilaku yang menghasilkan, mempertahankan, atau memanfaatkan kelumpuhan itu.
+**Penghalangan akuntabilitas** bukan kriteria ACMD tersendiri. Istilah ini menunjuk **perilaku** terverifikasi yang melumpuhkan perangkat pertanggungjawaban, yaitu integritas bukti, verifikasi, proses forum, Catatan Kedudukan, jangka pemulihan, atau jalur keberatan dan ganti rugi. Bedakan dari [Pengambilalihan Jalur Penyelesaian](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) yang sering menunjuk kondisi struktural. Bagian ini menilai perilaku yang menghasilkan, mempertahankan, atau memanfaatkan kelumpuhan itu.
 
 **Diam bukan penghalangan:** penggunaan hak diam oleh makhluk berkesadaran menurut [**Pasal XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Hak untuk Diam*) tidak pernah merupakan penghalangan akuntabilitas. Menghancurkan, menyembunyikan, atau memalsukan catatan dan bukti merupakan penghalangan.
 

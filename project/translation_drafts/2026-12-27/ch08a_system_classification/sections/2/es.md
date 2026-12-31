@@ -26,8 +26,8 @@ Si cada sistema soportara todos los deberes en su totalidad, los sistemas peque�
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los componentes que abarca este archivo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): los deberes más exigentes recaen donde un fallo causaría más daño;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): la clase determina la intensidad de la revisión del sistema;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): los deberes más exigentes recaen donde un fallo causaría más daño;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): la clase determina la intensidad de la revisión del sistema;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines, a los que sirve este archivo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): los seres sintientes reciben más protección donde más dependen;
     - [Continuidad](core_00.000_preamble.md#continuity): los sistemas compartidos críticos reciben el mayor cuidado;

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Chapitre Treize §5.4</span></strong></summary>
 
 - Trace: [Article XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Instances existantes, préservation et exception des récompenses mal alignées*) and [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Biens et systèmes non conformes et incitations à la remise volontaire*).
-- Source: [Remise en conformité des actifs](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- Source: [Remise en conformité des actifs](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

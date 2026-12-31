@@ -22,7 +22,7 @@
 
 **Qui peut être partie.** Toute personne peut être partie à une affaire écologique, pas seulement les systèmes. Un forum de l'environnement doit aussi participer à l'examen de tout système dont l'alignement affecte matériellement l'environnement, comme l'exige [§3.5 Forums d’intégrité](#35-integrity-forums).
 
-**Saisine représentative.** Un représentant publié — communauté affectée, détenteur de continuité autochtone ou gardien désigné — peut ouvrir une affaire dont l'enjeu primaire est [Qualité pour agir des systèmes naturels](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) ou l'intégrité écologique, dans l'intérêt propre du système qui soutient la vie. Cela ne rend pas le système sentient. Le texte de mise en œuvre indiqué couvre la nomination, la récusation et la publication des représentants.
+**Saisine représentative.** Un représentant publié — communauté affectée, détenteur de continuité autochtone ou gardien désigné — peut ouvrir une affaire dont l'enjeu primaire est [Qualité pour agir des systèmes naturels](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i8-natural-systems-standing) ou l'intégrité écologique, dans l'intérêt propre du système qui soutient la vie. Cela ne rend pas le système sentient. Le texte de mise en œuvre indiqué couvre la nomination, la récusation et la publication des représentants.
 
 **Affaires illustratives.** Cette famille inclut les contestations portant sur :
 - références et violations de l'intégrité écologique ou des conditions environnementales préalables ;

@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*Thành lập Diễn đàn, Lập bản đồ Cấu trúc và Cấu trúc Bộ phận*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*bảo đảm liêm chính, hoạt động chống thâu tóm và hỗ trợ ngăn tự xét xử*) phán quyết về sự nhất quán;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*thiết kế thể chế, phân quyền và quản thủ thẩm quyền*) cho nghĩa vụ thể chế và ngôn ngữ phạm vi giám sát được phản ánh trong nhóm thể chế;
-  - [Chương Ba — Tập văn bản](definitions/corpus_and_authority.md#defi13-corpus) (*chỉ định tệp triển khai và điều kiện quản thủ quy tắc thể chế được dẫn nhập*).
+  - [Chương Ba — Tập văn bản](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*chỉ định tệp triển khai và điều kiện quản thủ quy tắc thể chế được dẫn nhập*).
 - Trong §3:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

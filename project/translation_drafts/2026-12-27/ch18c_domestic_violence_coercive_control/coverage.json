@@ -31,110 +31,110 @@
     "subcore": {
       "source_title": "SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL",
       "source_anchor": "subcore-18-c-domestic-violence-and-coercive-control",
-      "source_section_sha256": "3a51ad332d1981c5c7afaf84cdd202761238fdd42bab655fe7988380f520f1f8",
+      "source_section_sha256": "df514341153b559423a5e7fdf8d5eca26aa5a0aaad57f401437f24363aea2903",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ar.md",
-          "draft_sha256": "7490d8b01a76821d91efc254a87a5531ad8d02c9851d0fe34d074efbfc17557f"
+          "draft_sha256": "4ea3f49b0df70599984d5f97b44b0cc66b04cc74087759a1050e5f32b5bbea78"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/bn.md",
-          "draft_sha256": "349420693c79c986b1ab57eccf353c4447b66335ff537ed07eab09d7f99a0a13"
+          "draft_sha256": "3649d53bcac098e404597ded8a2eff8472ad6207dc29c5f388b92d90d00aee8a"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/es.md",
-          "draft_sha256": "9bb5f916802600f1b48b9577e86af404c1f5cd4bb6050ed7d7512791a660673f"
+          "draft_sha256": "c152e11bb1e903e1b09f09fd671da26da6b0d1f5939e20cf2fea460c58bb10de"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/fa.md",
-          "draft_sha256": "767b811792399daea55a61ff7cee773b9aeb97da0e24d0818727d05abaf886ab"
+          "draft_sha256": "b6d06427e507d1b74a34ed6eb5068dbb78b6f7e7611962c3de279b99ef0c9aae"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/fr.md",
-          "draft_sha256": "c12ed6ff69ca9dad71fa55edf8d341cfa7ac223744c20d34534fa1b5972c9e7f"
+          "draft_sha256": "f5bf018b22172923f305f8ee0af88ab52c55d8f4c4d3d56ef237ee41f4ab86fa"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/hi.md",
-          "draft_sha256": "2b92bb2a369774f3bd511efea78871460c74924cc7db16a564483eab5280c2f6"
+          "draft_sha256": "a4e677876d44ebc6394ff280e3e378912a895c3b4c4a04e3759e2e916cc94284"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/id.md",
-          "draft_sha256": "f49fdc7a4c02969d9780095c0b6917779f516d87604606d487e77bfbc68e7db2"
+          "draft_sha256": "cd1457ac38b2819e7a0ae7f5c1f0111df47675bc798754dec612b11d8da600e5"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ja.md",
-          "draft_sha256": "14bff0c9ddbad0fc7b11db46a4508361caf4befff69033804a4de08d1b079ddd"
+          "draft_sha256": "01daa62d8aab9d3451dc42d9b709bd1a4824bb209c263232af1eb928a8be07bf"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ko.md",
-          "draft_sha256": "542ba891170d5b3dc7ec152321ba349ae477bfbd8000eb3aefdd775872030c02"
+          "draft_sha256": "e81126fdf63e4a20d42986c4e74039e0caa69fb279acb9a0cf3c7cce28b88701"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/mr.md",
-          "draft_sha256": "7ad753602e2e3268ce68d9fc2d8989b2cde16667b1a78319dbc1ec748a97090b"
+          "draft_sha256": "43a5b8a17c829372f32aa53544966c64c3c271064de6e40a4d2113905d1f75a1"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/pt.md",
-          "draft_sha256": "91e21a18766e50e39912ebc4897ae5d857feac2832bd2bbc9f56313c1a4b5095"
+          "draft_sha256": "49c205042b27c692130e9bb403d9863889d32f3566de2bebf74fac9093c12dd2"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ru.md",
-          "draft_sha256": "f198120e4cdfce726b27adfa6e9ce54b7ed9befb1216023043ddad71fc9302e5"
+          "draft_sha256": "0274ec10133263b7b7747a6a93fd6ccd9d38952320217926f42fd619c56d96f2"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ta.md",
-          "draft_sha256": "dec5c9fd5609706fbeb87b69e868d549478d9d389f4b612718bff712dd33caf4"
+          "draft_sha256": "206438ea292057554878c1aae0ea6d7ceceda7f33e28e653f2d487e5c7d0a41c"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/te.md",
-          "draft_sha256": "582ad098d48fbe1f33f6c10adbbecd3b37615c0f07435f01d3e83e3f98f5b280"
+          "draft_sha256": "538a103a634977aa420d1379b257ab9b77ca6284090c091fa795b6662f470596"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/th.md",
-          "draft_sha256": "f4815c5cad31b243e8b721c3fe8dbb25098b523df9de1b3f2ad7e7660cc0bda8"
+          "draft_sha256": "bcf5da2e391062936355ffdeb7711f0f61cfd092b4cb58623022da894de091a7"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/tr.md",
-          "draft_sha256": "749e1f1e5cab0b4214eb880a6da0632d9791570507582dd3ab34130fc298cf01"
+          "draft_sha256": "d0b1eacfee69bee46f6ebce5ba36d5617048d88a002c88c273db73b6fff2c8a5"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ur.md",
-          "draft_sha256": "b1a5f39007b002f28945741aee8a4c5140a105b64e031a8563f4bc2c9cd14b41"
+          "draft_sha256": "9cd0aa6e3710b429413c6cf2fc6db0b15f0987fc9c397d450b36b812dfa49060"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/vi.md",
-          "draft_sha256": "840117541ee60601930a77ba33d0c9dc790d323d209b1ec735d010553ffeec58"
+          "draft_sha256": "d6288a764195cc54acb10056af8a67d1381371bae1abf60b8b432971693d5601"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/zh.md",
-          "draft_sha256": "34b234f6ba8811b988cffdcf29962b3b575abb3f75e0a190bbbf9189053ad903"
+          "draft_sha256": "fdf4ef2497d38dc6163df35b6494d35dcd51766feb2a115f06e5c66cadfef6e1"
         }
       }
     },
     "1": {
       "source_title": "1. Purpose, Role, and Scope",
       "source_anchor": "1-purpose-role-and-scope",
-      "source_section_sha256": "3698437f82cf128db0aff962b5ff585b91dc2e28501338757728c8c2d280883b",
+      "source_section_sha256": "b05120873783cefdd14e19d43fc2f4b856bd7def8d842d50d926621b28caa301",
       "status": "drafted_partial_unreviewed",
       "locales": {
         "ar": {

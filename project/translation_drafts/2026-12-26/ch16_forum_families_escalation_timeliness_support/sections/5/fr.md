@@ -27,20 +27,20 @@
   - [§7 Chaîne de saisine, capacité et succession d’urgence](#7-escalation-chain-capacity-and-emergency-succession) (*chaîne suivie après un délai manqué jusqu’à décision*).
 - Jambe(s) de la Tétrade : **action en temps** (exécution transversale) ; **participation** et **supervision** (admission accessible et jalons publiés). Fin(s) primaire(s) : **Épanouissement** et **Continuité**.
 - À lire avec : famille de mesure de la célérité (*Résolution en temps utile et discipline contre les retards et la capture des voies de résolution*) ;
-  - [Détermination de matérialité](definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-  - [Résolution en temps](definitions/accountability_and_redress.md#defa-s123-timely-resolution);
-  - [Capture des voies de résolution](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
-  - [Efficacité constitutionnelle](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
+  - [Détermination de matérialité](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality);
+  - [Résolution en temps](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution);
+  - [Capture des voies de résolution](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways);
+  - [Efficacité constitutionnelle](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 - Porte d’administration responsable (non opératoire) : Énoncé contraignant de prochaine étape : [Énoncé opératoire d’administration responsable (Article XXV-C)](implementation/STEWARD_ENTRY_DOORS.md#delay). Les pointeurs de soutien ne peuvent pas le resserrer.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions (O · M · A · C)</span></strong></summary>
 
-- [Résolution en temps](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [Détermination de matérialité](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [Capture des voies de résolution](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [Efficacité constitutionnelle](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-c)
+- [Résolution en temps](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Détermination de matérialité](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [Capture des voies de résolution](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [Efficacité constitutionnelle](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-c)
 
 </details>
 

@@ -7,11 +7,11 @@
 
 #### 3.1 誰が公表しなければならないか
 
-L級以上のシステムは[システム憲章](definitions/systems_institutions_charters.md#defc-s911-system-charter)を公表し、維持しなければならない。L級以上の機関は、運営するシステムに合った以下の憲章を公表し、維持しなければならない。
+L級以上のシステムは[システム憲章](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter)を公表し、維持しなければならない。L級以上の機関は、運営するシステムに合った以下の憲章を公表し、維持しなければならない。
 
 | 機関が運営、受託管理、または実質的に制御する対象 | 公表するもの |
 | --- | --- |
-| システム憲章を要するシステムがちょうど一つ | そのシステム憲章のみ。機関を受託管理者として記載し、[機関憲章](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)も兼ねる。一つの文書が両方をカバーする。 |
+| システム憲章を要するシステムがちょうど一つ | そのシステム憲章のみ。機関を受託管理者として記載し、[機関憲章](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)も兼ねる。一つの文書が両方をカバーする。 |
 | 該当するシステムが複数 | 機関憲章を公表する。対象システムごとに有効なシステム憲章をすべて含め、その機関が当該システムを運営する理由を記載する（[§5 システム憲章および機関憲章の記載事項](#5-what-system-and-institutional-charters-must-state)）。 |
 | 該当するシステムなし | 機関自身について[§5 システム憲章および機関憲章の記載事項](#5-what-system-and-institutional-charters-must-state)に定める項目を記載する機関憲章。含めるシステム憲章はない。 |
 

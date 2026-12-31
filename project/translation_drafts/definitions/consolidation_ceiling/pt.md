@@ -12,12 +12,12 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
   - [Capítulo Dois §11.3.2 Mecanismo do Limite de Consolidação (Ajustável por quem adota)](../../../../../../../core_02.010_values_principles_continuity_aim.md#1132-consolidation-ceiling-mechanism-adopter-tunable) (2.010 §11.3.2) (orientação no nível de princípios);
   - **CJS-3.125 §11.3 — Disciplina para definir o limite de consolidação (ajustável por quem adota)** (listas de gatilhos e termos operacionais); e
   - **CJS-3.125 §11.2 — Catálogo de condutas ant domínio e medidas corretivas** (medidas corretivas).
-- Componente do grupo: [Arquitetura de Governança, Supervisão, Dependência, Descentralização, Concentração, Estrutura de Mercado e Integridade das Vias de Saída](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Componente do grupo: [Arquitetura de Governança, Supervisão, Dependência, Descentralização, Concentração, Estrutura de Mercado e Integridade das Vias de Saída](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Ler em conjunto com:
-  - [Limite de Concentração de Mercado](../../../../z_subcore_definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
-  - [Estrutura de Mercado](../../../../z_subcore_definitions/markets_incentives_innovation.md#defa-s53-market-structure),
-  - [Divergência de Indicadores Substitutos](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), e
-  - [Contestabilidade](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s16-contestability).
+  - [Limite de Concentração de Mercado](../../../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold),
+  - [Estrutura de Mercado](../../../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s53-market-structure),
+  - [Divergência de Indicadores Substitutos](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence), e
+  - [Contestabilidade](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-contestability).
 
 </details>
 
@@ -33,14 +33,14 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
       - **Presunção após ultrapassar o limite:** Ultrapassar um limite adotado cria presunção refutável de não conformidade e aciona revisão reforçada.
       - **Refutação:** A presunção só pode ser refutada por provas claras e passíveis de revisão de que a consolidação é necessária, proporcional e compatível com os deveres probatórios de [Subcore 3-C — Ônus da Prova, Rastreabilidade e Verificação](../../../../../../../subcore_03.030_burden_traceability_verification.md); de que qualquer benefício de escala decorre de resultados constitucionais; e de que a consolidação não reduz materialmente a contestabilidade, as proteções do Piso de Direitos, a mobilidade laboral, a negociação justa, a integridade ecológica, a interoperabilidade, a saída ou a responsabilização constitucional. Quando viável, a refutação inclui limites temporais, revalidação periódica e análise de alternativas que gerem menos consolidação.
       - **Medidas corretivas:** As medidas por ultrapassar um limite devem ser proporcionais e podem incluir limites a fusões, suspensão de aquisições e separação estrutural, conforme **CJS-3.125 §11.2 — Catálogo de condutas ant domínio e medidas corretivas**.
-      - **Antinulificação:** Os limites podem variar por domínio e jurisdição, mas não podem ser definidos em nível tão alto, medidos de forma tão restrita ou aplicados com tamanha fraqueza que anulem os requisitos do Capítulo Dois §11 (*Estrutura de Mercado*), o [Limite de Concentração de Mercado](../../../../z_subcore_definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) ou a disciplina do Capítulo Dois §11.2 (*Promoção da Concorrência e Antidominação*).
+      - **Antinulificação:** Os limites podem variar por domínio e jurisdição, mas não podem ser definidos em nível tão alto, medidos de forma tão restrita ou aplicados com tamanha fraqueza que anulem os requisitos do Capítulo Dois §11 (*Estrutura de Mercado*), o [Limite de Concentração de Mercado](../../../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) ou a disciplina do Capítulo Dois §11.2 (*Promoção da Concorrência e Antidominação*).
       - **Termos operacionais:** as listas de gatilhos horizontais e verticais constam de **CJS-3.125 §11.3 — Disciplina para definir o limite de consolidação (ajustável por quem adota)**.
     - **Regra:** Usar o gatilho de alerta antecipado definido por quem adota antes que a consolidação produza os prejuízos listados.
     - **Não é uma defesa:** Uma escala lícita abaixo do limite adotado não estabelece que o gatilho foi acionado.
-  - **Fora do escopo:** escala lícita, integração ou vantagem temporária de inovação abaixo de um limite adotado, e o próprio limite de concentração de mercado, tratado por [Limite de Concentração de Mercado](../../../../z_subcore_definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
+  - **Fora do escopo:** escala lícita, integração ou vantagem temporária de inovação abaixo de um limite adotado, e o próprio limite de concentração de mercado, tratado por [Limite de Concentração de Mercado](../../../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
 <a id="consolidation-ceiling-a"></a>
 - **Como medir e avaliar**
-  - **Medida principal:** [Família de medição da responsabilização](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — *As estruturas de recompensa, o poder de mercado e a prestação de contas mantêm os deveres efetivos?*
+  - **Medida principal:** [Família de medição da responsabilização](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — *As estruturas de recompensa, o poder de mercado e a prestação de contas mantêm os deveres efetivos?*
 
     **Avaliação principal:** Avaliar se:
     1. existem limites para os domínios abrangidos, com gatilhos horizontais e verticais quando forem relevantes;

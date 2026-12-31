@@ -15,4 +15,4 @@ Bên thông qua phải duy trì **chuỗi lưu giữ có thể kiểm toán** ch
 - danh tính người lưu giữ; và
 - liên kết với văn kiện thông qua dưới dạng đủ để xác định xuất xứ và phạm vi áp dụng.
 
-Hồ sơ thông qua trong chuỗi và hồ sơ lưu giữ nêu trên là [Hồ sơ Thiết yếu](definitions/forums_and_routing.md#defa24-essential-record). Mỗi hồ sơ phải có bản sao vật lý ngoại tuyến tại ít nhất ba địa điểm riêng ở các vùng khác nhau, do những người lưu giữ khác nhau giữ.
+Hồ sơ thông qua trong chuỗi và hồ sơ lưu giữ nêu trên là [Hồ sơ Thiết yếu](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record). Mỗi hồ sơ phải có bản sao vật lý ngoại tuyến tại ít nhất ba địa điểm riêng ở các vùng khác nhau, do những người lưu giữ khác nhau giữ.

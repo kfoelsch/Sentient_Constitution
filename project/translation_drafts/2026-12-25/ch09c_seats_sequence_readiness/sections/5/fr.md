@@ -32,7 +32,7 @@ La [Sous-noyau 8-D §4.3 Préparation à la réparation : volonté et capacité 
     - modifier sa propre structure de récompenses lorsque celle-ci a causé le constat ;
     - remplacer ou divulguer un titulaire de fonction jugé non authentique (par exemple celui qui sert de façade à un contrôleur non divulgué), selon [Sous-noyau 9-B §4 Évaluation de certification de l’institution entière](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (élément 7) ;
   - **Sièges, charte institutionnelle et systèmes :**
-    - rétablir un placement indépendant des sièges sur sa [Carte des fonctions de la charte](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ;
+    - rétablir un placement indépendant des sièges sur sa [Carte des fonctions de la charte](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) ;
     - corriger sa charte institutionnelle ou son portefeuille de systèmes ; et
     - répondre de tout système dont la cause constatée remonte à l’institution ([Sous-noyau 9-F §4.5 Propagation depuis les certifications des systèmes](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **Capacité :** en plus des facteurs prévus à la [Sous-noyau 8-D §4.3.2 Capacité](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), les forums examinent si :

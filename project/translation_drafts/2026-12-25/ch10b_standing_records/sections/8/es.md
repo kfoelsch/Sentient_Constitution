@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*contenido mínimo; estado de revisión*);
     - [§6.4](#64-versioning) (*versionado*);
   - **Pruebas:**
-    - [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*cadena de custodia de pruebas*).
+    - [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*cadena de custodia de pruebas*).
 - Componentes de la Tétrade: **rendición de cuentas** (un actor nombrado responde por cada entrada); **supervisión** (nadie verifica su propia alegación). Fines principales: **Florecimiento** y **Continuidad**.
 - Leer junto con:
   - **Pruebas y buena fe:**
     - [Subnúcleo 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*norma probatoria que el puesto de verificación aplica a declaraciones del registrador y las partes*);
-    - [Buena fe](definitions/truth_and_publication.md#defa-i4-good-faith) (*presunción de sinceridad, no exactitud*);
+    - [Buena fe](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*presunción de sinceridad, no exactitud*);
   - **Impugnación:**
-    - [Impugnabilidad](definitions/accountability_and_redress.md#defa-s17-contestability) and
+    - [Impugnabilidad](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) and
     - [Artículo XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*una impugnación del Registro se registra y remite antes de cualquier presentación*);
     - [Capítulo Quince §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*impugnaciones de Registros al llegar a un foro*);
   - **Plazos y copias:**

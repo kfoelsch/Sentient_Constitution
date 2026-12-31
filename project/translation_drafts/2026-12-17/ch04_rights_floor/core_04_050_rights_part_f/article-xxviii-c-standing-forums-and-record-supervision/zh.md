@@ -17,9 +17,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义（O · M · A · C）</span></strong></summary>
 
-- [可争议性](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [冻结](definitions/accountability_and_redress.md#defa-s112-freeze) · [O](definitions/accountability_and_redress.md#defa-s112-freeze) · [M](definitions/accountability_and_redress.md#freeze-a) · [A](definitions/accountability_and_redress.md#freeze-a) · [C](definitions/accountability_and_redress.md#freeze-c)
-- [临时搁置](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
+- [可争议性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [冻结](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#freeze-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#freeze-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#freeze-c)
+- [临时搁置](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-c)
 
 </details>
 <br>
@@ -31,8 +31,8 @@
 - **论坛监督与记录质疑：**负责监督的[第十五章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)论坛可以（规则归[子核心10-B §4.7 论坛边界](subcore_10.020_standing_assessment.md#47-forum-boundary)所有）：
   - 依照[子核心10-B §6.1 记录最低内容](subcore_10.020_standing_assessment.md#61-minimum-record-contents)，在依子核心3-A至3-C核实事实后，**开启、更新或纠正** Standing Records；
   - 在有人质疑时**撤销错误记录**；
-  - 当实质性证据表明有争议的 Standing Record 在重要方面不准确时，**冻结（暂停依赖该记录）**，等待依[第十五章§5.5 Standing Records 争议](core_15.000_forum.md#55-contests-of-standing-records)和[冻结](definitions/accountability_and_redress.md#defa-s112-freeze)进行复核；
-  - 当安全、诚信或公平程序有此需要时，在案件待决期间对门控路径**签发临时搁置**（[临时搁置](definitions/accountability_and_redress.md#defa-s113-interim-hold)），依照[第十六章§4 对具名 sentient 路径的临时搁置](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)办理；
+  - 当实质性证据表明有争议的 Standing Record 在重要方面不准确时，**冻结（暂停依赖该记录）**，等待依[第十五章§5.5 Standing Records 争议](core_15.000_forum.md#55-contests-of-standing-records)和[冻结](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze)进行复核；
+  - 当安全、诚信或公平程序有此需要时，在案件待决期间对门控路径**签发临时搁置**（[临时搁置](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)），依照[第十六章§4 对具名 sentient 路径的临时搁置](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)办理；
   - 通过独立调查渠道，**指示调查关键事实问题**，以核实 Standing Record；
   - 当案件中的发现揭示系统性或机构性不合规的可信理由时，**对系统或机构启动调查**；
   - 需要专业技术核实时，将**技术问题委托给[技术论坛](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)**；并且

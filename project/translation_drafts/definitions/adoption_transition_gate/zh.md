@@ -10,12 +10,12 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
 - 上游依据: [第XXXIII-A条](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity).
-- 规范来源: 采纳过渡关口. [采纳过渡关口标准](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- 规范来源: 采纳过渡关口. [采纳过渡关口标准](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 - 配合阅读:
-  - [采纳过渡关口标准](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
-  - [可审计性](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [可质疑性](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [可逆性](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [采纳过渡关口标准](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
+  - [可审计性](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [可质疑性](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [可逆性](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -33,7 +33,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - **定义**
   - **范围内:**
     - **涵盖:** 涵盖第第XXXIII-A条条下计划两个阶段之间或扩大采纳范围之前的检查点。同一机构工作的不同阶段可设独立关口。
-    - **规则:** 每个关口只有满足该步骤的[采纳过渡关口标准](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)才能推进，否则暂停。
+    - **规则:** 每个关口只有满足该步骤的[采纳过渡关口标准](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)才能推进，否则暂停。
   - **范围外:**
     - 不开放或扩大宪制运行的普通项目节点
     - 没有公布标准的纯裁量审批
@@ -44,11 +44,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-a"></a>
 
 - **衡量与评估**
-  - **主要衡量:** [监督测量系列](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **主要衡量:** [监督测量系列](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **主要评估:** 从行为记录确认计划无法在没有按公布标准记录决定的情况下推进，且受影响者可见决定、证据和日期。
 
-  - **次要衡量:** [采纳过渡关口标准](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [可审计性](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [可质疑性](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - **次要衡量:** [采纳过渡关口标准](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [可审计性](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [可质疑性](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 
     **次要评估:** 结合主要评估，检查受影响者能否质疑决定，以及是否未经关口就扩大采纳范围。
 

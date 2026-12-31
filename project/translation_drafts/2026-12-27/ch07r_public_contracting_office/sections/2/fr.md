@@ -26,7 +26,7 @@ Quand chaque organisme dépensier fixe ses propres règles d’achat, les spéci
 
 - Préambule:
   - [Deux questions fondamentales](core_00.000_preamble.md#two-fundamental-questions): l’argent public doit récompenser la livraison honnête et ne jamais payer les dépassements ou défauts;
-  - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): [Responsabilité](definitions/apex_accountability_leg.md#accountability) et [Surveillance](definitions/apex_oversight_leg.md#oversight), parce que chaque note d’offre, avenant et résultat de qualité reste public;
+  - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) et [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight), parce que chaque note d’offre, avenant et résultat de qualité reste public;
 - Principes du chapitre deux:
   - [Structure du marché](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [Chapitre Deux §19.1.1 Ce que doivent faire les incitations](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

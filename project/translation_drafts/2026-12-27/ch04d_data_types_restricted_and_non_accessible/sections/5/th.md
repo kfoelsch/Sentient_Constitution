@@ -13,12 +13,12 @@
 **ระดับการเข้าถึง:** จำกัดโดยปริยาย ([Subcore 4-A §4 ระดับการเข้าถึง](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 การจำแนกข้อมูล](subcore_04.010_data_types.md#7-data-classifications))
 
 **ฐานความเป็นส่วนตัว:**
-- [ความเป็นส่วนตัวด้านข้อมูล](definitions/privacy_and_information.md#defc22-privacy-informational) — ข้อมูลส่วนบุคคลและภาพลักษณ์
-- [การคุ้มครองข้อมูลอัตลักษณ์](definitions/privacy_and_information.md#defc21-identity-data-protection) — การอนุมานที่เชื่อมกับอัตลักษณ์
-- [จุดเชื่อมภาพลักษณ์และการพรรณนาเชิงเอกสาร](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) และ [มาตรา IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*การเป็นเจ้าของภาพลักษณ์และชื่อเสียงตนเอง*) — ภาพลักษณ์และเสียง
+- [ความเป็นส่วนตัวด้านข้อมูล](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — ข้อมูลส่วนบุคคลและภาพลักษณ์
+- [การคุ้มครองข้อมูลอัตลักษณ์](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — การอนุมานที่เชื่อมกับอัตลักษณ์
+- [จุดเชื่อมภาพลักษณ์และการพรรณนาเชิงเอกสาร](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) และ [มาตรา IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*การเป็นเจ้าของภาพลักษณ์และชื่อเสียงตนเอง*) — ภาพลักษณ์และเสียง
 - [มาตรา VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*การเป็นเจ้าของร่างกายตนเอง*) — บันทึกสุขภาพ ชีวมิติ และข้อมูลที่เชื่อมกับฐานรองรับ
 - [มาตรา IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*สิทธิในข้อมูลประสบการณ์และข้อมูลที่ได้มา*) — ข้อมูลจากปฏิสัมพันธ์ของบุคคลเอง
-- [ขอบเขตการเฝ้าติดตาม](definitions/privacy_and_information.md#defc24-surveillance-boundary) — การบันทึก ติดตาม และเฝ้าดูกิจกรรมของบุคคล
+- [ขอบเขตการเฝ้าติดตาม](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — การบันทึก ติดตาม และเฝ้าดูกิจกรรมของบุคคล
 
 **นิยาม:** ข้อมูลเกี่ยวกับบุคคลที่ระบุได้หรือระบุได้อย่างสมเหตุสมผล รวมถึงผู้เสียชีวิต และข้อมูลที่เชื่อมกลับถึงบุคคลนั้นได้โดยลำพังหรือร่วมกับข้อมูลอื่นที่หาได้อย่างสมเหตุสมผล ครอบคลุมข้อมูลส่วนบุคคล ความสัมพันธ์ พฤติกรรม สุขภาพ การเงิน อัตลักษณ์ การระบุผู้กระทำ การมีส่วนร่วม และการอนุมานเกี่ยวกับบุคคล การใช้นามแฝง ลบชื่อ เคยเผยแพร่ หรือเปลี่ยนผู้ถือ ไม่ทำให้การจัดเป็นประเภท I สิ้นสุดตราบใดที่ยังระบุตัวซ้ำได้อย่างสมเหตุสมผล วัสดุอัตลักษณ์และการตรวจสอบในตัวอย่างต่อไปนี้ เช่น ข้อมูลรับรอง กุญแจ ลายมือชื่อ และตัวระบุ เป็น**ประเภท K ด้วย**เมื่อทำหน้าที่ระบุตัวหรือยืนยันตัวตน ([§6 ประเภท K](#6-type-k-key--identity-and-verification-data)) ตัวอย่างรวมถึง
 - **ข้อมูลรับรองและตัวระบุ:**

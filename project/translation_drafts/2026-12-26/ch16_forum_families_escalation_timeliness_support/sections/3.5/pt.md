@@ -51,7 +51,7 @@
 - O fórum de **Integridade** continua sendo o fórum líder oficial do Registro de Certificação do Sistema ou Institucional, salvo se o encaminhamento por questões primárias, a proteção contra julgar os próprios atos ou a certificação atribuir a questão de componente a outro lugar.
 - Quando o sistema tem exposição ecológica material, dependência de precondições ambientais, ônus de ciclo de vida, dever de restauração ou risco ecológico razoavelmente previsível, exige-se a determinação do componente de alinhamento ambiental da família de fóruns de **Ambiente** (aprovação ou objeção) antes da certificação final, validação, recertificação ou liberação material de condições ambientais. A coordenação líder de **Integridade** não deve concluir essas decisões ou a liberação material enquanto uma objeção tempestiva do Fórum de Ambiente, condição de remediação ou questão ambiental para decisão estiver pendente.
 - Certificação e validação devem basear-se em provas, ser contestáveis e rastreáveis conforme **Subnúcleos 3-A a 3-C**, **Capítulo Dez**, **Capítulo Quatro** e **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*Ficha de certificação de alinhamento do sistema*).
-- Resultados e [ordens vinculantes](definitions/accountability_and_redress.md#defa-s14-binding-order) podem incluir:
+- Resultados e [ordens vinculantes](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) podem incluir:
   - reconhecimento;
   - reconhecimento condicional;
   - remediação;

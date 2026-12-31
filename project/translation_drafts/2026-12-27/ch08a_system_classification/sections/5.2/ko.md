@@ -14,7 +14,7 @@ B등급 시스템은 일반적으로 사회, 국가 또는 여러 영역에서 �
 
 **B등급 — 기준** (어느 한 경로로 최소 B등급)
 - **위험 경로:** 위험에 노출된 연간 LEQU가 다음의 B등급 범위에 도달한다 [§4.1 위험선](#41-risk-line)
-- **존립 위험 경로:** 결과의 가능성이 아무리 낮아도 시스템은 **신빙성 있는** [존립 위험](definitions/safety_resilience_emergency.md#defc-s63-existential-risk)에 중대하게 기여한다(환경 스트레스는 [§4.1 위험선](#41-risk-line) 참조). 그러한 모든 인과 경로에서 다음이 모두 성립하는 동안에만 A등급이 아닌 B등급에 남는다.
+- **존립 위험 경로:** 결과의 가능성이 아무리 낮아도 시스템은 **신빙성 있는** [존립 위험](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk)에 중대하게 기여한다(환경 스트레스는 [§4.1 위험선](#41-risk-line) 참조). 그러한 모든 인과 경로에서 다음이 모두 성립하는 동안에만 A등급이 아닌 B등급에 남는다.
   - **다른 고장이 필요함:** 그 결과에는 시스템과 독립적이며 시스템 자체 고장으로부터 발생하지 않는 고장이 최소 하나 더 필요하다
   - **독립 안전장치가 이를 막을 수 있음:** 시스템 운영 당사자의 통제 밖에 있는 안전장치가 피해가 돌이킬 수 없게 되기 전에 결과를 막을 수 있음이 입증되었다. 그 장치를 잃거나 작동을 더 이상 입증할 수 없으면 A등급이다
   - **함께 평가:** 공동 통제하의 시스템 또는 같은 원인으로 고장 날 수 있는 시스템을 하나로 평가해도 두 조건이 성립한다
@@ -36,5 +36,5 @@ B등급 시스템의 전형적 양상:
 
 **B등급이 아닌 경우:**
 
-- 위험 결과가 B등급 미만이고 의존 주체가 저하/대체 구성으로 계속할 수 있으며 시스템이 신빙성 있는 위험에 중대하게 기여하지 않음 [존립 위험](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
-- 대체 불가능한 생존 필수 경로 또는 신빙성 있는 [존립 위험](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) 중 [§5.1 A등급](#51-class-a-survival-critical-foundational-and-irreplaceable-systems)의 존립 위험 경로를 충족하는 것 → **A**
+- 위험 결과가 B등급 미만이고 의존 주체가 저하/대체 구성으로 계속할 수 있으며 시스템이 신빙성 있는 위험에 중대하게 기여하지 않음 [존립 위험](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
+- 대체 불가능한 생존 필수 경로 또는 신빙성 있는 [존립 위험](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) 중 [§5.1 A등급](#51-class-a-survival-critical-foundational-and-irreplaceable-systems)의 존립 위험 경로를 충족하는 것 → **A**

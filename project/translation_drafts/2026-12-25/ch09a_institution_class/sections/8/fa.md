@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- بالادست: [اهمیت خاص حوزه](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [فصل 5 §3 زمان نیاز به منشور سامانه و نهاد](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- بالادست: [اهمیت خاص حوزه](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [فصل 5 §3 زمان نیاز به منشور سامانه و نهاد](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - همراه با: [فصل 6 §7 مقیاس‌بندی متناسب و میزبانی مشترک](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -21,7 +21,7 @@
 
 *به زبان ساده: کسب‌وکار کوچک امور خود را اداره می‌کند. فقط برای عملی که از خط عبور کند به کرسی قانون اساسی نیاز دارد و سیاستی که بارها اعمال می‌شود یک بار حساب می‌شود.*
 
-کسب‌وکار کوچکی که یک یا چند موجود آگاه آن را اداره می‌کنند، جز هنگامی که عملی طبق [اهمیت خاص حوزه](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) از خط عبور کند، امور خود را بدون تعیین کرسی‌های قانون اساسی حل می‌کند.
+کسب‌وکار کوچکی که یک یا چند موجود آگاه آن را اداره می‌کنند، جز هنگامی که عملی طبق [اهمیت خاص حوزه](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) از خط عبور کند، امور خود را بدون تعیین کرسی‌های قانون اساسی حل می‌کند.
 
 - **تصمیم‌های خود:** هنگامی که کسب‌وکار نمی‌تواند شرایط بازار را شکل دهد و طرف‌هایش می‌توانند کنار بکشند، این‌ها اعمال ماهوی الزام‌آور نیستند:
   - آنچه می‌سازد یا می‌فروشد؛

@@ -26,9 +26,9 @@
 
 - 前文：
   - [憲法の四本柱](core_00.000_preamble.md#constitutional-tetrad)：本ファイルが担う柱：
-    - [参加](definitions/apex_participation_leg.md#participation)：共同体が選ぶ議会が公開で税を定め、各納税者は要求を理解し争える。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：すべての税と税優遇は制定、記録、費用算定され、責任を問える。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：徴収を監査し、執行を審査可能とし、成果を測定・公表する。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：共同体が選ぶ議会が公開で税を定め、各納税者は要求を理解し争える。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：すべての税と税優遇は制定、記録、費用算定され、責任を問える。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：徴収を監査し、執行を審査可能とし、成果を測定・公表する。
   - [二つの憲法上の目標](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが資する両目標：
     - [繁栄](core_00.000_preamble.md#flourishing)：有感者の生存に必要なものには課税せず、遵守費用を低く保つ。
     - [継続性](core_00.000_preamble.md#continuity)：安定的で十分かつ広く分担される歳入が公的機関を維持する。

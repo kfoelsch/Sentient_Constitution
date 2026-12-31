@@ -23,13 +23,13 @@
 
    - **انصراف از حفاظت نیست:** حذف یک گروه از فهرست، آن را از دامنه بیرون نمی‌برد. هر حساس‌مندی که طرف منشوردار به‌طور مادی بر او اثر می‌گذارد، چه سند نامش را ببرد چه نه، از همهٔ حمایت‌های کف حقوق برخوردار است؛ فهرستی محدودتر از وابستگی واقعی نیز با توجه به همان وابستگی واقعی تفسیر می‌شود.
 
-6. **فرض‌های طبقه‌بندی:** طبقه یا سطح سرپرستی مورد اتکا، با [اشاره‌گر منشور](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) به **CS-8.305** (سازوکار طبقه‌بندی سیستم)، **8-A** (طبقه‌بندی سیستم) و **CS-19.305** (سرپرستی سیستم‌های حیاتی)، در موارد مربوط.
+6. **فرض‌های طبقه‌بندی:** طبقه یا سطح سرپرستی مورد اتکا، با [اشاره‌گر منشور](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) به **CS-8.305** (سازوکار طبقه‌بندی سیستم)، **8-A** (طبقه‌بندی سیستم) و **CS-19.305** (سرپرستی سیستم‌های حیاتی)، در موارد مربوط.
 
-7. **[نقشهٔ نقش‌های منشور](definitions/systems_institutions_charters.md#defc-s92-charter-role-map):** خود نقشهٔ نقش‌های منشور یا ارجاع منشور به سند منتشرشده‌ای که نقشه است ([§6](#6-the-charter-role-map-and-standing-record-custody)).
+7. **[نقشهٔ نقش‌های منشور](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map):** خود نقشهٔ نقش‌های منشور یا ارجاع منشور به سند منتشرشده‌ای که نقشه است ([§6](#6-the-charter-role-map-and-standing-record-custody)).
 
 8. **ارجاع‌های منشور برای انتخاب الزام‌آور ذی‌نفعان:**
 
-   - **زمان شمول:** وقتی اختلاف واقعی میان حساس‌مندان متأثر، درون سیستم به انتخاب الزام‌آور ذی‌نفعان نیاز دارد. [تعریف P2 انتخاب الزام‌آور ذی‌نفعان](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) این را دامنهٔ پذیرش آن می‌نامد.
+   - **زمان شمول:** وقتی اختلاف واقعی میان حساس‌مندان متأثر، درون سیستم به انتخاب الزام‌آور ذی‌نفعان نیاز دارد. [تعریف P2 انتخاب الزام‌آور ذی‌نفعان](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice) این را دامنهٔ پذیرش آن می‌نامد.
 
    - **به چه چیزی اشاره می‌کند:** اشاره‌گرهای زنده به سه مجموعهٔ قواعد منتشرشده: ترتیب تصمیم‌گیری (چگونگی انتخاب)، قواعد وزن‌دهی (میزان نظر هرکس)، و قواعد سابقهٔ برخورد حقوق (هنگام برخورد حقوق، سابقهٔ برخورد حقوق ذی‌نفعان باید چه چیزی را نشان دهد).
 
@@ -55,4 +55,4 @@
 
 - **پیش از عملیات:** نهاد پیش از اعمال اختیار مادی بر دیگران برنامه را آماده می‌کند و در طبقه A، B یا C منتظر تشخیص آمادگی می‌ماند. پس از اخطار و جلسه، برنامه مفقود یا نامعقول باید در مهلت اصلاح شود وگرنه طبق Subcore 9-E §3.5 مبنای انحلال است. [Subcore 9-E §3.5](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)
 
-13. **سابقه انواع داده سیستم:** برای سیستم با اثر مادی، اشاره‌گر منشور به سابقه جاری یا نمای عمومی جاری آن. سابقه طبق Subcore 4-A مستقلاً نگهداری و حسابرسی‌پذیر است. افشا و اطلاعات حفاظت‌شده تابع CS-4.305 §8.2 است و نمای عمومی جای سابقه را نمی‌گیرد. [اشاره‌گر منشور](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) [سابقه انواع داده سیستم](definitions/system_certification.md#defc-s84-system-data-types-record) [4-A · انواع داده](subcore_04.010_data_types.md#subcore-4-a-data-types)
+13. **سابقه انواع داده سیستم:** برای سیستم با اثر مادی، اشاره‌گر منشور به سابقه جاری یا نمای عمومی جاری آن. سابقه طبق Subcore 4-A مستقلاً نگهداری و حسابرسی‌پذیر است. افشا و اطلاعات حفاظت‌شده تابع CS-4.305 §8.2 است و نمای عمومی جای سابقه را نمی‌گیرد. [اشاره‌گر منشور](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) [سابقه انواع داده سیستم](definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record) [4-A · انواع داده](subcore_04.010_data_types.md#subcore-4-a-data-types)

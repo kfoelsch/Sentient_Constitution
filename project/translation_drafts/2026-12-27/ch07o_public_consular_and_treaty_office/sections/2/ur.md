@@ -25,7 +25,7 @@
 **بنیاد:**
 
 - تمہید:
-  - [آئینی چار عناصر](core_00.000_preamble.md#constitutional-tetrad): [جواب دہی](definitions/apex_accountability_leg.md#accountability) اور [نگرانی](definitions/apex_oversight_leg.md#oversight), کیونکہ پابند بیرونی عہد عوامی اور قابل جانچ رہتے ہیں;
+  - [آئینی چار عناصر](core_00.000_preamble.md#constitutional-tetrad): [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability) اور [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight), کیونکہ پابند بیرونی عہد عوامی اور قابل جانچ رہتے ہیں;
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): [خوش حالی](core_00.000_preamble.md#flourishing) اور [تسلسل](core_00.000_preamble.md#continuity), کیونکہ صاحب احساس ہستیاں سرحدوں اور حکومت کی تبدیلیوں کے پار تحفظ اور نقل و حرکت کے حقوق رکھتی ہیں;
 - باب دوم کے اصول:
   - [فرائض کی علیحدگی](core_02.050_governance_incentive_application.md#173-separation-of-duties);

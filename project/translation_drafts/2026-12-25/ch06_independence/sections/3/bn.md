@@ -78,10 +78,10 @@ flowchart TB
 
 প্রতিটি বস্তুগতভাবে বাধ্যতামূলক কাজে কার্যগতভাবে পৃথক চারটি আসন থাকে। অধ্যায় তিন তাদের প্রামাণিক অর্থ দেয়; এই অংশ প্রক্রিয়াগুলোর মধ্যে আসন-বিন্যাস ও অসামঞ্জস্যের নিয়ম নির্ধারণ করে:
 
-1. **[সূচনা-আসন](definitions/governance_architecture.md#defa-s32-initiating-seat)** — কাজের অনুরোধ, প্রস্তাব, পরিচালনা, দাবি বা অন্যভাবে সূচনা করে।
-2. **[যাচাই-বা-অনুমোদন আসন](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — শাসনকারী মানদণ্ড অনুযায়ী প্রমাণ ও কর্তৃত্ব যাচাই করে এবং কাজ যাচাই, অনুমোদন, প্রত্যাখ্যান বা শর্তযুক্ত করে।
-3. **[নথি-আসন](definitions/governance_architecture.md#defa-s37-record-seat)** — যাচাই-বা-অনুমোদন আসনের সিদ্ধান্তের [কাজের নথি](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) প্রবেশ, সংস্করণ, ধারণ, সংরক্ষণ ও প্রকাশ করে।
-4. **[আপত্তি-আসন](definitions/governance_architecture.md#defa-s31-contest-seat)** — আপত্তি গ্রহণ ও পর্যালোচনা করে, অনুমোদিত হলে সংশোধন বা সীমা নির্ধারণের আদেশ দেয়, এবং কর্তৃত্বের বাইরের বিষয় অন্যত্র পাঠায়।
+1. **[সূচনা-আসন](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — কাজের অনুরোধ, প্রস্তাব, পরিচালনা, দাবি বা অন্যভাবে সূচনা করে।
+2. **[যাচাই-বা-অনুমোদন আসন](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — শাসনকারী মানদণ্ড অনুযায়ী প্রমাণ ও কর্তৃত্ব যাচাই করে এবং কাজ যাচাই, অনুমোদন, প্রত্যাখ্যান বা শর্তযুক্ত করে।
+3. **[নথি-আসন](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — যাচাই-বা-অনুমোদন আসনের সিদ্ধান্তের [কাজের নথি](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) প্রবেশ, সংস্করণ, ধারণ, সংরক্ষণ ও প্রকাশ করে।
+4. **[আপত্তি-আসন](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — আপত্তি গ্রহণ ও পর্যালোচনা করে, অনুমোদিত হলে সংশোধন বা সীমা নির্ধারণের আদেশ দেয়, এবং কর্তৃত্বের বাইরের বিষয় অন্যত্র পাঠায়।
 
 এই আসনগুলো মানব এবং AI তত্ত্বাবধায়ক—উভয়ের ক্ষেত্রেই সমভাবে প্রযোজ্য। কোনো সিস্টেম কাজটি সম্পন্ন করে, এতে সম্মতি দেয় এবং পরে নিজের লগকেই প্রমাণ হিসেবে ব্যবহার করলে, সেটি একই সঙ্গে সূচনা, যাচাই ও নথি-আসনে বসে আছে। প্রক্রিয়া স্বয়ংক্রিয় করলেই যাচাই স্বাধীন হয় না।
 

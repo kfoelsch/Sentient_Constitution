@@ -9,7 +9,7 @@
 
 #### 2. 인증 대상
 
-등급 L 이상의 기관은 [§3.1 Institution Class](#31-institution-class)에 따라 등급을 결정하며 이 파일의 대상이다. 시스템을 전혀 운영하지 않는 기관도 포함된다. 인용할 시스템 인증 기록이 없으므로 기관 자체의 영향으로 등급을 정한다. 기관의 **포트폴리오**는 기관이 운영하거나 관리하거나 실질적으로 통제하는 시스템의 집합이다([Portfolio](definitions/efficiency_capacity_dependency.md#defc-i33-portfolio)).
+등급 L 이상의 기관은 [§3.1 Institution Class](#31-institution-class)에 따라 등급을 결정하며 이 파일의 대상이다. 시스템을 전혀 운영하지 않는 기관도 포함된다. 인용할 시스템 인증 기록이 없으므로 기관 자체의 영향으로 등급을 정한다. 기관의 **포트폴리오**는 기관이 운영하거나 관리하거나 실질적으로 통제하는 시스템의 집합이다([Portfolio](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i33-portfolio)).
 
 - **등급별:**
 - **등급 A, B, C 및 L:** 절차가 적용되며 [§3.2 Scaling by Class](#32-scaling-by-class)에 따라 규모를 조정합니다.

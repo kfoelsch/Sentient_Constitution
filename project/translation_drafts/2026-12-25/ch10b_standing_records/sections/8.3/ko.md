@@ -12,8 +12,8 @@
 이의는 도착하는 순간부터 다음 조건에 따라 처리한다.
 
 - **상태와 전달**
-  - **상태이며 정지가 아니다.** [*Under challenge*](definitions/accountability_and_redress.md#defa-s124-under-challenge)는 상태다. 기록은 열람 가능하고 이전 버전도 남으며 10-F 효과를 위한 이의 대상 버전의 사용은 분쟁 좌석이나 포럼이 명할 때만 멈춘다.
-  - **기록, 상태 설정, 통지, 전달.** [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability)는 포럼에서 시작되지 않는다. 영향을 받은 당사자가 보관자, 기록 개시 권한자 또는 기관의 어느 사무실에 기록, 버전 또는 주장된 효과를 다투면 보관자는 접수 즉시 다음을 한다.
+  - **상태이며 정지가 아니다.** [*Under challenge*](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s124-under-challenge)는 상태다. 기록은 열람 가능하고 이전 버전도 남으며 10-F 효과를 위한 이의 대상 버전의 사용은 분쟁 좌석이나 포럼이 명할 때만 멈춘다.
+  - **기록, 상태 설정, 통지, 전달.** [Contestability](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)는 포럼에서 시작되지 않는다. 영향을 받은 당사자가 보관자, 기록 개시 권한자 또는 기관의 어느 사무실에 기록, 버전 또는 주장된 효과를 다투면 보관자는 접수 즉시 다음을 한다.
     - **기록.** 위의 *변경 주체를 밝힌 기입*에 따라 이의를 기록에 남긴다.
     - **상태 설정.** **6.1절**에 따라 검토 상태를 *이의 제기 중*으로 설정한다.
     - **통지.** 대상자와 청구인이 있으면 그에게 알린다. 그리고

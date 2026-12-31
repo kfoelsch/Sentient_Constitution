@@ -25,8 +25,8 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইল যে স্তম্ভ বহন করে:
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): পরিবর্তন সুরক্ষা দুর্বল করে কি না তা প্রস্তাবকারী বা যার ক্ষতি হবে সেই সংস্থার বাইরে নির্ধারিত হয়;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিটি সিদ্ধান্ত কারণসহ প্রকাশিত হয় এবং পর্যালোচনাযোগ্য;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): পরিবর্তন সুরক্ষা দুর্বল করে কি না তা প্রস্তাবকারী বা যার ক্ষতি হবে সেই সংস্থার বাইরে নির্ধারিত হয়;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিটি সিদ্ধান্ত কারণসহ প্রকাশিত হয় এবং পর্যালোচনাযোগ্য;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): উভয় লক্ষ্য:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সেন্টিয়েন্টদের নির্ভরশীল সুরক্ষা দুর্বলতর শ্রেণির বিনিময়ে ত্যাগ করা হয় না;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): ক্ষমতার পরিবর্তনেও ন্যূনতম সীমা টিকে থাকে;

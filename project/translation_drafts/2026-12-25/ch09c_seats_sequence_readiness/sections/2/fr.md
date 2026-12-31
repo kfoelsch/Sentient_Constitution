@@ -25,9 +25,9 @@ Une institution est souvent plus puissante que chacun des êtres sentients qu’
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les dimensions couvertes par ce fichier :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : l’institution répond devant des sièges qu’elle ne contrôle pas ;
-    - [Supervision](definitions/apex_oversight_leg.md#oversight) : des forums indépendants dirigent et vérifient chaque partie de l’examen ;
-    - [Participation](definitions/apex_participation_leg.md#participation) : les membres, travailleurs, utilisateurs et communautés concernés soumettent des preuves, anonymement si nécessaire ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : l’institution répond devant des sièges qu’elle ne contrôle pas ;
+    - [Supervision](definitions/subcore_03.apex_oversight_leg.md#oversight) : des forums indépendants dirigent et vérifient chaque partie de l’examen ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : les membres, travailleurs, utilisateurs et communautés concernés soumettent des preuves, anonymement si nécessaire ;
   - [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux finalités auxquelles ce fichier contribue :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les êtres sentients peuvent se fier au statut certifié d’une institution ;
     - [Continuité](core_00.000_preamble.md#continuity) : les défaillances sont détectées et corrigées avant de se propager aux systèmes de l’institution ;

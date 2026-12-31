@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [비례성](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [비례성](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [중](definitions/harm_and_proportionality.md#proportionality-a) · [중](definitions/harm_and_proportionality.md#proportionality-a) · [기음](definitions/harm_and_proportionality.md#proportionality-c)
-- [무국적 방지](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [무국적 방지](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [비례성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [비례성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [중](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [중](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [기음](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [무국적 방지](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [무국적 방지](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@
 
 - **비상 제한:** 제16장 §5.1에 따른 기한, 개별 근거, 비례 심사, 복구가 필요하다. 일반적인 국경 안전이나 수용 능력 주장은 지속적 제한을 정당화하지 않는다. 필요성과 비례성을 독립적으로 입증하고 기록해야 한다.
 
-- **간접 거부 금지:** 관료적, 행정적, 배분 장치는 실제 효과로 평가한다. 청구인을 지치게 하는 지연, 감각 있는 존재의 비배제 원칙에 어긋나는 자격 배제, 동등하지 않은 서비스로의 배정은 허용되지 않는다. [감각 있는 존재 비배제](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **간접 거부 금지:** 관료적, 행정적, 배분 장치는 실제 효과로 평가한다. 청구인을 지치게 하는 지연, 감각 있는 존재의 비배제 원칙에 어긋나는 자격 배제, 동등하지 않은 서비스로의 배정은 허용되지 않는다. [감각 있는 존재 비배제](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

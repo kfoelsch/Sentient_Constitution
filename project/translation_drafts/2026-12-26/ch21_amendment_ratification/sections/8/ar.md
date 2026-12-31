@@ -12,14 +12,14 @@
 
 - المراجع السابقة: [§4](#4-high-scrutiny-for-rights-affecting-changes) توقع المراجعة المستقلة; [§7](#7-procedural-test-3--authority-chain-and-custody-validity) خط أساس الحيازة.
 - المراجع اللاحقة: [§9](#9-review-triggers) التدقيق المشدد التلقائي; [§10](#10-provisional-effect-rule) توقيت الأثر غير القابل للعكس.
-- يُقرأ مع: [اعتراض‌پذیری](definitions/accountability_and_redress.md#defa-s17-contestability) (*الاختبار العام الذي تطبقه هذه المادة*); [المادة XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*خط أساس الموثوقية والجدارة بالثقة*) مسارات الطعن; [المادة XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*التفسير الدستوري والمراجعة وضمانات منع الاستحواذ*) المراجعة الدستورية المستقلة.
+- يُقرأ مع: [اعتراض‌پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) (*الاختبار العام الذي تطبقه هذه المادة*); [المادة XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*خط أساس الموثوقية والجدارة بالثقة*) مسارات الطعن; [المادة XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*التفسير الدستوري والمراجعة وضمانات منع الاستحواذ*) المراجعة الدستورية المستقلة.
 </details>
 
 <br>
 
 *بعبارات بسيطة: يمنع الاختبار الإجرائي 4 التعديلات التي تقتل الاعتراض المجدي. فلا تشاور زائفًا ولا ترهيب **لأصحاب المصلحة** لحملهم على التنازل عن التدقيق أو صفة الطعن، ولا تجاوز للمراجعة المستقلة حيث يوجبها الفصل.*
 
-يبطل التعديل المقترح ما لم تستوف العملية التي تنشئه [اعتراض‌پذیری](definitions/accountability_and_redress.md#defa-s17-contestability). وبالنسبة إلى التعديل، يعني ذلك أن العملية لا:
+يبطل التعديل المقترح ما لم تستوف العملية التي تنشئه [اعتراض‌پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability). وبالنسبة إلى التعديل، يعني ذلك أن العملية لا:
 
 - تمنع الطعن المجدي في المقترح؛
 - تتجاوز أو تقمع المراجعة المستقلة التي تتطلبها **المادة 4** للتدقيق المشدد؛ أو

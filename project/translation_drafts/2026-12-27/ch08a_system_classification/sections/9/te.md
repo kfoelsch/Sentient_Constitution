@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">సంబంధాలు</span></strong></summary>
 
-- పైస్థాయి: [రంగానికి ప్రత్యేకమైన గణనీయత](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [ఐదవ అధ్యాయం §3 వ్యవస్థ, సంస్థ చార్టర్లు ఎప్పుడు అవసరం](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- పైస్థాయి: [రంగానికి ప్రత్యేకమైన గణనీయత](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [ఐదవ అధ్యాయం §3 వ్యవస్థ, సంస్థ చార్టర్లు ఎప్పుడు అవసరం](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - దీనితో చదవాలి: [CS-8.305 §7.4 వ్యవస్థ వర్గీకరణ రికార్డును సవాలు చేయడం](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record); [Subcore 9-F §5 ధృవీకరణను సవాలు చేయడం](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
 
 </details>

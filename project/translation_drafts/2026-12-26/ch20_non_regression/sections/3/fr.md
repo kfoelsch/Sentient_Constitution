@@ -12,12 +12,12 @@
 
 - Références en amont :
   - Sources du plancher : contraintes de [Chapitre Deux](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000), [Sous-cœurs 3-A à 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [Chapitre Quatre](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) et [Chapitre Dix-Neuf](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) ; définitions intégrées :
-  - [Sécurité (Contrainte constitutionnelle)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [Vérité (Contrainte constitutionnelle)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [Intégrité épistémique](definitions/truth_and_publication.md#defo21-epistemic-integrity) (O/M/A/C canonique selon
-  - [Vérité et intégrité épistémique](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
-  - [Dignité et égale qualité morale](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [Capacité d’agir significative](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) et autres planchers nommés dans le texte opératoire (
+  - [Sécurité (Contrainte constitutionnelle)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [Vérité (Contrainte constitutionnelle)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [Intégrité épistémique](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) (O/M/A/C canonique selon
+  - [Vérité et intégrité épistémique](definitions/subcore_03.oversight_truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [Dignité et égale qualité morale](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Capacité d’agir significative](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) et autres planchers nommés dans le texte opératoire (
   - [Définitions du chapitre trois](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - En aval : inventaire du test substantiel 1 [§4](#4-substantive-test-1--substantive-non-regression-validity) ; contournement [§5](#5-anti-evasion-clause).
 - À lire avec : [Chapitre Quatre](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) pour les détails du plancher des droits ; [Sous-cœurs 3-A à 3-C](subcore_03.010_definition_structure.md) pour la vérification, les conditions de qualité et l’observabilité comme voies possibles de restriction indirecte.

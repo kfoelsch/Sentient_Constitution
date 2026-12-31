@@ -16,9 +16,9 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பு நாற்கூறு](core_00.000_preamble.md#constitutional-tetrad): இவ்வத்தியாயம் தாங்கும் கூறுகள்:
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): ஒவ்வொரு மாற்றமும் செயல்படுமுன் வெளியிடப்பட்டு எதிர்ப்புக்கு திறந்திருக்கும்;
-    - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): ஒவ்வொரு மாற்றத்தையும் முன்மொழிந்தவர் மற்றும் ஒப்புதல் அளித்தவர் வரை தடமறியலாம்;
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): மாற்றங்கள் வெளிப்படையாக ஆய்வு செய்யப்படும், மறைவாக உருவாக்கப்படாது;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): ஒவ்வொரு மாற்றமும் செயல்படுமுன் வெளியிடப்பட்டு எதிர்ப்புக்கு திறந்திருக்கும்;
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): ஒவ்வொரு மாற்றத்தையும் முன்மொழிந்தவர் மற்றும் ஒப்புதல் அளித்தவர் வரை தடமறியலாம்;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): மாற்றங்கள் வெளிப்படையாக ஆய்வு செய்யப்படும், மறைவாக உருவாக்கப்படாது;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இவ்வத்தியாயம் சேவையாற்றும் இரு நோக்கங்களும்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): உணர்வுள்ள உயிர்களின் நம்பிக்கையை இழக்காமல் அரசியலமைப்பு அவர்களுக்காக மேம்படலாம்;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): நியாயமான மாற்ற வழி உரையை உடைக்காமல் உயிருடன் வைக்கும்;

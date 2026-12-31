@@ -17,9 +17,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [지위 잠금](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
-- [잠정 보류](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
+- [절차적 공정성](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [지위 잠금](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) · [O](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) · [M](definitions/subcore_03.accountability_standing.md#standing-lock-a) · [A](definitions/subcore_03.accountability_standing.md#standing-lock-a) · [C](definitions/subcore_03.accountability_standing.md#standing-lock-c)
+- [잠정 보류](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-c)
 
 </details>
 
@@ -29,9 +29,9 @@
 
 지위 제한(지위 잠금)은 확인된 위반에 대해서만 부과된다. 확인된 위반, 징계와 무관한 역량 변경 또는 잠정 보호 보류로 인해 관문 경로 이용이 실질적으로 제한·축소·보류되는 경우마다 다음 심사 규칙이 적용된다.
 
-- **확인된 위반 뒤의 지위 잠금:** 위반이 확인된 판정 뒤의 [지위 잠금](definitions/standing.md#defa311-standing-lock)([Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks)(*위반과 지위 잠금*)).
+- **확인된 위반 뒤의 지위 잠금:** 위반이 확인된 판정 뒤의 [지위 잠금](definitions/subcore_03.accountability_standing.md#defa311-standing-lock)([Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks)(*위반과 지위 잠금*)).
 - **징계와 무관한 역량 변경:** 재시험 불합격 또는 직무 관련 역량의 확인된 변화 뒤에 부정행위 없이 역량 승인이 제한되거나 철회되는 경우([Article XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility)(*기여, 역량 기준 및 관문 경로 자격*); [제11장 §3.2 역량 기준과 승인](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)).
-- **일시적 잠정 보호:** 사건이 아직 진행 중이고 아무것도 확인되기 전의 일시적 보호 제한([제16장 §4 잠정적 보호](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)). 특정 지각체의 관문 경로 이용에 대해서는 [제16장 §4 특정 지각체 경로에 대한 잠정 보류](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)에 따른 [잠정 보류](definitions/accountability_and_redress.md#defa-s113-interim-hold)를 뜻한다.
+- **일시적 잠정 보호:** 사건이 아직 진행 중이고 아무것도 확인되기 전의 일시적 보호 제한([제16장 §4 잠정적 보호](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection)). 특정 지각체의 관문 경로 이용에 대해서는 [제16장 §4 특정 지각체 경로에 대한 잠정 보류](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)에 따른 [잠정 보류](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)를 뜻한다.
 
 각 경우에 제도는 [**최소 제한·기간 제한·심사 가능한 제약 원칙**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)을 적용하고 다음을 해야 한다.
 

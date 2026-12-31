@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">เส้นทางอ้างอิง</span></strong></summary>
 
 - ต้นทาง: [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
-- อ่านร่วมกับ: [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- อ่านร่วมกับ: [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 
 </details>
 

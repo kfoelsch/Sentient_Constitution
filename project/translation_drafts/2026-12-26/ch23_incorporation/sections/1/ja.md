@@ -11,19 +11,19 @@
 <summary><strong><span style="color: #2563eb;">参照</span></strong></summary>
 
 - 上流：
-  - [**文献集**](definitions/corpus_and_authority.md#defi13-corpus) (*実施文献集の列挙と保管の枠組み*);
-  - [**重要性**](definitions/materiality_and_scrutiny.md#defo-s16-materiality) および
-  - [**重大な影響**](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) 内
+  - [**文献集**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*実施文献集の列挙と保管の枠組み*);
+  - [**重要性**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) および
+  - [**重大な影響**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) 内
   - [第3章](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*第3節で参照*);
   - [第2章](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (
-  - [**安全（憲法上の制約）**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [**真実（憲法上の制約）**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), 比例性、必要性、システム評価).
+  - [**安全（憲法上の制約）**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [**真実（憲法上の制約）**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), 比例性、必要性、システム評価).
 - 下流参照： [§3 保管、版、運用上の効力](#3-custody-editions-and-operative-effect) (*何を実施し、どの版を固定し、誰が保管するか*); [§4 保護措置](#4-safeguards) (*変更防止と回避防止の規則*); [§5 採択の枠組みと権限の範囲](#5-adoption-framing-and-scope-of-authority) (*採択と管轄権の記述方法*).
 - 併読：
   - [第4章](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*権利最低基準の解釈上の境界*);
-  - [権限の積層と内部階層](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)、
-  - [信頼](definitions/stewardship_and_trust.md#defc41-trust), および
-  - [信頼性](definitions/stewardship_and_trust.md#defc43-trustworthiness) 内
+  - [権限の積層と内部階層](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)、
+  - [信頼](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust), および
+  - [信頼性](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) 内
   - [第3章](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000);
   - [第2章 §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*衝突手続、ここでは繰り返さない*);
   - [サブコア10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) および
@@ -42,11 +42,11 @@
 
 **役割：** 本章は実施ファイルに効力を与える。採択が有効な場合、
 
-- 指定された**実施テキスト**ファイルのうち、[**文献集**](definitions/corpus_and_authority.md#defi13-corpus)項（[第3章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)）に列挙されたものは、対象となる義務について**権威ある実施テキスト**として拘束力を持つ。
+- 指定された**実施テキスト**ファイルのうち、[**文献集**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)項（[第3章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)）に列挙されたものは、対象となる義務について**権威ある実施テキスト**として拘束力を持つ。
 - これらのファイルは本憲法の実施の詳細を示す。**第2章**に従って読み、憲法に取って代わることはない。
 - 体裁上ファイルを一つの文書にまとめても、その一覧に残る限り地位は**変わらない**。
 - これらの巻のどこからでも、**第23章**または編入ファイルへの参照は、対応する**採択済み**義務を援用する。ただし、**適用される場合**かつ**明示された採択範囲内**に限る。
-- [サブコア](definitions/corpus_and_authority.md#subcore)は実施テキスト**ではない**。本憲法の一部であり、別途編入することなくすべての採択者を拘束し、所属する章と同じ版に固定される。
+- [サブコア](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)は実施テキスト**ではない**。本憲法の一部であり、別途編入することなくすべての採択者を拘束し、所属する章と同じ版に固定される。
 
 **章の範囲：**本章は次を扱う。
 

@@ -15,9 +15,9 @@
 - Önceki dayanaklar: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Bölüm 16 §5.1 — Acil önlemler ve sürdürme yükü](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [varsayılan geçici yaklaşım](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Sonraki bölümler: belirlenmiş uygulama metinlerindeki olay, sınırlama, yayımlama, devam ve olay sonrası inceleme süreçleri.
 - Birlikte okuyun:
-  - [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [Kanıtın Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [Geçici Süreklilik Yetkisi](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [Zamanındalık](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [Kanıtın Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [Geçici Süreklilik Yetkisi](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — Yönetişim organları zedelendiğinde yönetişimin sürekliliği](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*geniş çaplı zedelenme ve son çare koruyucusu*);
   - [S6-A §6 — Koltuk Kataloğu — süreç rolü örnekleri ve işleyiş sınırları](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

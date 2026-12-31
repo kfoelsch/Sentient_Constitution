@@ -25,7 +25,7 @@
 **依据:**
 
 - 序言:
-  - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad): [问责](definitions/apex_accountability_leg.md#accountability) 和 [监督](definitions/apex_oversight_leg.md#oversight), 因为有约束力的对外承诺保持公开且可核查;
+  - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad): [问责](definitions/subcore_03.apex_accountability_leg.md#accountability) 和 [监督](definitions/subcore_03.apex_oversight_leg.md#oversight), 因为有约束力的对外承诺保持公开且可核查;
   - [两个宪法目标](core_00.000_preamble.md#two-constitutional-aims): [繁荣](core_00.000_preamble.md#flourishing) 和 [连续性](core_00.000_preamble.md#continuity), 因为有感知的存在跨越国界和政府更迭仍享有保护及行动权;
 - 第二章原则:
   - [职责分离](core_02.050_governance_incentive_application.md#173-separation-of-duties);

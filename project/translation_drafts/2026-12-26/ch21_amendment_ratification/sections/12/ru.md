@@ -13,7 +13,7 @@
 - Предшествующие положения: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) действительность хранения; [Глава двадцать вторая §5.1](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000 §5.1)внутренняя иерархия для сторон.
 - Подразделы: [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties).
 - Последующие положения: [§3](#3-amendment-procedure-requirements) уведомление и запись вступления в силу.
-- Читать вместе с: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*механизм классификации систем*) и [Подкорпус 8-A — Классификация систем](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** классификация по §12.1; [Глава третья *Корпус*](definitions/corpus_and_authority.md#defi13-corpus).
+- Читать вместе с: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*механизм классификации систем*) и [Подкорпус 8-A — Классификация систем](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** классификация по §12.1; [Глава третья *Корпус*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 </details>
 
 <br>

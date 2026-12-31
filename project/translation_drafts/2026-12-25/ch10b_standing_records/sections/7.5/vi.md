@@ -11,7 +11,7 @@
 
 Xung đột và quy tắc lưu giữ khác theo chủ thể. Nếu là Bên có Điều lệ, phạm vi hay hệ thống họ quản hộ, đó là **Hồ sơ nhà vận hành**. Nếu là sinh thể hay tổ chức dùng, dựa vào hay bị ảnh hưởng bởi hệ thống, đó là **Hồ sơ bên liên quan**. Trường hợp khác theo *Tách biệt nghĩa vụ* và *Không tự lưu giữ*. Cả hai loại theo các quy tắc ấy, đáp án hẹp hơn chi phối. Nếu gồm cả hai bên, quy tắc nhà vận hành áp dụng.
 
-- **Hồ sơ nhà vận hành:** Xung đột thường trực vì Bên có Điều lệ sẽ tự xét. Mọi cơ quan trong [Tuyến Kiểm soát Thực chất](definitions/governance_architecture.md#defa-s48-material-control-line) của họ bị loại khỏi mọi Hồ sơ này trong toàn phạm vi.
+- **Hồ sơ nhà vận hành:** Xung đột thường trực vì Bên có Điều lệ sẽ tự xét. Mọi cơ quan trong [Tuyến Kiểm soát Thực chất](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) của họ bị loại khỏi mọi Hồ sơ này trong toàn phạm vi.
   - Bản đồ Vai trò nêu thẩm quyền mở, người lưu, ghế khiếu nại và đường độc lập, tất cả ngoài tuyến đó ([Chương Năm §6 Bản đồ Vai trò Điều lệ và Lưu giữ Hồ sơ](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
   - Bên có Điều lệ không được chọn, bổ nhiệm, tài trợ qua kênh họ kiểm soát, bãi nhiệm hay tự đổi các mục này.
   - Không cơ quan bên trong nào được giữ các ghế này, riêng hay theo bảo đảm kiêm nhiệm.

@@ -25,9 +25,9 @@
 
 - 前文：
   - [憲法の四本柱](core_00.000_preamble.md#constitutional-tetrad)：本ファイルが担う柱は次のとおり。
-    - [参加](definitions/apex_participation_leg.md#participation)：非公式・無償の仕事も正式資格と同じ基準で満たせる。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：各重みと認定結果は根拠と異議を申し立てられる者を示す。
-    - [適時性](definitions/apex_timeliness_leg.md#timeliness)：重みは手動承認を待たず自動計算される。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：非公式・無償の仕事も正式資格と同じ基準で満たせる。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：各重みと認定結果は根拠と異議を申し立てられる者を示す。
+    - [適時性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：重みは手動承認を待たず自動計算される。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが資する二つの目的。
     - [繁栄](core_00.000_preamble.md#flourishing)：センティエントは不要な障壁なく準備のできた役割に就く。
     - [継続性](core_00.000_preamble.md#continuity)：他者が依存する役割は準備のできたセンティエントが担う。

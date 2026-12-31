@@ -53,7 +53,7 @@
       - [अनुच्छेद XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*न्याय मर्यादा*);
       - [अनुच्छेद XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*वेळेत निराकरण*).
 - वाचन सहाय्य:
-  - सोबत वाचा: [*स्थान स्थिती, योगदान व उल्लंघन*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*प्रमाणित व्याख्येचा संदर्भ*).
+  - सोबत वाचा: [*स्थान स्थिती, योगदान व उल्लंघन*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*प्रमाणित व्याख्येचा संदर्भ*).
   - सोबत वाचा: [README.md](README.md) (*वाचनक्रम*); [doc_architecture.md](doc_architecture.md) (*स्वीकारल्याशिवाय बंधनकारक नसलेले संपादकीय नकाशे*).
   - *सोडवलेली उदाहरणे (नवा नियम नाही):* [CJS-14.105 उपयोग उदाहरणे](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) मधील प्रत्येक पूर्ण उदाहरण प्रश्न १ पासून सुरू होते, उदा.
     - [CJS-14.105 §1 बालकाकडे दुर्लक्ष / काळजी कर्तव्यात अपयश (स्तर A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

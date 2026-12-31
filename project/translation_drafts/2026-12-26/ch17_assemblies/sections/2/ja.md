@@ -16,9 +16,9 @@
 
 - 前文：
   - [憲法の四本柱](core_00.000_preamble.md#constitutional-tetrad)：本章が担う柱：
-    - [参加](definitions/apex_participation_leg.md#participation)：有感者は議会を選び、投票に質問を付し、すべての票を確認できる。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：議員と執行機関は各行為記録で責任を負い、交代させられる。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：議会は執行機関を質問し解任し、審理機関はすべての議会行為を審査する。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：有感者は議会を選び、投票に質問を付し、すべての票を確認できる。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：議員と執行機関は各行為記録で責任を負い、交代させられる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：議会は執行機関を質問し解任し、審理機関はすべての議会行為を審査する。
   - [二つの憲法上の目標](core_00.000_preamble.md#two-constitutional-aims)：本章が資する両目標：
     - [繁栄](core_00.000_preamble.md#flourishing)：一般規則と予算は、それに従って暮らす共同体に近いところで作られる。
     - [継続性](core_00.000_preamble.md#continuity)：類型別の緊急事態は期限どおりに終わり、選挙が再開され、危機後も自治が続く。

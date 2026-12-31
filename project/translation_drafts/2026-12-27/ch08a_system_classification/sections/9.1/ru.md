@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 Куда направляется оспаривание
 
-Решение о классификации на основе [Предметная существенность](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) оспаривается по существующему пути без нового ведомства, форума или сбора:
+Решение о классификации на основе [Предметная существенность](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) оспаривается по существующему пути без нового ведомства, форума или сбора:
 
 - **Для системы:** [CS-8.305 §7.4 Оспаривание записи классификации системы](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **Для учреждения:**

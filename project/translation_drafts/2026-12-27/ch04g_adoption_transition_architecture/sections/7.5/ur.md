@@ -10,5 +10,5 @@
 
 جہاں بنیادی طور پر غیر مطابق پرانے نظام یا ملکیت کو مطابق نہ بنایا جا سکے یا اس کا ذمہ دار تعاون سے انکار کرے:
 
-- **اصلاح:** اختیار کرنے والا اسے [اثاثہ اصلاح](definitions/reopening_and_review.md#defc-i4-asset-remediation) کو [آرٹیکل XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*غیر مطابق ملکیت اور نظام اور رضاکارانہ حوالگی کی ترغیبات*) کے تحت بھیجتا ہے؛ اور
+- **اصلاح:** اختیار کرنے والا اسے [اثاثہ اصلاح](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) کو [آرٹیکل XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*غیر مطابق ملکیت اور نظام اور رضاکارانہ حوالگی کی ترغیبات*) کے تحت بھیجتا ہے؛ اور
 - **غلط استعمال:** مستقل آئین مخالف استعمال [آرٹیکل XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*ملکیت اور وسائل کا آئین مخالف استعمال*) کے تحت رہتا ہے۔

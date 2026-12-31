@@ -14,7 +14,7 @@
 
 - तत्काल मामलों की स्वीकृति;
 - आपात अंतरिम राहत देने का प्राधिकार;
-- अधिकार-न्यूनतम, [साक्ष्य संरक्षण](definitions/transparency_and_audit.md#defo13-evidence-preservation) और सुरक्षा-महत्त्वपूर्ण मामलों की पहचान के लिए पर्याप्त मार्ग या छँटाई;
-- [साक्ष्य संरक्षण](definitions/transparency_and_audit.md#defo13-evidence-preservation) के अंतर्गत अभिलेख संरक्षण और अभिरक्षा शृंखला;
+- अधिकार-न्यूनतम, [साक्ष्य संरक्षण](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) और सुरक्षा-महत्त्वपूर्ण मामलों की पहचान के लिए पर्याप्त मार्ग या छँटाई;
+- [साक्ष्य संरक्षण](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) के अंतर्गत अभिलेख संरक्षण और अभिरक्षा शृंखला;
 - आपात आदेशों को चुनौती देने का मार्ग;
 - संभव होने पर सामान्य मंच समीक्षा बहाल करने का मार्ग।

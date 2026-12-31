@@ -16,8 +16,8 @@ Bir ihlal kendi başına ciddi olabilir ve ayrıca bir gözetim organını ele g
 
 - Önsöz:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bölümün taşıdığı ilkeler:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): herkesin dayandığı korumaları hedef alanlar bunun hesabını vermelidir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): anayasa karşıtı kusurlu davranış nitelendirmesi dardır ve kötüye kullanıma karşı ek güvenceler taşır;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): herkesin dayandığı korumaları hedef alanlar bunun hesabını vermelidir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): anayasa karşıtı kusurlu davranış nitelendirmesi dardır ve kötüye kullanıma karşı ek güvenceler taşır;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bölümün hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): her duyarlı varlığın dayandığı korumalar savunulur;
     - [Süreklilik](core_00.000_preamble.md#continuity): en ağır zararı adlandırmak anayasal düzeni zaman içinde korur;

@@ -8,7 +8,7 @@
 <a id="32-when-it-is-unclear"></a>
 #### 3.2 Cuando no está claro
 
-Si cabe más de un tipo, rigen las protecciones aplicables **más fuertes**. Use el tipo más protector que aún encaje, proporcionado al [Impacto material](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) y la [Proporcionalidad](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+Si cabe más de un tipo, rigen las protecciones aplicables **más fuertes**. Use el tipo más protector que aún encaje, proporcionado al [Impacto material](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) y la [Proporcionalidad](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality).
 
 La protección más débil solo se permite con una **excepción justificada y documentada** conforme a **CJS-3.125 §12** (*términos de carga de justificación y restricciones*). Los sistemas **no** deben aplicar selectivamente clasificaciones menos restrictivas para permitir acceso, procesamiento o divulgación que de otro modo estarían prohibidos.
 

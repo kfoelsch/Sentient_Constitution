@@ -23,7 +23,7 @@
 - 全項目があり、提出者が監査人、被監査者、または結果を持つフォーラムか認証者であることのみ確認する。
 - 完備しているか欠けているものを記した日付入り受領証を出す。
 - [Subcore 15-D §3 Access Classes](subcore_16.040_forum_record_retention_custody.md#3-access-classes)に従い各公式記録をアクセス区分で分類し、台帳を保つ。結果は原則公開する。制限は同節に基づき正当化し、後の審査経路を残す。
-- [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)の境界を越える可能性、資金や資源の流用・隠蔽、未開示の利益相反、不整合な報奨を示す所見を、判断せず**CF-15.415 §4**（*受付振分け機関*）に送る。
+- [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)の境界を越える可能性、資金や資源の流用・隠蔽、未開示の利益相反、不整合な報奨を示す所見を、判断せず**CF-15.415 §4**（*受付振分け機関*）に送る。
 - 被監査者の認証、検証、再認証を扱う**公正性**フォーラムに結果の提出を知らせ、システムまたは機関認証記録から引用できるようにする。
 
 **公正性登記官がしないこと。**
@@ -39,7 +39,7 @@
 
 **保護措置。**
 - **受領証は承認ではない。** 登記官の確認は行政事務であり、フォーラムを拘束しない。
-- **棚上げ禁止。** 受領結果を七日以内に台帳に記入する。留保、遅延、埋没させてはならない。アクセス拒否や監査妨害についての監査人報告は[Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)である。
+- **棚上げ禁止。** 受領結果を七日以内に台帳に記入する。留保、遅延、埋没させてはならない。アクセス拒否や監査妨害についての監査人報告は[Protected Reporting (Whistleblowing)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)である。
 - **許可の関門ではない。** 遅延、誤り、拒否は被監査者の運営を止めない。未実施や遅れた監査は記録し修正する欠陥である。被監査者または監査人は**CF-15.415 §4**（*受付振分け機関*）の経路で争える。
 - **誘導禁止。** 資金、手数料、分類で被監査者を好みの監査人やフォーラムへ誘導してはならない。
 - **自己裁定禁止。** 結果を受けた登記官の職員は当事者の財務や資源の争議の本案審理に加わらない（**CF-15.425**（*公正性保護、掌握防止、自己裁定防止支援*））。

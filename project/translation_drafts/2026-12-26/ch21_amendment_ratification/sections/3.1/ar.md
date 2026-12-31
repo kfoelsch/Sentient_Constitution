@@ -12,17 +12,17 @@
 
 - المراجع السابقة: [§1](#1-purpose-role-and-scope) *الغرض*.
 - المراجع اللاحقة: [§3.2](#32-proposal-hearing-and-comment-window) المقترح وجلسة الاستماع ومهلة التعليق.
-- يُقرأ مع: [الفصل الثالث *المتن الجامع*](definitions/corpus_and_authority.md#defi13-corpus) و [*المتن الفرعي*](definitions/corpus_and_authority.md#subcore).
+- يُقرأ مع: [الفصل الثالث *المتن الجامع*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) و [*المتن الفرعي*](definitions/subcore_03.integrative_corpus_and_authority.md#subcore).
 </details>
 
 <br>
 
 *بعبارة بسيطة: إجراء واحد يعدل المتن الأساسي والفرعي ونص التنفيذ، ولا يجوز تغيير الأساسي بإقحامه في تعديل تنفيذي.*
 
-يعدل هذا الإجراء كل طبقة من الدستور و[المتن الجامع](definitions/corpus_and_authority.md#defi13-corpus) الخاص به:
+يعدل هذا الإجراء كل طبقة من الدستور و[المتن الجامع](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) الخاص به:
 
 - **الملفات الأساسية:** تغيير المتن الأساسي تعديل لهذا الدستور.
-- **ملفات المتن الفرعي:** تغيير ملف [متن فرعي](definitions/corpus_and_authority.md#subcore) تعديل لهذا الدستور.
+- **ملفات المتن الفرعي:** تغيير ملف [متن فرعي](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) تعديل لهذا الدستور.
 - **نص التنفيذ:** يعدل ملف التنفيذ المدرج في المتن الجامع بالإجراء نفسه.
 
 يتبع كل تغيير كهذا الفصل كاملًا، بما فيه التدقيق المشدد بموجب **القسم ٤** إن مس الحقوق. ولا يجوز تغيير المتن الأساسي أو الفرعي بتحرير نص التنفيذ.

@@ -7,4 +7,4 @@
 
 #### 6.6 Daimi kayıt altına alma
 
-Haritanın ne söylemesi gerektiği, haritanın türüne bağlıdır. [Daimi Kayıt](definitions/standing.md#defa312-standing-record)çünkü her iki tür de farklı çıkar çatışmalarıyla karşı karşıyadır (10-B §7 Kayıt saklama ve açma yetkisi, *Konuya göre iki tür ayakta kayıt*). Onuncu Bölüm, dört koltuklu zemini plakların kendisine uyguluyor. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)
+Haritanın ne söylemesi gerektiği, haritanın türüne bağlıdır. [Daimi Kayıt](definitions/subcore_03.accountability_standing.md#defa312-standing-record)çünkü her iki tür de farklı çıkar çatışmalarıyla karşı karşıyadır (10-B §7 Kayıt saklama ve açma yetkisi, *Konuya göre iki tür ayakta kayıt*). Onuncu Bölüm, dört koltuklu zemini plakların kendisine uyguluyor. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)

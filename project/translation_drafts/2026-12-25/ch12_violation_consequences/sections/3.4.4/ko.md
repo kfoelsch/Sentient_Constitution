@@ -10,9 +10,9 @@
 
 *쉽게 말해 발급한 제한과 제공한 구제 사이의 격차 확대는 경고다.*
 
-발급한 제한 대비 시작한 구제와 판단한 복원의 비율은 [헌법 성과 측정군](definitions/apex_constitutional_performance.md#measuring-constitutional-performance)의 헌법 성과 지표다. 연속 기간에 비율이 커지면 다음의 증거다.
+발급한 제한 대비 시작한 구제와 판단한 복원의 비율은 [헌법 성과 측정군](definitions/subcore_03.apex_constitutional_performance.md#measuring-constitutional-performance)의 헌법 성과 지표다. 연속 기간에 비율이 커지면 다음의 증거다.
 
-- 위반 측의 [회피 가능한 부담](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden). 그리고
+- 위반 측의 [회피 가능한 부담](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden). 그리고
 - 구제 측의 [§5 집행 현실성과 구제 체계](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) 문서상 경로 실패.
 
 이 비율은 중립적인 운영 지표가 아니다.

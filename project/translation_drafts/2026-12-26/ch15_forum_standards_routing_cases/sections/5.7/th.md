@@ -13,7 +13,7 @@
 
 เก็บบันทึกคดีเวทีในที่ผู้มีความรู้สึกที่ต้องใช้เข้าถึงได้และไม่มีความล้มเหลวครั้งเดียวลบได้
 
-- ส่วนสาธารณะของบันทึกคดีอยู่ใน [ห้องสมุดรัฐธรรมนูญ](definitions/forums_and_routing.md#defa22-constitutional-library) ส่วนจำกัดเก็บครบใน [หอจดหมายเหตุรัฐธรรมนูญ](definitions/forums_and_routing.md#defa21-constitutional-archive) และรายการผนึกทุกชิ้นมีเครื่องหมายในห้องสมุด
+- ส่วนสาธารณะของบันทึกคดีอยู่ใน [ห้องสมุดรัฐธรรมนูญ](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library) ส่วนจำกัดเก็บครบใน [หอจดหมายเหตุรัฐธรรมนูญ](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive) และรายการผนึกทุกชิ้นมีเครื่องหมายในห้องสมุด
 - ผู้ดูแลที่เป็นอิสระจากเวทีผู้ทำรายการเก็บห้องสมุดและจดหมายเหตุ
 - เมื่อคดีปิด รายการไม่ประจำแต่ละรายการมีสำรองทางกายภาพ เก็บออฟไลน์แยกจากระบบเวที รายการประจำไม่ต้องมี หากสงสัยให้ถือว่าไม่ประจำ
-- สำรองทางกายภาพของ [บันทึกสำคัญ](definitions/forums_and_routing.md#defa24-essential-record) อยู่ในอย่างน้อยสามแห่งต่างภูมิภาค บันทึกสถานะช่อง 5 ขึ้นไปเป็นบันทึกจำเป็น ([ซับคอร์ 10-B §8.5 สำรองทางกายภาพและสำเนารับรอง](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies))
+- สำรองทางกายภาพของ [บันทึกสำคัญ](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) อยู่ในอย่างน้อยสามแห่งต่างภูมิภาค บันทึกสถานะช่อง 5 ขึ้นไปเป็นบันทึกจำเป็น ([ซับคอร์ 10-B §8.5 สำรองทางกายภาพและสำเนารับรอง](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies))

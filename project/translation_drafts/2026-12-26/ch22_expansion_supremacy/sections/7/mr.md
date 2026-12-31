@@ -17,7 +17,7 @@
   - [प्रकरण तेवीस §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*नमुना संविधान; कोण स्वीकार करू शकतो; अस्वीकाराचा अंमलबजावणीसाठी अर्थ*).
 - उपविभाग: [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks).
 - पुढील: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) येथील मर्यादित बंधनकारक प्रभावातच लागू होतात; [प्रकरण एकवीस §12](core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12) हीच एकमेव स्वीकार प्रक्रिया आहे.
-- सोबत वाचा: [अधिकाराचा क्रम व अंतर्गत श्रेणीक्रम](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*वैध स्रोत, स्वीकार आणि शासन स्तराच्या व्याप्तीतील सर्वोच्चता*); [प्रकरण तेवीस §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*अंशतः स्वीकाराने संस्थेची विद्यमान जमीन, सल्लामसलत किंवा FPIC कर्तव्ये कमी होऊ नयेत*).
+- सोबत वाचा: [अधिकाराचा क्रम व अंतर्गत श्रेणीक्रम](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*वैध स्रोत, स्वीकार आणि शासन स्तराच्या व्याप्तीतील सर्वोच्चता*); [प्रकरण तेवीस §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*अंशतः स्वीकाराने संस्थेची विद्यमान जमीन, सल्लामसलत किंवा FPIC कर्तव्ये कमी होऊ नयेत*).
 </details>
 
 <br>

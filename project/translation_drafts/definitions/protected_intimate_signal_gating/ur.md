@@ -18,16 +18,16 @@
     - [آرٹیکل VI-C: امتیاز کی ممانعت](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - جب نجی اندازہ جسمانی سالمیت سے متعلق ہو تو [آرٹیکل VII-A: اپنے جسم کی ملکیت](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)
     - نجی اشاروں کے عمل سے متعلق ثبوت اور مشاہدے کے راستوں کے لیے [آرٹیکل XVIII-A: آڈٹ کی قابلیت اور قابل مشاہدہ ثبوت](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)۔
-- گروہ کا جزو: [امتیاز کی ممانعت، محفوظ خصوصیات، وقار، نجی اشاروں کی پابندی اور آرٹیکل VII-E کی حیثیت کا تابع گروہ](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination)۔
+- گروہ کا جزو: [امتیاز کی ممانعت، محفوظ خصوصیات، وقار، نجی اشاروں کی پابندی اور آرٹیکل VII-E کی حیثیت کا تابع گروہ](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination)۔
 - ساتھ پڑھیں:
-  - [محفوظ خصوصیات](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics)،
-  - [محفوظ خصوصیات کا متبادل اشاروں کے طور پر استعمال اور غیر مساوی اثر](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact)،
-  - [رضامندی](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent)،
-  - [جنسی رضامندی](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual)،
-  - [جبر اور ہیرا پھیری](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)،
-  - [وقار اور مساوی اخلاقی حیثیت](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)،
-  - [اصلی انصاف](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness)، اور
-  - [محفوظ داخلی حالتوں کی حد اور قسم N سے گریز کی ممانعت](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)۔
+  - [محفوظ خصوصیات](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics)،
+  - [محفوظ خصوصیات کا متبادل اشاروں کے طور پر استعمال اور غیر مساوی اثر](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact)،
+  - [رضامندی](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent)،
+  - [جنسی رضامندی](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s13-consent-sexual)،
+  - [جبر اور ہیرا پھیری](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation)،
+  - [وقار اور مساوی اخلاقی حیثیت](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)،
+  - [اصلی انصاف](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)، اور
+  - [محفوظ داخلی حالتوں کی حد اور قسم N سے گریز کی ممانعت](../../../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)۔
 </details>
 
 <br>
@@ -60,7 +60,7 @@
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **پیمائش اور جائزہ کیسے لیں**
-  - **بنیادی پیمائش:** [شرکت کی پیمائش کا خاندان](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — کیا متاثرہ احساس رکھنے والی ہستیاں آواز، رسائی، دیانت دار غور و فکر، سیکھنے اور رازداری کے ساتھ منصفانہ شرکت کر سکتی ہیں؟ پوچھیں کہ ضروری محدود جواز یا شرائط کے بغیر درج ذیل تو نہیں ہو رہا:
+  - **بنیادی پیمائش:** [شرکت کی پیمائش کا خاندان](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) — کیا متاثرہ احساس رکھنے والی ہستیاں آواز، رسائی، دیانت دار غور و فکر، سیکھنے اور رازداری کے ساتھ منصفانہ شرکت کر سکتی ہیں؟ پوچھیں کہ ضروری محدود جواز یا شرائط کے بغیر درج ذیل تو نہیں ہو رہا:
     - نجی مواد، جنسی تاریخ کے اشارے، ملتے جلتے اندازے یا تجارتی جنسی خدمات کی حقیقی یا سمجھی جانے والی حیثیت سے رسائی روکنا:
       - روزگار؛
       - رہائش؛
@@ -71,13 +71,13 @@
       - اسی طرح کی رسائی؛ یا
     - “غیر جانب دار” قواعد جو بنیادی طور پر آرٹیکل VII-E کے محفوظ طرز عمل پر بوجھ ڈالتے ہیں۔
 
-    **بنیادی جائزہ:** نجی مواد یا جنسی تاریخ کے اشاروں کو نکالنے، فہرست بنانے، اندازہ لگانے یا نمبر دینے والے عمل، بشمول روزگار، حیثیت، شہرت یا ایسی چھان بین، کو امتیاز اور معلومات کے غلط استعمال سے نقصان کا زیادہ خطرہ سمجھیں۔ [ضرورت](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) اور [تناسب](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) کے تحت محدود جواز لازم ہے۔ یہ عمل ان سے مطابقت رکھیں:
+    **بنیادی جائزہ:** نجی مواد یا جنسی تاریخ کے اشاروں کو نکالنے، فہرست بنانے، اندازہ لگانے یا نمبر دینے والے عمل، بشمول روزگار، حیثیت، شہرت یا ایسی چھان بین، کو امتیاز اور معلومات کے غلط استعمال سے نقصان کا زیادہ خطرہ سمجھیں۔ [ضرورت](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) اور [تناسب](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) کے تحت محدود جواز لازم ہے۔ یہ عمل ان سے مطابقت رکھیں:
     - آرٹیکل VII-A (اپنے جسم کی ملکیت)؛
     - آرٹیکل XVIII-A (آڈٹ کی قابلیت اور قابل مشاہدہ ثبوت)؛
     - [ذیلی حصہ 4-A — ڈیٹا کی اقسام](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) اور [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (معلومات کی اقسام اور برتاؤ)؛
-    - [وقار اور مساوی اخلاقی حیثیت](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)؛
-    - [اعتراض کی قابلیت](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)؛
-    - [شفافیت](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency)؛ اور
+    - [وقار اور مساوی اخلاقی حیثیت](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)؛
+    - [اعتراض کی قابلیت](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)؛
+    - [شفافیت](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)؛ اور
     - آرٹیکل VI-C (امتیاز کی ممانعت)۔
 
     آرٹیکل VII-E کے دائرے میں تجارتی جنسی خدمات کے کام کی حقیقی یا سمجھی جانے والی حیثیت جب درج ذیل تک رسائی طے کرے تو خاص احتیاط کریں:

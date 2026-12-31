@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- يُقرأ مع: [خط السيطرة المادية](definitions/governance_architecture.md#defa-s48-material-control-line); [سجل الأهلية](definitions/standing.md#defa312-standing-record).
+- يُقرأ مع: [خط السيطرة المادية](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [سجل الأهلية](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [خريطة أدوار الميثاق](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [ميثاق النظام](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [ميثاق المؤسسة](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [خريطة أدوار الميثاق](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [ميثاق النظام](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [ميثاق المؤسسة](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *بعبارات بسيطة: ميثاق النظام أو المؤسسة هو الموضع الذي تُسمى فيه شاغلو المقاعد. فهو يتضمن قائمة منشورة بمن يجوز لهم شغل كل مقعد في الأفعال التي يغطيها، كيلا يختار الطرف من يتولى فحصه. وتبقى قواعد صحة التعيين في الفصل السادس. وحفظ سجلات الوضعية ليس قائمة منفصلة؛ بل هو جزء من الخريطة نفسها.*
 
-يحمل كل ميثاق نظام أو مؤسسة [خريطة أدوار الميثاق](definitions/systems_institutions_charters.md#defc-s92-charter-role-map): قائمة منشورة بشاغلي كل مقعد. ويلزم [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) كل جهة متبنية تتخذ أفعالاً ملزمة مادياً بها، ويبين ما يجب أن تسميه الخريطة. ويوضح هذا القسم ما يفعله الميثاق بهذه الخريطة.
+يحمل كل ميثاق نظام أو مؤسسة [خريطة أدوار الميثاق](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map): قائمة منشورة بشاغلي كل مقعد. ويلزم [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) كل جهة متبنية تتخذ أفعالاً ملزمة مادياً بها، ويبين ما يجب أن تسميه الخريطة. ويوضح هذا القسم ما يفعله الميثاق بهذه الخريطة.

@@ -10,8 +10,8 @@
 
 每个指标连续衡量经济偏离正常状态的程度。
 
-- **全国:** [全国经济指标](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge)涵盖整个采纳主体，无论其是否自称国家。
-- **区域:** [区域经济指标](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge)涵盖一个区域，并与该区域自身的正常状态比较。有区域的采纳主体为每个区域保有一个指标。
+- **全国:** [全国经济指标](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge)涵盖整个采纳主体，无论其是否自称国家。
+- **区域:** [区域经济指标](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge)涵盖一个区域，并与该区域自身的正常状态比较。有区域的采纳主体为每个区域保有一个指标。
 
 相同的三个刻度构成每个指标的尺度。
 

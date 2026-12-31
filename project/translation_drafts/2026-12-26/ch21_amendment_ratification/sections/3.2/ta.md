@@ -12,7 +12,7 @@
 
 - முந்தைய மேற்கோள்கள்:
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) தீவிர ஆய்வு;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) நடைமுறைச் சோதனை 2 மற்றும் [முன்மொழிவு வெளியீட்டின் ஒருமைப்பாடு](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) நடைமுறைச் சோதனை 2 மற்றும் [முன்மொழிவு வெளியீட்டின் ஒருமைப்பாடு](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [அத்தியாயம் இரண்டு §16.7 பங்குதாரர் நலன்களைப் பிரதிநிதித்துவப்படுத்தும் கடமை](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (அமைப்பு பாதிப்போருக்கான பொறுப்பாளர்களின் கடமை);
   - [அத்தியாயம் இருபது §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (20.000 §4)உள்ளடக்கச் சோதனை 1 அதை யார் தீர்மானிப்பது.
 - பிந்தைய மேற்கோள்கள்: [§10](#10-provisional-effect-rule) தற்காலிக விளைவு; [§3.3](#33-recorded-effectiveness) பதிவான செயல்பாடு.

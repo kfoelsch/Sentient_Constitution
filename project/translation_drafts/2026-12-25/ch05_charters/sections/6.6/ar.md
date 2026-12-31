@@ -7,4 +7,4 @@
 
 #### 6.6 حفظ سجلات الوضعية
 
-يتوقف ما يجب أن تبينه الخريطة على نوع [سجل الوضعية](definitions/standing.md#defa312-standing-record)، لأن لكل نوع تعارض مصالح مختلفاً (10-B §7 حفظ السجلات وسلطة فتحها، *نوعا سجل الوضعية بحسب موضوعه*). ويطبق الفصل العاشر أرضية المقاعد الأربعة على السجلات نفسها. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)
+يتوقف ما يجب أن تبينه الخريطة على نوع [سجل الوضعية](definitions/subcore_03.accountability_standing.md#defa312-standing-record)، لأن لكل نوع تعارض مصالح مختلفاً (10-B §7 حفظ السجلات وسلطة فتحها، *نوعا سجل الوضعية بحسب موضوعه*). ويطبق الفصل العاشر أرضية المقاعد الأربعة على السجلات نفسها. [Subcore 10-B §7](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)

@@ -25,8 +25,8 @@
 
 - บทนำ
   - [องค์ประกอบรัฐธรรมนูญทั้งสี่](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบที่ไฟล์นี้ครอบคลุม
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): ตอบการโจมตีซ้ำอย่างสม่ำเสมอ;
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): ผู้ทบทวนรู้จำรูปแบบเดียวกันอย่างเดียวกัน;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): ตอบการโจมตีซ้ำอย่างสม่ำเสมอ;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): ผู้ทบทวนรู้จำรูปแบบเดียวกันอย่างเดียวกัน;
   - [เป้าหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่ไฟล์นี้สนับสนุน
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing): คุ้มครองสิ่งมีชีวิตที่มีความรู้สึกจากกลวิธีที่จะเกิดซ้ำ;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): การรู้รูปแบบแต่เนิ่น ๆ ป้องกันไม่ให้การคุ้มครองเสื่อม;

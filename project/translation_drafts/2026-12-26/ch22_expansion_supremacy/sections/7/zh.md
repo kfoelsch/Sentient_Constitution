@@ -17,7 +17,7 @@
   - [第二十三章第5节](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)（23.000 §5）（*示范宪法、谁可采纳及未采纳对执行的意义*）。
 - 小节：[§7.1](#71-non-displacement-and-limited-binding-effect)；[§7.2](#72-alignment-when-used-within-external-legal-frameworks)。
 - 下游：[§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections)仅在此规定的有限约束力内适用；[第二十一章第12节](core_21.000_amendment_ratification.md#12-ratification-and-adoption)（21.000 §12）仍是唯一采纳程序。
-- 参阅：[权力结构与内部层级](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)（*有效法源、采纳及治理层范围内的最高效力*）；[第二十三章第5节](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)（23.000 §5）（*部分采纳不得缩减实体已有的土地、协商或FPIC义务*）。
+- 参阅：[权力结构与内部层级](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)（*有效法源、采纳及治理层范围内的最高效力*）；[第二十三章第5节](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)（23.000 §5）（*部分采纳不得缩减实体已有的土地、协商或FPIC义务*）。
 </details>
 
 <br>

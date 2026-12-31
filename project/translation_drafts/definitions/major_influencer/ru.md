@@ -9,11 +9,11 @@
 - Последующие положения:
   - [Subcore 7-I §7.2 Запись о крупном субъекте влияния](../../../../z_subcore_offices/subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); и
   - [Subcore 15-D §4 Классы хранения и физическое резервное копирование](../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), где запись о крупном субъекте влияния отнесена к Существенным записям.
-- Компонент кластера: [Архитектура управления, децентрализация и концентрация](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Компонент кластера: [Архитектура управления, децентрализация и концентрация](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Читать вместе с:
-  - [Заинтересованная сторона](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Охватываемый орган](../../../../z_subcore_definitions/governance_architecture.md#defa-s41-covered-body), и
-  - [Существенная запись](../../../../z_subcore_definitions/forums_and_routing.md#defa24-essential-record).
+  - [Заинтересованная сторона](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party),
+  - [Охватываемый орган](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body), и
+  - [Существенная запись](../../../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record).
 - Уровень: применяется как в [Слое конституционного договора (CCL), так и в Участии в системе заинтересованных сторон (SSP)](../../../../core_00.000_preamble.md#32-governance-layers) согласно Преамбуле §3.2.
 </details>
 
@@ -25,10 +25,10 @@
     - **Правило:** Суммировать расходы сторон, действующих сообща или через посредников, за весь период суммирования дарений и сопоставлять их с установленными порогами.
     - **Не является оправданием:** Неоплачиваемая защита только собственного интереса сама по себе не устанавливает статус крупного субъекта влияния.
   - **Не входит в охват:** Sentient, который выступает только за собственный интерес, без оплаты и не в интересах кого-либо еще. Сторона, остающаяся ниже всех порогов в течение полного периода суммирования дарений, больше не считается текущим крупным субъектом влияния, однако запись о ней сохраняется.
-  - **Зависит от:** [Заинтересованной стороны](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party); [существенного интереса](../../../../core_00.000_preamble.md#material-stake), на основании которого принимающая сторона может установить более низкие пороги.
+  - **Зависит от:** [Заинтересованной стороны](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party); [существенного интереса](../../../../core_00.000_preamble.md#material-stake), на основании которого принимающая сторона может установить более низкие пороги.
 <a id="major-influencer-a"></a>
 - **Измерение и оценка**
-  - **Основная мера:** [Семейство измерений подотчетности](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — используется для проверки, выявлены ли и задокументированы ли все стороны, превысившие порог.
+  - **Основная мера:** [Семейство измерений подотчетности](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — используется для проверки, выявлены ли и задокументированы ли все стороны, превысившие порог.
     **Основная оценка:** Оценить, что:
     1. расходы и усилия подсчитаны по всем охватываемым органам с учетом сторон, действующих совместно с субъектом или через посредников; и
     2. запись о каждом крупном субъекте влияния хранится как Существенная запись, а физические резервные копии находятся в разных регионах у разных хранителей.

@@ -14,17 +14,17 @@
 
 - 上流:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [重大な拘束力を持つ行為の記録](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [帰属可能な行為](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [帰属の完全性](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [記録の完全性](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [重大な拘束力を持つ行為の記録](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [帰属可能な行為](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [帰属の完全性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [記録の完全性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - 下流: [CS-19.305 §10 検査可能で帰属可能な行為](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — 共通の席規則](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*機械で検証可能な基本形式。プロセスの支援であり、第二の定義ではない*).
 - 併読: [§5 誤った席への回付](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *平易に言えば、重大な拘束力を持つ各行為について、何が起きたか、各席を誰が担ったか、何が決定されたか、異議申立て先はどこかを示す行為記録が必要である。*
 
-実質的に拘束力のあるすべての行為には、特定可能な[実質的に拘束力のある行為の記録](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)（**行為記録**）が必要です。行為記録は、該当するプロセス固有の単一の公式記録、または帰属可能で完全性を保つ相互リンク済み公式記録一式として記録できます。既存の公式記録またはリンク済み記録一式が必要な全要素を明確に特定し、リンクと版履歴を維持し、認可された公式記録経路から引き続きアクセスできる場合、別個の複製文書は不要です。
+実質的に拘束力のあるすべての行為には、特定可能な[実質的に拘束力のある行為の記録](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)（**行為記録**）が必要です。行為記録は、該当するプロセス固有の単一の公式記録、または帰属可能で完全性を保つ相互リンク済み公式記録一式として記録できます。既存の公式記録またはリンク済み記録一式が必要な全要素を明確に特定し、リンクと版履歴を維持し、認可された公式記録経路から引き続きアクセスできる場合、別個の複製文書は不要です。
 
 行為記録には少なくとも次を記載する：
 

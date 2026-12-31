@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Orantılılık](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [Orantılılık](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Vatansızlığın Önlenmesi](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [Vatansızlığın Önlenmesi](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Orantılılık](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [Orantılılık](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Vatansızlığın Önlenmesi](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [Vatansızlığın Önlenmesi](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@ Hareket, göç veya sığınma sınırları İkinci Bölüm §7.1 uyarınca gere
 
 - **Acil durum:** On altıncı Bölüm §5.1 süre sınırı, bireysel temel, orantılı inceleme ve geri yükleme gerektirir. Genel sınır güvenliği veya kapasite iddiaları kalıcı kısıtları haklı çıkarmaz. Gereklilik ve orantılılık bağımsız kanıtlanıp kaydedilmelidir.
 
-- **Dolaylı ret yasağı:** Bürokratik, idari ve tahsis mekanizmaları gerçek etkileriyle değerlendirilir. Başvuranları tüketen gecikmeler, duyarlı varlıkların dışlanmaması ilkesine aykırı belge engelleri ve eşdeğer olmayan hizmetlere yönlendirme uygun değildir. [Duyarlı varlıkların dışlanmaması](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **Dolaylı ret yasağı:** Bürokratik, idari ve tahsis mekanizmaları gerçek etkileriyle değerlendirilir. Başvuranları tüketen gecikmeler, duyarlı varlıkların dışlanmaması ilkesine aykırı belge engelleri ve eşdeğer olmayan hizmetlere yönlendirme uygun değildir. [Duyarlı varlıkların dışlanmaması](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

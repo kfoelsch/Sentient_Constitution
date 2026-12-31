@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल से संबंधित पक्ष:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): हर उपहार का वास्तविक स्रोत पता चलता है;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): स्वतंत्र स्थान संरक्षित पहचान के अनुरोध तय करता है और हर ऊँची सीमा की समीक्षा करता है;
-    - [Participation](definitions/apex_participation_leg.md#participation): शासन कौन करे यह प्राधिकृत समुदाय तय करता है; बाहरी धन नहीं;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): हर उपहार का वास्तविक स्रोत पता चलता है;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): स्वतंत्र स्थान संरक्षित पहचान के अनुरोध तय करता है और हर ऊँची सीमा की समीक्षा करता है;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): शासन कौन करे यह प्राधिकृत समुदाय तय करता है; बाहरी धन नहीं;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह फ़ाइल सेवा करती है:
     - [Flourishing](core_00.000_preamble.md#flourishing): शासन करने वाले उन प्राणियों को जवाब देते हैं जिनकी सेवा करते हैं, धनदाताओं को नहीं;
     - [Continuity](core_00.000_preamble.md#continuity): परिणाम समीक्षा प्रभाव के नए रास्तों को जमने से पहले पकड़ती है;

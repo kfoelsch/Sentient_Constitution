@@ -12,7 +12,7 @@
 
 - 上流：原則：[第一章 §7 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)、[§7.1 制限の規律](core_02.000_values_principles.md#71-limitation-discipline)、[§5 真実](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)。
 - 下流への接続: **VI-A** (*尊厳と道徳的地位の平等*); **VIII-B** (*生殖および系譜の自律*); **VIII-E** (*派生したセンティエントと親システムの関係*); **VIII-F** (*発達中のセンティエント、最善の利益、段階的能力*); **VIII-G** (*分離の禁止*); **VII-A** (*身体の自己所有*); **VII-B** (*心の自己所有*); [第23章](core_22.000_incorporation.md).
-- 関連して読む：[家族、ケア、生殖の自律、インスタンス化](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation)（トピック群の中心）；派生した感知者と親システムの限界について**第VIII-E条**（*派生、インスタンス化、親システムとの関係*）；発達中の感知者の扱いについて[**Def.P3** *発達中の感知者、最善の利益基準、段階的能力*](definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability)；第五章 *家族関係とケア関係*；保護されたケア関係からの分離について**第VIII-G条**（*分離の禁止*）。
+- 関連して読む：[家族、ケア、生殖の自律、インスタンス化](definitions/subcore_03.participation_development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation)（トピック群の中心）；派生した感知者と親システムの限界について**第VIII-E条**（*派生、インスタンス化、親システムとの関係*）；発達中の感知者の扱いについて[**Def.P3** *発達中の感知者、最善の利益基準、段階的能力*](definitions/subcore_03.participation_development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability)；第五章 *家族関係とケア関係*；保護されたケア関係からの分離について**第VIII-G条**（*分離の禁止*）。
 
 </details>
 
@@ -20,8 +20,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [家族関係とケア関係](definitions/development_family_care.md#defp-s42-family-and-care-relationships) · [O](definitions/development_family_care.md#defp-s42-family-and-care-relationships) · [M](definitions/development_family_care.md#family-and-care-relationships-constitutional-a) · [A](definitions/development_family_care.md#family-and-care-relationships-constitutional-a) · [C](definitions/development_family_care.md#family-and-care-relationships-constitutional-c)
-- [感知者の非排除](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [家族関係とケア関係](definitions/subcore_03.participation_development_family_care.md#defp-s42-family-and-care-relationships) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s42-family-and-care-relationships) · [M](definitions/subcore_03.participation_development_family_care.md#family-and-care-relationships-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#family-and-care-relationships-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#family-and-care-relationships-constitutional-c)
+- [感知者の非排除](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
 
 </details>
 

@@ -26,8 +26,8 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): ارکان این پرونده:
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): سنگین‌ترین وظایف جایی قرار می‌گیرند که شکست بیشترین آسیب را وارد می‌کند؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): رده سامانه تعیین می‌کند که سامانه با چه دقتی بررسی شود؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): سنگین‌ترین وظایف جایی قرار می‌گیرند که شکست بیشترین آسیب را وارد می‌کند؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): رده سامانه تعیین می‌کند که سامانه با چه دقتی بررسی شود؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این پرونده در خدمت آن‌هاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): موجودات دارای احساس بیشترین حمایت را جایی دریافت می‌کنند که بیشترین وابستگی را دارند؛
     - [تداوم](core_00.000_preamble.md#continuity): سامانه‌های مشترک حیاتی بیشترین مراقبت را دریافت می‌کنند؛

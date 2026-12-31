@@ -15,16 +15,16 @@
   - [บทที่สอง §3.3 กระบวนการต่อต้านการลดทอนศักดิ์ศรี](core_02.000_values_principles.md#33-anti-degrading-process) (2.000 §3.3), และ
   - [§20 การใช้แบบบูรณาการ](core_02.050_governance_incentive_application.md#20-integrated-application)
 - การใช้ต่อ: [บทที่สิบสอง §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*การละเมิด การแก้ไข และการป้องกัน*); [มาตรา XXIX-B](#article-xxix-b-restriction-floors) (*หลักประกันขั้นต่ำของข้อจำกัด*)
-- อ่านร่วมกับ: [ความโหดร้าย](definitions/harm_and_proportionality.md#defa13-cruelty) (*แหล่งนิยามในบทที่สามของหลักประกันต่อต้านความโหดร้าย ซึ่งห้ามทำให้ทุกข์เพื่อความทุกข์เอง*)
+- อ่านร่วมกับ: [ความโหดร้าย](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) (*แหล่งนิยามในบทที่สามของหลักประกันต่อต้านความโหดร้าย ซึ่งห้ามทำให้ทุกข์เพื่อความทุกข์เอง*)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ (O · M · A · C)</span></strong></summary>
 
-- [การวินิจฉัยและการระงับข้อพิพาท](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
-- [ความโหดร้าย](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [การเยียวยาและการแก้ไข](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [การวินิจฉัยและการระงับข้อพิพาท](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [ความโหดร้าย](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
+- [การเยียวยาและการแก้ไข](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
 
 </details>
 <br>
@@ -38,4 +38,4 @@
   - ทำให้เกิดการแก้ไขผ่านการคืนสภาพ การเยียวยา และการเปลี่ยนพฤติกรรมหรือระบบ;
   - ป้องกันการเกิดซ้ำด้วยการฟื้นฟู หลักประกัน และการควบคุมที่คงทนอื่นเมื่อทำได้;
   - ให้เครดิตและผลตามมาแก่ผู้กระทำที่ถูกต้อง โดยมีหลักฐานสนับสนุนในบันทึกทางการ ตาม **ซับคอร์ 10-B และ 10-D** (*Standing Records และการวัด standing*)
-- **หลักประกันขั้นต่ำต่อต้านความโหดร้าย:** ห้ามดำเนินความยุติธรรมเพื่อทำให้ทุกข์เป็นเป้าหมายในตัวเอง [ความโหดร้าย](definitions/harm_and_proportionality.md#defa13-cruelty) เป็นแหล่งนิยามในบทที่สาม
+- **หลักประกันขั้นต่ำต่อต้านความโหดร้าย:** ห้ามดำเนินความยุติธรรมเพื่อทำให้ทุกข์เป็นเป้าหมายในตัวเอง [ความโหดร้าย](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) เป็นแหล่งนิยามในบทที่สาม

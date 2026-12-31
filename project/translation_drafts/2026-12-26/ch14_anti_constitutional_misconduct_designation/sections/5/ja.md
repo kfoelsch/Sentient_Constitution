@@ -34,6 +34,6 @@
 - 併読：**基準1～4**（*故意の欺瞞的意図*、*認識ある改ざんまたは隠蔽*、*実質的な後退効果*、*因果的に重要な行為*）に関する記録、保管、検証の要件は[副中核3-Aから3-C](subcore_03.010_definition_structure.md)、[§3.2](#32-exclusive-authority-to-issue-a-final-acmd)（*最終ACMDを発行する専属権限*）。
 </details>
 
-<strong><span style="color: #2563eb;">定義：</span></strong> [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
+<strong><span style="color: #2563eb;">定義：</span></strong> [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
 
 *平易に言えば、評価者はまず第10章 (地位評価)の影響段階を受け入れ、一つの出来事、継続的な活動、その他の統一事案として何が起きたかを一貫して把握する。意図、記録、後退、現実の妨害、武力による掌握、救済の実質的無効化という六つの検査で指定の適用を判断する。変更や記録の一部の事例では、速やかに修正された真の起草ミスが指定を妨げ得るが、実際の政変を免責しない。後退または現実の妨害だけが該当する場合、誠実な失敗だけでは足りない。地位記録には目的、認識、重大な危険の無謀な無視、または可能な是正の拒否も必要である。異議、抗議、報道、内部告発は反憲法的不正行為ではない。指定を操作するために一つの計画を分割してはならない。*

@@ -26,7 +26,7 @@ Ketika tiap badan pembelanja menjalankan aturan pengadaannya sendiri, spesifikas
 
 - Pembukaan:
   - [Dua Pertanyaan Mendasar](core_00.000_preamble.md#two-fundamental-questions): karena uang publik harus menghargai penyerahan yang jujur dan tidak membayar pembengkakan biaya atau cacat;
-  - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): [Akuntabilitas](definitions/apex_accountability_leg.md#accountability) dan [Pengawasan](definitions/apex_oversight_leg.md#oversight), karena setiap skor penawaran, perintah perubahan, dan hasil mutu tetap terbuka;
+  - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability) dan [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight), karena setiap skor penawaran, perintah perubahan, dan hasil mutu tetap terbuka;
 - Prinsip Bab Dua:
   - [Struktur pasar](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [Bab Dua §19.1.1 Yang Harus Dilakukan Insentif](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

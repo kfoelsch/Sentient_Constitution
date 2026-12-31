@@ -22,11 +22,11 @@
   - Orientation thématique (lecture conjointe obligatoire) : [Chapitre Douze §4.5 Verrous spéciaux](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Orientation des verrouillages de voies contrôlées de la Question 3 pour saturation des voies de contestation ou de l’info-sphère — verrouillages généraux seulement*).
   - Lire avec :
     - **Info-sphère et intégrité :**
-      - [Info-sphère](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [Intégrité épistémique](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [Info-sphère](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [Intégrité épistémique](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **Vérité, transparence et définitions :**
-      - [Vérité (contrainte constitutionnelle)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) et
-      - [Transparence](definitions/transparency_and_audit.md#defo17-transparency) au
+      - [Vérité (contrainte constitutionnelle)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) et
+      - [Transparence](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) au
       - **chapitre trois**.
 - **Contexte des droits et de la mise en œuvre :**
   - Droits et vérification : [Article XI-B : Expression ordinaire](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) et [Article XVIII : Audit, transparence et vérification indépendante](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) au **chapitre quatre**. Ils fournissent les Planchers des droits et les règles de vérification sans déplacer l’examen de qualification.
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions (O · M · A · C)</span></strong></summary>
 
-- [Intégrité épistémique](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [Info-sphère](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [Vérité (contrainte constitutionnelle)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [Transparence](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Intégrité épistémique](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [Info-sphère](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [Vérité (contrainte constitutionnelle)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Transparence](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@ Ces moyens sont concernés lorsqu’ils surchargent les voies suivantes de **l�
 La conduite n’entre dans le champ que si elle a l’un des effets substantiels suivants :
 
 - **Intégrité et clarté :**
-  - Dégrader les conditions d’**[Intégrité épistémique](definitions/truth_and_publication.md#defo21-epistemic-integrity)** ou de **[Vérité](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)**.
+  - Dégrader les conditions d’**[Intégrité épistémique](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)** ou de **[Vérité](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)**.
   - Enfouir sous le volume ou l’obscurité la clarté utile à la décision.
 - **Contestation et correction :**
   - Empêcher la contestabilité pratique des affirmations substantielles à l’échelle de la population.
@@ -83,7 +83,7 @@ Les exemples suivants de moyens concernés ne sont pas exhaustifs :
 - **Spam, saturation et substitution :**
   - Discours synthétique ou spam conçu pour épuiser la modération humaine, la vérification des faits ou l’audit.
   - Saturation des canaux de notification de gouvernance, de publication constitutionnelle ou de communication du Plancher des droits.
-  - Substituer à la clarté utile à la décision le volume, la mise en forme ou la capture de l’attention de manière à faire échouer les obligations substantielles de **[Transparence](definitions/transparency_and_audit.md#defo17-transparency)**.
+  - Substituer à la clarté utile à la décision le volume, la mise en forme ou la capture de l’attention de manière à faire échouer les obligations substantielles de **[Transparence](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)**.
 
 **Exclusions.** Cette sous-section ne traite **pas** les éléments suivants comme saturation de l’info-sphère :
 

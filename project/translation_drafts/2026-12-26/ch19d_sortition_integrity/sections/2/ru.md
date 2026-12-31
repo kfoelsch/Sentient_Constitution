@@ -26,9 +26,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): опоры, которые поддерживает файл:
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): сбой отбора, манипуляцию и захват можно оспаривать;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): жеребьевка и ее правила доступны аудиту;
-    - [Участие](definitions/apex_participation_leg.md#participation): любое допущенное существо может быть выбрано и получить поддержку для службы;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): сбой отбора, манипуляцию и захват можно оспаривать;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): жеребьевка и ее правила доступны аудиту;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): любое допущенное существо может быть выбрано и получить поддержку для службы;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит файл:
     - [Расцвет](core_00.000_preamble.md#flourishing): органы по жребию служат сообществу, а не покровителям;
     - [Непрерывность](core_00.000_preamble.md#continuity): правила ротации и замены препятствуют закреплению органов;

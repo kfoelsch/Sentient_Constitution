@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*diễn đàn có thể mở, cập nhật, sửa hay gác*);
   - **Định nghĩa và bằng chứng:**
     - [Tiểu lõi 3-A đến 3-C](subcore_03.010_definition_structure.md) (*hồ sơ, xác minh và truy nguyên*);
-    - [Bảo toàn Bằng chứng](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*chuỗi lưu giữ bằng chứng*).
+    - [Bảo toàn Bằng chứng](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*chuỗi lưu giữ bằng chứng*).
 - Thành phần Bộ Tứ: **trách nhiệm giải trình** (tác nhân nêu tên chịu trách nhiệm mỗi mục); **giám sát** (không ai xác minh yêu cầu của mình). Mục tiêu: **Phát triển** và **Liên tục**.
 - Đọc cùng:
   - **Điều lệ Hệ thống và Tổ chức:**
-    - [*Hiến chương Hệ thống*](definitions/systems_institutions_charters.md#defc-s911-system-charter) và
-    - [*Hiến chương Thể chế*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*văn bản phạm vi công bố có Bản đồ Vai trò nêu thẩm quyền mở và người lưu giữ*);
+    - [*Hiến chương Hệ thống*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) và
+    - [*Hiến chương Thể chế*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*văn bản phạm vi công bố có Bản đồ Vai trò nêu thẩm quyền mở và người lưu giữ*);
     - [Chương Năm §6 Bản đồ Vai trò Điều lệ và Lưu giữ Hồ sơ](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*Nội dung, Xem xét và Mẫu Lập Điều lệ*) — trường lưu giữ Hồ sơ.
   - **Ghế và bản đồ vai trò:**

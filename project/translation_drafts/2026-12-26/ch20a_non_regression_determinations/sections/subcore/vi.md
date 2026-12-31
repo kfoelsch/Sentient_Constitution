@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Vị trí trong kho văn bản (không áp dụng): cấu trúc tệp và quy tắc đọc</span></strong></summary>
 
-> Tệp này là **một phần của Hiến pháp Chủ thể Có cảm nhận**: tệp [lõi phụ](definitions/corpus_and_authority.md#subcore) gắn với [Chương Hai mươi Không thụt lùi và Hiệu lực nội dung của Sửa đổi](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity), có cùng hiệu lực với chương đó, chỉ ràng buộc khi đọc cùng phần cốt lõi và phần còn lại của tiểu lõi như một văn bản. Đây là **Tiểu lõi 20-A**. Thêm ngày 2026-11-23, chứa chi tiết trước đó ở Chương Hai mươi §3, §4, §6 và §7.
+> Tệp này là **một phần của Hiến pháp Chủ thể Có cảm nhận**: tệp [lõi phụ](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) gắn với [Chương Hai mươi Không thụt lùi và Hiệu lực nội dung của Sửa đổi](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity), có cùng hiệu lực với chương đó, chỉ ràng buộc khi đọc cùng phần cốt lõi và phần còn lại của tiểu lõi như một văn bản. Đây là **Tiểu lõi 20-A**. Thêm ngày 2026-11-23, chứa chi tiết trước đó ở Chương Hai mươi §3, §4, §6 và §7.
 >
 > **Thượng nguồn:** [Chương Hai mươi](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) giữ nguyên sàn không thụt lùi, Phép thử nội dung 1 và điều khoản chống lách, mỗi quy tắc của tệp này được nêu một dòng.
 > **Hạ nguồn:** [Chương Hai mươi mốt Phép thử thủ tục 2 đến 4, hiệu lực tạm thời và xử lý thay đổi vô hiệu](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity).

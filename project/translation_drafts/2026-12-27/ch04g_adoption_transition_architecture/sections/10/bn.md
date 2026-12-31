@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">উৎসের সূত্র</span></strong></summary>
 
 - মূল সূত্র: [অনুচ্ছেদ XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*পর্যায়ক্রমিক গ্রহণ ও অধিকারের ন্যূনতম স্তরের ধারাবাহিকতা*) ও [অনুচ্ছেদ XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*ব্যর্থতার বিকল্প পথ, ভিত্তিমাত্রা পুনর্নির্ধারণ ও অনুসরণযোগ্যতা*).
-- সঙ্গে পড়ুন: [গ্রহণকালীন রূপান্তরের ধাপ যাচাইয়ের মানদণ্ড](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) ও [গ্রহণ সনদ](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- সঙ্গে পড়ুন: [গ্রহণকালীন রূপান্তরের ধাপ যাচাইয়ের মানদণ্ড](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) ও [গ্রহণ সনদ](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 
 </details>
 

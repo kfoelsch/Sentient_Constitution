@@ -40,4 +40,4 @@
   - «असारभूत पुनर्रचना»; किंवा
   - «संपादकीय संक्षेप».
 
-  **[प्रकरण वीस, विभाग 5](core_20.000_non_regression.md#5-anti-evasion-clause)** मधील चुकवेगिरीविरोधी **नियम** लागू होतो. वैध दुरुस्तीशिवाय स्वीकारकर्त्याचा कार्यमजकूर स्वीकारलेल्या आवृत्तीपासून बदलला असल्यास, [सर्वाधिक संरक्षणकारी परिणाम](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) सह **स्पष्टपणे स्वीकारलेला आधारमजकूर** **[प्रकरण दोन §14.4.3 समावेशन स्तर](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** नुसार हा **प्रकरण वीस आणि एकवीस** नुसार अधिकृत नोंद दुरुस्त होईपर्यंत लागू होतो.
+  **[प्रकरण वीस, विभाग 5](core_20.000_non_regression.md#5-anti-evasion-clause)** मधील चुकवेगिरीविरोधी **नियम** लागू होतो. वैध दुरुस्तीशिवाय स्वीकारकर्त्याचा कार्यमजकूर स्वीकारलेल्या आवृत्तीपासून बदलला असल्यास, [सर्वाधिक संरक्षणकारी परिणाम](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) सह **स्पष्टपणे स्वीकारलेला आधारमजकूर** **[प्रकरण दोन §14.4.3 समावेशन स्तर](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** नुसार हा **प्रकरण वीस आणि एकवीस** नुसार अधिकृत नोंद दुरुस्त होईपर्यंत लागू होतो.

@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">సంకలనంలో స్థానం (బంధించనిది): ఫైలు నిర్మాణం, పఠన నియమాలు</span></strong></summary>
 
-> ఈ ఫైలు చైతన్య జీవుల రాజ్యాంగంలో భాగం. ఇది [పదిహేడవ అధ్యాయం సభలు](core_17.000_assemblies.md#chapter-seventeen-assemblies)కు అనుబంధమైన [ఉపమూలం](definitions/corpus_and_authority.md#subcore), ఆ అధ్యాయంతో సమాన బలం కలిగి ఉంది. మూల భాగం, మిగిలిన ఉపమూలంతో ఒకే పాఠంగా చదివినప్పుడే బంధిస్తుంది. ఇది 17-A తరువాతి ఉపమూలం 17-B. దీనిని 27 డిసెంబర్ 2026న చేర్చారు.
+> ఈ ఫైలు చైతన్య జీవుల రాజ్యాంగంలో భాగం. ఇది [పదిహేడవ అధ్యాయం సభలు](core_17.000_assemblies.md#chapter-seventeen-assemblies)కు అనుబంధమైన [ఉపమూలం](definitions/subcore_03.integrative_corpus_and_authority.md#subcore), ఆ అధ్యాయంతో సమాన బలం కలిగి ఉంది. మూల భాగం, మిగిలిన ఉపమూలంతో ఒకే పాఠంగా చదివినప్పుడే బంధిస్తుంది. ఇది 17-A తరువాతి ఉపమూలం 17-B. దీనిని 27 డిసెంబర్ 2026న చేర్చారు.
 >
 > **ఎగువ ఆధారాలు:** [పదిహేడవ అధ్యాయం §3 సభలు నిర్ణయించేవి](core_17.000_assemblies.md#3-what-assemblies-decide) (*బడ్జెట్‌ను ఆమోదిస్తుంది*); [అధికరణం III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*మనుగడ*).
 >

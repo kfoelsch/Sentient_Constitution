@@ -11,6 +11,6 @@ Sebagian isi Piagam Sistem atau Piagam Institusi disesuaikan dengan kelas, sebag
 
 - **Yang disesuaikan:** kedalaman piagam, frekuensi tinjauan, dan kemandirian peninjauannya disesuaikan dengan kelas dan [kepentingan material](core_00.000_preamble.md#material-stake).
 
-- **Kelas L:** piagam untuk Sistem atau Institusi Kelas L boleh ringkas dan memakai catatan yang lebih sederhana jika diperbolehkan oleh [Tata Kelola yang Diskalakan menurut Klasifikasi](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance). Namun, setiap butir wajib tetap harus dicakup.
+- **Kelas L:** piagam untuk Sistem atau Institusi Kelas L boleh ringkas dan memakai catatan yang lebih sederhana jika diperbolehkan oleh [Tata Kelola yang Diskalakan menurut Klasifikasi](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance). Namun, setiap butir wajib tetap harus dicakup.
 
 - **Frekuensi tinjauan:** Piagam Sistem atau Piagam Institusi tidak menentukan seberapa sering piagam ditinjau; kelaslah yang menetapkannya.

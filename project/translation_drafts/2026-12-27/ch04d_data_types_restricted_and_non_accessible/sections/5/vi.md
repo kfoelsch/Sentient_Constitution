@@ -13,12 +13,12 @@
 **Mức truy cập:** Mặc định hạn chế ([Subcore 4-A §4 Các mức truy cập](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 Phân loại dữ liệu](subcore_04.010_data_types.md#7-data-classifications)).
 
 **Cơ sở quyền riêng tư:**
-- [Quyền riêng tư (thông tin)](definitions/privacy_and_information.md#defc22-privacy-informational) — thông tin cá nhân và hình ảnh
-- [Bảo vệ dữ liệu danh tính](definitions/privacy_and_information.md#defc21-identity-data-protection) — suy luận gắn với danh tính
-- [Giao diện hình ảnh và mô tả tư liệu](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) và [Điều IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Quyền sở hữu hình ảnh và danh tiếng*) — hình ảnh và giọng nói
+- [Quyền riêng tư (thông tin)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — thông tin cá nhân và hình ảnh
+- [Bảo vệ dữ liệu danh tính](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — suy luận gắn với danh tính
+- [Giao diện hình ảnh và mô tả tư liệu](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) và [Điều IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Quyền sở hữu hình ảnh và danh tiếng*) — hình ảnh và giọng nói
 - [Điều VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Quyền sở hữu thân thể*) — hồ sơ sức khỏe, sinh trắc và gắn với nền thể
 - [Điều IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Quyền đối với dữ liệu trải nghiệm và dữ liệu phái sinh*) — dữ liệu từ tương tác của chính cá nhân
-- [Ranh giới giám sát](definitions/privacy_and_information.md#defc24-surveillance-boundary) — ghi nhật ký, giám sát và theo dõi hoạt động của cá nhân
+- [Ranh giới giám sát](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — ghi nhật ký, giám sát và theo dõi hoạt động của cá nhân
 
 **Định nghĩa:** Thông tin về một cá nhân đã được xác định hoặc có thể xác định một cách hợp lý, kể cả người đã mất, và thông tin có thể liên kết hợp lý trở lại cá nhân đó một mình hoặc cùng thông tin khác sẵn có một cách hợp lý. Bao gồm thông tin cá nhân, quan hệ, hành vi, sức khỏe, tài chính, danh tính, quy thuộc, tham gia và suy luận về cá nhân. Bút danh, xóa tên, công bố trước đây hay đổi bên lưu giữ không chấm dứt việc xử lý theo Loại I khi việc tái định danh vẫn khả thi một cách hợp lý. Tài liệu danh tính và xác minh trong các ví dụ sau, như thông tin xác thực, khóa, chữ ký và mã định danh, **cũng là Loại K** khi thực hiện chức năng định danh hoặc xác thực ([§6 Loại K](#6-type-k-key--identity-and-verification-data)). Ví dụ gồm:
 - **Thông tin xác thực và mã định danh:**

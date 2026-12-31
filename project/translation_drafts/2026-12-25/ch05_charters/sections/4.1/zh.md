@@ -7,7 +7,7 @@
 
 #### 4.1 组织成立权
 
-任何人都可以成立新的系统、机构或企业。[第 XIII-B 条](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)规定了这项权利。本章增加的是随之而来的义务：当运营方在[领域特定实质性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)的九个领域中，任何一个领域的活动对他人产生实质影响时，它必须事先公开其声称具有的权限（[§3](#3-when-system-and-institutional-charters-are-required)）。采纳系统章程或机构章程不得被解释为缩限该组织成立权或任何权利底线保护。
+任何人都可以成立新的系统、机构或企业。[第 XIII-B 条](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)规定了这项权利。本章增加的是随之而来的义务：当运营方在[领域特定实质性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)的九个领域中，任何一个领域的活动对他人产生实质影响时，它必须事先公开其声称具有的权限（[§3](#3-when-system-and-institutional-charters-are-required)）。采纳系统章程或机构章程不得被解释为缩限该组织成立权或任何权利底线保护。
 
 **组织成立权不涵盖的情况。**除[§4.2](#42-first-limit-an-outstanding-lock-on-a-sentient)、[§4.3](#43-second-limit-a-short-hold-on-specific-verified-facts)和[§4.4](#44-third-limit-a-lock-on-the-operating-party-itself)中的三项门槛外，**第 XIII-B 条**（*机构成立与企业创设*）不保护以下运营方：
 

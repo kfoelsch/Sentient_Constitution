@@ -28,9 +28,9 @@ A única parte ajustável é [§7.2 Segundo voto após crescimento rápido (ajus
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): as partes a que este arquivo serve:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): má conduta grave pode reter a voz fundacional até a restituição;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): toda restrição de voz é individualizada e revisável;
-    - [Participação](definitions/apex_participation_leg.md#participation): todo sintiente residente vota com peso igual em questões fundacionais;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): má conduta grave pode reter a voz fundacional até a restituição;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): toda restrição de voz é individualizada e revisável;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): todo sintiente residente vota com peso igual em questões fundacionais;
   - [Dois Objetivos Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos a que o arquivo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): sintientes têm voz real nas regras sob as quais vivem;
     - [Continuidade](core_00.000_preamble.md#continuity): o eleitorado não pode ser remodelado para perpetuar os poderosos;

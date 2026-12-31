@@ -14,6 +14,6 @@
 - [corpus_institutions.md](corpus_institutions.md) (*آئینی ادارے*)
 - [corpus_forum.md](corpus_forum.md) (*آئینی عدالتی نظام*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*آئینی مشترکہ ساخت*)
-- [**مجموعۂ متون**](definitions/corpus_and_authority.md#defi13-corpus) کی اس مد میں جو [باب سوم — بنیادی تعریفیں](core_03.000_definitions_home.md#chapter-three-foundational-definitions) میں ہے، میں درج دیگر **نفاذی متن** فائلیں
+- [**مجموعۂ متون**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) کی اس مد میں جو [باب سوم — بنیادی تعریفیں](core_03.000_definitions_home.md#chapter-three-foundational-definitions) میں ہے، میں درج دیگر **نفاذی متن** فائلیں
 
 ہر منسلک نفاذی فائل **صرف اختیار کردہ صورت میں** **باب اکیس** (*ترمیم اور توثیق*) اور اس باب کے تحت درج سلسلہ اختیار کے ذریعے پابند کرتی ہے۔

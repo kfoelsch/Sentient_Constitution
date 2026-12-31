@@ -13,8 +13,8 @@
 - पूर्वसंदर्भ:
   - [§3](#3-authorization-and-legitimacy-of-governing-authority) प्राधिकरणाचे गृहीतक;
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) मधील व्याख्यांचे दृष्टिकोन
-  - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity),
-  - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) आणि संघीय संदर्भातील संबंधित समूहित व्याख्या.
+  - [Epistemic Integrity](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
+  - [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) आणि संघीय संदर्भातील संबंधित समूहित व्याख्या.
 - पुढील संदर्भ: वैधतेची पर्याप्तता [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) शी जोडलेली आहे; निरीक्षणयोग्य सचोटी लागू असेल तेथे [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) अंतर्गत **अक्ष I / II** मूल्यमापनात जाते.
 - सोबत वाचा: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) व्याख्यांचा परिणामांपर्यंत मागोवा, निरीक्षणक्षमता आणि वर संदर्भित पडताळणी आवश्यकता.
 </details>

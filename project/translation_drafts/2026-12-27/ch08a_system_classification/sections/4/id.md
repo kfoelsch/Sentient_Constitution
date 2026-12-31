@@ -19,13 +19,13 @@
   - **Konsekuensi kelas sistem:** [§7 Kewajiban Tiap Kelas Sistem](#7-duties-for-each-system-class); [§8 Klasifikasi Ulang](#8-reclassification).
 - **Baca bersama:**
   - **Definisi:**
-    - [Dampak Material](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [Materialitas](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [Tata Kelola Sesuai Klasifikasi](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [Dampak Material](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [Materialitas](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [Tata Kelola Sesuai Klasifikasi](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **Istilah pelaksanaan:**
-      - [Risiko](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [Ketergantungan](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [Kegagalan Berantai](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [Risiko Eksistensial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [Sistemik](definitions/capture_and_resistance.md#defc-s103-systemic); [Materialitas Sistemik](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [Catatan Klasifikasi Sistem](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [Risiko](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [Ketergantungan](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [Kegagalan Berantai](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [Risiko Eksistensial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [Sistemik](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [Materialitas Sistemik](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [Catatan Klasifikasi Sistem](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **Bagian terkait:**
     - [Bab Enam Belas §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*tingkat materialitas forum A/B/C/L/P — hanya kesamaan alfabet*).
     - [Subcore 9-A §6 Klasifikasi sebagai Pengelola](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS mengikuti kelas dampak dan Dep-A / Dep-B; Kelas C bersyarat).

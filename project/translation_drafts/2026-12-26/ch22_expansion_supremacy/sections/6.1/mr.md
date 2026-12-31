@@ -12,7 +12,7 @@
 
 - आधीचे संदर्भ: [§6](#6-disputes-involving-external-legal-orders) बाह्य विवादाची चौकट.
 - पुढील: [§6.2](#62-preserved-internal-review-pathways) बाह्य प्रक्रिया संथ किंवा अपुरी असेल तेव्हा.
-- सोबत वाचा: सत्य आणि लेखापरीक्षणक्षमतेची कर्तव्ये [उपखंड 3-A ते 3-C](subcore_03.010_definition_structure.md), [पुराव्याचे जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) आणि [प्रकरण चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) मध्ये, नोंदी जपण्यास लागू असेल तेथे.
+- सोबत वाचा: सत्य आणि लेखापरीक्षणक्षमतेची कर्तव्ये [उपखंड 3-A ते 3-C](subcore_03.010_definition_structure.md), [पुराव्याचे जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) आणि [प्रकरण चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) मध्ये, नोंदी जपण्यास लागू असेल तेथे.
 </details>
 
 <br>

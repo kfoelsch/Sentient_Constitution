@@ -12,7 +12,7 @@
 - **权重：**
   - 这是意图伤害，以及与章程方或职务所影响对象的公平待遇不一致的证据。
   - 若持有者的职务或章程方赋予其对这些对象的权力，此证据权重更高。
-  - 单独一项言论绝不满足签发[临时限制](definitions/accountability_and_redress.md#defa-s113-interim-hold)的条件；临时限制还需要关于行为、控制或奖励的独立核实事实。
+  - 单独一项言论绝不满足签发[临时限制](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)的条件；临时限制还需要关于行为、控制或奖励的独立核实事实。
   - 若言论是申请限制的理由之一，须以清楚且经核实的证据证明；存疑应对限制不利；并须记录适用于言论限制的最高审查标准，即[**第 XI-B 条**（*表达*）](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression)。
 - **不计入的事项：**认为某团体、理念或机构错误的观点、严厉批评、合法异议、讽刺、引述、报道和学术研究均不计入，因为这些都没有陈述或呼吁伤害他人或歧视他人。冒犯或意见分歧本身不构成伤害（[**第 XII-C 条**（*集体伤害边界与执行接口*）](core_04.020_rights_part_c.md#article-xii-c-collective-harm-boundary-and-enforcement-interface)）。
 - **如何认定：**须核实言论并结合语境阅读。证据来自已经公开的内容、在章程方或职务相关场合所说的话，或受保护的报告。章程方不得监控创立者或持有者的私人言论或交往以寻找此类材料。

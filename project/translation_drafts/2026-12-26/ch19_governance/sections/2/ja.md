@@ -16,10 +16,10 @@
 
 - 前文：
   - [憲法上の四要素](core_00.000_preamble.md#constitutional-tetrad)のうち本章が担うもの：
-    - [参加](definitions/apex_participation_leg.md#participation)：統治される者は誰がどのように統治するかに発言できる。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：統治権力は獲得し、維持し、責任を負わなければならない。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：正当性は主張するだけでなく審査に開かれる。
-    - [適時性](definitions/apex_timeliness_leg.md#timeliness)：権限は期限内に失効または更新され、永久には保有されない。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：統治される者は誰がどのように統治するかに発言できる。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：統治権力は獲得し、維持し、責任を負わなければならない。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：正当性は主張するだけでなく審査に開かれる。
+    - [適時性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：権限は期限内に失効または更新され、永久には保有されない。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)のうち本章が仕える両目的：
     - [繁栄](core_00.000_preamble.md#flourishing)：統治権力は有感者のために用い、その上に君臨するために用いない。
     - [継続性](core_00.000_preamble.md#continuity)：正当な統治は世代を越えて共有システムを安定させる。

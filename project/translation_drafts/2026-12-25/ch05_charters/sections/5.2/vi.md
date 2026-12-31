@@ -7,4 +7,4 @@
 
 #### 5.2 Con trỏ điều lệ
 
-Điều lệ hệ thống hoặc Điều lệ tổ chức có thể trỏ đến một tài liệu hoặc điều khoản đã xuất bản khác (bộ quy tắc, Bản đồ vai trò điều lệ, Điều lệ hệ thống) thay vì sao chép nó. Mỗi tài liệu tham khảo như vậy là một [Con trỏ điều lệ](definitions/systems_institutions_charters.md#defc-s91-charter-pointer). Nó phải phân giải thành một tài liệu trực tiếp, hiện tại, được xuất bản. Con trỏ điều lệ đã chết hoặc cũ được coi là một mục bị thiếu.
+Điều lệ hệ thống hoặc Điều lệ tổ chức có thể trỏ đến một tài liệu hoặc điều khoản đã xuất bản khác (bộ quy tắc, Bản đồ vai trò điều lệ, Điều lệ hệ thống) thay vì sao chép nó. Mỗi tài liệu tham khảo như vậy là một [Con trỏ điều lệ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer). Nó phải phân giải thành một tài liệu trực tiếp, hiện tại, được xuất bản. Con trỏ điều lệ đã chết hoặc cũ được coi là một mục bị thiếu.

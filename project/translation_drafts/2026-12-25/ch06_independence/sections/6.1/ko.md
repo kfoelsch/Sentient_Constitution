@@ -7,7 +7,7 @@
 
 #### 6.1 지도에 명시할 사항
 
-중대하게 구속하는 행위를 하는 클래스 L 이상의 채택자는 공개되고 감사와 이의제기가 가능한 [헌장 역할 지도](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)를 유지하여 다음을 명시해야 한다.
+중대하게 구속하는 행위를 하는 클래스 L 이상의 채택자는 공개되고 감사와 이의제기가 가능한 [헌장 역할 지도](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)를 유지하여 다음을 명시해야 한다.
 
 - 각 좌석을 담당하는 경로, 사무실, 역할 또는 절차;
 - 해당 배치가 적용되는 행위와 범위;

@@ -1,6 +1,6 @@
 # Def.C-S10.3 - te
 
-<!-- AI-assisted draft, unreviewed. Source: definitions/capture_and_resistance.md, definition SHA-256 2a9452d828fa47ea831ce3c1c1170c5d7eb1d4db1d9824892d9344c6d4c7389f. -->
+<!-- AI-assisted draft, unreviewed. Source: definitions/capture_and_resistance.md, definition SHA-256 80f984458253bf2b8d675c5d4bf30a284cc9890c713698979591e837e7ed8826. -->
 
 <a id="systemic"></a>
 
@@ -9,12 +9,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">జాడ</span></strong></summary>
 
-- సమూహ భాగం: [వ్యవస్థాగత ప్రభావాలు మరియు ఆక్రమణ](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s10-systemic-effects-and-capture).
+- సమూహ భాగం: [వ్యవస్థాగత ప్రభావాలు మరియు ఆక్రమణ](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s10-systemic-effects-and-capture).
 - కలిపి చదవండి:
-  - [వ్యవస్థాగత ప్రాముఖ్యత](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality),
-  - [ఆధారపడటం](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
-  - [ప్రమాదం](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk),
-  - [శృంఖల వైఫల్యం](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure), [ప్రాముఖ్యత](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - [వ్యవస్థాగత ప్రాముఖ్యత](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality),
+  - [ఆధారపడటం](../../../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency),
+  - [ప్రమాదం](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk),
+  - [శృంఖల వైఫల్యం](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure), [ప్రాముఖ్యత](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality).
 
 </details>
 
@@ -24,7 +24,7 @@
 
 - **అది ఏమిటి**
   - **పరిధిలో:**
-    - **వ్యవస్థల పరస్పర చర్యలు, ఆధారపడటం సంబంధాల నుంచి వచ్చే ప్రభావాలు, వీటితో సహా [ఆధారపడటం](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency):**
+    - **వ్యవస్థల పరస్పర చర్యలు, ఆధారపడటం సంబంధాల నుంచి వచ్చే ప్రభావాలు, వీటితో సహా [ఆధారపడటం](../../../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency):**
       - రెండు లేదా ఎక్కువ భాగాల పరస్పర చర్య;
       - ఆధారపడటంతో ముడిపడిన వ్యవస్థల మధ్య వ్యాప్తి;
       - భాగాలు, వాటి ఆధారాల మధ్య ప్రతిస్పందన;
@@ -36,22 +36,22 @@
     - ఆధార సంబంధిత వ్యవస్థల మధ్య వ్యాప్తి లేని ప్రభావాలు.
 <a id="systemic-a"></a>
 - **కొలత, అంచనా**
-  - **ప్రాథమిక కొలత:** [నిరంతరత్వ కొలతల కుటుంబం](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *చైతన్య జీవులు, వ్యవస్థలు పర్యావరణపరంగా, నమ్మకంగా, వైఫల్యాలను దాటి నిలవగలవా?*
+  - **ప్రాథమిక కొలత:** [నిరంతరత్వ కొలతల కుటుంబం](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *చైతన్య జీవులు, వ్యవస్థలు పర్యావరణపరంగా, నమ్మకంగా, వైఫల్యాలను దాటి నిలవగలవా?*
 
     **ప్రాథమిక అంచనా: వీటి మధ్య పరస్పర ప్రభావాలను అనుసరించండి**
     - భాగాలు;
-    - ఆధారపడటం సంబంధాలు [ఆధారపడటం](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+    - ఆధారపడటం సంబంధాలు [ఆధారపడటం](../../../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
     - వాటి మధ్య ప్రతిస్పందన చక్రాలు.
 
     విడిగా చేసే విశ్లేషణ కింది విషయాల ముఖ్య పరస్పర మార్గాలను తక్కువగా అంచనా వేసినప్పుడు జాడను వర్తింపజేయండి:
-    - [ప్రాముఖ్యత](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-    - [ప్రమాదం](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk);
-    - [వ్యవస్థాగత ప్రాముఖ్యత](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality).
+    - [ప్రాముఖ్యత](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality);
+    - [ప్రమాదం](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+    - [వ్యవస్థాగత ప్రాముఖ్యత](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality).
   - ద్వితీయ కొలత: ఒకే భాగం విశ్లేషణలో తప్పిపోయే పరస్పర ప్రభావాలను చూపే సహకొలతలు:
-    - [వ్యవస్థాగత ప్రాముఖ్యత](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality);
-    - [ఆధారపడటం](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-    - [శృంఖల వైఫల్యం](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-    - [ప్రాముఖ్యత](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+    - [వ్యవస్థాగత ప్రాముఖ్యత](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality);
+    - [ఆధారపడటం](../../../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+    - [శృంఖల వైఫల్యం](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+    - [ప్రాముఖ్యత](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality).
 
     ద్వితీయ అంచనా: ప్రాథమిక ఫలితాలను తనిఖీ చేసేటప్పుడు సంబంధిత ప్రతి కొలతను వాడి, పరస్పర చర్య, వ్యాప్తి ఫలితాలను ప్రాముఖ్యత, ప్రమాద సమీక్షలో చేర్చండి. ప్రతి భాగం విడిగా బాగున్నా ఆగవద్దు.
 <a id="systemic-c"></a>
@@ -60,6 +60,6 @@
     - పరస్పర చర్యను అంచనా వేయకుండా భాగాలవారీ అంచనా;
     - ఆధార సంబంధిత వ్యాప్తిని అంచనా వేయకపోవడం;
     - కూడిక ముఖ్యమైనప్పుడు పరిమితికి దిగువ ప్రభావాలను విడిగా అంచనా వేయడం.
-  - ద్వితీయ వైఫల్యం: [వ్యవస్థాగత ప్రాముఖ్యత](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality) లేదా సంయుక్త సమూహ క్రమం పరస్పర చర్య, వ్యాప్తి అంచనాను కోరినప్పుడు ఒక్క అంశం విశ్లేషణతో అంచనాను ముగించడం.
+  - ద్వితీయ వైఫల్యం: [వ్యవస్థాగత ప్రాముఖ్యత](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality) లేదా సంయుక్త సమూహ క్రమం పరస్పర చర్య, వ్యాప్తి అంచనాను కోరినప్పుడు ఒక్క అంశం విశ్లేషణతో అంచనాను ముగించడం.
 
 ---

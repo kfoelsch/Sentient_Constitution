@@ -10,5 +10,5 @@
 
 Khi hệ thống hoặc tài sản cũ vi phạm đáng kể không thể đưa vào tuân thủ, hoặc người quản lý từ chối hợp tác:
 
-- **khắc phục:** bên áp dụng chuyển đến [Khắc phục Tài sản](definitions/reopening_and_review.md#defc-i4-asset-remediation) theo [Điều XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Tài sản và Hệ thống Không Tuân thủ, Khuyến khích Bàn giao Tự nguyện*); và
+- **khắc phục:** bên áp dụng chuyển đến [Khắc phục Tài sản](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) theo [Điều XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Tài sản và Hệ thống Không Tuân thủ, Khuyến khích Bàn giao Tự nguyện*); và
 - **lạm dụng:** lạm dụng chống Hiến pháp lâu dài vẫn do [Điều XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Sử dụng Tài sản và Nguồn lực Chống Hiến pháp*) điều chỉnh.

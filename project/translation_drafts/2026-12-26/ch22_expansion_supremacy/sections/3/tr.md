@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">İzleme</span></strong></summary>
 
 - Önceki başvurular: [Yirmi İkinci Bölüm](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) bölüm çerçevesi; [Yirminci Bölüm](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) gerilememe (genişleme Maddi Test 1'i ihlal etmemelidir).
-- Sonraki başvurular: [Yirmi Birinci Bölüm §10.1 Değişiklik Sırasında Üstünlüğün ve İtiraz Haklarının Sürekliliği](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) değişiklik sırasında süreklilik; [Yetki Yapısı ve İç Hiyerarşi](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*işlemsel metinde İkinci ve Üçüncü Bölümlerin tutarlılık kontrolleri dahil*).
+- Sonraki başvurular: [Yirmi Birinci Bölüm §10.1 Değişiklik Sırasında Üstünlüğün ve İtiraz Haklarının Sürekliliği](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) değişiklik sırasında süreklilik; [Yetki Yapısı ve İç Hiyerarşi](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*işlemsel metinde İkinci ve Üçüncü Bölümlerin tutarlılık kontrolleri dahil*).
 - Birlikte okuyun: Eklemeler yeni hakları veya sınıfları içerdiğinde [Dördüncü Bölüm](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000).
 </details>
 

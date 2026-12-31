@@ -48,4 +48,4 @@
 - ادارے کو تحلیل کرنا یا اس کے خلاف نتیجہ مقرر کرنا معاملہ سننے والے فورم کا اختیار ہے؛ اور
 - ہنگامی پینل کے اختیارات جنہیں [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) طے کرتا ہے۔
 
-**مالی دور:** اس فائل میں دوروں سے گنی ہر مدت [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) کے ایک سالہ [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) کو استعمال کرتی ہے۔
+**مالی دور:** اس فائل میں دوروں سے گنی ہر مدت [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) کے ایک سالہ [funding cycle](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) کو استعمال کرتی ہے۔

@@ -26,7 +26,7 @@
 
 Üç bölüm tek bir zincir olarak çalışır:
 
-- Kurulmuş Tarafın ne yaptığını iddia ettiğini ve eylemde her koltuğu kimin tutabileceğini belirtir ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- Kurulmuş Tarafın ne yaptığını iddia ettiğini ve eylemde her koltuğu kimin tutabileceğini belirtir ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - bu koltukların nasıl ayrı tutulacağını belirtir ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - bir sistemi ve ayrı olarak bir kurumu sertifikalandırır. Her biri koltukları kullanan bağlayıcı bir eylemdir. Bulguları Sistem veya Kurum Şartına geri gönderir. ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

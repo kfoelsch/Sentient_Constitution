@@ -39,7 +39,7 @@
 
 **Сертификация систем общих ресурсов:**
 
-- когда материально воздействующие системы распределяют, маршрутизируют, финансируют или извлекают из общей инфраструктуры или основополагающих зависимостей, на которые опираются другие системы или сентенты, применяется [Сертификация согласования системы](definitions/system_certification.md#defc-s81-system-alignment-certification) под [Подъядро 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
+- когда материально воздействующие системы распределяют, маршрутизируют, финансируют или извлекают из общей инфраструктуры или основополагающих зависимостей, на которые опираются другие системы или сентенты, применяется [Сертификация согласования системы](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) под [Подъядро 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
   - **Класс определяет глубину:** Глубина проверки зависит от [Подъядро 8-B — класс системы](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation). Класс определяется реальной работой, зависимостью других и риском, а не названием оператора.
   - **Выше класс, больше доказательств:** Чем выше класс, тем убедительнее доказательства того, что система [Подъядро 8-B — возвращает справедливую долю](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation), и тем чаще проверка.
   - **Рост требует переклассификации:** При усилении зависимости систему следует перевести в более высокий класс и сертифицировать заново.

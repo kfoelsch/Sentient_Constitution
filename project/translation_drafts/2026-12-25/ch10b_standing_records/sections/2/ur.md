@@ -26,8 +26,8 @@
 
 - تمہید:
   - [آئینی چوکڑی](core_00.000_preamble.md#constitutional-tetrad): وہ اجزا جن کی یہ فائل ذمہ دار ہے:
-    - [جوابدہی](definitions/apex_accountability_leg.md#accountability): حیثیت طے شدہ حقائق پر قائم ہے تاکہ کریڈٹ اور الزام درست فریق کو ملیں;
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): کسی کے ان پر انحصار سے پہلے حقائق کی تصدیق اور تحریر ہوتی ہے;
+    - [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability): حیثیت طے شدہ حقائق پر قائم ہے تاکہ کریڈٹ اور الزام درست فریق کو ملیں;
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): کسی کے ان پر انحصار سے پہلے حقائق کی تصدیق اور تحریر ہوتی ہے;
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): کسی ذی شعور کا فیصلہ افواہ یا مقبولیت سے نہیں ہوتا;
     - [تسلسل](core_00.000_preamble.md#continuity): قابل اعتماد ریکارڈ وقت کے ساتھ حیثیتی نظام کو قابل اعتماد رکھتے ہیں;

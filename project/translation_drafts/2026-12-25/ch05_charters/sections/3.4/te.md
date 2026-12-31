@@ -7,11 +7,11 @@
 
 #### 3.4 క్లాస్ పి: ఐచ్ఛిక చార్టర్‌లు మరియు అవి అవసరమైనప్పుడు
 
-క్లాస్ P ఆపరేటింగ్ పార్టీని ప్రచురించడానికి ప్రోత్సహించబడుతుంది [సిస్టమ్ చార్టర్](definitions/systems_institutions_charters.md#defc-s911-system-charter) (ఒకే వ్యవస్థ కోసం) లేదా [సంస్థాగత చార్టర్](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (ఒకటి కంటే ఎక్కువ సిస్టమ్‌ల కోసం, లేదా ఏదీ లేదు) అది అమలు చేసే దానికి సరిపోతుంది. ఇది కంటెంట్ జాబితాను ఉపయోగించవచ్చు [§5 ఏ వ్యవస్థ మరియు సంస్థాగత చార్టర్లు తప్పనిసరిగా పేర్కొనాలి](#5-what-system-and-institutional-charters-must-state) మరియు సీటు మ్యాప్ [§6 చార్టర్ రోల్ మ్యాప్ మరియు స్టాండింగ్-రికార్డ్ కస్టడీ](#6-the-charter-role-map-and-standing-record-custody) టెంప్లేట్‌గా. ఒకదాన్ని ప్రచురించడం వలన ఈ అధ్యాయం యొక్క ప్రక్రియలో ఎటువంటి విధి ఉండదు:
+క్లాస్ P ఆపరేటింగ్ పార్టీని ప్రచురించడానికి ప్రోత్సహించబడుతుంది [సిస్టమ్ చార్టర్](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) (ఒకే వ్యవస్థ కోసం) లేదా [సంస్థాగత చార్టర్](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (ఒకటి కంటే ఎక్కువ సిస్టమ్‌ల కోసం, లేదా ఏదీ లేదు) అది అమలు చేసే దానికి సరిపోతుంది. ఇది కంటెంట్ జాబితాను ఉపయోగించవచ్చు [§5 ఏ వ్యవస్థ మరియు సంస్థాగత చార్టర్లు తప్పనిసరిగా పేర్కొనాలి](#5-what-system-and-institutional-charters-must-state) మరియు సీటు మ్యాప్ [§6 చార్టర్ రోల్ మ్యాప్ మరియు స్టాండింగ్-రికార్డ్ కస్టడీ](#6-the-charter-role-map-and-standing-record-custody) టెంప్లేట్‌గా. ఒకదాన్ని ప్రచురించడం వలన ఈ అధ్యాయం యొక్క ప్రక్రియలో ఎటువంటి విధి ఉండదు:
 
 - గడువు తేదీ లేదు ([§3.5 సిస్టమ్ చార్టర్ లేదా ఇన్‌స్టిట్యూషనల్ చార్టర్ గడువు ముగిసినప్పుడు](#35-when-a-system-charter-or-institutional-charter-is-due));
 - ఏర్పాటు తనిఖీ లేదు ([§7 ఫార్మేషన్ చెక్: ఆఫీస్-హోల్డర్ స్టాండింగ్ మరియు అథెంటిసిటీ](#7-formation-check-office-holder-standing-and-authenticity));
-- అవసరం లేదు [చార్టర్ పాత్ర మ్యాప్](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ([§6 చార్టర్ రోల్ మ్యాప్ మరియు స్టాండింగ్-రికార్డ్ కస్టడీ](#6-the-charter-role-map-and-standing-record-custody)), అయితే ఇది దాని స్వచ్ఛంద సిస్టమ్ చార్టర్ లేదా సంస్థాగత చార్టర్‌తో ఒకదానిని ఉంచుకోవచ్చు లేదా దాని స్వంతంగా ప్రచురించవచ్చు; మరియు
+- అవసరం లేదు [చార్టర్ పాత్ర మ్యాప్](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) ([§6 చార్టర్ రోల్ మ్యాప్ మరియు స్టాండింగ్-రికార్డ్ కస్టడీ](#6-the-charter-role-map-and-standing-record-custody)), అయితే ఇది దాని స్వచ్ఛంద సిస్టమ్ చార్టర్ లేదా సంస్థాగత చార్టర్‌తో ఒకదానిని ఉంచుకోవచ్చు లేదా దాని స్వంతంగా ప్రచురించవచ్చు; మరియు
 - అవసరం లేదు సవరణ లేదా సమీక్ష చక్రం ([§9 సవరణ, సమీక్ష మరియు స్కోప్ తప్పుగా అమర్చడం](#9-amendment-review-and-scope-misalignment))
 
 వీటిలో ఏదైనా జరిగితే, ప్రచురణ ఐచ్ఛికంగా ఆగిపోతుంది.

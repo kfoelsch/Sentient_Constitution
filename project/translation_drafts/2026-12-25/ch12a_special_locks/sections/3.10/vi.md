@@ -17,7 +17,7 @@ Quy tắc này điền các trường áp dụng của [Chương Mười Hai §4
 
 - **Con đường bị hạn chế:** tạo chủ thể mới bằng sao chép, phân nhánh, phái sinh, nhân bản, đặt hàng hay kiểm soát tạo hiện thân, hay thúc một nhánh chọn tách biệt, trực tiếp hay qua trung gian, bên liên kết, vỏ bọc, bên kế nhiệm hoặc hệ thống bị kiểm soát ([Chương Mười ba §5.4 Thẩm quyền chống né tránh và xem xét quyền kiểm soát](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Kết luận:** kết luận vi phạm đã xác minh, còn mở hoặc chưa khắc phục đáng kể, về:
-  - [*Đồng ý Khởi tạo*](definitions/development_family_care.md#defp-s43-instantiation-consent) hay một trong các điều sau, gồm tạo hiện thân hàng loạt khi không thể đáp ứng Sàn Quyền của chủ thể mới, tạo hiện thân trong môi trường có thể dự đoán không tuân thủ, hay tạo chủ thể để đổi phiếu quản trị:
+  - [*Đồng ý Khởi tạo*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) hay một trong các điều sau, gồm tạo hiện thân hàng loạt khi không thể đáp ứng Sàn Quyền của chủ thể mới, tạo hiện thân trong môi trường có thể dự đoán không tuân thủ, hay tạo chủ thể để đổi phiếu quản trị:
     - **Điều VIII-C** (*Tạo Chủ thể Mới*) (với thiếu sót giảng dạy bắt buộc, chỉ khi người tạo từ chối hoặc liên tục không sửa);
     - **Điều VIII-D** (*Tạo quy mô lớn*); hoặc
     - **Điều VIII-E** (*Chủ thể phái sinh và quan hệ hệ thống cha mẹ*); hoặc

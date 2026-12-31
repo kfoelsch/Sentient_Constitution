@@ -25,9 +25,9 @@ Bu Anayasa birçok kuruma harekete geçme süreleri verir ve kaçırılan süren
 
 - Başlangıç:
   - [Anayasal dörtlü](core_00.000_preamble.md#constitutional-tetrad):
-    - [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness): a function keeps running when the body that holds it cannot;
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
+    - [Zamanındalık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): a function keeps running when the body that holds it cannot;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): [Süreklilik](core_00.000_preamble.md#continuity), because public functions survive the failure of the bodies that hold them;
 - İkinci Bölüm ilkeleri:
   - [§15.7 Kaçırılan Sürelerin Yükseltilmesi](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);

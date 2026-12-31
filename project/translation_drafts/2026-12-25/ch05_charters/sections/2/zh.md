@@ -15,9 +15,9 @@
 
 - 序言:
   - [宪法四项义务](core_00.000_preamble.md#constitutional-tetrad):
-    - [参与](definitions/apex_participation_leg.md#participation): 受影响者可在依赖之前阅读界限。
-    - [问责](definitions/apex_accountability_leg.md#accountability): 每项角色由具名且承担责任的职位持有人担任。
-    - [监督](definitions/apex_oversight_leg.md#oversight): 审查者可比较实际行为与承诺。
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation): 受影响者可在依赖之前阅读界限。
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability): 每项角色由具名且承担责任的职位持有人担任。
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight): 审查者可比较实际行为与承诺。
   - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims):
     - [繁荣](core_00.000_preamble.md#flourishing): 有感知能力者可依赖遵守公布界限的系统和机构。
     - [连续性](core_00.000_preamble.md#continuity): 书面界限使成长中的系统或机构保持在其范围内。

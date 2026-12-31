@@ -34,8 +34,8 @@
   - [باب نوزدہم](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) اجتماعی تبدیلی کے جواز کا پس منظر۔
 - ذیلی حصے: [§§ 3–12](#3-amendment-procedure-requirements) ترمیم کا طریقہ، طریقہ کار اور تحویل کی صحت کی آزمائشیں (2–4)، اور توثیق۔
 - بعد کے حوالے:
-  - اختیار کی دستاویزات اور اشاعت کی تحویل باب سوم کی تعریف سے وابستہ ہیں [*مجموعۂ متون*](definitions/corpus_and_authority.md#defi13-corpus).
-  - یہ [متون اور اختیار کا سلسلہ](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) متعلقہ اختیار کے مجموعے (Def.I1) کی تعریف کرتا ہے۔
+  - اختیار کی دستاویزات اور اشاعت کی تحویل باب سوم کی تعریف سے وابستہ ہیں [*مجموعۂ متون*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
+  - یہ [متون اور اختیار کا سلسلہ](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) متعلقہ اختیار کے مجموعے (Def.I1) کی تعریف کرتا ہے۔
   - بطلان کی اصلاح متعلقہ نفاذی سطحوں سے وابستہ ہے۔
 - ساتھ پڑھیں: [ذیلی حصے 3-A تا 3-C](subcore_03.010_definition_structure.md) طریقہ کار کی آزمائش 2 اور دفعہ 3 میں اشاعت، بوجھ اور سراغ رسانی کے تقاضے۔
 </details>

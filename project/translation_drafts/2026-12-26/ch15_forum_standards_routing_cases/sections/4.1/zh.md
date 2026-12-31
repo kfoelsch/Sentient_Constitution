@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 已获授权的系统、机构或决策领域内的普通争议分两步处理。
 
-- 首先使用已公布的[利益相关者系统参与](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)质疑与正当程序路径。
+- 首先使用已公布的[利益相关者系统参与](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)质疑与正当程序路径。
 - 在下列情形，本章依**第4节**将事项送至符合主要争点的场所。
   - 结果仍有争议；
   - 路径不存在；

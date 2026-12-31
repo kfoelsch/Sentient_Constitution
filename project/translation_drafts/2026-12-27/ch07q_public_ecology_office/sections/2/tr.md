@@ -25,7 +25,7 @@ Ekolojik onarım ağır altyapının doğal döngü karşıtı ortağıdır. Kö
 **Dayanak:**
 
 - Başlangıç:
-  - [Anayasal dörtlü](core_00.000_preamble.md#constitutional-tetrad): [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability) and [Gözetim](definitions/apex_oversight_leg.md#oversight), çünkü ekolojik durum ve sonuçlar açıkça ölçülür ve denetlenir;
+  - [Anayasal dörtlü](core_00.000_preamble.md#constitutional-tetrad): [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight), çünkü ekolojik durum ve sonuçlar açıkça ölçülür ve denetlenir;
   - [İki anayasal amaç](core_00.000_preamble.md#two-constitutional-aims): [Süreklilik](core_00.000_preamble.md#continuity) and [Serpilme](core_00.000_preamble.md#flourishing), çünkü canlı sistemler iyileşir ve duyarlı varlıklar durgunlukta onurlu iş bulur;
 - İkinci Bölüm:
   - [§4 Güvenlik](core_02.000_values_principles.md#4-safety-harm-constraint);

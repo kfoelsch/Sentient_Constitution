@@ -12,7 +12,7 @@
 
 - Önceki başvurular: [§6](#6-disputes-involving-external-legal-orders) dış uyuşmazlık çerçevesi.
 - Sonraki başvurular: dış süreç yavaş veya yetersiz olduğunda [§6.2](#62-preserved-internal-review-pathways).
-- Birlikte okuyun: Kayıtların korunmasına uygulandığı ölçüde [Alt çekirdekler 3-A–3-C](subcore_03.010_definition_structure.md), [Delillerin Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation) ve [Dördüncü Bölüm](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) içindeki Hakikat ve denetlenebilirlik görevleri.
+- Birlikte okuyun: Kayıtların korunmasına uygulandığı ölçüde [Alt çekirdekler 3-A–3-C](subcore_03.010_definition_structure.md), [Delillerin Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ve [Dördüncü Bölüm](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) içindeki Hakikat ve denetlenebilirlik görevleri.
 </details>
 
 <br>

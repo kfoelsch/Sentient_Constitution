@@ -7,11 +7,11 @@
 
 #### 3.4 منشورهای اختیاری طبقهٔ P و زمان الزامی‌شدنشان
 
-طرف عملیاتیِ طبقهٔ P تشویق می‌شود منشور متناسب با کارش را منتشر کند: [منشور سیستم](definitions/systems_institutions_charters.md#defc-s911-system-charter) برای یک سیستم یا [منشور نهادی](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) برای چند سیستم یا بدون سیستم. می‌تواند فهرست محتوا در [§5 محتوای لازم منشورهای سیستم و نهادی](#5-what-system-and-institutional-charters-must-state) و نقشهٔ جایگاه‌ها در [§6 نقشهٔ نقش‌های منشور و نگهداری سوابق احراز صلاحیت](#6-the-charter-role-map-and-standing-record-custody) را الگو قرار دهد. انتشار منشور هیچ تکلیفی را طبق فرایند این فصل ایجاد نمی‌کند:
+طرف عملیاتیِ طبقهٔ P تشویق می‌شود منشور متناسب با کارش را منتشر کند: [منشور سیستم](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) برای یک سیستم یا [منشور نهادی](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) برای چند سیستم یا بدون سیستم. می‌تواند فهرست محتوا در [§5 محتوای لازم منشورهای سیستم و نهادی](#5-what-system-and-institutional-charters-must-state) و نقشهٔ جایگاه‌ها در [§6 نقشهٔ نقش‌های منشور و نگهداری سوابق احراز صلاحیت](#6-the-charter-role-map-and-standing-record-custody) را الگو قرار دهد. انتشار منشور هیچ تکلیفی را طبق فرایند این فصل ایجاد نمی‌کند:
 
 - مهلت ندارد ([§3.5 زمان سررسید منشور سیستم یا نهادی](#35-when-a-system-charter-or-institutional-charter-is-due))؛
 - کنترل تشکیل ندارد ([§7 کنترل تشکیل: احراز صلاحیت و اصالت دارندگان منصب](#7-formation-check-office-holder-standing-and-authenticity))؛
-- [نقشهٔ نقش‌های منشور](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) الزامی نیست ([§6](#6-the-charter-role-map-and-standing-record-custody))، هرچند می‌تواند آن را همراه منشور داوطلبانه نگه دارد یا جداگانه منتشر کند؛ و
+- [نقشهٔ نقش‌های منشور](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) الزامی نیست ([§6](#6-the-charter-role-map-and-standing-record-custody))، هرچند می‌تواند آن را همراه منشور داوطلبانه نگه دارد یا جداگانه منتشر کند؛ و
 - چرخهٔ الزامی اصلاح یا بازبینی ندارد ([§9 اصلاح، بازبینی و ناهمخوانی دامنه](#9-amendment-review-and-scope-misalignment)).
 
 اگر یکی از این دو رویداد رخ دهد، انتشار دیگر اختیاری نیست:

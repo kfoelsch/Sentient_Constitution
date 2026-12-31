@@ -10,12 +10,12 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - منابع بالادست: [ماده XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity).
-- مرجع اصلی: دروازه گذار پذیرش. [معیارهای دروازه گذار پذیرش](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- مرجع اصلی: دروازه گذار پذیرش. [معیارهای دروازه گذار پذیرش](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 - همراه با:
-  - [معیارهای دروازه گذار پذیرش](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
-  - [حسابرسی‌پذیری](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [اعتراض‌پذیری](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [برگشت‌پذیری](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [معیارهای دروازه گذار پذیرش](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
+  - [حسابرسی‌پذیری](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [اعتراض‌پذیری](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [برگشت‌پذیری](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -33,7 +33,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - **چیست**
   - **در دامنه:**
     - **شامل:** نقطه میان دو مرحله برنامه طبق ماده XXXIII-A یا پیش از گسترش پذیرش را در بر می‌گیرد. مراحل کار یک نهاد می‌توانند دروازه‌های جدا داشته باشند.
-    - **قاعده:** در هر دروازه برنامه تنها با برآوردن [معیارهای دروازه گذار پذیرش](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) آن گام پیش می‌رود وگرنه متوقف می‌شود.
+    - **قاعده:** در هر دروازه برنامه تنها با برآوردن [معیارهای دروازه گذار پذیرش](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) آن گام پیش می‌رود وگرنه متوقف می‌شود.
   - **بیرون از دامنه:**
     - نقاط عادی که عملکرد قانون اساسی را نمی‌گشایند یا گسترش نمی‌دهند
     - تأییدهای صرفاً اختیاری بدون معیار منتشرشده
@@ -44,11 +44,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-a"></a>
 
 - **سنجش و ارزیابی**
-  - **سنجش اصلی:** [خانواده سنجش نظارت](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **سنجش اصلی:** [خانواده سنجش نظارت](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **ارزیابی اصلی:** از ثبت عمل تأیید کنید که پیشروی بدون تصمیم ثبت‌شده بر پایه معیارهای منتشرشده ممکن نبوده و تصمیم، شواهد و تاریخ برای متأثران آشکار است.
 
-  - **سنجش ثانویه:** [معیارهای دروازه گذار پذیرش](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [حسابرسی‌پذیری](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [اعتراض‌پذیری](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - **سنجش ثانویه:** [معیارهای دروازه گذار پذیرش](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [حسابرسی‌پذیری](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [اعتراض‌پذیری](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 
     **ارزیابی ثانویه:** همراه ارزیابی اصلی بررسی کنید آیا متأثران توانسته‌اند به تصمیم اعتراض کنند و آیا پذیرش بدون عبور از دروازه گسترش یافته است.
 

@@ -18,16 +18,16 @@
     - [มาตรา VI-C: การไม่เลือกปฏิบัติ](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - [มาตรา VII-A: ความเป็นเจ้าของร่างกายตนเอง](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) เมื่อการอนุมานเรื่องส่วนลึกกระทบความสมบูรณ์ของร่างกาย
     - [มาตรา XVIII-A: ความสามารถในการตรวจสอบและหลักฐานที่สังเกตได้](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) สำหรับแนวทางหลักฐานและการสังเกตที่เกี่ยวกับการประมวลสัญญาณส่วนลึก
-- องค์ประกอบกลุ่ม: [กลุ่มที่ขึ้นต่อกันของการไม่เลือกปฏิบัติ ลักษณะที่ได้รับความคุ้มครอง ศักดิ์ศรี การจำกัดด้วยสัญญาณส่วนลึก และสถานะตามมาตรา VII-E](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination)
+- องค์ประกอบกลุ่ม: [กลุ่มที่ขึ้นต่อกันของการไม่เลือกปฏิบัติ ลักษณะที่ได้รับความคุ้มครอง ศักดิ์ศรี การจำกัดด้วยสัญญาณส่วนลึก และสถานะตามมาตรา VII-E](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination)
 - อ่านร่วมกับ:
-  - [ลักษณะที่ได้รับความคุ้มครอง](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics)
-  - [การใช้ลักษณะที่ได้รับความคุ้มครองเป็นตัวแทนและผลกระทบที่ไม่เท่าเทียม](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact)
-  - [ความยินยอม](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent)
-  - [ความยินยอมทางเพศ](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual)
-  - [การบีบบังคับและการชักจูงบิดเบือน](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)
-  - [ศักดิ์ศรีและสถานะทางศีลธรรมที่เท่าเทียม](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)
-  - [ความเป็นธรรมเชิงเนื้อหา](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness) และ
-  - [ขอบเขตสภาวะภายในที่ได้รับความคุ้มครองและการห้ามเลี่ยงประเภท N](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)
+  - [ลักษณะที่ได้รับความคุ้มครอง](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics)
+  - [การใช้ลักษณะที่ได้รับความคุ้มครองเป็นตัวแทนและผลกระทบที่ไม่เท่าเทียม](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact)
+  - [ความยินยอม](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent)
+  - [ความยินยอมทางเพศ](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s13-consent-sexual)
+  - [การบีบบังคับและการชักจูงบิดเบือน](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation)
+  - [ศักดิ์ศรีและสถานะทางศีลธรรมที่เท่าเทียม](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)
+  - [ความเป็นธรรมเชิงเนื้อหา](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) และ
+  - [ขอบเขตสภาวะภายในที่ได้รับความคุ้มครองและการห้ามเลี่ยงประเภท N](../../../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)
 </details>
 
 <br>
@@ -60,7 +60,7 @@
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **วิธีวัดและประเมิน**
-  - **มาตรวัดหลัก:** [กลุ่มการวัดการมีส่วนร่วม](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — สิ่งมีความรู้สึกที่ได้รับผลกระทบมีส่วนร่วมอย่างเป็นธรรมด้วยสิทธิออกเสียง การเข้าถึง การพิจารณาอย่างซื่อสัตย์ การเรียนรู้ และความเป็นส่วนตัวได้หรือไม่ ถามว่าสิ่งต่อไปนี้เกิดขึ้นโดยไม่มีเหตุผลจำกัดหรือเงื่อนไขที่จำเป็นหรือไม่:
+  - **มาตรวัดหลัก:** [กลุ่มการวัดการมีส่วนร่วม](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) — สิ่งมีความรู้สึกที่ได้รับผลกระทบมีส่วนร่วมอย่างเป็นธรรมด้วยสิทธิออกเสียง การเข้าถึง การพิจารณาอย่างซื่อสัตย์ การเรียนรู้ และความเป็นส่วนตัวได้หรือไม่ ถามว่าสิ่งต่อไปนี้เกิดขึ้นโดยไม่มีเหตุผลจำกัดหรือเงื่อนไขที่จำเป็นหรือไม่:
     - ใช้สื่อส่วนลึก สัญญาณประวัติทางเพศ การอนุมานคล้ายกัน หรือสถานะจริงหรือที่รับรู้ของบริการทางเพศเชิงพาณิชย์เพื่อคัดกรอง:
       - การจ้างงาน
       - ที่อยู่อาศัย
@@ -71,13 +71,13 @@
       - การเข้าถึงคล้ายกัน หรือ
     - กฎ “เป็นกลาง” ที่สร้างภาระต่อพฤติกรรมที่มาตรา VII-E คุ้มครองเป็นหลัก
 
-    **การประเมินหลัก:** ถือว่ากระบวนการดึงข้อมูล จัดทำดัชนี อนุมาน หรือให้คะแนนสื่อส่วนลึกหรือสัญญาณประวัติทางเพศ รวมถึงเพื่อการจ้างงาน สถานะ ชื่อเสียง หรือการคัดกรองคล้ายกัน เป็นการใช้ที่เสี่ยงสูงต่อการเลือกปฏิบัติและอันตรายจากการใช้ข้อมูลผิด ต้องมีเหตุผลจำกัดตาม [ความจำเป็น](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) และ [ความได้สัดส่วน](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) กระบวนการต้องสอดคล้องกับ:
+    **การประเมินหลัก:** ถือว่ากระบวนการดึงข้อมูล จัดทำดัชนี อนุมาน หรือให้คะแนนสื่อส่วนลึกหรือสัญญาณประวัติทางเพศ รวมถึงเพื่อการจ้างงาน สถานะ ชื่อเสียง หรือการคัดกรองคล้ายกัน เป็นการใช้ที่เสี่ยงสูงต่อการเลือกปฏิบัติและอันตรายจากการใช้ข้อมูลผิด ต้องมีเหตุผลจำกัดตาม [ความจำเป็น](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) และ [ความได้สัดส่วน](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) กระบวนการต้องสอดคล้องกับ:
     - มาตรา VII-A (ความเป็นเจ้าของร่างกายตนเอง)
     - มาตรา XVIII-A (ความสามารถในการตรวจสอบและหลักฐานที่สังเกตได้)
     - [ส่วนย่อย 4-A — ประเภทข้อมูล](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) และ [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (ประเภทข้อมูลและการจัดการ)
-    - [ศักดิ์ศรีและสถานะทางศีลธรรมที่เท่าเทียม](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)
-    - [ความสามารถในการโต้แย้ง](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)
-    - [ความโปร่งใส](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency) และ
+    - [ศักดิ์ศรีและสถานะทางศีลธรรมที่เท่าเทียม](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)
+    - [ความสามารถในการโต้แย้ง](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)
+    - [ความโปร่งใส](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) และ
     - มาตรา VI-C (การไม่เลือกปฏิบัติ)
 
     ระวังเป็นพิเศษเมื่อสถานะจริงหรือที่รับรู้ของงานบริการทางเพศเชิงพาณิชย์ในมาตรา VII-E กำหนดการเข้าถึง:

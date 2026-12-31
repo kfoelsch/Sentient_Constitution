@@ -29,9 +29,9 @@
 
 - تمہید:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): وہ ستون جن کی یہ فائل پیروی کرتی ہے:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): منجمد کرنا، ضبطی یا طاقت صرف سخت قابل جائزہ قواعد کے تحت استعمال ہوتی ہے؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): یہ طاقتور اقدامات قریب سے دیکھے جاتے ہیں؛
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): یہ صرف ضرورت کی مدت تک استعمال ہوتے ہیں؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): منجمد کرنا، ضبطی یا طاقت صرف سخت قابل جائزہ قواعد کے تحت استعمال ہوتی ہے؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): یہ طاقتور اقدامات قریب سے دیکھے جاتے ہیں؛
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): یہ صرف ضرورت کی مدت تک استعمال ہوتے ہیں؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [Flourishing](core_00.000_preamble.md#flourishing): صاحب احساس کو اب بھی خطرناک شخص سے محفوظ رکھا جاتا ہے؛
     - [Continuity](core_00.000_preamble.md#continuity): واجب کی واپسی سے نقصان کی اصلاح ممکن ہوتی ہے؛

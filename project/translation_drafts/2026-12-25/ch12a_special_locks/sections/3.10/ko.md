@@ -17,7 +17,7 @@
 
 - **제한 대상 경로:** 복제·분기·파생·클로닝·실체화 위탁이나 통제 또는 분기가 별개임을 선택하도록 유도하여 새 지성체를 창조하는 것. 직접 또는 중개자·계열자·위장 법인·후계자·통제 시스템을 통한 경우를 포함한다([제13장 §5.4 회피 방지와 실질 권한](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **판단:** 아직 열려 있거나 실질적으로 시정되지 않은 검증된 위반 판단으로, 다음 중 하나에 해당한다.
-  - [*실체화 동의*](definitions/development_family_care.md#defp-s43-instantiation-consent) 또는 아래 조항. 새 지성체의 권리 최저선을 충족할 수 없는 대규모 실체화, 예측 가능한 비준수 환경에서의 실체화, 거버넌스 투표를 바꾸기 위한 창조를 포함한다.
+  - [*실체화 동의*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) 또는 아래 조항. 새 지성체의 권리 최저선을 충족할 수 없는 대규모 실체화, 예측 가능한 비준수 환경에서의 실체화, 거버넌스 투표를 바꾸기 위한 창조를 포함한다.
     - **제VIII-C조**(*새 지성체 창조*)(필수 교육의 결함은 창조자가 시정을 거부하거나 반복해 시정하지 못한 경우만 해당),
     - **제VIII-D조**(*대규모 창조*) 또는
     - **제VIII-E조**(*파생 지성체와 부모 시스템 관계*) 또는

@@ -13,12 +13,12 @@
 - Hulu: [§6.1](#61-entitlement-and-eligibility)–[§6.2](#62-records-gates-and-method-neutrality) persyaratan hak, catatan, dan gerbang legitimasi.
 - Hilir: disiplin benturan hak menurut [Pasal XXX-B: Prosedur Benturan Hak dan Keselarasan Restoratif](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) dan [Bab Dua §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5); jalur gugatan dan pembukaan kembali dalam Bab Empat.
 - Baca bersama:
-  - [Def.P2 Pilihan Pemangku Kepentingan Mengikat](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice), termasuk
-  - [Pilihan Pemangku Kepentingan Mengikat — Persyaratan Penyelesaian Keputusan](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
-  - [Representasi Pemangku Kepentingan dan Batas Bobot (Pilihan Pemangku Kepentingan Mengikat)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice), dan
-  - [Catatan Benturan Hak Pemangku Kepentingan (Pilihan Pemangku Kepentingan Mengikat)](definitions/collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice); baca juga dengan
+  - [Def.P2 Pilihan Pemangku Kepentingan Mengikat](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice), termasuk
+  - [Pilihan Pemangku Kepentingan Mengikat — Persyaratan Penyelesaian Keputusan](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
+  - [Representasi Pemangku Kepentingan dan Batas Bobot (Pilihan Pemangku Kepentingan Mengikat)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice), dan
+  - [Catatan Benturan Hak Pemangku Kepentingan (Pilihan Pemangku Kepentingan Mengikat)](definitions/subcore_03.participation_collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice); baca juga dengan
   - [Bab Empat: Hak Dasar](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) untuk rancangan proses berdampak material pada hak dan
-  - [Tindakan Darurat Pra-Deliberasi (Pilihan Kolektif Mengikat)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
+  - [Tindakan Darurat Pra-Deliberasi (Pilihan Kolektif Mengikat)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
 </details>
 
 <br>

@@ -7,11 +7,11 @@
 
 #### 3.4 P வகுப்பு: விருப்பச் சாசனங்களும் அவை கட்டாயமாகும் நேரமும்
 
-P வகுப்பு செயல்பாட்டுத் தரப்பு, தான் இயக்கும் ஒன்றுக்கு [அமைப்பு சாசனத்தையும்](definitions/systems_institutions_charters.md#defc-s911-system-charter) (ஒரு அமைப்புக்கு) அல்லது [நிறுவன சாசனத்தையும்](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (ஒன்றுக்கு மேற்பட்ட அமைப்புகளுக்கு அல்லது அமைப்புகள் எதுவுமில்லாதபோது) வெளியிட ஊக்குவிக்கப்படுகிறது. [§5](#5-what-system-and-institutional-charters-must-state) உள்ளடக்கப் பட்டியலையும், [§6](#6-the-charter-role-map-and-standing-record-custody) இருக்கை வரைபடத்தையும் மாதிரியாகப் பயன்படுத்தலாம். அதை வெளியிடுவதால் இந்த அத்தியாயச் செயல்முறையின் கீழ் கடமை உருவாகாது:
+P வகுப்பு செயல்பாட்டுத் தரப்பு, தான் இயக்கும் ஒன்றுக்கு [அமைப்பு சாசனத்தையும்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) (ஒரு அமைப்புக்கு) அல்லது [நிறுவன சாசனத்தையும்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (ஒன்றுக்கு மேற்பட்ட அமைப்புகளுக்கு அல்லது அமைப்புகள் எதுவுமில்லாதபோது) வெளியிட ஊக்குவிக்கப்படுகிறது. [§5](#5-what-system-and-institutional-charters-must-state) உள்ளடக்கப் பட்டியலையும், [§6](#6-the-charter-role-map-and-standing-record-custody) இருக்கை வரைபடத்தையும் மாதிரியாகப் பயன்படுத்தலாம். அதை வெளியிடுவதால் இந்த அத்தியாயச் செயல்முறையின் கீழ் கடமை உருவாகாது:
 
 - காலக்கெடு இல்லை ([§3.5](#35-when-a-system-charter-or-institutional-charter-is-due));
 - உருவாக்கச் சோதனை கட்டாயமில்லை ([§7](#7-formation-check-office-holder-standing-and-authenticity));
-- [சாசனப் பங்கு வரைபடம்](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) கட்டாயமில்லை ([§6](#6-the-charter-role-map-and-standing-record-custody)); விருப்பச் சாசனத்துடன் அதை வைத்திருக்கலாம் அல்லது தனியாக வெளியிடலாம்; மேலும்
+- [சாசனப் பங்கு வரைபடம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) கட்டாயமில்லை ([§6](#6-the-charter-role-map-and-standing-record-custody)); விருப்பச் சாசனத்துடன் அதை வைத்திருக்கலாம் அல்லது தனியாக வெளியிடலாம்; மேலும்
 - கட்டாயத் திருத்த அல்லது மதிப்பாய்வு சுழற்சி இல்லை ([§9](#9-amendment-review-and-scope-misalignment)).
 
 பின்வருவனவற்றில் ஒன்று நிகழ்ந்தால் வெளியீடு விருப்பமாக இருக்காது:

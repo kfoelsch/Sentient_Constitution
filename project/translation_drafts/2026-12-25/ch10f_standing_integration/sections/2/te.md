@@ -26,8 +26,8 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైల్ వర్తించే స్తంభాలు:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): కొలత నుంచి వచ్చే ఫలితం న్యాయంగా, క్రమంగా ఉండి కొలత వరకు గుర్తించగలగాలి;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): ఫలితాలు నిరవధిక ఆలస్యం లేకుండా నిర్ణీత క్రమంలో రావాలి;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): కొలత నుంచి వచ్చే ఫలితం న్యాయంగా, క్రమంగా ఉండి కొలత వరకు గుర్తించగలగాలి;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ఫలితాలు నిరవధిక ఆలస్యం లేకుండా నిర్ణీత క్రమంలో రావాలి;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైల్ సేవ చేసే రెండు లక్ష్యాలు:
     - [Flourishing](core_00.000_preamble.md#flourishing): సహాయం, హాని వేరుగా ఉండాలి, ఘనత వెనుక హానిని దాచకూడదు;
     - [Continuity](core_00.000_preamble.md#continuity): ఊహించగల క్రమం కాలంతో స్థితి మారిపోకుండా నిరోధిస్తుంది;

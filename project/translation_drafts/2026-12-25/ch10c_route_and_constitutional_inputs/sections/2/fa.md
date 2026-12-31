@@ -25,8 +25,8 @@
 
 - مقدمه:
 [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این پرونده پوشش می‌دهد:
-[پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر اندازه‌گیری مسیر و منابع مبنای آن را نام می‌برد؛
-[نظارت](definitions/apex_oversight_leg.md#oversight): بازبینان همه‌جا می‌توانند اندازه‌گیری را با همان جدول‌ها بررسی کنند؛
+[پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر اندازه‌گیری مسیر و منابع مبنای آن را نام می‌برد؛
+[نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): بازبینان همه‌جا می‌توانند اندازه‌گیری را با همان جدول‌ها بررسی کنند؛
 [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این پرونده در خدمت آن‌هاست:
 [شکوفایی](core_00.000_preamble.md#flourishing): مراقبت، ترمیم، آموزش و عاملیت به‌عنوان مسیرهای منفعت نام برده شده‌اند؛
 [پیوستگی](core_00.000_preamble.md#continuity): بوم‌شناسی و کوشایی در هر دو محور حوزهٔ مستقل خود را دارند؛

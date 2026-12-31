@@ -16,7 +16,7 @@
 - kết luận vi phạm đã được xác minh;
 - kết luận còn mở hoặc thiệt hại chưa được khắc phục đáng kể;
 - kết luận cho thấy hành vi biết rõ hay có chủ ý thuộc một trong các loại sau; và
-- hành vi là trọng yếu theo định nghĩa [Tính trọng yếu](definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+- hành vi là trọng yếu theo định nghĩa [Tính trọng yếu](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality).
 
 **Các loại hành vi được tính:**
 

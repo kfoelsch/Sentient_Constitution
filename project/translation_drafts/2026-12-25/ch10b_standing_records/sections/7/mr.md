@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*मंच उघडू, अद्ययावत, दुरुस्त किंवा बाजूला ठेवू शकतो*);
   - **व्याख्या व पुरावे:**
     - [उपप्रकरणे 3-A ते 3-C](subcore_03.010_definition_structure.md) (*नोंद, सत्यापन व मागोवा*);
-    - [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*पुराव्याचा ताबा क्रम*).
+    - [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*पुराव्याचा ताबा क्रम*).
 - चतुष्काचे पाय: **उत्तरदायित्व** (प्रत्येक नोंदीसाठी नामित कर्ता उत्तर देतो); **देखरेख** (कोणताही पक्ष स्वतःचा दावा पडताळत नाही). प्राथमिक उद्दिष्टे: **समुन्नती** आणि **सातत्य**.
 - सोबत वाचा:
   - **प्रणाली व संस्था सनदा:**
-    - [*प्रणाली सनद*](definitions/systems_institutions_charters.md#defc-s911-system-charter) व
-    - [*संस्था सनद*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*प्रकाशित व्याप्ती दस्तऐवज ज्यांत भूमिका नकाशा सनदबद्ध व्याप्तीचा नोंद उघडण्याचा अधिकार व नोंदपाल सांगतो*);
+    - [*प्रणाली सनद*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) व
+    - [*संस्था सनद*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*प्रकाशित व्याप्ती दस्तऐवज ज्यांत भूमिका नकाशा सनदबद्ध व्याप्तीचा नोंद उघडण्याचा अधिकार व नोंदपाल सांगतो*);
     - [पाचवे प्रकरण §6 *सनद भूमिका नकाशा व स्थान नोंद ताबा*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*प्रणाली व संस्था सनदेची सामग्री, पुनरावलोकन व निर्मिती नमुना*) — स्थान नोंद ताबा क्षेत्र;
   - **स्थाने व भूमिका नकाशे:**

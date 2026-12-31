@@ -14,6 +14,6 @@
 - [corpus_institutions.md](corpus_institutions.md) (*రాజ్యాంగ సంస్థలు*)
 - [corpus_forum.md](corpus_forum.md) (*రాజ్యాంగ న్యాయ వ్యవస్థలు*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*రాజ్యాంగ ఉమ్మడి నిర్మాణం*)
-- [**మూలపాఠ్య సముదాయం**](definitions/corpus_and_authority.md#defi13-corpus) నమోదులో, [మూడవ అధ్యాయం — మౌలిక నిర్వచనాలు](core_03.000_definitions_home.md#chapter-three-foundational-definitions)లో పేర్కొన్న ఇతర **అమలు పాఠ్య** ఫైళ్లు
+- [**మూలపాఠ్య సముదాయం**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) నమోదులో, [మూడవ అధ్యాయం — మౌలిక నిర్వచనాలు](core_03.000_definitions_home.md#chapter-three-foundational-definitions)లో పేర్కొన్న ఇతర **అమలు పాఠ్య** ఫైళ్లు
 
 ప్రతి సమీకృత అమలు ఫైలు **స్వీకరించిన రూపంలోనే** **ఇరవై ఒకటవ అధ్యాయం** (*సవరణ మరియు ఆమోదం*), ఈ అధ్యాయం ప్రకారం నమోదైన స్వీకరణ శ్రేణి ద్వారా కట్టుబాటు కలిగిస్తుంది.

@@ -21,10 +21,10 @@
 
 **రిజిస్ట్రార్ పనులు:**
 - పాత్రల పటం, ఏర్పాటు తనిఖీ ప్రకటనతో వ్యవస్థ లేదా సంస్థ చార్టర్ స్వీకరించి సంచిక, తేదీ నమోదు చేస్తాడు. ప్రచురించాలని ఎంచుకున్న Class P నిర్వహణ పక్షంతో సహా ఎవరైనా దాఖలు చేయవచ్చు.
-- [అధ్యాయం 5 §5 ఏ వ్యవస్థ మరియు సంస్థాగత చార్టర్లు తప్పనిసరిగా పేర్కొనాలి](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) లోని కనీస ప్రమాణాల ప్రకారం సంపూర్ణత మాత్రమే చూస్తాడు. అవసరమైన అంశాలన్నీ ఉండాలి, ప్రతి [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) పనిచేయాలి, దాఖలుచేసేవారు పాలనా అధికారం లేదా దాని తరఫున పనిచేసేవారు కావాలి.
+- [అధ్యాయం 5 §5 ఏ వ్యవస్థ మరియు సంస్థాగత చార్టర్లు తప్పనిసరిగా పేర్కొనాలి](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) లోని కనీస ప్రమాణాల ప్రకారం సంపూర్ణత మాత్రమే చూస్తాడు. అవసరమైన అంశాలన్నీ ఉండాలి, ప్రతి [Charter Pointer](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) పనిచేయాలి, దాఖలుచేసేవారు పాలనా అధికారం లేదా దాని తరఫున పనిచేసేవారు కావాలి.
 - పూర్తయిందా లేదా ఏవి లేవో తెలిపే తేదీతో రసీదు ఇస్తాడు.
 - దాఖలాలు, సంచికలు, సవరణలు, సమీక్ష తేదీల బహిరంగ రిజిస్టరు ఉంచుతాడు. రెండు రకాల రిజిస్ట్రార్లు ఒకే నమూనా వాడతారు.
-- [అధ్యాయం 5 §3.6 సిస్టమ్ చార్టర్ లేదా సంస్థాగత చార్టర్ లేకుంటే](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) కింద అభ్యర్థనను, [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) కింద సరిహద్దు దాటిన విషయంపై అంతర్గత నివేదికను స్వీకరించి తీర్పు లేకుండా **CF-15.415 §4** (*స్వీకరణ వర్గీకరణ సంస్థ*) ప్రకారం పంపేందుకు ఆ సంస్థకు ఇస్తాడు.
+- [అధ్యాయం 5 §3.6 సిస్టమ్ చార్టర్ లేదా సంస్థాగత చార్టర్ లేకుంటే](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) కింద అభ్యర్థనను, [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) కింద సరిహద్దు దాటిన విషయంపై అంతర్గత నివేదికను స్వీకరించి తీర్పు లేకుండా **CF-15.415 §4** (*స్వీకరణ వర్గీకరణ సంస్థ*) ప్రకారం పంపేందుకు ఆ సంస్థకు ఇస్తాడు.
 
 **రిజిస్ట్రార్ చేయనివి:**
 - ఏర్పాటు లేదా నిర్వహణ అనుమతిని ఇవ్వడు, నిలిపివేయడు.

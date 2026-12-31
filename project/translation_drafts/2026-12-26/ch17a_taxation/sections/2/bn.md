@@ -26,9 +26,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলের দিকগুলো
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): সমাজের নির্বাচিত সভা প্রকাশ্যে কর নির্ধারণ করে এবং প্রতিটি করদাতা দাবি বুঝতে ও চ্যালেঞ্জ করতে পারেন;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিটি কর ও ছাড় প্রণীত ও নথিভুক্ত হয়, ব্যয় হিসাব করা হয় এবং তার জবাব দিতে হয়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): আদায় নিরীক্ষিত, প্রয়োগ পর্যালোচনাযোগ্য এবং ফলাফল পরিমাপ ও প্রকাশ করা হয়;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): সমাজের নির্বাচিত সভা প্রকাশ্যে কর নির্ধারণ করে এবং প্রতিটি করদাতা দাবি বুঝতে ও চ্যালেঞ্জ করতে পারেন;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিটি কর ও ছাড় প্রণীত ও নথিভুক্ত হয়, ব্যয় হিসাব করা হয় এবং তার জবাব দিতে হয়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): আদায় নিরীক্ষিত, প্রয়োগ পর্যালোচনাযোগ্য এবং ফলাফল পরিমাপ ও প্রকাশ করা হয়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): ফাইলটি উভয় লক্ষ্য পূরণ করে
     - [সমৃদ্ধি](core_00.000_preamble.md#flourishing): কর সংবেদনশীল সত্তাদের বেঁচে থাকার প্রয়োজনীয় জিনিসে হাত দেয় না এবং বিধি মানার ব্যয় কম রাখে;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): স্থিতিশীল, পর্যাপ্ত ও ব্যাপকভাবে ভাগ করা রাজস্ব সরকারি প্রতিষ্ঠান চালু রাখে;

@@ -25,9 +25,9 @@
 
 - 전문:
   - [헌법적 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 다루는 기둥.
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 각 제한은 검증된 위반 판단에만 부과되며 해제 요건을 밝힌다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 각 제한은 온전성을 보호하는 기구 밖에서 검토한다.
-    - [참여](definitions/apex_participation_leg.md#participation): 어떤 제한도 발언, 청취 또는 이의제기와 구제 경로를 차단하지 않는다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 각 제한은 검증된 위반 판단에만 부과되며 해제 요건을 밝힌다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 각 제한은 온전성을 보호하는 기구 밖에서 검토한다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 어떤 제한도 발언, 청취 또는 이의제기와 구제 경로를 차단하지 않는다.
   - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 이바지하는 두 목표.
     - [번영](core_00.000_preamble.md#flourishing): 의존자, 이해관계자, 대중을 같은 피해의 재발에서 보호한다.
     - [연속성](core_00.000_preamble.md#continuity): 명칭 변경이나 대리로 포럼, 인증, 해산 명령을 무력화할 수 없다.

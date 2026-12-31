@@ -14,17 +14,17 @@
   - या संविधानांतर्गत नियम, कृती किंवा बदल वैध आहे का,
   - समीक्षा, प्रकाशन व देखरेख यांसारख्या संवैधानिक प्रक्रिया प्रत्यक्ष कशा चालतात,
 - **किमान पातळी व आव्हान:**
-  - **चौथ्या प्रकरणातील** अधिकार किमान पातळी किंवा इतर [संवैधानिक बंधने](definitions/corpus_and_authority.md#defi12-constitutional-constraint),
-  - [आव्हानक्षमता](definitions/accountability_and_redress.md#defa-s17-contestability),
+  - **चौथ्या प्रकरणातील** अधिकार किमान पातळी किंवा इतर [संवैधानिक बंधने](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint),
+  - [आव्हानक्षमता](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
 - **भरपाई, अभिलेख व बळ:**
-  - भरपाईचा प्रवेश ([निवारण व्यवस्था](definitions/accountability_and_redress.md#remedy-system)),
-  - [अभिलेख अखंडता](definitions/accountability_and_redress.md#defa-s118-record-integrity) किंवा [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation), किंवा
-  - संवैधानिक अधिकारावर लक्ष असलेला [बळाचा वापर](definitions/force_and_coercion.md#defa45-use-of-force) किंवा [जबरदस्ती व हाताळणी](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation).
+  - भरपाईचा प्रवेश ([निवारण व्यवस्था](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system)),
+  - [अभिलेख अखंडता](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) किंवा [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), किंवा
+  - संवैधानिक अधिकारावर लक्ष असलेला [बळाचा वापर](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) किंवा [जबरदस्ती व हाताळणी](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation).
 
 तसे असल्यास पुढील सर्व लागू होतात:
 
 - बाब संविधानविरोधी गैरवर्तन समीक्षेकडे पाठवली जाते.
-- [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) कर्तव्ये लागू होतात.
+- [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) कर्तव्ये लागू होतात.
 - संरक्षित अहवालाच्या हमी लागू होतात.
 - पुढील हानी रोखण्यासाठी आवश्यक तेथे तात्पुरते नियंत्रण ठेवले जाते.
 

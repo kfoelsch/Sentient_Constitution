@@ -32,7 +32,7 @@
         - une autorité substantiellement désalignée ou capturée,
         - le refus de la voie de succession pacifique ou
         - une menace au **socle des droits**, traitée selon le **chapitre quatre** et la procédure de mise en œuvre adoptée.
-    - **Exigences échelonnées :** le texte de mise en œuvre désigné peut réduire les exigences au fil du mandat si elles satisfont à [**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity) et [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) selon les **chapitres deux** et **trois, y compris son sous-cœur**.
+    - **Exigences échelonnées :** le texte de mise en œuvre désigné peut réduire les exigences au fil du mandat si elles satisfont à [**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) et [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) selon les **chapitres deux** et **trois, y compris son sous-cœur**.
 - **Équité procédurale :** les procédures de révocation doivent satisfaire :
     - aux exigences applicables du **chapitre quatre** de la famille de l’**article XIV**, et
     - à l’**article XIV-C** lorsqu’une procédure interne de rôle s’applique.

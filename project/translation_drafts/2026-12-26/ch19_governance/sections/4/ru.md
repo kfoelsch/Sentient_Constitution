@@ -14,8 +14,8 @@
 - Предшествующие положения:
   - [§3](#3-authorization-and-legitimacy-of-governing-authority) основание авторизации;
   - [Глава третья](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000), понятийные подходы к
-  - [Эпистемической целостности](definitions/truth_and_publication.md#defo21-epistemic-integrity),
-  - [Существенности](definitions/materiality_and_scrutiny.md#defo-s16-materiality) и связанным группам определений в федеративном контексте.
+  - [Эпистемической целостности](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
+  - [Существенности](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) и связанным группам определений в федеративном контексте.
 - Последующие положения: Достаточность легитимности связана с [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate); наблюдаемая целостность учитывается в оценке по **осям I / II** согласно [Субкору 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B), где применимо.
 - См. вместе с [Субкорами 3-A–3-C](subcore_03.010_definition_structure.md) о прослеживаемости определений до результатов, наблюдаемости и указанных выше требованиях проверки.
 </details>

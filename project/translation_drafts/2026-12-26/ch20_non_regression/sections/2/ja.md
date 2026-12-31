@@ -16,8 +16,8 @@
 
 - 前文：
   - [憲法上の四要素](core_00.000_preamble.md#constitutional-tetrad)のうち本章が担うもの：
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): 保障を弱める変更はすべて捕捉され、正当化が必要となる;
-    - [監督](definitions/apex_oversight_leg.md#oversight): すべての変更を憲法の保障と比較する;
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): 保障を弱める変更はすべて捕捉され、正当化が必要となる;
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): すべての変更を憲法の保障と比較する;
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)のうち本章が仕える両目的：
     - [繁栄](core_00.000_preamble.md#flourishing): 感覚主体が依拠する保護をひそかに除去できない;
     - [継続性](core_00.000_preamble.md#continuity): 保障は時を経て権力が変わっても持続する;

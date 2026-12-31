@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलमधील आधारस्तंभ:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): संस्था स्वतः नियंत्रित करत नसलेल्या आसनांना उत्तर देते;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): स्वतंत्र मंच आढाव्याचा प्रत्येक भाग चालवतात व पडताळतात;
-    - [सहभाग](definitions/apex_participation_leg.md#participation): प्रभावित सदस्य, कामगार, वापरकर्ते आणि समुदाय गरज असल्यास अनामिकपणे पुरावे देतात;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): संस्था स्वतः नियंत्रित करत नसलेल्या आसनांना उत्तर देते;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): स्वतंत्र मंच आढाव्याचा प्रत्येक भाग चालवतात व पडताळतात;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): प्रभावित सदस्य, कामगार, वापरकर्ते आणि समुदाय गरज असल्यास अनामिकपणे पुरावे देतात;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांना सेवा देते:
     - [भरभराट](core_00.000_preamble.md#flourishing): सचेतन घटक संस्थेच्या प्रमाणित स्थितीवर अवलंबून राहू शकतात;
     - [सातत्य](core_00.000_preamble.md#continuity): अपयश संस्थेच्या प्रणालींमध्ये पसरण्यापूर्वी शोधून दुरुस्त केले जाते;

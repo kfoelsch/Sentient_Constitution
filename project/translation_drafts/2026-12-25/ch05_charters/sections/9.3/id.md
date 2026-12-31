@@ -10,13 +10,13 @@
 Pihak Berpiagam meninjau Piagam Sistem atau Piagam Institusinya sesuai jadwal, dan lebih cepat jika terjadi masalah:
 - **Seberapa sering:** Sesuai siklus yang ditetapkan kelasnya dalam [Bab 16 §5](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Siklus peninjauan*).
 - **Tinjauan lebih awal dipicu oleh:**
-  - insiden material, yakni peristiwa atau rangkaian peristiwa terkait yang kerugiannya, nyata atau mungkin terjadi, cukup besar untuk mengubah kewajiban yang berlaku ([Materialitas](definitions/materiality_and_scrutiny.md#defo-s16-materiality));
+  - insiden material, yakni peristiwa atau rangkaian peristiwa terkait yang kerugiannya, nyata atau mungkin terjadi, cukup besar untuk mengubah kewajiban yang berlaku ([Materialitas](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality));
   - pertumbuhan ketergantungan;
   - perubahan kelas;
   - tantangan yang kredibel; atau
   - Pihak Berpiagam terlihat beroperasi di luar lingkup yang dinyatakan.
 - **Hal yang diperiksa setiap kali:**
-  - kesesuaian tujuan dan batas tertulis dengan kegiatan nyata Pihak Berpiagam dan [Batas Sistem](definitions/systems_institutions_charters.md#defc-s99-system-boundaries);
+  - kesesuaian tujuan dan batas tertulis dengan kegiatan nyata Pihak Berpiagam dan [Batas Sistem](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s99-system-boundaries);
   - kejujuran asumsi klasifikasi;
   - keberfungsian jalur amendemen dan keberatan;
   - keberlakuan setiap Penunjuk Piagam; dan
@@ -28,4 +28,4 @@ Pihak Berpiagam meninjau Piagam Sistem atau Piagam Institusinya sesuai jadwal, d
   - apakah setiap jabatan tercakup masih dipegang makhluk sadar yang disebutkan dalam pernyataan;
   - apakah makhluk sadar yang dapat mengarahkan, mendanai, mengganti, atau memberi imbalan kepada tiap pemegang masih sama dengan yang disebutkan;
   - apakah gaji dan imbalan lain tiap pemegang masih sesuai uraian; dan
-- masing-masing pemegang masih memiliki cara kerja untuk menolak instruksi yang melanggar hukum atau inkonstitusional ([Bab 2 §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) dan untuk membuat laporan yang dilindungi atas kecurigaan yang beralasan atas ketidakpatuhan konstitusional, kerugian material, kegagalan keamanan atau kebenaran, korupsi, penangkapan, penyalahgunaan, pembalasan, atau penghalangan peninjauan yang diperlukan ([Pelaporan yang Dilindungi (Pelaporan)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)).
+- masing-masing pemegang masih memiliki cara kerja untuk menolak instruksi yang melanggar hukum atau inkonstitusional ([Bab 2 §16.5](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) dan untuk membuat laporan yang dilindungi atas kecurigaan yang beralasan atas ketidakpatuhan konstitusional, kerugian material, kegagalan keamanan atau kebenaran, korupsi, penangkapan, penyalahgunaan, pembalasan, atau penghalangan peninjauan yang diperlukan ([Pelaporan yang Dilindungi (Pelaporan)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)).

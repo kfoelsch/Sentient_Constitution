@@ -12,7 +12,7 @@
 
 - Références en amont :
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) examen approfondi ;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) test procédural 2 et [Intégrité de publication des propositions](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) test procédural 2 et [Intégrité de publication des propositions](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [Chapitre Deux §16.7 Devoir de représenter les intérêts des parties prenantes](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (devoir des responsables envers les personnes touchées par le système) ;
   - [Chapitre Vingt §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (20.000 §4)test substantiel 1 et son décideur.
 - Références en aval : [§10](#10-provisional-effect-rule) effet provisoire ; [§3.3](#33-recorded-effectiveness) prise d’effet consignée.

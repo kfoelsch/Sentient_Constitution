@@ -16,10 +16,10 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)：本章承担的要素：
-    - [参与](definitions/apex_participation_leg.md#participation)：有感知主体可到达具备适当专长的场所；
-    - [问责](definitions/apex_accountability_leg.md#accountability)：难题送交必须回答的场所；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：支持与升级维持场所的诚实和能力；
-    - [及时性](definitions/apex_timeliness_leg.md#timeliness)：时限确保及时决定；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：有感知主体可到达具备适当专长的场所；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：难题送交必须回答的场所；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：支持与升级维持场所的诚实和能力；
+    - [及时性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：时限确保及时决定；
   - [两个宪法目标](core_00.000_preamble.md#two-constitutional-aims)：本章服务的两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：有感知主体获得可信赖的决定；
     - [连续性](core_00.000_preamble.md#continuity)：案件量和问题变化时场所仍有能力；

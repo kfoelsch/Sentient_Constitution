@@ -34,8 +34,8 @@
   - [అధ్యాయం పంతొమ్మిది](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) సామూహిక మార్పుకు చట్టబద్ధత నేపథ్యం.
 - ఉపవిభాగాలు: [§§ 3–12](#3-amendment-procedure-requirements) సవరణ ప్రక్రియ, ప్రక్రియ మరియు సంరక్షణ చెల్లుబాటు పరీక్షలు (2–4), ఆమోదం.
 - దిగువ సూచనలు:
-  - స్వీకరణ పత్రాలు, సంచిక సంరక్షణ అధ్యాయం మూడులోని [*మూలపాఠ్య సముదాయం*](definitions/corpus_and_authority.md#defi13-corpus) నిర్వచనంతో ముడిపడి ఉన్నాయి.
-  - [మూలపాఠ్య సముదాయం మరియు అధికార క్రమం](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) సంబంధిత అధికార సమూహాన్ని (Def.I1) నిర్వచిస్తుంది.
+  - స్వీకరణ పత్రాలు, సంచిక సంరక్షణ అధ్యాయం మూడులోని [*మూలపాఠ్య సముదాయం*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) నిర్వచనంతో ముడిపడి ఉన్నాయి.
+  - [మూలపాఠ్య సముదాయం మరియు అధికార క్రమం](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) సంబంధిత అధికార సమూహాన్ని (Def.I1) నిర్వచిస్తుంది.
   - చెల్లనితనం పరిష్కారం బాధ్యతగల అమలు స్థాయిలతో సంబంధం కలిగి ఉంటుంది.
 - కలిపి చదవాలి: [ఉపకేంద్రాలు 3-A నుంచి 3-C](subcore_03.010_definition_structure.md) ప్రక్రియ పరీక్ష 2, §3 లోని ప్రచురణ, భారం, జాడ అవసరాలు.
 </details>

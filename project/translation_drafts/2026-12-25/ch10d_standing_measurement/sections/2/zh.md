@@ -26,8 +26,8 @@
 
 - 序言：
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): 本文件体现的要素:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): 对所有人以同一方式衡量帮助和伤害;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): 共同量表使任何人都能检查测量是否公平;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): 对所有人以同一方式衡量帮助和伤害;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): 共同量表使任何人都能检查测量是否公平;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): 本文件服务的两个目标:
     - [Flourishing](core_00.000_preamble.md#flourishing): 相似案件获得相似衡量是公平待遇的基础;
     - [Continuity](core_00.000_preamble.md#continuity): 稳定量表使逐年测量可比;

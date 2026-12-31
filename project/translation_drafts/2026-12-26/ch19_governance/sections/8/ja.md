@@ -28,7 +28,7 @@
 
 公共機能は担当機関が実施できないために失われてはならない。ここで**公的機関**とは、本憲法または採用された実施文書により公共のため義務や権限を持つあらゆる機関を指す。統治権限、公的機関、フォーラムを含む独立機関、最後の手段としての公的発行者を含む。適時または公正に実施できなければ本節に従い引き継ぐ。全文は[サブコア19-G 公共機能の引継ぎ](subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover)にあり、[サブコア7-M 公共予備局](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)の公共予備局が一般予備能力を維持する。
 
-**資金周期：**各公的機関の[資金周期](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle)は一年、すなわち採用者の会計年度であり、[第16章 第5節 適時解決、重要性区分、遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence)（*月と年の計算*）に従って数える。本章その他の資金周期を数える全規則にその年を用いる。
+**資金周期：**各公的機関の[資金周期](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle)は一年、すなわち採用者の会計年度であり、[第16章 第5節 適時解決、重要性区分、遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence)（*月と年の計算*）に従って数える。本章その他の資金周期を数える全規則にその年を用いる。
 
 **引継ぎの発生：**公的機関が[第2章 第15.7節 期限逸脱の上申](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)の期限を逃し、公表した能力を超え、忌避、利益相反、信頼できる支配の疑いで行動できず、または解散、停止、採用者の喪失により未完了で停止するとき、命令なしに自動で引き継ぐ。
 

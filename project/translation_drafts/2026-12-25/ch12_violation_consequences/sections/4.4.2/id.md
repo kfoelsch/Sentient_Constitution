@@ -39,8 +39,8 @@ Aturan ini mengisi kolom penautan sebagai berikut.
 
 <a id="442-adoption-transition-exception-misaligned-rewards"></a>
 - **Pengecualian Transisi Adopsi:** Selama fase Transisi Adopsi yang disetujui menurut **Pasal XXXIII** (*Tata Kelola Transisi Adopsi, Kesinambungan, dan Penetapan Ulang Dasar*), dibaca bersama [Subinti 8-B — Sertifikasi Keselarasan Sistem](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), kewajiban melapor serta aturan perampasan dan penyimpanan imbalan tidak selaras **tidak** berlaku pada imbalan melalui sistem bersama semata karena sistem **belum tersertifikasi keselarasan** atau **belum sepenuhnya selaras**, asalkan
-  - operasi tetap dalam **rencana Transisi Adopsi terdokumentasi** dan [Kriteria Gerbang Transisi Adopsi](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) yang diterbitkan menurut **Pasal XXXIII** (*Tata Kelola Transisi Adopsi, Kesinambungan, dan Penetapan Ulang Dasar*);
-  - sistem menuju [Sertifikasi Keselarasan Sistem](definitions/system_certification.md#defc-s81-system-alignment-certification) sesuai jadwal terbit, termasuk **sertifikasi bersyarat** atau **ditangguhkan** bila Bab Delapan mengizinkan; dan
+  - operasi tetap dalam **rencana Transisi Adopsi terdokumentasi** dan [Kriteria Gerbang Transisi Adopsi](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) yang diterbitkan menurut **Pasal XXXIII** (*Tata Kelola Transisi Adopsi, Kesinambungan, dan Penetapan Ulang Dasar*);
+  - sistem menuju [Sertifikasi Keselarasan Sistem](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) sesuai jadwal terbit, termasuk **sertifikasi bersyarat** atau **ditangguhkan** bila Bab Delapan mengizinkan; dan
   - operator dan penerima manfaat tidak **secara sadar menyembunyikan** ketidakselarasan, beroperasi di luar cakupan Transisi Adopsi yang disetujui, atau memakai status itu untuk menghindari sertifikasi, koreksi, atau pelaporan terlindungi.
 
   Pengecualian **tidak** berlaku bila ada salah satu hal berikut

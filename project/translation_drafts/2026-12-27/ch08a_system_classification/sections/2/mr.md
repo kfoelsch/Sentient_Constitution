@@ -26,8 +26,8 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलमधील आधारस्तंभ:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): अपयशामुळे सर्वाधिक हानी होते तिथे सर्वांत जड कर्तव्ये येतात;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): प्रणालीचा वर्ग तिची किती बारकाईने तपासणी करायची ते ठरवतो;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): अपयशामुळे सर्वाधिक हानी होते तिथे सर्वांत जड कर्तव्ये येतात;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): प्रणालीचा वर्ग तिची किती बारकाईने तपासणी करायची ते ठरवतो;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): या फाइलद्वारे साधली जाणारी दोन्ही उद्दिष्टे:
     - [समृद्धी](core_00.000_preamble.md#flourishing): जिथे अवलंबित्व सर्वाधिक आहे तिथे जीवांना सर्वाधिक संरक्षण मिळते;
     - [सातत्य](core_00.000_preamble.md#continuity): अत्यावश्यक सामायिक प्रणालींना सर्वांत जास्त काळजी मिळते;

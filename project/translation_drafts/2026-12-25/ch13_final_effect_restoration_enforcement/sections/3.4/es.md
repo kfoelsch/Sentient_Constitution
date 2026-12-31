@@ -15,13 +15,13 @@ Las reglas completas están en [Subnúcleo 13-A — §3 Consultas de acceso entr
 **La pregunta y los niveles de confianza:**
 
 - **Misma pregunta limitada:** el controlador de un adoptante pregunta al custodio de otro, por el contacto de oficina de su Carta de Adopción o Registro de Transición, la misma consulta limitada que podría hacer en casa.
-- **Cuatro niveles de confianza, público por defecto:** cada adoptante decide el [Nivel de confianza](definitions/inter_adopter_relations.md#defc-s114-level-of-trust) que concede a cada otro (público, aviso, consulta o conjunto); el nivel público es predeterminado. La confianza es unilateral salvo acuerdo mutuo.
+- **Cuatro niveles de confianza, público por defecto:** cada adoptante decide el [Nivel de confianza](definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s114-level-of-trust) que concede a cada otro (público, aviso, consulta o conjunto); el nivel público es predeterminado. La confianza es unilateral salvo acuerdo mutuo.
 - <a id="34-lock-floor"></a>**Mínimo de bloqueo:** cualquiera que sea la confianza, todo adoptante responde a la consulta de bloqueo de un controlador de cualquier adoptante con Carta de Adopción o Registro de Transición publicados, indicando solo si un bloqueo se aplica a esa vía. Así el bloqueo verificado sigue al ser sintiente sin el registro subyacente.
 - **Lo que ningún nivel hace:** ningún nivel amplía la respuesta permitida, hace públicos datos privados, permite exigir al sujeto mostrar el registro ni extingue su derecho a divulgar directamente su propio registro.
 
 **Cómo se fija un nivel de confianza:**
 
-- **Quién decide y cómo:** el Foro Institucional del adoptante decide, separado del puesto de custodia del registro, con asesoramiento técnico publicado. Apartarse de él requiere [Examen reforzado](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) y la decisión se publica en la Carta de Adopción.
+- **Quién decide y cómo:** el Foro Institucional del adoptante decide, separado del puesto de custodia del registro, con asesoramiento técnico publicado. Apartarse de él requiere [Examen reforzado](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) y la decisión se publica en la Carta de Adopción.
 - **Reducción con aviso:** el nivel baja con razones publicadas y aviso al otro adoptante, inmediatamente si es urgente o tras el **plazo de aviso de reducción** de catorce días naturales. Reducir nunca termina un bloqueo vigente.
 - **Decisión y controles propios:** el otro adoptante no puede impugnar el nivel, pero un ser bajo la autoridad del decisor puede hacerlo en los foros de este.
 

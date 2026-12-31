@@ -27,20 +27,20 @@
   - [§7 زنجیره ارجاع، ظرفیت و جانشینی اضطراری](#7-escalation-chain-capacity-and-emergency-succession) (*زنجیره‌ای که بازه ازدست‌رفته تا رأی دنبال می‌کند*).
 - پای چهارگانه: **به‌هنگامی** (اجرای میان‌برشی)؛ **مشارکت** و **نظارت** (پذیرش دسترس‌پذیر و نقاط عطف منتشرشده). هدف(های) اصلی: **شکوفایی** و **پیوستگی**.
 - همراه بخوانید: خانواده سنجش به‌هنگامی (*حل به‌هنگام و انضباط ضدتأخیر و مسیر حل*);
-  - [تعیین اهمیت مادی](definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-  - [حل به‌هنگام](definitions/accountability_and_redress.md#defa-s123-timely-resolution);
-  - [تسخیر مسیرهای حل](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
-  - [کارایی قانون اساسی](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
+  - [تعیین اهمیت مادی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality);
+  - [حل به‌هنگام](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution);
+  - [تسخیر مسیرهای حل](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways);
+  - [کارایی قانون اساسی](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 - درِ مدیریت مسئولانه (غیرعملیاتی): کارت گام بعدی: [بیان عملیاتی مدیریت مسئولانه (اصل XXV-C)](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
 
-- [حل به‌هنگام](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [تعیین اهمیت مادی](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [تسخیر مسیرهای حل](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [کارایی قانون اساسی](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-c)
+- [حل به‌هنگام](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
+- [تعیین اهمیت مادی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [تسخیر مسیرهای حل](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [کارایی قانون اساسی](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-c)
 
 </details>
 

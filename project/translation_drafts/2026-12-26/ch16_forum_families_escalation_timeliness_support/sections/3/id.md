@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*Pembentukan Forum, Pemetaan Struktur Forum, dan Struktur Kamar*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*Pengamanan Integritas, Operasi Anti-Penguasaan, dan Dukungan Larangan Mengadili Diri Sendiri*) putusan keselarasan;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Desain kelembagaan, pemisahan kekuasaan, dan kustodi kewenangan*) untuk tugas institusi dan bahasa lingkup pengawasan yang tercermin pada keluarga institusional;
-  - [Bab Tiga — Korpus](definitions/corpus_and_authority.md#defi13-corpus) (*Penetapan berkas implementasi dan ketentuan kustodi bagi aturan institusi yang dimasukkan*).
+  - [Bab Tiga — Korpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*Penetapan berkas implementasi dan ketentuan kustodi bagi aturan institusi yang dimasukkan*).
 - Dalam §3:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

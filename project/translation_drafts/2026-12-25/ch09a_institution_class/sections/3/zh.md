@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
 - 上游：[Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class)；[Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)。
-- 结合阅读：[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)；[Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)。
+- 结合阅读：[Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)；[Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)。
 
 </details>
 
@@ -28,7 +28,7 @@
      - 对其他感知者获得生存必需品、教育、安全、生计、权利或地位作何决定。
      - 持有什么，如资金、记录、成员资格、地位记录的保管权，或论坛、认证者或记录办公室的职能。
    - **是否具有重大性：**
-     - 自身活动在[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)的任何领域是否具有重大性，包括实施他人必须遵循或可视为已定而依赖的[Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act)。
+     - 自身活动在[Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)的任何领域是否具有重大性，包括实施他人必须遵循或可视为已定而依赖的[Materially Binding Acts](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)。
      - 在任何一个领域具有重大性的机构，依**CS-8.305**（*系统分类机制*）和**子核心8-A**（*系统分类*）至少属于L类。
      - 提供他人可自由接受或拒绝、且不控制任何人获取所需事项的援助、货物、劳动或服务，不约束任何人。这属于行为，不属于具有重大约束力的行为，仅通过其他因素计入。
    - **依赖程度：**
@@ -36,5 +36,5 @@
      - 按重大控制界线的含义，其权限有多集中。
      - 其决定有多大程度可以撤销。
    - **给他人带来多少风险：** [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line)同样适用于机构自身流程和系统流程，依[Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk)测量。
-3. **共同控制：** 依[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)的合并规则构成同一运营的运营方，若实际上作为一个机构行事，应合并分类。这指[Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)范围内的共同实际控制，仅有资金关系不算。将运营方、其组合或权限拆分，使任何部分均达不到L类，属于[Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns)所述的范围与边界规避。
+3. **共同控制：** 依[Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)的合并规则构成同一运营的运营方，若实际上作为一个机构行事，应合并分类。这指[Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)范围内的共同实际控制，仅有资金关系不算。将运营方、其组合或权限拆分，使任何部分均达不到L类，属于[Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns)所述的范围与边界规避。
 4. **重新分类：** 在[Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)规定的条件下重新评估类别。机构认证记录须载明分类及其理由。

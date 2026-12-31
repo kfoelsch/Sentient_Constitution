@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">الفصل الثالث عشر §5.4</span></strong></summary>
 
 - المسار: [المادة XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*واجبات التقييد وتقديم الخدمات والاستعداد للتنفيذ*).
-- المصدر الأعلى: [بدء التشغيل](definitions/system_certification.md#defc-i18-go-live).
+- المصدر الأعلى: [بدء التشغيل](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
 
 </details>
 

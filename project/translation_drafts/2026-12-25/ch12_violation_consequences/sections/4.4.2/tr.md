@@ -39,8 +39,8 @@ Bu kural bağlama alanlarını şöyle doldurur:
 
 <a id="442-adoption-transition-exception-misaligned-rewards"></a>
 - **Benimseme Geçişi istisnası:** **XXXIII Maddesi** (*Benimseme Geçişi Yönetişimi, Sürekliliği ve Temel Ölçütlerin Yenilenmesi*) ve [Alt Çekirdek 8-B — Sistem Uyum Sertifikasyonu](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) kapsamında onaylı geçiş aşamalarında, uyumsuz ödüllere ilişkin bildirim görevi ve kayıp ve tutma kuralları, sırf ortak sistemler **henüz uyum sertifikalı değil** veya **henüz tam uyumlu değil** diye onlardan akan ödüllere **uygulanmaz**, şu koşullarda:
-  - işleyiş **belgelenmiş Benimseme Geçişi planı** ve **XXXIII Maddesi** (*Benimseme Geçişi Yönetişimi, Sürekliliği ve Temel Ölçütlerin Yenilenmesi*) kapsamındaki yayımlanmış [Benimseme Geçişi geçiş ölçütleri](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) içinde kalırsa;
-  - sistem, Sekizinci Bölümün izin verdiği **koşullu** veya **ertelenmiş sertifikasyon** dahil, yayımlanmış takvimle [Sistem Uyum Sertifikasyonu](definitions/system_certification.md#defc-s81-system-alignment-certification) yönünde ilerlerse; ve
+  - işleyiş **belgelenmiş Benimseme Geçişi planı** ve **XXXIII Maddesi** (*Benimseme Geçişi Yönetişimi, Sürekliliği ve Temel Ölçütlerin Yenilenmesi*) kapsamındaki yayımlanmış [Benimseme Geçişi geçiş ölçütleri](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) içinde kalırsa;
+  - sistem, Sekizinci Bölümün izin verdiği **koşullu** veya **ertelenmiş sertifikasyon** dahil, yayımlanmış takvimle [Sistem Uyum Sertifikasyonu](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) yönünde ilerlerse; ve
   - işleticiler ve yararlananlar uyumsuzluğu **bilerek gizlemiyor**, onaylı Benimseme Geçişi kapsamı dışında işlemiyor ve bu statüyü sertifikasyon, düzeltme veya korunan bildirimi aşmak için kullanmıyorsa.
 
   Şunlardan biri varsa istisna **uygulanmaz**:

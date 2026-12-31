@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">İz sürme</span></strong></summary>
 
 - Üst kaynak: [VII-B Maddesi](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Zihnin Kendine Aitliği*).
-- Birlikte okuyun: [**Def.C2** (*Mahremiyet (bilgisel)* — eş düzey küme başı)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- Birlikte okuyun: [**Def.C2** (*Mahremiyet (bilgisel)* — eş düzey küme başı)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -25,9 +25,9 @@ Kısıtlı verinin açığa çıkması çoğu zaman geri döndürülemez. Sızan
 
 - Giriş:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın kapsadığı kollar:
-    - [Katılım](definitions/apex_participation_leg.md#participation): duyarlı varlıklar kendileriyle ilgili verilere kimin erişeceğine karar verir;
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): her istisna gerekçelendirilir, kaydedilir ve itiraza açıktır;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): kısıtlamalar süreli ve denetlenebilirdir;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): duyarlı varlıklar kendileriyle ilgili verilere kimin erişeceğine karar verir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her istisna gerekçelendirilir, kaydedilir ve itiraza açıktır;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): kısıtlamalar süreli ve denetlenebilirdir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Gelişme](core_00.000_preamble.md#flourishing): duyarlı varlıklar ifşa ve manipülasyondan korunur;
     - [Süreklilik](core_00.000_preamble.md#continuity): güvenlik açısından hassas malzeme sistemleri saldırıya açmaz;

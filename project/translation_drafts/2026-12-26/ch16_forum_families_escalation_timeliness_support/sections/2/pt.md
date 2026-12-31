@@ -16,10 +16,10 @@ Controvérsias diferentes exigem perícias diferentes, e algumas questões super
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): elementos sustentados por este capítulo:
-    - [Participação](definitions/apex_participation_leg.md#participation): um ser senciente pode chegar a um fórum com a perícia adequada;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): questões difíceis são encaminhadas a um fórum que deve respondê-las;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): apoio e escalonamento mantêm os fóruns íntegros e capazes;
-    - [Oportunidade](definitions/apex_timeliness_leg.md#timeliness): os prazos asseguram decisões a tempo;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): um ser senciente pode chegar a um fórum com a perícia adequada;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): questões difíceis são encaminhadas a um fórum que deve respondê-las;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): apoio e escalonamento mantêm os fóruns íntegros e capazes;
+    - [Oportunidade](definitions/subcore_03.apex_timeliness_leg.md#timeliness): os prazos asseguram decisões a tempo;
   - [Dois Fins Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os fins atendidos por este capítulo:
     - [Florescimento](core_00.000_preamble.md#flourishing): seres sencientes recebem decisões em que podem confiar;
     - [Continuidade](core_00.000_preamble.md#continuity): os fóruns mantêm a capacidade quando mudam a carga e as questões;

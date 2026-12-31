@@ -40,4 +40,4 @@
   - «غیر بنیادی تنظیم نو»؛ یا
   - «اداری اختصار»۔
 
-  **[باب بیستم، حصہ 5](core_20.000_non_regression.md#5-anti-evasion-clause)** کا گریز مخالف **قاعدہ** لاگو ہے۔ اگر اختیار کنندہ کا عملی متن درست ترمیم کے بغیر اختیار کردہ ایڈیشن سے ہٹ گیا ہو تو [زیادہ سے زیادہ حفاظتی اثر](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) کے ساتھ **واضح طور پر اختیار کردہ بنیادی متن** **[باب دوم §14.4.3 انضمام کی تہہ](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** کے تحت اس وقت تک حاکم ہے جب تک **باب بیس اور اکیس** کے تحت سرکاری ریکارڈ درست نہ ہو۔
+  **[باب بیستم، حصہ 5](core_20.000_non_regression.md#5-anti-evasion-clause)** کا گریز مخالف **قاعدہ** لاگو ہے۔ اگر اختیار کنندہ کا عملی متن درست ترمیم کے بغیر اختیار کردہ ایڈیشن سے ہٹ گیا ہو تو [زیادہ سے زیادہ حفاظتی اثر](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) کے ساتھ **واضح طور پر اختیار کردہ بنیادی متن** **[باب دوم §14.4.3 انضمام کی تہہ](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** کے تحت اس وقت تک حاکم ہے جب تک **باب بیس اور اکیس** کے تحت سرکاری ریکارڈ درست نہ ہو۔

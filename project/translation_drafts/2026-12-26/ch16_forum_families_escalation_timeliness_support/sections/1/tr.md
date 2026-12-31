@@ -15,7 +15,7 @@
 **Rol:** bu bölümün yeri:
 - Forumları denetleyen, varsayılan yeri belirleyen, davaları açan ve konuları forumlar arasında aktaran [On beşinci Bölüm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) ile birlikte işler. İki bölüm birlikte okunur.
 [§5 Zamanında Çözüm, Önem Katmanları ve Gecikmeyi Önleme Disiplini](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) süreleri, diğer bölümlerin başvurduğu tek süre tablosudur.
-- [bağlayıcı emirler](definitions/accountability_and_redress.md#defa-s14-binding-order) uygulanması [On sekizinci Bölüm Uygulama](core_17.000_enforcement.md#chapter-eighteen-enforcement) içinde ele alınır.
+- [bağlayıcı emirler](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) uygulanması [On sekizinci Bölüm Uygulama](core_17.000_enforcement.md#chapter-eighteen-enforcement) içinde ele alınır.
 
 **Bölümün kapsamı:** bölüm şunları kapsar:
 

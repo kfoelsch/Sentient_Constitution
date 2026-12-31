@@ -34,8 +34,8 @@
   - [Capítulo Dezenove](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) contexto de legitimidade da mudança coletiva.
 - Subseções: [§§ 3–12](#3-amendment-procedure-requirements) procedimento de emenda, conjunto de testes de validade procedimental e de custódia (Testes 2–4) e ratificação.
 - Referências posteriores:
-  - Os documentos de adoção e a custódia da edição ligam-se à definição de [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) no Capítulo Três.
-  - [Corpus e Hierarquia de Autoridade](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) define o conjunto de autoridade relacionado (Def.I1).
+  - Os documentos de adoção e a custódia da edição ligam-se à definição de [*Corpus*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) no Capítulo Três.
+  - [Corpus e Hierarquia de Autoridade](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) define o conjunto de autoridade relacionado (Def.I1).
   - A remediação da invalidade se relaciona às camadas de implementação responsáveis.
 - Ler com: [Subnúcleos 3-A a 3-C](subcore_03.010_definition_structure.md) requisitos de publicação, ônus e rastreabilidade invocados no Teste Procedimental 2 e §3.
 </details>

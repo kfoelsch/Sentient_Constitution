@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [Bab 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [Bab 19](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- Baca bersama: [Tumpukan Kewenangan dan Hierarki Internal](definitions/corpus_and_authority.md#owner-non-relocation); [daftar pemegang kewenangan Bab Satu](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- Baca bersama: [Tumpukan Kewenangan dan Hierarki Internal](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [daftar pemegang kewenangan Bab Satu](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *Dengan kata sederhana: bab-bab berikutnya memberi tahu setiap proses apa yang harus dinilai, dicatat, diputuskan, dan dipulihkan. Bab ini memberi tahu proses-proses tersebut bagaimana memisahkan kekuasaan saat melakukannya.*

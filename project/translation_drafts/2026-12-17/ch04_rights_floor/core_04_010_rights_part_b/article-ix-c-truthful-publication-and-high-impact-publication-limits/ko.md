@@ -19,10 +19,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [선의](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [진실(헌법상 제약)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [프라이버시(정보)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [인식론적 무결성](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [선의](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [진실(헌법상 제약)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [프라이버시(정보)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [인식론적 무결성](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -33,12 +33,12 @@
 이 조항은 선의의 출판 자유와 그 한계를 정한다:
 
 - **출판의 자유(선의):** 감지자는 합리적으로 진실이라고 믿는 정보를 출판하고 전달할 수 있다.
-  - 출판은 **제3장**의 *[선의](definitions/truth_and_publication.md#defa-i4-good-faith)*를 충족해야 한다.
+  - 출판은 **제3장**의 *[선의](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)*를 충족해야 한다.
   - 알아볼 수 있게 식별되는 **초상** — 목소리와 신빙성 있게 귀속된 합성 묘사 포함 — 은 **제IX-A조** (*초상과 평판의 자기소유*)의 기본 규칙 및 그 조항의 **사실 보도** 예외를 계속 따른다.
   - 이 자유의 행사는 불확실성, 한계, 맥락을 정확히 표현하는 것을 포함해 인식론적 무결성을 보존해야 한다.
   - [제23장](core_22.000_incorporation.md)을 통해 편입된 채택 시행 문서의 투명성과 무결성 기대에 계속 부합해야 한다.
   - 감지자는 추론된 내적 상태를 사실로 제시하지 않는 관찰, 증거, 선의의 해석을 공유할 수 있다.
-- **제한(묶음 규율):** 이 자유의 범위를 벗어난 출판에는 다음 제약이 적용된다 [출판과 고영향 소통](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · 진실과 인식적 무결성).
+- **제한(묶음 규율):** 이 자유의 범위를 벗어난 출판에는 다음 제약이 적용된다 [출판과 고영향 소통](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · 진실과 인식적 무결성).
   - 진실성과 무모함;
   - 보호되는 데이터와 내적 상태 제한;
   - 초상 인터페이스;

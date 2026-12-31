@@ -21,7 +21,7 @@ La carte peut changer de deux façons, chacune suivant sa propre procédure :
 
   - Les tests visent un organisme que le sujet, un demandeur ou un contestataire ne peut pressurer et qui ne peut les favoriser, et qui protège le registre tout en permettant sa contestation.
 
-  - Il doit être hors de leur Ligne de contrôle matériel, ne pas occuper deux sièges du même registre ni former un hébergement réciproque ou circulaire, conserver intacts registre et piste d’audit, acheminer les contestations le jour de réception, ne facturer aucun frais et divulguer financeurs et gouvernants. [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)
+  - Il doit être hors de leur Ligne de contrôle matériel, ne pas occuper deux sièges du même registre ni former un hébergement réciproque ou circulaire, conserver intacts registre et piste d’audit, acheminer les contestations le jour de réception, ne facturer aucun frais et divulguer financeurs et gouvernants. [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 
   - **Siège vacant :** un siège réellement inoccupé relève de [§6.7](#67-gaps-in-the-map-for-operator-standing-records), et non du présent point.
 

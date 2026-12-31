@@ -26,10 +26,10 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): звенья, охватываемые этим файлом:
-    - [Участие](definitions/apex_participation_leg.md#participation): затронутые институтом существа могут выражать озабоченность и оспаривать сертификацию;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): решает форум, не подконтрольный институту, и его причины публикуются в Записи о сертификации института;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): институт никогда не выбирает собственного проверяющего;
-    - [Своевременность](definitions/apex_timeliness_leg.md#timeliness): проверка завершается в установленные сроки;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): затронутые институтом существа могут выражать озабоченность и оспаривать сертификацию;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): решает форум, не подконтрольный институту, и его причины публикуются в Записи о сертификации института;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): институт никогда не выбирает собственного проверяющего;
+    - [Своевременность](definitions/subcore_03.apex_timeliness_leg.md#timeliness): проверка завершается в установленные сроки;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит этот файл:
     - [Процветание](core_00.000_preamble.md#flourishing): существа могут доверять сертифицированному институту;
     - [Непрерывность](core_00.000_preamble.md#continuity): независимая проверка не позволяет захваченным институтам удерживать общую власть;

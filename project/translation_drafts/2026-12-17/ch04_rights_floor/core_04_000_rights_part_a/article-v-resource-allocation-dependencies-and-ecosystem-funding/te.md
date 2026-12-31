@@ -39,7 +39,7 @@
 
 **ఉమ్మడి వనరుల వ్యవస్థల ధృవీకరణ:**
 
-- భౌతికంగా ప్రభావవంతమైన వ్యవస్థలు ఇతర వ్యవస్థలు లేదా సంజ్ఞ ప్రాణులు ఆధారపడే భాగస్వామ్య మౌలిక సదుపాయం లేదా పునాది ఆధారపడటాల నుండి కేటాయించిన, మార్గం పెట్టిన, నిధులు ఇచ్చిన, లేదా వెలికితీసినప్పుడు, [వ్యవస్థ అనుగుణత ధృవీకరణ](definitions/system_certification.md#defc-s81-system-alignment-certification) [ఉపకేంద్రం 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) కింద వర్తిస్తుంది.
+- భౌతికంగా ప్రభావవంతమైన వ్యవస్థలు ఇతర వ్యవస్థలు లేదా సంజ్ఞ ప్రాణులు ఆధారపడే భాగస్వామ్య మౌలిక సదుపాయం లేదా పునాది ఆధారపడటాల నుండి కేటాయించిన, మార్గం పెట్టిన, నిధులు ఇచ్చిన, లేదా వెలికితీసినప్పుడు, [వ్యవస్థ అనుగుణత ధృవీకరణ](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) [ఉపకేంద్రం 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) కింద వర్తిస్తుంది.
   - **వర్గం పరిశీలన లోతును నిర్ణయిస్తుంది:** పరిశీలన [ఉపకేంద్రం 8-B — వ్యవస్థ వర్గం](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) పై ఆధారపడుతుంది. నిజమైన పని, ఇతరుల ఆధారపడటం, వైఫల్య ప్రమాదం వర్గాన్ని నిర్ణయిస్తాయి, నిర్వాహకుడి పేరు కాదు.
   - **ఎక్కువ వర్గం, ఎక్కువ ఆధారం:** వర్గం పెరిగే కొద్దీ [ఉపకేంద్రం 8-B — న్యాయమైన వాటా తిరిగి ఇవ్వడం](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) అని బలమైన ఆధారాలు, తరచు పునఃపరిశీలన అవసరం.
   - **పెరుగుదల పునర్వర్గీకరణను కోరుతుంది:** ఇతరుల ఆధారపడటం పెరిగితే ఉన్నత వర్గంలో మళ్లీ వర్గీకరించి ధృవీకరించాలి.

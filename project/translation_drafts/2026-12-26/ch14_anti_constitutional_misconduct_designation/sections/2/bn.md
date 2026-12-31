@@ -16,8 +16,8 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই অধ্যায়ের সংশ্লিষ্ট দিকগুলো:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): যারা সবার নির্ভরশীল সুরক্ষাকে আক্রমণ করে তাদের জবাব দিতে হবে;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): সংবিধানবিরোধী অসদাচরণ নির্ধারণের পরিসর সংকীর্ণ এবং অপব্যবহারের বিরুদ্ধে বাড়তি সুরক্ষা আছে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): যারা সবার নির্ভরশীল সুরক্ষাকে আক্রমণ করে তাদের জবাব দিতে হবে;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): সংবিধানবিরোধী অসদাচরণ নির্ধারণের পরিসর সংকীর্ণ এবং অপব্যবহারের বিরুদ্ধে বাড়তি সুরক্ষা আছে;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): অধ্যায়টি উভয় লক্ষ্য পূরণ করে
     - [বিকাশ](core_00.000_preamble.md#flourishing): প্রতিটি সচেতন সত্তার নির্ভরশীল সুরক্ষা রক্ষা করা হয়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): সবচেয়ে গুরুতর ক্ষতি চিহ্নিত করা সময়ের সঙ্গে সাংবিধানিক ব্যবস্থাকে রক্ষা করে;

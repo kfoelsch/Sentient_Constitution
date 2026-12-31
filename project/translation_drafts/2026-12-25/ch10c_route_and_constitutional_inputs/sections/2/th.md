@@ -25,8 +25,8 @@
 
 - คำนำ
   - [จตุรภาคทางรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): หลักที่ไฟล์นี้รองรับ
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): ทุกการวัดระบุเส้นทางและแหล่งที่อาศัย
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ผู้ทบทวนตรวจการวัดด้วยตารางเดียวกันได้ทุกที่
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): ทุกการวัดระบุเส้นทางและแหล่งที่อาศัย
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ผู้ทบทวนตรวจการวัดด้วยตารางเดียวกันได้ทุกที่
   - [สองเป้าประสงค์ทางรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims): จุดมุ่งหมายทั้งสองที่ไฟล์นี้รองรับ
     - [Flourishing](core_00.000_preamble.md#flourishing): การดูแล ซ่อม สอน และความเป็นผู้กระทำเป็นเส้นทางประโยชน์
     - [Continuity](core_00.000_preamble.md#continuity): นิเวศและความใส่ใจเป็นโดเมนเฉพาะบนทั้งสองแกน

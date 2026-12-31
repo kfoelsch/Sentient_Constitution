@@ -32,7 +32,7 @@
       - réussir le contrôle de formation ou une certification ;
   - exercer des représailles, par tout moyen, contre un auteur de signalement protégé ou un sentient ayant refusé une instruction illégale ou anticonstitutionnelle concernant cette institution ou entreprise.
 - **Suppression et récompenses :**
-  - supprimer, enfouir ou refuser de recevoir un signalement de [Signalement protégé](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) fait par l’institution ou l’entreprise, dont celui d’un membre sur le franchissement du seuil de [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ; ou
+  - supprimer, enfouir ou refuser de recevoir un signalement de [Signalement protégé](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) fait par l’institution ou l’entreprise, dont celui d’un membre sur le franchissement du seuil de [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ; ou
   - conserver sciemment une récompense mal alignée reçue par l’institution ou l’entreprise après notification selon [Chapitre Douze §4.4.2 Récompenses mal alignées](core_12.000_violation_consequences.md#442-misaligned-rewards).
 
 **Ce que ferme le verrou :**
@@ -47,7 +47,7 @@
 - **Ne restreint pas à lui seul :**
   - **Autres institutions et participation :**
     - former ou diriger une institution ou entreprise hors de la voie restreinte ;
-    - rejoindre une institution ou entreprise, y travailler, recevoir ses services ou en être [Partie prenante](definitions/collective_choice_and_association.md#defp-s61-stakeholder), y compris celle concernée, dans un rôle sans autorité de gouvernance, de contrôle ou de propriété ;
+    - rejoindre une institution ou entreprise, y travailler, recevoir ses services ou en être [Partie prenante](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder), y compris celle concernée, dans un rôle sans autorité de gouvernance, de contrôle ou de propriété ;
   - **L’institution, les avoirs et les planchers :**
     - l’existence ou le fonctionnement de l’institution ou de l’entreprise, qu’un autre titulaire légitime peut diriger ;
     - les avoirs passifs sans contrôle, vote ni voix dans les nominations, bien que la réparation due sur ces avoirs reste recouvrable ; ni

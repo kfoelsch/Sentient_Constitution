@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*निरंतरता: क्रमिक गिरावट और विफलता प्रकारों की सत्यनिष्ठा की शर्तें*),
       - **CJS-3.130 §21** (*निरंतरता: विरोध के प्रति मजबूती और दुरुपयोग प्रतिरोध की शर्तें*).
   - [CS-19.305 §11 एकीकृत जोखिम शासन (श्रेणी A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*महत्त्वपूर्ण वर्गीकरण अभिलेख की ईमानदारी*)।
-  - [अस्तित्वगत जोखिम](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [शृंखलाबद्ध विफलता](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 स्थानीय “प्रणालीगत”](#cs-local-systemic-classification-language)।
+  - [अस्तित्वगत जोखिम](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [शृंखलाबद्ध विफलता](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 स्थानीय “प्रणालीगत”](#cs-local-systemic-classification-language)।
 
 </details>
 

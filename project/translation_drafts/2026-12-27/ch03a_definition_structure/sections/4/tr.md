@@ -20,7 +20,7 @@
     - [Alt Çekirdek 3-B, bölüm 3 — Tanım bütünlüğü ve kaçınmayı önleyen kısıtlar](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [Alt Çekirdek 3-C, bölüm 3 — Münhasır uygulama ve yük dağılımı](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [Alt Çekirdek 3-C, bölüm 7 — Uyuma ilişkin kanıt standardı](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- Birlikte okuyun: [Alt Çekirdek 3-N — Öngörülebilirlik ve makul ölçüde öngörülebilir](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — 3-A ile 3-C Alt Çekirdeklerindeki her “makul ölçüde öngörülebilir” ifadesinin işlevsel anlamı.
+- Birlikte okuyun: [Alt Çekirdek 3-N — Öngörülebilirlik ve makul ölçüde öngörülebilir](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — 3-A ile 3-C Alt Çekirdeklerindeki her “makul ölçüde öngörülebilir” ifadesinin işlevsel anlamı.
 
 </details>
 

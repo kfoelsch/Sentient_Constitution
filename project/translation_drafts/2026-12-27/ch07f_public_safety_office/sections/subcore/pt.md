@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Posição no corpus (não operacional): estrutura do arquivo e regras de leitura</span></strong></summary>
 
-> Este arquivo é **parte da Constituição dos Seres Sencientes**: um arquivo de [subnúcleo](definitions/corpus_and_authority.md#subcore) ligado a [Capítulo Sete Órgãos independentes](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), com a mesma força daquele capítulo, vinculante apenas junto ao núcleo e ao restante do Subnúcleo, lidos como um só texto. É o **Subnúcleo 7-F**. Foi acrescentado em 2026-12-05.
+> Este arquivo é **parte da Constituição dos Seres Sencientes**: um arquivo de [subnúcleo](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) ligado a [Capítulo Sete Órgãos independentes](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), com a mesma força daquele capítulo, vinculante apenas junto ao núcleo e ao restante do Subnúcleo, lidos como um só texto. É o **Subnúcleo 7-F**. Foi acrescentado em 2026-12-05.
 >
 > **Origem:** [Capítulo Sete §7.3 Os escritórios](core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3) (*Escritório de Segurança Pública*); [Capítulo Dois §4.1 Lidar com o risco](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
 > **Ler junto com:** [Subnúcleo 7-E Escritório de Risco Público](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), [Subnúcleo 7-D Escritório de Informação Pública](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) e [Subnúcleo 11-A — §4.5 Licenças e autorizações de prática](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).

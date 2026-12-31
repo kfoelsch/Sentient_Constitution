@@ -24,4 +24,4 @@
 
 ఈ విభాగం స్థాయి గరిష్ఠాలు, 5వ విభాగంలోని **అత్యవసర అదుపు తరువాత సవాలు పునరుద్ధరణ** నియమాన్ని వాడుతుంది. [§5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయిలు, ఆలస్య నిరోధం](#time-scale-settings) అత్యవసర అమరిక 3 రోజుల రక్షణ పరిమితికి మించి రెండో పట్టికను జోడించదు.
 
-సమన్వయ రాజీ అనేక వ్యవస్థలకు లేదా పాలనా సంస్థలకు చేరితే [ఉపమూలం 6-A §6 పాలనా సంస్థలు రాజీపడినప్పుడు నిరంతరత](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised) విస్తృత ప్రతిస్పందనను, [తాత్కాలిక నిరంతరత అధికారం](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority)ను ఇదే గడువులు, నిరంతరత భారాలు, సమీక్ష కనీసాల కింద నియంత్రిస్తుంది.
+సమన్వయ రాజీ అనేక వ్యవస్థలకు లేదా పాలనా సంస్థలకు చేరితే [ఉపమూలం 6-A §6 పాలనా సంస్థలు రాజీపడినప్పుడు నిరంతరత](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised) విస్తృత ప్రతిస్పందనను, [తాత్కాలిక నిరంతరత అధికారం](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority)ను ఇదే గడువులు, నిరంతరత భారాలు, సమీక్ష కనీసాల కింద నియంత్రిస్తుంది.

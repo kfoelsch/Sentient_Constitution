@@ -28,7 +28,7 @@
 
 공공 기능은 담당 기관이 수행할 수 없다고 중단되지 않는다. 여기서 **공공기관**은 헌법 또는 채택된 시행 문서에 따라 공공을 위해 의무나 권한을 지닌 모든 기구다. 통치 기관, 공공 기구, 포럼을 포함한 독립 기구 및 최후의 공공 발행자를 포함한다. 적시에 공정하게 일할 수 없으면 이 절에 따라 인계한다. 전문은 [하위 코어 19-G 공공 기능 인계](subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover)에 있고 [하위 코어 7-M 공공예비청](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)의 공공예비청이 일반 예비 역량을 유지한다.
 
-**자금 주기:** 모든 공공기관의 [자금 주기](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle)는 1년, 즉 채택자의 회계연도이며 [제16장 §5 적시 해결, 중대성 등급 및 지연 방지 규율](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence)(*월과 연도 계산*)에 따라 센다. 자금 주기를 세는 모든 규칙은 그 연도를 쓴다.
+**자금 주기:** 모든 공공기관의 [자금 주기](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle)는 1년, 즉 채택자의 회계연도이며 [제16장 §5 적시 해결, 중대성 등급 및 지연 방지 규율](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence)(*월과 연도 계산*)에 따라 센다. 자금 주기를 세는 모든 규칙은 그 연도를 쓴다.
 
 **인계 발생:** 공공기관이 [제2장 §15.7 기한 누락의 상향 보고](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)의 기간을 놓치거나 공표 역량을 초과하거나 회피, 이해충돌 또는 신빙성 있는 포획 의혹으로 행동할 수 없거나 해산, 정지 또는 채택자 상실로 업무 완료 전 멈추면 명령 없이 자동 인계된다.
 

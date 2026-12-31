@@ -14,6 +14,6 @@
 - [corpus_institutions.md](corpus_institutions.md) (*المؤسسات الدستورية*)
 - [corpus_forum.md](corpus_forum.md) (*النظم القضائية الدستورية*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*البنية الدستورية المشتركة*)
-- أي ملفات أخرى لنص **التنفيذ** مدرجة في مدخل [**المتن الجامع**](definitions/corpus_and_authority.md#defi13-corpus) في [الفصل الثالث — التعريفات الأساسية](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
+- أي ملفات أخرى لنص **التنفيذ** مدرجة في مدخل [**المتن الجامع**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) في [الفصل الثالث — التعريفات الأساسية](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
 
 كل ملف تنفيذ مدمج ملزم **فقط بصيغته المعتمدة** عبر سلسلة اعتماد مسجلة وفق **الفصل الحادي والعشرين** (*التعديل والتصديق*) وهذا الفصل.

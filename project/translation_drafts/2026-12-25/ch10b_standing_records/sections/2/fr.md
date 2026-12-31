@@ -26,8 +26,8 @@ Une société qui reconnaît l’aide et répond au préjudice a besoin d’éta
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les éléments portés par ce fichier :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : le statut repose sur les faits établis pour attribuer mérite et faute aux bonnes parties ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : les faits sont vérifiés et consignés avant que quiconque s’y fie ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : le statut repose sur les faits établis pour attribuer mérite et faute aux bonnes parties ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : les faits sont vérifiés et consignés avant que quiconque s’y fie ;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : les deux finalités servies par ce fichier :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : nul être conscient n’est jugé sur la rumeur ou la popularité ;
     - [Continuité](core_00.000_preamble.md#continuity) : des registres fiables gardent le système de statut digne de confiance dans le temps ;

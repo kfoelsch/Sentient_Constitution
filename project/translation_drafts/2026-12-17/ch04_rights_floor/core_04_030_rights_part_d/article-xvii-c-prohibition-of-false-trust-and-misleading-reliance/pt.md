@@ -5,15 +5,15 @@
 <summary><strong><span style="color: #2563eb;">Rastreio</span></strong></summary>
 
 - Princípios de origem: Capítulo Dois: [§5 Verdade](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Confiança](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity) e [§12.2 Restrições à Divulgação Epistêmica](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
-- Ler em conjunto com: [Confiança](definitions/stewardship_and_trust.md#defc41-trust) e [Confiabilidade](definitions/stewardship_and_trust.md#defc43-trustworthiness), no Capítulo Três, para determinar o que constitui confiança injustificada e como a confiabilidade é avaliada.
+- Ler em conjunto com: [Confiança](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) e [Confiabilidade](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness), no Capítulo Três, para determinar o que constitui confiança injustificada e como a confiabilidade é avaliada.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definições (O · M · A · C)</span></strong></summary>
 
-- [Confiança](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [Confiabilidade](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [Verdade (Restrição Constitucional)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Confiança](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [Confiabilidade](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [Verdade (Restrição Constitucional)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

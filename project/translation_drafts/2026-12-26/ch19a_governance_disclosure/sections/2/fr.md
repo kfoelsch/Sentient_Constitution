@@ -25,9 +25,9 @@ Le pouvoir de gouverner n’est légitime que si les personnes concernées peuve
 
 - Préambule :
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) : les éléments portés par ce fichier :
-    - [Accountability](definitions/apex_accountability_leg.md#accountability) : les incidents, conflits et sanctions sont rapportés à l’institution concernée,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight) : les résultats d’assurance externe et les actions de supervision sont publiés,
-    - [Participation](definitions/apex_participation_leg.md#participation) : les êtres sensibles peuvent lire ce qu’une institution a fait avant de s’y fier ou de le contester,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability) : les incidents, conflits et sanctions sont rapportés à l’institution concernée,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight) : les résultats d’assurance externe et les actions de supervision sont publiés,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : les êtres sensibles peuvent lire ce qu’une institution a fait avant de s’y fier ou de le contester,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) : les deux objectifs servis par ce fichier :
     - [Flourishing](core_00.000_preamble.md#flourishing) : les êtres sensibles peuvent voir si une institution les sert,
     - [Continuity](core_00.000_preamble.md#continuity) : les rapports successifs montrent si les problèmes sont corrigés ou laissés croître,

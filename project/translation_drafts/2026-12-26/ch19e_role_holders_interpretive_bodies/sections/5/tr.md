@@ -14,7 +14,7 @@
 - Önceki hüküm:
   - [İkinci Bölüm §17.9 Özel Birincil Roller](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [İkinci Bölüm §17.7 Açıklama ve çekilme](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7).
-- Birlikte okuyun: [İkinci Bölüm §11.1 Piyasa yoğunlaşması eşik mekanizması (benimseyen tarafından ayarlanabilir)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Birincil Rol](definitions/governance_architecture.md#defa-s35-primary-role); [Maddi Kontrol Çizgisi](definitions/governance_architecture.md#defa-s48-material-control-line).
+- Birlikte okuyun: [İkinci Bölüm §11.1 Piyasa yoğunlaşması eşik mekanizması (benimseyen tarafından ayarlanabilir)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Birincil Rol](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role); [Maddi Kontrol Çizgisi](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
 </details>
 
 <br>

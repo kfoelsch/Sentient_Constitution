@@ -9,7 +9,7 @@
 
 #### 5.6 การคัดค้านบันทึกการเปลี่ยนผ่าน
 
-การคัดค้าน [บันทึกการรับช่วงเปลี่ยนผ่าน](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) เป็น [คดีทบทวน](definitions/forums_and_routing.md#defa215-review-case) กฎเต็มอยู่ใน [ซับคอร์ 15-B §7 การโต้แย้งบันทึกการรับช่วงเปลี่ยนผ่าน](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) หลักประกันคือ
+การคัดค้าน [บันทึกการรับช่วงเปลี่ยนผ่าน](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) เป็น [คดีทบทวน](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case) กฎเต็มอยู่ใน [ซับคอร์ 15-B §7 การโต้แย้งบันทึกการรับช่วงเปลี่ยนผ่าน](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) หลักประกันคือ
 
 - **สิ่งที่คัดค้านได้:** ผู้มีความรู้สึก สถาบัน ชุมชน หรือองค์กรกำกับที่ได้รับผลกระทบอาจคัดค้านคำตัดสินเกณฑ์ คำประกาศความพร้อมบังคับใช้ รายการบัญชีที่ยืนยันไม่ได้ อำนาจชั่วคราวเกินขอบเขต หรือรายการชั่วคราวที่เสนอว่าเสร็จสิ้น
 - **การฟังอิสระ:** ไม่มีสำนักงานในสายของผู้รับรองใช้ เจ้าของบัญชี ผู้มีอำนาจเปลี่ยนผ่าน หรือฝ่ายที่ตัดสินเรื่องเดิมครองที่นั่งทบทวน

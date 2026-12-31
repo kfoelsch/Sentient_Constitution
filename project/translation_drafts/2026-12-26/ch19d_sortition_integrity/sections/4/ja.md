@@ -41,6 +41,6 @@
     - 支配。あるいは
     - 手続の歪曲。
 
-**憲法審議の若者席：**本憲法の改正案または[基礎的憲法選択](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)を審議するため抽選された機関は、憲法変更が若者を最も長く拘束するため、少なくとも一つの[若者席](definitions/development_family_care.md#defp34-youth-seat)を維持する。同じ公表規則の下、資格ある感覚主体から別途抽選して席を埋める。
+**憲法審議の若者席：**本憲法の改正案または[基礎的憲法選択](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)を審議するため抽選された機関は、憲法変更が若者を最も長く拘束するため、少なくとも一つの[若者席](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat)を維持する。同じ公表規則の下、資格ある感覚主体から別途抽選して席を埋める。
 
 <a id="5-operational-safeguards"></a>

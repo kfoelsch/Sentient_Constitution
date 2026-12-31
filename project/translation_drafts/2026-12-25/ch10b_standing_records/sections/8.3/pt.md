@@ -12,8 +12,8 @@
 Uma contestação segue estes termos desde que chega:
 
 - **Status e encaminhamento:**
-  - [*Sob contestação*](definitions/accountability_and_redress.md#defa-s124-under-challenge) é status, não suspensão. O Registro permanece inspecionável, versões anteriores ficam e a utilização da versão contestada para efeito do Subnúcleo 10-F só pausa por ordem da posição de contestação ou fórum.
-  - **Registrar, marcar, notificar, encaminhar:** [Contestabilidade](definitions/accountability_and_redress.md#defa-s17-contestability) não começa num fórum. Quando parte afetada disputa um Registro, versão ou efeito alegado ao custodiante, autoridade de abertura ou qualquer órgão da instituição, o custodiante ao receber:
+  - [*Sob contestação*](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s124-under-challenge) é status, não suspensão. O Registro permanece inspecionável, versões anteriores ficam e a utilização da versão contestada para efeito do Subnúcleo 10-F só pausa por ordem da posição de contestação ou fórum.
+  - **Registrar, marcar, notificar, encaminhar:** [Contestabilidade](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) não começa num fórum. Quando parte afetada disputa um Registro, versão ou efeito alegado ao custodiante, autoridade de abertura ou qualquer órgão da instituição, o custodiante ao receber:
     - **Registrar:** registra a contestação sob *Entrada atribuída*;
     - **Marcar:** fixa o status de revisão sob a **seção 6.1** como *sob contestação*;
     - **Notificar:** notifica o sujeito e qualquer reclamante; e

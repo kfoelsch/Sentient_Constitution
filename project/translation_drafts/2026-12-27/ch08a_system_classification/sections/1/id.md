@@ -13,9 +13,9 @@
 
 - Hulu: [Bab Delapan Sertifikasi Keselarasan Sistem](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [Subcore 8-B Evaluasi Sertifikasi Keselarasan Sistem](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - Baca bersama:
-  - [Risiko](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [Dampak Material](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [Ketergantungan](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); dan
+  - [Risiko](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [Dampak Material](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [Ketergantungan](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); dan
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mekanisme klasifikasi sistem*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [Bab Delapan Sertifikasi Keselarasan Sistem](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) dan [Subcore 8-B — Sertifikasi Keselarasan Sistem — Evaluasi](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) menerapkan klasifikasi sistem pada sertifikasi dan peninjauan.
 - [Bab Tiga Definisi Dasar](core_03.000_definitions_home.md#chapter-three-foundational-definitions) memuat definisi baku untuk *Risiko*, *Dampak Material*, dan *Ketergantungan*; Subcore ini mengatur cara sistem diklasifikasikan dengan makna tersebut.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mekanisme klasifikasi sistem*) mengatur prosedur pencatatan, pengungkapan, audit, dan keberatan atas klasifikasi. §9 (*Prosedur Keberatan Klasifikasi Ringan*) menetapkan cara keberatan mengenai [Materialitas Spesifik Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) berjalan melalui jalur itu.
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mekanisme klasifikasi sistem*) mengatur prosedur pencatatan, pengungkapan, audit, dan keberatan atas klasifikasi. §9 (*Prosedur Keberatan Klasifikasi Ringan*) menetapkan cara keberatan mengenai [Materialitas Spesifik Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) berjalan melalui jalur itu.
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Penatalayanan sistem kritis*) mengatur kewajiban pengelola. [Subcore 9-A §6 Klasifikasi sebagai Pengelola](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) menentukan siapa pengelola.
 
 **Cakupan Subcore:** Subcore ini meliputi:

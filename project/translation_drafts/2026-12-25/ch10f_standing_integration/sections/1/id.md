@@ -23,7 +23,7 @@
 
 **Tujuan:** Subkor 10-F menjawab Pertanyaan 3 dalam alur status, yaitu apa yang menyusul dari Catatan Status terverifikasi. [Subkor 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) menetapkan apa yang terjadi (Pertanyaan 1). [Subkor 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) mengukur seberapa baik atau buruk hal itu (Pertanyaan 2). Berkas ini menganggap keduanya tetap. Berkas ini mengubah Catatan Status terverifikasi menjadi konsekuensi dengan menerapkan [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad) dan [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims).
 
-**[jalur bersyarat](definitions/standing.md#defa35-gated-pathway)** adalah peran, hak istimewa, atau jenis akses tertentu yang dapat dibuka, dibatasi, atau ditutup oleh dampak status, seperti pemungutan suara dalam tata kelola, memegang wewenang dalam lembaga, atau bertugas dalam forum. [Bab Dua Belas §3.2 Pencegahan — Kunci Status Umum](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) mencantumkan jenisnya.
+**[jalur bersyarat](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)** adalah peran, hak istimewa, atau jenis akses tertentu yang dapat dibuka, dibatasi, atau ditutup oleh dampak status, seperti pemungutan suara dalam tata kelola, memegang wewenang dalam lembaga, atau bertugas dalam forum. [Bab Dua Belas §3.2 Pencegahan — Kunci Status Umum](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) mencantumkan jenisnya.
 
 **Peran:** Letak berkas ini:
 

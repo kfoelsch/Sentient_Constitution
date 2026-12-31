@@ -13,7 +13,7 @@
 Khi thiếu năng lực hoạt động bình thường, diễn đàn phải ưu tiên:
 
 - vụ có mất mạng cận kề hoặc thiệt hại không thể đảo ngược;
-- nhu cầu [Bảo toàn Chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation) có thể không thực hiện được nếu trì hoãn;
+- nhu cầu [Bảo toàn Chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) có thể không thực hiện được nếu trì hoãn;
 - giam giữ, tịch thu, loại trừ hoặc biện pháp cưỡng chế tương đương cần rà soát trong **khoảng rà soát nhanh** ([Chương Mười sáu mục 5 Giải quyết Kịp thời, Cấp Trọng yếu và Kỷ luật Chống Trì hoãn](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Rà soát nhanh*));
 - vụ không thể lập hội đồng và tự xét xử chặn xét nội dung hợp pháp;
 - vụ mà trì hoãn có thể dự đoán sẽ xóa khắc phục thực tế.

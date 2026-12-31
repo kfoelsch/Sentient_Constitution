@@ -13,7 +13,7 @@
 常规运作能力不足时，场所须优先处理：
 
  - 迫近生命丧失或不可逆伤害的事项；
- - 延误后可能无法实现的[证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)需要；
+ - 延误后可能无法实现的[证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)需要；
  - 须在[第十六章第5节及时解决、重大性分级与防拖延纪律](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)（*及时复核*）的**及时复核期限**内复核的拘留、扣押、排除或类似强制措施；
  - 阻碍合法实体裁判的无法组成及防自审事项；
  - 可预见拖延将使实际救济消失的事项。

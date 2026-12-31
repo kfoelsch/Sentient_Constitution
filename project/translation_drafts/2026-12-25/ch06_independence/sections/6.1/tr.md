@@ -7,7 +7,7 @@
 
 #### 6.1 Haritanın Belirtmesi Gerekenler
 
-Maddi olarak bağlayıcı işlemler yapan L Sınıfı veya üstündeki her benimseyen, yayımlanmış, denetlenebilir ve itiraz edilebilir bir [Şart Rol Haritası](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) tutmalı ve şunları belirtmelidir:
+Maddi olarak bağlayıcı işlemler yapan L Sınıfı veya üstündeki her benimseyen, yayımlanmış, denetlenebilir ve itiraz edilebilir bir [Şart Rol Haritası](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) tutmalı ve şunları belirtmelidir:
 
 - her koltuğun hangi hatta, makamda, rolde veya süreçte yer aldığını;
 - bu yerleşimin hangi eylem ve kapsamlar için geçerli olduğunu;

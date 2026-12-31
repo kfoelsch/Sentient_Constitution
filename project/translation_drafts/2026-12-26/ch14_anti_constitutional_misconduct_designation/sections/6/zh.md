@@ -57,8 +57,8 @@
 
 最终ACMD要求
 
-- 依[最高审查](definitions/materiality_and_scrutiny.md#highest-scrutiny)审查；
-- [证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)；
+- 依[最高审查](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny)审查；
+- [证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)；
 - 公布的补救控制；
 - 确认后相称的制裁或修复；以及
 - 第十章对应的地位后果。

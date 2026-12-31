@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">स्रोत</span></strong></summary>
 
 - मूल स्रोत: [अनुच्छेद XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*अपनाने के संक्रमण का संविधान और प्रवासन शासन*).
-- साथ पढ़ें: [अपनाने का संक्रमण](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- साथ पढ़ें: [अपनाने का संक्रमण](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 प्रयास 5: नई संस्थाओं और प्रणालियों को पहले दिन से अनुरूप करना](#8-push-5-align-new-institutions-and-systems-from-day-one): आरंभ से अनुरूपता बनाए रखना;
 - **प्रयासों की निष्पक्षता के आधार:**
   - [§9 क्षमता, कार्यबल और नागरिक तैयारी](#9-cross-cutting-capability-workforce-and-civic-readiness): वितरण दायित्व लागू घोषित करने से पहले प्रशिक्षण, साक्षरता और उपयोगिता का तल;
-  - [§10 सत्यापित चरण, निकास और स्थिर संचालन को हस्तांतरण](#10-verified-gates-off-ramps-and-steady-state-handoff): निर्णय, रुकावट पर निकास और अपनाने के चार्टर में समापन ([अपनाने का चार्टर](definitions/adoption_and_transition.md#defc-i1-adoption-charter));
+  - [§10 सत्यापित चरण, निकास और स्थिर संचालन को हस्तांतरण](#10-verified-gates-off-ramps-and-steady-state-handoff): निर्णय, रुकावट पर निकास और अपनाने के चार्टर में समापन ([अपनाने का चार्टर](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter));
   - [§11 अधिकार तल प्राप्ति अभिलेख](#11-rights-floor-attainment-ledger): मापन, सत्यापन, क्षेत्र की विफलता और प्रकाशन के नियम;
   - [§12 प्रवर्तन तैयारी और अंतरिम सुरक्षा](#12-enforcement-readiness-and-interim-protection): प्रवर्तनीयता की घोषणा और तब तक संरक्षण;

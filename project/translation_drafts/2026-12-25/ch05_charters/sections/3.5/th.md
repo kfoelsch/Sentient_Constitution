@@ -7,7 +7,7 @@
 
 #### 3.5 เมื่อครบกำหนดกฎบัตรระบบหรือกฎบัตรสถาบัน
 
-ระบบหรือสถาบันที่ครอบคลุมจะเผยแพร่ [กฎบัตรระบบ](definitions/systems_institutions_charters.md#defc-s911-system-charter) หรือ [กฎบัตรสถาบัน](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) ตามกำหนดการนี้:
+ระบบหรือสถาบันที่ครอบคลุมจะเผยแพร่ [กฎบัตรระบบ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) หรือ [กฎบัตรสถาบัน](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) ตามกำหนดการนี้:
 
 - **ระบบหรือสถาบันใหม่:** ก่อนที่จะเผยแพร่หรือเริ่มใช้อำนาจเหนือผู้อื่น
 - **อันที่ดำเนินการอยู่แล้ว:** ในการทบทวนหรือการรับรองการจำแนกประเภทครั้งถัดไป หรือภายในกรอบเวลาการแก้ปัญหาหลังจากการร้องขอภายใต้ [§3.6 หากไม่มีกฎบัตรระบบหรือกฎบัตรสถาบัน](#36-if-a-system-charter-or-institutional-charter-is-missing)ขึ้นอยู่กับว่ากรณีใดจะเกิดขึ้นก่อน มันเป็นค่าเริ่มต้นจนกว่าจะเป็นเช่นนั้น

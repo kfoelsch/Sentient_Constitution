@@ -26,8 +26,8 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): компоненты этого файла:
-    - [Подотчётность](definitions/apex_accountability_leg.md#accountability): помощь и вред измеряются одинаково для всех;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): общая шкала позволяет видеть справедливость применения меры;
+    - [Подотчётность](definitions/subcore_03.apex_accountability_leg.md#accountability): помощь и вред измеряются одинаково для всех;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): общая шкала позволяет видеть справедливость применения меры;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели этого файла:
     - [Процветание](core_00.000_preamble.md#flourishing): сходным случаям соответствуют сходные меры, основа справедливого обращения;
     - [Непрерывность](core_00.000_preamble.md#continuity): стабильная шкала делает меры сравнимыми по годам;

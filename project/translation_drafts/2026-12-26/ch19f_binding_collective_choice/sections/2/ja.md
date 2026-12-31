@@ -25,9 +25,9 @@
 
 - 前文：
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad)：本ファイルが担う要素。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：拘束力のある選択ごとに確認可能な結果記録を残す。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：結果は独立した検証に開かれる。
-    - [参加](definitions/apex_participation_leg.md#participation)：拘束力のある選択の前に影響を受ける者の意見を聞く。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：拘束力のある選択ごとに確認可能な結果記録を残す。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：結果は独立した検証に開かれる。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：拘束力のある選択の前に影響を受ける者の意見を聞く。
   - [憲法の二つの目的](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが資する両目的。
     - [繁栄](core_00.000_preamble.md#flourishing)：感知主体は自らを拘束する選択について公正な発言権を持つ。
     - [継続性](core_00.000_preamble.md#continuity)：すべての側が信頼できる過程で紛争を解決する。

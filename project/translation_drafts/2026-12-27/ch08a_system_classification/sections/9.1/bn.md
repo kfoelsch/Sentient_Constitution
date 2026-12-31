@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 চ্যালেঞ্জ কোথায় যায়
 
-[ক্ষেত্রবিশেষের গুরুত্ব](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ভিত্তিক শ্রেণিবিন্যাসের সিদ্ধান্ত বিদ্যমান পথেই চ্যালেঞ্জ হয়, নতুন দপ্তর, ফোরাম বা ফি যোগ হয় না:
+[ক্ষেত্রবিশেষের গুরুত্ব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ভিত্তিক শ্রেণিবিন্যাসের সিদ্ধান্ত বিদ্যমান পথেই চ্যালেঞ্জ হয়, নতুন দপ্তর, ফোরাম বা ফি যোগ হয় না:
 
 - **ব্যবস্থার জন্য:** [CS-8.305 §7.4 ব্যবস্থা শ্রেণিবিন্যাস নথি চ্যালেঞ্জ](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **প্রতিষ্ঠানের জন্য:**

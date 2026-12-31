@@ -29,9 +29,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · جائزہ · تعمیل</span></strong></summary>
 
-- [احساس کا عدم اخراج](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [ضرورت](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [احساس کا عدم اخراج](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [ضرورت](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -45,7 +45,7 @@
 
 **کیا انتظار کرتا ہے:**
 
-- **نیا اور مادی:** اختیار دوسروں پر ہے، شعبہ مخصوص مادیت کے مطابق مادی ہے اور ادارہ جاتی منشور اور موجودہ تصدیقی ریکارڈ میں شامل نہیں۔ ادارہ منشور میں ترمیم سے اسے لیتا ہے، صرف اشاعت استعمال کی اجازت نہیں دیتی۔ [9-E §3.1](subcore_09.050_new_material_authority_system_reopening.md#31-what-counts-as-new-material-authority) تعریف کرتا ہے۔ [شعبہ مخصوص مادیت](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) · [ادارہ جاتی منشور](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)
+- **نیا اور مادی:** اختیار دوسروں پر ہے، شعبہ مخصوص مادیت کے مطابق مادی ہے اور ادارہ جاتی منشور اور موجودہ تصدیقی ریکارڈ میں شامل نہیں۔ ادارہ منشور میں ترمیم سے اسے لیتا ہے، صرف اشاعت استعمال کی اجازت نہیں دیتی۔ [9-E §3.1](subcore_09.050_new_material_authority_system_reopening.md#31-what-counts-as-new-material-authority) تعریف کرتا ہے۔ [شعبہ مخصوص مادیت](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) · [ادارہ جاتی منشور](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)
 - **ہر طبقہ انتظار کرتا ہے:** کوئی استثنا نہیں اور ہنگامی حالت یا عجلت انتظار ختم نہیں کرتی۔
 - **صرف وہ اختیار رکتا ہے:** ادارہ تشکیل، منشور کی اشاعت اور موجودہ کام جاری رکھتا ہے۔ انتظار کسی کو عملی فریق قائم کرنے، چلانے، شامل ہونے، کام کرنے، خدمات لینے یا دوسرا فریق بنانے سے نہیں روک سکتا۔
 
@@ -53,12 +53,12 @@
 
 - **منظوری مفروضہ ہے:** صرف جب فورم تصدیقی ریکارڈ میں چھ رکاوٹوں میں سے ایسی ایک ثابت کرے جسے تصدیقی شرط قابو نہ کر سکے تب انکار ہو، حسب [9-E §3.3](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority)۔ حجم، عمر، دولت، سابق ریکارڈ کی کمی، مقابلہ اور موجودہ فریق کا تحفظ کبھی رکاوٹ نہیں۔
 - **خطرات کی تیاری:** طبقے اور ممکنہ ضرر کے تناسب سے معتبر خطرہ جائزہ، منصوبہ، روکنے یا منتقل کرنے کا طریقہ اور عمل کی صلاحیت لازم ہے، حسب [9-E §3.4](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority)۔
-- **خاموشی اور سنگین خطرہ:** فورم مدت گزرنے پر خاموش رہے تو تاخیر اس کا نقص ہے اور درخواست فوراً اسی خاندان کے دوسرے فورم کو جاتی ہے۔ وہ بھی خاموش رہے تو اختیار عارضی طور پر منظور ہوتا ہے اور درخواست پھر اوپر جاتی ہے، حسب باب دو §15.7۔ خاموشی غیر روایتی خطرہ منصوبے یا معتبر ناقابل واپسی یا تباہ کن ضرر کے خطرے والے اختیار کو منظور نہیں کرتی۔ دوسرا فورم سطح A کی مدت میں فیصلہ کرتا ہے۔ [15.7](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) · [ناقابل واپسی ضرر](definitions/harm_and_proportionality.md#defa16-irreversible-harm)
+- **خاموشی اور سنگین خطرہ:** فورم مدت گزرنے پر خاموش رہے تو تاخیر اس کا نقص ہے اور درخواست فوراً اسی خاندان کے دوسرے فورم کو جاتی ہے۔ وہ بھی خاموش رہے تو اختیار عارضی طور پر منظور ہوتا ہے اور درخواست پھر اوپر جاتی ہے، حسب باب دو §15.7۔ خاموشی غیر روایتی خطرہ منصوبے یا معتبر ناقابل واپسی یا تباہ کن ضرر کے خطرے والے اختیار کو منظور نہیں کرتی۔ دوسرا فورم سطح A کی مدت میں فیصلہ کرتا ہے۔ [15.7](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) · [ناقابل واپسی ضرر](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)
 - **وقت:** دوبارہ تصدیق [آرٹیکل XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) کی مدت کی پابند ہے اور فیس یا انتظار رکاوٹ نہیں بن سکتے۔
 
 **ضمانتیں:**
 
 - **بار ثبوت:** انتظار برقرار رکھنے والے فریق کو اختیار کا نیا اور مادی ہونا ثابت کرنا ہے۔
-- **یکساں اور ہلکی شرائط:** انتظار ہر طبقے کے تمام اداروں پر یکساں لاگو ہے۔ لاگت اور گہرائی قابل اجتناب بوجھ اور درجہ بندی کے مطابق حکمرانی کی پیروی کرتی ہیں۔ نئے یا چھوٹے ادارے خارج کرنے یا موجودہ فریق کی حفاظت کے لیے استعمال نہیں ہو سکتا۔ [قابل اجتناب بوجھ](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) · [درجہ بندی کے مطابق حکمرانی](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
+- **یکساں اور ہلکی شرائط:** انتظار ہر طبقے کے تمام اداروں پر یکساں لاگو ہے۔ لاگت اور گہرائی قابل اجتناب بوجھ اور درجہ بندی کے مطابق حکمرانی کی پیروی کرتی ہیں۔ نئے یا چھوٹے ادارے خارج کرنے یا موجودہ فریق کی حفاظت کے لیے استعمال نہیں ہو سکتا۔ [قابل اجتناب بوجھ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) · [درجہ بندی کے مطابق حکمرانی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
 - **حدود:** انتظار دوسرے کام کی اجرت، حقوق کی بنیاد، زندگی کے لیے ضروری رسائی، تقریر، دفاع یا محفوظ رپورٹنگ کو نہیں روک سکتا اور مخالفین، اطلاع دینے والوں یا کارکن منتظمین کے خلاف استعمال نہیں ہو سکتا۔
 - **تحفظ:** یہ ضمانتیں ذی شعوروں کو انتظار سے بچاتی ہیں۔ ادارے کے نئے اختیار کے قبل از وقت استعمال کا جواز نہیں۔

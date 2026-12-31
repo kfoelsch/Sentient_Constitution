@@ -16,8 +16,8 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این فصل بر عهده دارد:
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): قانون اساسی پشت حقوق دیگر پنهان نمی‌شود یا پنهانی بر آن غلبه نمی‌کند؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): رابطه آن با حقوق دیگر چنان بیان می‌شود که همه ببینند؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): قانون اساسی پشت حقوق دیگر پنهان نمی‌شود یا پنهانی بر آن غلبه نمی‌کند؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): رابطه آن با حقوق دیگر چنان بیان می‌شود که همه ببینند؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدفی که این فصل در خدمت آنهاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): موجودات آگاه هرجا قانون اساسی اعمال شود حمایت خود را حفظ می‌کنند؛
     - [تداوم](core_00.000_preamble.md#continuity): قانون اساسی می‌تواند ضمن یکپارچگی رشد کند؛

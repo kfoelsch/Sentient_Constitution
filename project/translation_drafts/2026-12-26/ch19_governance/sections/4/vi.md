@@ -13,8 +13,8 @@
 - Thượng nguồn
   - tiền đề ủy quyền của [§3](#3-authorization-and-legitimacy-of-governing-authority);
   - các lăng kính định nghĩa của [Chương Ba](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) về
-  - [Liêm chính Nhận thức](definitions/truth_and_publication.md#defo21-epistemic-integrity),
-  - [Tính Trọng yếu](definitions/materiality_and_scrutiny.md#defo-s16-materiality) và các định nghĩa liên quan trong bối cảnh liên hiệp.
+  - [Liêm chính Nhận thức](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
+  - [Tính Trọng yếu](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) và các định nghĩa liên quan trong bối cảnh liên hiệp.
 - Hạ nguồn: Tính đầy đủ của sự chính đáng gắn với [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate); liêm chính quan sát được phục vụ đánh giá **Trục I / II** theo [Lõi phụ 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) khi áp dụng.
 - Đọc cùng: khả năng truy vết các định nghĩa trong [Lõi phụ 3-A đến 3-C](subcore_03.010_definition_structure.md) đến kết quả, khả năng quan sát và yêu cầu xác minh nêu trên.
 </details>

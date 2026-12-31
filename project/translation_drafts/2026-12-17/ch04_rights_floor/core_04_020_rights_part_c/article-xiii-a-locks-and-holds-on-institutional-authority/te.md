@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [సంవేదనశీల జీవుల అపవర్జన నిరోధం](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [అవసరం](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [నిష్పత్తి](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [సంవేదనశీల జీవుల అపవర్జన నిరోధం](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [అవసరం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [నిష్పత్తి](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -31,7 +31,7 @@ XIII-B ప్రకారం ప్రతి సంవేదనశీల జీ�
 - లాక్ చేసిన మార్గంలో అధికారం తీసుకోవడం లేదా వాడటం నిషిద్ధం. స్వయంగా లేదా ఇతరుల ద్వారా వారసుని నిర్మించడం, నిధులు, రూపకల్పన, దర్శకత్వంతో సహా, అధికారం చేపట్టడమే.
 - లాక్ తొలగితే లేదా కుదిస్తే ముగుస్తుంది, దాని పరిధిని మించదు.
 
-- తాత్కాలిక నిలుపు: అధ్యాయం 16 §4 ప్రకారం అధికారమున్న వేదిక పేరుగల జీవిపై విధిస్తుంది, ప్రకటించిన లక్ష్యం లేదా రాజ్యాంగ పరిమితులతో అసమ్మతి లేదా స్థాపన, నిర్వహణలో మోసం లేదా హాని ఉద్దేశం ఎక్కువ సంభావ్యమైతే. [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+- తాత్కాలిక నిలుపు: అధ్యాయం 16 §4 ప్రకారం అధికారమున్న వేదిక పేరుగల జీవిపై విధిస్తుంది, ప్రకటించిన లక్ష్యం లేదా రాజ్యాంగ పరిమితులతో అసమ్మతి లేదా స్థాపన, నిర్వహణలో మోసం లేదా హాని ఉద్దేశం ఎక్కువ సంభావ్యమైతే. [Interim Hold](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
 - పేర్కొన్న సంస్థలో పేర్కొన్న అధికారం తీసుకోవడం లేదా కొత్త సంస్థకు మార్చడం నిరోధిస్తుంది, సాధారణ స్థాపన కాదు.
 - ఆ విభాగం ప్రకారం ముగుస్తుంది. ఇది ఉల్లంఘన నిర్ధారణ, లాక్, స్థితి రికార్డు లేదా ప్రభావం కాదు.
 

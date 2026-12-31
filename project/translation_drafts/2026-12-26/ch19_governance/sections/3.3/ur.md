@@ -32,7 +32,7 @@
         - ایسا اختیار جو بنیادی طور پر منحرف یا قابو میں لیا گیا ہو؛
         - پرامن جانشینی کے راستے سے انکار؛ یا
         - **حقوق کی بنیادی حد** کو خطرہ، جسے **باب چہارم** اور منظور شدہ نفاذی طریقے کے تحت نمٹایا جاتا ہے۔
-    - **مرحلہ وار شرائط:** مقررہ نفاذی متن ایسی شرائط رکھ سکتا ہے جو مدت گزرنے کے ساتھ کم ہوں، اگر وہ **باب دوم** اور **اس کے ذیلی حصے سمیت باب سوم** کے تحت [**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness)، [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity) اور [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) پوری کریں۔
+    - **مرحلہ وار شرائط:** مقررہ نفاذی متن ایسی شرائط رکھ سکتا ہے جو مدت گزرنے کے ساتھ کم ہوں، اگر وہ **باب دوم** اور **اس کے ذیلی حصے سمیت باب سوم** کے تحت [**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)، [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) اور [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) پوری کریں۔
 - **طریقہ کار کی انصاف پسندی:** واپسی کے طریقوں کو یہ پورا کرنا ہوگا:
     - **آرٹیکل چہاردہ** کے خاندان کی قابل اطلاق **باب چہارم** کی شرائط (*فریقوں کی نظام میں شرکت، نمائندگی اور منصفانہ طریقہ کار*)؛ اور
     - جہاں اندرونی کردار کا طریقہ لاگو ہو وہاں **آرٹیکل چہاردہ-ج** (*اندرونی کردار، جواب دہی اور منصفانہ طریقہ کار کی شرائط*)۔

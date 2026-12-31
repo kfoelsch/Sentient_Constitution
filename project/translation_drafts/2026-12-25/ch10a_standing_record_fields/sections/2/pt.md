@@ -25,9 +25,9 @@ Registros de Status circulam entre adotantes, fóruns e sistemas, e seus efeitos
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os elementos abrangidos por este arquivo:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): cada Registro de Status nomeia quem o verificou e quem o guarda, e ninguém guarda o próprio;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): cada Registro lista os materiais que permitem revisão e como contestá-lo;
-    - [Participação](definitions/apex_participation_leg.md#participation): trabalho não remunerado e informal pode ser reconhecido sem grupo, Carta de Sistema ou Institucional ou instituição formal;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): cada Registro de Status nomeia quem o verificou e quem o guarda, e ninguém guarda o próprio;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): cada Registro lista os materiais que permitem revisão e como contestá-lo;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): trabalho não remunerado e informal pode ser reconhecido sem grupo, Carta de Sistema ou Institucional ou instituição formal;
   - [Duas Metas Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambas as metas a que este arquivo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): cuidado, ensino, reparação e ajuda mútua são reconhecidos por critérios iguais;
     - [Continuidade](core_00.000_preamble.md#continuity): ajuda e dano ecológicos e de infraestrutura constam entre os tipos de eventos;

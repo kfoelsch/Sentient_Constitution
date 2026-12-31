@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [نگرانی](definitions/apex_oversight_leg.md#oversight-constitutional) · [اے](definitions/apex_oversight_leg.md#oversight-constitutional) · [ایم](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [اے](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [سی](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [مقابلہ بازی](definitions/accountability_and_redress.md#defa-s17-contestability) · [اے](definitions/accountability_and_redress.md#defa-s17-contestability) · [ایم](definitions/accountability_and_redress.md#contestability-a) · [اے](definitions/accountability_and_redress.md#contestability-a) · [سی](definitions/accountability_and_redress.md#contestability-c)
-- [سسٹم کیپچر](definitions/capture_and_resistance.md#defc-s102-system-capture) · [اے](definitions/capture_and_resistance.md#defc-s102-system-capture) · [ایم](definitions/capture_and_resistance.md#system-capture-a) · [اے](definitions/capture_and_resistance.md#system-capture-a) · [سی](definitions/capture_and_resistance.md#system-capture-c)
+- [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [اے](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [ایم](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [اے](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [سی](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [مقابلہ بازی](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [اے](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [ایم](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [اے](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [سی](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [سسٹم کیپچر](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [اے](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [ایم](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [اے](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [سی](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

@@ -11,7 +11,7 @@
 
 Perilaku termasuk dalam cakupan hanya jika terkait secara material dengan satu atau lebih hal berikut:
 - **Penyembunyian dan keberpihakan:**
-  - penyembunyian, penekanan bukti, manipulasi catatan, atau pemusnahan atau kegagalan melestarikan bukti material menurut [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - penyembunyian, penekanan bukti, manipulasi catatan, atau pemusnahan atau kegagalan melestarikan bukti material menurut [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - tidak menegakkan secara selektif, perlakuan menguntungkan, kekebalan, penyelesaian, penundaan, atau pengabaian yang melindungi perilaku antikonstitusional atau penerima manfaatnya;
 - **Pembalasan dan penguasaan:**
   - pembalasan, intimidasi, atau gangguan akses terhadap pihak terdampak, saksi, pelapor terlindungi, penyelidik, auditor, penasihat hukum, atau peninjau;

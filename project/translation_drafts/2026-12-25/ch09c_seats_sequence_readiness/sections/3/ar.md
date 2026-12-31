@@ -20,20 +20,20 @@
 
 *بعبارة واضحة: من يشغل المقاعد الأربعة عند اعتماد مؤسسة، وما يحدث إذا وضعت المؤسسة مقعداً داخل نطاق تحكمها.*
 
-هذا القسم يبين تطبيق متطلب [الفصل 6 §3 المتطلب الدستوري للمقاعد الأربعة](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) على الاعتماد المؤسسي، وهو البيان الذي يطلبه [الفصل 6 §10 العلاقة بالإجراءات اللاحقة](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) لهذه العملية. الاعتماد المؤسسي [فعل ملزم جوهرياً](definitions/governance_architecture.md#defa-s33-materially-binding-act)، لذا لكل جولة المقاعد الأربعة. لا يضيف الملف مقعداً أو يخفف قاعدة الفصل السادس. يسري [الفرع 8-D §3.1.1 المقاعد الأربعة في الاعتماد](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) مع هذه الاستبدالات:
+هذا القسم يبين تطبيق متطلب [الفصل 6 §3 المتطلب الدستوري للمقاعد الأربعة](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) على الاعتماد المؤسسي، وهو البيان الذي يطلبه [الفصل 6 §10 العلاقة بالإجراءات اللاحقة](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) لهذه العملية. الاعتماد المؤسسي [فعل ملزم جوهرياً](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)، لذا لكل جولة المقاعد الأربعة. لا يضيف الملف مقعداً أو يخفف قاعدة الفصل السادس. يسري [الفرع 8-D §3.1.1 المقاعد الأربعة في الاعتماد](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) مع هذه الاستبدالات:
 
-- **[مقعد المبادرة](definitions/governance_architecture.md#defa-s32-initiating-seat):** سلطة الحوكمة في المؤسسة.
+- **[مقعد المبادرة](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat):** سلطة الحوكمة في المؤسسة.
   - **الدور:** تطلب الاعتماد أو تكون صاحبة الاقتراح التي يتعين عليها تقديم الأدلة.
   - **جولة اعتماد تُفتح بسبب محفز:** يفتحها أمر المنتدى الرئيسي، وتظل سلطة الحوكمة صاحبة الاقتراح.
-- **[مقعد التحقق أو الإذن](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** المحفل القائد للنتيجة وكل صاحب سلطة مكون مسؤول عن نتيجته، وفق [الفرع 9-D §3.2 أدوار المنتدى وتسلسله](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) والفصل الخامس عشر.
-  - **تحديد موضع المقعد:** لا تحدد [خريطة أدوار الميثاق](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) موضع هذا المقعد.
+- **[مقعد التحقق أو الإذن](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat):** المحفل القائد للنتيجة وكل صاحب سلطة مكون مسؤول عن نتيجته، وفق [الفرع 9-D §3.2 أدوار المنتدى وتسلسله](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) والفصل الخامس عشر.
+  - **تحديد موضع المقعد:** لا تحدد [خريطة أدوار الميثاق](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) موضع هذا المقعد.
   - **ما لا يجوز للمؤسسة فعله:** اختيار سلطة التحقق الخاصة بها أو تعيينها أو تمويلها عبر قناة تسيطر عليها أو عزلها.
   - **من يجوز له شغله:** لا يجوز لمن يعمل لدى المؤسسة أو تملكه أو يخضع لها شغل هذا المقعد في اعتمادها، ويجب ألا تكون لأي شاغل مصلحة في الأمر الذي تحسمه النتيجة.
   - **الأنظمة:** تنطبق القاعدة نفسها على اعتماد النظام ([الفرع 8-D §3.1.1 المقاعد الأربعة في الاعتماد](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)، *خارج المشغّل*).
-- **[مقعد السجل](definitions/governance_architecture.md#defa-s37-record-seat):** المكتب الذي تضعه خريطة أدوار الميثاق في الميثاق المؤسسي.
+- **[مقعد السجل](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat):** المكتب الذي تضعه خريطة أدوار الميثاق في الميثاق المؤسسي.
   - **الدور:** فتح سجل الاعتماد المؤسسي وتعديله وحفظه ونشره.
-  - **الموضع:** يقع خارج [خط السيطرة المادية](definitions/governance_architecture.md#defa-s48-material-control-line) للمؤسسة.
-- **[مقعد الاعتراض](definitions/governance_architecture.md#defa-s31-contest-seat):** مسار الطعن المنشور في السجل مع منتدى المراجعة المختص أو الاحتياطي.
+  - **الموضع:** يقع خارج [خط السيطرة المادية](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) للمؤسسة.
+- **[مقعد الاعتراض](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat):** مسار الطعن المنشور في السجل مع منتدى المراجعة المختص أو الاحتياطي.
   - **الموضع:** يحدد بالطريقة نفسها وخارج الخط نفسه.
 
 **التحديد الذاتي للموضع.** تنشر المؤسسة الخريطة التي تحدد موضع مقعد السجل ومقعد الاعتراض في اعتمادها هي.

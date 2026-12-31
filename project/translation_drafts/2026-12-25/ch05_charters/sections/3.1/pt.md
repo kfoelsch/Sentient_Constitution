@@ -7,11 +7,11 @@
 
 #### 3.1 Quem deve publicar
 
-Um Sistema de Classe L ou superior deve publicar e manter uma [Carta do Sistema](definitions/systems_institutions_charters.md#defc-s911-system-charter). Uma Instituição de Classe L ou superior deve publicar e manter a carta adequada aos Sistemas que opera:
+Um Sistema de Classe L ou superior deve publicar e manter uma [Carta do Sistema](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter). Uma Instituição de Classe L ou superior deve publicar e manter a carta adequada aos Sistemas que opera:
 
 | O que a Instituição opera, administra ou controla materialmente | O que publica |
 | --- | --- |
-| Exatamente um Sistema que precisa de Carta do Sistema | Essa Carta do Sistema, sem um segundo documento. Ela nomeia a Instituição como responsável e também serve de [Carta Institucional](definitions/systems_institutions_charters.md#defc-s96-institutional-charter): um documento cobre ambos. |
+| Exatamente um Sistema que precisa de Carta do Sistema | Essa Carta do Sistema, sem um segundo documento. Ela nomeia a Instituição como responsável e também serve de [Carta Institucional](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter): um documento cobre ambos. |
 | Mais de um Sistema desse tipo | Uma Carta Institucional. Ela inclui todas as Cartas do Sistema vigentes para esses Sistemas e declara por que a Instituição opera precisamente esses Sistemas ([§5 O que as Cartas do Sistema e Institucional devem declarar](#5-what-system-and-institutional-charters-must-state)). |
 | Nenhum Sistema desse tipo | Uma Carta Institucional que declare os itens próprios da Instituição previstos em [§5 O que as Cartas do Sistema e Institucional devem declarar](#5-what-system-and-institutional-charters-must-state), sem Cartas do Sistema a incluir. |
 

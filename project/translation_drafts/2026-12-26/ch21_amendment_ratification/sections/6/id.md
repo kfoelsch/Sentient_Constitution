@@ -12,14 +12,14 @@
 
 - Sebelumnya: [§1](#validity-floor) aturan batas validitas; [§5](#5-burden-of-justification-and-public-traceability) isi pembenaran.
 - Selanjutnya: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) penguasaan dalam Uji Prosedural 3; [§3.2](#32-proposal-hearing-and-comment-window) usulan dan jangka komentar.
-- Baca bersama: [Integritas Publikasi Usulan](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*uji umum yang diterapkan bagian ini*); [Subinti 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) persyaratan beban dan keterlacakan yang dikutip dalam teks operatif.
+- Baca bersama: [Integritas Publikasi Usulan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*uji umum yang diterapkan bagian ini*); [Subinti 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) persyaratan beban dan keterlacakan yang dikutip dalam teks operatif.
 </details>
 
 <br>
 
 *Secara sederhana, Uji Prosedural 2 menanyakan apakah usulan nyata diterbitkan dengan cukup rincian dan waktu bagi pihak terdampak untuk menanggapi. Draf bayangan dan penulisan ulang pada saat terakhir yang tak dapat ditinjau siapa pun tidak lulus.*
 
-Usulan amendemen tidak sah kecuali publikasinya memenuhi [Integritas Publikasi Usulan](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity). Untuk amendemen:
+Usulan amendemen tidak sah kecuali publikasinya memenuhi [Integritas Publikasi Usulan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity). Untuk amendemen:
 
 - **Unsur:** publikasi mencakup teks usulan persis, cakupan amendemen, ketentuan yang terdampak, dampak yang diharapkan, pembenaran menurut **bagian 5**, dan jalur penggugatan.
 - **Jangka tanggapan:** jangka itu adalah jangka komentar amendemen dalam **bagian 3.2**, dan perubahan redaksi memulainya kembali sebagaimana ditetapkan subbagian itu.

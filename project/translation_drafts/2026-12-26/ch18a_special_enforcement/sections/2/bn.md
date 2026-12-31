@@ -29,9 +29,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইল যে ভিত্তিগুলো বহন করে:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): স্থগিত, জব্দ বা বল কেবল কঠোর ও পর্যালোচনাযোগ্য নিয়মে ব্যবহৃত হয়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): এত শক্তিশালী বলেই এসব ব্যবস্থা নিবিড়ভাবে পর্যবেক্ষিত হয়;
-    - [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness): যতক্ষণ প্রয়োজন ততক্ষণই এগুলো ব্যবহৃত হয়;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): স্থগিত, জব্দ বা বল কেবল কঠোর ও পর্যালোচনাযোগ্য নিয়মে ব্যবহৃত হয়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): এত শক্তিশালী বলেই এসব ব্যবস্থা নিবিড়ভাবে পর্যবেক্ষিত হয়;
+    - [সময়ানুবর্তিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness): যতক্ষণ প্রয়োজন ততক্ষণই এগুলো ব্যবহৃত হয়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইল উভয় লক্ষ্য পূরণে কাজ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): এখনও বিপজ্জনক এমন কারও থেকে সত্তাদের রক্ষা করা হয়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): প্রাপ্য উদ্ধার করলে ক্ষতি মেরামত করা যায়;

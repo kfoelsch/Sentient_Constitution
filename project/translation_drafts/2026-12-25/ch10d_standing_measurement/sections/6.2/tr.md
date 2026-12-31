@@ -49,9 +49,9 @@ Bu tehlikeyi gerçekleşmiş zarar (LEQU kaybı) saymayın. Aşağıda açıklan
 
 - **Neyi ölçer:** Doğrulanmış davranışın başkaları için yarattığı veya kontrol görevi varken kontrol etmediği tehlike. Zarar vermeyen şiddet girişimi de böyle ölçülür.
 - **Büyüklüğü:** Zarar olasılığı, etkilenecek sayı ve her birinin kaybedeceği LEQU çarpılır. O sırada bilinen veya bilinmesi gerekenler esas alınır ve belirsizlik belirtilir.
-- **Geri döndürülemez veya felaket niteliğindeki sonuçlar:** Davranış bilinçli veya pervasızsa ve yalnızca düşünülebilir değil gerçekçi bir sonucu [Geri döndürülemez zarar](definitions/harm_and_proportionality.md#defa16-irreversible-harm) veya felaket zararıysa risk altındaki LEQU, en kötü böyle sonuçta kaybedilecek LEQU’dan az değildir. Olağan ihmal yalnızca beklenen kayıpla ölçülür.
+- **Geri döndürülemez veya felaket niteliğindeki sonuçlar:** Davranış bilinçli veya pervasızsa ve yalnızca düşünülebilir değil gerçekçi bir sonucu [Geri döndürülemez zarar](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) veya felaket zararıysa risk altındaki LEQU, en kötü böyle sonuçta kaybedilecek LEQU’dan az değildir. Olağan ihmal yalnızca beklenen kayıpla ölçülür.
 - **Bir süreç için:** **Yıllık risk altındaki LEQU**, sürecin başarısız olabileceği veya zarar verebileceği her yol için aynı çarpımın yıllık hesaplanıp toplanmasıdır.
-  - **En kötü sonuç:** Sürecin gerçekçi bir sonucu [Geri döndürülemez zarar](definitions/harm_and_proportionality.md#defa16-irreversible-harm) veya felaket zararıysa değer en kötü böyle sonuçta kaybedilecek LEQU’dan az değildir.
+  - **En kötü sonuç:** Sürecin gerçekçi bir sonucu [Geri döndürülemez zarar](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) veya felaket zararıysa değer en kötü böyle sonuçta kaybedilecek LEQU’dan az değildir.
   - **Nerede uygulanır:** [2-A Alt Çekirdek §3 Süreç riskinin ölçümü](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) kuralı uygular ve ortak varoluşsal nedensel yollar ile çevresel stres için iki istisnayı belirtir.
 
 **Nasıl sayılır:**

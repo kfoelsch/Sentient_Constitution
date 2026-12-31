@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
 - في المنبع: [القسم الفرعي 8-B تقييم اعتماد مواءمة النظام](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- يُقرأ مع: [سجل تصنيف النظام](definitions/system_certification.md#defc-s83-system-classification-record).
+- يُقرأ مع: [سجل تصنيف النظام](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@
 حدد نوع الاعتماد وسجله كما يلي:
 
 - **استخدم أقوى اعتماد تجده:** انظر في الظروف الطبيعية والمتدهورة والخصامية. أدرج الاعتماد الممتد عبر سلاسل الاعتماد أو الناشئ عن عمل الأنظمة معًا أو المتراكم عبر أنظمة كثيرة.
-- **سجله بجانب فئة النظام:** يجب أن يذكر [سجل تصنيف النظام](definitions/system_certification.md#defc-s83-system-classification-record) الأمرين. كثيرًا ما تتطابق الحروف، لكن لا تحل نتيجة محل الأخرى. فمثلًا قد يكون مصنع كبير جدًا من الفئة A بسبب مخاطره وحدها بينما يعتمد عليه المشترون عند Dep-L فقط.
+- **سجله بجانب فئة النظام:** يجب أن يذكر [سجل تصنيف النظام](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) الأمرين. كثيرًا ما تتطابق الحروف، لكن لا تحل نتيجة محل الأخرى. فمثلًا قد يكون مصنع كبير جدًا من الفئة A بسبب مخاطره وحدها بينما يعتمد عليه المشترون عند Dep-L فقط.
 - **أين يُستخدم:** يساعد نوع الاعتماد في تحديد من يكون أمينًا على نظام حرج ([القسم الفرعي 9-A §6 التصنيف بصفة أمين](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) وما إذا كان يمكن إخضاع مكوّن لواجبات أخف ([CS-8.305 §7 حوكمة التصنيف والإفصاح والطعن](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

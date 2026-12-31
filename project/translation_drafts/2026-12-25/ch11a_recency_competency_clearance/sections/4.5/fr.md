@@ -31,7 +31,7 @@
     - Il nomme une habilitation si le préjudice est réel mais moindre, comme les brûlures chimiques ou infections en cosmétologie ou les maladies alimentaires lors de la manipulation des aliments.
 - **Les tests et l’examen :**
   - **Test de la charge évitable (aucune mesure plus légère ne protège) :**
-    - Une licence ou habilitation impose un coût de conformité à l’être sentient qui doit l’obtenir. Elle ne se justifie donc que si elle n’est pas une [Charge évitable](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
+    - Une licence ou habilitation impose un coût de conformité à l’être sentient qui doit l’obtenir. Elle ne se justifie donc que si elle n’est pas une [Charge évitable](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
     - L’organisme qui adopte l’exigence démontre, sur la base du constat du Bureau public des risques, qu’elle est nécessaire et proportionnée au préjudice constaté, car la divulgation, l’enregistrement, un titre protégé, une obligation de la Partie opérante qui accueille ou emploie, et la supervision des apprenants ne protégeraient pas les personnes à risque.
     - Le test s’applique à chaque acte et niveau de pratique listés.
     - Plus le préjudice constaté est faible, plus une mesure légère est susceptible de suffire.
@@ -72,7 +72,7 @@
     - Un apprenant peut agir sous un superviseur qui détient la licence ou habilitation.
     - Un acte d’urgence, ou un acte pour lequel aucun titulaire ne peut être joint à temps, n’est pas interdit.
   - **Délais et renouvellement :**
-    - La décision suit le délai de [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Résolution en temps utile et plancher anti-retard*), et les frais et attentes ne peuvent devenir une barrière ([Charge évitable](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+    - La décision suit le délai de [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Résolution en temps utile et plancher anti-retard*), et les frais et attentes ne peuvent devenir une barrière ([Charge évitable](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
     - À chaque examen l’exigence ne continue que si le bureau renouvelle son constat et si la justification relative à la charge évitable est refaite ; un examen manqué est transmis et ne la termine pas (*Examen régulier* ci-dessus). Les résultats sont publiés.
 
 **Garanties :**

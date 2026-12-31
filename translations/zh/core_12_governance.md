@@ -166,7 +166,7 @@
     2. **反对保护** — 持异议的感知者、提案与联盟组织、沟通并质疑现任权威而不受报复的真实、而非仅形式上的自由，与 **Article V-H**（《表达、集会与出版》）、**Article X-A**（《免于操纵》）及 **Article XIV-A**（《受保护活动》）一致。
     3. **和平继任保障** — 按机制自身所陈述条款移交或再授权权威的已定义路径；否认或实质降级该和平继任路径，视为上文**失败与纠正**下的机制失败。
 
-    - 这些核验适用于[**基础宪法选择**](definitions/corpus_and_authority.md#foundational-constitutional-choice)（第五章），以及该机制范围内的任何其他授权行动。
+    - 这些核验适用于[**基础宪法选择**](definitions/subcore_03.integrative_corpus_and_authority.md#foundational-constitutional-choice)（第五章），以及该机制范围内的任何其他授权行动。
     - 这些核验是**机制中立的**：它们不强制单一政体类型，并同样适用于代表、抽签、联邦式批准、**条约、协定或宪章**设计，以及混合设计。
     - 名义上保全反对、却通过隐蔽信息圈依赖、**Article XIII-E**（《高自主系统与工具中介过程完整性》）自主尽责管理俘获，或可比结构手段进行功能性排除，在本核验与**多元**条款下均不合规。
 
@@ -350,7 +350,7 @@
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 上游：[§4](#4-voting-and-binding-collective-choice-protocols)集体选择框架；[§1](#1-authorization-and-legitimacy-of-governing-authority)约束性选择程序的正当性机制。
-- 下游：[Article X-C：治理参与与投票权资格](../../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)、[Article XIX：轨迹与参与地位](core_06_rights_part_c.md) 中的治理参与与轨迹；[第五章 — 基础宪法选择](definitions/corpus_and_authority.md#foundational-constitutional-choice) 中的基础宪法选择与受影响方机制，以及操作性文本所路由的相关 [第五章](core_05__definitions_home.md#chapter-five-foundational-definitions) 条目；**第十章**（《反宪法不当行为》）对合格**违规轴 s = 7、8 或 9**认定的**最终反宪法不当行为指定**，以及与本分节**反宪法不当行为 — 返还前置条件**条款挂钩的正当程序保障。
+- 下游：[Article X-C：治理参与与投票权资格](../../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)、[Article XIX：轨迹与参与地位](core_06_rights_part_c.md) 中的治理参与与轨迹；[第五章 — 基础宪法选择](definitions/subcore_03.integrative_corpus_and_authority.md#foundational-constitutional-choice) 中的基础宪法选择与受影响方机制，以及操作性文本所路由的相关 [第五章](core_05__definitions_home.md#chapter-five-foundational-definitions) 条目；**第十章**（《反宪法不当行为》）对合格**违规轴 s = 7、8 或 9**认定的**最终反宪法不当行为指定**，以及与本分节**反宪法不当行为 — 返还前置条件**条款挂钩的正当程序保障。
 - 一并阅读：[§4.2](#42-records-gates-and-method-neutrality)–[§4.3](#43-decision-resolution-requirements-for-binding-collective-choice)；[Article XII-C：正当性门与反象征参与](core_06_rights_part_b.md)，用于高影响正当性门；[第十章](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct)，用于合格**违规轴 s = 7、8 或 9**认定的最终**反宪法不当行为指定**。
 
 </details>

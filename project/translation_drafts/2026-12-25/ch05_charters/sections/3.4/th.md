@@ -7,11 +7,11 @@
 
 #### 3.4 คลาส P: การเช่าเหมาลำเพิ่มเติม และเมื่อจำเป็น
 
-ฝ่ายปฏิบัติการคลาส P ได้รับการสนับสนุนให้เผยแพร่ [กฎบัตรระบบ](definitions/systems_institutions_charters.md#defc-s911-system-charter) (สำหรับระบบเดียว) หรือ [กฎบัตรสถาบัน](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (สำหรับมากกว่าหนึ่งระบบหรือไม่มีเลย) ที่เหมาะกับการทำงาน อาจใช้รายการเนื้อหาใน [§5 สิ่งที่ระบบและกฎบัตรสถาบันต้องระบุ](#5-what-system-and-institutional-charters-must-state) และแผนผังที่นั่งใน [§6 แผนที่บทบาทกฎบัตรและการดูแลบันทึกยืน](#6-the-charter-role-map-and-standing-record-custody) เป็นเทมเพลต การเผยแพร่ไม่สร้างหน้าที่ภายใต้กระบวนการของบทนี้:
+ฝ่ายปฏิบัติการคลาส P ได้รับการสนับสนุนให้เผยแพร่ [กฎบัตรระบบ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) (สำหรับระบบเดียว) หรือ [กฎบัตรสถาบัน](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (สำหรับมากกว่าหนึ่งระบบหรือไม่มีเลย) ที่เหมาะกับการทำงาน อาจใช้รายการเนื้อหาใน [§5 สิ่งที่ระบบและกฎบัตรสถาบันต้องระบุ](#5-what-system-and-institutional-charters-must-state) และแผนผังที่นั่งใน [§6 แผนที่บทบาทกฎบัตรและการดูแลบันทึกยืน](#6-the-charter-role-map-and-standing-record-custody) เป็นเทมเพลต การเผยแพร่ไม่สร้างหน้าที่ภายใต้กระบวนการของบทนี้:
 
 - ไม่มีวันครบกำหนด ([§3.5 เมื่อถึงกำหนดกฎบัตรระบบหรือกฎบัตรสถาบัน](#35-when-a-system-charter-or-institutional-charter-is-due));
 - ไม่มีการตรวจสอบรูปแบบ ([§7 การตรวจสอบรูปแบบ: การยืนหยัดของผู้ถือครองสำนักงานและความถูกต้อง](#7-formation-check-office-holder-standing-and-authenticity));
-- ไม่จำเป็น [แผนที่บทบาทกฎบัตร](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ([§6 แผนที่บทบาทกฎบัตรและการดูแลบันทึกยืน](#6-the-charter-role-map-and-standing-record-custody)) แม้ว่าอาจคงไว้ซึ่งกฎบัตรระบบโดยสมัครใจหรือกฎบัตรสถาบันหรือเผยแพร่ด้วยตนเอง และ
+- ไม่จำเป็น [แผนที่บทบาทกฎบัตร](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) ([§6 แผนที่บทบาทกฎบัตรและการดูแลบันทึกยืน](#6-the-charter-role-map-and-standing-record-custody)) แม้ว่าอาจคงไว้ซึ่งกฎบัตรระบบโดยสมัครใจหรือกฎบัตรสถาบันหรือเผยแพร่ด้วยตนเอง และ
 - ไม่ต้องแก้ไขหรือทบทวนรอบ ([§9 การแก้ไข ทบทวน และขอบเขตที่ไม่ตรงแนว](#9-amendment-review-and-scope-misalignment)).
 
 หากเกิดสิ่งใดสิ่งหนึ่งเหล่านี้ การเผยแพร่จะหยุดเป็นทางเลือก

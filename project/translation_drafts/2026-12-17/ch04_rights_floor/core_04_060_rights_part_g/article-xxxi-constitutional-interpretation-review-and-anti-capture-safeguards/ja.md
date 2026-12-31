@@ -29,22 +29,22 @@
   - [憲法上の四本柱](core_00.000_preamble.md#constitutional-tetrad);
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** and **Continuity**;
   - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and [Article XXIX](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*Justice After Verified Violation*) for preserving challenge rights and justice constraints;
-  - [権限階層と内部序列](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [憲法フォーラムのフォーラム群](definitions/forums_and_routing.md#defa26-forum-family-constitutional),
-  - [システムの捕捉](definitions/capture_and_resistance.md#defc-s102-system-capture), and
-  - [支配防止](definitions/capture_and_resistance.md#defc-s101-anti-capture) in
+  - [権限階層と内部序列](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [憲法フォーラムのフォーラム群](definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional),
+  - [システムの捕捉](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture), and
+  - [支配防止](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) in
   - **Chapter Three**.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [権限階層と内部序列](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [権限階層と内部序列](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
-- [憲法フォーラムのフォーラム群](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [憲法フォーラムのフォーラム群](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
-- [システムの捕捉](definitions/capture_and_resistance.md#defc-s102-system-capture) · [システムの捕捉](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
-- [支配防止](definitions/capture_and_resistance.md#defc-s101-anti-capture) · [支配防止](definitions/capture_and_resistance.md#defc-s101-anti-capture) · [M](definitions/capture_and_resistance.md#anti-capture-a) · [A](definitions/capture_and_resistance.md#anti-capture-a) · [C](definitions/capture_and_resistance.md#anti-capture-c)
-- [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [異議申立可能性](definitions/accountability_and_redress.md#defa-s17-contestability) · [異議申立可能性](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [権限階層と内部序列](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [権限階層と内部序列](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [M](definitions/subcore_03.integrative_corpus_and_authority.md#authority-stack-a) · [A](definitions/subcore_03.integrative_corpus_and_authority.md#authority-stack-a) · [C](definitions/subcore_03.integrative_corpus_and_authority.md#authority-stack-c)
+- [憲法フォーラムのフォーラム群](definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional) · [憲法フォーラムのフォーラム群](definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/subcore_03.accountability_forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#forum-family-constitutional-c)
+- [システムの捕捉](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [システムの捕捉](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
+- [支配防止](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [支配防止](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-c)
+- [Auditability](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [Auditability](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [異議申立可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [異議申立可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 
 </details>
 

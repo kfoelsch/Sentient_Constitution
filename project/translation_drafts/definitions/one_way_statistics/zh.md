@@ -30,7 +30,7 @@
   - 本规则载于[第七章 §3 何以使一个机构独立](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent)（*信息处理与隐私*）；本条目仅说明第三章中的含义。
 <a id="one-way-statistics-rule-a"></a>
 - **测量与评估**
-  - **主要测量：**[监督测量类别](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知主体能否看见、核验并信赖系统所呈现的内容？*
+  - **主要测量：**[监督测量类别](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知主体能否看见、核验并信赖系统所呈现的内容？*
 
     **主要评估：**评估为统计、研究或测量而保存的数据是否与针对其所识别有感知主体的决定相隔离，是否记录了每一次转移，以及针对有感知主体采取的行动是否依据原始记录而非统计副本。
 <a id="one-way-statistics-rule-c"></a>

@@ -25,7 +25,7 @@
 **आधार:**
 
 - प्रस्तावना:
-  - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): [जवाबदेही](definitions/apex_accountability_leg.md#accountability) और [निरीक्षण](definitions/apex_oversight_leg.md#oversight), क्योंकि बाध्यकारी बाहरी प्रतिबद्धताएँ सार्वजनिक और जाँच योग्य रहती हैं;
+  - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability) और [निरीक्षण](definitions/subcore_03.apex_oversight_leg.md#oversight), क्योंकि बाध्यकारी बाहरी प्रतिबद्धताएँ सार्वजनिक और जाँच योग्य रहती हैं;
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims): [समृद्धि](core_00.000_preamble.md#flourishing) और [निरंतरता](core_00.000_preamble.md#continuity), क्योंकि संवेदनशील जीव सीमाओं और सरकार बदलने के पार भी संरक्षण और आवागमन के अधिकार रखते हैं;
 - अध्याय दो के सिद्धांत:
   - [कर्तव्यों का पृथक्करण](core_02.050_governance_incentive_application.md#173-separation-of-duties);

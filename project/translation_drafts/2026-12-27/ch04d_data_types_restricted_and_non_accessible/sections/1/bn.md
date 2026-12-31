@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">উৎসের সূত্র</span></strong></summary>
 
 - মূল উৎস: [অনুচ্ছেদ VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*দেহের আত্মমালিকানা*); [অনুচ্ছেদ VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*মনের আত্মমালিকানা*); [অনুচ্ছেদ XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*নিরাপত্তা, গোয়েন্দা কার্যক্রম ও গোপন ক্ষমতার সীমা*).
-- সঙ্গে পড়ুন: [সাবকোর 4-A §7 তথ্যের শ্রেণিবিন্যাস](subcore_04.010_data_types.md#7-data-classifications); [**Def.C2** (*গোপনীয়তা (তথ্যগত)* — সমপর্যায়ের গুচ্ছের প্রধান)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- সঙ্গে পড়ুন: [সাবকোর 4-A §7 তথ্যের শ্রেণিবিন্যাস](subcore_04.010_data_types.md#7-data-classifications); [**Def.C2** (*গোপনীয়তা (তথ্যগত)* — সমপর্যায়ের গুচ্ছের প্রধান)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -21,6 +21,6 @@
 
 **উদ্দেশ্য:** **সাবকোর 4-D** পূর্বনির্ধারিতভাবে সীমিত বা অপ্রবেশযোগ্য ছয়টি ধরন সংজ্ঞায়িত করে এবং তাদের প্রবেশাধিকার ও পরিচালনার কর্তব্য নির্ধারণ করে।
 
-**ভূমিকা:** [সাবকোর 4-A তথ্যের ধরন](subcore_04.010_data_types.md#subcore-4-a-data-types) এসব ধরনকে *পূর্বনির্ধারিতভাবে সীমিত* ও *পূর্বনির্ধারিতভাবে অপ্রবেশযোগ্য* স্তরে রাখে এবং সাধারণ নিয়ম নির্ধারণ করে। এই সাবকোর প্রতিটি ধরনের বিষয়বস্তু, গোপনীয়তার ভিত্তি ও কর্তব্য বলে। এসব ধরনের [**Def.C2** (*গোপনীয়তা (তথ্যগত)* — সমপর্যায়ের গুচ্ছের প্রধান)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) গোপনীয়তা গুচ্ছের জন্য এটি ব্যবস্থা-স্তরের নিয়মাবলি।
+**ভূমিকা:** [সাবকোর 4-A তথ্যের ধরন](subcore_04.010_data_types.md#subcore-4-a-data-types) এসব ধরনকে *পূর্বনির্ধারিতভাবে সীমিত* ও *পূর্বনির্ধারিতভাবে অপ্রবেশযোগ্য* স্তরে রাখে এবং সাধারণ নিয়ম নির্ধারণ করে। এই সাবকোর প্রতিটি ধরনের বিষয়বস্তু, গোপনীয়তার ভিত্তি ও কর্তব্য বলে। এসব ধরনের [**Def.C2** (*গোপনীয়তা (তথ্যগত)* — সমপর্যায়ের গুচ্ছের প্রধান)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) গোপনীয়তা গুচ্ছের জন্য এটি ব্যবস্থা-স্তরের নিয়মাবলি।
 
 **পরিসর:** **ধরন F**, **H**, **I**, **K**, **N** বা **S** তথ্য রাখা প্রতিটি ব্যবস্থা ও প্রতিষ্ঠান, উন্মুক্ত বা নিরীক্ষাযোগ্য উপাদানে এমন বিষয়বস্তু থাকলেও।

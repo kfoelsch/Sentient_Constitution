@@ -16,8 +16,8 @@ Les nouveaux droits et garanties renforcées doivent pouvoir être intégrés fa
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers portés par ce chapitre :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : la Constitution ne s’abrite pas derrière d’autres lois et ne les écarte pas en secret ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : son rapport aux autres lois est énoncé pour être visible de tous ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : la Constitution ne s’abrite pas derrière d’autres lois et ne les écarte pas en secret ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : son rapport aux autres lois est énoncé pour être visible de tous ;
   - [Deux fins constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux fins servies par ce chapitre :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les êtres sensibles conservent leurs protections partout où la Constitution s’applique ;
     - [Continuité](core_00.000_preamble.md#continuity) : la Constitution peut grandir en restant entière ;

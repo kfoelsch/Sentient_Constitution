@@ -30,9 +30,9 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad):
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): اعداد بیرون از کنترل کسانی تولید می‌شوند که کارشان را توصیف می‌کنند؛
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): روش‌ها و اصلاحات قابل بررسی‌اند؛
-    - [مشارکت](definitions/apex_participation_leg.md#participation): موجودات آگاه به شواهد عمومی یکسان دسترسی دارند؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): اعداد بیرون از کنترل کسانی تولید می‌شوند که کارشان را توصیف می‌کنند؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): روش‌ها و اصلاحات قابل بررسی‌اند؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): موجودات آگاه به شواهد عمومی یکسان دسترسی دارند؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): شواهد شرایط و تغییر به موجودات آگاه در پیگیری شکوفایی و تداوم کمک می‌کند؛
 - مواد فصل چهارم:
   - [ماده II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*پردازش داده و وابستگی به شبکه*)؛

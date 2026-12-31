@@ -19,7 +19,7 @@
 - **保護対象への害：**
   - **生存を奪う課税：**有感者を[第III-A条](core_04.000_rights_part_a.md#article-iii-a-survival)（*生存*）の最低水準未満にする課税・徴収。
   - **権利への課税：**投票、立候補、請願、礼拝、発言、平和的集会、審理機関への提訴に課税し、または納税を条件とすること。
-  - **属性別課税：**[第VI-C条](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)（*差別禁止*）の保護特性（[基盤クラス](definitions/sentience_and_personhood.md#substrate-class)を含む）、見解、政治的所属により税、税率、優遇を定めること。
+  - **属性別課税：**[第VI-C条](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)（*差別禁止*）の保護特性（[基盤クラス](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class)を含む）、見解、政治的所属により税、税率、優遇を定めること。
   - **100パーセントを超える崖：**追加の所得一単位に対する税と給付減額で有感者の手取りが以前より減る設計。
 - **制度の隠蔽・歪曲：**
   - **隠れた税と取引：**

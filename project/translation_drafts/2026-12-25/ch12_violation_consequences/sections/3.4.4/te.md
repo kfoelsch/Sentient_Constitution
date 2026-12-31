@@ -10,9 +10,9 @@
 
 *సరళంగా చెప్పాలంటే, జారీ చేసిన నిరోధాలు, అందించిన పరిహారాల మధ్య పెరుగుతున్న అంతరం హెచ్చరిక.*
 
-జారీ చేసిన నిరోధాలకు ప్రారంభించిన పరిహారాలు, నిర్ణయించిన పునరుద్ధరణల నిష్పత్తి [రాజ్యాంగ పనితీరు కొలతల కుటుంబం](definitions/apex_constitutional_performance.md#measuring-constitutional-performance) కింద రాజ్యాంగ పనితీరు సూచిక. వరుస కాలాల్లో నిష్పత్తి పెరగడం కింది వాటికి సాక్ష్యం.
+జారీ చేసిన నిరోధాలకు ప్రారంభించిన పరిహారాలు, నిర్ణయించిన పునరుద్ధరణల నిష్పత్తి [రాజ్యాంగ పనితీరు కొలతల కుటుంబం](definitions/subcore_03.apex_constitutional_performance.md#measuring-constitutional-performance) కింద రాజ్యాంగ పనితీరు సూచిక. వరుస కాలాల్లో నిష్పత్తి పెరగడం కింది వాటికి సాక్ష్యం.
 
-- ఉల్లంఘన వైపు [తప్పించగల భారం](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); మరియు
+- ఉల్లంఘన వైపు [తప్పించగల భారం](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden); మరియు
 - పరిహార వైపు [§5 అమలు వాస్తవికత, పరిహార వ్యవస్థలు](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) కాగితపు మార్గ వైఫల్యం.
 
 ఈ నిష్పత్తి తటస్థ నిర్వహణ కొలమానం కాదు.

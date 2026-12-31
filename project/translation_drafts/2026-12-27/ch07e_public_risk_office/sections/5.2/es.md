@@ -8,7 +8,7 @@
 <a id="52-warnings-and-naming"></a>
 #### 5.2 Advertencias y mención de nombres
 
-La oficina publica una **advertencia** cuando detecta un riesgo creíble y material para otros que sigue sin atenderse. Publica una **advertencia urgente** cuando el riesgo es creíblemente de [daño irreversible](definitions/harm_and_proportionality.md#defa16-irreversible-harm) o [riesgo existencial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) y puede llegar antes de que la revisión ordinaria pueda actuar. Cada advertencia
+La oficina publica una **advertencia** cuando detecta un riesgo creíble y material para otros que sigue sin atenderse. Publica una **advertencia urgente** cuando el riesgo es creíblemente de [daño irreversible](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) o [riesgo existencial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) y puede llegar antes de que la revisión ordinaria pueda actuar. Cada advertencia
 
 - **Expone la conclusión**
   - **Riesgo y factores** El riesgo, sus causas raíz y factores interdependientes, y cuáles de los factores examinados se consideraron materiales o no materiales, con las razones.

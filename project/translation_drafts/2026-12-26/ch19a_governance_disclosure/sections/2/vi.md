@@ -25,9 +25,9 @@ Quyền lực quản trị chỉ chính đáng khi người chịu tác động 
 
 - Lời nói đầu:
   - [Bộ Bốn Hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành phần tệp này đảm nhiệm:
-    - [Trách nhiệm Giải trình](definitions/apex_accountability_leg.md#accountability): sự cố, xung đột và chế tài được báo cáo đối với thiết chế liên quan;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): công bố kết quả bảo đảm bên ngoài và hành động giám sát, không giữ nội bộ;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): chủ thể có cảm nhận đọc được việc thiết chế làm trước khi dựa vào hay phản đối;
+    - [Trách nhiệm Giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): sự cố, xung đột và chế tài được báo cáo đối với thiết chế liên quan;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): công bố kết quả bảo đảm bên ngoài và hành động giám sát, không giữ nội bộ;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): chủ thể có cảm nhận đọc được việc thiết chế làm trước khi dựa vào hay phản đối;
   - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà tệp phục vụ:
     - [Phồn vinh](core_00.000_preamble.md#flourishing): chủ thể có cảm nhận thấy thiết chế có phục vụ mình không;
     - [Tính Liên tục](core_00.000_preamble.md#continuity): báo cáo theo thời gian cho thấy vấn đề được sửa hay để lớn lên;

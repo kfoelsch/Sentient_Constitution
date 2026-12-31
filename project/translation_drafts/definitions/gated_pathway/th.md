@@ -6,13 +6,13 @@
 
 - เจ้าของหลัก: [Chapter Twelve §3.2](../../../../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*การล็อกสถานะและประเภทของช่องทางแบบมีเงื่อนไข*).
 - อ่านร่วมกับ:
-  - [กลุ่มสถานะ การมีส่วนร่วม และการละเมิด](../../../../z_subcore_definitions/standing.md#defa3-standing-state-contribution-and-violation),
-  - [ผลต่อสถานะ](../../../../z_subcore_definitions/standing.md#defa310-standing-effect),
-  - [การล็อกสถานะ](../../../../z_subcore_definitions/standing.md#defa311-standing-lock),
-  - [เกณฑ์ความสามารถ](../../../../z_subcore_definitions/standing.md#defa32-competency-bar),
-  - [การรับรองความสามารถ](../../../../z_subcore_definitions/standing.md#defa33-competency-clearance),
-  - [บันทึกสถานะ](../../../../z_subcore_definitions/standing.md#defa312-standing-record), และ
-  - [สถานะของผู้เข้าร่วม](../../../../z_subcore_definitions/standing.md#defa38-participant-standing).
+  - [กลุ่มสถานะ การมีส่วนร่วม และการละเมิด](../../../../z_subcore_definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation),
+  - [ผลต่อสถานะ](../../../../z_subcore_definitions/subcore_03.accountability_standing.md#defa310-standing-effect),
+  - [การล็อกสถานะ](../../../../z_subcore_definitions/subcore_03.accountability_standing.md#defa311-standing-lock),
+  - [เกณฑ์ความสามารถ](../../../../z_subcore_definitions/subcore_03.accountability_standing.md#defa32-competency-bar),
+  - [การรับรองความสามารถ](../../../../z_subcore_definitions/subcore_03.accountability_standing.md#defa33-competency-clearance),
+  - [บันทึกสถานะ](../../../../z_subcore_definitions/subcore_03.accountability_standing.md#defa312-standing-record), และ
+  - [สถานะของผู้เข้าร่วม](../../../../z_subcore_definitions/subcore_03.accountability_standing.md#defa38-participant-standing).
 
 </details>
 
@@ -23,9 +23,9 @@
 - **คืออะไร**
   - **อยู่ในขอบเขต:**
     - **ครอบคลุม:**
-      - บทบาท สิทธิพิเศษ หรือการเข้าถึงประเภทหนึ่งโดยเฉพาะ ซึ่ง[ผลต่อสถานะ](../../../../z_subcore_definitions/standing.md#defa310-standing-effect)อาจเปิด เปิดพร้อมมาตรการคุ้มครอง จำกัด หรือห้ามได้
-      - ประเภทต่าง ๆ ได้แก่ ความไว้วางใจ บทบาท อำนาจ อำนาจทางการเงิน เครดิต (การให้เครดิตผลงาน ไม่ใช่เงินหรือการให้กู้ยืม) การกำกับดูแล การยอมรับ [อิทธิพล](../../../../z_subcore_definitions/standing.md#defa36-influence-pathway) **การลงคะแนนด้านธรรมาภิบาล** และ **การมีส่วนร่วมของผู้มีส่วนได้เสีย** ตามรายการใน [Chapter Twelve §3.2 Prevention — General Standing Locks](../../../../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
-      - นี่คือหน่วยที่ Subcore 10-F และ Chapters Eleven ถึง Thirteen ใช้กำหนดงาน โดยตั้ง[เกณฑ์ความสามารถ](../../../../z_subcore_definitions/standing.md#defa32-competency-bar)ไว้สำหรับหน่วยนี้ ปิดหน่วยนี้ด้วย[การล็อกสถานะ](../../../../z_subcore_definitions/standing.md#defa311-standing-lock) และระบุผลต่อสถานะขั้นสุดท้ายหนึ่งรายการสำหรับแต่ละหน่วย
+      - บทบาท สิทธิพิเศษ หรือการเข้าถึงประเภทหนึ่งโดยเฉพาะ ซึ่ง[ผลต่อสถานะ](../../../../z_subcore_definitions/subcore_03.accountability_standing.md#defa310-standing-effect)อาจเปิด เปิดพร้อมมาตรการคุ้มครอง จำกัด หรือห้ามได้
+      - ประเภทต่าง ๆ ได้แก่ ความไว้วางใจ บทบาท อำนาจ อำนาจทางการเงิน เครดิต (การให้เครดิตผลงาน ไม่ใช่เงินหรือการให้กู้ยืม) การกำกับดูแล การยอมรับ [อิทธิพล](../../../../z_subcore_definitions/subcore_03.accountability_standing.md#defa36-influence-pathway) **การลงคะแนนด้านธรรมาภิบาล** และ **การมีส่วนร่วมของผู้มีส่วนได้เสีย** ตามรายการใน [Chapter Twelve §3.2 Prevention — General Standing Locks](../../../../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
+      - นี่คือหน่วยที่ Subcore 10-F และ Chapters Eleven ถึง Thirteen ใช้กำหนดงาน โดยตั้ง[เกณฑ์ความสามารถ](../../../../z_subcore_definitions/subcore_03.accountability_standing.md#defa32-competency-bar)ไว้สำหรับหน่วยนี้ ปิดหน่วยนี้ด้วย[การล็อกสถานะ](../../../../z_subcore_definitions/subcore_03.accountability_standing.md#defa311-standing-lock) และระบุผลต่อสถานะขั้นสุดท้ายหนึ่งรายการสำหรับแต่ละหน่วย
       - ระบุหน่วยนี้จากสิ่งที่ควบคุม ดังนั้นผลต่อช่องทางหนึ่งจึงไม่ส่งต่อไปยังอีกช่องทางหนึ่ง
       - ช่องทางนี้ไม่ใช่ขั้นต่ำของ Rights-Floor ในตัวเอง หาก Chapter Four กำหนดเงื่อนไขให้ช่องทางหนึ่ง เช่น การลงคะแนนธรรมาภิบาลภายใต้ [**Article X-B**](../../../../../../../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*การมีส่วนร่วมด้านธรรมาภิบาลและสิทธิในการลงคะแนน*) การล็อกจะปิดช่องทางนั้นได้เฉพาะตามเงื่อนไขเหล่านั้น
     - **กฎ:** ใช้ผลต่อสถานะกับบทบาท สิทธิพิเศษ หรือการเข้าถึงเฉพาะอย่างในประเภทที่ระบุไว้
@@ -33,10 +33,10 @@
   - **อยู่นอกขอบเขต:**
     - ขั้นต่ำของ Rights-Floor ซึ่งไม่ขึ้นกับสถานะ ได้แก่ ศักดิ์ศรีโดยกำเนิด สถานะทางศีลธรรมที่เท่าเทียม การเข้าถึงที่จำเป็นต่อการอยู่รอด และช่องทางท้าทาย ตรวจสอบ อุทธรณ์ และเยียวยา;
     - สถานะโดยรวม ชื่อเสียง หรืออันดับของผู้มีความรู้สึกนึกคิด; และ
-    - [บันทึกสถานะ](../../../../z_subcore_definitions/standing.md#defa312-standing-record) ซึ่งระบุว่าเกิดอะไรขึ้นและดีหรือร้ายเพียงใด แต่ไม่ได้ระบุว่าสิ่งใดถูกควบคุมด้วยเงื่อนไข
+    - [บันทึกสถานะ](../../../../z_subcore_definitions/subcore_03.accountability_standing.md#defa312-standing-record) ซึ่งระบุว่าเกิดอะไรขึ้นและดีหรือร้ายเพียงใด แต่ไม่ได้ระบุว่าสิ่งใดถูกควบคุมด้วยเงื่อนไข
 <a id="gated-pathway-a"></a>
 - **การวัดและการประเมิน**
-  - **การวัดหลัก:** [กลุ่มการวัดความรับผิดรับชอบ](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) และ[กลุ่มการวัดความตรงต่อเวลา](../../../../z_subcore_definitions/apex_timeliness_leg.md#measuring-timeliness) — *โครงสร้างรางวัล อำนาจตลาด และความรับผิดรับชอบทำให้หน้าที่มีผลจริงหรือไม่?* / *ข้อพิพาท การแก้ไข และการซ่อมแซมเสร็จทันเวลาที่การเยียวยาจะช่วยได้หรือไม่?*
+  - **การวัดหลัก:** [กลุ่มการวัดความรับผิดรับชอบ](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) และ[กลุ่มการวัดความตรงต่อเวลา](../../../../z_subcore_definitions/subcore_03.apex_timeliness_leg.md#measuring-timeliness) — *โครงสร้างรางวัล อำนาจตลาด และความรับผิดรับชอบทำให้หน้าที่มีผลจริงหรือไม่?* / *ข้อพิพาท การแก้ไข และการซ่อมแซมเสร็จทันเวลาที่การเยียวยาจะช่วยได้หรือไม่?*
 
     **การประเมินหลัก:**
     - ตรวจว่าผลต่อสถานะแต่ละรายการระบุชื่อช่องทางแบบมีเงื่อนไขเฉพาะที่ใช้กับรายการนั้น

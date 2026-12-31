@@ -19,7 +19,7 @@
 
 <br>
 
-Việc phong tỏa, tịch thu, thu giữ và thu hồi tiền, quỹ cùng các tài sản khác phục vụ [việc khắc phục](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): bảo đảm những gì phải trả cho các chủ thể có cảm nhận bị tổn hại do vi phạm và ngăn tài sản bị chuyển đi hoặc dùng gây thêm tổn hại. Toàn văn nằm trong [Tiểu phần 18-B §3 Tiền, Tài sản và Việc Tịch thu](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Các bảo đảm gồm:
+Việc phong tỏa, tịch thu, thu giữ và thu hồi tiền, quỹ cùng các tài sản khác phục vụ [việc khắc phục](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation): bảo đảm những gì phải trả cho các chủ thể có cảm nhận bị tổn hại do vi phạm và ngăn tài sản bị chuyển đi hoặc dùng gây thêm tổn hại. Toàn văn nằm trong [Tiểu phần 18-B §3 Tiền, Tài sản và Việc Tịch thu](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Các bảo đảm gồm:
 
 - **Phong tỏa và giới hạn:**
   - **Phong tỏa trước và phải có ngày kết thúc:** phong tỏa phải có trước mọi việc tịch thu và không kéo dài quá giới hạn tối đa của cấp vụ việc ([Tiểu phần 18-B §3.1 Phong tỏa](subcore_18.020_special_enforcement_procedure.md#31-freezes)).

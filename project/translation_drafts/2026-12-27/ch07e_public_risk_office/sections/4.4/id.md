@@ -13,5 +13,5 @@
 Informasi kantor berasal dari tiga sumber:
 
 - **Akses sendiri:** kantor dapat memperoleh informasi yang diperlukan untuk tugasnya menurut [Bab Tujuh §6.2 Akses Informasi](core_07.000_independent_bodies.md#62-access-to-information), dari badan publik dan badan mana pun yang risikonya bagi pihak lain sedang dinilai.
-- **Laporan terlindungi:** setiap makhluk berkesadaran boleh melaporkan risiko. Pelapor dilindungi menurut [Pelaporan Terlindungi (Pengungkapan Pelanggaran)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), dan kantor merahasiakan identitasnya kecuali pelapor menyetujui pengungkapan.
+- **Laporan terlindungi:** setiap makhluk berkesadaran boleh melaporkan risiko. Pelapor dilindungi menurut [Pelaporan Terlindungi (Pengungkapan Pelanggaran)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), dan kantor merahasiakan identitasnya kecuali pelapor menyetujui pengungkapan.
 - **Statistik publik:** kantor menggunakan statistik terbitan Kantor Informasi Publik dan boleh mempertanyakan secara terbuka apakah statistik menangkap suatu risiko.

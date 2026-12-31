@@ -43,7 +43,7 @@ Fakta sifat perilaku dicatat sebagai deskriptor terpisah yang dapat ditelusuri. 
 | Penipuan, penyembunyian, pengelakan, pengulangan setelah pemberitahuan, pengabaian sembrono, dukungan struktural, atau penyalahgunaan ketimpangan ketergantungan besar | Masing-masing tetap menjadi fakta perilaku tersendiri. |
 | Kekerasan, paksaan, manipulasi, atau bahaya terhadap kebebasan | Dibekukan sebagai catatan terpisah dan dapat memerlukan perlindungan lebih kuat di slot mana pun. |
 | Kegagalan lalai, disengaja, atau sembrono dalam menangani risiko bagi orang lain | Dibekukan terpisah dan dapat memerlukan perlindungan lebih kuat di slot mana pun. Bahayanya sendiri diukur sebagai [LEQU yang Berisiko](#lequ-at-risk). |
-| [Kekejaman](definitions/harm_and_proportionality.md#defa13-cruelty) (penderitaan terverifikasi sebagai tujuan, atau kerugian tanpa alasan atau merendahkan melampaui yang perlu dan proporsional) | Membekukan fakta perilaku tersendiri. Dapat memerlukan perlindungan lebih kuat dan batas pemulihan yang merendahkan menurut [Bab Dua Belas §3 Pelanggaran, Koreksi, dan Pencegahan](core_12.000_violation_consequences.md#3-violation-correction-and-prevention). |
+| [Kekejaman](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) (penderitaan terverifikasi sebagai tujuan, atau kerugian tanpa alasan atau merendahkan melampaui yang perlu dan proporsional) | Membekukan fakta perilaku tersendiri. Dapat memerlukan perlindungan lebih kuat dan batas pemulihan yang merendahkan menurut [Bab Dua Belas §3 Pelanggaran, Koreksi, dan Pencegahan](core_12.000_violation_consequences.md#3-violation-correction-and-prevention). |
 
 **Tanggung jawab dan atribusi:**
 

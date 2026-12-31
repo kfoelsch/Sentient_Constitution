@@ -26,10 +26,10 @@
 
 - 前文：
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本ファイルが担う柱：
-    - [Participation](definitions/apex_participation_leg.md#participation)：影響を受ける知覚主体は懸念を提起し、認証に異議を申し立てられる。
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：機関が支配しない審議機関が決定し、理由を機関認証記録に公表する。
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：機関は自らの審査者を選ばない。
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness)：審査は定められた期間内に完了する。
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation)：影響を受ける知覚主体は懸念を提起し、認証に異議を申し立てられる。
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：機関が支配しない審議機関が決定し、理由を機関認証記録に公表する。
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：機関は自らの審査者を選ばない。
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：審査は定められた期間内に完了する。
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが資する二つの目的：
     - [Flourishing](core_00.000_preamble.md#flourishing)：知覚主体は認証された機関を信頼できる。
     - [Continuity](core_00.000_preamble.md#continuity)：独立した審査は、取り込まれた機関が共有権力を握ることを防ぐ。

@@ -78,10 +78,10 @@ flowchart TB
 
 ہر مادی طور پر پابند عمل میں چار فعلی طور پر الگ نشستیں ہوتی ہیں۔ باب سوم ان کے مستند معانی فراہم کرتا ہے؛ یہ حصہ کارروائیوں کے درمیان ان کی جگہ بندی اور عدم مطابقت کے قواعد بیان کرتا ہے:
 
-1. **[ابتدائی نشست](definitions/governance_architecture.md#defa-s32-initiating-seat)** — عمل کی درخواست، تجویز، کارروائی یا دعویٰ کرتی ہے، یا کسی اور طریقے سے عمل شروع کرتی ہے۔
-2. **[تصدیق یا اجازت کی نشست](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — حاکم معیار کے مطابق ثبوت اور اختیار کی جانچ کرتی ہے اور عمل کی تصدیق، اجازت، تردید یا اس پر شرائط عائد کرتی ہے۔
-3. **[ریکارڈ کی نشست](definitions/governance_architecture.md#defa-s37-record-seat)** — [عمل کا ریکارڈ](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) درج، ورژن بند، اپنے پاس، محفوظ اور شائع کرتی ہے، جس میں تصدیق یا اجازت کی نشست کا فیصلہ درج ہوتا ہے۔
-4. **[چیلنج کی نشست](definitions/governance_architecture.md#defa-s31-contest-seat)** — چیلنج وصول کرتی اور اس کا جائزہ لیتی ہے، مجاز ہونے پر اصلاح یا حدود کا حکم دیتی ہے، اور اپنے اختیار سے باہر کے مسئلے کو آگے بھیجتی ہے۔
+1. **[ابتدائی نشست](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — عمل کی درخواست، تجویز، کارروائی یا دعویٰ کرتی ہے، یا کسی اور طریقے سے عمل شروع کرتی ہے۔
+2. **[تصدیق یا اجازت کی نشست](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — حاکم معیار کے مطابق ثبوت اور اختیار کی جانچ کرتی ہے اور عمل کی تصدیق، اجازت، تردید یا اس پر شرائط عائد کرتی ہے۔
+3. **[ریکارڈ کی نشست](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — [عمل کا ریکارڈ](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) درج، ورژن بند، اپنے پاس، محفوظ اور شائع کرتی ہے، جس میں تصدیق یا اجازت کی نشست کا فیصلہ درج ہوتا ہے۔
+4. **[چیلنج کی نشست](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — چیلنج وصول کرتی اور اس کا جائزہ لیتی ہے، مجاز ہونے پر اصلاح یا حدود کا حکم دیتی ہے، اور اپنے اختیار سے باہر کے مسئلے کو آگے بھیجتی ہے۔
 
 یہ نشستیں انسانی اور AI نگہبانوں دونوں پر یکساں لاگو ہوتی ہیں۔ اگر کوئی نظام عمل کرے، اس کی منظوری دے، پھر اپنے ہی لاگ کو ثبوت کے طور پر استعمال کرے، تو وہ بیک وقت ابتدائی، تصدیقی اور ریکارڈ کی نشست پر بیٹھا ہے۔ عمل کو خودکار کرنے سے جانچ آزاد نہیں ہو جاتی۔
 

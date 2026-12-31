@@ -7,7 +7,7 @@
 
 ##### 6.1.3 Statistiques à sens unique
 
-Selon la [Règle des statistiques à sens unique](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule), les données peuvent entrer dans les statistiques de toute provenance, sans jamais en ressortir contre quiconque elles décrivent.
+Selon la [Règle des statistiques à sens unique](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule), les données peuvent entrer dans les statistiques de toute provenance, sans jamais en ressortir contre quiconque elles décrivent.
 
 - **Flux des données :**
   - **Entrée :** toute source, y compris les constats de violation, dossiers d'affaires, actes d'exécution et rapports d'incident, peut entrer dans les statistiques, la recherche ou la mesure;

@@ -16,8 +16,8 @@ El castigo por sí solo deja sin reparar al sintiente perjudicado y mantiene la 
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad): los pilares que recoge este capítulo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): quien causó el daño verificado debe repararlo;
-    - [Oportunidad](definitions/apex_timeliness_leg.md#timeliness): reparar y prevenir son prioritarios antes de que el daño se extienda;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): quien causó el daño verificado debe repararlo;
+    - [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): reparar y prevenir son prioritarios antes de que el daño se extienda;
   - [Dos Fines Constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines que sirve este capítulo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): se restituye a los perjudicados cuando sea posible;
     - [Continuidad](core_00.000_preamble.md#continuity): impedir la repetición del daño protege los sistemas compartidos;

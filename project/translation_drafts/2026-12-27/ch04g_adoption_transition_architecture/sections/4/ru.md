@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Первоисточник: [Статья XXXIII-C](core_04.060_rights_part_g.md#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) (*Путь достижения минимального уровня прав, приоритеты и измерение*) и [Статья XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Существующие воплощения, сохранение и исключение для несогласованных вознаграждений*).
-- Читать вместе с: [Реестр перехода при принятии](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
+- Читать вместе с: [Реестр перехода при принятии](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record).
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *Проще говоря: прежде чем исправлять или заменять прежние учреждения и системы, нужно ясно видеть, что существует, кто обладает реальной властью, где крупнейшие пробелы в минимальном уровне прав и где сообщество соприкасается с внешними юрисдикциями.*
 
-**Направление 1** (*Составить карту унаследованной среды*) создает общую исходную карту, опубликованную в [Реестр перехода при принятии](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
+**Направление 1** (*Составить карту унаследованной среды*) создает общую исходную карту, опубликованную в [Реестр перехода при принятии](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record).

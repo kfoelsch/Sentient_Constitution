@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Références en amont : [§11.1](#111-effect-of-an-invalidity-finding) effet du constat.
-- Références en aval : [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation); [Contestabilité](definitions/accountability_and_redress.md#defa-s17-contestability) voies de réparation.
+- Références en aval : [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); [Contestabilité](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) voies de réparation.
 </details>
 
 <br>
@@ -20,5 +20,5 @@
 
 Lors d’un constat d’invalidité, les adoptants doivent publier un plan de réparation limité dans le temps qui :
 - rétablit les protections antérieures applicables ou des protections légales plus strictes
-- préserve les preuves conformément à [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) et les pistes d’audit
+- préserve les preuves conformément à [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) et les pistes d’audit
 - offre des voies de recours contestables proportionnées à l’impact et à la dépendance

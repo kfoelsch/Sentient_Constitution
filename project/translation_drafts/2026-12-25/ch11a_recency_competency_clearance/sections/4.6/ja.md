@@ -18,7 +18,7 @@
   - [第16章 §3.2 技術フォーラムの領域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)（16.000 §3.2）技術フォーラムの認定。
   - **CF-15.440**（*技術専門フォーラム*）。
   - [第6章 §7](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)（6.000 §7）*共通の席*。
-- 併読：[第5章 §3.1 公表義務者](core_05.000_charters.md#31-who-must-publish)（5.000 §3.1）（*事業と同等の形態*）、[領域固有の重要性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)、[副編9-B §3.2 クラス別規模調整](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class)（S9-B §3.2）。
+- 併読：[第5章 §3.1 公表義務者](core_05.000_charters.md#31-who-must-publish)（5.000 §3.1）（*事業と同等の形態*）、[領域固有の重要性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)、[副編9-B §3.2 クラス別規模調整](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class)（S9-B §3.2）。
 </details>
 
 <br>
@@ -27,7 +27,7 @@
 
 **掲載行為の項目。** 公共リスク局が[第XIII-D条](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances)（*実務免許と実務認定*）に必要な危険認定を行った場合、採用文書は各掲載行為の項目を公表する。行為、実務水準、局の認定、軽い措置の評価と不十分な理由（[§4.5 実務免許と実務認定](#45-practice-licenses-and-practice-clearances)の検査）、必要能力、全ての承認経路、発行者、該当する最終発行者、料金、審査日、拒否への異議経路を示す。**第XIII-D条**と[§4.5 実務免許と実務認定](#45-practice-licenses-and-practice-clearances)が適用される。本節は次を加える。
 
-- **二つの実務水準：** 免許は重大または不可逆な害に用い、他者のため免許対象行為を行う運営主体は少なくともクラスLである。認定は現実だが軽い害に用い、それだけではクラスを与えない（[領域固有の重要性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)）。いずれも運営主体のクラスを問わず行為者に付随する。新認定と公表理由によりフォーラムは行為の水準を変更できる。
+- **二つの実務水準：** 免許は重大または不可逆な害に用い、他者のため免許対象行為を行う運営主体は少なくともクラスLである。認定は現実だが軽い害に用い、それだけではクラスを与えない（[領域固有の重要性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)）。いずれも運営主体のクラスを問わず行為者に付随する。新認定と公表理由によりフォーラムは行為の水準を変更できる。
 - **平等な経路：** 試験、実績集、徒弟訓練、同僚検証済み実務、他管轄やフォーラムの免許や認定は、同じ公表基準を満たす場合に等しく数える。
 - **学習者：** 免許や認定を持ち責任を負う監督者の下で行為を行える。
 - **雇用者と受入者：** 掲載行為の実務者を雇用または受け入れる運営主体は、免許や認定を主張した瞬間または初めて行為を行う瞬間に、有効性と範囲を確認し、求めに応じてサービスを受ける者に伝える。可能な限り自動化する。緊急行為を遅らせず、運営主体の設立や運営を妨げない。
@@ -39,7 +39,7 @@
 
 - **必須サービス：** 行為の項目は最終発行者を指定する。指定がないか指定者が行動できない場合、制度フォーラム群がTier Aの受付目標内に暫定発行者を指定する。欠落は記録し是正すべき欠陥である。
 - **市場逼迫の審査：** 他の各掲載行為について制度フォーラム群は公表証拠に基づき選択肢の制限を調べる。掲載時、要件の各審査時、信頼できる申請が制限の可能性を示す時に行う。
-  - **判断要素：** 到達できる独立発行者数、その支配者、待機と料金、拒否、全ての平等経路を受け入れるか。能力があるか容易に得られる者を妨げる、独立発行者が二者未満、または発行者が[第2章 §11.1 市場集中閾値の仕組み（採用者調整可能）](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable)の[市場集中閾値](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold)を超える場合、選択肢は限られる。
+  - **判断要素：** 到達できる独立発行者数、その支配者、待機と料金、拒否、全ての平等経路を受け入れるか。能力があるか容易に得られる者を妨げる、独立発行者が二者未満、または発行者が[第2章 §11.1 市場集中閾値の仕組み（採用者調整可能）](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable)の[市場集中閾値](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold)を超える場合、選択肢は限られる。
   - **申請できる者：** 申請者、サービスを必要とする者、監査者、フォーラム。
   - **結果：** 選択肢が限られる場合、採用文書は最終発行者を指定する。それまではフォーラムが暫定発行者を指定し、後の調査で制限がなくなるまで続く。
 
@@ -47,8 +47,8 @@
 
 - **行動する場合：** 他の発行者が存在しない、到達できない、所定期間に判断しない、または申請受付を拒む場合。実体的な拒否の再審は行わず、異議経路に付す。
 - **判断義務：** 能力不足、現職者や他発行者の保護、独自基準を理由に申請を退けてはならず、全ての平等経路を受け入れる。
-- **適時かつ原価で：** 行為の危険に合う階層の期限内に判断する。全発行者と同様、料金は原価とし払えない者には免除する（§4.5 *保護措置*）。[回避可能な負担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)となる場合はさらに下げる。沈黙は何も付与せず、期限を逃せば制度フォーラム群が別の発行者に判断させる。
-- **独立：** 自身の制度憲章を持つクラスL以上の機関で、四席を担い、実務者、他発行者、受入機関の支配外にある。最終受入機関を兼ねず、互いの[実質的支配線](definitions/governance_architecture.md#defa-s48-material-control-line)に入らない。
+- **適時かつ原価で：** 行為の危険に合う階層の期限内に判断する。全発行者と同様、料金は原価とし払えない者には免除する（§4.5 *保護措置*）。[回避可能な負担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)となる場合はさらに下げる。沈黙は何も付与せず、期限を逃せば制度フォーラム群が別の発行者に判断させる。
+- **独立：** 自身の制度憲章を持つクラスL以上の機関で、四席を担い、実務者、他発行者、受入機関の支配外にある。最終受入機関を兼ねず、互いの[実質的支配線](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)に入らない。
 - **最後の支え：** 他の経路を閉じたり優遇したりせず、他の発行者は続く。
 
 **部分免許。** 部分免許は、全免許や認定を持たずに、掲載された特定行為をセンティエントが行えるようにする。
@@ -57,10 +57,10 @@
 - **要件：** 任意の平等経路で指定行為の必要能力を示す。可能な限り遠隔を含む保持者の監督を適用する。
 - **範囲：** 指定された行為、場所、必要性に限る。緊急事態や不足が終わるか、発行者が理由を示して早期撤回すれば終了する。可能な限りサービスを受ける者に部分免許による行為と伝える。
 - **算入：** 行為と結果を記録し独立検証する。他経路と同じ公表基準で全免許や認定に算入し、本人はいつでも申請できる。
-- **迂回には使えない：** ロックや[暫定保留](definitions/accountability_and_redress.md#defa-s113-interim-hold)で閉じた経路は開かない。恒常的不足を解消する代わりに更新せず、採用文書は不足解消を計画する。
+- **迂回には使えない：** ロックや[暫定保留](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)で閉じた経路は開かない。恒常的不足を解消する代わりに更新せず、採用文書は不足解消を計画する。
 - **緊急行為は待たない：** 緊急時に[§4.5 実務免許と実務認定](#45-practice-licenses-and-practice-clearances)が禁じない行為には部分免許は不要である。その検証済み行為も算入する。
 
-**共同専門実務。** クラスL以上のセンティエントまたは小規模実務が、自らの行為に関する当該クラスの義務を、当該行為の席を担う受入機関の公表済み[制度憲章](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)と[憲章役割図](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)を参照採用して満たす仕組みである。行為が実務免許や認定に掲載されているかは問わない。受入機関は専門団体、協同組合、雇用者、公的登録機関でよい。外科医を雇う病院はその受入機関であり、その憲章と役割図を採用できる。
+**共同専門実務。** クラスL以上のセンティエントまたは小規模実務が、自らの行為に関する当該クラスの義務を、当該行為の席を担う受入機関の公表済み[制度憲章](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)と[憲章役割図](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)を参照採用して満たす仕組みである。行為が実務免許や認定に掲載されているかは問わない。受入機関は専門団体、協同組合、雇用者、公的登録機関でよい。外科医を雇う病院はその受入機関であり、その憲章と役割図を採用できる。
 
 **受入機関の採用：**
 
@@ -73,7 +73,7 @@
 
 **受入機関とフォーラムの役割：**
 
-- **受入機関の席：** 実務の行為について検証・承認、記録、異議の席を、実務者の[実質的支配線](definitions/governance_architecture.md#defa-s48-material-control-line)の外で担う。開始席は実務者が保つ。退会時は行為記録を本人に渡し、記録席を引き継ぐ。[第6章 §7 比例的規模調整と統合受入れ](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)（*共通の席*、*離脱*）のとおりである。
+- **受入機関の席：** 実務の行為について検証・承認、記録、異議の席を、実務者の[実質的支配線](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)の外で担う。開始席は実務者が保つ。退会時は行為記録を本人に渡し、記録席を引き継ぐ。[第6章 §7 比例的規模調整と統合受入れ](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)（*共通の席*、*離脱*）のとおりである。
 - **受入機関自体も対象：** クラスL以上の機関として自身の制度憲章を公表し、主要役職者は形成確認を通り、会員の受入れ、懲戒、除名では外部独立経路を伴う四席を担う（[第6章 §7 比例的規模調整と統合受入れ](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)、*団体自身の行為*）。
 - **基準は受入機関が定めない：** 掲載行為の能力基準は技術フォーラムの認定に由来する。受入機関は認定の発行者にもなれるが基準を作らず、現会員はその部会を支配できない。
 - **技術フォーラムの決定：** 掲載行為の必要能力、実務水準、受入機関が適用する検査は[第16章 §3.2 技術フォーラムの領域](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)と**CF-15.440 §4**（*中核機能*）の下で技術フォーラムが定める。採用範囲内で共有基準は受入機関を拘束し、記録された逸脱によってのみ外れられる（[副編16-A §4 逸脱と変異](subcore_16.010_shared_technical_standards.md#4-departure-and-variance)）。
@@ -90,7 +90,7 @@
 - **最終受入機関：** 採用文書は各掲載行為について公的な最終受入機関を指定、資金提供、公表する。
 - **受入れ：** 承認されたどの経路や発行者でも、当該行為の免許や認定を持つ者を公表条件で受け入れる。
 - **拒否：** [第XIII-A条](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority)（*制度的権限のロックと保留*）の限定された関門が適用される場合のみ拒否できる。能力不足、他の受入機関の保護、認定を超えた独自の能力判断では拒否できない。
-- **会費：** 原価とし、[回避可能な負担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)となる場合は免除または減額する。
+- **会費：** 原価とし、[回避可能な負担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)となる場合は免除または減額する。
 - **席とクラス：** 受入機関は次を満たす。
   - 他の受入機関と同じ規則で同じ席を担う。
   - 自身の制度憲章を持つクラスL以上の機関である。
@@ -100,8 +100,8 @@
 
 **制限、失敗、標本確認：**
 
-- **固定の禁止：** 価格、サービス料金、地域、実務者数を定めてはならない。会費は公表し、担う席の費用に結び付け、排除に用いてはならない（[回避可能な負担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)）。
-- **単一運営ではない：** 同じ受入機関の公表文書を採用する会員は、それだけでは[領域固有の重要性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)上の単一運営とならない。
+- **固定の禁止：** 価格、サービス料金、地域、実務者数を定めてはならない。会費は公表し、担う席の費用に結び付け、排除に用いてはならない（[回避可能な負担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)）。
+- **単一運営ではない：** 同じ受入機関の公表文書を採用する会員は、それだけでは[領域固有の重要性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)上の単一運営とならない。
 - **受入機関の失敗：** 解散、認証喪失、縮小命令の場合、会員は原則九十日の**受入機関交代期間**に、地位の空白なく別機関または直接経路を採用できる。採用文書は理由付きで別期間を公表できる。
 - **標本確認：** [副編9-B §3.2 クラス別規模調整](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class)に基づく受入機関の認証は、同機関が担う席に照らして会員の行為を標本確認する。
 

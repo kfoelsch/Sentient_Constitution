@@ -25,8 +25,8 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): опоры, которые несет этот файл:
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): ослабление защиты решается вне органа, предлагающего изменение или теряющего от него;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): каждое решение публикуется с основаниями и открыто пересмотру;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): ослабление защиты решается вне органа, предлагающего изменение или теряющего от него;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): каждое решение публикуется с основаниями и открыто пересмотру;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели:
     - [Благополучное развитие](core_00.000_preamble.md#flourishing): защиты, на которые полагаются чувствующие существа, не приносятся в жертву за счет более слабой категории;
     - [Непрерывность](core_00.000_preamble.md#continuity): нижний предел сохраняется при смене власти;

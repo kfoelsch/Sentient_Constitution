@@ -11,6 +11,6 @@
 
 - **随类别调整的事项：**章程深度、审查频率和审查独立性根据类别和[重大利害](core_00.000_preamble.md#material-stake)调整。
 
-- **L 类：**若[按分类调整的治理](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)允许，L 类系统或机构的章程可以简短，记录也可较为简化，但仍须涵盖每一项必备内容。
+- **L 类：**若[按分类调整的治理](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)允许，L 类系统或机构的章程可以简短，记录也可较为简化，但仍须涵盖每一项必备内容。
 
 - **审查频率：**系统章程或机构章程不决定自身审查频率；该频率由类别规定。

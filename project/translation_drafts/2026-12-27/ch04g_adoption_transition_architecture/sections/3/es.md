@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Origen: [Artículo XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Gobernanza, continuidad y reajuste de referencia en la transición de adopción*) y [Artículo XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Seres sintientes reconocidos y participación no territorial*).
-- Leer junto con: [Hito de transición de adopción](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- Leer junto con: [Hito de transición de adopción](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

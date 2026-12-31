@@ -25,7 +25,7 @@
 **அடிப்படை:**
 
 - முன்னுரை:
-  - [அரசியலமைப்பு நான்கிணை](core_00.000_preamble.md#constitutional-tetrad): [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability) and [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight), சூழல் நிலையும் மீட்பு முடிவுகளும் பொதுவில் அளவிடப்பட்டுத் தணிக்கை செய்யப்படுவதால்;
+  - [அரசியலமைப்பு நான்கிணை](core_00.000_preamble.md#constitutional-tetrad): [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability) and [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight), சூழல் நிலையும் மீட்பு முடிவுகளும் பொதுவில் அளவிடப்பட்டுத் தணிக்கை செய்யப்படுவதால்;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): [தொடர்ச்சி](core_00.000_preamble.md#continuity) and [செழிப்பு](core_00.000_preamble.md#flourishing), உயிருள்ள அமைப்புகள் மீண்டு மந்தத்தில் உணர்வுள்ள உயிர்களுக்கு மதிப்பான வேலை கிடைப்பதால்;
 - இரண்டாம் அத்தியாயம்:
   - [§4 பாதுகாப்பு](core_02.000_values_principles.md#4-safety-harm-constraint);

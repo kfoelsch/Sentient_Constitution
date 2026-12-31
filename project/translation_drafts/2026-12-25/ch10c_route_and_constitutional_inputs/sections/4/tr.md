@@ -11,6 +11,6 @@
 
 | **Zarar yolu tanımlayıcısı** | **Soru 2’de ölçtüğü** |
 | --- | --- |
-| **Ekolojik ihlal** | LEQU kaybı, ekosistemin zarar sonrası yenilenme yetisi olan [Ekolojik Toparlanma Kapasitesi](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) kaybıyla ağırlıklandırılır. Şiddet yoluyla birikebilir. |
+| **Ekolojik ihlal** | LEQU kaybı, ekosistemin zarar sonrası yenilenme yetisi olan [Ekolojik Toparlanma Kapasitesi](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) kaybıyla ağırlıklandırılır. Şiddet yoluyla birikebilir. |
 | **İhmalkâr davranış** | Görev, öngörülebilirlik ve önlenebilirlik etki koltuğundan ayrı kaydedilir. |
 

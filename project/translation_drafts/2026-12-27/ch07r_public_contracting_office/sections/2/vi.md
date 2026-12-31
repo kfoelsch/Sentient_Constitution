@@ -26,7 +26,7 @@ Khi mỗi cơ quan chi tiêu tự vận hành quy tắc mua sắm, dễ điều 
 
 - Lời nói đầu:
   - [Hai câu hỏi nền tảng](core_00.000_preamble.md#two-fundamental-questions): vì tiền công phải thưởng cho việc giao hàng trung thực và không trả cho chi phí vượt hay lỗi;
-  - [Bộ tứ hiến định](core_00.000_preamble.md#constitutional-tetrad): [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability) và [Giám sát](definitions/apex_oversight_leg.md#oversight), vì mọi điểm thầu, lệnh thay đổi và kết quả chất lượng đều công khai;
+  - [Bộ tứ hiến định](core_00.000_preamble.md#constitutional-tetrad): [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability) và [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight), vì mọi điểm thầu, lệnh thay đổi và kết quả chất lượng đều công khai;
 - Nguyên tắc Chương Hai:
   - [Cấu trúc thị trường](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [Chương Hai §19.1.1 Khuyến khích phải làm gì](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

@@ -10,5 +10,5 @@
 
 Если существенно несоответствующую прежнюю систему или имущество нельзя исправить либо ответственный отказывается сотрудничать:
 
-- **Восстановление:** принимающая сторона направляет его на [Восстановление активов](definitions/reopening_and_review.md#defc-i4-asset-remediation) по [Статья XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Несоответствующее имущество и системы, стимулы добровольной передачи*); и
+- **Восстановление:** принимающая сторона направляет его на [Восстановление активов](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) по [Статья XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Несоответствующее имущество и системы, стимулы добровольной передачи*); и
 - **Злоупотребление:** постоянное антиконституционное использование регулируется [Статья XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Антиконституционное использование имущества и ресурсов*).

@@ -14,17 +14,17 @@
 
 - পূর্বসূত্র:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [বস্তুগতভাবে বাধ্যতামূলক কাজের নথি](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [দায় আরোপযোগ্য কাজ](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [দায়-আরোপের অখণ্ডতা](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [নথির অখণ্ডতা](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [বস্তুগতভাবে বাধ্যতামূলক কাজের নথি](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [দায় আরোপযোগ্য কাজ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [দায়-আরোপের অখণ্ডতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [নথির অখণ্ডতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - পরবর্তী প্রয়োগ: [CS-19.305 §10 পরিদর্শনযোগ্য, দায় আরোপযোগ্য কাজ](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — যৌথ আসনের নিয়ম](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*যন্ত্রে যাচাইযোগ্য মূল ফর্ম, প্রক্রিয়ার সহায়তা করে, দ্বিতীয় সংজ্ঞা নয়*).
 - সঙ্গে পড়ুন: [§5 ভুল আসনে প্রেরণ](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *সহজ ভাষায়: প্রতিটি বস্তুগতভাবে বাধ্যতামূলক কাজের একটি কাজের নথি থাকবে, যাতে বোঝা যায় কী ঘটেছে, প্রতিটি আসনে কে ছিল, কী সিদ্ধান্ত হয়েছে এবং আপত্তি কোথায় পাঠাতে হবে।*
 
-প্রতিটি বস্তুগতভাবে বাধ্যতামূলক কাজের একটি শনাক্তযোগ্য [বস্তুগতভাবে বাধ্যতামূলক কাজের নথি](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) (**কাজের নথি**) থাকতে হবে। কাজের নথি একটি প্রযোজ্য প্রক্রিয়া-নির্দিষ্ট সরকারি নথিতে, অথবা কার্য-আরোপযোগ্য ও অখণ্ডতা-রক্ষাকারী সংযুক্ত সরকারি নথির সেটে থাকতে পারে। বিদ্যমান সরকারি নথি বা সংযুক্ত সেট যদি সব প্রয়োজনীয় উপাদান স্পষ্টভাবে শনাক্ত করে, তাদের লিংক ও সংস্করণ-ইতিহাস সংরক্ষণ করে এবং অনুমোদিত সরকারি নথি-পথে প্রবেশযোগ্য থাকে, তবে আলাদা নকল নথি প্রয়োজন নেই।
+প্রতিটি বস্তুগতভাবে বাধ্যতামূলক কাজের একটি শনাক্তযোগ্য [বস্তুগতভাবে বাধ্যতামূলক কাজের নথি](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) (**কাজের নথি**) থাকতে হবে। কাজের নথি একটি প্রযোজ্য প্রক্রিয়া-নির্দিষ্ট সরকারি নথিতে, অথবা কার্য-আরোপযোগ্য ও অখণ্ডতা-রক্ষাকারী সংযুক্ত সরকারি নথির সেটে থাকতে পারে। বিদ্যমান সরকারি নথি বা সংযুক্ত সেট যদি সব প্রয়োজনীয় উপাদান স্পষ্টভাবে শনাক্ত করে, তাদের লিংক ও সংস্করণ-ইতিহাস সংরক্ষণ করে এবং অনুমোদিত সরকারি নথি-পথে প্রবেশযোগ্য থাকে, তবে আলাদা নকল নথি প্রয়োজন নেই।
 
 কাজের নথি-এ অন্তত নিম্নলিখিত বিষয়গুলো শনাক্ত থাকতে হবে:
 

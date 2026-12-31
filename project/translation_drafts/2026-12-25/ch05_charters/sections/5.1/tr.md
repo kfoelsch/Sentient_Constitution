@@ -23,13 +23,13 @@ Bir Sistem Şartı, etkilenen duyarlı kişilerin ve denetçilerin okuyabileceğ
 
    - **Bir vazgeçme değil:** Bir grubu bu listenin dışında bırakmak onu kapsam dışı bırakmaz. Sözleşmeli Tarafın maddi olarak etkilediği duyarlı bir kişi, belgede adı bulunsun veya bulunmasın her Hak Tabanı korumasını korur ve gerçek güvene karşı gerçek güvenden daha dar bir liste okunur.
 
-6. **Sınıflandırma varsayımları:** Dayanılan sınıf veya sorumlu yönetim düzeyi ve geçerli olduğunda **CS-8.305** (sistem sınıflandırma mekanizması), **8-A** (sistem sınıflandırması) ve **CS-19.305** (kritik sistemlerin sorumlu yönetimi) için [Kiralama İşaretçisi](definitions/systems_institutions_charters.md#defc-s91-charter-pointer).
+6. **Sınıflandırma varsayımları:** Dayanılan sınıf veya sorumlu yönetim düzeyi ve geçerli olduğunda **CS-8.305** (sistem sınıflandırma mekanizması), **8-A** (sistem sınıflandırması) ve **CS-19.305** (kritik sistemlerin sorumlu yönetimi) için [Kiralama İşaretçisi](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer).
 
-7. **[Charter Rol Haritası](definitions/systems_institutions_charters.md#defc-s92-charter-role-map):** the Charter Rol Haritasıveya Charter Rol Haritası olan yayınlanmış belgeye yönelik bir Charter İşaretçisi ([§6](#6-the-charter-role-map-and-standing-record-custody)).
+7. **[Charter Rol Haritası](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map):** the Charter Rol Haritasıveya Charter Rol Haritası olan yayınlanmış belgeye yönelik bir Charter İşaretçisi ([§6](#6-the-charter-role-map-and-standing-record-custody)).
 
 8. **Bağlayıcı paydaş seçimi Şartname İşaretleri:**
 
-   - **Uygulandığında:** etkilenen duyarlı kişiler arasındaki gerçek bir anlaşmazlık, sistem içinde bağlayıcı bir paydaş seçimi gerektirdiğinde. [Def.P2 Bağlayıcı Paydaş Seçimi](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) buna kabul kapsamı diyor.
+   - **Uygulandığında:** etkilenen duyarlı kişiler arasındaki gerçek bir anlaşmazlık, sistem içinde bağlayıcı bir paydaş seçimi gerektirdiğinde. [Def.P2 Bağlayıcı Paydaş Seçimi](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice) buna kabul kapsamı diyor.
 
    - **Neye işaret ediyor:** Yayınlanmış üç kural dizisine canlı Şart İşaretçileri: karar sırası (seçim nasıl yapılır), ağırlıklandırma kuralları (kimin ne kadar söz hakkı vardır) ve haklar-çatışma-kayıt kuralları (haklar çatıştığında kaydın neyi göstermesi gerekir).
 
@@ -55,4 +55,4 @@ Uygulama irtibatına taraf çalışırken ulaşılmalıdır. Sürekli çalışma
 
 - **İşletmeden önce:** Kurum başkaları üzerinde maddi yetki kullanmadan planı hazırlar, A, B veya C sınıfında hazır oluş tespitini bekler. Bildirim ve duruşma sonrası eksik veya makul olmayan plan süresinde düzeltilmelidir, yoksa Subcore 9-E §3.5 uyarınca fesih gerekçesidir. [Subcore 9-E §3.5](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)
 
-13. **Sistem Veri Türleri Kaydı:** Maddi etkili sistem için güncel kayda veya güncel kamusal görünümüne Şart İşaretçisi. Kayıt Subcore 4-A uyarınca bağımsız tutulur ve denetlenebilir. Açıklama ve korunan bilgi CS-4.305 §8.2'ye tabidir. Kamusal görünüm kaydın yerini almaz. [Şart İşaretçisi](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) [Sistem Veri Türleri Kaydı](definitions/system_certification.md#defc-s84-system-data-types-record) [4-A · Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types)
+13. **Sistem Veri Türleri Kaydı:** Maddi etkili sistem için güncel kayda veya güncel kamusal görünümüne Şart İşaretçisi. Kayıt Subcore 4-A uyarınca bağımsız tutulur ve denetlenebilir. Açıklama ve korunan bilgi CS-4.305 §8.2'ye tabidir. Kamusal görünüm kaydın yerini almaz. [Şart İşaretçisi](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) [Sistem Veri Türleri Kaydı](definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record) [4-A · Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types)

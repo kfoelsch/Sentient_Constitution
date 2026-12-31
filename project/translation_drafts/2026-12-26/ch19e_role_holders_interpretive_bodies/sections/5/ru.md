@@ -14,7 +14,7 @@
 - Предшествующее положение:
   - [Глава вторая §17.9 Частные первичные роли](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [Глава вторая §17.7 Раскрытие и самоотвод](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7).
-- См. вместе с: [Глава вторая §11.1 Механизм порога рыночной концентрации (настраиваемый принимающей стороной)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Первичная роль](definitions/governance_architecture.md#defa-s35-primary-role); [Граница существенного контроля](definitions/governance_architecture.md#defa-s48-material-control-line).
+- См. вместе с: [Глава вторая §11.1 Механизм порога рыночной концентрации (настраиваемый принимающей стороной)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Первичная роль](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role); [Граница существенного контроля](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
 </details>
 
 <br>

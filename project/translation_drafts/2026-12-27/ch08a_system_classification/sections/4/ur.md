@@ -19,13 +19,13 @@
   - **نظام کی جماعت سے نکلنے والے فرائض:** [§7 ہر نظامی جماعت کے فرائض](#7-duties-for-each-system-class)؛ [§8 دوبارہ درجہ بندی](#8-reclassification).
 - **اس کے ساتھ پڑھیں:**
   - **تعریفیں:**
-    - [مادی اثر](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [اہمیت](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [درجہ بندی کے مطابق حکمرانی](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [مادی اثر](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [اہمیت](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [درجہ بندی کے مطابق حکمرانی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **نفاذ کی اصطلاحات:**
-      - [خطرہ](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [انحصار](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [مسلسل پھیلنے والی ناکامی](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [وجودی خطرہ](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [نظامی](definitions/capture_and_resistance.md#defc-s103-systemic); [نظامی اہمیت](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [نظام کی درجہ بندی کا ریکارڈ](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [خطرہ](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [انحصار](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [مسلسل پھیلنے والی ناکامی](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [وجودی خطرہ](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [نظامی](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [نظامی اہمیت](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [نظام کی درجہ بندی کا ریکارڈ](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **متعلقہ حصے:**
     - [باب شانزدہم §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*فورم میں اہمیت کی سطحیں A/B/C/L/P — صرف حروف کی مماثلت*).
     - [ذیلی باب 9-A §6 امین کے طور پر درجہ بندی](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS اثر کی جماعت اور Dep-A / Dep-B کی پیروی کرتا ہے؛ جماعت C مشروط ہے).

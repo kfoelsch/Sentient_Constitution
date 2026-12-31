@@ -14,17 +14,17 @@
   - اس آئین کے تحت قاعدے، عمل یا تبدیلی کی صحت؛
   - آئینی عمل مثلاً جائزہ، اشاعت اور نگرانی عملاً کیسے کام کرتے ہیں؛
 - **کم از کم حدود اور اعتراض:**
-  - **باب چہارم** کے حقوق کی کم از کم حد یا دیگر [آئینی قیود](definitions/corpus_and_authority.md#defi12-constitutional-constraint)؛
-  - [اعتراض پذیری](definitions/accountability_and_redress.md#defa-s17-contestability)؛
+  - **باب چہارم** کے حقوق کی کم از کم حد یا دیگر [آئینی قیود](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint)؛
+  - [اعتراض پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)؛
 - **تلافی، ریکارڈ اور طاقت:**
-  - تلافی تک رسائی ([تلافی کا نظام](definitions/accountability_and_redress.md#remedy-system))؛
-  - [ریکارڈ کی سالمیت](definitions/accountability_and_redress.md#defa-s118-record-integrity) یا [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation)؛ یا
-  - آئینی اختیار کی جانب [طاقت کا استعمال](definitions/force_and_coercion.md#defa45-use-of-force) یا [جبر اور ہیرا پھیری](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)۔
+  - تلافی تک رسائی ([تلافی کا نظام](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system))؛
+  - [ریکارڈ کی سالمیت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) یا [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)؛ یا
+  - آئینی اختیار کی جانب [طاقت کا استعمال](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) یا [جبر اور ہیرا پھیری](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation)۔
 
 ایسی صورت میں درج ذیل سب لاگو ہیں۔
 
 - معاملہ آئین مخالف بدعملی کے جائزے کے لیے بھیجا جاتا ہے۔
-- [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation) کے فرائض لاگو ہوتے ہیں۔
+- [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) کے فرائض لاگو ہوتے ہیں۔
 - محفوظ اطلاع کی ضمانتیں لاگو ہوتی ہیں۔
 - مسلسل نقصان روکنے کے لیے جہاں لازم ہو عارضی روک تھام قائم کی جاتی ہے۔
 

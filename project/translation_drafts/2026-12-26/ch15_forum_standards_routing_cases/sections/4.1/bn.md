@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 ইতিমধ্যে অনুমোদিত ব্যবস্থা, প্রতিষ্ঠান বা সিদ্ধান্তের ক্ষেত্রে সাধারণ বিরোধ দুই ধাপে চলে
 
-- প্রথমে আপত্তি ও যথাযথ প্রক্রিয়ার প্রকাশিত [ব্যবস্থায় অংশীজনের অংশগ্রহণ](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) পথ ব্যবহার করে।
+- প্রথমে আপত্তি ও যথাযথ প্রক্রিয়ার প্রকাশিত [ব্যবস্থায় অংশীজনের অংশগ্রহণ](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) পথ ব্যবহার করে।
 - সেই পথের ক্ষেত্রে নিচের কোনোটি হলে অধ্যায়টি **বিভাগ 4** অনুযায়ী প্রধান স্বার্থঝুঁকির উপযুক্ত ফোরামে বিষয় পাঠায়
   - ফল অমীমাংসিত থাকে;
   - পথটি নেই;

@@ -9,7 +9,7 @@
 
 #### 5.6 채택 전환 기록 이의
 
-[채택 전환 기록](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)의 이의는 [심사 사건](definitions/forums_and_routing.md#defa215-review-case)이다. 전체 규칙은 [서브코어 15-B §7 채택 전환 기록 이의](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests)에 있다. 보장은 다음과 같다.
+[채택 전환 기록](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record)의 이의는 [심사 사건](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)이다. 전체 규칙은 [서브코어 15-B §7 채택 전환 기록 이의](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests)에 있다. 보장은 다음과 같다.
 
 - **다툴 수 있는 것.** 영향받은 감각 주체, 기관, 공동체 또는 감독 기구는 관문 결정, 집행 준비 선언, 검증 불가 장부 항목, 한계를 넘은 잠정 권한 또는 확정으로 제시한 잠정 항목을 다툴 수 있다.
 - **독립 심리.** 채택자 자체 지휘선의 사무소, 장부 소유자, 채택 전환 권한 기관 및 다툼 대상 결정을 한 당사자는 심사 자리를 맡지 않는다.

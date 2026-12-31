@@ -19,10 +19,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [利益相关者权重](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) · [O](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) · [M](definitions/collective_choice_and_association.md#stakeholder-weight-a) · [A](definitions/collective_choice_and_association.md#stakeholder-weight-a) · [C](definitions/collective_choice_and_association.md#stakeholder-weight-c)
-- [程序公平](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [可争议性](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [系统俘获](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [利益相关者权重](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-weight-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-weight-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-weight-c)
+- [程序公平](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [可争议性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [系统俘获](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 
@@ -33,8 +33,8 @@
 本条规定参与加权的范围、对加权的限制，以及禁止象征性参与：
 
 - **范围：**本条与**第十-B条**（*治理参与与投票资格*）分层适用。本条加权规则：
-  - **适用于**由[利益相关方权重](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)支配的情形——即在已获授权、适用于**相关系统、机构或有限决策领域**的[治理](definitions/governance_architecture.md#defa-s43-governance)**结构、规则、权力分配与流程之内**，作出实质影响权利的决定；
-  - **不授权**对[基础性宪法选择](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)按影响、依赖或利害关系比例**加权投票**（**第十-B条**（*治理参与与投票资格*）；[**20 §6.1 资格与认定**](core_18.000_governance.md#61-entitlement-and-eligibility)）。
+  - **适用于**由[利益相关方权重](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight)支配的情形——即在已获授权、适用于**相关系统、机构或有限决策领域**的[治理](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance)**结构、规则、权力分配与流程之内**，作出实质影响权利的决定；
+  - **不授权**对[基础性宪法选择](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)按影响、依赖或利害关系比例**加权投票**（**第十-B条**（*治理参与与投票资格*）；[**20 §6.1 资格与认定**](core_18.000_governance.md#61-entitlement-and-eligibility)）。
 - **加权参与限制：**参与加权可以考虑：
   - 影响；
   - 依赖关系；

@@ -25,9 +25,9 @@ Les garanties du Sous-noyau 10-F dépendent de l’ordre des étapes et de ce qu
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers couverts par ce fichier :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : chaque résultat nomme les Registres et règles sur lesquels il repose ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : les examinateurs peuvent inspecter chaque étape, y compris celles faites à la main pendant une panne ;
-    - [Respect des délais](definitions/apex_timeliness_leg.md#timeliness) : les étapes établies sont automatiques et une panne n’arrête pas les délais ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : chaque résultat nomme les Registres et règles sur lesquels il repose ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : les examinateurs peuvent inspecter chaque étape, y compris celles faites à la main pendant une panne ;
+    - [Respect des délais](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : les étapes établies sont automatiques et une panne n’arrête pas les délais ;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : les deux buts servis par ce fichier :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : un être conscient peut voir pourquoi une voie conditionnée est ouverte ou fermée ;
     - [Continuité](core_00.000_preamble.md#continuity) : les décisions suivent la même procédure si la technologie échoue ;

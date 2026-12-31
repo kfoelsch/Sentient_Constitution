@@ -7,11 +7,11 @@
 
 #### 3.4 P वर्ग: ऐच्छिक सनदा आणि त्या कधी आवश्यक होतात
 
-एक प्रणाली चालवणाऱ्या P वर्गातील कार्यरत पक्षाने तिला अनुरूप [प्रणाली सनद](definitions/systems_institutions_charters.md#defc-s911-system-charter), तर एकाहून अधिक किंवा एकही प्रणाली नसल्यास अनुरूप [संस्थात्मक सनद](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) प्रकाशित करावी असे प्रोत्साहन दिले जाते. तो [§5 प्रणाली व संस्थात्मक सनदेत काय सांगावे](#5-what-system-and-institutional-charters-must-state) मधील मजकूरसूची आणि [§6 सनद-भूमिका नकाशा व प्रस्थिति-अभिलेख अभिरक्षा](#6-the-charter-role-map-and-standing-record-custody) मधील आसन नकाशा नमुना म्हणून वापरू शकतो. स्वेच्छेने सनद प्रकाशित केली तरी या अध्यायाच्या प्रक्रियेअंतर्गत कर्तव्य निर्माण होत नाही:
+एक प्रणाली चालवणाऱ्या P वर्गातील कार्यरत पक्षाने तिला अनुरूप [प्रणाली सनद](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter), तर एकाहून अधिक किंवा एकही प्रणाली नसल्यास अनुरूप [संस्थात्मक सनद](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) प्रकाशित करावी असे प्रोत्साहन दिले जाते. तो [§5 प्रणाली व संस्थात्मक सनदेत काय सांगावे](#5-what-system-and-institutional-charters-must-state) मधील मजकूरसूची आणि [§6 सनद-भूमिका नकाशा व प्रस्थिति-अभिलेख अभिरक्षा](#6-the-charter-role-map-and-standing-record-custody) मधील आसन नकाशा नमुना म्हणून वापरू शकतो. स्वेच्छेने सनद प्रकाशित केली तरी या अध्यायाच्या प्रक्रियेअंतर्गत कर्तव्य निर्माण होत नाही:
 
 - देय तारीख नाही([§3.5 प्रणाली सनद किंवा संस्थात्मक सनद कधी देय आहे](#35-when-a-system-charter-or-institutional-charter-is-due));
 - गठन-तपासणी नाही([§7 पदधारकांची प्रस्थिति व अस्सलपणा: गठन-तपासणी](#7-formation-check-office-holder-standing-and-authenticity));
-- [सनद-भूमिका नकाशा](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) आवश्यक नाही([§6 सनद-भूमिका नकाशा व प्रस्थिति-अभिलेख अभिरक्षा](#6-the-charter-role-map-and-standing-record-custody)), तरी तो ऐच्छिक सनदेसोबत ठेवू शकतो किंवा स्वतंत्र प्रकाशित करू शकतो;
+- [सनद-भूमिका नकाशा](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) आवश्यक नाही([§6 सनद-भूमिका नकाशा व प्रस्थिति-अभिलेख अभिरक्षा](#6-the-charter-role-map-and-standing-record-custody)), तरी तो ऐच्छिक सनदेसोबत ठेवू शकतो किंवा स्वतंत्र प्रकाशित करू शकतो;
 - दुरुस्ती किंवा परीक्षण चक्र आवश्यक नाही([§9 दुरुस्ती, परीक्षण व व्याप्ती-विसंगती](#9-amendment-review-and-scope-misalignment)).
 
 खालीलपैकी एक घटना घडल्यास प्रकाशन ऐच्छिक राहत नाही:

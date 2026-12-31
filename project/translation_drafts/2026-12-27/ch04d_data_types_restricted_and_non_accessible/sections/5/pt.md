@@ -13,12 +13,12 @@
 **Acesso:** restrito por padrão ([Subcore 4-A §4 Faixas de acesso](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 Classificações de dados](subcore_04.010_data_types.md#7-data-classifications)).
 
 **Fundamentos de privacidade:**
-- [Privacidade (informacional)](definitions/privacy_and_information.md#defc22-privacy-informational) — informações pessoais e de imagem
-- [Proteção de dados de identidade](definitions/privacy_and_information.md#defc21-identity-data-protection) — inferências ligadas à identidade
-- [Interface de imagem e representação documental](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) e [Artigo IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Autopropriedade da imagem e reputação*) — imagem e voz
+- [Privacidade (informacional)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — informações pessoais e de imagem
+- [Proteção de dados de identidade](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — inferências ligadas à identidade
+- [Interface de imagem e representação documental](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) e [Artigo IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Autopropriedade da imagem e reputação*) — imagem e voz
 - [Artigo VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Autopropriedade do corpo*) — registros de saúde, biométricos e ligados ao substrato
 - [Artigo IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Direitos sobre dados experienciais e derivados*) — dados próprios derivados de interações
-- [Limite de vigilância](definitions/privacy_and_information.md#defc24-surveillance-boundary) — registro, monitoramento e rastreamento de atividades de sencientes
+- [Limite de vigilância](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — registro, monitoramento e rastreamento de atividades de sencientes
 
 **Definição:** informação sobre um senciente identificado ou razoavelmente identificável, inclusive falecido, e informação que possa ser razoavelmente vinculada a ele isoladamente ou com outras informações razoavelmente disponíveis. Inclui informação pessoal, relacional, comportamental, de saúde, financeira, de identidade, atribuição e participação, e inferências sobre um senciente. Pseudônimo, remoção do nome, publicação anterior ou mudança de titular não encerram o tratamento de tipo I enquanto a reidentificação for razoavelmente possível. Material de identidade e verificação, como credenciais, chaves, assinaturas e identificadores, é **também tipo K** quando desempenha função de identificação ou autenticação ([§6 Tipo K](#6-type-k-key--identity-and-verification-data)). Inclui
 

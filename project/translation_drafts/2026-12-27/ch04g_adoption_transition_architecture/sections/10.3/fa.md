@@ -12,5 +12,5 @@
 
 - ورودی‌ها و تأییدهای موقت نهایی یا جایگزین شوند؛
 - اختیارات موقت پایان یابند؛
-- [منشور پذیرش](definitions/adoption_and_transition.md#defc-i1-adoption-charter) منتشر شود؛ و
-- [سابقه گذار پذیرش](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) با تاریخچه کامل بایگانی شود.
+- [منشور پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) منتشر شود؛ و
+- [سابقه گذار پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) با تاریخچه کامل بایگانی شود.

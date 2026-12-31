@@ -13,7 +13,7 @@
 - Kaynaklar: İlkeler, Bölüm 2 · [§3 Temel amaç: esenlik](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) · [§4 Güvenlik](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 Hakikat](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12 Anayasal Çatışma Çözümü](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§17 Emanet Disiplini Altında Yönetişim](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 </details>
 
-<strong><span style="color: #2563eb;">Tanımlar:</span></strong> [Çevresel Önkoşullar](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+<strong><span style="color: #2563eb;">Tanımlar:</span></strong> [Çevresel Önkoşullar](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 
 *Madde I gezegeni önceleyen Hak Tabanıdır. Her duyumsayan için gelişme ve süreklilik mümkün kalsın diye Dünya’nın yaşam destek sistemleri korunmalıdır.*
 
@@ -29,4 +29,4 @@ Meşru izleme [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad)
 - **Hesap verebilirlik:** çevresel zarardan sorumlu olanlar maddi hasar ve çareden kaçınma çabaları için yanıt vermelidir.
 - **Zamanındalık:** saptama ve çarede.
 
-Üçüncü Bölüm bu koşulları [Çevresel Önkoşullar](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) altında tanımlar. Tanım durumla ilgiliyse izlenebilir kayıtlar, bağımsız doğrulama, istikrarlı tanımlar ve kaçınmanın önlenmesi için 3-A–3-C alt çekirdekleri de uygulanır.
+Üçüncü Bölüm bu koşulları [Çevresel Önkoşullar](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) altında tanımlar. Tanım durumla ilgiliyse izlenebilir kayıtlar, bağımsız doğrulama, istikrarlı tanımlar ve kaçınmanın önlenmesi için 3-A–3-C alt çekirdekleri de uygulanır.

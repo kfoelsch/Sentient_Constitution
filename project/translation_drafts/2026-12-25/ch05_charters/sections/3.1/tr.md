@@ -7,11 +7,11 @@
 
 #### 3.1 Kimin yayınlaması gerekir
 
-L Sınıfı veya daha yüksek bir Sistem, bir [Sistem Şartı](definitions/systems_institutions_charters.md#defc-s911-system-charter). L Sınıfı veya üzeri bir Kurum, çalıştırdığı Sistemlere uygun olanı yayınlamalı ve sürdürmelidir:
+L Sınıfı veya daha yüksek bir Sistem, bir [Sistem Şartı](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter). L Sınıfı veya üzeri bir Kurum, çalıştırdığı Sistemlere uygun olanı yayınlamalı ve sürdürmelidir:
 
 | Kurumun işlettiği, yönettiği veya maddi olarak kontrol ettiği şeyler | Ne yayınlıyor |
 | --- | --- |
-| Sistem Şartnamesine ihtiyaç duyan tam olarak tek bir Sistem | Bu Sistem Şartı ve ikinci bir belge yok. Kurumu kahya olarak adlandırır ve kurum olarak görev yapar. [Kurumsal Tüzük](definitions/systems_institutions_charters.md#defc-s96-institutional-charter): bir belge her ikisini de kapsar. |
+| Sistem Şartnamesine ihtiyaç duyan tam olarak tek bir Sistem | Bu Sistem Şartı ve ikinci bir belge yok. Kurumu kahya olarak adlandırır ve kurum olarak görev yapar. [Kurumsal Tüzük](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter): bir belge her ikisini de kapsar. |
 | Birden fazla böyle Sistem | Bir Kurumsal Şart. Bu Sistemler için yürürlükte olan tüm Sistem Şartlarını içerir ve Kurumun bu belirli Sistemleri neden çalıştırdığını belirtir ([§5 Sistem ve Kurumsal Şartlarda Hangi Şartların Belirtilmesi Gerekiyor?](#5-what-system-and-institutional-charters-must-state)). |
 | Böyle bir Sistem Yok | Kurumun kendi maddelerini belirten bir Kurumsal Şart [§5 Sistem ve Kurumsal Şartlarda Hangi Şartların Belirtilmesi Gerekiyor?](#5-what-system-and-institutional-charters-must-state) ve eklenecek Sistem Şartları yoktur. |
 

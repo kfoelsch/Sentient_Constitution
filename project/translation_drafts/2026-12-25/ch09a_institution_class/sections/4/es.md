@@ -41,7 +41,7 @@ Cada pasada de certificación evalúa estos ocho elementos conforme a [Subnúcle
    - Se aplica la [Restricción de coherencia temporal del Subnúcleo 8-B §4.3](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint). Las métricas inmediatas, el cumplimiento local y la eficiencia a corto plazo no bastan cuando quedan sin abordar daños previsibles a medio o largo plazo a la Seguridad, la Verdad o el bienestar. Una estructura que paga por resultados a corto plazo a ese coste constituye un hallazgo.
    - Los deberes institucionales de integridad de incentivos permanecen en **CI-4.215** (*Custodia de recursos e integridad de incentivos*) y se citan sin repetirlos.
 5. **Mapa de cargos y custodia:**
-   - El [Mapa de cargos de la Carta](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) identifica cargos que existen, están ocupados o sustituidos según lo previsto y son [independientes](definitions/governance_architecture.md#independence) de la institución para todo Registro de Certificación Institucional cuyo objeto sea esa institución.
+   - El [Mapa de cargos de la Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) identifica cargos que existen, están ocupados o sustituidos según lo previsto y son [independientes](definitions/subcore_03.accountability_governance_architecture.md#independence) de la institución para todo Registro de Certificación Institucional cuyo objeto sea esa institución.
    - La vía independiente puede utilizarse en la práctica.
    - Una plaza sin asignar, un cargo inactivo o un custodio de registros dentro de la propia línea de la institución constituye un hallazgo.
 6. **Vigencia de cada certificación de sistema citada:**
@@ -54,7 +54,7 @@ Cada pasada de certificación evalúa estos ocho elementos conforme a [Subnúcle
        - quién dirige realmente al titular;
        - por qué se remunera y asciende al titular;
        - qué ha hecho el titular de manera verificable en la función; y
-       - si alguien, incluido el titular, que realizó una [denuncia protegida](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) o rechazó una instrucción ilícita o inconstitucional ([Capítulo Dos §16.5 Deber de resistir](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) fue penalizado por ello.
+       - si alguien, incluido el titular, que realizó una [denuncia protegida](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) o rechazó una instrucción ilícita o inconstitucional ([Capítulo Dos §16.5 Deber de resistir](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) fue penalizado por ello.
      - El personal que no ocupa un cargo cubierto no se comprueba individualmente. Lo cubre la comprobación de salvaguardas del personal ([Capítulo Cinco §7.6 Comprobación de salvaguardas del personal](core_05.000_charters.md#76-staff-safeguards-check)), que los foros contrastan igualmente con el funcionamiento observado. Se pregunta si:
        - las reglas de nombramiento, remuneración, promoción y destitución de la institución no recompensan actuar contra su propósito declarado;
        - existe una vía de denuncia protegida y no se ha penalizado a ningún miembro del personal que la usó o rechazó una instrucción ilícita o inconstitucional; y

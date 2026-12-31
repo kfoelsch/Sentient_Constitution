@@ -9,7 +9,7 @@
 
 #### 1.1 Qui est certifié
 
-Une institution de classe L ou supérieure relève du présent chapitre ; sa classe est déterminée selon [§3.1 Classe institutionnelle](#31-institution-class). Cela comprend une institution qui n’exploite aucun système : elle n’a aucun dossier de certification de système à citer et sa classe dépend de son propre impact. Le **portefeuille** d’une institution est l’ensemble des systèmes qu’elle exploite, administre de manière responsable ou contrôle matériellement ([Portefeuille](definitions/efficiency_capacity_dependency.md#defc-i33-portfolio)).
+Une institution de classe L ou supérieure relève du présent chapitre ; sa classe est déterminée selon [§3.1 Classe institutionnelle](#31-institution-class). Cela comprend une institution qui n’exploite aucun système : elle n’a aucun dossier de certification de système à citer et sa classe dépend de son propre impact. Le **portefeuille** d’une institution est l’ensemble des systèmes qu’elle exploite, administre de manière responsable ou contrôle matériellement ([Portefeuille](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i33-portfolio)).
 
 - **Par classe :**
   - **Classes A, B, C et L :** le processus s’applique, modulé selon la classe conformément à [§3.2 Modulation par classe](#32-scaling-by-class).

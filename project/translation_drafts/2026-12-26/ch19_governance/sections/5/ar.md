@@ -15,21 +15,21 @@
   - [5.1](#51-stewardship-direction)،
   - [5.2](#52-ecosystem-value-orientation)، و
   - [5.3](#53-public-institutions-supporting-stewardship)؛ التعريفات المرجعية لمتطلبات الرعاية في
-  - [*Strategic Stewardship Obligation*](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)،
-  - [*Review and Correction Duty*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)،
-  - [*Burden-Reduction Duty*](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)، و
-  - [*Stewardship Failure*](definitions/stewardship_and_trust.md#defc37-stewardship-failure)، وتقرأ عبر
-  - [**Def.C3** stewardship compound cluster](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)، بما فيها الإحالات إلى
+  - [*Strategic Stewardship Obligation*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)،
+  - [*Review and Correction Duty*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)،
+  - [*Burden-Reduction Duty*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)، و
+  - [*Stewardship Failure*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)، وتقرأ عبر
+  - [**Def.C3** stewardship compound cluster](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)، بما فيها الإحالات إلى
   - [Chapter Two §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) وإلى (
-  - [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)؛
-  - [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)؛
-  - [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) حيث ينطبق.
+  - [*Avoidable Burden*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)؛
+  - [*Productive Capacity*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)؛
+  - [*Constitutional Efficiency*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) حيث ينطبق.
 - يُقرأ مع:
   - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) أرضية الحقوق؛
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) من أجل
-  - [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)،
-  - [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)،
-  - [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)، وتعريفات واجب الرعاية المسماة في النص.
+  - [*Productive Capacity*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)،
+  - [*Constitutional Efficiency*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)،
+  - [*Avoidable Burden*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)، وتعريفات واجب الرعاية المسماة في النص.
 </details>
 
 <br>
@@ -42,9 +42,9 @@
 
 تسري هذه المواءمة عبر الزمن ومستويات التصنيف والحدود الاتحادية، **ضمن نطاق وضع القواعد المأذون به** وفق القسم 3 من هذا الفصل.
 
-ترد متطلبات الرعاية لهذا القسم في **الفصل الثالث** بالعناوين التالية، وهي ملزمة للرعاة هنا ضمن النطاق المأذون. ويُقرأ **التزام الرعاية الاستراتيجية** و**إخفاق الرعاية** معًا عبر مجموعة [Stewardship, Governance Discipline, and Shared-System Capacity](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity).
+ترد متطلبات الرعاية لهذا القسم في **الفصل الثالث** بالعناوين التالية، وهي ملزمة للرعاة هنا ضمن النطاق المأذون. ويُقرأ **التزام الرعاية الاستراتيجية** و**إخفاق الرعاية** معًا عبر مجموعة [Stewardship, Governance Discipline, and Shared-System Capacity](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity).
 
-- [**Strategic Stewardship Obligation**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-- [**Review and Correction Duty**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-- [**Burden-Reduction Duty**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
-- [**Stewardship Failure**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [**Strategic Stewardship Obligation**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**Review and Correction Duty**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**Burden-Reduction Duty**](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**Stewardship Failure**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)

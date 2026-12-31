@@ -26,7 +26,7 @@
 
 Tres capítulos forman una sola cadena:
 
-- establece qué afirma hacer una Parte constituida y quién puede ocupar cada puesto cuando actúa ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- establece qué afirma hacer una Parte constituida y quién puede ocupar cada puesto cuando actúa ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - establece cómo deben mantenerse separados esos puestos ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - certifica un sistema y, por separado, una institución, cada uno como acto vinculante que utiliza los puestos. Devuelve sus hallazgos a la Carta de Sistema o Institucional. ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

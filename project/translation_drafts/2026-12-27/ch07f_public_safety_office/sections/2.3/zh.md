@@ -15,8 +15,8 @@
 - 序言：
   - [两个根本问题](core_00.000_preamble.md#two-fundamental-questions)：揭示或降低他人风险得不到回报，而让他人承担未接受的风险却有利可图时，系统即告失败；
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)：
-    - [监督](definitions/apex_oversight_leg.md#oversight)：伤害由造成伤害的机构之外统计；
-    - [参与](definitions/apex_participation_leg.md#participation)：任何有感知主体均可报告危险并查看数字所示；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：伤害由造成伤害的机构之外统计；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：任何有感知主体均可报告危险并查看数字所示；
   - [宪法两项目标](core_00.000_preamble.md#two-constitutional-aims)：因伤害在尚可预防时被发现，故为[连续性](core_00.000_preamble.md#continuity)；因声称的危险在用于限制任何人之前须与实际情况核对，故为[繁荣](core_00.000_preamble.md#flourishing)；
 - 第二章（*价值与原则*）原则：
   - [§4.1 应对风险](core_02.000_values_principles.md#41-engaging-risk)；

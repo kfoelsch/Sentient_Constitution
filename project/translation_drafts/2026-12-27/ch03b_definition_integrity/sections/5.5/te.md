@@ -10,7 +10,7 @@
 
 *సరళంగా చెప్పాలంటే, నిర్ధారణ ప్రొఫైల్ మార్గనిర్దేశం, ఆడిట్ కోసం ఐచ్ఛిక లేబుల్. నిర్వచనం నెరవేరిందా, ఉల్లంఘన ఉందా, ఎంత తీవ్రమో, తరువాత ఏమి జరుగుతుందో అది ఎప్పుడూ నిర్ణయించదు.*
 
-గణనీయమైన అననుగుణత నిర్ధారణకు [Non-Compliance Finding Profile](definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) జతచేయవచ్చు. ఆ ప్రొఫైల్ దిశానిర్దేశం, మార్గనిర్దేశ మెటాడేటా మాత్రమే. అది
+గణనీయమైన అననుగుణత నిర్ధారణకు [Non-Compliance Finding Profile](definitions/subcore_03.accountability_forums_and_routing.md#defa213-non-compliance-finding-profile) జతచేయవచ్చు. ఆ ప్రొఫైల్ దిశానిర్దేశం, మార్గనిర్దేశ మెటాడేటా మాత్రమే. అది
 
 - వైఫల్యాన్ని ఉత్తమంగా వివరించే [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) భాగాన్ని, [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) దిశను పేర్కొనవచ్చు. ఉదాహరణకు పర్యవేక్షణ, భాగస్వామ్యం లేదా జవాబుదారీతనాన్ని శ్రేయోభివృద్ధి లేదా కొనసాగింపుతో కలపవచ్చు;
 - మూల నిర్వచనం నెరవేరిందా అనే విషయాన్ని మార్చదు, రెండవ తీర్పు లేబుల్‌ను సృష్టించదు; మరియు

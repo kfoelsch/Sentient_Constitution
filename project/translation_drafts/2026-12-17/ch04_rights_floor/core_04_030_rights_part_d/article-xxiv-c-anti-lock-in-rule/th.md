@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ (O · M · A · C)</span></strong></summary>
 
-- [การผูกมัดเชิงระบบ](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [การพึ่งพา](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [ความสามารถในการกำหนดทางเลือกที่มีความหมาย](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [การผูกมัดเชิงระบบ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [การพึ่งพา](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [ความสามารถในการกำหนดทางเลือกที่มีความหมาย](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -37,4 +37,4 @@
 - การระงับข้อมูลที่จำเป็นอย่างมีนัยสำคัญต่อการเปลี่ยนผ่านในทางปฏิบัติ;
 - การพึ่งพารูปแบบ อินเทอร์เฟซ หรือโปรโตคอลแบบปิด ทั้งที่มีทางเลือกแบบเปิดซึ่งเป็นไปตามข้อกำหนด และผู้อื่นพึ่งพาระบบนั้น โดยไม่มีเหตุผลรองรับตาม **บทบัญญัติ XXIV-D** (*รูปแบบและมาตรฐานแบบเปิด*).
 
-กฎนี้ใช้บังคับเกินกว่าต้นทุนธุรกรรมที่ได้สัดส่วน และใช้บังคับเมื่อมี [การผูกมัดเชิงระบบ](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) (**บทที่สาม**) เข้ามาเกี่ยวข้อง.
+กฎนี้ใช้บังคับเกินกว่าต้นทุนธุรกรรมที่ได้สัดส่วน และใช้บังคับเมื่อมี [การผูกมัดเชิงระบบ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) (**บทที่สาม**) เข้ามาเกี่ยวข้อง.

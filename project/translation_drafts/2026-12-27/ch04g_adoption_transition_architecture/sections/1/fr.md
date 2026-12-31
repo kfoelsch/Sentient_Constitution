@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Source: [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Gouvernance, continuité et redéfinition de la référence de transition d’adoption*).
-- À lire avec: [Transition d’adoption](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- À lire avec: [Transition d’adoption](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 Axe 5: Aligner les nouvelles institutions et les nouveaux systèmes dès le premier jour](#8-push-5-align-new-institutions-and-systems-from-day-one): maintenir les nouvelles institutions et les nouveaux systèmes en conformité dès le départ;
 - **Ce qui garantit la rigueur des efforts:**
   - [§9 Capacités transversales, main-d’œuvre et préparation civique](#9-cross-cutting-capability-workforce-and-civic-readiness): le niveau minimal de formation, de littératie et d’utilisabilité pratique requis avant de déclarer exécutoires les obligations de prestation;
-  - [§10 Étapes vérifiées, voies de sortie et transfert à l’état stable](#10-verified-gates-off-ramps-and-steady-state-handoff): comment les cinq axes alimentent les décisions vérifiées, déclenchent des voies de sortie en cas de blocage et aboutissent à la [Charte d’adoption](definitions/adoption_and_transition.md#defc-i1-adoption-charter);
+  - [§10 Étapes vérifiées, voies de sortie et transfert à l’état stable](#10-verified-gates-off-ramps-and-steady-state-handoff): comment les cinq axes alimentent les décisions vérifiées, déclenchent des voies de sortie en cas de blocage et aboutissent à la [Charte d’adoption](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter);
   - [§11 Registre d’atteinte du socle des droits](#11-rights-floor-attainment-ledger): les règles de chaque registre, dont ce qu’il mesure, sa vérification, l’échec d’un domaine et sa publication; et
   - [§12 Préparation à l’application et protection provisoire](#12-enforcement-readiness-and-interim-protection): comment un socle des droits est déclaré exécutoire et ce qui protège les êtres sensibles jusque-là.

@@ -41,6 +41,6 @@ Un mecanismo de sorteo que ejerza o dé forma material a la **autoridad gobernan
     - captura o
     - distorsión procesal.
 
-**Puesto juvenil en deliberación constitucional:** un organismo sorteado para deliberar una enmienda constitucional o [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) conserva al menos un [Youth Seat](definitions/development_family_care.md#defp34-youth-seat), porque un cambio constitucional obliga más tiempo a los jóvenes. Se cubre mediante sorteo propio entre los seres elegibles, según las mismas reglas publicadas.
+**Puesto juvenil en deliberación constitucional:** un organismo sorteado para deliberar una enmienda constitucional o [Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) conserva al menos un [Youth Seat](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat), porque un cambio constitucional obliga más tiempo a los jóvenes. Se cubre mediante sorteo propio entre los seres elegibles, según las mismas reglas publicadas.
 
 <a id="5-operational-safeguards"></a>

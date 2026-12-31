@@ -24,7 +24,7 @@
 **Kapan pengalihan dimulai:** pengalihan dimulai otomatis menurut aturan jika institusi:
 
 - **Melewatkan tenggat:** tenggat menurut [Bab Dua §15.7 Eskalasi atas Tenggat yang Terlewat](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) berlalu tanpa pekerjaan selesai;
-- **Melebihi kapasitas:** melampaui [ambang kapasitas](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) yang diterbitkan, dan baik cadangannya sendiri maupun staf pinjaman menurut *Bantuan Kantor Cadangan terlebih dahulu* di bawah tidak dapat memulihkan kapasitas tepat waktu;
+- **Melebihi kapasitas:** melampaui [ambang kapasitas](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) yang diterbitkan, dan baik cadangannya sendiri maupun staf pinjaman menurut *Bantuan Kantor Cadangan terlebih dahulu* di bawah tidak dapat memulihkan kapasitas tepat waktu;
 - **Tidak dapat bertindak adil:** pengunduran diri dari perkara, konflik, atau dugaan penguasaan yang kredibel membuat tidak ada orang dalam institusi yang boleh menangani perkara; atau
 - **Berhenti:** dibubarkan, ditangguhkan, atau kehilangan pengadopsinya melalui penarikan atau keluar dari federasi sebelum pekerjaan selesai.
 

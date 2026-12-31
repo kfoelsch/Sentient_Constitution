@@ -22,11 +22,11 @@
   - विषय मार्गीकरण (सोबत वाचन अनिवार्य): [प्रकरण बारा §4.5 विशेष कुलपे](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*आव्हान मार्ग किंवा माहिती क्षेत्र भरून टाकण्यासाठी प्रश्न ३ प्रवेशमार्ग कुलूप मार्गीकरण, फक्त सर्वसाधारण कुलपे*).
   - सोबत वाचा:
     - **माहिती क्षेत्र व अखंडता:**
-      - [माहिती क्षेत्र](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [ज्ञानात्मक अखंडता](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [माहिती क्षेत्र](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [ज्ञानात्मक अखंडता](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **सत्य, पारदर्शकता व व्याख्या:**
-      - [सत्य (संवैधानिक बंधन)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), आणि
-      - [पारदर्शकता](definitions/transparency_and_audit.md#defo17-transparency) in
+      - [सत्य (संवैधानिक बंधन)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), आणि
+      - [पारदर्शकता](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) in
       - **तिसरे प्रकरण**.
 - **हक्क व अंमलबजावणी संदर्भ:**
   - हक्क व पडताळणी: **चौथ्या प्रकरणातील** [अनुच्छेद XI-B: सामान्य अभिव्यक्ती](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) व [अनुच्छेद XVIII: लेखापरीक्षण, पारदर्शकता व स्वतंत्र पडताळणी](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification). हे दर्जा समीक्षा न हलवता अधिकार किमान पातळी व पडताळणीची शिस्त देतात.
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
 
-- [ज्ञानात्मक अखंडता](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [माहिती क्षेत्र](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [सत्य (संवैधानिक बंधन)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [पारदर्शकता](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [ज्ञानात्मक अखंडता](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [माहिती क्षेत्र](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [सत्य (संवैधानिक बंधन)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [पारदर्शकता](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 पुढीलपैकी एक महत्त्वपूर्ण परिणाम असेल तेव्हाच वर्तन व्याप्तीत येते.
 
 - **अखंडता व स्पष्टता:**
-  - [**ज्ञानात्मक अखंडता**](definitions/truth_and_publication.md#defo21-epistemic-integrity) किंवा [**सत्य**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) यांच्या अटींचा ऱ्हास करणे.
+  - [**ज्ञानात्मक अखंडता**](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) किंवा [**सत्य**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) यांच्या अटींचा ऱ्हास करणे.
   - निर्णयासाठी महत्त्वाची स्पष्टता प्रमाण किंवा अस्पष्टतेखाली दडपणे.
 - **आव्हान व दुरुस्ती:**
   - लोकसंख्येच्या प्रमाणावर महत्त्वपूर्ण दाव्यांना प्रत्यक्ष आव्हान देणे निष्फळ करणे.
@@ -83,7 +83,7 @@
 - **कचरा, भरणे व पर्याय:**
   - मानवी संयमन, तथ्यतपासणी किंवा लेखापरीक्षण क्षमता संपवण्यासाठी रचलेले कृत्रिम संभाषण किंवा कचरा.
   - शासन सूचना, संवैधानिक प्रकाशन किंवा अधिकार किमान पातळीच्या संप्रेषणाच्या वाहिन्या भरून टाकणे.
-  - निर्णयासाठी महत्त्वाच्या स्पष्टतेऐवजी प्रमाण, मांडणी किंवा लक्ष वेधणे वापरून [**पारदर्शकता**](definitions/transparency_and_audit.md#defo17-transparency) कर्तव्ये महत्त्वपूर्णरीत्या निष्फळ करणे.
+  - निर्णयासाठी महत्त्वाच्या स्पष्टतेऐवजी प्रमाण, मांडणी किंवा लक्ष वेधणे वापरून [**पारदर्शकता**](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) कर्तव्ये महत्त्वपूर्णरीत्या निष्फळ करणे.
 
 **अपवाद.** हा उपविभाग पुढील बाबींना माहिती क्षेत्र भरून टाकणे **मानत नाही**.
 

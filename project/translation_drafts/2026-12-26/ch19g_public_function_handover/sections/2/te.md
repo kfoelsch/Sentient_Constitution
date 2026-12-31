@@ -25,9 +25,9 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): సంస్థ చేయలేకపోయినా విధి కొనసాగుతుంది,
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): అసలు సంస్థ బదిలీకి చెల్లించి జవాబిస్తుంది,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ఏ పక్షమూ స్వీకర్తను ఎంచుకోదు, స్వీకర్త ఆదేశాలు తీసుకోరు,
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): సంస్థ చేయలేకపోయినా విధి కొనసాగుతుంది,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): అసలు సంస్థ బదిలీకి చెల్లించి జవాబిస్తుంది,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ఏ పక్షమూ స్వీకర్తను ఎంచుకోదు, స్వీకర్త ఆదేశాలు తీసుకోరు,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), సంస్థలు విఫలమైనా ప్రజా విధులు కొనసాగుతాయి,
 - అధ్యాయం రెండు సూత్రాలు:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate),

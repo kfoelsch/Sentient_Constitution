@@ -14,7 +14,7 @@
 - حق إنشاء المؤسسات والمشروعات وتشغيلها وشروط الإذن والانتظار والترخيص في XIII.
 - تحترم بروتوكولات التعاون الحدود الواردة في VI–X.
 - تتناول VII-E الخدمات الجنسية التجارية الرضائية للبالغين والاستغلال الجنسي ضمن ملكية الذات.
-- [المجتمع الدستوري](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [عدم الفرض (التفاعل التعاوني)](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [العدالة التصالحية](definitions/accountability_and_redress.md#defa-s122-restorative-justice)
+- [المجتمع الدستوري](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [عدم الفرض (التفاعل التعاوني)](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [العدالة التصالحية](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice)
 </details>
 
 <details>
@@ -27,9 +27,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [المجتمع الدستوري](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [O](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [M](definitions/community_and_fairness.md#constitutional-community-a) · [A](definitions/community_and_fairness.md#constitutional-community-a) · [C](definitions/community_and_fairness.md#constitutional-community-c)
-- [عدم الفرض (التفاعل التعاوني)](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [O](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [M](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [A](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [C](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-c)
-- [العدالة التصالحية](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
+- [المجتمع الدستوري](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [M](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-c)
+- [عدم الفرض (التفاعل التعاوني)](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [M](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-c)
+- [العدالة التصالحية](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-c)
 </details>
 
 <br>

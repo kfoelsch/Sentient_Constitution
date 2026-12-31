@@ -13,7 +13,7 @@
 
 ফোরাম মামলা রেকর্ড এমন স্থানে রাখা হয় যেখানে প্রয়োজনীয় সচেতন সত্তারা পৌঁছাতে পারে এবং একটি ব্যর্থতায় সেগুলো মুছে যায় না।
 
-- ফোরাম মামলা রেকর্ডের প্রকাশ্য অংশ [সাংবিধানিক গ্রন্থাগার](definitions/forums_and_routing.md#defa22-constitutional-library)-এ রাখা হয়। সীমিত অংশ সম্পূর্ণভাবে [সাংবিধানিক আর্কাইভ](definitions/forums_and_routing.md#defa21-constitutional-archive)-এ থাকে এবং প্রতিটি সিল করা উপাদান গ্রন্থাগারে চিহ্ন রাখে।
+- ফোরাম মামলা রেকর্ডের প্রকাশ্য অংশ [সাংবিধানিক গ্রন্থাগার](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library)-এ রাখা হয়। সীমিত অংশ সম্পূর্ণভাবে [সাংবিধানিক আর্কাইভ](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive)-এ থাকে এবং প্রতিটি সিল করা উপাদান গ্রন্থাগারে চিহ্ন রাখে।
 - এন্ট্রি তৈরি করা ফোরাম থেকে স্বাধীন তত্ত্বাবধায়ক গ্রন্থাগার ও আর্কাইভ রাখেন।
 - বিষয় বন্ধ হলে প্রতিটি অরুটিন এন্ট্রির ভৌত ব্যাকআপ ফোরামের নিজস্ব ব্যবস্থা থেকে পৃথক ও অফলাইনে রাখা হয়। নিয়মিত এন্ট্রিতে তা লাগে না, সন্দেহ হলে অরুটিন ধরা হয়।
-- [অপরিহার্য রেকর্ড](definitions/forums_and_routing.md#defa24-essential-record) অন্তত তিনটি পৃথক অঞ্চলের স্থানে ভৌত ব্যাকআপ রাখে। 5 বা তার ওপরের ঘরের অবস্থান রেকর্ড অপরিহার্য রেকর্ড ([উপমূলপাঠ 10-B §8.5 ভৌত ব্যাকআপ ও সনদিত অনুলিপি](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies))।
+- [অপরিহার্য রেকর্ড](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) অন্তত তিনটি পৃথক অঞ্চলের স্থানে ভৌত ব্যাকআপ রাখে। 5 বা তার ওপরের ঘরের অবস্থান রেকর্ড অপরিহার্য রেকর্ড ([উপমূলপাঠ 10-B §8.5 ভৌত ব্যাকআপ ও সনদিত অনুলিপি](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies))।

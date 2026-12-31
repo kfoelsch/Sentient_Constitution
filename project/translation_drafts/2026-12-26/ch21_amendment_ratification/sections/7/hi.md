@@ -11,18 +11,18 @@
 <summary><strong><span style="color: #2563eb;">संदर्भ-क्रम</span></strong></summary>
 
 - पूर्व संदर्भ: [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) प्रक्रियात्मक परीक्षण 2 प्रस्ताव प्रकाशन की सत्यनिष्ठा.
-- आगामी संदर्भ: [§12](#12-ratification-and-adoption) दस्तावेज़ और अभिरक्षा अपेक्षाएँ; के तहत संगति की आवश्यकताएँ अध्याय तीन की परिभाषा [*पाठ-संग्रह*](definitions/corpus_and_authority.md#defi13-corpus).
+- आगामी संदर्भ: [§12](#12-ratification-and-adoption) दस्तावेज़ और अभिरक्षा अपेक्षाएँ; के तहत संगति की आवश्यकताएँ अध्याय तीन की परिभाषा [*पाठ-संग्रह*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 - साथ पढ़ें:
-  - [अभिलेख की सत्यनिष्ठा](definitions/accountability_and_redress.md#defa-s118-record-integrity) और [श्रेय निर्धारण की सत्यनिष्ठा](definitions/accountability_and_redress.md#defa-s13-attribution-integrity), इस धारा द्वारा लागू सामान्य परीक्षण.
-  - अध्याय तीन (*आधारभूत परिभाषाएँ*) में [*पाठ-संग्रह*](definitions/corpus_and_authority.md#defi13-corpus) की परिभाषा और संस्करण पहचानकर्ताओं के लिए [README.md](README.md)।
-  - [पाठ-संग्रह और प्राधिकार क्रम](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (Def.I1 समूह).
+  - [अभिलेख की सत्यनिष्ठा](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) और [श्रेय निर्धारण की सत्यनिष्ठा](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity), इस धारा द्वारा लागू सामान्य परीक्षण.
+  - अध्याय तीन (*आधारभूत परिभाषाएँ*) में [*पाठ-संग्रह*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) की परिभाषा और संस्करण पहचानकर्ताओं के लिए [README.md](README.md)।
+  - [पाठ-संग्रह और प्राधिकार क्रम](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (Def.I1 समूह).
 </details>
 
 <br>
 
 *सरल शब्दों में: प्रक्रियात्मक परीक्षण 3 अभिरक्षा शृंखला की जाँच है। यदि कोई न बता सके कि कौन सा पाठ प्रामाणिक है, किसने अनुमोदित किया और कब प्रभावी हुआ, तो संशोधन संवैधानिक रूप से बाध्यकारी नहीं है।*
 
-प्रस्तावित संशोधन अवैध है जब तक उसके अभिलेख [अभिलेख की सत्यनिष्ठा](definitions/accountability_and_redress.md#defa-s118-record-integrity) और उसकी प्राधिकार शृंखला [श्रेय निर्धारण की सत्यनिष्ठा](definitions/accountability_and_redress.md#defa-s13-attribution-integrity) को पूरा न करें। संशोधन के लिए
+प्रस्तावित संशोधन अवैध है जब तक उसके अभिलेख [अभिलेख की सत्यनिष्ठा](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) और उसकी प्राधिकार शृंखला [श्रेय निर्धारण की सत्यनिष्ठा](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity) को पूरा न करें। संशोधन के लिए
 
 - **अभिलेख:** अंगीकरण दस्तावेज़, संस्करण पहचानकर्ता, प्रभावी तारीख और संरक्षक शृंखला मौजूद, संगत और विश्वसनीय हैं, जिनकी माप **धारा 12** (*अनुसमर्थन और अंगीकरण*) तथा **पाठ-संग्रह** के अभिरक्षा नियंत्रणों से होती है।
 - **प्राधिकार:** कोई भी जान सकता है कि कौन सा पाठ प्रामाणिक है, किसने किस प्राधिकार से अनुमोदित किया और कब प्रभावी हुआ।

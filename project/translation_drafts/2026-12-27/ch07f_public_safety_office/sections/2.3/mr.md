@@ -15,8 +15,8 @@
 - प्रस्तावना:
   - [दोन मूलभूत प्रश्न](core_00.000_preamble.md#two-fundamental-questions): इतरांचा धोका उघड करणे किंवा कमी करणे याचे बक्षीस मिळत नाही आणि न स्वीकारलेल्या धोक्यात इतरांना टाकणे लाभदायक ठरते तेव्हा व्यवस्था अपयशी ठरते;
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad):
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): हानी करणाऱ्या संस्थांबाहेर तिची मोजणी होते;
-    - [सहभाग](definitions/apex_participation_leg.md#participation): कोणीही धोका नोंदवून आकडे पाहू शकतो;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): हानी करणाऱ्या संस्थांबाहेर तिची मोजणी होते;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): कोणीही धोका नोंदवून आकडे पाहू शकतो;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): [सातत्य](core_00.000_preamble.md#continuity), कारण हानी रोखता येते तेव्हाच ती दिसते, [समृद्धी](core_00.000_preamble.md#flourishing), कारण कोणालाही मर्यादा घालण्यापूर्वी सांगितलेला धोका प्रत्यक्षाशी तपासला जातो;
 - अध्याय दोनची (*मूल्ये आणि तत्त्वे*) तत्त्वे:
   - [§4.1 जोखमीला सामोरे जाणे](core_02.000_values_principles.md#41-engaging-risk);

@@ -10,5 +10,5 @@
 
 గణనీయంగా అననుగుణమైన పాత వ్యవస్థ లేదా ఆస్తిని అనుగుణంగా మార్చలేనప్పుడు, లేదా దాని బాధ్యుడు సహకరించనప్పుడు:
 
-- **సరిదిద్దడం:** స్వీకర్త దానిని [ఆస్తి సరిదిద్దడం](definitions/reopening_and_review.md#defc-i4-asset-remediation) కు [ఆర్టికల్ XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*అననుగుణ ఆస్తులు, వ్యవస్థలు, స్వచ్ఛంద బదిలీ ప్రోత్సాహకాలు*) ప్రకారం మళ్లిస్తాడు; మరియు
+- **సరిదిద్దడం:** స్వీకర్త దానిని [ఆస్తి సరిదిద్దడం](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) కు [ఆర్టికల్ XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*అననుగుణ ఆస్తులు, వ్యవస్థలు, స్వచ్ఛంద బదిలీ ప్రోత్సాహకాలు*) ప్రకారం మళ్లిస్తాడు; మరియు
 - **దుర్వినియోగం:** శాశ్వత రాజ్యాంగ వ్యతిరేక వినియోగం [ఆర్టికల్ XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*ఆస్తులు, వనరుల రాజ్యాంగ వ్యతిరేక వినియోగం*) పరిధిలోనే ఉంటుంది.

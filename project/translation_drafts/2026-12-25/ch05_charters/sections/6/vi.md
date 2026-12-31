@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- Đọc với: [Ranh giới Kiểm soát Thực chất](definitions/governance_architecture.md#defa-s48-material-control-line); [Hồ sơ Tư cách](definitions/standing.md#defa312-standing-record).
+- Đọc với: [Ranh giới Kiểm soát Thực chất](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [Hồ sơ Tư cách](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Bản đồ vai trò điều lệ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [Điều lệ hệ thống](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [Điều lệ tổ chức](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [Bản đồ vai trò điều lệ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [Điều lệ hệ thống](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [Điều lệ tổ chức](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *Nói một cách dễ hiểu: Điều lệ Hệ thống hoặc Điều lệ Thể chế là nơi các ghế được đặt tên. Nó mang theo một danh sách được công bố về những người có thể giữ từng ghế cho các hành vi mà nó đảm trách, vì vậy một bên không thể chọn người kiểm tra của riêng mình. Các quy tắc về những gì được coi là vị trí chỗ ngồi hợp lệ vẫn có trong CHƯƠNG SÁU. Việc giữ an toàn cho các hồ sơ thường trực không phải là một danh sách riêng biệt: đó là cùng một bản đồ.*
 
-Mọi Điều lệ Hệ thống hoặc Điều lệ Tổ chức đều có một [Bản đồ vai trò điều lệ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map): danh sách được công bố của những người nắm giữ từng ghế. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) yêu cầu mọi người áp dụng phải thực hiện các hành động ràng buộc về mặt vật chất và nói những gì họ phải đặt tên. Phần này cho biết Điều lệ Hệ thống hoặc Điều lệ Tổ chức thực hiện điều gì với nó.
+Mọi Điều lệ Hệ thống hoặc Điều lệ Tổ chức đều có một [Bản đồ vai trò điều lệ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map): danh sách được công bố của những người nắm giữ từng ghế. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) yêu cầu mọi người áp dụng phải thực hiện các hành động ràng buộc về mặt vật chất và nói những gì họ phải đặt tên. Phần này cho biết Điều lệ Hệ thống hoặc Điều lệ Tổ chức thực hiện điều gì với nó.

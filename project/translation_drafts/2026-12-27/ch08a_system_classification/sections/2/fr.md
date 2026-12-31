@@ -26,8 +26,8 @@ Si chaque système assumait tous les devoirs dans leur intégralité, les petits
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): les piliers couverts par ce fichier :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability): les devoirs les plus lourds incombent là où une défaillance causerait le plus de dommages;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight): la classe détermine la profondeur de l’examen du système;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability): les devoirs les plus lourds incombent là où une défaillance causerait le plus de dommages;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight): la classe détermine la profondeur de l’examen du système;
   - [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims): les deux objectifs servis par ce fichier:
     - [Épanouissement](core_00.000_preamble.md#flourishing): les êtres sensibles reçoivent le plus de protection là où ils dépendent le plus;
     - [Continuité](core_00.000_preamble.md#continuity): les systèmes partagés essentiels reçoivent les soins les plus soutenus;

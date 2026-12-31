@@ -15,9 +15,9 @@ Toda comprobación posterior, de certificación, condición o foro, pregunta si 
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad):
-    - [Participación](definitions/apex_participation_leg.md#participation): Los afectados pueden leer los límites antes de depender del sistema o institución.
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): Cada función la ocupa un puesto identificado que responde por ella.
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): Quienes revisan comparan lo hecho con lo prometido.
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): Los afectados pueden leer los límites antes de depender del sistema o institución.
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): Cada función la ocupa un puesto identificado que responde por ella.
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): Quienes revisan comparan lo hecho con lo prometido.
   - [Dos Fines Constitucionales](core_00.000_preamble.md#two-constitutional-aims):
     - [Florecimiento](core_00.000_preamble.md#flourishing): Los seres sintientes pueden confiar en sistemas e instituciones que respetan los límites publicados.
     - [Continuidad](core_00.000_preamble.md#continuity): Los límites escritos mantienen dentro de su ámbito al sistema o institución al crecer.

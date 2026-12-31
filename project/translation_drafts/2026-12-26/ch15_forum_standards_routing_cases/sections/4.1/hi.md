@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 पहले से अधिकृत प्रणाली, संस्था या निर्णय क्षेत्र के भीतर साधारण विवाद दो चरणों में जाता है।
 
-- पहले वह चुनौती और उचित प्रक्रिया के लिए प्रकाशित [प्रणाली में हितधारक भागीदारी](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) मार्ग अपनाता है।
+- पहले वह चुनौती और उचित प्रक्रिया के लिए प्रकाशित [प्रणाली में हितधारक भागीदारी](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) मार्ग अपनाता है।
 - निम्न स्थितियों में यह अध्याय **धारा 4** के अनुसार प्राथमिक विषय के अनुरूप मंच को मामला भेजता है।
   - परिणाम अब भी विवादित रहे;
   - मार्ग मौजूद न हो;

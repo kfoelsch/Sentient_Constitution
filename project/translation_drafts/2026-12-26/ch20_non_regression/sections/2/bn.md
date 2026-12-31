@@ -16,8 +16,8 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই অধ্যায় যে স্তম্ভগুলো বহন করে:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): নিশ্চয়তা দুর্বলকারী যেকোনো পরিবর্তন ধরা পড়ে এবং তার যুক্তি দিতে হয়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): প্রতিটি পরিবর্তন সংবিধানের নিশ্চয়তার সঙ্গে তুলনা করা হয়;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): নিশ্চয়তা দুর্বলকারী যেকোনো পরিবর্তন ধরা পড়ে এবং তার যুক্তি দিতে হয়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): প্রতিটি পরিবর্তন সংবিধানের নিশ্চয়তার সঙ্গে তুলনা করা হয়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): উভয় লক্ষ্যই এই অধ্যায় পূরণ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সেন্টিয়েন্টদের নির্ভরশীল সুরক্ষা নীরবে সরানো যায় না;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): সময় ও ক্ষমতার পরিবর্তন পেরিয়ে নিশ্চয়তা টিকে থাকে;

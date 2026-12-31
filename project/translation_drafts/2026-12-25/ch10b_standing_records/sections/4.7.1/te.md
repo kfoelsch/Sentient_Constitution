@@ -9,5 +9,5 @@
 
 ##### 4.7.1 వేదిక కేసు రికార్డు
 
-తెరిచిన వివాదంపై వేదిక స్వంత ఫైల్ [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) లో నిర్వచించిన [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record). అది స్థితి రికార్డు **కాదు**.
+తెరిచిన వివాదంపై వేదిక స్వంత ఫైల్ [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) లో నిర్వచించిన [**forum case record**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record). అది స్థితి రికార్డు **కాదు**.
 

@@ -13,7 +13,7 @@
 - Sebelumnya: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) validitas penguasaan; [Bab Dua Puluh Dua §5.1](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000 §5.1) hierarki internal bagi pengadopsi.
 - Subbagian: [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties).
 - Selanjutnya: [§3](#3-amendment-procedure-requirements) pemberitahuan dan keberlakuan tercatat.
-- Baca bersama: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mekanisme klasifikasi sistem*) dan [Subinti 8-A — Klasifikasi Sistem](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** klasifikasi yang dirujuk dalam §12.1; [Bab Tiga *Korpus*](definitions/corpus_and_authority.md#defi13-corpus).
+- Baca bersama: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mekanisme klasifikasi sistem*) dan [Subinti 8-A — Klasifikasi Sistem](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** klasifikasi yang dirujuk dalam §12.1; [Bab Tiga *Korpus*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 </details>
 
 <br>

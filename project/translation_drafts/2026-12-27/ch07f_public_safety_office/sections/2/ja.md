@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">出典</span></strong></summary>
 
 - 上流：[第二章 §4.1 リスクへの関与](core_02.000_values_principles.md#41-engaging-risk)（2.000 §4.1）。
-- 併読：[一方向統計規則](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)。
+- 併読：[一方向統計規則](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule)。
 
 </details>
 

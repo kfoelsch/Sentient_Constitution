@@ -20,7 +20,7 @@
   - **Bab Empat Belas:**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Himpunan kriteria*).
 - Hilir: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Penetapan slot 7–9 Sumbu Pelanggaran*).
-- Baca bersama: [Ambang Konsentrasi Pasar](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) di **Bab Tiga** untuk landasan definisi yang dirujuk mekanisme **§15.1**.
+- Baca bersama: [Ambang Konsentrasi Pasar](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) di **Bab Tiga** untuk landasan definisi yang dirujuk mekanisme **§15.1**.
 
 </details>
 

@@ -16,9 +16,9 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ అధ్యాయం మోసే స్తంభాలు:
-    - [భాగస్వామ్యం](definitions/apex_participation_leg.md#participation): స్వీకర్త ఏ పాఠ్యానికి కట్టుబడ్డారో అందరూ తెలుసుకోగలరు;
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): స్వీకర్త తాను స్వీకరించిన ఖచ్చితమైన పాఠ్యానికి జవాబుదారీ;
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): స్వీకరించిన పాఠ్యం ప్రచురితమవుతుంది, దీనితో పోల్చవచ్చు;
+    - [భాగస్వామ్యం](definitions/subcore_03.apex_participation_leg.md#participation): స్వీకర్త ఏ పాఠ్యానికి కట్టుబడ్డారో అందరూ తెలుసుకోగలరు;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): స్వీకర్త తాను స్వీకరించిన ఖచ్చితమైన పాఠ్యానికి జవాబుదారీ;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): స్వీకరించిన పాఠ్యం ప్రచురితమవుతుంది, దీనితో పోల్చవచ్చు;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ అధ్యాయం సేవ చేసే రెండు లక్ష్యాలు:
     - [వర్ధిల్లడం](core_00.000_preamble.md#flourishing): సంవేదనగల జీవులకు తమకు వర్తించే రక్షణలు తెలుస్తాయి;
     - [నిరంతరత](core_00.000_preamble.md#continuity): స్పష్టమైన స్వీకరణ రికార్డు కాలక్రమంలో పాఠ్యాన్ని స్థిరంగా ఉంచుతుంది;

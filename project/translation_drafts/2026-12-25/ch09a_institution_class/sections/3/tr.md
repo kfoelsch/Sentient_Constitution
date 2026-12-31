@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İzleme</span></strong></summary>
 
 - Üst bağlantılar: [Alt çekirdek 9-B §3.1 Kurum Sınıfı](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class); [Alt çekirdek 8-A Sistem Sınıflandırması](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
-- Birlikte okuyun: [Alana Özgü Maddilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Alt çekirdek 9-F §4.2 Yeniden Açma Tetikleyicileri](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers).
+- Birlikte okuyun: [Alana Özgü Maddilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Alt çekirdek 9-F §4.2 Yeniden Açma Tetikleyicileri](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers).
 
 </details>
 
@@ -28,7 +28,7 @@ Kurum sınıfı, [Alt çekirdek 9-B §3.1 Kurum Sınıfı](subcore_09.020_instit
      - diğer duyarlı varlıkların yaşam için gerekli şeylere, eğitime, güvenliğe, geçim kaynaklarına, haklara veya statüye erişimi konusunda karar verdikleri ve
      - fonlar, kayıtlar, üyelikler, Statü Kayıtlarının muhafazası veya bir forumun, sertifikalandırıcının ya da kayıt ofisinin işlevi gibi elinde tuttukları.
    - **Maddi olup olmadığı:**
-     - kendi faaliyetinin [Alana Özgü Maddilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) kapsamındaki herhangi bir alanda maddi olup olmadığı, başkalarının uyması gereken veya kesinleşmiş sayabileceği [Maddi Olarak Bağlayıcı Eylemler](definitions/governance_architecture.md#defa-s33-materially-binding-act) dahil;
+     - kendi faaliyetinin [Alana Özgü Maddilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) kapsamındaki herhangi bir alanda maddi olup olmadığı, başkalarının uyması gereken veya kesinleşmiş sayabileceği [Maddi Olarak Bağlayıcı Eylemler](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) dahil;
      - herhangi bir alanda maddi olan bir kurum, **CS-8.305** (*sistem sınıflandırma mekanizması*) ve **Alt çekirdek 8-A** (*Sistem Sınıflandırması*) uyarınca en az L Sınıfıdır ve
      - başkalarının kabul veya reddetmekte özgür olduğu, kimsenin ihtiyaç duyduğu şeylere erişimini kontrol etmeyen yardım, mal, emek veya hizmet sağlamak kimseyi bağlamaz. Bu bir davranıştır, Maddi Olarak Bağlayıcı Eylem değildir ve yalnızca diğer etkenler yoluyla sayılır.
    - **Ona ne kadar bağımlı olunduğu:**
@@ -36,5 +36,5 @@ Kurum sınıfı, [Alt çekirdek 9-B §3.1 Kurum Sınıfı](subcore_09.020_instit
      - Maddi Kontrol Sınırı anlamında yetkisinin ne kadar yoğunlaştığı ve
      - kararlarının ne ölçüde geri alınabilir olduğu.
    - **Başkalarına ne kadar risk yüklediği:** [Alt çekirdek 8-A §4.1 risk sınırı](subcore_08.010_system_classification.md#risk-line), bir sistemin süreçlerine olduğu gibi kurumun kendi süreçlerine de uygulanır ve [Alt çekirdek 2-A §3 Bir Sürecin Riskini Ölçme](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) uyarınca ölçülür.
-3. **Ortak kontrol:** [Alana Özgü Maddilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) toplulaştırma kuralına göre tek bir faaliyet oluşturan İşleten Taraflar (bir [Maddi Kontrol Sınırı](definitions/governance_architecture.md#defa-s48-material-control-line) içinde ortak fiili kontrol; finansman tek başına sayılmaz), uygulamada tek kurum olarak hareket ettiklerinde birlikte sınıflandırılır. Bir İşleten Tarafı, portföyünü veya yetkisini hiçbir parça L Sınıfına ulaşmayacak şekilde bölmek, [Alt çekirdek 3-B §4.1 Yaygın Kaçınma Örüntüleri](subcore_03.020_definition_integrity.md#41-common-evasion-patterns) uyarınca kapsam ve sınırdan kaçınmadır.
+3. **Ortak kontrol:** [Alana Özgü Maddilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) toplulaştırma kuralına göre tek bir faaliyet oluşturan İşleten Taraflar (bir [Maddi Kontrol Sınırı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) içinde ortak fiili kontrol; finansman tek başına sayılmaz), uygulamada tek kurum olarak hareket ettiklerinde birlikte sınıflandırılır. Bir İşleten Tarafı, portföyünü veya yetkisini hiçbir parça L Sınıfına ulaşmayacak şekilde bölmek, [Alt çekirdek 3-B §4.1 Yaygın Kaçınma Örüntüleri](subcore_03.020_definition_integrity.md#41-common-evasion-patterns) uyarınca kapsam ve sınırdan kaçınmadır.
 4. **Yeniden sınıflandırma:** Sınıf, [Alt çekirdek 9-F §4.2 Yeniden Açma Tetikleyicileri](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) içindeki tetikleyicilerle yeniden değerlendirilir. Sınıflandırma ve gerekçeleri Kurumsal Sertifikasyon Kaydında belirtilir.

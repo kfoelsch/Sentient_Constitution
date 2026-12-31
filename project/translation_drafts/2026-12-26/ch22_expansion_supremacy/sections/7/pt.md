@@ -17,7 +17,7 @@
   - [Capítulo Vinte e Três §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*constituição modelo, quem pode adotar, o que a não adoção significa para a aplicação*).
 - Subseções: [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks).
 - Referências posteriores: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) aplicam-se apenas no efeito vinculante limitado aqui declarado; [Capítulo Vinte e Um §12](core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12) permanece o único procedimento de adoção.
-- Leia junto com: [Estrutura de Autoridade e Hierarquia Interna](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*supremacia no escopo válido de fonte, adoção e camada de governança*); [Capítulo Vinte e Três §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*adoção parcial não deve reduzir deveres de terra, consulta ou FPIC já assumidos pela entidade*).
+- Leia junto com: [Estrutura de Autoridade e Hierarquia Interna](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*supremacia no escopo válido de fonte, adoção e camada de governança*); [Capítulo Vinte e Três §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*adoção parcial não deve reduzir deveres de terra, consulta ou FPIC já assumidos pela entidade*).
 </details>
 
 <br>

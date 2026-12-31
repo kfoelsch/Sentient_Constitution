@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [Chương 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [Chương 19](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- Đọc cùng: [Ngăn xếp Thẩm quyền và Thứ bậc Nội bộ](definitions/corpus_and_authority.md#owner-non-relocation); [sổ chủ thể chịu trách nhiệm Chương Một](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- Đọc cùng: [Ngăn xếp Thẩm quyền và Thứ bậc Nội bộ](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [sổ chủ thể chịu trách nhiệm Chương Một](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *Nói đơn giản: các chương sau cho biết mỗi quy trình phải đánh giá, ghi hồ sơ, quyết định và khắc phục điều gì. Chương này cho biết quyền lực phải được phân tách như thế nào khi thực hiện các việc đó.*

@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
 
-- [وضعیت مشارکت‌کننده](definitions/standing.md#defa38-participant-standing) · [O](definitions/standing.md#defa38-participant-standing) · [M](definitions/standing.md#participant-standing-constitutional-a) · [A](definitions/standing.md#participant-standing-constitutional-a) · [C](definitions/standing.md#participant-standing-constitutional-c)
-- [قفل وضعیت](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
+- [وضعیت مشارکت‌کننده](definitions/subcore_03.accountability_standing.md#defa38-participant-standing) · [O](definitions/subcore_03.accountability_standing.md#defa38-participant-standing) · [M](definitions/subcore_03.accountability_standing.md#participant-standing-constitutional-a) · [A](definitions/subcore_03.accountability_standing.md#participant-standing-constitutional-a) · [C](definitions/subcore_03.accountability_standing.md#participant-standing-constitutional-c)
+- [قفل وضعیت](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) · [O](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) · [M](definitions/subcore_03.accountability_standing.md#standing-lock-a) · [A](definitions/subcore_03.accountability_standing.md#standing-lock-a) · [C](definitions/subcore_03.accountability_standing.md#standing-lock-c)
 </details>
 <br>
 

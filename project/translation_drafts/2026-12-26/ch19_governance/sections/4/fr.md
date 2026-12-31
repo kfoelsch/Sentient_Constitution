@@ -13,8 +13,8 @@
 - Références en amont :
   - [§3](#3-authorization-and-legitimacy-of-governing-authority) prémisse d’autorisation,
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) cadres de définition pour
-  - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity),
-  - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) et les définitions groupées connexes en contexte fédéré.
+  - [Epistemic Integrity](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
+  - [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) et les définitions groupées connexes en contexte fédéré.
 - Références en aval : la suffisance de légitimité est liée à [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate). L’intégrité observable alimente l’évaluation des **axes I / II** selon [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B), le cas échéant.
 - À lire avec : [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) pour la traçabilité des définitions aux résultats, l’observabilité et les exigences de vérification citées plus haut.
 </details>

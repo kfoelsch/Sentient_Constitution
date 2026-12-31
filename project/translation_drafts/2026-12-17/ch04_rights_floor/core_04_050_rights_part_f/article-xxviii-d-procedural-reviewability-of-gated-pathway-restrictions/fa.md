@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف (O · M · A · C)</span></strong></summary>
 
-- [انصاف رویه‌ای](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [قفل جایگاه](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
-- [نگهداشت موقت](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/accountability_and_redress.md#interim-hold-a) · [A](definitions/accountability_and_redress.md#interim-hold-a) · [C](definitions/accountability_and_redress.md#interim-hold-c)
+- [انصاف رویه‌ای](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [قفل جایگاه](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) · [O](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) · [M](definitions/subcore_03.accountability_standing.md#standing-lock-a) · [A](definitions/subcore_03.accountability_standing.md#standing-lock-a) · [C](definitions/subcore_03.accountability_standing.md#standing-lock-c)
+- [نگهداشت موقت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#interim-hold-c)
 
 </details>
 
@@ -28,9 +28,9 @@
 
 محدودیت‌های جایگاه (قفل‌های جایگاه) فقط از نقض‌های تأییدشده ناشی می‌شوند. هرگاه دسترسی به مسیر مشروط به‌طور اساسی محدود یا کاهش یابد، یا موقتاً متوقف شود—خواه بر اثر نقض تأییدشده، تغییر ظرفیت غیرانضباطی یا نگهداشت حفاظتی موقت—این قواعد بازبینی اعمال می‌شوند:
 
-- **قفل جایگاه پس از نقض تأییدشده:** قفل [جایگاه](definitions/standing.md#defa311-standing-lock) پس از احراز نقض ([ماده XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*نقض‌ها و قفل‌های جایگاه*));
+- **قفل جایگاه پس از نقض تأییدشده:** قفل [جایگاه](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) پس از احراز نقض ([ماده XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*نقض‌ها و قفل‌های جایگاه*));
 - **تغییر ظرفیت غیرانضباطی:** محدود یا پس‌گرفتن مجوز صلاحیت پس از شکست در آزمون مجدد یا تأیید تغییر در ظرفیت مرتبط با نقش، در جایی که هیچ تخلفی رخ نداده است ([ماده XXVIII-E](#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*مشارکت، حدود صلاحیت و واجدشرایط‌بودن برای مسیر مشروط*)؛ [فصل یازده §3.2 حدود صلاحیت و مجوزها](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances));
-- **حمایت موقت:** محدودیت‌های حفاظتی موقت تا زمانی که پرونده باز است و هنوز چیزی تأیید نشده ([فصل هفده §4 حمایت موقت](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection))؛ برای استفاده یک موجود ذی‌شعور نام‌برده از مسیر مشروط، این به معنای [نگهداشت موقت](definitions/accountability_and_redress.md#defa-s113-interim-hold) ذیل [فصل هفده §4 نگهداشت موقت مسیر یک موجود ذی‌شعور نام‌برده](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) است.
+- **حمایت موقت:** محدودیت‌های حفاظتی موقت تا زمانی که پرونده باز است و هنوز چیزی تأیید نشده ([فصل هفده §4 حمایت موقت](core_15.000_forum_families_escalation_timeliness_support.md#interim-protection))؛ برای استفاده یک موجود ذی‌شعور نام‌برده از مسیر مشروط، این به معنای [نگهداشت موقت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) ذیل [فصل هفده §4 نگهداشت موقت مسیر یک موجود ذی‌شعور نام‌برده](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) است.
 
 در هر مورد، نظام باید [**اصل محدودیت کمینه، زمان‌مند و قابل بازبینی**](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) را اعمال کند و:
 

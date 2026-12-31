@@ -12,7 +12,7 @@
 
 - पूर्व संदर्भ:
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) उच्च जाँच;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) प्रक्रियात्मक परीक्षण 2 और [प्रस्ताव प्रकाशन की सत्यनिष्ठा](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) प्रक्रियात्मक परीक्षण 2 और [प्रस्ताव प्रकाशन की सत्यनिष्ठा](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [अध्याय दो §16.7 हितधारकों के हितों के प्रतिनिधित्व का कर्तव्य](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (प्रणाली से प्रभावित लोगों के प्रति संरक्षकों का कर्तव्य);
   - [अध्याय बीस §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (20.000 §4)मूलवस्तु परीक्षण 1 और कौन तय करता है.
 - आगामी संदर्भ: [§10](#10-provisional-effect-rule) अस्थायी प्रभाव; [§3.3](#33-recorded-effectiveness) दर्ज प्रभावी होना.

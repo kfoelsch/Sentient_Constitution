@@ -55,9 +55,9 @@ Cơ sở
 
 - Lời mở đầu
   - [Bộ tứ hiến định](core_00.000_preamble.md#constitutional-tetrad): các mặt mà tệp này bao quát:
-    - [Tham gia](definitions/apex_participation_leg.md#participation): những người chịu ảnh hưởng của thể chế có thể nêu quan ngại trong quá trình đánh giá;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): thể chế được xét theo những gì thực sự quyết định và nắm giữ;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): phân loại càng cao thì việc rà soát càng độc lập;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): những người chịu ảnh hưởng của thể chế có thể nêu quan ngại trong quá trình đánh giá;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): thể chế được xét theo những gì thực sự quyết định và nắm giữ;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): phân loại càng cao thì việc rà soát càng độc lập;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà tệp này phục vụ:
     - [Phát triển hưng thịnh](core_00.000_preamble.md#flourishing): chỉ những thể chế có quyết định phục vụ các chủ thể có cảm nhận bị ảnh hưởng mới được chứng nhận;
     - [Tính liên tục](core_00.000_preamble.md#continuity): đánh giá phát hiện điểm yếu trước khi chúng đe dọa các hệ thống chung;

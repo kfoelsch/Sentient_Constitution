@@ -7,7 +7,7 @@
 
 ### Article XXXII : évolution constitutionnelle et non-enracinement
 
-<strong><span style="color: #2563eb;">Définition :</span></strong> [Gouvernance](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">Définition :</span></strong> [Gouvernance](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *En termes simples : l’**Article XXXII** (*Évolution constitutionnelle et non-enracinement*) établit que la gouvernance ne peut être verrouillée à perpétuité. Les règles déterminant qui décide, comment les êtres sentients participent, comment les votes sont pondérés et comment circule l’argent doivent continuellement démontrer qu’elles servent toujours la Constitution; elles ne peuvent être figées parce qu’elles sont anciennes, familières ou commodes pour les personnes déjà au pouvoir. Lorsque la Constitution évolue, le changement doit être ouvert et motivé — sans raccourcis d’urgence ni artifices d’application cachés. L’examen doit s’accélérer dès l’apparition de signes de captation, d’exclusion ou d’échec.*
 

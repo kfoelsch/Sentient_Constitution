@@ -7,4 +7,4 @@
 
 #### 7.5 Công việc phi chính thức và cộng đồng
 
-Công việc phi chính thức, không thù lao, tương trợ, chăm sóc, sửa chữa, giảng dạy, hợp tác và gìn giữ cộng đồng có thể dùng một cơ quan [độc lập](definitions/governance_architecture.md#independence) có thẩm quyền công bố để xác minh liên quan. Hiến pháp không yêu cầu văn phòng, nhân sự hay thủ tục chính thức vượt quá khả năng hợp lý của quy mô và nguồn lực, miễn việc xác minh đi qua tuyến thực sự độc lập và có trách nhiệm.
+Công việc phi chính thức, không thù lao, tương trợ, chăm sóc, sửa chữa, giảng dạy, hợp tác và gìn giữ cộng đồng có thể dùng một cơ quan [độc lập](definitions/subcore_03.accountability_governance_architecture.md#independence) có thẩm quyền công bố để xác minh liên quan. Hiến pháp không yêu cầu văn phòng, nhân sự hay thủ tục chính thức vượt quá khả năng hợp lý của quy mô và nguồn lực, miễn việc xác minh đi qua tuyến thực sự độc lập và có trách nhiệm.

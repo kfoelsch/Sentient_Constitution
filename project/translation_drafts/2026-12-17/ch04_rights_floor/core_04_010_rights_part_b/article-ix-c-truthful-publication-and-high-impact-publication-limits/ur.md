@@ -17,10 +17,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · جائزہ · تعمیل</span></strong></summary>
 
-- [نیک نیتی](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [سچائی (آئینی پابندی)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [رازداری (معلوماتی)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [علمی دیانت](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [نیک نیتی](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [سچائی (آئینی پابندی)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [رازداری (معلوماتی)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [علمی دیانت](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -31,12 +31,12 @@
 یہ آرٹیکل نیک نیتی سے اشاعت کی آزادی اور اس کی حدود بیان کرتا ہے:
 
 - **اشاعت کی آزادی (نیک نیتی):** ذی شعور ایسی معلومات شائع اور ابلاغ کر سکتے ہیں جنہیں وہ معقول طور پر سچ سمجھتے ہوں۔
-  - اشاعت کو **باب پانچ** کی *[نیک نیتی](definitions/truth_and_publication.md#defa-i4-good-faith)* کی شرط پوری کرنی ہوگی۔
+  - اشاعت کو **باب پانچ** کی *[نیک نیتی](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)* کی شرط پوری کرنی ہوگی۔
   - واضح طور پر قابلِ شناخت **شبیہ** — بشمول آواز اور قابلِ اعتبار طور پر منسوب مصنوعی تصویر — **آرٹیکل IX-A** (*شبیہ اور شہرت پر خود ملکیت*) کے طے شدہ اصولوں اور وہاں موجود **حقائق پر مبنی رپورٹنگ** کے استثنا کے تابع رہتی ہے۔
   - اس آزادی کے استعمال میں علمی دیانت برقرار رکھنی ہوگی، جس میں غیر یقینی، حدود اور سیاق کی درست نمائندگی شامل ہے۔
   - اسے [چوبیسواں باب](core_22.000_incorporation.md) کے ذریعے شامل کردہ اختیار کردہ نفاذی متن کی شفافیت اور دیانت کی توقعات سے ہم آہنگ رہنا ہوگا۔
   - ذی شعور مشاہدات، شواہد اور نیک نیتی پر مبنی تشریحات بانٹ سکتے ہیں، بشرطیکہ استنباط کردہ اندرونی حالتوں کو حقیقت کے طور پر پیش نہ کریں۔
-- **حدود (مجموعہ):** اس آزادی سے باہر اشاعت درج ذیل حدود کے تابع ہے [اشاعت اور زیادہ اثر والی ابلاغ](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · سچائی اور علمی سالمیت).
+- **حدود (مجموعہ):** اس آزادی سے باہر اشاعت درج ذیل حدود کے تابع ہے [اشاعت اور زیادہ اثر والی ابلاغ](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · سچائی اور علمی سالمیت).
   - سچائی اور بے پروائی؛
   - محفوظ ڈیٹا اور اندرونی حالتوں کی حدود؛
   - شبیہ کا تعامل؛

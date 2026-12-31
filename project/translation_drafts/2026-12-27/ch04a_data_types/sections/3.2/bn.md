@@ -8,7 +8,7 @@
 <a id="32-when-it-is-unclear"></a>
 #### 3.2 অস্পষ্ট হলে
 
-একাধিক ধরন মানানসই হলে প্রযোজ্য **সবচেয়ে সুরক্ষামূলক** বিধান চলে। এখনও মানানসই সবচেয়ে সুরক্ষামূলক ধরন [গুরুত্বপূর্ণ প্রভাব](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) ও [আনুপাতিকতা](definitions/harm_and_proportionality.md#defa-i7-proportionality) অনুযায়ী প্রয়োগ করুন।
+একাধিক ধরন মানানসই হলে প্রযোজ্য **সবচেয়ে সুরক্ষামূলক** বিধান চলে। এখনও মানানসই সবচেয়ে সুরক্ষামূলক ধরন [গুরুত্বপূর্ণ প্রভাব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) ও [আনুপাতিকতা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) অনুযায়ী প্রয়োগ করুন।
 
 দুর্বল সুরক্ষা কেবল **CJS-3.125 §12** (*যুক্তি দেওয়ার দায় ও সীমার শর্ত*) অনুযায়ী **যুক্তিসংগত ও নথিভুক্ত ব্যতিক্রমে** অনুমোদিত। অন্যথায় নিষিদ্ধ প্রবেশাধিকার, প্রক্রিয়াকরণ বা প্রকাশের জন্য ব্যবস্থা বেছে বেছে কম সীমিত শ্রেণি প্রয়োগ করবে **না**।
 

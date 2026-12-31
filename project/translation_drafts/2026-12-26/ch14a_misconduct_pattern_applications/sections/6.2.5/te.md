@@ -12,7 +12,7 @@
 [§6.2 అమలు నిరాకరణ, అణచివేత లేదా అభియోగం చేయని చర్య](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) కింద అభియోగం లేదా అమలు చేయకూడదనే వివాదాస్పద నిర్ణయం కింది వాటిలో దేనినీ రాజ్యాంగబద్ధంగా మూసివేయలేదు.
 - **దర్యాప్తు, ఆధారాలు:**
   - స్వతంత్ర దర్యాప్తు;
-  - [ఆధారాల పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [ఆధారాల పరిరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - రక్షిత నివేదన;
 - **ఆడిట్, అర్హత:**
   - ఆడిట్;

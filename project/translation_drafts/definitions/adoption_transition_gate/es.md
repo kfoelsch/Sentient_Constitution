@@ -10,12 +10,12 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Antecedentes: [Artículo XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity).
-- Responsable canónico: Puerta de Transición de Adopción. [Criterios de la Puerta de Transición de Adopción](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- Responsable canónico: Puerta de Transición de Adopción. [Criterios de la Puerta de Transición de Adopción](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 - Leer con:
-  - [Criterios de la Puerta de Transición de Adopción](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
-  - [Auditabilidad](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [Impugnabilidad](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Reversibilidad](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [Criterios de la Puerta de Transición de Adopción](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
+  - [Auditabilidad](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [Impugnabilidad](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [Reversibilidad](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -33,7 +33,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - **Qué es**
   - **Dentro del alcance:**
     - **Cubre:** Cubre el punto entre dos fases del plan conforme al Artículo XXXIII-A, o antes de ampliar la adopción. El plan puede establecer puertas separadas para distintas etapas del trabajo de una institución.
-    - **Regla:** En cada puerta el plan avanza solo si cumple los [Criterios de la Puerta de Transición de Adopción](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) para ese paso. De lo contrario se detiene.
+    - **Regla:** En cada puerta el plan avanza solo si cumple los [Criterios de la Puerta de Transición de Adopción](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) para ese paso. De lo contrario se detiene.
   - **Fuera del alcance:**
     - Hitos ordinarios que no abren ni amplían la operación constitucional
     - aprobaciones discrecionales sin criterios publicados
@@ -44,11 +44,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-a"></a>
 
 - **Cómo medir y evaluar**
-  - **Medida principal:** [familia de medición de Supervisión](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **Medida principal:** [familia de medición de Supervisión](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **Evaluación principal:** Confírmese en el Registro del Acto que el plan no pudo avanzar sin una decisión registrada según criterios publicados y que la decisión, sus pruebas y su fecha son visibles para los afectados.
 
-  - **Medida secundaria:** [Criterios de la Puerta de Transición de Adopción](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [Auditabilidad](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [Impugnabilidad](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - **Medida secundaria:** [Criterios de la Puerta de Transición de Adopción](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [Auditabilidad](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [Impugnabilidad](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 
     **Evaluación secundaria:** Junto con la evaluación principal, compruébese si los afectados pudieron impugnar la decisión y si se amplió la adopción sin pasar por una puerta.
 

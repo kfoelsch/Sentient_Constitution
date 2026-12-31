@@ -21,7 +21,7 @@ O mapa pode mudar de duas formas, cada qual com seu próprio procedimento:
 
   - Os testes buscam órgão que o sujeito, reclamante ou contestante não possa pressionar e que não os favoreça, mantendo o registro seguro e aberto a contestação.
 
-  - Deve ficar fora da Linha de Controle Material dessas partes, não ocupar dois postos do mesmo registro nem sediar arranjo recíproco ou circular, manter intactos registro e trilha de auditoria, encaminhar contestações no dia da chegada, não cobrar e divulgar quem o financia e governa. [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)
+  - Deve ficar fora da Linha de Controle Material dessas partes, não ocupar dois postos do mesmo registro nem sediar arranjo recíproco ou circular, manter intactos registro e trilha de auditoria, encaminhar contestações no dia da chegada, não cobrar e divulgar quem o financia e governa. [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 
   - **Assento vazio:** um assento realmente vazio é tratado em [§6.7](#67-gaps-in-the-map-for-operator-standing-records), não neste item.
 

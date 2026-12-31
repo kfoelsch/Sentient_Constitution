@@ -15,7 +15,7 @@
 - **独立審査:** 認可当事者の支配系統と発令パネルの外のフォーラムが、暫定保留と同様、各命令の審査を**迅速審査期間**内に始める（[第16章§5 適時の解決、重大性段階、遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) *迅速審査*）。
 - **通知、理由、記録:** 認可当事者と影響を受ける利害関係者は、狭い合法的制限の下で行動の根拠、証拠、理由を見る（[第XXIX-B条](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) *制限の最低基準*、引上げと審査）。
 - **見解の中立:** 信念、思想、信仰・政党・集団への所属、保護された異議、通報、組織化を根拠とする段階はない。特定の見解や政治的標的に沿う命令の傾向は**完全性**審査の証拠である。
-- **命令が誤っていた場合:** 取り消された命令や事前認定なしに失効した命令はその旨を記録し、不利益な推認を伴わず、当事者と影響を受けた感覚主体に期間中の損失の[補償と是正](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)を認める。解散命令の取消しは再形成ロックも解除する。誤命令の傾向は**完全性**審査を開始させる。
+- **命令が誤っていた場合:** 取り消された命令や事前認定なしに失効した命令はその旨を記録し、不利益な推認を伴わず、当事者と影響を受けた感覚主体に期間中の損失の[補償と是正](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)を認める。解散命令の取消しは再形成ロックも解除する。誤命令の傾向は**完全性**審査を開始させる。
 - **フォーラムの独立:** 主フォーラム自身が対象、資金提供者、認可当事者の競争者である場合は常に[第16章§4 自己審査防止規則に基づく代替経路](core_15.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule)の代替経路を適用する。
 
 **執行:**

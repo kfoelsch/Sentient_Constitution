@@ -24,8 +24,8 @@
   - **新たな重大な権限の待機：** 新たな重大な権限を引き受ける機関は、[Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)に従い、再認証がその権限を承認するまで行使を待つ。**第XIII-C条**（*新たな重大な権限の再認証*）がこの待機を定める。三つの限定的制限の一つではなく、設立や運営を制限しない。新たな権限だけに適用され、他の活動は続く。[Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)の図が手順を要約する。
 - **裏口を設けない：**
   - **裏口を設けない：** 審議機関、採用者または現職者は、本ファイルを創設者の排除や現職者の保護につながる許可基準として使ってはならない。それは[Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)（*機関の設立と事業の創出*）を損なう。
-  - プロセスの費用には[Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) が適用される。
-  - プロセスの深さには[Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) が適用される。
+  - プロセスの費用には[Avoidable Burden](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) が適用される。
+  - プロセスの深さには[Classification-Scaled Governance](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) が適用される。
   - 新たな実質的権限を待つ要件は、同じクラスのすべての機関に同じ条件で適用され、すでに他者にとって実質的な権限だけを対象とする。
 
 システムの稼働開始ゲートは機関のものと別個であり、システムに適用される。[Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate) に基づき、新規システムまたはその実質的な拡張は、機関の状態にかかわらず、独自の認証を経て初めて稼働する。

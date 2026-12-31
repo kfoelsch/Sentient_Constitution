@@ -31,7 +31,7 @@
 在此类地位记录中，
 
 - **谁可申请：**
-  - 独自行事的有感知者无需团体、机构、[System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) 或 [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) 即可请求记录自己的贡献。此时，
+  - 独自行事的有感知者无需团体、机构、[System Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) 或 [Institutional Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) 即可请求记录自己的贡献。此时，
     - **席位：**
       - **谁申请：** 本人作为对象和申请者担任启动席位。
       - **本人材料：** 本人叙述、日志和照片是输入，不能自行构成核实。
@@ -54,12 +54,12 @@
     - **非参与者：** 受益者、邻居及其他非参与者依 [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents) 提供证明作为核实材料。
     - **团体自有日志：** 保留日志者是 [Subcore 10-B §8.1 Recorder Statements Are Inputs](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs) 所述记录者和证人。
   - 依赖机构的保管者录入并保管由独立核实机关核实的内容。
-    - **谁不得担任任一席位：** 保管者和核实机关均不得为申请者或处于申请者的 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) 内。
+    - **谁不得担任任一席位：** 保管者和核实机关均不得为申请者或处于申请者的 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) 内。
     - **一机构，两席：** 同一依赖机构可依公开章程角色图设置两席，并设可审计、可质疑的独立保障。
     - **不得由同一者担任：** 任何机关、保管者或有感知者均不得对同一记录履行两项职责。
 - **团体与违规：**
   - 团体自身地位不构成成员申请的条件。
-    - **非正式团体：** 没有 [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) 或 [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)，甚至并非机构的团体，不阻碍其成员。
+    - **非正式团体：** 没有 [System Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) 或 [Institutional Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)，甚至并非机构的团体，不阻碍其成员。
     - **每位参与者：** 可就团体内外完成的工作申请个人认可。
     - **记录涵盖事项：** 涉及参与者的贡献，不涉及团体地位。
     - **例，拼被小组：** 向新到难民赠送被子的团体中，每位制作者均可申请记录，由接收被子的机构等独立依赖机构核实，无须系统或机构章程。
@@ -70,7 +70,7 @@
         - **视频是输入：** 拍摄者是证人。录像只是输入，本身不构成核实，其存在也不自行开启记录（[Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default)）。
         - **视频中的有感知者：** 其为记录对象。开启记录时须通知其本人，其不得担任任何席位（[Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody)）。
       - **席位：**
-        - **核实席位：** 具有公开权限依赖记录的独立机构，如本地许可或安全机构，或 [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) 下的论坛。拍摄者与酒吧业主若为申请者或处于申请者的 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) 内，均须排除。
+        - **核实席位：** 具有公开权限依赖记录的独立机构，如本地许可或安全机构，或 [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) 下的论坛。拍摄者与酒吧业主若为申请者或处于申请者的 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) 内，均须排除。
         - **录入、保管和争议：** 独立保管者录入并保管记录，争议交争议席位或 [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) 下的论坛，不退回核实机构。
 - **不当设限：**
   - 有独立依赖机构时，要求非正式团体无法接触的正式机构核实的障碍或程序，属于 [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) 的任意设限。

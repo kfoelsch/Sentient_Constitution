@@ -25,8 +25,8 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलने जपलेले पैलू:
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): बदल संरक्षण कमकुवत करतो का हे तो सुचवणाऱ्या किंवा त्याने तोटा होणाऱ्या संस्थेबाहेर ठरते;
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): प्रत्येक निर्णय कारणांसह प्रकाशित होतो व पुनरावलोकनास खुला असतो;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): बदल संरक्षण कमकुवत करतो का हे तो सुचवणाऱ्या किंवा त्याने तोटा होणाऱ्या संस्थेबाहेर ठरते;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रत्येक निर्णय कारणांसह प्रकाशित होतो व पुनरावलोकनास खुला असतो;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): दोन्ही उद्दिष्टे:
     - [भरभराट](core_00.000_preamble.md#flourishing): संवेदनक्षम जीव अवलंबून असलेली संरक्षणे दुर्बल वर्गाच्या नुकसानीवर तडजोडीने सोडली जात नाहीत;
     - [सातत्य](core_00.000_preamble.md#continuity): सत्ताबदलांत किमान हमी टिकते;

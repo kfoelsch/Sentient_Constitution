@@ -15,13 +15,13 @@ Aturan lengkap terdapat dalam [Subinti 13-A — §3 Pemeriksaan Penjaga Akses An
 **Pertanyaan dan tingkat kepercayaan**
 
 - **Pertanyaan sempit yang sama.** Penjaga akses pada satu pengadopsi menanyakan pemeriksaan sempit yang sama seperti di tempat sendiri kepada kustodian catatan pengadopsi lain melalui kontak tingkat kantor dalam Piagam Adopsi atau Catatan Transisi Adopsinya.
-- **Empat tingkat kepercayaan, publik sebagai bawaan.** Setiap pengadopsi menentukan [Tingkat Kepercayaan](definitions/inter_adopter_relations.md#defc-s114-level-of-trust) yang diberikannya kepada masing-masing pengadopsi lain (publik, pemberitahuan, kueri, atau bersama), dan tingkat publik adalah bawaan. Tingkat kepercayaan berlaku satu arah kecuali keduanya sepakat lain.
+- **Empat tingkat kepercayaan, publik sebagai bawaan.** Setiap pengadopsi menentukan [Tingkat Kepercayaan](definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s114-level-of-trust) yang diberikannya kepada masing-masing pengadopsi lain (publik, pemberitahuan, kueri, atau bersama), dan tingkat publik adalah bawaan. Tingkat kepercayaan berlaku satu arah kecuali keduanya sepakat lain.
 - <a id="34-lock-floor"></a>**Batas minimum kunci.** Apa pun tingkat kepercayaannya, setiap pengadopsi menjawab pemeriksaan kunci dari penjaga akses pada pengadopsi mana pun yang memiliki Piagam Adopsi atau Catatan Transisi Adopsi terbitan hanya dengan menyatakan apakah kunci berlaku pada jalur berpagar itu, sehingga kunci terverifikasi mengikuti makhluk sentien tanpa Catatan Kedudukan di belakangnya.
 - **Yang tidak dilakukan tingkat kepercayaan mana pun.** Tidak ada tingkat yang memperluas jawaban pemeriksaan penjaga, menjadikan data pribadi publik, membolehkan siapa pun menuntut subjek menunjukkan Catatan Kedudukan, atau mengakhiri hak makhluk sentien untuk mengungkapkan langsung Catatan Kedudukannya sendiri.
 
 **Cara tingkat kepercayaan ditetapkan**
 
-- **Siapa memutuskan dan bagaimana.** Forum Kelembagaan pengadopsi memutuskan secara terpisah dari kursi kustodian catatan, berdasarkan nasihat teknis terbitan. Penyimpangan dari nasihat itu tunduk pada [Pemeriksaan Ketat](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny), dan keputusan diterbitkan dalam Piagam Adopsi.
+- **Siapa memutuskan dan bagaimana.** Forum Kelembagaan pengadopsi memutuskan secara terpisah dari kursi kustodian catatan, berdasarkan nasihat teknis terbitan. Penyimpangan dari nasihat itu tunduk pada [Pemeriksaan Ketat](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny), dan keputusan diterbitkan dalam Piagam Adopsi.
 - **Penurunan dengan pemberitahuan.** Tingkat kepercayaan diturunkan dengan alasan terbitan dan pemberitahuan kepada pengadopsi lain, segera jika mendesak dan selain itu setelah **masa pemberitahuan penurunan** empat belas hari kalender. Penurunan tidak pernah mengakhiri kunci yang sudah berlaku.
 - **Keputusan sendiri, pemeriksaan sendiri.** Pengadopsi lain tidak dapat menggugat tingkat kepercayaan, tetapi makhluk sentien di bawah kewenangan pengadopsi yang memutuskan dapat menggugatnya di forum pengadopsi itu sendiri.
 

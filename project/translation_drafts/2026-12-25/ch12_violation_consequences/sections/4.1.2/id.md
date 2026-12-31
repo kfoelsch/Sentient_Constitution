@@ -29,7 +29,7 @@ Kunci melekat sebagai berikut.
   - pengulangan;
   - kelalaian;
   - kewajiban;
-  - [kewajiban menolak](definitions/capture_and_resistance.md#defa-i2-duty-to-resist); atau
+  - [kewajiban menolak](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist); atau
   - pengelakan.
 - **Yang dapat dilakukan karakter:**
   - Karakter dapat membentuk cakupan, pemeriksaan, perlindungan, dan peninjauan hanya jika diverifikasi secara terpisah.

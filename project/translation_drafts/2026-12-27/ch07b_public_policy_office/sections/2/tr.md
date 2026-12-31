@@ -26,9 +26,9 @@ Politikalar çoğu kez kimsenin kontrol etmediği tahminlere dayanarak kabul edi
 
 - Önsöz:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın kapsadığı unsurlar
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): vaat edilen etkiler kaydedilir ve olanlarla karşılaştırılır;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): değerlendirmeyi öneren ve karar veren organın dışında bir organ yapar;
-    - [Katılım](definitions/apex_participation_leg.md#participation): etkilenen hissedebilen varlıklar karardan önce değerlendirmeyi okuyabilir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): vaat edilen etkiler kaydedilir ve olanlarla karşılaştırılır;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): değerlendirmeyi öneren ve karar veren organın dışında bir organ yapar;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): etkilenen hissedebilen varlıklar karardan önce değerlendirmeyi okuyabilir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): her iki amaç
     - [Gelişip Serpilme](core_00.000_preamble.md#flourishing): politikalar iddialarına göre değil, esenliğe etkilerine göre değerlendirilir;
     - [Süreklilik](core_00.000_preamble.md#continuity): başarısız politikalar bulunur ve düzeltilir;

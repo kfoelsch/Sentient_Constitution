@@ -14,7 +14,7 @@ En todo modo degradado o de emergencia, el sistema debe preservar como mínimo:
 
 - la admisión de asuntos urgentes;
 - la autoridad de medidas provisionales de emergencia;
-- encaminamiento o evaluación suficiente para identificar asuntos del Piso de Derechos, de [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation) y críticos para la seguridad;
-- la preservación de registros y cadena de custodia conforme a [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- encaminamiento o evaluación suficiente para identificar asuntos del Piso de Derechos, de [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) y críticos para la seguridad;
+- la preservación de registros y cadena de custodia conforme a [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - una vía para impugnar órdenes de emergencia;
 - una vía para restaurar la revisión ordinaria del foro cuando sea viable.

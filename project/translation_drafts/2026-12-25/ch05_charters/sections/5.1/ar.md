@@ -23,13 +23,13 @@
 
    - **ليس انسحاباً من النطاق:** لا يؤدي حذف جماعة من القائمة إلى إخراجها من النطاق. ويحتفظ كل كائن واعٍ يتأثر به الطرف صاحب الميثاق مادياً بكامل حماية أرضية الحقوق، سواء سمته الوثيقة أم لا؛ وتُقرأ القائمة الأضيق من الاعتماد الفعلي على ضوء ذلك الاعتماد.
 
-6. **افتراضات التصنيف:** الفئة أو درجة الإشراف المعتمد عليها، مع [مؤشر ميثاق](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) إلى **CS-8.305** (آليات تصنيف الأنظمة) و**8-A** (تصنيف الأنظمة) و**CS-19.305** (الإشراف على الأنظمة الحرجة) حيث تنطبق.
+6. **افتراضات التصنيف:** الفئة أو درجة الإشراف المعتمد عليها، مع [مؤشر ميثاق](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) إلى **CS-8.305** (آليات تصنيف الأنظمة) و**8-A** (تصنيف الأنظمة) و**CS-19.305** (الإشراف على الأنظمة الحرجة) حيث تنطبق.
 
-7. **[خريطة أدوار الميثاق](definitions/systems_institutions_charters.md#defc-s92-charter-role-map):** خريطة أدوار الميثاق، أو مؤشر ميثاق إلى الوثيقة المنشورة التي تؤدي وظيفة الخريطة ([§6](#6-the-charter-role-map-and-standing-record-custody)).
+7. **[خريطة أدوار الميثاق](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map):** خريطة أدوار الميثاق، أو مؤشر ميثاق إلى الوثيقة المنشورة التي تؤدي وظيفة الخريطة ([§6](#6-the-charter-role-map-and-standing-record-custody)).
 
 8. **مؤشرات الميثاق إلى خيارات أصحاب المصلحة الملزمة:**
 
-   - **متى تنطبق:** عند وجود خلاف حقيقي بين الكائنات الواعية المتأثرة يتطلب خياراً ملزماً لأصحاب المصلحة داخل النظام. ويسمي [التعريف Def.P2 خيار أصحاب المصلحة الملزم](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) ذلك نطاق القبول.
+   - **متى تنطبق:** عند وجود خلاف حقيقي بين الكائنات الواعية المتأثرة يتطلب خياراً ملزماً لأصحاب المصلحة داخل النظام. ويسمي [التعريف Def.P2 خيار أصحاب المصلحة الملزم](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice) ذلك نطاق القبول.
 
    - **إلى ماذا تحيل:** مؤشرات ميثاق صالحة إلى مجموعات القواعد المنشورة الثلاث: تسلسل اتخاذ القرار (كيفية اتخاذ الخيار)، وقواعد الترجيح (مقدار صوت كل طرف)، وقواعد سجل تعارض الحقوق (ما يجب أن يثبته السجل عند تعارض الحقوق).
 
@@ -55,4 +55,4 @@
 
 - **قبل التشغيل:** تضع المؤسسة خطتها قبل ممارسة سلطة مادية على الآخرين، وتنتظر الفئات A وB وC حكم الجاهزية. بعد الإخطار وسماع الأقوال، يجب إصلاح الخطة المفقودة أو غير المعقولة خلال مهلة، ويكون عدم إصلاحها سببًا للحل وفق §3.5 من الفرع 9-E. [Subcore 9-E §3.5](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations)
 
-13. **سجل أنواع بيانات النظام:** للنظام ذي الأثر المادي، مؤشر ميثاق إلى سجل أنواع بياناته الحالي أو عرضه العام الحالي. يبقى السجل مستقل الصيانة وقابلًا للتدقيق وفق الفرع 4-A. يخضع الإفصاح والمعلومات المحمية لـ CS-4.305 §8.2، والعرض العام لا يحل محل السجل الأصلي. [مؤشر ميثاق](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) [سجل أنواع بيانات النظام](definitions/system_certification.md#defc-s84-system-data-types-record) [4-A · أنواع البيانات](subcore_04.010_data_types.md#subcore-4-a-data-types)
+13. **سجل أنواع بيانات النظام:** للنظام ذي الأثر المادي، مؤشر ميثاق إلى سجل أنواع بياناته الحالي أو عرضه العام الحالي. يبقى السجل مستقل الصيانة وقابلًا للتدقيق وفق الفرع 4-A. يخضع الإفصاح والمعلومات المحمية لـ CS-4.305 §8.2، والعرض العام لا يحل محل السجل الأصلي. [مؤشر ميثاق](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) [سجل أنواع بيانات النظام](definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record) [4-A · أنواع البيانات](subcore_04.010_data_types.md#subcore-4-a-data-types)

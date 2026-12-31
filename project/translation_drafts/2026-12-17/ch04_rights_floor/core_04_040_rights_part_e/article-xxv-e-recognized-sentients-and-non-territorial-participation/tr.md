@@ -18,9 +18,9 @@ status: AI-assisted draft; requires human review
 +<details>
 +<summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
 +
-+- [Tanınan Duyarlı Varlık](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-+- [Vatansız Olmama](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-+- [Duyarlılığın Dışlanmaması](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
++- [Tanınan Duyarlı Varlık](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-c)
++- [Vatansız Olmama](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
++- [Duyarlılığın Dışlanmaması](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-c)
 +
 +</details>
 +
@@ -28,7 +28,7 @@ status: AI-assisted draft; requires human review
 +
 +*Basitçe: Bir topluluğun bu Anayasa'yı benimseyip duyarlı varlıkları tanıması için araziyi denetlemesi gerekmez. Fiziksel olarak nerede yaşarsanız yaşayın ya da hangi altyapıda çalışırsanız çalışın, coğrafya engel olmadan tanınmanız, katılmanız, katkıda bulunmanız, statü kazanmanız ve adil giderim yollarına ulaşmanız için gerçek bir yol vardır.*
 +
-+[Tanınan Duyarlı Varlık](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient), fiziksel konumu veya altyapısı ne olursa olsun, bu Anayasa uyarınca temel Haklar Tabanı korumasına, statü yargılamasına ve giderim yollarına sahip olduğunu benimseyen bir rejim—bölgesel, sanal ya da federatif—tarafından tanınan herhangi bir duyarlı varlıktır.
++[Tanınan Duyarlı Varlık](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient), fiziksel konumu veya altyapısı ne olursa olsun, bu Anayasa uyarınca temel Haklar Tabanı korumasına, statü yargılamasına ve giderim yollarına sahip olduğunu benimseyen bir rejim—bölgesel, sanal ya da federatif—tarafından tanınan herhangi bir duyarlı varlıktır.
 +
 +**Sanal ve coğrafyadan bağımsız katılım:**
 +
@@ -36,7 +36,7 @@ status: AI-assisted draft; requires human review
 +- **Her yerden katılma ve katkıda bulunma:** Tanınan her duyarlı varlığın coğrafyadan bağımsız gerçek bir yolu vardır:
 +  - bölge dışı topluluk yaşamına, müzakereye ve gönüllü birliklere katılmak;
 +  - iş, araştırma, gözetim ve uzmanlık sunmak; **Madde XXVIII** (*Statü ve Katılım Durumu*) uyarınca katkı statüsü ve yeterlilik izinleri kazanmak; ve
-+  - bağımsız forumlara ve [Giderim ve Onarıma](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) erişmek.
++  - bağımsız forumlara ve [Giderim ve Onarıma](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) erişmek.
 +
 +  Fiziksel sınırlar, dış devlet vatandaşlığı, fiziksel ikametin bulunmaması veya altyapı; sanal ya da bölge dışı bir benimseyen toplulukta tanınma istemesini, katılmasını veya katkıda bulunmasını engellemek için kullanılamaz.
 +- **Bölge dışı katılım ile yerel bölgesel oy hakkı:** Tanınma, temel Haklar Tabanı statüsünü, katkı yollarını ve bölge dışı topluluk katılımını güvence altına alır. Benimseyen rejim fiziksel bir bölgeyi de yönetiyorsa (arazi, yerel altyapı veya fiziksel ikamet gibi), yalnızca yerel bölgesel oylamayı veya fiziksel ev sahipliğini **Madde X-B** (*Yönetime Katılım ve Oy Hakkı*) ve [Alt Çekirdek 19-C Oy Hakkı](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) uyarınca yerel paya veya ikamete bağlayabilir; tanınan bir duyarlı varlığın temel haklarını, katkı kredisini veya bölge dışı katılımını azaltamaz.

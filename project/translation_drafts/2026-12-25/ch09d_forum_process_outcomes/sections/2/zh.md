@@ -26,10 +26,10 @@
 
 - 序言：
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本文件承载的支柱：
-    - [Participation](definitions/apex_participation_leg.md#participation)：受影响的感知主体可提出关切并质疑认证；
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：机构无法控制的论坛作出决定，并在机构认证记录中公布理由；
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：机构绝不选择自己的审查者；
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness)：审查在规定时限内完成；
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation)：受影响的感知主体可提出关切并质疑认证；
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：机构无法控制的论坛作出决定，并在机构认证记录中公布理由；
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：机构绝不选择自己的审查者；
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：审查在规定时限内完成；
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两个目标：
     - [Flourishing](core_00.000_preamble.md#flourishing)：感知主体可以信任经认证的机构；
     - [Continuity](core_00.000_preamble.md#continuity)：独立审查防止被俘获的机构掌握共享权力；

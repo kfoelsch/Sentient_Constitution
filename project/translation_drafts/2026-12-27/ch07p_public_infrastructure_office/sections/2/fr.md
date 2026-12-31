@@ -25,7 +25,7 @@ Les assemblées élues subissent une forte pression pour dépenser de façon pro
 **Fondements:**
 
 - Préambule:
-  - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): [Responsabilité](definitions/apex_accountability_leg.md#accountability) and [Surveillance](definitions/apex_oversight_leg.md#oversight), car l’état des actifs, les coûts et les prélèvements sont publiés et audités;
+  - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight), car l’état des actifs, les coûts et les prélèvements sont publiés et audités;
   - [Deux fins constitutionnelles](core_00.000_preamble.md#two-constitutional-aims): [Continuité](core_00.000_preamble.md#continuity) and [Épanouissement](core_00.000_preamble.md#flourishing), car les infrastructures partagées restent entretenues et les ralentissements créent une capacité productive durable;
 - Chapitre Deux:
   - [Chapitre Deux §9.1 Capacité productive](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

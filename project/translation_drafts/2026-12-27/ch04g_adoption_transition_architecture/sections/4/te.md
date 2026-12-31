@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">సంబంధాలు</span></strong></summary>
 
 - పైస్థాయి: [ఆర్టికల్ XXXIII-C](core_04.060_rights_part_g.md#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) (*హక్కుల కనీస స్థాయి సాధన మార్గం, ప్రాధాన్యాలు, కొలత*) మరియు [ఆర్టికల్ XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*ప్రస్తుత రూపాలు, పరిరక్షణ, తప్పుగా అమరిన ప్రోత్సాహకాల మినహాయింపు*).
-- చదవవలసినది: [స్వీకరణ మార్పు రికార్డు](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
+- చదవవలసినది: [స్వీకరణ మార్పు రికార్డు](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record).
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *సరళంగా చెప్పాలంటే: వారసత్వ సంస్థలు, వ్యవస్థలను సరిచేయడానికి లేదా భర్తీ చేయడానికి ముందు ఏమి ఉందో, నిజమైన అధికారం ఎవరి వద్ద ఉందో, హక్కుల కనీస స్థాయిలో పెద్ద లోటులు ఎక్కడ ఉన్నాయో, సమాజం బయటి అధికార పరిధులతో ఎక్కడ సంబంధం కలిగి ఉందో స్పష్టంగా చూడాలి.*
 
-**కార్యం 1** (*వారసత్వ వ్యవస్థల పటం*) [స్వీకరణ మార్పు రికార్డు](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) లో ప్రచురించే ఉమ్మడి ప్రాథమిక పటాన్ని నిర్మిస్తుంది.
+**కార్యం 1** (*వారసత్వ వ్యవస్థల పటం*) [స్వీకరణ మార్పు రికార్డు](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) లో ప్రచురించే ఉమ్మడి ప్రాథమిక పటాన్ని నిర్మిస్తుంది.

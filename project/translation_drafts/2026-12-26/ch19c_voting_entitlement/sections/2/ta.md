@@ -27,9 +27,9 @@
 
 - முன்னுரை:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு உள்ளடக்கும் கூறுகள்:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): கடுமையான தவறான நடத்தை ஈடுசெய்யும் வரை அடிப்படைக் குரலை நிறுத்தலாம்;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): குரலின் ஒவ்வொரு கட்டுப்பாடும் தனிப்பட்டதும் ஆய்வுக்குரியதும்;
-    - [Participation](definitions/apex_participation_leg.md#participation): வசிக்கும் ஒவ்வோர் உணர்வுடையவரும் அடிப்படைக் கேள்விகளில் சம எடையுடன் வாக்களிப்பர்;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): கடுமையான தவறான நடத்தை ஈடுசெய்யும் வரை அடிப்படைக் குரலை நிறுத்தலாம்;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): குரலின் ஒவ்வொரு கட்டுப்பாடும் தனிப்பட்டதும் ஆய்வுக்குரியதும்;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): வசிக்கும் ஒவ்வோர் உணர்வுடையவரும் அடிப்படைக் கேள்விகளில் சம எடையுடன் வாக்களிப்பர்;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவைசெய்யும் இரு நோக்கங்கள்:
     - [Flourishing](core_00.000_preamble.md#flourishing): உணர்வுடையோருக்கு அவர்கள் வாழும் விதிகளில் உண்மையான கருத்துரிமை உண்டு;
     - [Continuity](core_00.000_preamble.md#continuity): அதிகாரத்தில் உள்ளோரை நிலைநிறுத்த வாக்காளர் குழுவை மாற்ற முடியாது;

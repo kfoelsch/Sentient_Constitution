@@ -12,7 +12,7 @@
 
 - 선행 사항은 [§12.2](#122-adoption-document) 채택 문서다.
 - 후속 사항은 [제XXXIII-A조](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*단계적 채택과 권리 최저선의 연속성*)(채택 전환 기록의 내용과 최종 관문), [제13장 §3.4 채택자 간 관문 점검 및 신뢰 수준](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4)이다.
-- 함께 읽을 사항은 [채택 전환 기록](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) 및 [채택 헌장](definitions/adoption_and_transition.md#defc-i1-adoption-charter)다.
+- 함께 읽을 사항은 [채택 전환 기록](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) 및 [채택 헌장](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)다.
 </details>
 
 <br>

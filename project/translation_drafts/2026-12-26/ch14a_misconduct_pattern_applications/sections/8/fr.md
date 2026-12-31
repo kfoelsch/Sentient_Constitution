@@ -34,28 +34,28 @@
 - Orientation thématique (lecture conjointe obligatoire) : [Chapitre Douze §4.5 Verrous spéciaux](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Question 3 : orientation des verrouillages de voies conditionnelles pour la même famille de faits, verrous généraux seulement ; Service du forum seulement si l’intégrité du forum est en jeu*) ; [Sous-noyau 10-F §4.4 Ordre de traitement](subcore_10.060_standing_integration.md#44-processing-order) (S10-F §4.4) (*entrée de l’examen des fautes anticonstitutionnelles*).
 - Lire avec :
   - **Mise en cause et contestation :**
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability),
-    - [Possibilité de contestation](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [Entrave](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [Possibilité de contestation](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [Entrave](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **Capture et audit :**
-    - [Capture des voies de résolution](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [Possibilité d’audit](definitions/transparency_and_audit.md#defo11-auditability),
+    - [Capture des voies de résolution](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [Possibilité d’audit](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **Preuves et délais :**
-    - [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation), et
-    - [Résolution en temps utile](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), et
+    - [Résolution en temps utile](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions (O · M · A · C)</span></strong></summary>
 
-- [Responsabilité](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Entrave](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [Possibilité de contestation](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Capture des voies de résolution](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [Possibilité d’audit](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [Résolution en temps utile](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Entrave](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [Possibilité de contestation](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Capture des voies de résolution](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [Possibilité d’audit](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [Résolution en temps utile](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *En termes simples : attaquer les mécanismes qui rendent la responsabilité effective, notamment preuves, vérification, forums, registres de qualité pour agir, délais de réparation ou voies de contestation, ne crée pas un septième critère. Lorsque l’impact vérifié occupe déjà une position supérieure, les six mêmes vérifications s’appliquent. L’entrave ordinaire sous ces positions reste dans le circuit ordinaire de qualité pour agir.*
 
-**L’entrave à la mise en cause** n’est pas un critère ACMD distinct. Elle désigne la **conduite** vérifiée qui désactive les mécanismes de responsabilité : intégrité des preuves, vérification, procédure du forum, registres de qualité pour agir, délais de réparation ou voies de contestation et de recours. Il faut la distinguer de [Capture des voies de résolution](definitions/capture_and_resistance.md#capture-of-resolution-pathways), qui désigne souvent une condition structurelle. Cette section évalue la conduite qui produit, maintient ou exploite cette désactivation.
+**L’entrave à la mise en cause** n’est pas un critère ACMD distinct. Elle désigne la **conduite** vérifiée qui désactive les mécanismes de responsabilité : intégrité des preuves, vérification, procédure du forum, registres de qualité pour agir, délais de réparation ou voies de contestation et de recours. Il faut la distinguer de [Capture des voies de résolution](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways), qui désigne souvent une condition structurelle. Cette section évalue la conduite qui produit, maintient ou exploite cette désactivation.
 
 **Le silence n’est pas une entrave :** l’exercice par un être sensible du droit au silence selon [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Droit au silence*) n’entrave jamais la mise en cause. Détruire, cacher ou falsifier des dossiers et des preuves l’entrave.
 

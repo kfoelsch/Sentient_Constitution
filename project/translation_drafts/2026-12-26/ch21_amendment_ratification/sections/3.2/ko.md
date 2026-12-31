@@ -12,7 +12,7 @@
 
 - 상위:
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) 높은 심사 기준.
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) 절차 심사 2 및 [제안 공개의 무결성](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity).
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) 절차 심사 2 및 [제안 공개의 무결성](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity).
   - [제2장 §16.7 이해관계자 이익 대표 의무](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (시스템의 영향을 받는 이들에 대한 관리자의 의무).
   - [제20장 §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) 실체 심사 1과 그 결정 주체.
 - 후속 사항은 [§10](#10-provisional-effect-rule) 잠정 효력과 [§3.3](#33-recorded-effectiveness) 기록된 발효다.

@@ -10,7 +10,7 @@
 
 *En términos sencillos: un perfil es una etiqueta opcional para derivación y auditoría. Nunca decide si se cumple una definición, si hay infracción, su gravedad ni sus consecuencias.*
 
-Un hallazgo material de incumplimiento puede llevar un [Perfil de hallazgo de incumplimiento](definitions/forums_and_routing.md#defa213-non-compliance-finding-profile). Es solo metadato de orientación y derivación
+Un hallazgo material de incumplimiento puede llevar un [Perfil de hallazgo de incumplimiento](definitions/subcore_03.accountability_forums_and_routing.md#defa213-non-compliance-finding-profile). Es solo metadato de orientación y derivación
 
 - puede nombrar qué componente de la [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad) y qué orientación de los [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims) describen mejor el fallo, por ejemplo supervisión, participación o rendición de cuentas combinadas con prosperidad o continuidad;
 - no cambia si se cumple la definición ni crea una segunda etiqueta de veredicto; y

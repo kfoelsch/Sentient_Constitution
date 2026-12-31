@@ -12,17 +12,17 @@
 
 - ఎగువ సూచనలు: [§1](#1-purpose-role-and-scope) *ఉద్దేశం*.
 - దిగువ సూచనలు: [§3.2](#32-proposal-hearing-and-comment-window) ప్రతిపాదన, విచారణ, వ్యాఖ్యల గడువు.
-- కలిపి చదవాలి: [అధ్యాయం మూడు *మూలపాఠ్య సముదాయం*](definitions/corpus_and_authority.md#defi13-corpus) మరియు [*ఉపకేంద్రం*](definitions/corpus_and_authority.md#subcore).
+- కలిపి చదవాలి: [అధ్యాయం మూడు *మూలపాఠ్య సముదాయం*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) మరియు [*ఉపకేంద్రం*](definitions/subcore_03.integrative_corpus_and_authority.md#subcore).
 </details>
 
 <br>
 
 *సరళంగా చెప్పాలంటే: కేంద్రం, ఉపకేంద్రం, అమలు పాఠాలకు ఒకే సవరణ ప్రక్రియ ఉంటుంది. అమలు పాఠాన్ని సవరించడం ద్వారా కేంద్రాన్ని మార్చరాదు.*
 
-ఈ ప్రక్రియ రాజ్యాంగంలోని ప్రతి స్థాయిని, దాని [మూలపాఠ్య సముదాయం](definitions/corpus_and_authority.md#defi13-corpus) ను సవరిస్తుంది
+ఈ ప్రక్రియ రాజ్యాంగంలోని ప్రతి స్థాయిని, దాని [మూలపాఠ్య సముదాయం](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) ను సవరిస్తుంది
 
 - **కేంద్ర ఫైళ్లు:** కేంద్రంలోని మార్పు ఈ రాజ్యాంగ సవరణ.
-- **ఉపకేంద్ర ఫైళ్లు:** [ఉపకేంద్రం](definitions/corpus_and_authority.md#subcore) ఫైలులో మార్పు ఈ రాజ్యాంగ సవరణ.
+- **ఉపకేంద్ర ఫైళ్లు:** [ఉపకేంద్రం](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) ఫైలులో మార్పు ఈ రాజ్యాంగ సవరణ.
 - **అమలు పాఠం:** సమగ్ర పాఠంలో నమోదైన అమలు ఫైలును అదే ప్రక్రియతో సవరించాలి.
 
 ఇలాంటి ప్రతి మార్పు ఈ అధ్యాయాన్ని పూర్తిగా పాటించాలి. హక్కులను ప్రభావితం చేస్తే **విభాగం 4** అధిక పరిశీలన వర్తిస్తుంది. అమలు పాఠం సవరణగా కేంద్రం లేదా ఉపకేంద్రాన్ని మార్చరాదు.

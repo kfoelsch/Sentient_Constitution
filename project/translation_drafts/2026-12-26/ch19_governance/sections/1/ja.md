@@ -12,7 +12,7 @@
 
 - 上流：原則：[第二章](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role)（2.040）の統合された制約体系、[第四章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）から[第四章G部](core_04.060_rights_part_g.md)（4.060）までの基本的権利の最低基準。
 - 下流：[§§3–7](#3-authorization-and-legitimacy-of-governing-authority)（本章の管理責任と集団選択の要件）、[§8](#8-continuity-of-public-functions-and-handover)（公共機能の継続）、[サブコア10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)（S10-B）の一般的な**貢献、違反、地位**の測定（貢献軸と違反軸、全数値影響枠を含む）、[第十四章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)（14.000）の該当する**違反軸7、8、9枠**の認定に対する最終的な反憲法的非行指定。
-- 併読：[サブコア3-Aから3-C](subcore_03.010_definition_structure.md)（完全性、追跡、検証）、[第三章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)（3.000）（正規の定義）、[統治構造、監督、依存、分権、集中、市場構造、退出経路の完全性](definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)（権限配置、監督設計、依存、分権、集中、誘因経路、退出経路分析が遵守に実質的に影響するときに併せて参照する一群）。
+- 併読：[サブコア3-Aから3-C](subcore_03.010_definition_structure.md)（完全性、追跡、検証）、[第三章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)（3.000）（正規の定義）、[統治構造、監督、依存、分権、集中、市場構造、退出経路の完全性](definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration)（権限配置、監督設計、依存、分権、集中、誘因経路、退出経路分析が遵守に実質的に影響するときに併せて参照する一群）。
 </details>
 
 <br>

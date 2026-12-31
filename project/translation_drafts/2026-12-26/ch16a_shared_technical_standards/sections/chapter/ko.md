@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">본문 위치(비구속): 파일 구조와 읽기 규칙</span></strong></summary>
 
-> 이 파일은 **감응 주체 헌법의 일부**다. [하위 본문](definitions/corpus_and_authority.md#subcore) 파일로서 [제16장 포럼 계열, 상향 회부, 적시 해결 및 지원](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)에 붙어 있으며, 해당 장과 같은 효력을 갖고 본문 및 나머지 하위 본문과 한 텍스트로 읽을 때만 구속한다. 이는 **하위 본문 16-A**다. 2026-12-15에 추가되었다. 그전까지 §3~§6은 **CF-15.440**의 §8, §11, §12, §15였다(*기술 전문 포럼과 전문 재판부*).
+> 이 파일은 **감응 주체 헌법의 일부**다. [하위 본문](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) 파일로서 [제16장 포럼 계열, 상향 회부, 적시 해결 및 지원](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)에 붙어 있으며, 해당 장과 같은 효력을 갖고 본문 및 나머지 하위 본문과 한 텍스트로 읽을 때만 구속한다. 이는 **하위 본문 16-A**다. 2026-12-15에 추가되었다. 그전까지 §3~§6은 **CF-15.440**의 §8, §11, §12, §15였다(*기술 전문 포럼과 전문 재판부*).
 >
 > **상위 항목:** [제16장 §3.2 기술 포럼 영역](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 > **함께 읽기:** [제15장 §4 기본 관할과 주요 쟁점](core_15.000_forum.md#4-default-venue-and-primary-stakes).

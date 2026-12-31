@@ -26,7 +26,7 @@
 
 تین باب ایک سلسلے کے طور پر کام کرتے ہیں:
 
-- بتاتا ہے کہ تشکیل شدہ فریق کیا کرنے کا دعویٰ کرتا ہے اور عمل میں ہر عہدہ کون رکھ سکتا ہے ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- بتاتا ہے کہ تشکیل شدہ فریق کیا کرنے کا دعویٰ کرتا ہے اور عمل میں ہر عہدہ کون رکھ سکتا ہے ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - بتاتا ہے کہ یہ عہدے کیسے الگ رکھے جائیں ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - نظام اور الگ سے ادارے کی تصدیق کرتا ہے۔ ہر ایک عہدوں کو استعمال کرنے والا ایک پابند عمل ہے۔ نتائج نظامی یا ادارہ جاتی منشور کو واپس بھیجتا ہے۔ ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

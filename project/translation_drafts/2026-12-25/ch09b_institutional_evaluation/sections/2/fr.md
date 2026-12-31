@@ -55,9 +55,9 @@ Fondements
 
 - Préambule
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): les dimensions couvertes par ce fichier:
-    - [Participation](definitions/apex_participation_leg.md#participation): les personnes touchées par une institution peuvent soulever des préoccupations lors de son évaluation;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability): une institution est jugée selon ce qu’elle décide et détient réellement;
-    - [Supervision](definitions/apex_oversight_leg.md#oversight): plus la classe est élevée, plus l’examen est indépendant;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): les personnes touchées par une institution peuvent soulever des préoccupations lors de son évaluation;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability): une institution est jugée selon ce qu’elle décide et détient réellement;
+    - [Supervision](definitions/subcore_03.apex_oversight_leg.md#oversight): plus la classe est élevée, plus l’examen est indépendant;
   - [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims): les deux finalités auxquelles ce fichier contribue:
     - [Épanouissement](core_00.000_preamble.md#flourishing): la certification est réservée aux institutions dont les décisions servent les êtres sentients concernés;
     - [Continuité](core_00.000_preamble.md#continuity): l’évaluation repère les faiblesses avant qu’elles ne menacent les systèmes partagés;

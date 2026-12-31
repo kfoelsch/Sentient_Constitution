@@ -8,7 +8,7 @@
 <a id="56-class-p-ordinary-community-activity"></a>
 #### 5.6 Kegiatan Komunitas Biasa Kelas P
 
-Kelompok komunitas biasa tetap Kelas P selama kegiatannya di bawah setiap garis [Materialitas Spesifik Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Ini berlaku meski anggotanya banyak, sering bertemu, dan sangat berarti bagi yang dibantu. Misalnya, kelompok penjahit selimut yang memberi selimut kepada pengungsi yang baru tiba termasuk Kelas P.
+Kelompok komunitas biasa tetap Kelas P selama kegiatannya di bawah setiap garis [Materialitas Spesifik Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Ini berlaku meski anggotanya banyak, sering bertemu, dan sangat berarti bagi yang dibantu. Misalnya, kelompok penjahit selimut yang memberi selimut kepada pengungsi yang baru tiba termasuk Kelas P.
 
 **Ukuran adalah alasan memeriksa, bukan jawaban.** Banyak anggota atau sering bertemu menjadi alasan memeriksa apakah kelompok telah melintasi salah satu garis itu. Ukuran sendiri tidak pernah menentukan kelas sistem.
 

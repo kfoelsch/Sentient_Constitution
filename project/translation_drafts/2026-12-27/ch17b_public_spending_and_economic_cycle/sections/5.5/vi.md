@@ -10,5 +10,5 @@
 
 Chi tiêu điều chỉnh theo chỉ số trừ khi hội đồng quyết định khác cho một khoản cụ thể.
 
-- **Bằng phiếu công khai:** hội đồng quyết định bằng phiếu được công bố, nêu lý do, chi phí và ngày kết thúc không muộn hơn cuối [chu kỳ tài trợ](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle).
+- **Bằng phiếu công khai:** hội đồng quyết định bằng phiếu được công bố, nêu lý do, chi phí và ngày kết thúc không muộn hơn cuối [chu kỳ tài trợ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle).
 - **Không bao giờ chuyển nhu yếu:** không phiếu nào theo mục này chuyển nhu yếu sang nhóm khác.

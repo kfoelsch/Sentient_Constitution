@@ -21,7 +21,7 @@ El mapa puede cambiar de dos maneras, cada una con su propia vía:
 
   - Las pruebas buscan que el puesto lo ocupe un organismo que el sujeto, reclamante o impugnante no pueda presionar ni que pueda favorecerlos, y que mantenga el registro seguro y abierto a impugnación.
 
-  - Por ello debe estar fuera de su Línea de Control Material, no ocupar dos puestos del mismo registro ni alojar relaciones recíprocas o circulares, conservar íntegros el registro y su auditoría, remitir impugnaciones el día de recepción, no cobrar y revelar quién lo financia y gobierna. [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)
+  - Por ello debe estar fuera de su Línea de Control Material, no ocupar dos puestos del mismo registro ni alojar relaciones recíprocas o circulares, conservar íntegros el registro y su auditoría, remitir impugnaciones el día de recepción, no cobrar y revelar quién lo financia y gobierna. [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 
   - **Puesto vacante:** un puesto realmente vacante se rige por [§6.7](#67-gaps-in-the-map-for-operator-standing-records), no por este apartado.
 

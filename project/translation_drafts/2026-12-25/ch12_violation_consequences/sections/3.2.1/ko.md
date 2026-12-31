@@ -18,7 +18,7 @@
 - 기여 공로 경로, 즉 누가 일을 했다고 인정받는지이며 돈이나 대출은 아니다.
 - 감독 경로,
 - 인정 경로,
-- [영향력 경로](definitions/standing.md#defa36-influence-pathway)에서 정의하는 영향력 경로,
+- [영향력 경로](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway)에서 정의하는 영향력 경로,
 - **거버넌스 투표** 경로,
 - **이해관계자 참여** 경로,
 - [§4.5.7 돌봄과 관리 책임 제한](#457-care-and-stewardship-lock)에 명시된 돌봄과 관리 책임 경로,

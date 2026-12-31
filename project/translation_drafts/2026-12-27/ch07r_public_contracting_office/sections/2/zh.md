@@ -26,7 +26,7 @@
 
 - 序言:
   - [两个基本问题](core_00.000_preamble.md#two-fundamental-questions): 因为公共资金应奖励诚实交付，绝不为超支或缺陷付费;
-  - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad): [问责](definitions/apex_accountability_leg.md#accountability) 和 [监督](definitions/apex_oversight_leg.md#oversight), 因为每项投标分数、变更令和质量结果都保持公开;
+  - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad): [问责](definitions/subcore_03.apex_accountability_leg.md#accountability) 和 [监督](definitions/subcore_03.apex_oversight_leg.md#oversight), 因为每项投标分数、变更令和质量结果都保持公开;
 - 第二章原则:
   - [市场结构](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [第二章 §19.1.1 激励必须做什么](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

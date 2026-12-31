@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलशी संबंधित आधार:
-    - [सहभाग](definitions/apex_participation_leg.md#participation): अनौपचारिक व विनामूल्य काम औपचारिक प्रमाणपत्रांइतक्याच निकषांवर पात्र ठरते;
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): प्रत्येक वजन व मंजुरी निष्कर्ष त्याचा आधार व कोण आव्हान देऊ शकतो हे दाखवतो;
-    - [समयोचितता](definitions/apex_timeliness_leg.md#timeliness): वजने स्वयंचलित मोजली जातात, हस्तमंजुरीची प्रतीक्षा नाही;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): अनौपचारिक व विनामूल्य काम औपचारिक प्रमाणपत्रांइतक्याच निकषांवर पात्र ठरते;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रत्येक वजन व मंजुरी निष्कर्ष त्याचा आधार व कोण आव्हान देऊ शकतो हे दाखवतो;
+    - [समयोचितता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): वजने स्वयंचलित मोजली जातात, हस्तमंजुरीची प्रतीक्षा नाही;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): या फाइलमधून साधली जाणारी दोन्ही उद्दिष्टे:
     - [भरभराट](core_00.000_preamble.md#flourishing): संवेदनक्षम जीव अनावश्यक अडथळ्यांशिवाय तयार असलेल्या भूमिका मिळवतात;
     - [सातत्य](core_00.000_preamble.md#continuity): इतरांचा आधार असलेल्या भूमिका त्यासाठी तयार जीवांकडे असतात;

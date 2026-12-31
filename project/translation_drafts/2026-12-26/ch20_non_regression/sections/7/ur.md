@@ -16,7 +16,7 @@
   - [ذیلی حصہ 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) اور [باب چودہ](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) مستند ذمہ دار ہیں۔
 - بعد کا حوالہ: جائزے کے عملی طریقوں کے لیے نفاذی متن.
 - ساتھ پڑھیں:
-  - [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [باب اول — آئینی ذمہ داریوں کا رجسٹر](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000)؛
   - تبدیلی کے راستے اور انضمام پر [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md)؛
   - خانوں کی درجہ بندی نہ دہرانے والی طریقہ کار کی آزمائشوں کے لیے [باب اکیسویں](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000)۔

@@ -25,8 +25,8 @@ Hồ sơ Địa vị di chuyển giữa các bên áp dụng và tác động l�
 
 - Lời mở đầu:
 - [Bộ Tứ Hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành tố tệp này bao quát:
-  - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mỗi phép đo nêu tuyến và nguồn làm cơ sở;
-  - [Giám sát](definitions/apex_oversight_leg.md#oversight): người rà soát có thể kiểm tra phép đo theo cùng bảng ở mọi nơi;
+  - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mỗi phép đo nêu tuyến và nguồn làm cơ sở;
+  - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): người rà soát có thể kiểm tra phép đo theo cùng bảng ở mọi nơi;
 - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu tệp này phục vụ:
   - [Phồn vinh](core_00.000_preamble.md#flourishing): chăm sóc, sửa chữa, giảng dạy và tự chủ được nêu là tuyến lợi ích;
   - [Tính liên tục](core_00.000_preamble.md#continuity): sinh thái và chuyên cần là lĩnh vực riêng trên cả hai trục;

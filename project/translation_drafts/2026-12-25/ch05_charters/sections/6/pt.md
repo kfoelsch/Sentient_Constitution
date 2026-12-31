@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- Ler em conjunto com: [Linha de controle material](definitions/governance_architecture.md#defa-s48-material-control-line); [Registro de status](definitions/standing.md#defa312-standing-record).
+- Ler em conjunto com: [Linha de controle material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [Registro de status](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definições · Avaliação · Conformidade</span></strong></summary>
 
-- [Mapa de Funções da Carta](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [Carta do Sistema](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [Carta Institucional](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [Mapa de Funções da Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [Carta do Sistema](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [Carta Institucional](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *Em termos simples: a Carta do Sistema ou Carta Institucional é onde os assentos recebem titulares identificados. Ela contém uma lista publicada de quem pode ocupar cada assento nos atos que abrange, para que a parte não escolha seu próprio verificador. As regras que definem o posicionamento válido continuam no CAPÍTULO SEIS. A custódia segura dos registros de posição não fica numa lista separada: faz parte do mesmo mapa.*
 
-Toda Carta do Sistema ou Carta Institucional contém um [Mapa de Funções da Carta](definitions/systems_institutions_charters.md#defc-s92-charter-role-map): uma lista publicada de quem ocupa cada assento. O [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) exige esse mapa de todo adotante que pratique atos materialmente vinculantes e especifica o que deve ser nomeado. Esta seção diz o que a Carta do Sistema ou Carta Institucional faz com ele.
+Toda Carta do Sistema ou Carta Institucional contém um [Mapa de Funções da Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map): uma lista publicada de quem ocupa cada assento. O [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) exige esse mapa de todo adotante que pratique atos materialmente vinculantes e especifica o que deve ser nomeado. Esta seção diz o que a Carta do Sistema ou Carta Institucional faz com ele.

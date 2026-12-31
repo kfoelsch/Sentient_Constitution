@@ -39,7 +39,7 @@ Esses requisitos protegem a infraestrutura compartilhada e os sistemas que dela 
 
 **Certificação de sistemas de recursos compartilhados:**
 
-- Quando sistemas materialmente impactantes alocam, roteiam, financiam ou extraem de infraestrutura compartilhada ou de dependências fundacionais das quais outros sistemas ou sencientes dependem, aplica-se a [Certificação de alinhamento do sistema](definitions/system_certification.md#defc-s81-system-alignment-certification) sob o [Subnúcleo 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
+- Quando sistemas materialmente impactantes alocam, roteiam, financiam ou extraem de infraestrutura compartilhada ou de dependências fundacionais das quais outros sistemas ou sencientes dependem, aplica-se a [Certificação de alinhamento do sistema](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) sob o [Subnúcleo 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
   - **A classe define a profundidade:** O exame depende da [Subnúcleo 8-B — classe do sistema](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation). A classe decorre da função real, da dependência e do risco, não do nome dado pelo operador.
   - **Classe maior, mais provas:** Quanto maior a classe, mais forte a prova de que [Subnúcleo 8-B — devolve sua parte justa](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) e mais frequente a revisão.
   - **Crescimento exige reclassificação:** Se a dependência aumentar, o sistema deve ser reclassificado e certificado na classe superior.

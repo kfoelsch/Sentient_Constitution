@@ -34,28 +34,28 @@
 - 主题分流（必须参读）[第十二章 §4.5 特别限制](core_12.000_violation_consequences.md#45-special-locks)（12.000 §4.5）（*同一事实类别的问题3受限路径锁定分流——一般锁定，仅在场所廉正触发时适用场所服务*）；[子核心10-F §4.4 处理顺序](subcore_10.060_standing_integration.md#44-processing-order)（S10-F §4.4）（*反宪法不当行为审查入口*）。
 - 参照：
   - **问责与质疑：**
-    - [问责](definitions/apex_accountability_leg.md#accountability),
-    - [可质疑性](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [阻碍](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [可质疑性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [阻碍](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **俘获与审计：**
-    - [解决路径俘获](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [可审计性](definitions/transparency_and_audit.md#defo11-auditability),
+    - [解决路径俘获](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [可审计性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **证据与及时性：**
-    - 以及[证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)，
-    - [及时解决](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - 以及[证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)，
+    - [及时解决](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定义 (O · M · A · C)</span></strong></summary>
 
-- [问责](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [阻碍](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [可质疑性](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [解决路径俘获](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [可审计性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [及时解决](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [问责](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [阻碍](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [可质疑性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [解决路径俘获](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [可审计性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [及时解决](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *简言之，攻击使问责成为现实的机制，包括证据、核实、审理场所、常设记录、救济期限或质疑路径，不是第七项认定标准。经核实的影响已处于较高位时，评估者仍进行相同六项检查。低于这些位置的普通阻碍仍走普通常设记录流程。*
 
-**阻碍问责**并非独立ACMD标准。它指经核实的**行为**，使证据完整性、核实、审理程序、常设记录、救济期限或质疑和纠正路径等问责机制失效。应与常指结构性状态的[解决路径俘获](definitions/capture_and_resistance.md#capture-of-resolution-pathways)区分，本节评估造成、维持或利用该失效的行为。
+**阻碍问责**并非独立ACMD标准。它指经核实的**行为**，使证据完整性、核实、审理程序、常设记录、救济期限或质疑和纠正路径等问责机制失效。应与常指结构性状态的[解决路径俘获](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways)区分，本节评估造成、维持或利用该失效的行为。
 
 **沉默并非阻碍：** 有感知主体依[**第十一-D条**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence)（*沉默权*）行使沉默权绝非阻碍问责。销毁、隐瞒或伪造记录和证据则属于阻碍。
 

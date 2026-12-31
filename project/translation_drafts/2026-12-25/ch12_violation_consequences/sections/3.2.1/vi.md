@@ -18,7 +18,7 @@
 - các lối ghi nhận đóng góp, tức công nhận ai đã thực hiện công việc, không phải tiền hay cho vay;
 - các lối giám sát;
 - các lối công nhận;
-- các lối ảnh hưởng theo định nghĩa tại [Lối ảnh hưởng](definitions/standing.md#defa36-influence-pathway);
+- các lối ảnh hưởng theo định nghĩa tại [Lối ảnh hưởng](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway);
 - các lối **bỏ phiếu quản trị**;
 - các lối **tham gia của bên liên quan**;
 - các lối chăm sóc và bảo hộ theo [§4.5.7 Hạn chế chăm sóc và bảo hộ](#457-care-and-stewardship-lock);

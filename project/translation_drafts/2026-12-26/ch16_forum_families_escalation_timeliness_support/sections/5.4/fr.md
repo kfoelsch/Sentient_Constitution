@@ -29,7 +29,7 @@ Ces règles fixent la fréquence des examens et ce qui compte comme retard :
   - retard créé par soi-même, empilement procédural, choix opportuniste de forum ou fragmentation des dossiers servant à prolonger la résolution sans justification par étapes ;
   - traiter les allégations comme des données de qualité vérifiées pour gagner du temps ([Sous-noyau 10-B §4.5 Filtre des données vérifiées](subcore_10.020_standing_assessment.md#45-verified-input-gate)) ;
   - traiter les preuves restreintes ou un litige d’accès comme motif de colonne plus lente, de délai plus long ou de poursuite (les preuves restreintes ne ralentissent pas le délai) ;
-  - [Capture des voies de résolution](definitions/capture_and_resistance.md#capture-of-resolution-pathways) par retard, opacité ou biais du décideur ;
+  - [Capture des voies de résolution](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) par retard, opacité ou biais du décideur ;
   - tenir un objectif de débit, clôture ou rôle atteint pour une résolution en temps utile alors que le préjudice continue ;
   - affirmations d’efficacité contraires à [§9.2 Efficacité constitutionnelle](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) du Chapitre Deux qui :
     - omettent la vérification des faits ;

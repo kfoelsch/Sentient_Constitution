@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
-- Références en amont : [Chapitre Vingt et un §10.1 Continuité de la suprématie et des droits de contestation pendant la modification](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) continuité de la suprématie pendant la modification ; [Chapitre Trois *Pile des autorités et hiérarchie interne*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- Références en amont : [Chapitre Vingt et un §10.1 Continuité de la suprématie et des droits de contestation pendant la modification](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) continuité de la suprématie pendant la modification ; [Chapitre Trois *Pile des autorités et hiérarchie interne*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 - Sous-sections : [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - Références en aval : [§6](#6-disputes-involving-external-legal-orders) tribunaux externes et voies de réexamen interne préservées ; [Chapitre Vingt](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) non-régression face aux manœuvres de hiérarchie interne.
-- À lire avec : [Chapitre Trois *Pile des autorités et hiérarchie interne*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) selon le renvoi du texte opératoire de §4.1.
+- À lire avec : [Chapitre Trois *Pile des autorités et hiérarchie interne*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) selon le renvoi du texte opératoire de §4.1.
 </details>
 
 <br>

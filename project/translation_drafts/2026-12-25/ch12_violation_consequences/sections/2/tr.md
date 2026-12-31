@@ -16,8 +16,8 @@ Tek başına ceza, zarar gören varlığı onarımsız, nedeni de yerinde bırak
 
 - Önsöz:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bölümün taşıdığı ilkeler:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): doğrulanmış zarara yol açan onu onarmalıdır;
-    - [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness): zarar yayılmadan önce onarım ve önleme gelir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): doğrulanmış zarara yol açan onu onarmalıdır;
+    - [Zamanındalık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): zarar yayılmadan önce onarım ve önleme gelir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bölümün hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): zarar görenler mümkünse eski durumlarına getirilir;
     - [Süreklilik](core_00.000_preamble.md#continuity): zararın tekrarını önlemek ortak sistemleri korur;

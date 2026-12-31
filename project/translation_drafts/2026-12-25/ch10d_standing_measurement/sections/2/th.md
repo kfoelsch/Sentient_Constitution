@@ -26,8 +26,8 @@
 
 - อารัมภบท:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบที่ไฟล์นี้ใช้:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): วัดความช่วยเหลือและเสียหายเหมือนกันสำหรับทุกคน;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): มาตราร่วมให้ทุกคนดูได้ว่าใช้อย่างเป็นธรรมหรือไม่;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): วัดความช่วยเหลือและเสียหายเหมือนกันสำหรับทุกคน;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): มาตราร่วมให้ทุกคนดูได้ว่าใช้อย่างเป็นธรรมหรือไม่;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่ไฟล์นี้รองรับ:
     - [Flourishing](core_00.000_preamble.md#flourishing): กรณีคล้ายกันได้มาตราเหมือนกันเป็นฐานของความเป็นธรรม;
     - [Continuity](core_00.000_preamble.md#continuity): มาตราคงที่ทำให้เทียบการวัดข้ามปีได้;

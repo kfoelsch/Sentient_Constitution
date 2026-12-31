@@ -25,9 +25,9 @@
 
 - 전문:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 다루는 기둥:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): 모든 결과는 근거 기록과 규칙을 명시한다.
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): 심사자는 장애 중 수동 단계를 포함해 각 단계를 검토할 수 있다.
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): 확정 단계는 자동 실행되며 장애도 기한을 멈추지 않는다.
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): 모든 결과는 근거 기록과 규칙을 명시한다.
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): 심사자는 장애 중 수동 단계를 포함해 각 단계를 검토할 수 있다.
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 확정 단계는 자동 실행되며 장애도 기한을 멈추지 않는다.
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목적:
     - [Flourishing](core_00.000_preamble.md#flourishing): 존재는 제한 경로가 열리거나 닫힌 이유를 정확히 알 수 있다.
     - [Continuity](core_00.000_preamble.md#continuity): 기술이 고장 나도 결정은 같은 방식으로 계속된다.

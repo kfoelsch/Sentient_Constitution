@@ -29,10 +29,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 (O · M · A · C)</span></strong></summary>
 
-- [教育上の主体性](definitions/agency_consent_expression.md#defp41-educational-agency) · [O](definitions/agency_consent_expression.md#defp41-educational-agency) · [M](definitions/agency_consent_expression.md#educational-agency-a) · [A](definitions/agency_consent_expression.md#educational-agency-a) · [C](definitions/agency_consent_expression.md#educational-agency-c)
-- [意味ある主体性](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
-- [自己決定](definitions/agency_consent_expression.md#defp44-self-determination) · [O](definitions/agency_consent_expression.md#defp44-self-determination) · [M](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/agency_consent_expression.md#self-determination-constitutional-c)
-- [保護される特性](definitions/community_and_fairness.md#defp-s33-protected-characteristics) · [O](definitions/community_and_fairness.md#defp-s33-protected-characteristics) · [M](definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
+- [教育上の主体性](definitions/subcore_03.participation_agency_consent_expression.md#defp41-educational-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp41-educational-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#educational-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#educational-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#educational-agency-c)
+- [意味ある主体性](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
+- [自己決定](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [M](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-c)
+- [保護される特性](definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics) · [M](definitions/subcore_03.participation_community_and_fairness.md#protected-characteristics-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#protected-characteristics-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#protected-characteristics-constitutional-c)
 
 </details>
 
@@ -52,14 +52,14 @@
 - **説明責任：** 教育システムと運営者は、実際の学習と能力形成を妨げる門番的排除、強制、操作的設計、収奪について責任を負う。
 - **適時性：** 教育アクセスや異議申立ての権利がかかる場合の適時の救済。
 
-[教育上の主体性](definitions/agency_consent_expression.md#defp41-educational-agency)は第三章の自己決定、意味ある主体性、表現、教育上の主体性、生殖の自律、意思の完全性のまとまりで定義される。
+[教育上の主体性](definitions/subcore_03.participation_agency_consent_expression.md#defp41-educational-agency)は第三章の自己決定、意味ある主体性、表現、教育上の主体性、生殖の自律、意思の完全性のまとまりで定義される。
 
 **各項に適用される原則。** **第IV-A条**から**IV-C条**はそれぞれ第二章の三原則を教育に適用する。
 
-- **公正なアクセス**（[§3.1 公正](core_02.000_values_principles.md#31-fairness)）：[保護される特性](definitions/community_and_fairness.md#defp-s33-protected-characteristics)、その[代理指標](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact)、恣意的な分類を理由に教育経路を遮断し、過度に高額にし、偏らせてはならない。
-- **アクセシビリティ**（[§5.2 平易な言葉によるアクセシビリティ](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)）：有感知者が必要な[アクセシビリティ](definitions/community_and_fairness.md#defp-i1-accessibility)を得て経路を理解し、実際に利用できなければならない。紙の上だけのアクセスでは足りない。
-- **制限**（[§7.1 制限の規律](core_02.000_values_principles.md#71-limitation-discipline)）：制限や異なる扱いは[必要](definitions/harm_and_proportionality.md#defa-i6-necessity)かつ[比例的](definitions/harm_and_proportionality.md#defa-i7-proportionality)であり、可能な限り可逆的で、監督の対象でなければならない。
+- **公正なアクセス**（[§3.1 公正](core_02.000_values_principles.md#31-fairness)）：[保護される特性](definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics)、その[代理指標](definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact)、恣意的な分類を理由に教育経路を遮断し、過度に高額にし、偏らせてはならない。
+- **アクセシビリティ**（[§5.2 平易な言葉によるアクセシビリティ](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)）：有感知者が必要な[アクセシビリティ](definitions/subcore_03.participation_community_and_fairness.md#defp-i1-accessibility)を得て経路を理解し、実際に利用できなければならない。紙の上だけのアクセスでは足りない。
+- **制限**（[§7.1 制限の規律](core_02.000_values_principles.md#71-limitation-discipline)）：制限や異なる扱いは[必要](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)かつ[比例的](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)であり、可能な限り可逆的で、監督の対象でなければならない。
 
-**制度的保障と依存するシステム：** **第III条**（生存と必要不可欠なアクセス）の制度的保障は教育の確保にも使えるが、本条の最低基準を損なってはならない。有感知者が大きく依存するシステムが教育を提供し、価格を定め、ホストし、または遮断する場合がある。そうしたシステムには[サブコア 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)に基づく[システム整合認証](definitions/system_certification.md#defc-s81-system-alignment-certification)が適用される。その運用によって本条の権利最低基準を縮小してはならない。
+**制度的保障と依存するシステム：** **第III条**（生存と必要不可欠なアクセス）の制度的保障は教育の確保にも使えるが、本条の最低基準を損なってはならない。有感知者が大きく依存するシステムが教育を提供し、価格を定め、ホストし、または遮断する場合がある。そうしたシステムには[サブコア 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)に基づく[システム整合認証](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)が適用される。その運用によって本条の権利最低基準を縮小してはならない。
 
 **平等な地位：** 執行が問題となる場合、**第VI-A条**（尊厳と平等な道徳的地位）および**VI-C条**（差別禁止）は本条と共に適用される。

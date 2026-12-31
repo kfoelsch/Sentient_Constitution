@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">출처</span></strong></summary>
 
 - 상위: [제XXXIII조](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*채택 전환 거버넌스, 연속성 및 기준 재설정*).
-- 함께 읽기: [채택 전환](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- 함께 읽기: [채택 전환](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 작업 5: 신규 기관과 시스템을 첫날부터 정합화](#8-push-5-align-new-institutions-and-systems-from-day-one): 신규 기관과 시스템을 처음부터 정합하게 유지함;
 - **작업의 정직성을 지키는 것:**
   - [§9 범분야 역량, 인력 및 시민 준비](#9-cross-cutting-capability-workforce-and-civic-readiness): 제공 의무를 집행 가능하다고 선언하기 전에 필요한 훈련, 문해력 및 실용성 하한;
-  - [§10 검증된 단계, 대안 경로 및 안정 상태 인계](#10-verified-gates-off-ramps-and-steady-state-handoff): 다섯 작업이 검증된 단계 판단에 기여하고 정체 시 대안 경로를 발동하며 [채택 헌장](definitions/adoption_and_transition.md#defc-i1-adoption-charter)로 마무리되는 방식;
+  - [§10 검증된 단계, 대안 경로 및 안정 상태 인계](#10-verified-gates-off-ramps-and-steady-state-handoff): 다섯 작업이 검증된 단계 판단에 기여하고 정체 시 대안 경로를 발동하며 [채택 헌장](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)로 마무리되는 방식;
   - [§11 권리 하한 달성 원장](#11-rights-floor-attainment-ledger): 각 달성 원장의 규칙으로 측정 내용, 검증 방식, 영역 실패 시점, 공표 방식을 포함함; และ
   - [§12 집행 준비와 임시 보호](#12-enforcement-readiness-and-interim-protection): 권리 하한을 집행 가능하다고 선언하는 방식과 그때까지 감각 주체를 보호하는 것.

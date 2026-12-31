@@ -10,12 +10,12 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위 근거: [제XXXIII-A조](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity).
-- 정본 근거: 채택 전환 관문. [채택 전환 관문 기준](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- 정본 근거: 채택 전환 관문. [채택 전환 관문 기준](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 - 함께 읽기:
-  - [채택 전환 관문 기준](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
-  - [감사 가능성](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [이의제기 가능성](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [가역성](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [채택 전환 관문 기준](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
+  - [감사 가능성](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [이의제기 가능성](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [가역성](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -33,7 +33,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - **정의**
   - **범위 안:**
     - **포함:** 제제XXXIII-A조조에 따른 계획의 두 단계 사이 또는 채택 범위 확대 전의 지점을 포함한다. 한 기관의 작업 단계마다 별도 관문을 둘 수 있다.
-    - **규칙:** 각 관문에서 해당 단계의 [채택 전환 관문 기준](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)을 충족해야 진행된다. 그렇지 않으면 중단한다.
+    - **규칙:** 각 관문에서 해당 단계의 [채택 전환 관문 기준](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)을 충족해야 진행된다. 그렇지 않으면 중단한다.
   - **범위 밖:**
     - 헌법적 운영을 열거나 확대하지 않는 일반 이정표
     - 공표 기준 없는 재량 승인
@@ -44,11 +44,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-a"></a>
 
 - **측정과 평가**
-  - **주요 측정:** [감독 측정 계열](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **주요 측정:** [감독 측정 계열](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **주요 평가:** 행위 기록에서 공표 기준에 따른 기록된 결정 없이는 진행할 수 없었고 결정, 증거, 날짜가 영향을 받는 자에게 보이는지 확인한다.
 
-  - **보조 측정:** [채택 전환 관문 기준](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [감사 가능성](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [이의제기 가능성](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - **보조 측정:** [채택 전환 관문 기준](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [감사 가능성](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [이의제기 가능성](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 
     **보조 평가:** 주요 평가와 함께 당사자가 결정을 다툴 수 있었는지, 관문 없이 채택 범위가 확대되었는지 확인한다.
 

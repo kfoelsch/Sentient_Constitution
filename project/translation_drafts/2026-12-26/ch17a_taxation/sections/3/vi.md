@@ -20,7 +20,7 @@
 
 *Nói đơn giản, trước khi ban hành hay giữ một sắc thuế, hội đồng phải có thể trả lời có bằng văn bản cho từng câu hỏi này.*
 
-Mọi sắc thuế và thay đổi thuế phải vượt các phép thử này. Hội đồng nêu trong [Hồ sơ Hành vi](definitions/governance_architecture.md#act-record) cách đáp ứng từng phép thử:
+Mọi sắc thuế và thay đổi thuế phải vượt các phép thử này. Hội đồng nêu trong [Hồ sơ Hành vi](definitions/subcore_03.accountability_governance_architecture.md#act-record) cách đáp ứng từng phép thử:
 
 - **Công bằng và công khai:**
   - **Hợp pháp và công khai:**

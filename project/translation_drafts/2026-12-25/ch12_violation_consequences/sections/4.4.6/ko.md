@@ -14,7 +14,7 @@
 
 **제한이 닫는 것과 시점:**
 
-- **통제 경로:** [영향력 경로](definitions/standing.md#defa36-influence-pathway)을 두 형태 중 하나로 닫는다.
+- **통제 경로:** [영향력 경로](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway)을 두 형태 중 하나로 닫는다.
   - **기록 접촉 전용 제한**이 기본이다. 사건의 공개 포럼 사건 기록과 [제XVI-A조](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*영향 접촉과 로비 경계*)에 따라 기록 및 공개된 접촉을 제외한 모든 경로를 닫는다. 사적 경로, 접근 자리, 이익 교환, 조작된 지지, 압력을 금지한다.
   - **접촉 금지 제한:** 명시된 기구, 공직자 또는 체계와의 기록된 접촉도 닫는다. 존재는 공개 포럼 사건 기록에 여전히 제출할 수 있고 [§4.1.4 제한 자체가 제약하지 않는 것](#414-what-a-lock-does-not-itself-restrict)의 보호는 유지된다.
 - **판단:** 존재의 영향력 경로 사용이 위반 일부였다는 검증된 위반 판단.

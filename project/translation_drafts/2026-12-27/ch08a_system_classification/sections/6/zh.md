@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 上游: [子核心8-B 系统一致性认证评估](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- 参照阅读: [系统分类记录](definitions/system_certification.md#defc-s83-system-classification-record).
+- 参照阅读: [系统分类记录](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@
 按以下方式确定并记录依赖类型：
 
 - **采用发现的最强依赖：** 考察正常、劣化和对抗条件。包括依赖链、系统共同作用及多个系统累积产生的依赖。
-- **与系统等级并列记录：** [系统分类记录](definitions/system_certification.md#defc-s83-system-classification-record) 必须写明两者。字母常相同，但一个结论不能替代另一个。例如极大型制造商仅凭风险可属A类，而买方仅为Dep-L依赖。
+- **与系统等级并列记录：** [系统分类记录](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) 必须写明两者。字母常相同，但一个结论不能替代另一个。例如极大型制造商仅凭风险可属A类，而买方仅为Dep-L依赖。
 - **用途：** 依赖类型有助于确定谁是关键系统管理者（[子核心9-A §6 作为管理者的分类](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)）以及组件是否可承担较轻义务（[CS-8.305 §7 分类治理、披露与质疑](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

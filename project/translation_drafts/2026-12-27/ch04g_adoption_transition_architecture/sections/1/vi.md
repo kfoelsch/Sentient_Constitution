@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dẫn chiếu</span></strong></summary>
 
 - Nguồn: [Điều XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Quản trị Chuyển tiếp Tiếp nhận, Tính liên tục và Xác lập lại Cơ sở*).
-- Đọc cùng: [Chuyển tiếp Tiếp nhận](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- Đọc cùng: [Chuyển tiếp Tiếp nhận](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 Nỗ lực 5: Giữ Tổ chức và Hệ thống Mới Phù hợp từ Ngày Đầu](#8-push-5-align-new-institutions-and-systems-from-day-one): giữ tổ chức và hệ thống mới phù hợp từ đầu;
 - **Điều giữ các nỗ lực trung thực:**
   - [§9 Năng lực Xuyên suốt, Nhân lực và Sẵn sàng Công dân](#9-cross-cutting-capability-workforce-and-civic-readiness): sàn đào tạo, hiểu biết và khả năng sử dụng thực tế cần có trước khi tuyên bố nghĩa vụ cung cấp có thể thực thi;
-  - [§10 Các Mốc Xác minh, Lối thoát và Bàn giao Trạng thái Ổn định](#10-verified-gates-off-ramps-and-steady-state-handoff): cách năm nỗ lực hỗ trợ quyết định qua cửa kiểm chứng, kích hoạt lối thoát khi đình trệ và kết thúc vào [Hiến chương Tiếp nhận](definitions/adoption_and_transition.md#defc-i1-adoption-charter);
+  - [§10 Các Mốc Xác minh, Lối thoát và Bàn giao Trạng thái Ổn định](#10-verified-gates-off-ramps-and-steady-state-handoff): cách năm nỗ lực hỗ trợ quyết định qua cửa kiểm chứng, kích hoạt lối thoát khi đình trệ và kết thúc vào [Hiến chương Tiếp nhận](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter);
   - [§11 Sổ Đạt Sàn Quyền](#11-rights-floor-attainment-ledger): quy tắc cho mọi sổ đạt chuẩn, gồm đo gì, kiểm chứng thế nào, khi nào lĩnh vực thất bại và cách công bố; và
   - [§12 Sẵn sàng Thực thi và Bảo vệ Tạm thời](#12-enforcement-readiness-and-interim-protection): cách tuyên bố Sàn Quyền có thể thực thi và điều bảo vệ chủ thể có cảm giác đến lúc đó.

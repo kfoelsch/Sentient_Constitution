@@ -25,9 +25,9 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైలు మోసే అంశాలు:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ప్రతి విరాళాన్ని దాని అసలు మూలం వరకు అనుసరించగలగాలి;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): స్వతంత్ర స్థానాధికారం గుర్తింపు రక్షణ అభ్యర్థనలపై నిర్ణయిస్తుంది, అధిక పరిమితులను సమీక్షిస్తుంది;
-    - [Participation](definitions/apex_participation_leg.md#participation): ఎవరు పాలించాలో అధికారమిచ్చే సమాజమే నిర్ణయిస్తుంది, బయటి డబ్బు కాదు;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి విరాళాన్ని దాని అసలు మూలం వరకు అనుసరించగలగాలి;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): స్వతంత్ర స్థానాధికారం గుర్తింపు రక్షణ అభ్యర్థనలపై నిర్ణయిస్తుంది, అధిక పరిమితులను సమీక్షిస్తుంది;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): ఎవరు పాలించాలో అధికారమిచ్చే సమాజమే నిర్ణయిస్తుంది, బయటి డబ్బు కాదు;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైలు సేవ చేసే రెండు లక్ష్యాలు:
     - [Flourishing](core_00.000_preamble.md#flourishing): పాలించేవారు నిధులిచ్చేవారికి కాక తాము సేవ చేసే సంవేదనశీల జీవులకు జవాబుదారీగా ఉంటారు;
     - [Continuity](core_00.000_preamble.md#continuity): ఫలిత సమీక్ష కొత్త ప్రభావ మార్గాలు స్థిరపడకముందే వాటిని గుర్తిస్తుంది;

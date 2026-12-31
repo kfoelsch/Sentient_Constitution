@@ -13,5 +13,5 @@
 Ofisin bilgileri üç kaynaktan gelir
 
 - **Kendi erişimi:** [Bölüm Yedi §6.2 Bilgiye Erişim](core_07.000_independent_bodies.md#62-access-to-information) uyarınca görevlerinin gerektirdiği bilgileri kamu organlarından ve başkalarına yönelik riskini değerlendirdiği her organdan alabilir.
-- **Korunan bildirimler:** her hissedebilen varlık ofise risk bildirebilir. Bildiren kişi [Korunan Bildirim](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) (*Usulsüzlük İhbarı*) uyarınca korunur ve rıza vermedikçe ofis kimliğini açıklamaz.
+- **Korunan bildirimler:** her hissedebilen varlık ofise risk bildirebilir. Bildiren kişi [Korunan Bildirim](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) (*Usulsüzlük İhbarı*) uyarınca korunur ve rıza vermedikçe ofis kimliğini açıklamaz.
 - **Kamu istatistikleri:** Kamu Bilgilendirme Ofisinin yayımladığı istatistikleri kullanır ve bir istatistiğin riski yansıtıp yansıtmadığını kamu önünde sorgulayabilir.

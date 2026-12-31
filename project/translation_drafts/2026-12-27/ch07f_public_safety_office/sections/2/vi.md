@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dẫn chiếu</span></strong></summary>
 
 - Nguồn: [Chương Hai §4.1 Xử lý Rủi ro](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- Đọc cùng: [Quy tắc Thống kê Một chiều](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- Đọc cùng: [Quy tắc Thống kê Một chiều](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

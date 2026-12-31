@@ -34,7 +34,7 @@
 
 कौन संरक्षक है, यह [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) की भूमिका तय करती है। यह खंड उस भूमिका को विशिष्ट बनाने वाले प्रणाली-स्तरीय परीक्षण जोड़ता है। कर्तव्य कितने कठोर हैं, यह [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels) में तय है।
 
-परीक्षण प्रभावित प्रणाली के [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record) का उपयोग करते हैं, उसका **प्रभाव वर्ग** ([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)) और उसके **निर्भरता प्रकार** ([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))। ये प्रणाली वर्ग का अलग पैमाना नहीं बनाते। स्वामित्व और शृंखला के नियम [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) में हैं।
+परीक्षण प्रभावित प्रणाली के [System Classification Record](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) का उपयोग करते हैं, उसका **प्रभाव वर्ग** ([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)) और उसके **निर्भरता प्रकार** ([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))। ये प्रणाली वर्ग का अलग पैमाना नहीं बनाते। स्वामित्व और शृंखला के नियम [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) में हैं।
 
 कोई संगठन **महत्वपूर्ण प्रणाली संरक्षक** है यदि इनमें से कोई बात सत्य हो:
 

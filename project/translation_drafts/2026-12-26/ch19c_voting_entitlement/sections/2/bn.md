@@ -28,9 +28,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইল যে স্তম্ভ বহন করে:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): গুরুতর অসদাচরণে প্রতিকার পর্যন্ত মৌলিক কণ্ঠ স্থগিত হতে পারে;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): কণ্ঠের প্রতিটি সীমা ব্যক্তিনির্দিষ্ট ও পর্যালোচনাযোগ্য;
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): প্রত্যেক বাসিন্দা সত্তা মৌলিক প্রশ্নে সমান ওজনে ভোট দেয়;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): গুরুতর অসদাচরণে প্রতিকার পর্যন্ত মৌলিক কণ্ঠ স্থগিত হতে পারে;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): কণ্ঠের প্রতিটি সীমা ব্যক্তিনির্দিষ্ট ও পর্যালোচনাযোগ্য;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): প্রত্যেক বাসিন্দা সত্তা মৌলিক প্রশ্নে সমান ওজনে ভোট দেয়;
   - [দুই সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): ফাইল উভয় লক্ষ্যকে সেবা করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সত্তারা যে নিয়মে বাস করে তাতে তাদের প্রকৃত মত থাকে;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): ক্ষমতাসীনদের স্থায়ী করতে ভোটার তালিকা বদলানো যায় না;

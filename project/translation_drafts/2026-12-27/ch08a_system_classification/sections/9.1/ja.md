@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 異議申立ての提出先
 
-[領域固有の重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)に基づく分類判断には既存の経路で異議を申し立て、事務所、フォーラム、料金を追加しない：
+[領域固有の重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)に基づく分類判断には既存の経路で異議を申し立て、事務所、フォーラム、料金を追加しない：
 
 - **システムの場合：** [CS-8.305 §7.4 システム分類記録への異議申立て](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record)。
 - **機関の場合：**

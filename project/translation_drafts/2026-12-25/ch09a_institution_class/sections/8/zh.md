@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
-- 上游: [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- 上游: [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - 结合阅读: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -20,7 +20,7 @@
 
 *简言之，小型企业自行处理事务。只有越过界线的行为才需要宪法席位，反复应用的政策只计算一次。*
 
-由一名或少数感知者经营的小型企业自行决定事务，除非某项行为依[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)越过界线，否则无需设置宪法席位。
+由一名或少数感知者经营的小型企业自行决定事务，除非某项行为依[Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)越过界线，否则无需设置宪法席位。
 
 - **自身决定：** 企业无法左右市场条件且交易对方可以离开时，以下不属于具有重大约束力的行为。
   - 制造或销售什么

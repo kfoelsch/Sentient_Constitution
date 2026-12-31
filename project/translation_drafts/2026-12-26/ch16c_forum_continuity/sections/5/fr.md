@@ -14,7 +14,7 @@ Dans tout mode dégradé ou d’urgence, le système doit préserver au minimum 
 
 - l’accueil des affaires urgentes ;
 - l’autorité de secours provisoire d’urgence ;
-- l’orientation ou le tri suffisant pour identifier les affaires du socle des droits, de [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) et critiques pour la sécurité ;
-- la préservation des dossiers et de la chaîne de garde selon [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) ;
+- l’orientation ou le tri suffisant pour identifier les affaires du socle des droits, de [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) et critiques pour la sécurité ;
+- la préservation des dossiers et de la chaîne de garde selon [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ;
 - une voie de contestation des ordonnances d’urgence ;
 - une voie de rétablissement du réexamen ordinaire lorsque réalisable.

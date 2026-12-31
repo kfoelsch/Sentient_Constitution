@@ -23,7 +23,7 @@
 
 **उद्देश:** उपप्रकरण 10-F स्थान प्रक्रियेच्या प्रश्न ३ ला उत्तर देते, म्हणजे सत्यापित स्थान नोंदींतून पुढे काय होते. [उपप्रकरण 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) काय घडले ते ठरवते (प्रश्न १). [उपप्रकरण 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) ते किती चांगले किंवा वाईट होते ते मोजते (प्रश्न २). ही फाइल दोन्ही निश्चित मानते आणि [घटनात्मक चतुष्क](core_00.000_preamble.md#constitutional-tetrad) व [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims) लागू करून सत्यापित नोंदींचे परिणामांत रूपांतर करते.
 
-**[प्रवेश-नियंत्रित मार्ग](definitions/standing.md#defa35-gated-pathway)** ही विशिष्ट भूमिका, विशेषाधिकार किंवा प्रवेशप्रकार आहे जी स्थान परिणाम उघडू, मर्यादित करू किंवा बंद करू शकतो, जसे प्रशासनावर मतदान, संस्थेत अधिकार धारण करणे किंवा मंचावर सेवा. [बारावे प्रकरण §3.2 प्रतिबंध — सामान्य स्थान कुलपे](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) त्यांचे प्रकार सूचीबद्ध करते.
+**[प्रवेश-नियंत्रित मार्ग](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)** ही विशिष्ट भूमिका, विशेषाधिकार किंवा प्रवेशप्रकार आहे जी स्थान परिणाम उघडू, मर्यादित करू किंवा बंद करू शकतो, जसे प्रशासनावर मतदान, संस्थेत अधिकार धारण करणे किंवा मंचावर सेवा. [बारावे प्रकरण §3.2 प्रतिबंध — सामान्य स्थान कुलपे](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) त्यांचे प्रकार सूचीबद्ध करते.
 
 **भूमिका:** या फाइलचे स्थान:
 

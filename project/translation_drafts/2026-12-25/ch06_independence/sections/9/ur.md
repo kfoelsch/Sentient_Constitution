@@ -14,17 +14,17 @@
 
 - سابقہ بنیادیں:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [مادی طور پر پابند عمل کا ریکارڈ](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [قابل انتساب عمل](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [انتساب کی سالمیت](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [ریکارڈ کی سالمیت](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [مادی طور پر پابند عمل کا ریکارڈ](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [قابل انتساب عمل](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [انتساب کی سالمیت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [ریکارڈ کی سالمیت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - بعد کے استعمال: [CS-19.305 §10 قابل معائنہ قابل انتساب عمل](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — مشترکہ نشستوں کے قواعد](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*مشین سے جانچی جانے والی بنیادی شکل، عمل کی مدد، دوسری تعریف نہیں*).
 - ساتھ پڑھیں: [§5 غلط نشست کو معاملہ بھیجنا](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *سادہ الفاظ میں: ہر مادی طور پر پابند عمل کا ایک عمل ریکارڈ ہوتا ہے جو دکھاتا ہے کہ کیا ہوا، ہر نشست پر کون تھا، کیا فیصلہ ہوا اور چیلنج کہاں بھیجا جائے۔*
 
-ہر مادی طور پر پابند عمل کا قابل شناخت [مادی طور پر پابند عمل کا ریکارڈ](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) (**عمل کا ریکارڈ**) ہونا لازم ہے۔ عمل کا ریکارڈ کسی ایک قابل اطلاق کارروائی کے مخصوص سرکاری ریکارڈ میں شامل ہو سکتا ہے یا قابل انتساب، سالمیت محفوظ رکھنے والے باہم مربوط سرکاری ریکارڈز کے مجموعے میں۔ اگر موجودہ سرکاری ریکارڈ یا منسلک مجموعہ تمام مطلوبہ عناصر واضح طور پر شناخت کرے، ان کے روابط اور ورژن کی تاریخ محفوظ رکھے، اور مجاز سرکاری ریکارڈ کے راستے سے دستیاب ہو تو الگ نقل درکار نہیں۔
+ہر مادی طور پر پابند عمل کا قابل شناخت [مادی طور پر پابند عمل کا ریکارڈ](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) (**عمل کا ریکارڈ**) ہونا لازم ہے۔ عمل کا ریکارڈ کسی ایک قابل اطلاق کارروائی کے مخصوص سرکاری ریکارڈ میں شامل ہو سکتا ہے یا قابل انتساب، سالمیت محفوظ رکھنے والے باہم مربوط سرکاری ریکارڈز کے مجموعے میں۔ اگر موجودہ سرکاری ریکارڈ یا منسلک مجموعہ تمام مطلوبہ عناصر واضح طور پر شناخت کرے، ان کے روابط اور ورژن کی تاریخ محفوظ رکھے، اور مجاز سرکاری ریکارڈ کے راستے سے دستیاب ہو تو الگ نقل درکار نہیں۔
 
 عمل کے ریکارڈ میں کم از کم یہ شناخت ہونا ضروری ہے:
 

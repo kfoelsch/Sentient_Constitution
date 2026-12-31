@@ -13,7 +13,7 @@
 - Références en amont : [§7](#7-procedural-test-3--authority-chain-and-custody-validity) validité de garde ; [Chapitre Vingt-deux §5.1](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000 §5.1)hiérarchie interne des adoptants.
 - Sous-sections : [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties).
 - Références en aval : [§3](#3-amendment-procedure-requirements) avis et prise d’effet consignée.
-- À lire avec : **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mécanisme de classification des systèmes*) et [Sous-cœur 8-A — Classification des systèmes](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** cités au §12.1 ; [Chapitre Trois *Corpus*](definitions/corpus_and_authority.md#defi13-corpus).
+- À lire avec : **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mécanisme de classification des systèmes*) et [Sous-cœur 8-A — Classification des systèmes](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** cités au §12.1 ; [Chapitre Trois *Corpus*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 </details>
 
 <br>

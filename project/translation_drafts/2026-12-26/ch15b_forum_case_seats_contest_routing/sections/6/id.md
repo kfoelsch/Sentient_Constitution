@@ -19,7 +19,7 @@
 
 *Dengan kata sederhana: cara menggugat Catatan Standing, apa yang dapat diklaim, tindakan forum, dan ke mana tiap gugatan diarahkan.*
 
-Gugatan Catatan Standing adalah [Perkara Peninjauan](definitions/forums_and_routing.md#defa215-review-case). Catatan Standing dapat digugat sebelum atau sesudah pengajuan apa pun sebagai berikut:
+Gugatan Catatan Standing adalah [Perkara Peninjauan](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Catatan Standing dapat digugat sebelum atau sesudah pengajuan apa pun sebagai berikut:
 
 - **Mengajukan gugatan:**
   - Gugatan atas Catatan Standing sebelum pengajuan apa pun, kepada kustodian, otoritas pembuka catatan, atau kantor lembaga mana pun, dicatat pada Catatan Standing, ditandai *dalam gugatan*, dan dirutekan kustodian menurut [Subinti 10-B §8.3 Keberatan Diterima pada Catatan Standing](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record). Rentang tingkat menurut **Bab Enam belas §5** (*Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Antipenundaan*) berjalan sejak penerimaan itu, dan **Catatan Perkara Forum** dibuka saat gugatan mencapai forum.

@@ -26,8 +26,8 @@
 
 - الديباجة:
   - [رباعية الدستور](core_00.000_preamble.md#constitutional-tetrad): الركائز التي يحملها هذا الملف:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): تقع أثقل الواجبات حيث يكون ضرر الإخفاق أكبر؛
-    - [الإشراف](definitions/apex_oversight_leg.md#oversight): تحدد فئة النظام مدى دقة مراجعته؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): تقع أثقل الواجبات حيث يكون ضرر الإخفاق أكبر؛
+    - [الإشراف](definitions/subcore_03.apex_oversight_leg.md#oversight): تحدد فئة النظام مدى دقة مراجعته؛
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): الهدفان اللذان يخدمهما هذا الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): تنال الكائنات الواعية أكبر حماية حيث يكون اعتمادها أكبر؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تحظى الأنظمة المشتركة الحرجة بأقوى رعاية؛

@@ -13,12 +13,12 @@
 **ప్రాప్యత స్థితి:** సాధారణంగా పరిమితం ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications)).
 
 **గోప్యతా ఆధారాలు:**
-- [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational) — వ్యక్తిగత, రూపసాదృశ్య సమాచారం
-- [Identity Data Protection](definitions/privacy_and_information.md#defc21-identity-data-protection) — గుర్తింపుతో అనుసంధానమైన అనుమానం
-- [Likeness and Documentary Depiction Interface](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) మరియు [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) — రూపం, స్వరం
+- [Privacy (Informational)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — వ్యక్తిగత, రూపసాదృశ్య సమాచారం
+- [Identity Data Protection](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — గుర్తింపుతో అనుసంధానమైన అనుమానం
+- [Likeness and Documentary Depiction Interface](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) మరియు [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) — రూపం, స్వరం
 - [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*) — ఆరోగ్యం, బయోమెట్రిక్, ఆధార పదార్థంతో అనుసంధానమైన రికార్డులు
 - [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*) — జీవి స్వంత పరస్పర చర్యల నుంచి ఉద్భవించిన డేటా
-- [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary) — జీవుల నమోదు, పర్యవేక్షణ, కార్యకలాపాల అనుసరణ
+- [Surveillance Boundary](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — జీవుల నమోదు, పర్యవేక్షణ, కార్యకలాపాల అనుసరణ
 
 **నిర్వచనం:** గుర్తించిన లేదా సమంజసంగా గుర్తించగల జీవి గురించిన సమాచారం, మరణించిన జీవి సహా, ఇతర సమంజసంగా అందుబాటులో ఉన్న సమాచారంతో కలిపి లేదా స్వతంత్రంగా ఆ జీవితో అనుసంధానించగల సమాచారం. వ్యక్తిగత, సంబంధ, ప్రవర్తన, ఆరోగ్యం, ఆర్థిక, గుర్తింపు, ఆపాదన, భాగస్వామ్య సమాచారం, జీవి గురించిన అనుమానాలు ఇందులో ఉంటాయి. మారుపేరు, తొలగించిన పేరు, పూర్వ ప్రచురణ లేదా డేటా యజమాని మారడం వల్ల మళ్లీ గుర్తించడం సమంజసంగా సాధ్యమైనంతవరకు Type I నిర్వహణ ముగియదు. దిగువ ఉదాహరణల్లోని గుర్తింపు ఆధారాలు, తాళం చెవులు, సంతకాలు, గుర్తింపుచిహ్నాలు గుర్తింపు లేదా ప్రామాణీకరణకు ఉపయోగపడితే **Type K** కూడా అవుతాయి ([§6 Type K](#6-type-k-key--identity-and-verification-data)). ఉదాహరణలు ఇవి.
 - **గుర్తింపు ఆధారాలు, చిహ్నాలు:**

@@ -26,10 +26,10 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल में शामिल आधार:
-    - [Participation](definitions/apex_participation_leg.md#participation): प्रभावित संवेदनशील प्राणी चिंताएँ उठा सकते हैं और प्रमाणन को चुनौती दे सकते हैं;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): संस्था के नियंत्रण से बाहर का मंच निर्णय करता है और कारण संस्थागत प्रमाणन अभिलेख में प्रकाशित होते हैं;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): संस्था अपना समीक्षक नहीं चुनती;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): समीक्षा तय समय-सीमा में पूरी होती है;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): प्रभावित संवेदनशील प्राणी चिंताएँ उठा सकते हैं और प्रमाणन को चुनौती दे सकते हैं;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): संस्था के नियंत्रण से बाहर का मंच निर्णय करता है और कारण संस्थागत प्रमाणन अभिलेख में प्रकाशित होते हैं;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): संस्था अपना समीक्षक नहीं चुनती;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): समीक्षा तय समय-सीमा में पूरी होती है;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य जिनकी यह फ़ाइल सेवा करती है:
     - [Flourishing](core_00.000_preamble.md#flourishing): संवेदनशील प्राणी प्रमाणित संस्था पर भरोसा कर सकते हैं;
     - [Continuity](core_00.000_preamble.md#continuity): स्वतंत्र समीक्षा नियंत्रणाधीन संस्थाओं को साझा शक्ति रखने से रोकती है;

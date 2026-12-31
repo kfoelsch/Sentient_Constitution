@@ -16,8 +16,8 @@ Proteções se perdem mais por pequenos passos que por revogação: definição 
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os pilares que este capítulo sustenta:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): toda mudança que enfraquece uma garantia é identificada e deve ser justificada;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): toda mudança é comparada às garantias da Constituição;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): toda mudança que enfraquece uma garantia é identificada e deve ser justificada;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): toda mudança é comparada às garantias da Constituição;
   - [Dois Objetivos Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos servidos por este capítulo:
     - [Prosperidade](core_00.000_preamble.md#flourishing): as proteções de que dependem os seres sencientes não podem ser retiradas em silêncio;
     - [Continuidade](core_00.000_preamble.md#continuity): as garantias perduram no tempo e nas mudanças de poder;

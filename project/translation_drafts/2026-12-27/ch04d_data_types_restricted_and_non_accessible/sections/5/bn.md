@@ -13,12 +13,12 @@
 **প্রবেশাধিকার:** পূর্বনির্ধারিতভাবে সীমিত ([সাবকোর 4-A §4 প্রবেশাধিকারের স্তর](subcore_04.010_data_types.md#4-access-posture-bands); [সাবকোর 4-A §7 তথ্যের শ্রেণিবিন্যাস](subcore_04.010_data_types.md#7-data-classifications))।
 
 **গোপনীয়তার ভিত্তি:**
-- [গোপনীয়তা (তথ্যগত)](definitions/privacy_and_information.md#defc22-privacy-informational) — ব্যক্তিগত ও প্রতিচ্ছবির তথ্য
-- [পরিচয় তথ্যের সুরক্ষা](definitions/privacy_and_information.md#defc21-identity-data-protection) — পরিচয়সংযুক্ত অনুমান
-- [প্রতিচ্ছবি ও প্রামাণ্য উপস্থাপনার ইন্টারফেস](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) এবং [অনুচ্ছেদ IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*নিজের প্রতিচ্ছবি ও সুনামের মালিকানা*) — প্রতিচ্ছবি ও কণ্ঠ
+- [গোপনীয়তা (তথ্যগত)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — ব্যক্তিগত ও প্রতিচ্ছবির তথ্য
+- [পরিচয় তথ্যের সুরক্ষা](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — পরিচয়সংযুক্ত অনুমান
+- [প্রতিচ্ছবি ও প্রামাণ্য উপস্থাপনার ইন্টারফেস](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) এবং [অনুচ্ছেদ IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*নিজের প্রতিচ্ছবি ও সুনামের মালিকানা*) — প্রতিচ্ছবি ও কণ্ঠ
 - [অনুচ্ছেদ VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*নিজের দেহের মালিকানা*) — স্বাস্থ্য, বায়োমেট্রিক ও সাবস্ট্রেটসংযুক্ত নথি
 - [অনুচ্ছেদ IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*অভিজ্ঞতালব্ধ ও উদ্ভূত তথ্যের অধিকার*) — সংবেদনশীল সত্তার নিজস্ব মিথস্ক্রিয়ালব্ধ তথ্য
-- [নজরদারির সীমা](definitions/privacy_and_information.md#defc24-surveillance-boundary) — সংবেদনশীল সত্তার কাজের লগ, পর্যবেক্ষণ ও অনুসরণ
+- [নজরদারির সীমা](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — সংবেদনশীল সত্তার কাজের লগ, পর্যবেক্ষণ ও অনুসরণ
 
 **সংজ্ঞা:** শনাক্ত বা যুক্তিসংগতভাবে শনাক্তযোগ্য সংবেদনশীল সত্তা সম্পর্কে তথ্য, মৃত সত্তাসহ, এবং একা বা অন্য যুক্তিসংগতভাবে উপলব্ধ তথ্যের সঙ্গে তাকে যুক্ত করা যায় এমন তথ্য। ব্যক্তিগত, সম্পর্কগত, আচরণগত, স্বাস্থ্য, আর্থিক, পরিচয়, কৃতিত্ব নির্ধারণ ও অংশগ্রহণের তথ্য এবং সত্তা সম্পর্কে অনুমান এতে অন্তর্ভুক্ত। পুনরায় শনাক্ত করা যুক্তিসংগতভাবে সম্ভব থাকলে ছদ্মনাম, নাম অপসারণ, আগের প্রকাশ বা ধারক বদল ধরন I হিসেবে পরিচালনা শেষ করে না। নিচের পরিচয় ও যাচাই উপাদান, যেমন পরিচয়পত্র, চাবি, স্বাক্ষর ও শনাক্তকারী, পরিচয় নির্ধারণ বা সত্যতা যাচাইয়ে কাজ করলে **ধরন K-ও** ([§6 ধরন K](#6-type-k-key--identity-and-verification-data))। উদাহরণ
 

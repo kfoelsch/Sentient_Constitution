@@ -10,9 +10,9 @@
 
 سادہ الفاظ میں جاری پابندیوں اور دی گئی تلافی کا بڑھتا فرق ایک انتباہ ہے۔
 
-جاری پابندیوں کا شروع شدہ تلافیوں اور طے شدہ بحالیوں سے تناسب [آئینی کارکردگی کی پیمائش کا خاندان](definitions/apex_constitutional_performance.md#measuring-constitutional-performance) کے تحت آئینی کارکردگی کا اشاریہ ہے۔ مسلسل مدتوں میں بڑھتا تناسب درج ذیل کا ثبوت ہے۔
+جاری پابندیوں کا شروع شدہ تلافیوں اور طے شدہ بحالیوں سے تناسب [آئینی کارکردگی کی پیمائش کا خاندان](definitions/subcore_03.apex_constitutional_performance.md#measuring-constitutional-performance) کے تحت آئینی کارکردگی کا اشاریہ ہے۔ مسلسل مدتوں میں بڑھتا تناسب درج ذیل کا ثبوت ہے۔
 
-- خلاف ورزی کی جانب [قابل اجتناب بوجھ](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)؛ اور
+- خلاف ورزی کی جانب [قابل اجتناب بوجھ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)؛ اور
 - تلافی کی جانب [§5 نفاذ کی حقیقت پسندی اور تلافی کے نظام](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) کے تحت کاغذی راستے کی ناکامی۔
 
 یہ تناسب غیر جانب دار عملی پیمانہ نہیں۔

@@ -25,8 +25,8 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైలు కవర్ చేసే అంశాలు:
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): పునరావృత దాడులకు స్థిరంగా స్పందిస్తారు;
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): సమీక్షకులు ఒకే నమూనాను ఒకే విధంగా గుర్తిస్తారు;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): పునరావృత దాడులకు స్థిరంగా స్పందిస్తారు;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): సమీక్షకులు ఒకే నమూనాను ఒకే విధంగా గుర్తిస్తారు;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైలు సేవించే రెండు లక్ష్యాలు:
     - [వికాసం](core_00.000_preamble.md#flourishing): పునరావృతమయ్యే ఎత్తుగడల నుంచి సంవేదన జీవులను రక్షిస్తారు;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): నమూనాలను ముందుగా గుర్తించడం రక్షణలు క్షీణించకుండా ఉంచుతుంది.

@@ -19,4 +19,4 @@
 
 *En términos sencillos: si se cambian derechos, vías de foros o reglas de integridad, se exige revisión más estricta, independiente y con registro oficial público e impugnable antes de contar como adoptado.*
 
-Toda reforma propuesta que afecte materialmente los Pisos de Derechos del Capítulo Cuatro, las vías de adjudicación o las condiciones de integridad y supervisión recibe [Escrutinio elevado](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). Debe recibir revisión independiente y publicación impugnable antes de adoptarse.
+Toda reforma propuesta que afecte materialmente los Pisos de Derechos del Capítulo Cuatro, las vías de adjudicación o las condiciones de integridad y supervisión recibe [Escrutinio elevado](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny). Debe recibir revisión independiente y publicación impugnable antes de adoptarse.

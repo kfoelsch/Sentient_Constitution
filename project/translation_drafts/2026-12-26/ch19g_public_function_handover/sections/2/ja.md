@@ -25,9 +25,9 @@
 
 - 前文：
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad)：
-    - [適時性](definitions/apex_timeliness_leg.md#timeliness)：所管機関が遂行できないときも機能は続く。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：仕事を所管する機関が引継ぎの費用を負い、責任を負う。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：当事者は受け手を選ばず、受け手は指示を受けない。
+    - [適時性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：所管機関が遂行できないときも機能は続く。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：仕事を所管する機関が引継ぎの費用を負い、責任を負う。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：当事者は受け手を選ばず、受け手は指示を受けない。
   - [憲法の二つの目的](core_00.000_preamble.md#two-constitutional-aims)：[継続性](core_00.000_preamble.md#continuity)。所管機関が機能不全に陥っても公共機能は存続する。
 - 第2章の原則：
   - [§15.7 期限徒過時の上申](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)。

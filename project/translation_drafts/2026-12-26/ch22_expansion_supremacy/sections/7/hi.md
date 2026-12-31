@@ -17,7 +17,7 @@
   - [अध्याय तेईस §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*आदर्श संविधान; कौन अंगीकार कर सकता है; अंगीकरण न होने का प्रवर्तन पर अर्थ*).
 - उपखंड: [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks).
 - आगामी: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) यहाँ बताए सीमित बाध्यकारी प्रभाव में ही लागू होते हैं; [अध्याय इक्कीस §12](core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12) एकमात्र अंगीकरण प्रक्रिया है।
-- साथ पढ़ें: [अधिकारों का क्रम और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*वैध स्रोत, अंगीकरण और शासन-स्तर के दायरे में सर्वोच्चता*); [अध्याय तेईस §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*आंशिक अंगीकरण निकाय के मौजूदा भूमि, परामर्श या FPIC कर्तव्य न घटाए*)।
+- साथ पढ़ें: [अधिकारों का क्रम और आंतरिक पदानुक्रम](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*वैध स्रोत, अंगीकरण और शासन-स्तर के दायरे में सर्वोच्चता*); [अध्याय तेईस §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*आंशिक अंगीकरण निकाय के मौजूदा भूमि, परामर्श या FPIC कर्तव्य न घटाए*)।
 </details>
 
 <br>

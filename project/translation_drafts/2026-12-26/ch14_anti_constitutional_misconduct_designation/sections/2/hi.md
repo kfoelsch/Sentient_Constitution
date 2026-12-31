@@ -16,8 +16,8 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): इस अध्याय के अंग:
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): सभी की निर्भर सुरक्षा पर हमला करने वालों को जवाब देना होगा;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): असंवैधानिक कदाचार का पदनाम सीमित है और दुरुपयोग के विरुद्ध अतिरिक्त सुरक्षा रखता है;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): सभी की निर्भर सुरक्षा पर हमला करने वालों को जवाब देना होगा;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): असंवैधानिक कदाचार का पदनाम सीमित है और दुरुपयोग के विरुद्ध अतिरिक्त सुरक्षा रखता है;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह अध्याय सेवा करता है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): प्रत्येक संवेदनशील प्राणी की निर्भर सुरक्षाओं का बचाव होता है;
     - [निरंतरता](core_00.000_preamble.md#continuity): सबसे गंभीर हानि को नाम देना समय के साथ संवैधानिक व्यवस्था की रक्षा करता है;

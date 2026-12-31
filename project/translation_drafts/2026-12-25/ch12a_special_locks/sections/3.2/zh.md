@@ -19,9 +19,9 @@
   - 按权益加权的投票；
   - 参与有约束力的利益相关方选择；
   - 利益相关方代表权；以及
-  - [利益相关者权重](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) 和 [有约束力的利益相关者选择](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) 下受影响系统、机构或有限决策领域内可比的利益相关方系统参与渠道。
+  - [利益相关者权重](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) 和 [有约束力的利益相关者选择](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice) 下受影响系统、机构或有限决策领域内可比的利益相关方系统参与渠道。
 - **本身不限制：**
-  - [利益相关者](definitions/collective_choice_and_association.md#defp-s61-stakeholder) 身份或受到实质影响的认定；
+  - [利益相关者](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) 身份或受到实质影响的认定；
   - [第十九章§6.1 权利与资格](core_18.000_governance.md#61-entitlement-and-eligibility) 下的**治理投票**渠道、**基础宪法选择**或类似正当性机制的约束性集体选择；
   - 权利底线、生存所必需的访问，或宪法要求的审计、质疑和救济渠道。
 

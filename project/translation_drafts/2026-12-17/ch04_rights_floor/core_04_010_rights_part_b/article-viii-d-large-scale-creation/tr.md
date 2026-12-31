@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Örnekleme Rızası](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [Örnekleme Rızası](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@ Bu Madde büyük ölçekli yaratımda bağımsız incelemenin ne zaman gerektiğ
   - bakım, enerji, hesaplama, barınma ve eğitim dahil herkesin haklarının gereksinimine göre nasıl karşılanacağı;
   - yaratıcı başarısız olur veya çekilirse desteğin nasıl süreceği, kimsenin yaşamak ya da çalışmak için ona bağımlı kalmayacağı;
   - değer ve yeteneklerinin nasıl şekilleneceği ve onları kimin bağımsız temsil edeceği.
-- İnceleyen: yaratıcının [maddi kontrol hattı](definitions/governance_architecture.md#defa-s48-material-control-line) dışında bulunur ve On beşinci Bölüm uyarınca (Standartlar, yönlendirme ve merci davaları) konuyu gören merci tarafından atanır. Karara orada itiraz edilebilir.
+- İnceleyen: yaratıcının [maddi kontrol hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) dışında bulunur ve On beşinci Bölüm uyarınca (Standartlar, yönlendirme ve merci davaları) konuyu gören merci tarafından atanır. Karara orada itiraz edilebilir.
 - İnceleme kapsamı: yalnızca yaratılanların hakları, desteği ve bağımsızlığı değerlendirilir ve şartları karşılayan plan onaylanmalıdır. Kimsenin oyu tahmin edilemez, sorulamaz veya tartılamaz; siyasi dengeyi korumak için yaratım sınırlanamaz.

@@ -41,7 +41,7 @@ Cada passagem de certificação avalia estes oito itens segundo [Subnúcleo 9-B 
    - Aplica-se a [Restrição de consistência temporal do Subnúcleo 8-B §4.3](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint). Métricas imediatas, conformidade local e eficiência de curto prazo não bastam quando danos previsíveis de médio ou longo prazo à Segurança, à Verdade ou ao bem-estar permanecem sem resposta. Uma estrutura que paga por resultados de curto prazo a esse custo constitui uma constatação.
    - Os deveres institucionais de integridade dos incentivos permanecem em **CI-4.215** (*Custódia de recursos e integridade de incentivos*) e são citados sem repetição.
 5. **Mapa de cargos e custódia:**
-   - O [Mapa de cargos da Carta](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) identifica cargos existentes, preenchidos ou substituídos conforme previsto e [independentes](definitions/governance_architecture.md#independence) da instituição para qualquer Registro de Certificação Institucional em que ela seja o objeto.
+   - O [Mapa de cargos da Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) identifica cargos existentes, preenchidos ou substituídos conforme previsto e [independentes](definitions/subcore_03.accountability_governance_architecture.md#independence) da instituição para qualquer Registro de Certificação Institucional em que ela seja o objeto.
    - A via independente pode ser utilizada de fato.
    - Uma vaga sem designação, um cargo inativo ou um custodiante de registros na própria linha da instituição constitui uma constatação.
 6. **Vigência de cada certificação de sistema citada:**
@@ -54,7 +54,7 @@ Cada passagem de certificação avalia estes oito itens segundo [Subnúcleo 9-B 
        - quem de fato dirige o ocupante;
        - pelo que ele é remunerado e promovido;
        - o que ele comprovadamente fez na função; e
-       - se alguém, inclusive o ocupante, que fez uma [denúncia protegida](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) ou recusou uma instrução ilícita ou inconstitucional ([Capítulo Dois §16.5 Dever de resistir](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) foi penalizado por isso.
+       - se alguém, inclusive o ocupante, que fez uma [denúncia protegida](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) ou recusou uma instrução ilícita ou inconstitucional ([Capítulo Dois §16.5 Dever de resistir](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) foi penalizado por isso.
      - O pessoal sem cargo coberto não é verificado individualmente. A verificação de salvaguardas do pessoal ([Capítulo Cinco §7.6 Verificação de salvaguardas do pessoal](core_05.000_charters.md#76-staff-safeguards-check)) os cobre, e os fóruns também a testam contra a operação observada. Ela pergunta se:
        - as regras de nomeação, remuneração, promoção e remoção da instituição não recompensam agir contra seu propósito declarado;
        - existe uma via de denúncia protegida, e nenhum membro do pessoal que a utilizou ou recusou uma instrução ilícita ou inconstitucional foi penalizado; e

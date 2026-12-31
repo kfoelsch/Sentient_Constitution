@@ -7,7 +7,7 @@
 
 #### 3.5 시스템 헌장 또는 기관 헌장의 제출 기한
 
-적용 대상 시스템 또는 기관은 다음 일정에 따라 [시스템 헌장](definitions/systems_institutions_charters.md#defc-s911-system-charter) 또는 [기관 헌장](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)을 공개한다.
+적용 대상 시스템 또는 기관은 다음 일정에 따라 [시스템 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) 또는 [기관 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)을 공개한다.
 
 - **신규 시스템 또는 기관:** 가동하거나 타인에게 권한을 행사하기 전에 공개한다.
 - **이미 운영 중인 경우:** 다음 분류 검토나 인증 시점 또는 [§3.6 시스템·기관 헌장이 없는 경우](#36-if-a-system-charter-or-institutional-charter-is-missing)의 요청에 따른 해결 기간 안에 공개한다. 둘 중 먼저 오는 시점까지다. 공개할 때까지 불이행 상태다.

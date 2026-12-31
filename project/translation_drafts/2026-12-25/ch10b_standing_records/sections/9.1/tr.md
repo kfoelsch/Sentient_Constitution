@@ -21,10 +21,10 @@ Yanlış sicil yetkilisine sunulan iletilir ve tarihi korunur. Reddedilmez.
 
 **Sicil yetkilisinin yaptıkları:**
 - Şartı Rol Haritası ve oluşum kontrolü beyanıyla alır, sürümü ve sunma tarihini kaydeder. Yayınlamayı seçen P Sınıfı İşleten Taraf dahil herkes sunabilir.
-- Yalnız [Bölüm Beş §5 Sistem ve Kurum Şartlarının Belirtmesi Gerekenler](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) asgarisine göre tamlığı kontrol eder: her öğe vardır, her [Şart İşaretçisi](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) çözümlenir ve sunan yönetim yetkilisi veya onun adına hareket edendir.
+- Yalnız [Bölüm Beş §5 Sistem ve Kurum Şartlarının Belirtmesi Gerekenler](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) asgarisine göre tamlığı kontrol eder: her öğe vardır, her [Şart İşaretçisi](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) çözümlenir ve sunan yönetim yetkilisi veya onun adına hareket edendir.
 - Tam olduğunu belirten veya eksikleri listeleyen tarihli makbuz verir.
 - Sunumların, sürümlerin, değişikliklerin ve inceleme tarihlerinin açık sicilini tutar. İki tür aynı biçimi kullanır.
-- [Bölüm Beş §3.6 Sistem veya Kurum Şartı Eksikse](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) uyarınca talebi ve [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) uyarınca içeriden sınır aşımı bildirimini alır, yargılamadan **CF-15.415 §4** (*Giriş Triyaj Kuruluşu*) uyarınca yönlendirmeye iletir.
+- [Bölüm Beş §3.6 Sistem veya Kurum Şartı Eksikse](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) uyarınca talebi ve [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) uyarınca içeriden sınır aşımı bildirimini alır, yargılamadan **CF-15.415 §4** (*Giriş Triyaj Kuruluşu*) uyarınca yönlendirmeye iletir.
 
 **Yapmadıkları:**
 - Oluşum veya işleyiş için izin vermez ya da esirgemez.

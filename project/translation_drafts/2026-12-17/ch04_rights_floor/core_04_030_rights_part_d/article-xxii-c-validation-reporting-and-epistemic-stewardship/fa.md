@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف (O · M · A · C)</span></strong></summary>
 
-- [ردپای بوم‌شناختی](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/ecology_and_sustainability.md#ecological-footprint-c)
-- [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [حقیقت (قید قانون اساسی)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [ردپای بوم‌شناختی](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-c)
+- [شفافیت](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [حقیقت (قید قانون اساسی)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -37,7 +37,7 @@
 
 هرگاه افشا بر اساس **فصل دو §19** (*هم‌سویی مشوق‌ها و تسخیر سامانه*) محدود شود، محدودیت‌ها باید دقیقاً محدود، زمان‌مند و قابل بازبینی بمانند.
 
-- **داده‌های ردپای بوم‌شناختی:** گزارش‌دهی این زیربخش، شفافیتِ [ردپای بوم‌شناختی](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) را که در **فصل سه** تعریف شده، اجرا می‌کند.
+- **داده‌های ردپای بوم‌شناختی:** گزارش‌دهی این زیربخش، شفافیتِ [ردپای بوم‌شناختی](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) را که در **فصل سه** تعریف شده، اجرا می‌کند.
   - همه sentientها باید به گزارش‌دهی شفاف و قابل استفاده برای تصمیم‌گیری دسترسی داشته باشند.
   - سامانه‌های **رده A**، **رده B** و **رده C**، طبق تعریف در [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*سازوکار طبقه‌بندی سامانه*) و [زیرمجموعه 8-A — طبقه‌بندی سامانه](subcore_08.010_system_classification.md#subcore-8-a-system-classification)، باید همین دسترسی را فراهم کنند.
   - گزارش باید مصرف انرژی و منابع و اثرهای برآوردشده بر جهان طبیعی را به‌گونه‌ای پوشش دهد که برای مقایسه، حسابرسی و کاهش ردپا کافی باشد.

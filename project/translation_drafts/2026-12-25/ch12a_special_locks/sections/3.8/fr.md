@@ -16,7 +16,7 @@
 - un constat de violation a été vérifié ;
 - le constat reste ouvert ou le préjudice n’a pas été réparé de manière significative ;
 - le constat montre une conduite consciente ou intentionnelle d’un des types suivants ; et
-- la conduite était matérielle selon la définition de [Matérialité](definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+- la conduite était matérielle selon la définition de [Matérialité](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality).
 
 **Types de conduite concernés :**
 

@@ -25,8 +25,8 @@ Pengambilalihan, manipulasi bukti, dan dominasi pasar atau informasi berulang di
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dicakup berkas ini
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): bentuk serangan berulang ditanggapi secara konsisten;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): peninjau mengenali pola yang sama dengan cara yang sama;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): bentuk serangan berulang ditanggapi secara konsisten;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): peninjau mengenali pola yang sama dengan cara yang sama;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini
     - [Perkembangan Sejahtera](core_00.000_preamble.md#flourishing): makhluk berkesadaran dilindungi dari taktik yang akan berulang;
     - [Keberlanjutan](core_00.000_preamble.md#continuity): pengenalan pola sejak dini mencegah pengikisan perlindungan;

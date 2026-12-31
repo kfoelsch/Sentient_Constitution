@@ -13,7 +13,7 @@
 Kunci permanen hanya jika forum yang menetapkannya mencatat dalam catatan kunci, berdasarkan temuan pelanggaran terverifikasi, salah satu dari dua dasar kunci permanen berikut
 
 - **Perilaku antikonstitusional yang menyeluruh.** Penetapan akhir menurut [Bab Empat Belas](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), dengan temuan bahwa perilaku itu meresapi kendali, operasi, atau tujuan subjek sehingga tidak ada bagian subjek yang dapat dipisahkan darinya dan dipercaya, atau
-- **Bahaya Tak Terpulihkan yang Belum Dipulihkan.** [Kerugian Tak Terpulihkan](definitions/harm_and_proportionality.md#defa16-irreversible-harm) terverifikasi yang pemulihan wajibnya belum diberikan dan tidak dapat diberikan melalui restitusi atau pemulihan pengganti yang sah. Insolvensi subjek sendiri bukan berarti pemulihan tidak dapat diberikan, dan dasar ini dicatat atau dikonfirmasi pada penghitungan akhir saat hasil likuidasi diketahui, bukan saat perintah.
+- **Bahaya Tak Terpulihkan yang Belum Dipulihkan.** [Kerugian Tak Terpulihkan](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) terverifikasi yang pemulihan wajibnya belum diberikan dan tidak dapat diberikan melalui restitusi atau pemulihan pengganti yang sah. Insolvensi subjek sendiri bukan berarti pemulihan tidak dapat diberikan, dan dasar ini dicatat atau dikonfirmasi pada penghitungan akhir saat hasil likuidasi diketahui, bukan saat perintah.
 
 - **Kunci mana yang dapat permanen**
   - Hanya Kunci Reformasi Pembubaran yang didefinisikan di sini sebagai dapat permanen.

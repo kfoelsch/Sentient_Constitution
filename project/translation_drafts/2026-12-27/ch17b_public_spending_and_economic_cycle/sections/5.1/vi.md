@@ -10,8 +10,8 @@
 
 Mỗi thước đo liên tục đo mức độ nền kinh tế cách trạng thái bình thường.
 
-- **Quốc gia:** [Thước đo Kinh tế Quốc gia](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) bao quát toàn bộ bên áp dụng, dù bên đó có tự gọi mình là quốc gia hay không.
-- **Khu vực:** [Thước đo Kinh tế Khu vực](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) bao quát một khu vực so với trạng thái bình thường của chính nó. Mỗi bên áp dụng có khu vực giữ một thước đo cho từng khu vực.
+- **Quốc gia:** [Thước đo Kinh tế Quốc gia](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) bao quát toàn bộ bên áp dụng, dù bên đó có tự gọi mình là quốc gia hay không.
+- **Khu vực:** [Thước đo Kinh tế Khu vực](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) bao quát một khu vực so với trạng thái bình thường của chính nó. Mỗi bên áp dụng có khu vực giữ một thước đo cho từng khu vực.
 
 Cùng ba mốc tạo thang đo cho mỗi thước đo.
 

@@ -48,4 +48,4 @@
 - роспуск органа или назначение ему последствий, что относится к рассматривающему дело форуму; и
 - полномочия чрезвычайной коллегии, определенные в [Глава шестнадцать §7 Цепочка эскалации, мощность и чрезвычайное замещение](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
 
-**Цикл финансирования:** все сроки в таких циклах используют годовой [цикл финансирования](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) из [Глава девятнадцать §8 Непрерывность публичных функций и передача](core_18.000_governance.md#8-continuity-of-public-functions-and-handover).
+**Цикл финансирования:** все сроки в таких циклах используют годовой [цикл финансирования](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) из [Глава девятнадцать §8 Непрерывность публичных функций и передача](core_18.000_governance.md#8-continuity-of-public-functions-and-handover).

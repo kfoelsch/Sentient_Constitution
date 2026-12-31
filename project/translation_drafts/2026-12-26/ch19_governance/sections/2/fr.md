@@ -16,10 +16,10 @@ Tout système de règles repose sur l’autorité de quelqu’un pour les établ
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers portés par ce chapitre :
-    - [Participation](definitions/apex_participation_leg.md#participation) : les gouvernés ont voix au choix de ceux qui gouvernent et de la manière de gouverner ;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : le pouvoir de gouverner doit se gagner, se conserver et rendre compte de ses actes ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : la légitimité est ouverte au contrôle, elle ne se déclare pas simplement ;
-    - [Respect des délais](definitions/apex_timeliness_leg.md#timeliness) : l’autorité expire ou est renouvelée à temps, elle n’est pas détenue pour toujours ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : les gouvernés ont voix au choix de ceux qui gouvernent et de la manière de gouverner ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : le pouvoir de gouverner doit se gagner, se conserver et rendre compte de ses actes ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : la légitimité est ouverte au contrôle, elle ne se déclare pas simplement ;
+    - [Respect des délais](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : l’autorité expire ou est renouvelée à temps, elle n’est pas détenue pour toujours ;
   - [Deux fins constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux fins servies par ce chapitre :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : le pouvoir est exercé pour les sentients, non sur eux ;
     - [Continuité](core_00.000_preamble.md#continuity) : la gouvernance légitime maintient les systèmes partagés stables entre générations ;

@@ -16,7 +16,7 @@
   - ปลายทาง: [ข้อ 6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*การกำหนดแกนการละเมิดระดับ 7–9*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*อำนาจแต่ผู้เดียวในการออก ACMD ขั้นสุดท้าย*)
 - การส่งต่อและอ่าน
   - การส่งต่อตามหัวข้อ (ต้องอ่านร่วมกัน): [บทที่สิบสอง §4.5 ข้อจำกัดพิเศษ](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*การส่งต่อข้อจำกัดเส้นทางคำถาม 3 สำหรับการท่วมเส้นทางโต้แย้งหรือพื้นที่ข้อมูล เฉพาะข้อจำกัดทั่วไป*)
-  - อ่านร่วมกับ [ความสามารถโต้แย้ง](definitions/accountability_and_redress.md#defa-s17-contestability) และ [ความโปร่งใส](definitions/transparency_and_audit.md#defo17-transparency) ใน**บทที่สาม** เมื่อการใช้เส้นทางโต้แย้งและการเผยแพร่มีสาระสำคัญ
+  - อ่านร่วมกับ [ความสามารถโต้แย้ง](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) และ [ความโปร่งใส](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) ใน**บทที่สาม** เมื่อการใช้เส้นทางโต้แย้งและการเผยแพร่มีสาระสำคัญ
   - การดำเนินงานเวที: [บทที่สิบห้า §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) ถึง [ข้อ 6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) สำหรับคัดแยกรับเรื่อง รวม และปฏิบัติแบบตัวแทน
 - **รูปแบบแยก:**
   - รูปแบบแยก: [§4.3](#43-info-sphere-zone-flooding) ครอบคลุมการท่วมพื้นที่ข้อมูล
@@ -26,8 +26,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">นิยาม (O · M · A · C)</span></strong></summary>
 
-- [ความสามารถโต้แย้ง](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [ความเป็นธรรมเชิงกระบวนการ](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [ความสามารถโต้แย้ง](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [ความเป็นธรรมเชิงกระบวนการ](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 

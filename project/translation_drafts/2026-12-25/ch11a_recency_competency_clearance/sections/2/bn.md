@@ -25,9 +25,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলের সংশ্লিষ্ট দিকগুলো:
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): অনানুষ্ঠানিক ও অবৈতনিক কাজ আনুষ্ঠানিক সনদের সমান মানে শর্ত পূরণ করে;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিটি ওজন ও অনুমোদনের ফল তার ভিত্তি এবং কে আপত্তি তুলতে পারে তা জানায়;
-    - [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness): হাতে অনুমোদনের অপেক্ষা ছাড়াই ওজন স্বয়ংক্রিয়ভাবে হিসাব হয়;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): অনানুষ্ঠানিক ও অবৈতনিক কাজ আনুষ্ঠানিক সনদের সমান মানে শর্ত পূরণ করে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিটি ওজন ও অনুমোদনের ফল তার ভিত্তি এবং কে আপত্তি তুলতে পারে তা জানায়;
+    - [সময়ানুবর্তিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness): হাতে অনুমোদনের অপেক্ষা ছাড়াই ওজন স্বয়ংক্রিয়ভাবে হিসাব হয়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইলের দুটি লক্ষ্য:
     - [সমৃদ্ধি](core_00.000_preamble.md#flourishing): সচেতন সত্তারা অপ্রয়োজনীয় বাধা ছাড়াই প্রস্তুত ভূমিকা পায়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): অন্যেরা যেসব ভূমিকার ওপর নির্ভর করে সেগুলো প্রস্তুত সচেতন সত্তারা পালন করে;

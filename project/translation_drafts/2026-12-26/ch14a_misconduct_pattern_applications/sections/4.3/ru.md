@@ -22,11 +22,11 @@
   - Тематическое направление (обязательное совместное чтение): [Глава Двенадцать §4.5 Специальные ограничения](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Направление блокировок контролируемых путей по Вопросу 3 при затоплении путей оспаривания или информационной сферы — только общие блокировки*).
   - Читайте вместе с:
     - **Информационная сфера и целостность:**
-      - [Информационная сфера](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [Эпистемическая целостность](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [Информационная сфера](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [Эпистемическая целостность](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **Истина, прозрачность и определения:**
-      - [Истина (конституционное ограничение)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) и
-      - [Прозрачность](definitions/transparency_and_audit.md#defo17-transparency) в
+      - [Истина (конституционное ограничение)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) и
+      - [Прозрачность](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) в
       - **главе третьей**.
 - **Контекст прав и реализации:**
   - Права и проверка: [Статья XI-B: Обычное выражение](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) и [Статья XVIII: Аудит, прозрачность и независимая проверка](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) в **главе четвертой**. Они задают минимальные уровни прав и правила проверки без переноса рассмотрения квалификации.
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Определения (O · M · A · C)</span></strong></summary>
 
-- [Эпистемическая целостность](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [Информационная сфера](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [Истина (конституционное ограничение)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [Прозрачность](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Эпистемическая целостность](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [Информационная сфера](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [Истина (конституционное ограничение)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Прозрачность](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 Поведение охватывается лишь при одном из следующих существенных последствий:
 
 - **Целостность и ясность:**
-  - Ухудшение условий **[Эпистемическая целостность](definitions/truth_and_publication.md#defo21-epistemic-integrity)** или **[Истина](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)**.
+  - Ухудшение условий **[Эпистемическая целостность](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)** или **[Истина](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)**.
   - Сокрытие ясности, важной для решения, объемом или неясностью.
 - **Оспаривание и исправление:**
   - Срыв практической оспоримости существенных утверждений в масштабе населения.
@@ -83,7 +83,7 @@
 - **Спам, затопление и подмена:**
   - Синтетическая речь или спам для истощения возможностей человеческой модерации, проверки фактов или аудита.
   - Затопление каналов управленческих уведомлений, конституционной публикации или сообщений о минимальном уровне прав.
-  - Подмена важной для решения ясности объемом, оформлением или захватом внимания так, что существенные обязанности **[Прозрачность](definitions/transparency_and_audit.md#defo17-transparency)** не выполняются.
+  - Подмена важной для решения ясности объемом, оформлением или захватом внимания так, что существенные обязанности **[Прозрачность](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)** не выполняются.
 
 **Исключения.** Подраздел **не** считает информационным затоплением следующее:
 

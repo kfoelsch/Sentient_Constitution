@@ -24,10 +24,10 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): నాలుగు అంశాలూ స్థిర సాధారణ వేదికపై ఆధారపడతాయి.
-    - [పాల్గొనడం](definitions/apex_participation_leg.md#participation): సంవేదనశీలుడు న్యాయవాది మార్గదర్శకం లేకుండా వేదికను కనుగొనగలడు.
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): ప్రధాన వేదిక ముందే తెలుస్తుంది.
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): మార్గం నిర్ణయించే కార్యాలయం తీర్పు ఇవ్వలేదు.
-    - [సమయపాలన](definitions/apex_timeliness_leg.md#timeliness): వేదికపై పక్షాలు వాదించినా కేసు నిలిచిపోదు.
+    - [పాల్గొనడం](definitions/subcore_03.apex_participation_leg.md#participation): సంవేదనశీలుడు న్యాయవాది మార్గదర్శకం లేకుండా వేదికను కనుగొనగలడు.
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రధాన వేదిక ముందే తెలుస్తుంది.
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): మార్గం నిర్ణయించే కార్యాలయం తీర్పు ఇవ్వలేదు.
+    - [సమయపాలన](definitions/subcore_03.apex_timeliness_leg.md#timeliness): వేదికపై పక్షాలు వాదించినా కేసు నిలిచిపోదు.
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): [కొనసాగింపు](core_00.000_preamble.md#continuity), సరైన వేదికకు త్వరగా చేరే వివాదాలు తక్కువ దీర్ఘకాల హాని చేస్తాయి.
 - 2వ అధ్యాయ సూత్రాలు:
   - [§3.1 న్యాయం](core_02.000_values_principles.md#31-fairness): స్థిర సాధారణ వేదిక మొదట న్యాయానికి సంబంధించినది.

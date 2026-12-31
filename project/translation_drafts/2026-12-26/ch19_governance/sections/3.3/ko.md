@@ -32,7 +32,7 @@
         - 실질적으로 어긋나거나 포획된 권한;
         - 평화적 승계 경로 거부, 또는
         - **권리 최저 기준**에 대한 위협으로, **제4장**과 채택된 이행 절차에 따라 처리한다.
-    - **단계적 요건:** 지정 이행 문서는 임기가 진행될수록 낮아지는 요건을 정할 수 있다. 다만 **제2장**과 **서브코어를 포함한 제3장**의 [**실질적 공정성**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**필요성**](definitions/harm_and_proportionality.md#defa-i6-necessity), [**비례성**](definitions/harm_and_proportionality.md#defa-i7-proportionality)을 충족해야 한다.
+    - **단계적 요건:** 지정 이행 문서는 임기가 진행될수록 낮아지는 요건을 정할 수 있다. 다만 **제2장**과 **서브코어를 포함한 제3장**의 [**실질적 공정성**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**필요성**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity), [**비례성**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)을 충족해야 한다.
 - **절차적 공정성:** 소환 유형 절차는 다음을 충족해야 한다:
     - **제 XIV조**(*이해관계자 시스템 참여, 대표 및 적법 절차*) 계열의 해당 **제4장** 요건, 그리고
     - 내부 역할 절차가 적용되는 경우 **제 XIV-C조**(*내부 역할, 책임 및 적법 절차 요건*).

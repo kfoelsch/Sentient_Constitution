@@ -8,7 +8,7 @@
 <a id="51-role-to-qualification-crosswalk"></a>
 #### 5.1 Correspondencia entre roles y cualificaciones
 
-El adoptante relaciona licencias existentes, certificaciones profesionales, credenciales judiciales o administrativas y experiencia práctica documentada con los roles constitucionales específicos y las vías sujetas a requisitos que exigen una [Acreditación de competencia](definitions/standing.md#defa33-competency-clearance). Comienza por los roles habilitantes:
+El adoptante relaciona licencias existentes, certificaciones profesionales, credenciales judiciales o administrativas y experiencia práctica documentada con los roles constitucionales específicos y las vías sujetas a requisitos que exigen una [Acreditación de competencia](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance). Comienza por los roles habilitantes:
 
 - miembros de paneles de foros y personal de las oficinas del capítulo siete;
 - evaluadores de certificación y auditores; y

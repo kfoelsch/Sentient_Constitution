@@ -15,4 +15,4 @@ Pengadopsi wajib memelihara **rantai kustodi yang dapat diaudit** untuk artefak 
 - identitas kustodian; dan
 - keterkaitan dengan dokumen adopsi dalam bentuk yang memadai untuk asal-usul dan cakupan yang berlaku.
 
-Catatan adopsi dalam rantai adopsi dan catatan kustodi yang diwajibkan di atas merupakan [Catatan Esensial](definitions/forums_and_routing.md#defa24-essential-record). Masing-masing wajib memiliki cadangan fisik luring di sedikitnya tiga tempat terpisah di wilayah berbeda, dipegang oleh kustodian berbeda.
+Catatan adopsi dalam rantai adopsi dan catatan kustodi yang diwajibkan di atas merupakan [Catatan Esensial](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record). Masing-masing wajib memiliki cadangan fisik luring di sedikitnya tiga tempat terpisah di wilayah berbeda, dipegang oleh kustodian berbeda.

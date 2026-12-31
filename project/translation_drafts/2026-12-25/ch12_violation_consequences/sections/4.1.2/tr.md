@@ -29,7 +29,7 @@ Kısıtlama şöyle bağlanır:
   - tekrarlama;
   - ihmal;
   - görev;
-  - [direnme görevi](definitions/capture_and_resistance.md#defa-i2-duty-to-resist); veya
+  - [direnme görevi](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist); veya
   - kaçınma.
 - **Niteliğin yapabilecekleri:**
   - Kapsamı, incelemeyi, güvenceleri ve yeniden değerlendirmeyi şekillendirebilir, ancak yalnızca ayrıca doğrulandığında.

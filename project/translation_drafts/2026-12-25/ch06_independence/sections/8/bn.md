@@ -15,9 +15,9 @@
 - পূর্বসূত্র: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [অধ্যায় 16 §5.1 — জরুরি ব্যবস্থা ও তা চালিয়ে যাওয়ার যুক্তি](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [ডিফল্ট অন্তর্বর্তী অবস্থান](core_02.020_interaction_interpretation.md#default-interim-posture).
 - পরবর্তী: নির্দিষ্ট বাস্তবায়ন-পাঠে ঘটনা, নিয়ন্ত্রণ, প্রকাশ, অব্যাহত রাখা ও ঘটনা-পরবর্তী পর্যালোচনা প্রক্রিয়া।
 - সঙ্গে পড়ুন:
-  - [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [অস্থায়ী ধারাবাহিকতা কর্তৃত্ব](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [সময়ানুবর্তিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [অস্থায়ী ধারাবাহিকতা কর্তৃত্ব](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — শাসন সংস্থা আক্রান্ত হলে শাসনের ধারাবাহিকতা](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*বিস্তৃত স্তরে আপস এবং শেষ আশ্রয়ের তত্ত্বাবধায়ক*);
   - [S6-A §6 — আসনের তালিকা — প্রক্রিয়ার ভূমিকার ধরন ও কার্যসীমা](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

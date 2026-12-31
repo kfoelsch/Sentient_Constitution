@@ -15,8 +15,8 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad) — الجوانب التي يتناولها الفصل:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): مسؤولو الهيئة المستقلة يظلون مسؤولين عن استخدام مناصبهم;
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): تستطيع الهيئات التي لا تتعرض للضغط فحص أصحاب السلطة;
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): مسؤولو الهيئة المستقلة يظلون مسؤولين عن استخدام مناصبهم;
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): تستطيع الهيئات التي لا تتعرض للضغط فحص أصحاب السلطة;
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims) — الغايتان اللتان يخدمهما الفصل:
     - [الازدهار](core_00.000_preamble.md#flourishing): يحصل الكائنات الواعية على نتائج صادقة ومال سليم يمكن الاعتماد عليه;
     - [الاستمرارية](core_00.000_preamble.md#continuity): يحفظ الاستقلال استمرار الوظائف العامة عبر تغير السلطة;

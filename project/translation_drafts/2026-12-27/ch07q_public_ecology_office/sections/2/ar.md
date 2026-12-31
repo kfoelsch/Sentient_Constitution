@@ -25,7 +25,7 @@
 **الأسس:**
 
 - الديباجة:
-  - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): [المساءلة](definitions/apex_accountability_leg.md#accountability) and [الرقابة](definitions/apex_oversight_leg.md#oversight), لأن خطوط الأساس والنتائج البيئية تقاس وتدقق علنا;
+  - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability) and [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight), لأن خطوط الأساس والنتائج البيئية تقاس وتدقق علنا;
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): [الاستمرارية](core_00.000_preamble.md#continuity) and [الازدهار](core_00.000_preamble.md#flourishing), لأن الأنظمة الحية تتعافى وتحصل الكائنات الواعية على عمل كريم في التباطؤ;
 - الفصل الثاني:
   - [§4 السلامة](core_02.000_values_principles.md#4-safety-harm-constraint);

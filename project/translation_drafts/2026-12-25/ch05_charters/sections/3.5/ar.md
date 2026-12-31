@@ -7,7 +7,7 @@
 
 #### 3.5 موعد استحقاق ميثاق النظام أو ميثاق المؤسسة
 
-ينشر النظام أو المؤسسة المشمولان [ميثاق النظام](definitions/systems_institutions_charters.md#defc-s911-system-charter) أو [ميثاق المؤسسة](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) وفق الجدول الآتي:
+ينشر النظام أو المؤسسة المشمولان [ميثاق النظام](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) أو [ميثاق المؤسسة](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) وفق الجدول الآتي:
 
 - **نظام أو مؤسسة جديدة:** قبل بدء تشغيلها أو قبل شروعها في ممارسة سلطة على الآخرين.
 - **جهة قائمة تعمل بالفعل:** عند مراجعة التصنيف أو التصديق التالي، أو خلال مهلة المعالجة التي تلي طلباً بموجب [§3.6، عند غياب ميثاق النظام أو ميثاق المؤسسة](#36-if-a-system-charter-or-institutional-charter-is-missing)، أيهما أسبق. وتظل متخلفة عن الامتثال حتى تنشره.

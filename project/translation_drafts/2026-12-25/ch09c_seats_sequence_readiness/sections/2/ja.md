@@ -25,9 +25,9 @@
 
 - 前文
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本ファイルが担う柱
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：機関は自ら支配しない席に責任を負う。
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：独立した審議機関が審査の各部分を主導し検証する。
-    - [Participation](definitions/apex_participation_leg.md#participation)：影響を受ける構成員、職員、利用者、地域社会は必要に応じて匿名で証拠を提出する。
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：機関は自ら支配しない席に責任を負う。
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：独立した審議機関が審査の各部分を主導し検証する。
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation)：影響を受ける構成員、職員、利用者、地域社会は必要に応じて匿名で証拠を提出する。
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが資する二つの目的
     - [Flourishing](core_00.000_preamble.md#flourishing)：知覚主体は機関の認証上の地位を信頼できる。
     - [Continuity](core_00.000_preamble.md#continuity)：不備が機関のシステムに広がる前に発見し是正する。

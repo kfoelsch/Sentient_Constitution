@@ -32,7 +32,7 @@
     - تغير هيكل المكافآت الخاص بها عندما يكون ذلك الهيكل سبب الاستنتاج؛
     - تستبدل شاغل المنصب الذي ثبت عدم أصالته أو تكشفه (مثل شاغل يتستر لمصلحة جهة مسيطرة غير معلنة)، بموجب [الفرع 9-B §4 تقييم اعتماد المؤسسة بأكملها](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (البند 7)؛
   - **المقاعد والميثاق المؤسسي والأنظمة:**
-    - تعيد موضع المقعد المستقل في [خريطة أدوار الميثاق](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) الخاصة بها؛
+    - تعيد موضع المقعد المستقل في [خريطة أدوار الميثاق](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) الخاصة بها؛
     - تصحح ميثاقها المؤسسي أو محفظة أنظمتها؛ و
     - تجيب عن أي نظام يُرجع استنتاج السبب فيه إلى المؤسسة ([الفرع 9-F §4.5 التتابع الناشئ عن اعتمادات الأنظمة](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **القدرة:** إضافة إلى العوامل في [الفرع 8-D §4.3.2 القدرة](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)، تنظر المنتديات فيما إذا:

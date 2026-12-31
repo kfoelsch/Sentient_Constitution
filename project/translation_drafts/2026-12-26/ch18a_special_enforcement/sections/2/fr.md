@@ -29,9 +29,9 @@ La même logique vaut pour l’échec. Lorsqu’un type d’ordre reste réguli�
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers portés par ce fichier :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : le gel, la saisie ou la force ne s’emploient que sous des règles strictes et révisables ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : ces mesures puissantes sont suivies de près en raison de leur puissance ;
-    - [Respect des délais](definitions/apex_timeliness_leg.md#timeliness) : elles ne sont utilisées que le temps nécessaire ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : le gel, la saisie ou la force ne s’emploient que sous des règles strictes et révisables ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : ces mesures puissantes sont suivies de près en raison de leur puissance ;
+    - [Respect des délais](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : elles ne sont utilisées que le temps nécessaire ;
   - [Deux fins constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux fins servies par ce fichier :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les sentients sont protégés de ceux qui restent dangereux ;
     - [Continuité](core_00.000_preamble.md#continuity) : recouvrer ce qui est dû permet de réparer le tort ;

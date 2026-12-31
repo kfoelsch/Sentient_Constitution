@@ -25,9 +25,9 @@ Uma regra de financiamento só protege a seleção se for difícil contorná-la.
 
 - Preâmbulo:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): os elementos que este arquivo sustenta:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): cada presente pode ser rastreado à fonte real,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): um posto independente decide pedidos de identidade protegida e revisa tetos superiores,
-    - [Participation](definitions/apex_participation_leg.md#participation): a comunidade autorizante decide quem governa, sem dinheiro externo,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): cada presente pode ser rastreado à fonte real,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): um posto independente decide pedidos de identidade protegida e revisa tetos superiores,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): a comunidade autorizante decide quem governa, sem dinheiro externo,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): os dois objetivos a que este arquivo serve:
     - [Flourishing](core_00.000_preamble.md#flourishing): quem governa responde aos seres sencientes a quem serve, não aos financiadores,
     - [Continuity](core_00.000_preamble.md#continuity): a revisão detecta novos canais de influência antes que se enraízem,

@@ -39,7 +39,7 @@
 
 **การรับรองระบบทรัพยากรร่วม:**
 
-- เมื่อระบบผลกระทบที่เป็นสาระจัดสรร จัดเส้นทาง ให้ทุน หรือสกัดจากโครงสร้างพื้นฐานร่วมหรือการพึ่งพื้นฐานที่ระบบอื่นหรือผู้มีความรู้สึกพึ่ง [การรับรองความสอดคล้องของระบบ](definitions/system_certification.md#defc-s81-system-alignment-certification) ภายใต้ [แกนย่อย 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) ใช้
+- เมื่อระบบผลกระทบที่เป็นสาระจัดสรร จัดเส้นทาง ให้ทุน หรือสกัดจากโครงสร้างพื้นฐานร่วมหรือการพึ่งพื้นฐานที่ระบบอื่นหรือผู้มีความรู้สึกพึ่ง [การรับรองความสอดคล้องของระบบ](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) ภายใต้ [แกนย่อย 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) ใช้
   - **ชั้นกำหนดความลึก:** การตรวจสอบขึ้นกับ [แกนย่อย 8-B — ชั้นระบบ](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) ชั้นกำหนดจากการทำงานจริง การพึ่งพาของผู้อื่นและความเสี่ยง ไม่ใช่ชื่อที่ผู้ดำเนินการตั้ง
   - **ชั้นสูง หลักฐานมาก:** ชั้นที่สูงขึ้นต้องมีหลักฐานหนักแน่นว่า [แกนย่อย 8-B — คืนส่วนที่เป็นธรรม](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) และตรวจซ้ำบ่อยขึ้น
   - **เติบโตต้องจัดชั้นใหม่:** เมื่อผู้อื่นพึ่งพามากขึ้น ต้องจัดชั้นสูงขึ้นและรับรองอีกครั้ง

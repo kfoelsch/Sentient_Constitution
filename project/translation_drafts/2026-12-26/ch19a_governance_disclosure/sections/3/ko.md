@@ -12,7 +12,7 @@
 
 - 상위: [제19장 헌법 계약, 정당성, 권한 부여 및 수탁 관리](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship).
 - 함께 읽기:
-  - [공공 감독 기본 공개](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
+  - [공공 감독 기본 공개](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [하위 코어 4-B §6 A/B/C급 시스템과 기관의 O형 기준](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) 및
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)(*투명성, 참여 및 접근 가능한 이의 제기와 서비스 경로*).
 
@@ -36,7 +36,7 @@
   - 외부 보증 결과. 그리고
   - 제재와 감독 조치.
 
-**공개 원칙(O형):** **A급**, **B급**, **C급** 기관의 거버넌스 공개 보고서는 [공공 감독 기본 공개](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)의 일부다.
+**공개 원칙(O형):** **A급**, **B급**, **C급** 기관의 거버넌스 공개 보고서는 [공공 감독 기본 공개](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)의 일부다.
 
 - **O형 공개:** [하위 코어 4-B §6 A/B/C급 시스템과 기관의 O형 기준](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) 및 [하위 코어 4-C §5 O형](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)에 따라 **O형** 데이터로 공개하며 합법적 공개 기반이 있는 곳에서 온라인 무료로 제공한다.
 - **합법적 대체:** 보호된 원자료나 비기본 기록이 제한될 때 기관은 가능한 가장 충실한 합법적 **O형** 대체물을 공개한다. 그리고

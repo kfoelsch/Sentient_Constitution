@@ -16,10 +16,10 @@ Fundamenta-se em:
 
 - Preâmbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): as quatro bases se encontram em um foro:
-    - [Participação](definitions/apex_participation_leg.md#participation): o ser senciente afetado deve ser ouvido;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): alguém deve responder pela decisão;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): um órgão independente verifica o que foi feito;
-    - [Tempestividade](definitions/apex_timeliness_leg.md#timeliness): reparação tardia demais não é reparação;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): o ser senciente afetado deve ser ouvido;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): alguém deve responder pela decisão;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): um órgão independente verifica o que foi feito;
+    - [Tempestividade](definitions/subcore_03.apex_timeliness_leg.md#timeliness): reparação tardia demais não é reparação;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): [Continuidade](core_00.000_preamble.md#continuity), pois disputas abertas desgastam os sistemas compartilhados de que os seres sencientes dependem;
 - Princípios do Capítulo Dois:
   - [§3.1 Equidade](core_02.000_values_principles.md#31-fairness): antes de tudo, o foro deve ser justo ou nada disso se sustenta;

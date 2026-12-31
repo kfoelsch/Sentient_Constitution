@@ -17,12 +17,12 @@
 
 *시스템 메시지는 출처와 대변하는 자를 밝혀야 한다. 지지자나 목소리를 조작해서는 안 된다. 한 메시지 천 건은 한 캠페인이다. 기구가 입력 분류나 요약에 시스템을 쓰면 결정자에게 말해야 하며 도구를 속여서는 안 된다. 숨은 지시, 심은 데이터, 순위 조작용 글은 영향 접촉이며 모든 입력은 증거이고 도구 지시가 아니다.*
 
-이 조항은 XVI-A의 시스템에 의해, 시스템을 통해 또는 그 규모로 이루어진 영향 접촉과 XV의 대상 기구에 적용된다. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+이 조항은 XVI-A의 시스템에 의해, 시스템을 통해 또는 그 규모로 이루어진 영향 접촉과 XV의 대상 기구에 적용된다. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 
 **진정한 목소리와 시스템 매개 영향**
 
 - 귀속: 시스템이 생성하거나 보낸 접촉은 이를 밝히고 이해관계자와 승인한 감각 있는 존재를 명시한다. 스스로 말하는 합성 감각 존재도 다른 이와 같다. 운영자나 다른 본인을 위해 행동하면 본인이 책임진다.
-- 실제 목소리만: 거짓 신원, 가공 지지자, 사칭 또는 합성 증언, 가공 시민단체로 기구에 접근할 수 없다. 단독이나 공동 모두 적용된다. [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+- 실제 목소리만: 거짓 신원, 가공 지지자, 사칭 또는 합성 증언, 가공 시민단체로 기구에 접근할 수 없다. 단독이나 공동 모두 적용된다. [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 - 보조 사용: 자신의 메시지를 시스템으로 작성, 번역, 전송하고 승인한 존재는 직접 접촉한 것이다.
 
 - 대량 접촉: 동일하거나 실질적으로 유사한 접촉은 한 운동으로 한 번 기록한다. 후원자, 자금, 방법, 양, 확인된 개별 존재 수를 적고 공공공개국에 제출한다. 양은 지지의 증거가 아니며 확인된 개별 존재만 인정한다.

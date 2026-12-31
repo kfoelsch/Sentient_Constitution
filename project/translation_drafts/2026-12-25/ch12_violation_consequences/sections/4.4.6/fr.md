@@ -14,7 +14,7 @@ Cette règle remplit ainsi les champs de rattachement :
 
 **Ce que le verrou ferme et quand :**
 
-- **Voie contrôlée :** la [Voie d’influence](definitions/standing.md#defa36-influence-pathway), fermée sous l’une de deux formes :
+- **Voie contrôlée :** la [Voie d’influence](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway), fermée sous l’une de deux formes :
   - **Verrou limité au registre**, par défaut : ferme toute voie sauf le registre ouvert du cas en forum et le contact consigné et divulgué selon [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Limites des contacts d’influence et du lobbying*). Il interdit canaux privés, sièges d’accès, échange de bénéfices, soutien fabriqué et pression.
   - **Verrou sans contact :** ferme aussi le contact consigné avec les organes, titulaires ou systèmes nommés. Le sentient peut toujours déposer au registre ouvert du cas en forum et les protections de [§4.1.4 Ce qu’un verrou ne restreint pas à lui seul](#414-what-a-lock-does-not-itself-restrict) demeurent.
 - **Constatation :** violation vérifiée dont l’usage d’une voie d’influence faisait partie.

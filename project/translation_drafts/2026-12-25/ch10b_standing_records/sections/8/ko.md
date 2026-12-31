@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents)(*최소 내용, 검토 상태*);
     - [§6.4](#64-versioning)(*버전 관리*);
   - **증거:**
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)(*증거 보관 연계*).
+    - [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)(*증거 보관 연계*).
 - 사중 요소: **책임성**(각 기입의 지정 책임자), **감독**(자기 주장을 스스로 검증하지 않음). 주목표: **번영**과 **연속성**.
 - 함께 읽기:
   - **증거와 선의:**
     - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard)(S3-C §7)(*검증 좌석이 기록자와 당사자 진술에 적용하는 증거 기준*);
-    - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith)(*솔직함의 추정이지 정확성의 추정이 아님*);
+    - [Good Faith](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)(*솔직함의 추정이지 정확성의 추정이 아님*);
   - **이의:**
-    - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) 및
+    - [Contestability](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) 및
     - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)(*지위 기록에 제기된 이의는 제출 전 기록하고 전달함*);
     - [Chapter Fifteen §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)(15.000 §5)(*포럼에 도달한 지위 기록의 분쟁*);
   - **기한과 사본:**

@@ -9,7 +9,7 @@
 
 #### 5.4 प्रमाणन अभिलेखांवरील आक्षेप
 
-प्रमाणनावरील आक्षेप हे [पुनरावलोकन प्रकरण](definitions/forums_and_routing.md#defa215-review-case) आहे. मार्ग व प्रत्येकाचा मंच [उपमूल 15-B §5 प्रमाणन आक्षेप मार्ग](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths) मध्ये पूर्ण दिले आहेत. त्यांच्या हमी अशा:
+प्रमाणनावरील आक्षेप हे [पुनरावलोकन प्रकरण](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case) आहे. मार्ग व प्रत्येकाचा मंच [उपमूल 15-B §5 प्रमाणन आक्षेप मार्ग](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths) मध्ये पूर्ण दिले आहेत. त्यांच्या हमी अशा:
 
 - **मंचांकडे चार मार्ग:** प्रकाशित अभिलेख आक्षेपमार्ग, घटक मंच मार्ग, प्रमुख अखंडता मार्ग आणि पुढील स्तराचा मार्ग हे मंचांकडे जातात, नवा मंच नाहीत. चालकाचे अंतर्गत पुनरावलोकन, विक्रेत्याचे प्रमाणपत्र किंवा तांत्रिक मंजुरी हा प्रकाशित मार्ग नाही.
 - **वेळ प्राप्तीपासून सुरू होते:** आक्षेप प्रमाणन अभिलेखात नोंदतो आणि [प्रकरण सोळा §5 वेळेवर निराकरण, महत्त्वाचे स्तर व विलंबविरोधी शिस्त](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) नुसार स्तर कालावधी प्राप्तीपासून सुरू होतात.

@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*форумы могут открыть, обновить, исправить или отложить*);
   - **Определения и доказательства:**
     - [Подкорпуса 3-A–3-C](subcore_03.010_definition_structure.md) (*запись, проверка и прослеживаемость*);
-    - [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*цепочка хранения доказательств*).
+    - [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*цепочка хранения доказательств*).
 - Составляющие тетрады: **подотчётность** (за каждую запись отвечает названный участник); **надзор** (никто не проверяет собственное заявление). Цели: **Процветание** и **Непрерывность**.
 - Читать вместе с:
   - **Уставы систем и учреждений:**
-    - [*Устав Системы*](definitions/systems_institutions_charters.md#defc-s911-system-charter) и
-    - [*Устав Института*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*опубликованные документы области, карта ролей которых называет уполномоченного и хранителя*);
+    - [*Устав Системы*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) и
+    - [*Устав Института*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*опубликованные документы области, карта ролей которых называет уполномоченного и хранителя*);
     - [Глава Пять §6 Карта ролей Устава и хранение Реестров](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*Содержание, проверка и шаблон формирования уставов*) — поле хранения Реестров.
   - **Места и карты ролей:**

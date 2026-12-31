@@ -57,8 +57,8 @@ Begitu terpasang:
 
 ACMD akhir memerlukan:
 
-- tinjauan di bawah [peninjauan tertinggi](definitions/materiality_and_scrutiny.md#highest-scrutiny);
-- [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- tinjauan di bawah [peninjauan tertinggi](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny);
+- [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - kontrol perbaikan yang diterbitkan;
 - sanksi proporsional atau perbaikan di mana dikonfirmasi; dan
 - konsekuensi yang berdiri sesuai dengan Bab Sepuluh yang cocok.

@@ -11,7 +11,7 @@
 
 ফোরাম চার ধরনের রেকর্ড নিয়ে কাজ করে। কোনোটিই একা কারও অবস্থান বদলায় না
 
-- [**ফোরাম মামলা রেকর্ড**](definitions/forums_and_routing.md#defa25-forum-case-record) হলো সামনে থাকা বিরোধের ফোরাম ফাইল। ফোরাম মামলা রেকর্ডে থাকে
+- [**ফোরাম মামলা রেকর্ড**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) হলো সামনে থাকা বিরোধের ফোরাম ফাইল। ফোরাম মামলা রেকর্ডে থাকে
   - দাবিগুলো;
   - প্রমাণ;
   - পথনির্দেশের সিদ্ধান্ত;
@@ -19,7 +19,7 @@
   - সিদ্ধান্তের প্রশ্ন; এবং
   - মামলার চূড়ান্ত সিদ্ধান্ত।
 - **ব্যবস্থা বা প্রতিষ্ঠানের সনদ রেকর্ড** সনদের ফল ও তার ওপর নির্ভরতার সীমা জানায়। এটি [উপমূলপাঠ 8-F §3 ব্যবস্থা সনদ রেকর্ড](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) ও [উপমূলপাঠ 9-F §3 প্রতিষ্ঠান সনদ রেকর্ড](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record) অনুযায়ী রাখা হয়।
-- **অবস্থান রেকর্ড** হলো দশম অধ্যায়ের **অবদান অবস্থান রেকর্ড** বা **লঙ্ঘন অবস্থান রেকর্ড**, যেমন [উপখণ্ড 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) চায় (দেখুন [অবস্থান নথি](definitions/standing.md#defa312-standing-record))।
+- **অবস্থান রেকর্ড** হলো দশম অধ্যায়ের **অবদান অবস্থান রেকর্ড** বা **লঙ্ঘন অবস্থান রেকর্ড**, যেমন [উপখণ্ড 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) চায় (দেখুন [অবস্থান নথি](definitions/subcore_03.accountability_standing.md#defa312-standing-record))।
 - **গ্রহণ-রূপান্তর রেকর্ড** গ্রহণকারীর রূপান্তরের প্রকাশিত চলমান রেকর্ড। এতে ধাপ, অধিকারভিত্তির খতিয়ান ও অন্তর্বর্তী কর্তৃত্ব থাকে। [অনুচ্ছেদ XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*পর্যায়ক্রমিক গ্রহণ ও অধিকারভিত্তির ধারাবাহিকতা*) অনুযায়ী গ্রহণকারী এটি রাখে। ফোরাম কেবল **বিভাগ 5.6** অনুযায়ী আপত্তিতে পর্যালোচনা করে, নিজে রাখে না।
 
 দুটি নিয়ম রেকর্ডের ধরন পৃথক রাখে

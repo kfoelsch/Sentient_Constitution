@@ -27,9 +27,9 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైలు మోసే అంశాలు:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): తీవ్రమైన తప్పు పునఃపరిహారం వరకు ప్రాథమిక వాణిని నిలిపివేయవచ్చు,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ప్రతి వాణి పరిమితి వ్యక్తిగతం, సమీక్షించదగినది,
-    - [Participation](definitions/apex_participation_leg.md#participation): ప్రతి నివాస జీవి ప్రాథమిక ప్రశ్నల్లో సమాన బరువుతో ఓటు వేస్తుంది,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): తీవ్రమైన తప్పు పునఃపరిహారం వరకు ప్రాథమిక వాణిని నిలిపివేయవచ్చు,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ప్రతి వాణి పరిమితి వ్యక్తిగతం, సమీక్షించదగినది,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): ప్రతి నివాస జీవి ప్రాథమిక ప్రశ్నల్లో సమాన బరువుతో ఓటు వేస్తుంది,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): రెండు లక్ష్యాలు:
     - [Flourishing](core_00.000_preamble.md#flourishing): తమను పాలించే నియమాల్లో జీవులకు నిజమైన మాట ఉంటుంది,
     - [Continuity](core_00.000_preamble.md#continuity): పాలకులను స్థిరపరచడానికి ఓటర్లను మార్చరాదు,

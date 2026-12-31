@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Sumber hulu: [Pasal XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Integritas Infosfer*).
-- Baca bersama: [Pengungkapan Dasar Pengawasan Publik](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- Baca bersama: [Pengungkapan Dasar Pengawasan Publik](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@ Keterbukaan juga merupakan perlindungan. Individu memerlukan data lingkungan dan
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang diatur berkas ini:
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): penelaah dan masyarakat dapat memeriksa cara sistem dijalankan;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): penahanan data terbuka harus dibenarkan dan dapat digugat;
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): orang dapat mengakses data yang diperlukan untuk berpartisipasi;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): penelaah dan masyarakat dapat memeriksa cara sistem dijalankan;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): penahanan data terbuka harus dibenarkan dan dapat digugat;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): orang dapat mengakses data yang diperlukan untuk berpartisipasi;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): orang menerima informasi penting bagi keselamatan tepat waktu;
     - [Kesinambungan](core_00.000_preamble.md#continuity): koordinasi darurat tidak menunggu izin;

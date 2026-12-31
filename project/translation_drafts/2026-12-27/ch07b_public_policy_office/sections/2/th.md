@@ -26,9 +26,9 @@
 
 - บทนำ:
   - [องค์ประกอบสี่ประการของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบที่เอกสารนี้รับผิดชอบ
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability): บันทึกผลที่นโยบายสัญญาและตรวจเทียบกับสิ่งที่เกิดขึ้น
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): ประเมินโดยหน่วยงานนอกองค์กรที่เสนอและตัดสินใจ
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ผู้มีความรู้สึกนึกคิดที่ได้รับผลกระทบอ่านการประเมินก่อนตัดสินใจได้
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): บันทึกผลที่นโยบายสัญญาและตรวจเทียบกับสิ่งที่เกิดขึ้น
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): ประเมินโดยหน่วยงานนอกองค์กรที่เสนอและตัดสินใจ
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): ผู้มีความรู้สึกนึกคิดที่ได้รับผลกระทบอ่านการประเมินก่อนตัดสินใจได้
   - [เป้าหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสอง
     - [ความเจริญรุ่งเรือง](core_00.000_preamble.md#flourishing): ตัดสินนโยบายจากผลต่อความเป็นอยู่ ไม่ใช่คำกล่าวอ้าง
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): ค้นหาและแก้ไขนโยบายที่ล้มเหลว

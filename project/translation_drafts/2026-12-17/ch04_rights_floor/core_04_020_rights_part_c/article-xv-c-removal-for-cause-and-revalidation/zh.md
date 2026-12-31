@@ -36,5 +36,5 @@
 
 任命机关的成员也可由任命他们的人以相同理由和相同程序免职。
 
-- **临时停职：**因由免职或论坛服务资格锁定认定尚未完成时，成员仅可依 CF-15.410 §17 (*对小组成员或席位持有人的临时停职*) 和[第16章 §4 指定存在路径的临时停职](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)受到[临时停职](definitions/accountability_and_redress.md#defa-s113-interim-hold)。停职须由任命机关和成员所属论坛家族之外发出。从回避单一事项开始，不得取消或终结该成员参与的审查。
+- **临时停职：**因由免职或论坛服务资格锁定认定尚未完成时，成员仅可依 CF-15.410 §17 (*对小组成员或席位持有人的临时停职*) 和[第16章 §4 指定存在路径的临时停职](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)受到[临时停职](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)。停职须由任命机关和成员所属论坛家族之外发出。从回避单一事项开始，不得取消或终结该成员参与的审查。
 - **定期重新核验：**受涵盖机构的制度设计，包括组成、运作和质疑途径，须依[第XXXII-A条](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*#### 第三十二-A条：防止固化与可修订性*)定期重新核验。有实质证据表明存在俘获风险或质疑权失效时，采纳机构须修改设计。

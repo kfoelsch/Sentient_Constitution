@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">参照</span></strong></summary>
 
 - 上流：[第二十二章](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders)は章の枠組み。[第20章](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)（20.000）は非後退（拡大は実体審査1に違反してはならない）。
-- 下流：[第21章第10.1節 改正中の最高法規性と異議申立権の継続](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment)（21.000 §10.1）は変更中の継続。[権限の積層と内部階層](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)（*規範本文における第2章と第3章との整合性確認を含む*）。
+- 下流：[第21章第10.1節 改正中の最高法規性と異議申立権の継続](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment)（21.000 §10.1）は変更中の継続。[権限の積層と内部階層](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)（*規範本文における第2章と第3章との整合性確認を含む*）。
 - 併せて読む：追加が新しい権利や集団に関わる場合は[第4章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）。
 </details>
 

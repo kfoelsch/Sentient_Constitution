@@ -12,5 +12,5 @@ Transisi Adopsi hanya ditutup pada gerbang akhir yang terverifikasi, ketika:
 
 - entri dan izin sementara diselesaikan atau diganti;
 - kewenangan sementara berakhir;
-- [Piagam Adopsi](definitions/adoption_and_transition.md#defc-i1-adoption-charter) diterbitkan; dan
-- [Catatan Transisi Adopsi](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) diarsipkan dengan seluruh riwayatnya tetap utuh.
+- [Piagam Adopsi](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) diterbitkan; dan
+- [Catatan Transisi Adopsi](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) diarsipkan dengan seluruh riwayatnya tetap utuh.

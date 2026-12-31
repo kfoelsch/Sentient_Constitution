@@ -25,8 +25,8 @@ Thao túng quyền lực, thao túng chứng cứ và thống trị thị trư�
 
 - Lời nói đầu:
   - [Bộ bốn hiến pháp](core_00.000_preamble.md#constitutional-tetrad): các thành tố tệp này đảm nhiệm:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): các dạng tấn công lặp lại được đáp ứng nhất quán;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): người xem xét nhận diện cùng mô thức theo cùng cách;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): các dạng tấn công lặp lại được đáp ứng nhất quán;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): người xem xét nhận diện cùng mô thức theo cùng cách;
   - [Hai mục tiêu hiến pháp](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu tệp này phục vụ:
     - [Phát triển hưng thịnh](core_00.000_preamble.md#flourishing): các thực thể có cảm nhận được bảo vệ khỏi chiến thuật sẽ tái diễn;
     - [Tính liên tục](core_00.000_preamble.md#continuity): nhận diện sớm mô thức ngăn chúng bào mòn các bảo vệ;

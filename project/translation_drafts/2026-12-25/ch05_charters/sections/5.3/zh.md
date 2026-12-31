@@ -13,6 +13,6 @@
 
 - **组合理由：**机构为何运营这些特定系统、这些系统如何服务于其既定目的并彼此关联，以及它们共同依赖什么。未说明理由的系统属于缺失事项。
 
-- **受益所有者和控制实体：** 超过公布实质性门槛实际拥有或控制机构的有感知能力者、实质控制线内每个母体、子体或关联方及主要负责人，随控制变化更新。空壳、代名人或中介不能成为遗漏实际所有者或控制者的理由。遗漏是缺项，故意遗漏则为Subcore 4-F §3的诚信触发事项。 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) [Subcore 4-F §3](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories)
+- **受益所有者和控制实体：** 超过公布实质性门槛实际拥有或控制机构的有感知能力者、实质控制线内每个母体、子体或关联方及主要负责人，随控制变化更新。空壳、代名人或中介不能成为遗漏实际所有者或控制者的理由。遗漏是缺项，故意遗漏则为Subcore 4-F §3的诚信触发事项。 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) [Subcore 4-F §3](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories)
 
 **CI-6.205 §6**（*系统与机构章程内容、审查及成立模板*）可以要求更多内容并设定成立模板，但不得删去上述任何事项。

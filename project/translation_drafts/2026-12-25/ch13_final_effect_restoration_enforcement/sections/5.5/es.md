@@ -8,7 +8,7 @@
 <a id="55-timely-implementation"></a>
 #### 5.5 Implementación oportuna
 
-El inicio de la reparación, los hitos de corrección, la revisión de bloqueos y la reevaluación deben satisfacer [Oportunidad](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Capítulo Dieciséis §5 Resolución oportuna, tramos de materialidad y disciplina contra demoras](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) y el **Artículo XXX-C** (*Piso de Resolución Oportuna y Contra la Demora*). La demora que agrava el daño, oculta incumplimientos o frustra la revisión es un nuevo hecho verificado para la Pregunta 3 y puede justificar salvaguardias reforzadas sin cambiar el nivel original del Subnúcleo 10-D.
+El inicio de la reparación, los hitos de corrección, la revisión de bloqueos y la reevaluación deben satisfacer [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional), [Capítulo Dieciséis §5 Resolución oportuna, tramos de materialidad y disciplina contra demoras](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) y el **Artículo XXX-C** (*Piso de Resolución Oportuna y Contra la Demora*). La demora que agrava el daño, oculta incumplimientos o frustra la revisión es un nuevo hecho verificado para la Pregunta 3 y puede justificar salvaguardias reforzadas sin cambiar el nivel original del Subnúcleo 10-D.
 
 Los derechos y las consecuencias de situación son reales solo cuando los seres pueden invocarlos, verificarlos, financiar reparación práctica, obtener revisión oportuna y exigir obligaciones a los actores funcionalmente responsables.
 

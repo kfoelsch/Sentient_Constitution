@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ربط</span></strong></summary>
 
 - سابقہ روابط: [ذیلی باب 10-F حیثیت کا انضمام](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
-- ساتھ پڑھیں: [ثبوت کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- ساتھ پڑھیں: [ثبوت کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 
 </details>
 

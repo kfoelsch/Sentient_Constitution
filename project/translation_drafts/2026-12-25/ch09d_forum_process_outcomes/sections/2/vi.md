@@ -26,10 +26,10 @@ Tiểu lõi 9-B xác định những gì được đánh giá ở thể chế. T
 
 - Lời mở đầu:
   - [Bộ tứ hiến định](core_00.000_preamble.md#constitutional-tetrad): các mặt mà tệp này bao quát:
-    - [Tham gia](definitions/apex_participation_leg.md#participation): các chủ thể có cảm nhận bị thể chế ảnh hưởng có thể nêu quan ngại và khiếu nại chứng nhận;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): diễn đàn mà thể chế không kiểm soát quyết định và lý do được công bố trong Hồ sơ Chứng nhận Thể chế;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): thể chế không bao giờ chọn bên rà soát mình;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): việc rà soát hoàn tất trong thời hạn ấn định;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): các chủ thể có cảm nhận bị thể chế ảnh hưởng có thể nêu quan ngại và khiếu nại chứng nhận;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): diễn đàn mà thể chế không kiểm soát quyết định và lý do được công bố trong Hồ sơ Chứng nhận Thể chế;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): thể chế không bao giờ chọn bên rà soát mình;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): việc rà soát hoàn tất trong thời hạn ấn định;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà tệp này phục vụ:
     - [Phát triển hưng thịnh](core_00.000_preamble.md#flourishing): các chủ thể có cảm nhận có thể tin cậy thể chế đã được chứng nhận;
     - [Tính liên tục](core_00.000_preamble.md#continuity): rà soát độc lập ngăn các thể chế bị thao túng nắm giữ quyền lực chung;

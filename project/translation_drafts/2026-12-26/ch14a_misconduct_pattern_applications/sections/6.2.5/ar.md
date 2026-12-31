@@ -12,7 +12,7 @@
 لا يجوز لقرار متنازع عليه بعدم الملاحقة أو الإنفاذ بموجب [§6.2 رفض الإنفاذ أو قمعه أو عدم الملاحقة](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) أن يعطل دستوريًا أيًا مما يلي:
 - **التحقيق والأدلة:**
   - التحقيق المستقل؛
-  - [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation)؛
+  - [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)؛
   - الإبلاغ المحمي؛
 - **التدقيق والمكانة:**
   - التدقيق؛

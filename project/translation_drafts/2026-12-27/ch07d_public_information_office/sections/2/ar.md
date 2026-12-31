@@ -30,9 +30,9 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad):
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): تنتج الأرقام خارج سيطرة من تصف عملهم؛
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يمكن التحقق من المناهج والتصحيحات؛
-    - [المشاركة](definitions/apex_participation_leg.md#participation): للكائنات الواعية وصول إلى الأدلة العامة نفسها؛
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): تنتج الأرقام خارج سيطرة من تصف عملهم؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يمكن التحقق من المناهج والتصحيحات؛
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): للكائنات الواعية وصول إلى الأدلة العامة نفسها؛
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): تساعد أدلة الظروف والتغير الكائنات الواعية على السعي للازدهار والاستمرارية؛
 - مواد الفصل الرابع:
   - [المادة II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*معالجة البيانات والاعتماد على الشبكات*)؛

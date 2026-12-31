@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறை (O · M · A · C)</span></strong></summary>
 
-- [நாடற்ற நிலைத் தடுப்பு](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [நாடற்ற நிலைத் தடுப்பு](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,10 +38,10 @@
 - **உத்தரவாதத்தின் உள்ளடக்கம்:** எந்த sentient-மும் பின்வருவன செய்யும் ஆட்சி அமைப்பு இன்றி விடப்படக்கூடாது:
   - அதன் அடிப்படை உரிமைத் தளத்தை அங்கீகரித்தல்;
   - **கட்டுரை XXVIII** (*நிலை மற்றும் பங்கேற்பு நிலை*) படி அதன் நிலையைத் தீர்மானித்தல்;
-  - [நிவாரணம் மற்றும் சீரமைப்பு](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) வழிகளை வழங்குதல்.
+  - [நிவாரணம் மற்றும் சீரமைப்பு](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) வழிகளை வழங்குதல்.
 
-  ஒவ்வொரு செயல்பாடும் வெறும் முறையானதாக அல்ல, உண்மையானதாக இருக்க வேண்டும்: sentient அணுகக்கூடியதாகவும், அதன் வாதத்தைக் கேட்கும் மன்றம் வழியாகக் கிடைப்பதாகவும். இது **பூஜ்ய ஆட்சி அமைப்பு இல்லாத அங்கீகார அடித்தளம்**; [Sentience விலக்கப்படாமை](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) கீழ் பொருந்தும்.
-- **அங்கீகாரம் என்பது தங்கவைத்தலோ குடியுரிமையோ அல்ல:** அங்கீகாரம் என்பது மேலுள்ள மூன்று செயல்பாடுகளுக்குப் பொறுப்பேற்கும் ஆட்சி அமைப்பைக் குறிக்கும். அதனால் மட்டும் அதன் பிரதேசத்தில் வசிக்க, அங்கு தங்கவைக்கப்பட, முழுமையான உள்ளூர் பிரதேச வாக்குரிமை பெற உரிமை கிடையாது; இது அத்தியாயம் மூன்றின் [அங்கீகாரம் மற்றும் தங்கவைத்தல் வேறுபாடு](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)க்கு ஏற்ப. புவியியலைச் சாராத பங்கேற்பு மற்றும் பங்களிப்புக்கு அங்கீகாரம் தரும் உத்தரவாதங்கள் **கட்டுரை XXV-E** (*அங்கீகரிக்கப்பட்ட sentient-களும் பிரதேசமற்ற பங்கேற்பும்*) இல் உள்ளன.
+  ஒவ்வொரு செயல்பாடும் வெறும் முறையானதாக அல்ல, உண்மையானதாக இருக்க வேண்டும்: sentient அணுகக்கூடியதாகவும், அதன் வாதத்தைக் கேட்கும் மன்றம் வழியாகக் கிடைப்பதாகவும். இது **பூஜ்ய ஆட்சி அமைப்பு இல்லாத அங்கீகார அடித்தளம்**; [Sentience விலக்கப்படாமை](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) கீழ் பொருந்தும்.
+- **அங்கீகாரம் என்பது தங்கவைத்தலோ குடியுரிமையோ அல்ல:** அங்கீகாரம் என்பது மேலுள்ள மூன்று செயல்பாடுகளுக்குப் பொறுப்பேற்கும் ஆட்சி அமைப்பைக் குறிக்கும். அதனால் மட்டும் அதன் பிரதேசத்தில் வசிக்க, அங்கு தங்கவைக்கப்பட, முழுமையான உள்ளூர் பிரதேச வாக்குரிமை பெற உரிமை கிடையாது; இது அத்தியாயம் மூன்றின் [அங்கீகாரம் மற்றும் தங்கவைத்தல் வேறுபாடு](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)க்கு ஏற்ப. புவியியலைச் சாராத பங்கேற்பு மற்றும் பங்களிப்புக்கு அங்கீகாரம் தரும் உத்தரவாதங்கள் **கட்டுரை XXV-E** (*அங்கீகரிக்கப்பட்ட sentient-களும் பிரதேசமற்ற பங்கேற்பும்*) இல் உள்ளன.
 
 **விலக்கப்பட்டவை:**
 

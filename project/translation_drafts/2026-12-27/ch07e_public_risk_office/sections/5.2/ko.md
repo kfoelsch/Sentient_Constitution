@@ -8,7 +8,7 @@
 <a id="52-warnings-and-naming"></a>
 #### 5.2 경고와 명시
 
-사무소는 타인에 대한 신빙성 있고 중대한 위험이 발견되었으나 대응이 이루어지지 않을 때 **경고**를 공표한다. 그 위험이 [회복 불가능한 피해](definitions/harm_and_proportionality.md#defa16-irreversible-harm) 또는 [존립 위협 위험](definitions/safety_resilience_emergency.md#defc-s63-existential-risk)에 해당한다고 신뢰할 만하게 판단되고 통상적인 심사가 대응하기 전에 발생할 수 있을 때에는 **긴급 경고**를 공표한다. 각 경고는 다음과 같다.
+사무소는 타인에 대한 신빙성 있고 중대한 위험이 발견되었으나 대응이 이루어지지 않을 때 **경고**를 공표한다. 그 위험이 [회복 불가능한 피해](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) 또는 [존립 위협 위험](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk)에 해당한다고 신뢰할 만하게 판단되고 통상적인 심사가 대응하기 전에 발생할 수 있을 때에는 **긴급 경고**를 공표한다. 각 경고는 다음과 같다.
 
 - **판단 결과 명시:**
   - **위험과 요인:** 위험, 근본 원인과 상호 의존적 요인, 조사한 요인 중 중대하다고 판단한 것과 그렇지 않은 것 및 그 이유.

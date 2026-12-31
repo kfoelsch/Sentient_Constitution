@@ -12,17 +12,17 @@
 
 - Hulu: [§1](#1-purpose-role-and-scope) *Tujuan*.
 - Hilir: [§3.2](#32-proposal-hearing-and-comment-window) usulan, sidang, dan masa komentar.
-- Baca bersama: [Bab Tiga *Korpus*](definitions/corpus_and_authority.md#defi13-corpus) dan [*Subinti*](definitions/corpus_and_authority.md#subcore).
+- Baca bersama: [Bab Tiga *Korpus*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) dan [*Subinti*](definitions/subcore_03.integrative_corpus_and_authority.md#subcore).
 </details>
 
 <br>
 
 *Secara sederhana: satu prosedur mengubah berkas inti, subinti, dan teks pelaksanaan. Teks inti tidak dapat diubah dengan menyisipkannya ke suntingan pelaksanaan.*
 
-Prosedur ini mengubah setiap tingkat Konstitusi ini dan [Korpus](definitions/corpus_and_authority.md#defi13-corpus):
+Prosedur ini mengubah setiap tingkat Konstitusi ini dan [Korpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus):
 
 - **Berkas inti:** perubahan inti adalah perubahan Konstitusi ini.
-- **Berkas subinti:** perubahan berkas [subinti](definitions/corpus_and_authority.md#subcore) adalah perubahan Konstitusi ini.
+- **Berkas subinti:** perubahan berkas [subinti](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) adalah perubahan Konstitusi ini.
 - **Teks pelaksanaan:** berkas teks pelaksanaan yang tercantum dalam Korpus diubah melalui prosedur yang sama.
 
 Setiap perubahan demikian mengikuti seluruh bab ini, termasuk penelaahan ketat menurut **bagian 4** jika memengaruhi hak. Teks inti atau subinti tidak boleh diubah sebagai suntingan teks pelaksanaan.

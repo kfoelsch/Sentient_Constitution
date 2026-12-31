@@ -8,7 +8,7 @@
 <a id="56-class-p-ordinary-community-activity"></a>
 #### 5.6 Classe P Activité communautaire ordinaire
 
-Un groupe communautaire ordinaire reste en Classe P tant que ses activités restent sous toute ligne de [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Cela vaut même s’il compte de nombreux membres, se réunit souvent et compte beaucoup pour les personnes aidées. Par exemple, un cercle offrant des courtepointes aux réfugiés nouvellement arrivés relève de la Classe P.
+Un groupe communautaire ordinaire reste en Classe P tant que ses activités restent sous toute ligne de [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Cela vaut même s’il compte de nombreux membres, se réunit souvent et compte beaucoup pour les personnes aidées. Par exemple, un cercle offrant des courtepointes aux réfugiés nouvellement arrivés relève de la Classe P.
 
 **La taille invite à vérifier, elle ne donne pas la réponse.** De nombreux membres ou des réunions fréquentes justifient de vérifier si le groupe a franchi une ligne. Cela ne détermine jamais à lui seul la classe du système.
 

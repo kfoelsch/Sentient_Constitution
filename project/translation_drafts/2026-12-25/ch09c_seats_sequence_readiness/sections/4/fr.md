@@ -41,7 +41,7 @@ L’ordre de supervision de la [Sous-noyau 8-D §3.2 Séquence de supervision](s
     - **Forums constitutionnels :** gardent les questions de sens, de validité et de réparation structurelle.
 - **Les questions concernant les Systèmes sont renvoyées, et non tranchées :**
   - **Destination :** une question de composante qui relève d’un Système est transmise au propre passage de certification de ce Système, et non à celui de l’Institution.
-  - **Ce que le forum responsable peut faire :** il peut renvoyer la question, la soumettre pour décision ou la [geler](definitions/accountability_and_redress.md#defa-s112-freeze), conformément à la [Sous-noyau 8-D §3.2 Séquence de supervision](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence).
+  - **Ce que le forum responsable peut faire :** il peut renvoyer la question, la soumettre pour décision ou la [geler](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze), conformément à la [Sous-noyau 8-D §3.2 Séquence de supervision](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence).
     - **Renvoyer :** transmettre la question à la famille de forums compétente.
     - **Soumettre pour décision :** adresser la question à un autre forum pour décision et attendre sa réponse. L’affaire demeure devant le forum responsable.
     - **Suspendre :** mettre la question en pause.

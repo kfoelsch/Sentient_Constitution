@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- À lire avec : [Ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line); [Registre de statut](definitions/standing.md#defa312-standing-record).
+- À lire avec : [Ligne de contrôle matériel](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [Registre de statut](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions · Évaluation · Conformité</span></strong></summary>
 
-- [Carte des rôles de la Charte](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [Charte de système](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [Charte institutionnelle](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [Carte des rôles de la Charte](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [Charte de système](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [Charte institutionnelle](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *En termes simples : la Charte de système ou la Charte institutionnelle nomme les titulaires des sièges. Elle comprend une liste publiée des personnes qui peuvent occuper chaque siège pour les actes qu’elle couvre ; une Partie ne peut donc pas choisir elle-même la personne chargée de la contrôler. Les règles qui déterminent la validité de l’affectation des sièges restent au Chapitre six. La protection des dossiers de statut ne fait pas l’objet d’une liste distincte : elle relève de la même carte.*
 
-Chaque Charte de système ou Charte institutionnelle porte un [Carte des rôles de la Charte](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) : une liste publiée des titulaires de chaque siège. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) l'exige de chaque adoptant qui prend des actes matériellement contraignants et dit ce qu'il doit nommer. Cette section indique ce que le Charte de système ou le Charte institutionnelle en fait.
+Chaque Charte de système ou Charte institutionnelle porte un [Carte des rôles de la Charte](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) : une liste publiée des titulaires de chaque siège. [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) l'exige de chaque adoptant qui prend des actes matériellement contraignants et dit ce qu'il doit nommer. Cette section indique ce que le Charte de système ou le Charte institutionnelle en fait.

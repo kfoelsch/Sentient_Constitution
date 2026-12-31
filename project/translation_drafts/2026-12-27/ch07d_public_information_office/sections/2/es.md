@@ -30,9 +30,9 @@ La Constitución debe juzgarse por lo que ocurre en el mundo, no solo por lo que
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad):
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): las cifras se producen fuera del control de quienes realizan el trabajo que describen;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): los métodos y las correcciones pueden comprobarse;
-    - [Participación](definitions/apex_participation_leg.md#participation): los seres sintientes acceden a las mismas pruebas públicas;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): las cifras se producen fuera del control de quienes realizan el trabajo que describen;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): los métodos y las correcciones pueden comprobarse;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): los seres sintientes acceden a las mismas pruebas públicas;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): las pruebas sobre las condiciones y sus cambios ayudan a los seres sintientes a buscar el florecimiento y la continuidad;
 - Artículos del Capítulo Cuatro:
   - [Artículo II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Tratamiento de datos y dependencia de redes*);

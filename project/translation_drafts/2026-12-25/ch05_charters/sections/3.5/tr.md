@@ -7,7 +7,7 @@
 
 #### 3.5 Sistem Şartının veya Kurumsal Şartın vadesi geldiğinde
 
-Kapsam dahilindeki bir Sistem veya Kurum, kendi [Sistem Şartı](definitions/systems_institutions_charters.md#defc-s911-system-charter) veya [Kurumsal Tüzük](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) bu programda:
+Kapsam dahilindeki bir Sistem veya Kurum, kendi [Sistem Şartı](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) veya [Kurumsal Tüzük](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) bu programda:
 
 - **Yeni Bir Sistem veya Kurum:** yayınlanmadan veya başkaları üzerinde otorite uygulamaya başlamadan önce.
 - **Zaten çalışan bir tanesi:** bir sonraki sınıflandırma incelemesinde veya sertifikasyonunda veya aşağıdakiler kapsamındaki bir talebin ardından çözüm penceresi içinde [§3.6 Sistem Şartı veya Kurumsal Şart eksikse](#36-if-a-system-charter-or-institutional-charter-is-missing), hangisi önce gelirse. Bunu yapana kadar varsayılandır.

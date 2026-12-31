@@ -16,8 +16,8 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الأوجه التي يحملها هذا الفصل:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يكشف كل تغيير يضعف ضمانة ويجب تبريره؛
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): يقارن كل تغيير بما يضمنه الدستور؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يكشف كل تغيير يضعف ضمانة ويجب تبريره؛
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): يقارن كل تغيير بما يضمنه الدستور؛
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما الفصل:
     - [الازدهار](core_00.000_preamble.md#flourishing): لا يجوز إزالة الحمايات التي تعتمد عليها الكائنات الواعية خفية؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تبقى الضمانات عبر الزمن وتغير السلطة؛

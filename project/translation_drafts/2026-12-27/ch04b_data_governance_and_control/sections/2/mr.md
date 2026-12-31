@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलने समर्थित स्तंभ:
-    - [सहभाग](definitions/apex_participation_leg.md#participation): जीव स्वतःची माहिती पाहतात, निर्यात करतात आणि हटवतात;
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): माहितीचा प्रत्येक वापर नामनिर्दिष्ट कर्त्याशी जोडता येतो;
-    - [निरीक्षण](definitions/apex_oversight_leg.md#oversight): मोठा परिणाम करणाऱ्या प्रणाली प्रकार O चा आधार प्रकाशित करतात आणि कोणीही तो तपासू शकते;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): जीव स्वतःची माहिती पाहतात, निर्यात करतात आणि हटवतात;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): माहितीचा प्रत्येक वापर नामनिर्दिष्ट कर्त्याशी जोडता येतो;
+    - [निरीक्षण](definitions/subcore_03.apex_oversight_leg.md#oversight): मोठा परिणाम करणाऱ्या प्रणाली प्रकार O चा आधार प्रकाशित करतात आणि कोणीही तो तपासू शकते;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): या फाइलने समर्थित दोन्ही उद्दिष्टे:
     - [समृद्धी](core_00.000_preamble.md#flourishing): जीव स्वतःच्या ओळखीवर आणि माहितीवर नियंत्रण ठेवतात;
     - [सातत्य](core_00.000_preamble.md#continuity): सेवा संपली किंवा बदलली तरी सातत्यासाठी आवश्यक माहिती टिकते;

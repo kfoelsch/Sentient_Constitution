@@ -11,19 +11,19 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Hulu:
-  - [**Korpus**](definitions/corpus_and_authority.md#defi13-corpus) (*daftar korpus implementasi dan kerangka kustodi*);
-  - [**Materialitas**](definitions/materiality_and_scrutiny.md#defo-s16-materiality) dan
-  - [**Dampak Material**](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) dalam
+  - [**Korpus**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*daftar korpus implementasi dan kerangka kustodi*);
+  - [**Materialitas**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) dan
+  - [**Dampak Material**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) dalam
   - [Bab Tiga](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*dirujuk dalam §3*);
   - [Bab Dua](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (
-  - [**Keselamatan (Batasan Konstitusional)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [**Kebenaran (Batasan Konstitusional)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), proporsionalitas, kebutuhan, evaluasi sistemik).
+  - [**Keselamatan (Batasan Konstitusional)**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [**Kebenaran (Batasan Konstitusional)**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), proporsionalitas, kebutuhan, evaluasi sistemik).
 - Rujukan lanjutan: [§3 Kustodi, Edisi, dan Akibat Operatif](#3-custody-editions-and-operative-effect) (*apa yang dilaksanakan, edisi yang dikunci, dan siapa yang menyimpannya*); [§4 Perlindungan](#4-safeguards) (*aturan anti pergeseran dan anti pengelakan*); [§5 Kerangka Adopsi dan Cakupan Wewenang](#5-adoption-framing-and-scope-of-authority) (*cara adopsi dan yurisdiksi dijelaskan*).
 - Baca bersama:
   - [Bab Empat](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*Batas Penafsiran Minimum Hak*);
-  - [Susunan Kewenangan dan Hierarki Internal](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [Kepercayaan](definitions/stewardship_and_trust.md#defc41-trust), dan
-  - [Kelayakan Dipercaya](definitions/stewardship_and_trust.md#defc43-trustworthiness) dalam
+  - [Susunan Kewenangan dan Hierarki Internal](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Kepercayaan](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust), dan
+  - [Kelayakan Dipercaya](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) dalam
   - [Bab Tiga](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000);
   - [Bab Dua §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*prosedur konflik, tidak diulang di sini*);
   - [Subinti 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) dan
@@ -42,11 +42,11 @@
 
 **Peran:** bab ini membuat berkas implementasi berlaku. Bila adopsi sah:
 
-- Berkas **teks implementasi** yang ditetapkan dalam entri [**Korpus**](definitions/corpus_and_authority.md#defi13-corpus) di [Bab Tiga](core_03.000_definitions_home.md#chapter-three-foundational-definitions) mengikat sebagai **teks implementasi otoritatif** untuk kewajiban yang dicakupnya.
+- Berkas **teks implementasi** yang ditetapkan dalam entri [**Korpus**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) di [Bab Tiga](core_03.000_definitions_home.md#chapter-three-foundational-definitions) mengikat sebagai **teks implementasi otoritatif** untuk kewajiban yang dicakupnya.
 - Berkas tersebut merinci pelaksanaan Konstitusi ini. Berkas dibaca menurut **Bab Dua** dan tidak menggantikan Konstitusi.
 - Menggabungkan berkas dalam satu dokumen untuk pengemasan **tidak** mengubah statusnya selama tetap berada dalam daftar itu.
 - Rujukan ke **Bab Dua Puluh Tiga** atau berkas yang diinkorporasikan, di mana pun dalam jilid ini, memberlakukan kewajiban **yang diadopsi** dan sesuai, tetapi hanya **di tempat yang berlaku** dan **dalam cakupan adopsi yang dinyatakan**.
-- [subinti](definitions/corpus_and_authority.md#subcore) **bukan** teks implementasi. Ini bagian Konstitusi, mengikat setiap pengadopsi tanpa inkorporasi terpisah, dan ditetapkan pada edisi yang sama dengan bab-bab tempatnya berada.
+- [subinti](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) **bukan** teks implementasi. Ini bagian Konstitusi, mengikat setiap pengadopsi tanpa inkorporasi terpisah, dan ditetapkan pada edisi yang sama dengan bab-bab tempatnya berada.
 
 **Cakupan bab:** Bab ini mencakup:
 

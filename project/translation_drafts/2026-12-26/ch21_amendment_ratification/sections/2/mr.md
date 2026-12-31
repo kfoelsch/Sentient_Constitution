@@ -16,9 +16,9 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या प्रकरणाचे आधारस्तंभ:
-    - [सहभाग](definitions/apex_participation_leg.md#participation): प्रत्येक बदल लागू होण्याआधी प्रकाशित आणि आक्षेपासाठी खुला असतो;
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): प्रत्येक बदल को कोणी सुचवला आणि मान्य केला याचा मागोवा घेता येतो;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): बदलांचे पुनरावलोकन उघडपणे होते, ते गुप्तपणे केले जात नाहीत;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): प्रत्येक बदल लागू होण्याआधी प्रकाशित आणि आक्षेपासाठी खुला असतो;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रत्येक बदल को कोणी सुचवला आणि मान्य केला याचा मागोवा घेता येतो;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): बदलांचे पुनरावलोकन उघडपणे होते, ते गुप्तपणे केले जात नाहीत;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): या प्रकरणाने साधलेली दोन्ही उद्दिष्टे:
     - [भरभराट](core_00.000_preamble.md#flourishing): संवेदनक्षम सत्तांचा विश्वास न गमावता संविधान त्यांच्यासाठी सुधारू शकते;
     - [सातत्य](core_00.000_preamble.md#continuity): बदलाचा न्याय्य मार्ग मजकूर न मोडता जिवंत ठेवतो;

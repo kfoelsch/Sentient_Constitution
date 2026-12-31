@@ -35,7 +35,7 @@
 
 [महत्त्वपूर्ण प्रणालीची पालक](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) ही भूमिका कोण पालक ठरते ते ठरवते. हा विभाग त्या भूमिकेसाठी प्रणालीस्तरीय चाचण्या जोडतो. कर्तव्यांची कठीणता [पालकत्वाच्या महत्त्वाच्या पातळ्या](#7-stewardship-criticality-levels) मध्ये ठरते.
 
-चाचण्या प्रभावित प्रणालीची [प्रणाली वर्गीकरण नोंद](definitions/system_certification.md#defc-s83-system-classification-record) वापरतात, म्हणजे तिचा **परिणाम वर्ग** ([प्रणाली वर्ग ठरवणे](subcore_08.010_system_classification.md#4-finding-the-system-class)) व **अवलंबित्वाचे प्रकार** ([अवलंबित्वाचे प्रकार](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). त्या स्वतंत्र प्रणाली वर्ग मापन तयार करत नाहीत. मालकी व साखळीचे नियम [प्रणाली वर्गांशी संबंध](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) मध्ये आहेत.
+चाचण्या प्रभावित प्रणालीची [प्रणाली वर्गीकरण नोंद](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) वापरतात, म्हणजे तिचा **परिणाम वर्ग** ([प्रणाली वर्ग ठरवणे](subcore_08.010_system_classification.md#4-finding-the-system-class)) व **अवलंबित्वाचे प्रकार** ([अवलंबित्वाचे प्रकार](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). त्या स्वतंत्र प्रणाली वर्ग मापन तयार करत नाहीत. मालकी व साखळीचे नियम [प्रणाली वर्गांशी संबंध](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) मध्ये आहेत.
 
 पुढीलपैकी कोणतीही बाब खरी असल्यास संघटना **महत्त्वपूर्ण प्रणालीची पालक** आहे:
 

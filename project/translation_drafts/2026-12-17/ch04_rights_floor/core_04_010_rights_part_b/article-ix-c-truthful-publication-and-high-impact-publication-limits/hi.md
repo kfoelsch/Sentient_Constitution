@@ -18,10 +18,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [सद्भावना](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [सत्य (संवैधानिक बाध्यता)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [गोपनीयता (सूचनात्मक)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [ज्ञान-संबंधी अखंडता](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [सद्भावना](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [सत्य (संवैधानिक बाध्यता)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [गोपनीयता (सूचनात्मक)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [ज्ञान-संबंधी अखंडता](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -32,12 +32,12 @@
 यह अनुच्छेद सद्भावना से प्रकाशन की स्वतंत्रता और उसकी सीमाएँ निर्धारित करता है:
 
 - **प्रकाशन की स्वतंत्रता (सद्भावना):** संज्ञ वह जानकारी प्रकाशित और संप्रेषित कर सकते हैं जिसे वे उचित रूप से सत्य मानते हैं।
-  - प्रकाशन को अध्याय पाँच की *[सद्भावना](definitions/truth_and_publication.md#defa-i4-good-faith)* की शर्तें पूरी करनी होंगी।
+  - प्रकाशन को अध्याय पाँच की *[सद्भावना](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)* की शर्तें पूरी करनी होंगी।
   - पहचान में आने योग्य **छवि** — जिसमें आवाज़ और विश्वसनीय ढंग से किसी से जोड़ा गया कृत्रिम चित्रण शामिल है — **अनुच्छेद IX-A** (*छवि और प्रतिष्ठा का आत्म-स्वामित्व*) के सामान्य नियमों और वहाँ दिए **तथ्यात्मक रिपोर्टिंग** के अपवाद के अधीन रहती है।
   - इस स्वतंत्रता का प्रयोग ज्ञान-संबंधी अखंडता बनाए रखे, जिसमें अनिश्चितता, सीमाओं और संदर्भ का सटीक चित्रण शामिल है।
   - [चौबीसवाँ अध्याय](core_22.000_incorporation.md) के माध्यम से शामिल दत्तक कार्यान्वयन पाठ में पारदर्शिता और अखंडता की अपेक्षाओं के अनुरूप रहना आवश्यक है।
   - संज्ञ ऐसे अवलोकन, साक्ष्य और सद्भावनापूर्ण व्याख्याएँ साझा कर सकते हैं जिनमें अनुमानित आंतरिक अवस्थाओं को तथ्य के रूप में प्रस्तुत न किया गया हो।
-- **सीमाएँ (समूहबद्ध):** इस स्वतंत्रता से बाहर का प्रकाशन निम्न सीमाओं के अधीन है [प्रकाशन और उच्च-प्रभाव संचार](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · सत्य और ज्ञानगत अखंडता).
+- **सीमाएँ (समूहबद्ध):** इस स्वतंत्रता से बाहर का प्रकाशन निम्न सीमाओं के अधीन है [प्रकाशन और उच्च-प्रभाव संचार](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · सत्य और ज्ञानगत अखंडता).
   - सत्यनिष्ठा और लापरवाही;
   - संरक्षित डेटा और आंतरिक-अवस्था की सीमाएँ;
   - छवि इंटरफ़ेस;

@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [가역성](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
-- [위험](definitions/safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/safety_resilience_emergency.md#risk-a) · [A](definitions/safety_resilience_emergency.md#risk-a) · [C](definitions/safety_resilience_emergency.md#risk-c)
-- [비례성](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [가역성](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
+- [위험](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-c)
+- [비례성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -42,4 +42,4 @@
   - 완전한 롤백이 불가능할 때 손실된 것을 복구하거나 보상.
 
   Class L 시스템은 이전 버전 또는 복원 가능한 백업을 보관하는 것으로 충분한 경우가 많다.
-- **배포로 복구가 불가능해질 수 있는 경우 (모든 등급):** 배포가 [비가역적 피해](definitions/harm_and_proportionality.md#defa16-irreversible-harm)를 일으키거나 권리 바닥 또는 다른 헌법 요건을 영구적으로 회복하지 못하게 할 수 있다면, 더 강화된 배포 전 예방조치 없이 진행해서는 안 된다. 예방조치에는 필요성, 가역적 대안이 작동하지 않는 이유, 위험을 억제하는 보호조치를 제시하고, 배포 전에 영향을 받는 이해관계자에게 서면 이유를 공개하는 것이 포함된다. 이는 [제2장 §12.1](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (*핵심 상충 원칙*) 및 제3장의 [가역성](definitions/safety_resilience_emergency.md#defc-s64-reversibility)에 따른다.
+- **배포로 복구가 불가능해질 수 있는 경우 (모든 등급):** 배포가 [비가역적 피해](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)를 일으키거나 권리 바닥 또는 다른 헌법 요건을 영구적으로 회복하지 못하게 할 수 있다면, 더 강화된 배포 전 예방조치 없이 진행해서는 안 된다. 예방조치에는 필요성, 가역적 대안이 작동하지 않는 이유, 위험을 억제하는 보호조치를 제시하고, 배포 전에 영향을 받는 이해관계자에게 서면 이유를 공개하는 것이 포함된다. 이는 [제2장 §12.1](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (*핵심 상충 원칙*) 및 제3장의 [가역성](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility)에 따른다.

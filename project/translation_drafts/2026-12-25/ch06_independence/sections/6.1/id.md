@@ -7,7 +7,7 @@
 
 #### 6.1 Yang Harus Dinyatakan Peta
 
-Setiap pengadopsi Kelas L atau lebih tinggi yang melakukan tindakan mengikat secara material harus memelihara [Peta Peran Piagam](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) yang diterbitkan, dapat diaudit, dan dapat digugat, yang mengidentifikasi:
+Setiap pengadopsi Kelas L atau lebih tinggi yang melakukan tindakan mengikat secara material harus memelihara [Peta Peran Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) yang diterbitkan, dapat diaudit, dan dapat digugat, yang mengidentifikasi:
 
 - kantor, peran, atau proses yang menampung setiap kursi;
 - tindakan dan cakupan yang berlaku bagi penempatan tersebut;

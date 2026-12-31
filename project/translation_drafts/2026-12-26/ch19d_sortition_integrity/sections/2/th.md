@@ -25,9 +25,9 @@
 
 - อารัมภบท
   - [องค์ประกอบสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่ไฟล์นี้รองรับ
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) โต้แย้งความล้มเหลว การบิดเบือน และการครอบงำได้
-    - [การกำกับตรวจสอบ](definitions/apex_oversight_leg.md#oversight) การจับและกฎตรวจสอบได้
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation) ผู้มีความรู้สึกที่มีสิทธิทุกตนถูกจับเลือกได้และได้รับการสนับสนุนให้ทำหน้าที่
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) โต้แย้งความล้มเหลว การบิดเบือน และการครอบงำได้
+    - [การกำกับตรวจสอบ](definitions/subcore_03.apex_oversight_leg.md#oversight) การจับและกฎตรวจสอบได้
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation) ผู้มีความรู้สึกที่มีสิทธิทุกตนถูกจับเลือกได้และได้รับการสนับสนุนให้ทำหน้าที่
   - [เป้าหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims) เป้าหมายทั้งสองที่ไฟล์นี้รับใช้
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing) องค์กรที่จับเลือกทำเพื่อชุมชน มิใช่ผู้อุปถัมภ์
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity) กฎหมุนเวียนและแทนที่กันองค์กรฝังราก

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">स्रोत</span></strong></summary>
 
 - मूळ स्रोत: [अनुच्छेद XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*स्वीकार संक्रमणाचे संविधान आणि स्थलांतर प्रशासन*).
-- सोबत वाचा: [स्वीकार संक्रमण](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- सोबत वाचा: [स्वीकार संक्रमण](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@
 **अध्याय दोनची तत्त्वे**
 
 - प्रस्तावना:
-  - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims) — [समृद्धी](definitions/apex_flourishing_aim.md#flourishing-constitutional) and [सातत्य](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims) — [समृद्धी](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) and [सातत्य](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad) — सहभाग, देखरेख, उत्तरदायित्व आणि समयबद्धता;
 - अध्याय दोनची तत्त्वे:
   - [§3 मूलभूत उद्दिष्ट: कल्याण](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); and

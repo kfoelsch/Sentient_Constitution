@@ -13,7 +13,7 @@
 
 Hồ sơ Vụ việc Diễn đàn được giữ nơi sinh thể cần có thể tiếp cận và không một lỗi đơn lẻ nào xóa được.
 
-- Phần công khai được giữ tại [Thư viện Hiến định](definitions/forums_and_routing.md#defa22-constitutional-library). Phần hạn chế được giữ nguyên vẹn tại [Lưu trữ Hiến định](definitions/forums_and_routing.md#defa21-constitutional-archive), mỗi mục niêm phong để lại dấu trong Thư viện.
+- Phần công khai được giữ tại [Thư viện Hiến định](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library). Phần hạn chế được giữ nguyên vẹn tại [Lưu trữ Hiến định](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive), mỗi mục niêm phong để lại dấu trong Thư viện.
 - Bên lưu giữ độc lập với diễn đàn tạo mục giữ Thư viện và Kho lưu trữ.
 - Khi vụ đóng, mỗi mục không thường lệ có bản sao vật lý ngoại tuyến, tách khỏi hệ thống diễn đàn. Mục thường lệ không cần, khi nghi ngờ thì xem là không thường lệ.
-- [Hồ sơ thiết yếu](definitions/forums_and_routing.md#defa24-essential-record) giữ bản sao vật lý tại ít nhất ba nơi riêng ở các vùng khác nhau. Hồ sơ Tư cách từ vị trí 5 trở lên là Hồ sơ Thiết yếu ([Tiểu lõi 10-B §8.5 Sao lưu vật lý và bản sao được chứng nhận](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).
+- [Hồ sơ thiết yếu](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) giữ bản sao vật lý tại ít nhất ba nơi riêng ở các vùng khác nhau. Hồ sơ Tư cách từ vị trí 5 trở lên là Hồ sơ Thiết yếu ([Tiểu lõi 10-B §8.5 Sao lưu vật lý và bản sao được chứng nhận](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).

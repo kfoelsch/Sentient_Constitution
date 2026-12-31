@@ -25,9 +25,9 @@
 
 - முகவுரை:
   - [அரசியலமைப்பு நான்கிணை](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு ஆதரிக்கும் தூண்கள்:
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): உயிர்கள் தம் தரவைப் பார்த்து, ஏற்றுமதி செய்து, நீக்கலாம்;
-    - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): தரவின் ஒவ்வொரு பயன்பாட்டிற்கும் பெயரிடப்பட்ட செயற்பாட்டாளர் பொறுப்பாவார்;
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): அதிக தாக்கமுள்ள அமைப்புகள் எவரும் சரிபார்க்கக்கூடிய வகை O அடிப்படையை வெளியிடுகின்றன;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): உயிர்கள் தம் தரவைப் பார்த்து, ஏற்றுமதி செய்து, நீக்கலாம்;
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): தரவின் ஒவ்வொரு பயன்பாட்டிற்கும் பெயரிடப்பட்ட செயற்பாட்டாளர் பொறுப்பாவார்;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): அதிக தாக்கமுள்ள அமைப்புகள் எவரும் சரிபார்க்கக்கூடிய வகை O அடிப்படையை வெளியிடுகின்றன;
   - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு ஆதரிக்கும் இரு நோக்கங்கள்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): உயிர்கள் தம் அடையாளத்தையும் தரவையும் கட்டுப்படுத்துகின்றன;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): சேவை முடிந்தாலும் மாறினாலும் தொடர்ச்சிக்கு முக்கியமான தரவு நீடிக்கிறது;

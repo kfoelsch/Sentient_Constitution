@@ -20,11 +20,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 (O · M · A · C)</span></strong></summary>
 
-- [资产补救](definitions/reopening_and_review.md#defc-i4-asset-remediation) · [O](definitions/reopening_and_review.md#defc-i4-asset-remediation) · [M](definitions/reopening_and_review.md#asset-remediation-a) · [A](definitions/reopening_and_review.md#asset-remediation-a) · [C](definitions/reopening_and_review.md#asset-remediation-c)
-- [实质公平](definitions/community_and_fairness.md#defp-s35-substantive-fairness) · [O](definitions/community_and_fairness.md#defp-s35-substantive-fairness) · [M](definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
-- [受保护举报](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [资产补救](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) · [O](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) · [M](definitions/subcore_03.continuity_reopening_and_review.md#asset-remediation-a) · [A](definitions/subcore_03.continuity_reopening_and_review.md#asset-remediation-a) · [C](definitions/subcore_03.continuity_reopening_and_review.md#asset-remediation-c)
+- [实质公平](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#substantive-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#substantive-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#substantive-fairness-constitutional-c)
+- [受保护举报](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -36,13 +36,13 @@
 
 如果你依法拥有或使用某物，采纳过渡不得随意将其拿走。但如果继续运行某项资产明显会延续已知的大规模宪法违规，而且章 10已将该违规记入案卷，所有权就不能为该资产提供屏障。在这种情况下，过渡可以采取行动制止伤害，但必须遵守本条及CI-4.275 §1至§3的保障。 · [10-B 合规、违规与资格](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)
 
-依据XXXIII-A条（“分阶段采纳与权利底线连续性”）制定并留档的采纳过渡计划，可仅在采纳过渡期间，按照下列保障措施授权对实质性不合规的系统或财产加速补救。范围、允许采取的措施和程序见CI-4.275 §1至§3。 · [资产补救](definitions/reopening_and_review.md#defc-i4-asset-remediation)
+依据XXXIII-A条（“分阶段采纳与权利底线连续性”）制定并留档的采纳过渡计划，可仅在采纳过渡期间，按照下列保障措施授权对实质性不合规的系统或财产加速补救。范围、允许采取的措施和程序见CI-4.275 §1至§3。 · [资产补救](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation)
 
 任何采纳过渡范围内的剥夺措施或激励计划都必须满足：
 
 - 遵循限制最少、有期限且可复审的约束原则，并能证明必要性与比例性；
 - 随措施一并提供通知和说明理由；若延期确属严格必要，则须在恢复质疑的期限内补回通知和理由（章 17§5），并提供切实可行的质疑渠道；
-- 依据VI-C条、V-B条和实质公平，防止**歧视性**、**借口性**或**选择性**执法。 · [限制最少、限时且可审查的约束原则](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 及时解决](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [实质公平](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- 依据VI-C条、V-B条和实质公平，防止**歧视性**、**借口性**或**选择性**执法。 · [限制最少、限时且可审查的约束原则](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 及时解决](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [实质公平](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)
 
 剥夺或限制的主要效果若超出补救、返还、保全或前瞻性保护的范围，即触发XXIX-B条（“限制底线”）。
 

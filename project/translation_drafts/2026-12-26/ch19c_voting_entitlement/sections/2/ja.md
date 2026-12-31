@@ -27,9 +27,9 @@
 
 - 前文：
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad)：本書が担う要素。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：重大な不正行為は原状回復まで基礎的発言権を留保し得る。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：発言権の各制限は個別的で審査可能である。
-    - [参加](definitions/apex_participation_leg.md#participation)：居住する各感覚主体は基礎的な問いに等しい重みで投票する。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：重大な不正行為は原状回復まで基礎的発言権を留保し得る。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：発言権の各制限は個別的で審査可能である。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：居住する各感覚主体は基礎的な問いに等しい重みで投票する。
   - [二つの憲法目標](core_00.000_preamble.md#two-constitutional-aims)：本書が資する両目標。
     - [繁栄](core_00.000_preamble.md#flourishing)：感覚主体は自らが従う規則に実質的な発言権を持つ。
     - [継続性](core_00.000_preamble.md#continuity)：権力者を固定するため有権者を再構成できない。

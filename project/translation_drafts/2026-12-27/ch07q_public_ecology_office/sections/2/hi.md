@@ -25,7 +25,7 @@
 **आधार:**
 
 - प्रस्तावना:
-  - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): [जवाबदेही](definitions/apex_accountability_leg.md#accountability) and [निगरानी](definitions/apex_oversight_leg.md#oversight), क्योंकि पारिस्थितिक दशा और पुनर्स्थापन परिणाम सार्वजनिक रूप से मापे और जाँचे जाते हैं;
+  - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability) and [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight), क्योंकि पारिस्थितिक दशा और पुनर्स्थापन परिणाम सार्वजनिक रूप से मापे और जाँचे जाते हैं;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): [निरंतरता](core_00.000_preamble.md#continuity) and [समृद्धि](core_00.000_preamble.md#flourishing), क्योंकि जीवित तंत्र सुधरते हैं और मंदी में संवेदनशील प्राणियों को सम्मानजनक काम मिलता है;
 - अध्याय दो:
   - [§4 सुरक्षा](core_02.000_values_principles.md#4-safety-harm-constraint);

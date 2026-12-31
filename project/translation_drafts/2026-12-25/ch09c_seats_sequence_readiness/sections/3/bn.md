@@ -20,20 +20,20 @@
 
 *সহজ কথায়, প্রতিষ্ঠানের প্রত্যয়নে চার আসনে কে থাকেন এবং প্রতিষ্ঠান নিজের নিয়ন্ত্রণসীমায় আসন রাখলে কী ঘটে।*
 
-এই ধারা প্রাতিষ্ঠানিক প্রত্যয়নে [অধ্যায় 6 §3 চার-আসনের সাংবিধানিক শর্ত](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) কীভাবে প্রযোজ্য তা বলে এবং এই প্রক্রিয়ার জন্য [অধ্যায় 6 §10 পরবর্তী প্রক্রিয়ার সঙ্গে সম্পর্ক](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) যে বিবৃতি চায় সেটিই। প্রাতিষ্ঠানিক প্রত্যয়ন একটি [গুরুত্বপূর্ণভাবে বাধ্যতামূলক কাজ](definitions/governance_architecture.md#defa-s33-materially-binding-act), তাই প্রতিটি পর্বে চার আসন থাকে। এই ফাইল আসন যোগ করে না বা ষষ্ঠ অধ্যায়ের নিয়ম শিথিল করে না। নিচের প্রতিস্থাপনসহ [উপ-অধ্যায় 8-D §3.1.1 প্রত্যয়নের চার আসন](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) প্রযোজ্য:
+এই ধারা প্রাতিষ্ঠানিক প্রত্যয়নে [অধ্যায় 6 §3 চার-আসনের সাংবিধানিক শর্ত](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) কীভাবে প্রযোজ্য তা বলে এবং এই প্রক্রিয়ার জন্য [অধ্যায় 6 §10 পরবর্তী প্রক্রিয়ার সঙ্গে সম্পর্ক](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) যে বিবৃতি চায় সেটিই। প্রাতিষ্ঠানিক প্রত্যয়ন একটি [গুরুত্বপূর্ণভাবে বাধ্যতামূলক কাজ](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act), তাই প্রতিটি পর্বে চার আসন থাকে। এই ফাইল আসন যোগ করে না বা ষষ্ঠ অধ্যায়ের নিয়ম শিথিল করে না। নিচের প্রতিস্থাপনসহ [উপ-অধ্যায় 8-D §3.1.1 প্রত্যয়নের চার আসন](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) প্রযোজ্য:
 
-- **[সূচনা আসন](definitions/governance_architecture.md#defa-s32-initiating-seat):** প্রতিষ্ঠান-এর শাসনকারী কর্তৃপক্ষ।
+- **[সূচনা আসন](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat):** প্রতিষ্ঠান-এর শাসনকারী কর্তৃপক্ষ।
   - **ভূমিকা:** এটি প্রত্যয়ন চায় বা প্রমাণ দিতে-হওয়া প্রস্তাবক।
   - **শর্তে খোলা প্রত্যয়ন-পর্ব:** প্রধান ফোরাম-এর আদেশে তা খোলে এবং শাসনকারী কর্তৃপক্ষ প্রস্তাবকই থাকে।
-- **[যাচাই বা অনুমোদন আসন](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** ফলাফলের জন্য প্রধান ফোরাম এবং নিজ নিজ সিদ্ধান্তের জন্য প্রতিটি অংশের কর্তৃপক্ষ, [উপ-অধ্যায় 9-D §3.2 ফোরামের ভূমিকা ও ক্রম](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) ও পঞ্চদশ অধ্যায় অনুযায়ী নির্ধারিত।
-  - **আসন নির্ধারণ:** [সনদের ভূমিকা মানচিত্র](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) এই আসন নির্ধারণ করে না।
+- **[যাচাই বা অনুমোদন আসন](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat):** ফলাফলের জন্য প্রধান ফোরাম এবং নিজ নিজ সিদ্ধান্তের জন্য প্রতিটি অংশের কর্তৃপক্ষ, [উপ-অধ্যায় 9-D §3.2 ফোরামের ভূমিকা ও ক্রম](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) ও পঞ্চদশ অধ্যায় অনুযায়ী নির্ধারিত।
+  - **আসন নির্ধারণ:** [সনদের ভূমিকা মানচিত্র](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) এই আসন নির্ধারণ করে না।
   - **প্রতিষ্ঠান যা করতে পারে না:** নিজের যাচাইকারী কর্তৃপক্ষকে বেছে, নিয়োগ, নিজের নিয়ন্ত্রণাধীন মাধ্যমে অর্থায়ন, বা অপসারণ করতে পারে না।
   - **কে আসনে থাকতে পারে:** প্রতিষ্ঠান-এ কাজ করে, তার মালিকানাধীন, বা তার কাছে জবাবদিহি করে—এমন কেউ প্রতিষ্ঠান-এর প্রত্যয়নে এ আসনে থাকতে পারে না; আসনে থাকা প্রত্যেকের বিষয়ে ফলাফলের সঙ্গে কোনো স্বার্থ-সংঘাতও থাকা চলবে না।
   - **সিস্টেম:** সিস্টেম-এর প্রত্যয়নের ক্ষেত্রেও একই নিয়ম ([উপ-অধ্যায় 8-D §3.1.1 প্রত্যয়নের চার আসন](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification), *অপারেটরের বাইরে*)।
-- **[নথি আসন](definitions/governance_architecture.md#defa-s37-record-seat):** প্রাতিষ্ঠানিক সনদ-এর সনদের ভূমিকা মানচিত্র যে দপ্তর নির্ধারণ করে।
+- **[নথি আসন](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat):** প্রাতিষ্ঠানিক সনদ-এর সনদের ভূমিকা মানচিত্র যে দপ্তর নির্ধারণ করে।
   - **ভূমিকা:** প্রাতিষ্ঠানিক প্রত্যয়ন নথি খোলে, সংশোধন, সংরক্ষণ ও প্রকাশ করে।
-  - **অবস্থান:** প্রতিষ্ঠান-এর [গুরুত্বপূর্ণ নিয়ন্ত্রণসীমা](definitions/governance_architecture.md#defa-s48-material-control-line)-এর বাইরে থাকে।
-- **[আপত্তি আসন](definitions/governance_architecture.md#defa-s31-contest-seat):** প্রকাশিত নথির চ্যালেঞ্জ-পথ, সঙ্গে উপযুক্ত পর্যালোচনা বা বিকল্প ফোরাম।
+  - **অবস্থান:** প্রতিষ্ঠান-এর [গুরুত্বপূর্ণ নিয়ন্ত্রণসীমা](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)-এর বাইরে থাকে।
+- **[আপত্তি আসন](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat):** প্রকাশিত নথির চ্যালেঞ্জ-পথ, সঙ্গে উপযুক্ত পর্যালোচনা বা বিকল্প ফোরাম।
   - **অবস্থান:** একইভাবে এবং একই নিয়ন্ত্রণরেখার বাইরে স্থাপিত হয়।
 
 **নিজস্ব আসন স্থাপন।** নিজের প্রত্যয়নের নথি আসন ও আপত্তি আসন কোথায় বসানো হয়েছে, সেই মানচিত্র প্রতিষ্ঠান প্রকাশ করে।

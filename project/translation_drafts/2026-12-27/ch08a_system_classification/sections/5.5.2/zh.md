@@ -21,9 +21,9 @@ P类有两种典型模式，私人单位和普通社区活动：
       - 使用保持普通且不造成干扰
       - 不引入不可忽略的外部风险、负担或依赖
       - 不实质性超出私人边界
-- **普通社区模式：** 群体给予、制作、教学、照护、接待或分享，任何人均无须接受，群体不控制任何人获取所需事物，且活动低于[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线（向新到难民赠送拼布被的缝纫小组）
+- **普通社区模式：** 群体给予、制作、教学、照护、接待或分享，任何人均无须接受，群体不控制任何人获取所需事物，且活动低于[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线（向新到难民赠送拼布被的缝纫小组）
 
 控制范围取决于模式：
 
 - **私人单位：** 控制包括信息和行为维度，以免输出、数据或影响间接传播到更广泛系统
-- **普通社区活动：** 低于[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线的活动不适用该控制检验
+- **普通社区活动：** 低于[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线的活动不适用该控制检验

@@ -26,9 +26,9 @@
 
 - تمہید:
   - [آئینی چوکڑی](core_00.000_preamble.md#constitutional-tetrad): وہ اجزا جن کی یہ فائل تائید کرتی ہے:
-    - [شرکت](definitions/apex_participation_leg.md#participation): برادری کی چنی اسمبلیاں علانیہ ٹیکس طے کرتی ہیں اور ہر ٹیکس دہندہ مطالبہ سمجھ اور چیلنج کرسکتا ہے؛
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): ہر ٹیکس اور ہر چھوٹ منظور، درج اور لاگت کے حساب کے ساتھ جواب دہ ہوتی ہے؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): وصولی کا آڈٹ، نفاذ کا جائزہ اور نتائج کی پیمائش و اشاعت ہوتی ہے؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): برادری کی چنی اسمبلیاں علانیہ ٹیکس طے کرتی ہیں اور ہر ٹیکس دہندہ مطالبہ سمجھ اور چیلنج کرسکتا ہے؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر ٹیکس اور ہر چھوٹ منظور، درج اور لاگت کے حساب کے ساتھ جواب دہ ہوتی ہے؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): وصولی کا آڈٹ، نفاذ کا جائزہ اور نتائج کی پیمائش و اشاعت ہوتی ہے؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [شگفتگی](core_00.000_preamble.md#flourishing): ٹیکس حس رکھنے والی ہستیوں کی بقا کی ضروریات تک نہیں پہنچتا اور تعمیل کی لاگت کم رکھی جاتی ہے؛
     - [استمرار](core_00.000_preamble.md#continuity): مستحکم، کافی اور وسیع طور پر مشترک آمدنی عوامی ادارے چلاتی ہے؛

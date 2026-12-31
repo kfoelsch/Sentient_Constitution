@@ -25,8 +25,8 @@
 
 - పీఠిక
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైల్ వర్తించే స్తంభాలు
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): ప్రతి కొలత మార్గం, ఆధార మూలాలను పేర్కొంటుంది.
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): సమీక్షకులు అన్ని చోట్లా ఒకే పట్టికలతో కొలతను తనిఖీ చేయవచ్చు.
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి కొలత మార్గం, ఆధార మూలాలను పేర్కొంటుంది.
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): సమీక్షకులు అన్ని చోట్లా ఒకే పట్టికలతో కొలతను తనిఖీ చేయవచ్చు.
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైల్ సేవించే రెండు లక్ష్యాలు
     - [Flourishing](core_00.000_preamble.md#flourishing): సంరక్షణ, మరమ్మత్తు, బోధన, స్వయంప్రతిపత్తి ప్రయోజన మార్గాలు.
     - [Continuity](core_00.000_preamble.md#continuity): పర్యావరణం, శ్రద్ధ రెండు అక్షాల్లో స్వంత రంగం.

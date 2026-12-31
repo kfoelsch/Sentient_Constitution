@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
 
-- [पारिस्थितिक पदचिह्न](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/ecology_and_sustainability.md#ecological-footprint-c)
-- [पारदर्शिता](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [सत्य (संवैधानिक बाध्यता)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [पारिस्थितिक पदचिह्न](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-c)
+- [पारदर्शिता](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [सत्य (संवैधानिक बाध्यता)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -37,7 +37,7 @@
 
 जहाँ **अध्याय दो §19** (*प्रोत्साहन-संरेखण और प्रणालीगत कब्ज़ा*) के तहत प्रकटीकरण सीमित हो, वहाँ सीमाएँ संकीर्ण दायरे में, समयबद्ध और समीक्षा योग्य रहनी चाहिए।
 
-- **पदचिह्न संबंधी आँकड़े:** यह उपखंड **अध्याय तीन** में परिभाषित [पारिस्थितिक पदचिह्न](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) के लिए पारदर्शिता लागू करता है।
+- **पदचिह्न संबंधी आँकड़े:** यह उपखंड **अध्याय तीन** में परिभाषित [पारिस्थितिक पदचिह्न](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) के लिए पारदर्शिता लागू करता है।
   - सभी संवेदनशील प्राणियों को पारदर्शी, निर्णय-उपयोगी रिपोर्टिंग तक पहुँच होनी चाहिए।
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरण तंत्र*) और [उपकोर 8-A — प्रणाली वर्गीकरण](subcore_08.010_system_classification.md#subcore-8-a-system-classification) में परिभाषित **वर्ग A**, **वर्ग B** और **वर्ग C** प्रणालियों को भी समान पहुँच देनी होगी।
   - रिपोर्टिंग में ऊर्जा और संसाधनों की खपत तथा प्राकृतिक जगत पर अनुमानित प्रभाव इस तरह शामिल हों कि तुलना, लेखापरीक्षा और पदचिह्न घटाने के काम के लिए पर्याप्त जानकारी मिले।

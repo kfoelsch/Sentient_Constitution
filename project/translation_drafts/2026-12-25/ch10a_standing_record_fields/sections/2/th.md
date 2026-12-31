@@ -25,9 +25,9 @@
 
 - คำนำ
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): หลักที่ไฟล์นี้รองรับ
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): บันทึกสถานะแต่ละฉบับระบุผู้ตรวจยืนยันและผู้เก็บรักษา ไม่มีใครเก็บของตนเอง
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): บันทึกสถานะระบุวัสดุที่ทำให้ทบทวนได้และวิธีคัดค้าน
-    - [Participation](definitions/apex_participation_leg.md#participation): งานไม่รับค่าจ้างและไม่เป็นทางการได้รับการยอมรับได้โดยไม่ต้องมีกลุ่ม กฎบัตร หรือสถาบันทางการ
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): บันทึกสถานะแต่ละฉบับระบุผู้ตรวจยืนยันและผู้เก็บรักษา ไม่มีใครเก็บของตนเอง
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): บันทึกสถานะระบุวัสดุที่ทำให้ทบทวนได้และวิธีคัดค้าน
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): งานไม่รับค่าจ้างและไม่เป็นทางการได้รับการยอมรับได้โดยไม่ต้องมีกลุ่ม กฎบัตร หรือสถาบันทางการ
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): จุดมุ่งหมายทั้งสองที่ไฟล์นี้รองรับ
     - [Flourishing](core_00.000_preamble.md#flourishing): การดูแล การสอน การซ่อม และการช่วยเหลือกันได้รับการยอมรับด้วยมาตรฐานเดียวกัน
     - [Continuity](core_00.000_preamble.md#continuity): ความช่วยเหลือและความเสียหายต่อระบบนิเวศและโครงสร้างพื้นฐานระบุในประเภทเหตุการณ์

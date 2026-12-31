@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [আনুপাতিকতা](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [আনুপাতিকতা](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [রাষ্ট্রহীনতা নিষেধ](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [রাষ্ট্রহীনতা নিষেধ](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [আনুপাতিকতা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [আনুপাতিকতা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [রাষ্ট্রহীনতা নিষেধ](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [রাষ্ট্রহীনতা নিষেধ](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@
 
 - **জরুরি সীমা:** অধ্যায় ষোলো §5.1 অনুযায়ী সময়সীমা, ব্যক্তিগত ভিত্তি, আনুপাতিক পর্যালোচনা ও পুনরুদ্ধার প্রয়োজন। সীমান্ত নিরাপত্তা বা সক্ষমতার সাধারণ দাবি স্থায়ী সীমার যথেষ্ট কারণ নয়। স্বাধীনভাবে প্রমাণিত ও নথিভুক্ত প্রয়োজনীয়তা ও আনুপাতিকতায় তা টিকতে পারে।
 
-- **পরোক্ষ প্রত্যাখ্যান নিষিদ্ধ:** প্রশাসনিক ও বরাদ্দের ব্যবস্থাকে প্রকৃত প্রভাবে বিচার করতে হবে। আবেদনকারীকে ক্লান্ত করার বিলম্ব, সত্তা-বর্জন না করার নীতি ভেঙে সনদভিত্তিক বর্জন এবং অসম সেবায় পাঠানো অগ্রহণযোগ্য। [সচেতন সত্তাকে বাদ না দেওয়া](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **পরোক্ষ প্রত্যাখ্যান নিষিদ্ধ:** প্রশাসনিক ও বরাদ্দের ব্যবস্থাকে প্রকৃত প্রভাবে বিচার করতে হবে। আবেদনকারীকে ক্লান্ত করার বিলম্ব, সত্তা-বর্জন না করার নীতি ভেঙে সনদভিত্তিক বর্জন এবং অসম সেবায় পাঠানো অগ্রহণযোগ্য। [সচেতন সত্তাকে বাদ না দেওয়া](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

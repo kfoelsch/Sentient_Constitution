@@ -8,4 +8,4 @@
 <a id="81-born-compliant-design"></a>
 #### 8.1 Thiết kế Tuân thủ từ Đầu
 
-Mọi tổ chức mới, hệ thống mới hoặc mở rộng đáng kể khởi động sau khi văn kiện áp dụng có hiệu lực phải đáp ứng Hiến chương Hệ thống hoặc Hiến chương Tổ chức áp dụng, Chuẩn Tối thiểu Quyền và yêu cầu chứng nhận trước [Đưa vào Vận hành](definitions/system_certification.md#defc-i18-go-live).
+Mọi tổ chức mới, hệ thống mới hoặc mở rộng đáng kể khởi động sau khi văn kiện áp dụng có hiệu lực phải đáp ứng Hiến chương Hệ thống hoặc Hiến chương Tổ chức áp dụng, Chuẩn Tối thiểu Quyền và yêu cầu chứng nhận trước [Đưa vào Vận hành](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).

@@ -15,8 +15,8 @@
 - تمہید:
   - [دو بنیادی سوالات](core_00.000_preamble.md#two-fundamental-questions): نظام تب ناکام ہوتا ہے جب دوسروں کا خطرہ ظاہر کرنے یا گھٹانے کا صلہ نہ ملے اور ان کی رضامندی کے بغیر خطرے میں ڈالنا فائدہ دے;
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad):
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): نقصان اس کے ذمہ دار اداروں سے باہر گنا جاتا ہے;
-    - [شرکت](definitions/apex_participation_leg.md#participation): ہر شخص خطرے کی اطلاع دے کر اعداد دیکھ سکتا ہے;
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): نقصان اس کے ذمہ دار اداروں سے باہر گنا جاتا ہے;
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): ہر شخص خطرے کی اطلاع دے کر اعداد دیکھ سکتا ہے;
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): [تسلسل](core_00.000_preamble.md#continuity), کیونکہ نقصان اس وقت دیکھا جاتا ہے جب اسے روکا جا سکتا ہے, [فروغ](core_00.000_preamble.md#flourishing), کیونکہ کسی کو محدود کرنے سے پہلے دعوے کو حقیقت سے پرکھا جاتا ہے;
 - باب دوم کے (*اقدار اور اصول*) اصول:
   - [§4.1 خطرے کا سامنا](core_02.000_values_principles.md#41-engaging-risk);

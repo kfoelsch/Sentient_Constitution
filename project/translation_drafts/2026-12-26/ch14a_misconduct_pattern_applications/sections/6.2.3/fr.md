@@ -11,7 +11,7 @@
 
 La conduite relève du champ uniquement si elle est substantiellement liée à un ou plusieurs des éléments suivants :
 - **Dissimulation et faveur :**
-  - dissimulation, suppression de preuves, manipulation des dossiers, destruction ou défaut de préservation de preuves substantielles selon [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) ;
+  - dissimulation, suppression de preuves, manipulation des dossiers, destruction ou défaut de préservation de preuves substantielles selon [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ;
   - non-application sélective, traitement favorable, immunité, règlement, retard ou abandon protégeant une conduite anticonstitutionnelle ou ses bénéficiaires ;
 - **Représailles et capture :**
   - représailles, intimidation ou entrave à l’accès des parties concernées, témoins, auteurs de signalements protégés, enquêteurs, auditeurs, avocats ou examinateurs ;

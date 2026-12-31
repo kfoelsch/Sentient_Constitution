@@ -11,9 +11,9 @@
 
 **집단의 독립성:**
 
-- **사업체로부터의 독립:** 좌석 보유자는 개시 사업체로부터 [독립적](definitions/governance_architecture.md#independence)이어야 합니다. 사업체의 [실질적 통제선](definitions/governance_architecture.md#defa-s48-material-control-line) 밖에 있어야 하며, 해당 행위의 결정으로 이해관계를 얻어서도 안 됩니다. 사업체가 의존하는 공급자, 대출자, 임대인 또는 고객은 그 의존관계에 관한 행위, 예컨대 공급자 자신의 계약 분쟁에 대해서는 독립적이지 않습니다. 그 행위가 그들에게도 영향을 미치는 사항을 결정하기 때문입니다.
+- **사업체로부터의 독립:** 좌석 보유자는 개시 사업체로부터 [독립적](definitions/subcore_03.accountability_governance_architecture.md#independence)이어야 합니다. 사업체의 [실질적 통제선](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) 밖에 있어야 하며, 해당 행위의 결정으로 이해관계를 얻어서도 안 됩니다. 사업체가 의존하는 공급자, 대출자, 임대인 또는 고객은 그 의존관계에 관한 행위, 예컨대 공급자 자신의 계약 분쟁에 대해서는 독립적이지 않습니다. 그 행위가 그들에게도 영향을 미치는 사항을 결정하기 때문입니다.
 
-- **집단을 위한 하나의 지도:** 집단은 자신이 맡는 좌석에 대해 하나의 [헌장 역할 지도](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)을 공개하고 각 구성원은 이를 참조로 채택할 수 있습니다. 각 구성원의 자체 지도에는 자신의 대체자와 독립 경로가 여전히 명시되어야 합니다.
+- **집단을 위한 하나의 지도:** 집단은 자신이 맡는 좌석에 대해 하나의 [헌장 역할 지도](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)을 공개하고 각 구성원은 이를 참조로 채택할 수 있습니다. 각 구성원의 자체 지도에는 자신의 대체자와 독립 경로가 여전히 명시되어야 합니다.
 
 - **상호 업무 수행:** 구성원은 서로 다른 행위에서 서로의 좌석을 맡을 수 있습니다. 두 구성원이 폐쇄된 짝을 이루어 서로의 행위를 심사해서는 안 되며, 순환 배정으로 행위를 개시자의 통제선 안에 있는 보유자에게 보내서도 안 됩니다.
 
@@ -29,7 +29,7 @@
 - **가입 제한:** 집단은 자신이 제공할 수 있는 서비스와 관련된 이유로 신청자를 거부하거나 보류할 수 있으며, 감당할 수 있는 범위를 넘는 부담을 강요받지 않아야 합니다. 그러한 이유는 다음과 같습니다.
   - **역량:** 신청자가 예상하는 실질적 구속력이 있는 행위의 양이 기존 구성원이 의존하는 역량을 소진할 수 있습니다. 집단은 어느 한 구성원에게서 받는 양을 제한하거나 대기자 명단을 둘 수 있습니다.
   - **적합성:** 신청자의 행위 유형이나 등급이 집단의 좌석 보유자에게 필요한 자격과 인력 범위를 벗어납니다. 예를 들어 집단이 갖춘 것보다 더 많은 역량 중복성을 요구하는 업무입니다([§7.6](#76-stake-class-and-what-does-not-justify-a-merger)).
-  - **독립성:** 신청자가 좌석 보유자 중 한 사람의 [실질적 통제선](definitions/governance_architecture.md#defa-s48-material-control-line) 안에 있어, 집단 보유자들이 신청자의 행위를 독립적으로 처리할 수 없습니다.
+  - **독립성:** 신청자가 좌석 보유자 중 한 사람의 [실질적 통제선](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) 안에 있어, 집단 보유자들이 신청자의 행위를 독립적으로 처리할 수 없습니다.
   - **행동:** 신청자가 과거 집단의 공개 조건을 위반했거나 이를 받아들이지 않습니다.
 
 - **제한의 적용 방식:** 모든 가입 제한은 다음과 같아야 합니다.
@@ -41,7 +41,7 @@
 
 **비용, 탈퇴 및 데이터:**
 
-- **덫 금지:** 집단의 조건으로 인해 사업체가 감당할 수 없는 비용이 좌석에 부과되어서는 안 됩니다([회피 가능한 부담](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+- **덫 금지:** 집단의 조건으로 인해 사업체가 감당할 수 없는 비용이 좌석에 부과되어서는 안 됩니다([회피 가능한 부담](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
 
 - **탈퇴:** 탈퇴하는 구성원은 기록을 함께 가져갑니다. 집단은 기록을 보류하거나 기록을 남겨야만 탈퇴할 수 있게 해서는 안 됩니다. 집단은:
   - 구성원이나 새 호스트가 사용할 수 있는 형식으로 Act Record와 그 안의 데이터를 완전히 내보내 제공하고([S4-B §7.2](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability)), 수출에 적용되는 적법한 제한이 있으면 미리 공개합니다.

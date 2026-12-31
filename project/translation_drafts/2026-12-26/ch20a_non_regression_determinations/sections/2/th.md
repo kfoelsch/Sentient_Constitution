@@ -25,8 +25,8 @@
 
 - อารัมภบท:
   - [องค์ประกอบสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่ไฟล์นี้รองรับ
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): การเปลี่ยนลดทอนการคุ้มครองหรือไม่ตัดสินนอกองค์กรที่เสนอหรือจะเสียประโยชน์
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): เผยแพร่คำวินิจฉัยทุกครั้งพร้อมเหตุผลและเปิดให้ทบทวน
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): การเปลี่ยนลดทอนการคุ้มครองหรือไม่ตัดสินนอกองค์กรที่เสนอหรือจะเสียประโยชน์
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): เผยแพร่คำวินิจฉัยทุกครั้งพร้อมเหตุผลและเปิดให้ทบทวน
   - [เป้าหมายสองประการตามรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims): ทั้งสองจุดมุ่งหมาย:
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing): ไม่แลกการคุ้มครองที่ผู้มีความรู้สึกพึ่งพาโดยให้กลุ่มอ่อนแอเสียประโยชน์
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): ขั้นต่ำคงอยู่แม้อำนาจเปลี่ยน

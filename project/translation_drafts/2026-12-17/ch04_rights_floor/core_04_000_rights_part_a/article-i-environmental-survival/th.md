@@ -13,7 +13,7 @@
 - แหล่งต้นทาง: หลักการ, บท 2 · [§3 วัตถุประสงค์พื้นฐาน: ความเป็นอยู่ที่ดี](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) · [§4 ความปลอดภัย](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 ความจริง](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12 การแก้ข้อขัดแย้งตามรัฐธรรมนูญ](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§17 การกำกับดูแลภายใต้วินัยการพิทักษ์](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 </details>
 
-<strong><span style="color: #2563eb;">คำจำกัดความ:</span></strong> [เงื่อนไขเบื้องต้นด้านสิ่งแวดล้อม](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+<strong><span style="color: #2563eb;">คำจำกัดความ:</span></strong> [เงื่อนไขเบื้องต้นด้านสิ่งแวดล้อม](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 
 *ข้อ I คือเกณฑ์ขั้นต่ำด้านสิทธิที่ให้ความสำคัญกับโลก ระบบค้ำจุนชีวิตของโลกต้องคงอยู่เพื่อให้ความเจริญงอกงามและความต่อเนื่องเป็นไปได้สำหรับผู้มีความรู้สึกทุกคน*
 
@@ -29,4 +29,4 @@
 - **ความรับผิดชอบ:** ผู้รับผิดต่อภัยสิ่งแวดล้อมต้องตอบต่อความเสียหายที่เป็นสาระและความพยายามเลี่ยงการเยียวยา
 - **ความทันเวลา:** ในการตรวจพบและการเยียวยา
 
-บทที่สามนิยามสภาพเหล่านี้ไว้ใน[เงื่อนไขเบื้องต้นด้านสิ่งแวดล้อม](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) เมื่อนิยามเกี่ยวข้องกับสถานการณ์ แกนย่อย 3-A ถึง 3-C ก็ใช้กับบันทึกที่สืบย้อน การตรวจสอบอิสระ นิยามที่มั่นคง และการป้องกันการหลบเลี่ยง
+บทที่สามนิยามสภาพเหล่านี้ไว้ใน[เงื่อนไขเบื้องต้นด้านสิ่งแวดล้อม](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) เมื่อนิยามเกี่ยวข้องกับสถานการณ์ แกนย่อย 3-A ถึง 3-C ก็ใช้กับบันทึกที่สืบย้อน การตรวจสอบอิสระ นิยามที่มั่นคง และการป้องกันการหลบเลี่ยง

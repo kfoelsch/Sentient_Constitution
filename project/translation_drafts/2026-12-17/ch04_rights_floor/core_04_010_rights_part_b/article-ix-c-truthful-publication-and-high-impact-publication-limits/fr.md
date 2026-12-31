@@ -17,10 +17,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions · Évaluation · Conformité</span></strong></summary>
 
-- [Bonne foi](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [Vérité (contrainte constitutionnelle)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [Vie privée (informationnelle)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [Intégrité épistémique](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [Bonne foi](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [Vérité (contrainte constitutionnelle)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Vie privée (informationnelle)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [Intégrité épistémique](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -31,12 +31,12 @@
 Le présent Article établit la liberté de publier de bonne foi et ses limites :
 
 - **Liberté de publication (bonne foi) :** Les êtres sentients peuvent publier et communiquer des informations qu’ils estiment raisonnablement vraies.
-  - La publication doit respecter la **[Bonne foi](definitions/truth_and_publication.md#defa-i4-good-faith)** du **Chapitre Trois**.
+  - La publication doit respecter la **[Bonne foi](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)** du **Chapitre Trois**.
   - La **ressemblance** identifiable — y compris la voix et toute représentation synthétique attribuée de façon crédible — reste soumise aux règles par défaut de l’**Article IX-A** (*Autopropriété de l’image et de la réputation*) et à l’exception du **compte rendu factuel** qui y figure.
   - L’exercice de cette liberté doit préserver l’intégrité épistémique, notamment par une représentation exacte de l’incertitude, des limites et du contexte.
   - Il doit rester conforme aux exigences de transparence et d’intégrité des textes d’application adoptés et incorporés selon [Chapitre Vingt-Trois](core_22.000_incorporation.md).
   - Les êtres sentients peuvent communiquer des observations, des preuves et des interprétations de bonne foi sans présenter comme des faits des états internes déduits.
-- **Limites (regroupées) :** La publication hors de cette liberté est soumise aux limites suivantes [Publication et communication à fort impact](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · Vérité et intégrité épistémique).
+- **Limites (regroupées) :** La publication hors de cette liberté est soumise aux limites suivantes [Publication et communication à fort impact](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · Vérité et intégrité épistémique).
   - la véracité et l’imprudence ;
   - les données protégées et les limites relatives aux états internes ;
   - l’interface de ressemblance ;

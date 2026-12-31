@@ -15,7 +15,7 @@ Un verrou de capacité ferme une capacité utilisée pour commettre une violatio
 **Quand un verrou de capacité s’applique :**
 
 - **Constatation :** violation vérifiée dont l’usage de la capacité nommée faisait partie. Posséder une capacité ou pouvoir l’utiliser n’est jamais une constatation ([§4.1.2 À quoi un verrou se rattache](#412-what-a-lock-attaches-to)).
-- **Mêmes conditions pour tout substrat :** chaque verrou est défini par la capacité et s’applique pareillement à tout sentient qui peut l’exercer. Aucun ne s’attache en raison de [Classe de substrat](definitions/sentience_and_personhood.md#substrate-class), de la dérivation ou de l’origine, selon **l’Article VI-C** (*Non-discrimination*).
+- **Mêmes conditions pour tout substrat :** chaque verrou est défini par la capacité et s’applique pareillement à tout sentient qui peut l’exercer. Aucun ne s’attache en raison de [Classe de substrat](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class), de la dérivation ou de l’origine, selon **l’Article VI-C** (*Non-discrimination*).
 - <a id="body-and-mind-limit"></a>**Limite du corps et de l’esprit :** un verrou de capacité ne s’applique qu’en refusant ou conditionnant des moyens externes, installations, services, outils, accès, ressources, rôles et autorisations. Il n’autorise jamais :
   - d’intrusion dans le corps ou l’esprit du sentient ;
   - d’effacer, écraser ou modifier la mémoire, les valeurs ou d’autres composants porteurs d’état ; ni

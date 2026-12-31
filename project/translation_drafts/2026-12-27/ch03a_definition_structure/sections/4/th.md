@@ -20,7 +20,7 @@
     - [แกนย่อย 3-B หมวด 3 — ความครบถ้วนของนิยามและข้อจำกัดการหลีกเลี่ยง](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [แกนย่อย 3-C หมวด 3 — การบังคับใช้เฉพาะและการจัดสรรภาระ](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [แกนย่อย 3-C หมวด 7 — มาตรฐานหลักฐานการปฏิบัติตาม](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- อ่านร่วมกับ: [แกนย่อย 3-N — การคาดหมายได้และสิ่งที่คาดหมายได้อย่างสมเหตุสมผล](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — ความหมายเชิงปฏิบัติของทุกคำว่า “คาดหมายได้อย่างสมเหตุสมผล” ในแกนย่อย 3-A ถึง 3-C.
+- อ่านร่วมกับ: [แกนย่อย 3-N — การคาดหมายได้และสิ่งที่คาดหมายได้อย่างสมเหตุสมผล](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — ความหมายเชิงปฏิบัติของทุกคำว่า “คาดหมายได้อย่างสมเหตุสมผล” ในแกนย่อย 3-A ถึง 3-C.
 
 </details>
 

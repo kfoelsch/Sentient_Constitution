@@ -25,9 +25,9 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பின் நான்குமை](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு சாரும் கூறுகள்:
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): முறைசாரா மற்றும் ஊதியமற்ற பணி முறையான சான்றுகளுக்கு இணையான தரத்தில் வரம்புகளை நிறைவேற்றும்;
-    - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability): ஒவ்வொரு எடையும் அனுமதி முடிவும் அதன் அடிப்படையையும் அதை யார் எதிர்க்கலாம் என்பதையும் காட்டும்;
-    - [காலத்தன்மை](definitions/apex_timeliness_leg.md#timeliness): எடைகள் நேரடி ஒப்புதலுக்குக் காத்திராமல் தானாகக் கணக்கிடப்படும்;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): முறைசாரா மற்றும் ஊதியமற்ற பணி முறையான சான்றுகளுக்கு இணையான தரத்தில் வரம்புகளை நிறைவேற்றும்;
+    - [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability): ஒவ்வொரு எடையும் அனுமதி முடிவும் அதன் அடிப்படையையும் அதை யார் எதிர்க்கலாம் என்பதையும் காட்டும்;
+    - [காலத்தன்மை](definitions/subcore_03.apex_timeliness_leg.md#timeliness): எடைகள் நேரடி ஒப்புதலுக்குக் காத்திராமல் தானாகக் கணக்கிடப்படும்;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவைசெய்யும் இரு நோக்கங்கள்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): தேவையற்ற தடைகளின்றி உணர்வுள்ள உயிர்கள் தாம் தயாரான பங்குகளை அடைகின்றன;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): பிறர் சார்ந்திருக்கும் பங்குகளை அவற்றுக்குத் தயாரான உயிர்கள் வகிக்கின்றன;

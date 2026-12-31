@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">جایگاه در پیکره (غیرعملیاتی): ساختار پرونده و قواعد خواندن</span></strong></summary>
 
-> این پرونده **بخشی از قانون اساسی حس‌مندان** است، پروندهٔ [زیرمتن](definitions/corpus_and_authority.md#subcore) پیوست به [فصل شانزدهم خانواده‌های مجمع، ارجاع، رسیدگی به‌هنگام و پشتیبانی](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)، با همان نیروی آن فصل که تنها همراه با متن اصلی و بقیهٔ زیرمتن، به‌صورت یک متن، الزام‌آور است. این **زیرمتن 16-A** است. در 2026-12-15 افزوده شد. تا آن زمان §3 تا §6 آن به‌ترتیب §8، §11، §12 و §15 از **CF-15.440** (*مجمع‌های تخصصی فنی و شعبه‌های تخصصی*) بودند.
+> این پرونده **بخشی از قانون اساسی حس‌مندان** است، پروندهٔ [زیرمتن](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) پیوست به [فصل شانزدهم خانواده‌های مجمع، ارجاع، رسیدگی به‌هنگام و پشتیبانی](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)، با همان نیروی آن فصل که تنها همراه با متن اصلی و بقیهٔ زیرمتن، به‌صورت یک متن، الزام‌آور است. این **زیرمتن 16-A** است. در 2026-12-15 افزوده شد. تا آن زمان §3 تا §6 آن به‌ترتیب §8، §11، §12 و §15 از **CF-15.440** (*مجمع‌های تخصصی فنی و شعبه‌های تخصصی*) بودند.
 >
 > **بالادست:** [فصل شانزدهم §3.2 حوزه‌های مجمع فنی](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 > **همراه بخوانید:** [فصل پانزدهم §4 محل پیش‌فرض و منافع اولیه](core_15.000_forum.md#4-default-venue-and-primary-stakes).

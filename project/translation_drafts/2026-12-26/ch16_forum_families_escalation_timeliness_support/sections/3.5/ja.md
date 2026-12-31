@@ -51,7 +51,7 @@
 - **健全性**の場は、主要な利害による振分け、自己審判防止、または認証によって構成問題が他に割り当てられない限り、システムまたは制度の認証記録の公式主担当であり続ける。
 - システムに重大な生態系への曝露、環境上の前提条件への依存、ライフサイクル負担、復元義務、または合理的に予見可能な生態系リスクがある場合、最終認証、検証、再認証または環境条件からの重大な解除に先立ち、**環境**の場の適合に関する構成判断（承認または異議）が必要である。適時の異議、是正条件、裁定を求める環境問題が未解決の間、**健全性**の主担当はこれらを確定してはならない。
 - 認証と検証は、**副本文3-A～3-C**、**第10章**、**第4章**および**[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)**（*システム適合認証作業票*）に従い、証拠に基づき、異議申立て可能で、追跡可能でなければならない。
-- 結果と[拘束力のある命令](definitions/accountability_and_redress.md#defa-s14-binding-order)には次を含み得る。
+- 結果と[拘束力のある命令](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)には次を含み得る。
   - 認定；
   - 条件付き認定；
   - 是正；

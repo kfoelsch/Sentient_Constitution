@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem: [Artigo VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Propriedade da própria mente*).
-- Ler com: [**Def.C2** (*Privacidade (informacional)* — cabeça do grupo de nível par)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- Ler com: [**Def.C2** (*Privacidade (informacional)* — cabeça do grupo de nível par)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -25,9 +25,9 @@ A exposição de dados restritos costuma ser irreversível. Uma chave vazada per
 
 - Preâmbulo:
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): componentes deste arquivo:
-    - [Participação](definitions/apex_participation_leg.md#participation): os sencientes decidem quem acessa seus dados;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): toda exceção é justificada, registrada e contestável;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): restrições têm prazo e são auditáveis;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): os sencientes decidem quem acessa seus dados;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): toda exceção é justificada, registrada e contestável;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): restrições têm prazo e são auditáveis;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os fins atendidos por este arquivo:
     - [Florescimento](core_00.000_preamble.md#flourishing): os sencientes são protegidos da exposição e manipulação;
     - [Continuidade](core_00.000_preamble.md#continuity): material sensível à segurança não expõe sistemas a ataques;

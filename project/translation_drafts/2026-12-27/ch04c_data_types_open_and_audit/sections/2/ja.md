@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
 - 上位文書。 [第XXII条](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*情報圏の完全性*).
-- 併読文書。 [公開監督基準の開示](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- 併読文書。 [公開監督基準の開示](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@
 
 - 前文。
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad): 本書が担う要素。
-    - [監督](definitions/apex_oversight_leg.md#oversight): 審査者と公衆はシステムの運営を確認できる。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): 公開データの留保には理由が必要で、異議を申し立てられる。
-    - [参加](definitions/apex_participation_leg.md#participation): 本人は参加に必要なデータにアクセスできる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): 審査者と公衆はシステムの運営を確認できる。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): 公開データの留保には理由が必要で、異議を申し立てられる。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation): 本人は参加に必要なデータにアクセスできる。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims): 本書が担う二つの目的。
     - [繁栄](core_00.000_preamble.md#flourishing): 本人は安全に不可欠な情報を適時に得る。
     - [継続性](core_00.000_preamble.md#continuity): 緊急時の調整は許可を待たない。

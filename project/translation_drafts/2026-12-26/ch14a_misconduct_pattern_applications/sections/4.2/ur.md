@@ -16,7 +16,7 @@
   - زیریں متن: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*خلاف ورزی کے محور کے مقامات 7–9 کا تعین*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*حتمی ACMD جاری کرنے کا خصوصی اختیار*).
 - **رہنمائی اور مطالعہ:**
   - موضوع کی رہنمائی (ساتھ پڑھنا لازم): [باب دوازدہم §4.5 خصوصی پابندیاں](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*اعتراض کے راستے یا معلوماتی دائرے کو بھرنے کے لیے سوال 3 کے مشروط راستے کے تالے کی رہنمائی، صرف عمومی تالے*).
-  - ساتھ پڑھیں: [اعتراض پذیری](definitions/accountability_and_redress.md#defa-s17-contestability) اور [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) میں **باب سوم**. جہاں اعتراض کے راستے کا قابل استعمال ہونا اور اشاعت اہم ہوں۔
+  - ساتھ پڑھیں: [اعتراض پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) اور [شفافیت](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) میں **باب سوم**. جہاں اعتراض کے راستے کا قابل استعمال ہونا اور اشاعت اہم ہوں۔
   - فورم کے عملی امور: [باب پانزدہم §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) تا [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) ابتدائی ترجیحی جانچ، یکجائی اور نمائندہ طریقے کے لیے.
 - **الگ نمونہ:**
   - الگ نمونہ: [§4.3](#43-info-sphere-zone-flooding) معلوماتی دائرے کو بھرنے کا احاطہ کرتا ہے.
@@ -26,8 +26,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
 
-- [اعتراض پذیری](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [طریقہ کار کا انصاف](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [اعتراض پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [طریقہ کار کا انصاف](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 

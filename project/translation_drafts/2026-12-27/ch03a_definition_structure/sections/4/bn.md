@@ -20,7 +20,7 @@
     - [উপমূল 3-B, ধারা 3 — সংজ্ঞার অখণ্ডতা ও ফাঁকি রোধের বিধি](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [উপমূল 3-C, ধারা 3 — একক প্রয়োগ ও দায়বণ্টন](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [উপমূল 3-C, ধারা 7 — পরিপালনের প্রমাণের মান](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- সঙ্গে পড়ুন: [উপমূল 3-N — পূর্বানুমানযোগ্যতা ও যুক্তিসংগতভাবে পূর্বানুমানযোগ্য](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — উপমূল 3-A থেকে 3-C-তে প্রতিটি ‘যুক্তিসংগতভাবে পূর্বানুমানযোগ্য’-এর কার্যকর অর্থ.
+- সঙ্গে পড়ুন: [উপমূল 3-N — পূর্বানুমানযোগ্যতা ও যুক্তিসংগতভাবে পূর্বানুমানযোগ্য](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — উপমূল 3-A থেকে 3-C-তে প্রতিটি ‘যুক্তিসংগতভাবে পূর্বানুমানযোগ্য’-এর কার্যকর অর্থ.
 
 </details>
 

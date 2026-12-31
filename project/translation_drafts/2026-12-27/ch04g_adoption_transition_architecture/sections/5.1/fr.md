@@ -8,7 +8,7 @@
 <a id="51-role-to-qualification-crosswalk"></a>
 #### 5.1 Correspondance entre rôles et qualifications
 
-L’adoptant associe les licences existantes, certifications professionnelles, titres judiciaires ou administratifs et expériences pratiques documentées aux rôles constitutionnels précis et parcours conditionnels exigeant une [Validation de compétence](definitions/standing.md#defa33-competency-clearance). Il commence par les rôles habilitants :
+L’adoptant associe les licences existantes, certifications professionnelles, titres judiciaires ou administratifs et expériences pratiques documentées aux rôles constitutionnels précis et parcours conditionnels exigeant une [Validation de compétence](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance). Il commence par les rôles habilitants :
 
 - membres des panels de forums et personnel des bureaux du chapitre sept ;
 - évaluateurs de certification et auditeurs ; et

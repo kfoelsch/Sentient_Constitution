@@ -37,4 +37,4 @@
 
 <br>
 
-Subinti 18-A adalah pemilik konstitusional atas **penegakan khusus**: perlindungan tambahan ketika menjalankan [perintah mengikat](definitions/accountability_and_redress.md#defa-s14-binding-order) berarti membekukan atau menyita uang atau aset, ketika kekuatan digunakan atau mungkin digunakan, dan ketika penegakan terus gagal dengan cara yang sama.
+Subinti 18-A adalah pemilik konstitusional atas **penegakan khusus**: perlindungan tambahan ketika menjalankan [perintah mengikat](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) berarti membekukan atau menyita uang atau aset, ketika kekuatan digunakan atau mungkin digunakan, dan ketika penegakan terus gagal dengan cara yang sama.

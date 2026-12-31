@@ -26,7 +26,7 @@ Quando cada órgão de despesa conduz suas próprias regras de compras, especifi
 
 - Preâmbulo:
   - [Duas perguntas fundamentais](core_00.000_preamble.md#two-fundamental-questions): porque o dinheiro público deve premiar a entrega honesta e nunca pagar por sobrecustos ou defeitos;
-  - [Tríade constitucional e seu quarto elemento](core_00.000_preamble.md#constitutional-tetrad): [Responsabilização](definitions/apex_accountability_leg.md#accountability) e [Supervisão](definitions/apex_oversight_leg.md#oversight), porque cada nota de proposta, ordem de alteração e resultado de qualidade permanece público;
+  - [Tríade constitucional e seu quarto elemento](core_00.000_preamble.md#constitutional-tetrad): [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability) e [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight), porque cada nota de proposta, ordem de alteração e resultado de qualidade permanece público;
 - Princípios do Capítulo Dois:
   - [Estrutura do mercado](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [Capítulo Dois §19.1.1 O que os incentivos devem fazer](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

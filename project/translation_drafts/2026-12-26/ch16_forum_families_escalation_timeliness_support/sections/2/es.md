@@ -16,10 +16,10 @@ Distintas controversias requieren distintas pericias, y algunas preguntas excede
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad): componentes que sustenta este capítulo:
-    - [Participación](definitions/apex_participation_leg.md#participation): un sentiente puede acudir a un foro con la pericia adecuada;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): las preguntas difíciles se remiten a un foro que debe responderlas;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): el apoyo y el escalamiento mantienen a los foros íntegros y capaces;
-    - [Oportunidad](definitions/apex_timeliness_leg.md#timeliness): los plazos aseguran decisiones a tiempo;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): un sentiente puede acudir a un foro con la pericia adecuada;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): las preguntas difíciles se remiten a un foro que debe responderlas;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): el apoyo y el escalamiento mantienen a los foros íntegros y capaces;
+    - [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): los plazos aseguran decisiones a tiempo;
   - [Dos Fines Constitucionales](core_00.000_preamble.md#two-constitutional-aims): los dos fines que sustenta este capítulo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): los sentientes reciben decisiones en las que pueden confiar;
     - [Continuidad](core_00.000_preamble.md#continuity): los foros conservan su capacidad al cambiar la carga y las preguntas;

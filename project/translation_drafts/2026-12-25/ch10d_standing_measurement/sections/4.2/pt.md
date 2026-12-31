@@ -22,7 +22,7 @@
 | **O que observar** | **Efeito** | **Onde consta** |
 | --- | --- | --- |
 | **Magnitude total (LEQU)** | Medida principal que determina a posição. Para contribuição, todo bem verificado em LEQU. Para violação, toda perda constitucional verificada. A designação do Capítulo Quatorze é decidida separadamente. | [§8 Escala LEQU proporcional unificada](#8-unified-proportional-lequ-scale--contribution-and-violation-axes) |
-| **A quem alcança (quantos, quão profundamente, vulnerabilidade)** | Ajusta estimativa LEQU e importância material do benefício ou dano. | [§6.2 Regras comuns de escala de impacto](#62-shared-impact-scaling-rules); [Materialidade](definitions/materiality_and_scrutiny.md#defo-s16-materiality) |
+| **A quem alcança (quantos, quão profundamente, vulnerabilidade)** | Ajusta estimativa LEQU e importância material do benefício ou dano. | [§6.2 Regras comuns de escala de impacto](#62-shared-impact-scaling-rules); [Materialidade](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) |
 | **Duração (durabilidade do benefício, irreversibilidade do dano)** | Ajusta estimativa LEQU. Gestão duradoura, benefício entre gerações ou reparação institucional duradoura apontam a posições altas. Trauma persistente, perda irreversível e dano duradouro à agência elevam a perda total estimada. | [§6.2 Regras comuns de escala de impacto](#62-shared-impact-scaling-rules) |
 | **Até onde alcança (lugares ou instituições)** | Ajusta estimativa LEQU. Benefício entre comunidades, instituições ou em escala civilizacional pode ampliar-se. Dano que se espalha nessas escalas pode elevar a perda estimada. | [§6.2 Regras comuns de escala de impacto](#62-shared-impact-scaling-rules) |
 

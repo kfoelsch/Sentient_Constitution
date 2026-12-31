@@ -13,9 +13,9 @@
 
 - 上流: [第八章 システム整合認証](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [サブコア8-B システム整合認証評価](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - 併読:
-  - [リスク](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [重大な影響](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [依存](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); および
+  - [リスク](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [重大な影響](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [依存](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); および
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*システム分類機構*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [第八章 システム整合認証](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) および [サブコア8-B — システム整合認証 — 評価](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) は分類を認証と審査に適用する。
 - [第三章 基礎定義](core_03.000_definitions_home.md#chapter-three-foundational-definitions) は次の正式な定義を定める： *リスク*, *重大な影響*, および *依存*; 本サブコアはその意味によるシステム分類方法を定める。
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*システム分類機構*) 分類の記録、開示、監査、異議申立ての手続を定める。 §9 (*簡易分類異議手続*) は次に関する異議の扱いを定める： [領域固有の重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) はその経路で扱われる。
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*システム分類機構*) 分類の記録、開示、監査、異議申立ての手続を定める。 §9 (*簡易分類異議手続*) は次に関する異議の扱いを定める： [領域固有の重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) はその経路で扱われる。
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*重要システムの管理責任*) 管理責任者の義務を定める。 [サブコア9-A §6 管理者としての分類](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) 誰が管理責任者かを定める。
 
 **サブコアの範囲：** 本サブコアは次を扱う：

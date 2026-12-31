@@ -7,7 +7,7 @@
 
 #### 3.5 प्रणाली चार्टर या संस्थागत चार्टर कब देना होगा
 
-शामिल प्रणाली या संस्था इस समय-सारणी के अनुसार अपना [प्रणाली चार्टर](definitions/systems_institutions_charters.md#defc-s911-system-charter) या [संस्थागत चार्टर](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) प्रकाशित करेगी:
+शामिल प्रणाली या संस्था इस समय-सारणी के अनुसार अपना [प्रणाली चार्टर](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) या [संस्थागत चार्टर](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) प्रकाशित करेगी:
 
 - **नई प्रणाली या संस्था:** संचालन शुरू करने या दूसरों पर प्राधिकार प्रयोग करने से पहले।
 - **पहले से संचालित:** अगली वर्गीकरण समीक्षा या प्रमाणन पर, अथवा [§3.6 प्रणाली या संस्थागत चार्टर अनुपस्थित होने पर](#36-if-a-system-charter-or-institutional-charter-is-missing) माँग के बाद समाधान-अवधि के भीतर — इनमें जो पहले हो। ऐसा करने तक वह चूक की स्थिति में है।

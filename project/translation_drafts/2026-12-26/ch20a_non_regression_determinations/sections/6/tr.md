@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">İz Sürme</span></strong></summary>
 
 - Önceki bağlantı: [Bölüm Yirmi §3 Gerilememe Alt Sınırı](core_19.000_non_regression.md#3-non-regression-floor).
-- Birlikte okuyun: [Yüksek Düzeyde İnceleme](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
+- Birlikte okuyun: [Yüksek Düzeyde İnceleme](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny).
 
 </details>
 
@@ -23,11 +23,11 @@ Bölüm Dört korumasını daraltan değişiklik, **Anayasa Forumu** onu düzelt
 
 - **Hata ve inceleme:**
   - **Hata gösterilir:** yazılı koruma, koruduğu sınıfa zarar vererek veya aynı davada başka bir Haklar Alt Sınırıyla çatışarak amacını boşa çıkarır. Hata yalnızca savla değil kaydedilmiş etkilerle gösterilir;
-  - **Bağımsız inceleme:** hata, önerenlerden bağımsız inceleyicilerce [Yüksek Düzeyde İnceleme](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) uyarınca incelenmiştir;
+  - **Bağımsız inceleme:** hata, önerenlerden bağımsız inceleyicilerce [Yüksek Düzeyde İnceleme](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny) uyarınca incelenmiştir;
 - **Değişikliğin sınırları:**
   - **En dar değişiklik:** daha dar bir değişiklik hatayı gideremezdi;
   - **Öz korunur:** değişiklik korumanın özünü tutar, hiçbir sınıfı asgarinin altına indirmez, korumayı kaldırmaz veya yönünü tersine çevirmez ve
-  - **Azınlık kötüleşmez:** değişiklik §3 (*Sınıflar Arası Ödünleşimler*) kuralını geçer, böylece [Azınlık](definitions/community_and_fairness.md#defp-i7-minority) daha kötü duruma düşmez.
+  - **Azınlık kötüleşmez:** değişiklik §3 (*Sınıflar Arası Ödünleşimler*) kuralını geçer, böylece [Azınlık](definitions/subcore_03.participation_community_and_fairness.md#defp-i7-minority) daha kötü duruma düşmez.
 
 Düzeltme sayılmayan değişiklik diğerleri gibi değerlendirilir. Önerenin düzeltme etiketi karara girdidir, karar değildir.
 

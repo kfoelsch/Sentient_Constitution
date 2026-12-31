@@ -13,10 +13,10 @@
 
 - 상위: [하위 핵심 8-B 시스템 정합 인증 평가](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - 함께 읽기:
-  - [위험](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [연쇄 고장](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [중대한 영향](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); 및
-  - [의존](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [위험](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [연쇄 고장](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [중대한 영향](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); 및
+  - [의존](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 

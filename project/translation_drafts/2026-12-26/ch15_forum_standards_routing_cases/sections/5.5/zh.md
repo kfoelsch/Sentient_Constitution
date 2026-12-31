@@ -9,7 +9,7 @@
 
 #### 5.5 常设记录质疑
 
-常设记录质疑属于[复审案件](definitions/forums_and_routing.md#defa215-review-case)。完整规则见[子核心15-B §6 地位记录质疑](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests)。保障如下。
+常设记录质疑属于[复审案件](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)。完整规则见[子核心15-B §6 地位记录质疑](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests)。保障如下。
 
 - **随时可提，自收到起计：**立案前后均可质疑常设记录；记录质疑并将其标为*受质疑*，层级时限自收到起算。
 - **不得退回作者：**对备用记录机关所开启常设记录的质疑交有管辖权的场所，绝不退回该机关。

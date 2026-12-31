@@ -14,7 +14,7 @@ Les pratiques suivantes sont présumées non conformes sauf justification et cor
 
 - mode de forum d’urgence indéfini sans réautorisation ;
 - quorum d’urgence concentrant un contrôle durable ;
-- perte d’identité du dossier ou de chaîne de garde selon [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) ;
+- perte d’identité du dossier ou de chaîne de garde selon [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ;
 - ordonnances d’urgence sans voie de réexamen ultérieur ;
 - activation de continuité pour contourner récusation, interdiction de se juger ou publication ;
 - rétablissement après capture contrôlé par la famille écartée ou compromise ;

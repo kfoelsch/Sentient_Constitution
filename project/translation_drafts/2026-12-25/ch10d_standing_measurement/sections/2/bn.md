@@ -26,8 +26,8 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলের সংশ্লিষ্ট স্তম্ভ:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): সবার জন্য সাহায্য ও ক্ষতি একইভাবে মাপা হয়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): অভিন্ন স্কেল পরিমাপ ন্যায্যভাবে প্রয়োগ হয়েছে কি না দেখতে দেয়;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): সবার জন্য সাহায্য ও ক্ষতি একইভাবে মাপা হয়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): অভিন্ন স্কেল পরিমাপ ন্যায্যভাবে প্রয়োগ হয়েছে কি না দেখতে দেয়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইলের সেবাধীন দুই লক্ষ্য:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সমান ক্ষেত্রে সমান পরিমাপ ন্যায্য আচরণের ভিত্তি;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): স্থিতিশীল স্কেল বছর থেকে বছরে তুলনা সম্ভব করে;

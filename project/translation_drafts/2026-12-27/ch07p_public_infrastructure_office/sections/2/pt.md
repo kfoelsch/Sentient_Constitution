@@ -25,7 +25,7 @@ Assembleias eleitas sofrem forte pressão para gastar de modo pró-cíclico. Rec
 **Fundamentação:**
 
 - Preâmbulo:
-  - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): [Prestação de contas](definitions/apex_accountability_leg.md#accountability) and [Supervisão](definitions/apex_oversight_leg.md#oversight), pois o estado dos bens, custos e saques da reserva são publicados e auditados;
+  - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): [Prestação de contas](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight), pois o estado dos bens, custos e saques da reserva são publicados e auditados;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): [Continuidade](core_00.000_preamble.md#continuity) and [Florescimento](core_00.000_preamble.md#flourishing), pois a infraestrutura compartilhada é mantida e as quedas criam capacidade produtiva duradoura;
 - Capítulo Dois:
   - [Capítulo Dois §9.1 Capacidade produtiva](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

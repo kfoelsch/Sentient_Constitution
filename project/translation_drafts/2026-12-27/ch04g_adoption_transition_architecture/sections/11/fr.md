@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Source: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adoption progressive et continuité du socle des droits*), [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Obligations de retenue, de prestation et préparation à l’application*), et [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Voies de sortie en cas d’échec, redéfinition de référence et traçabilité*).
-- À lire avec: [Registre de transition d’adoption](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) et [Critères des étapes de transition d’adoption](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- À lire avec: [Registre de transition d’adoption](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) et [Critères des étapes de transition d’adoption](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 

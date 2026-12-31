@@ -15,7 +15,7 @@ Kunci kapasitas menutup kemampuan yang dipakai makhluk untuk melakukan pelanggar
 **Saat kunci kapasitas melekat:**
 
 - **Temuan:** temuan pelanggaran terverifikasi ketika penggunaan kapasitas yang disebut oleh makhluk merupakan bagian pelanggaran. Memiliki atau dapat menggunakan kapasitas tidak pernah menjadi temuan ([§4.1.2 Sasaran Penautan Kunci](#412-what-a-lock-attaches-to)).
-- **Syarat sama pada setiap substrat:** setiap kunci ditentukan oleh kapasitas dan berlaku sama bagi semua makhluk yang dapat menggunakannya. Sesuai **Pasal VI-C** (*Nondiskriminasi*), tidak ada kunci kapasitas karena [Kelas Substrat](definitions/sentience_and_personhood.md#substrate-class), derivasi, atau asal.
+- **Syarat sama pada setiap substrat:** setiap kunci ditentukan oleh kapasitas dan berlaku sama bagi semua makhluk yang dapat menggunakannya. Sesuai **Pasal VI-C** (*Nondiskriminasi*), tidak ada kunci kapasitas karena [Kelas Substrat](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class), derivasi, atau asal.
 - <a id="body-and-mind-limit"></a>**Batas tubuh dan pikiran:** kunci kapasitas hanya ditegakkan dengan menolak atau mensyaratkan sarana luar, fasilitas, layanan, alat, akses, sumber daya, peran, dan otorisasi. Kunci tidak pernah mengizinkan
   - campur tangan dalam tubuh atau pikiran makhluk;
   - menghapus, menimpa, atau mengubah ingatan, nilai, atau komponen lain pembawa keadaan; atau

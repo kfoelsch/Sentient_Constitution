@@ -12,7 +12,7 @@
 
 **명령 내용:** 축소 명령은 다음과 같다.
 
-1. 인가 당사자가 넘은 [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 각 영역과 그 배경 활동·자산·권한을 열거한다.
+1. 인가 당사자가 넘은 [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 각 영역과 그 배경 활동·자산·권한을 열거한다.
 2. 각각 **중단**, 지정 독립 수령인에게 **이관**, 명시 한도까지 **축소**, 더 이상 타인에게 미치지 않는 형태로 **전환** 중 무엇을 할지 정한다.
 3. 의존자에 맞춰 각 기한을 정하며 생존·구금·의존·탈퇴에 가장 긴 이행 기간을 둔다.
 4. 타인이 의존하는 각 서비스의 수령인이나 대체자를 지정하고 수령자가 준비되기 전 중단을 허용하지 않는다.
@@ -23,14 +23,14 @@
 
 **완료와 검증:**
 
-- 인가 당사자는 [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 주 평가에 따라 모든 기준 미만이라는 짧은 서면과 이유를 제출한다. 이는 입증이며 해당 항목의 입증 책임을 진다.
+- 인가 당사자는 [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 주 평가에 따라 모든 기준 미만이라는 짧은 서면과 이유를 제출한다. 이는 입증이며 해당 항목의 입증 책임을 진다.
 - 당사자 통제선 밖 독립 검증 기관은 실제 활동·결정·보유·영향과 진술을 대조하고 분할·공통 통제·공유 시스템 부하를 이차 점검한다. 주관 포럼은 결과를 수용·거부·반송한다.
 - 통과한 운영 당사자는 명령 대상 활동에 대해 P급으로 기록된다. 안전·진실·권리 최저선은 전부 적용된다.
 
 **회피 방지:**
 
-- 명령은 법적 형태가 아닌 활동을 따른다. 인가 당사자·후계자 및 [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 공통 통제 검증상 단일 운영인 운영 당사자를 구속하며 [제13장 §5.4 회피 방지와 실질 권한](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)에 따라 실질 통제를 추적한다. 같은 권력 중심에서 운영되는 새 당사자가 활동을 맡으면 명령도 따른다.
-- 활동을 여러 당사자에 나누거나 위장 법인·명의인에게 옮기거나 여전히 통제하는 공유 시스템에 놓아도 기준 미만이 되지 않는다. 이는 [중대성 무결성 제약](definitions/materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint)에 따른 경계 조작이며 [§3 결과 사건 개시](#3-opening-a-consequence-matter) 1번의 새 사실이다.
+- 명령은 법적 형태가 아닌 활동을 따른다. 인가 당사자·후계자 및 [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 공통 통제 검증상 단일 운영인 운영 당사자를 구속하며 [제13장 §5.4 회피 방지와 실질 권한](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)에 따라 실질 통제를 추적한다. 같은 권력 중심에서 운영되는 새 당사자가 활동을 맡으면 명령도 따른다.
+- 활동을 여러 당사자에 나누거나 위장 법인·명의인에게 옮기거나 여전히 통제하는 공유 시스템에 놓아도 기준 미만이 되지 않는다. 이는 [중대성 무결성 제약](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint)에 따른 경계 조작이며 [§3 결과 사건 개시](#3-opening-a-consequence-matter) 1번의 새 사실이다.
 - 자금·시설·공급업체·구성원만 공유하는 운영 당사자는 단일 운영이 아니며 명령은 미치지 않는다.
 
 **기간·심사·재확장:**

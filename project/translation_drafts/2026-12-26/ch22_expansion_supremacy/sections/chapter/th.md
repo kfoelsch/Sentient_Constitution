@@ -30,9 +30,9 @@
 
 - ต้นทาง
   - [บทที่ยี่สิบ](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) การไม่ถดถอยและการทดสอบเชิงเนื้อหา 1;
-  - [ลำดับอำนาจและชั้นภายใน](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [ลำดับอำนาจและชั้นภายใน](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) และที่เกี่ยวข้องกับ
-  - แนวคิดขอบเขตของ [ประมวล](definitions/corpus_and_authority.md#defi13-corpus)
+  - [ลำดับอำนาจและชั้นภายใน](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [ลำดับอำนาจและชั้นภายใน](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) และที่เกี่ยวข้องกับ
+  - แนวคิดขอบเขตของ [ประมวล](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)
 - ส่วนย่อย:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - อ่านร่วมกับ
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*มาตรการคุ้มครองความยุติธรรม การชดใช้ และการฟื้นฟู*) เมื่อกฎของบทนี้อ้างถึงเพื่อดำเนินการตามคำตัดสินข้ามเขตอำนาจ
   - [บทที่สิบสาม มาตรา 5 — *ความสมจริงในการบังคับใช้*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) เมื่ออ้างในบทที่สิบห้า มาตรา 4.3
-  - [ประมวลและลำดับอำนาจ](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (กลุ่ม **Def.I1** อ่านร่วมกับ
-  - [ประมวล](definitions/corpus_and_authority.md#defi13-corpus) เพื่อการเก็บรักษาและการรับรอง)
+  - [ประมวลและลำดับอำนาจ](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (กลุ่ม **Def.I1** อ่านร่วมกับ
+  - [ประมวล](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) เพื่อการเก็บรักษาและการรับรอง)
 </details>
 
 <br>

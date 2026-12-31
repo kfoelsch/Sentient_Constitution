@@ -55,9 +55,9 @@ flowchart TB
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس فائل کے متعلقہ ستون:
-    - [شرکت](definitions/apex_participation_leg.md#participation): ادارے سے متاثر ہونے والے اس کی جانچ میں خدشات اٹھا سکتے ہیں؛
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): ادارے کو اس کے حقیقی فیصلوں اور اختیار کی بنیاد پر پرکھا جاتا ہے؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): درجہ جتنا بلند ہو جائزہ اتنا آزاد ہوتا ہے؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): ادارے سے متاثر ہونے والے اس کی جانچ میں خدشات اٹھا سکتے ہیں؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ادارے کو اس کے حقیقی فیصلوں اور اختیار کی بنیاد پر پرکھا جاتا ہے؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): درجہ جتنا بلند ہو جائزہ اتنا آزاد ہوتا ہے؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [فروغ](core_00.000_preamble.md#flourishing): صرف ان اداروں کو توثیق ملتی ہے جن کے فیصلے متاثرہ صاحب شعور ہستیوں کی خدمت کرتے ہیں؛
     - [تسلسل](core_00.000_preamble.md#continuity): جانچ مشترکہ نظاموں کو خطرہ پہنچنے سے پہلے کمزوریاں ڈھونڈتی ہے؛

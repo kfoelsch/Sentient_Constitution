@@ -13,7 +13,7 @@
 - स्रोत: तत्त्वे, अध्याय 2 · [§3 मूलभूत उद्दिष्ट: कल्याण](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) · [§4 सुरक्षा](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 सत्य](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12 घटनात्मक संघर्ष निराकरण](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§17 विश्वस्त शिस्तीखाली प्रशासन](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 </details>
 
-<strong><span style="color: #2563eb;">व्याख्या:</span></strong> [पर्यावरणीय पूर्वअटी](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+<strong><span style="color: #2563eb;">व्याख्या:</span></strong> [पर्यावरणीय पूर्वअटी](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 
 *कलम I ही पृथ्वीला प्राधान्य देणारी अधिकार किमान पातळी आहे. प्रत्येक संवेदनक्षम जीवासाठी समृद्धी आणि सातत्य शक्य राहावे म्हणून पृथ्वीच्या जीवनाधार प्रणाली टिकल्या पाहिजेत.*
 
@@ -29,4 +29,4 @@
 - **उत्तरदायित्व:** पर्यावरणीय हानीसाठी जबाबदार असलेल्यांनी भौतिक नुकसान आणि उपचार टाळण्याच्या प्रयत्नांचे उत्तर द्यायला हवे.
 - **समयबद्धता:** शोध आणि उपचारात.
 
-अध्याय तीन या अटी [पर्यावरणीय पूर्वअटी](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions)ंमध्ये परिभाषित करतो. व्याख्या संबंधित असल्यास मागोवा घेता येणाऱ्या नोंदी, स्वतंत्र पडताळणी, स्थिर व्याख्या आणि टाळाटाळ रोखण्यासाठी उपगाभे 3-A ते 3-C लागू होतात.
+अध्याय तीन या अटी [पर्यावरणीय पूर्वअटी](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions)ंमध्ये परिभाषित करतो. व्याख्या संबंधित असल्यास मागोवा घेता येणाऱ्या नोंदी, स्वतंत्र पडताळणी, स्थिर व्याख्या आणि टाळाटाळ रोखण्यासाठी उपगाभे 3-A ते 3-C लागू होतात.

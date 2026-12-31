@@ -13,7 +13,7 @@
 - 上游依据: 原则, 章 2 · [§3 根本目标：福祉](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) · [§4 安全](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 真相](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12 宪法冲突解决](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§17 托管纪律下的治理](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 </details>
 
-<strong><span style="color: #2563eb;">定义:</span></strong> [环境前提条件](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+<strong><span style="color: #2563eb;">定义:</span></strong> [环境前提条件](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 
 *第I条是以地球为先的权利底线。地球的生命支持系统必须得以维持，使每个有感受能力者的繁荣与延续成为可能。*
 
@@ -29,4 +29,4 @@
 - **问责：** 对环境损害负责的人须对实质伤害与逃避救济的企图作出回答。
 - **及时性：** 在探测与救济中。
 
-第三章在[环境前提条件](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions)下定义这些条件。该定义与情况相关时，子核心3-A至3-C也适用于可追溯记录、独立核实、稳定定义和防止规避。
+第三章在[环境前提条件](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions)下定义这些条件。该定义与情况相关时，子核心3-A至3-C也适用于可追溯记录、独立核实、稳定定义和防止规避。

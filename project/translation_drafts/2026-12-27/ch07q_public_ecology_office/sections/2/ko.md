@@ -25,7 +25,7 @@
 **근거:**
 
 - 전문:
-  - [헌법 사중체](core_00.000_preamble.md#constitutional-tetrad): [책임성](definitions/apex_accountability_leg.md#accountability) and [감독](definitions/apex_oversight_leg.md#oversight), 생태 기준과 복원 결과가 공개 측정되고 감사되므로;
+  - [헌법 사중체](core_00.000_preamble.md#constitutional-tetrad): [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability) and [감독](definitions/subcore_03.apex_oversight_leg.md#oversight), 생태 기준과 복원 결과가 공개 측정되고 감사되므로;
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims): [연속성](core_00.000_preamble.md#continuity) and [번영](core_00.000_preamble.md#flourishing), 생명 체계가 회복하고 침체기에 감각 존재가 존엄한 일을 얻으므로;
 - 제2장:
   - [§4 안전](core_02.000_values_principles.md#4-safety-harm-constraint);

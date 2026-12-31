@@ -26,7 +26,7 @@
 
 - อารัมภบท:
   - [คำถามพื้นฐานสองข้อ](core_00.000_preamble.md#two-fundamental-questions): เพราะเงินสาธารณะควรให้รางวัลแก่การส่งมอบอย่างซื่อสัตย์และไม่จ่ายให้ต้นทุนเกินหรือข้อบกพร่อง;
-  - [องค์ประกอบรัฐธรรมนูญสี่ด้าน](core_00.000_preamble.md#constitutional-tetrad): [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) และ [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight), เพราะคะแนนประมูล คำสั่งเปลี่ยนแปลง และผลคุณภาพทุกอย่างยังเป็นสาธารณะ;
+  - [องค์ประกอบรัฐธรรมนูญสี่ด้าน](core_00.000_preamble.md#constitutional-tetrad): [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) และ [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight), เพราะคะแนนประมูล คำสั่งเปลี่ยนแปลง และผลคุณภาพทุกอย่างยังเป็นสาธารณะ;
 - หลักการบทที่สอง:
   - [โครงสร้างตลาด](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [บทที่สอง §19.1.1 สิ่งที่แรงจูงใจต้องทำ](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

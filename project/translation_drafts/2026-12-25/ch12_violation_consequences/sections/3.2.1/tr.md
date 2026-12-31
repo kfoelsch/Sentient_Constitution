@@ -18,7 +18,7 @@
 - katkı kredisi yolları, yani işi kimin yaptığına ilişkin tanınma, para veya borç verme anlamında değil;
 - gözetim yolları;
 - tanınma yolları;
-- [Etki Yolu](definitions/standing.md#defa36-influence-pathway) tanımındaki etki yolları;
+- [Etki Yolu](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway) tanımındaki etki yolları;
 - **yönetişim oylaması** yolları;
 - **paydaş katılımı** yolları;
 - [§4.5.7 Bakım ve gözetim kısıtlaması](#457-care-and-stewardship-lock) kapsamında bakım ve gözetim yolları;

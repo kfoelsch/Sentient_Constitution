@@ -26,8 +26,8 @@
 
 - 序言：
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本文件体现的支柱：
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：衡量后的结果公平、有序且可追溯至衡量；
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness)：后果按固定顺序产生，避免无限期延迟；
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：衡量后的结果公平、有序且可追溯至衡量；
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：后果按固定顺序产生，避免无限期延迟；
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两个目标：
     - [Flourishing](core_00.000_preamble.md#flourishing)：帮助与伤害分离，防止用功绩掩盖伤害；
     - [Continuity](core_00.000_preamble.md#continuity)：可预期的顺序防止地位随时间偏移；

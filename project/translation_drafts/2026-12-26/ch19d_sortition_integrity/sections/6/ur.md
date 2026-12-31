@@ -28,11 +28,11 @@
   - **سب کے لیے قابل جانچ قرعہ:** انتخابی دفتر [Subcore 7-A §8 Public Draws](subcore_07.010_electoral_office.md#8-public-draws) کے تحت عوامی بے ترتیبی کے ماخذ سے قرعہ چلاتا ہے۔ طریقہ اور ان پٹ پہلے شائع ہوتے ہیں تاکہ کوئی بھی نتیجہ دوبارہ پیدا کر سکے۔
 - **جواب دہی اور نمائندگی:**
   - **مدت کی جواب دہی:** قرعے سے چنے ارکان کو بڑے ادارے میں دوبارہ انتخاب کا سامنا نہیں، اس لیے نظام یہ سب فراہم کرتا ہے۔
-    - ہر [materially binding act](definitions/governance_architecture.md#defa-s33-materially-binding-act) پر ہر رکن کا ووٹ اس کے عمل کے ریکارڈ میں درج ہوتا ہے؛
+    - ہر [materially binding act](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) پر ہر رکن کا ووٹ اس کے عمل کے ریکارڈ میں درج ہوتا ہے؛
     - مدت کے آخر میں بڑے ادارے سے آزاد نشست ہر رکن کے طرز عمل کا جائزہ لیتی ہے اور جائزہ شائع ہوتا ہے؛ اور
     - وجہ کی بنا پر برطرفی [Subcore 18-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) کے تحت دستیاب ہے۔
   - **متاثرہ طبقات:** زیادہ اثر والے فیصلے کے لیے [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*فریقوں کی نظام میں شرکت اور نمائندگی*) کا مطلوبہ نمائندگی راستہ قرعہ کسی اہم طور پر متاثرہ طبقے کو نہ دے تو نظام مزید درجے، محفوظ نشستوں یا کسی شائع شدہ راستے سے اسے شامل کرے۔
-  - **مستقل اسمبلی میں رابطہ:** بڑا ادارہ مستقل اسمبلی ہو تو [§4 Published Integrity Rules](#4-published-integrity-rules) کی نجی رابطے کی ممانعت [**interested party**](definitions/governance_architecture.md#defa-s46-interested-party) کے رابطے پر لاگو ہے۔ اختیار دینے والی برادری کا رکن اپنی حیثیت میں منتخب رکن سے رابطہ کر سکتا ہے اور رابطہ کھلے بریفنگ ریکارڈ میں درج ہوتا ہے۔ [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*اثر کے لیے رابطے اور لابنگ کی حدود*) کی باقی ہر بنیادی شرط سخت ترین صورت میں لاگو ہے۔
+  - **مستقل اسمبلی میں رابطہ:** بڑا ادارہ مستقل اسمبلی ہو تو [§4 Published Integrity Rules](#4-published-integrity-rules) کی نجی رابطے کی ممانعت [**interested party**](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party) کے رابطے پر لاگو ہے۔ اختیار دینے والی برادری کا رکن اپنی حیثیت میں منتخب رکن سے رابطہ کر سکتا ہے اور رابطہ کھلے بریفنگ ریکارڈ میں درج ہوتا ہے۔ [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*اثر کے لیے رابطے اور لابنگ کی حدود*) کی باقی ہر بنیادی شرط سخت ترین صورت میں لاگو ہے۔
 
 ---
 

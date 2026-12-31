@@ -13,9 +13,9 @@
 
 - पूर्ववर्ती: [अध्याय आठ प्रणाली संरेखण प्रमाणन](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [उपखंड 8-B प्रणाली संरेखण प्रमाणन मूल्यांकन](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)।
 - इसके साथ पढ़ें:
-  - [जोखिम](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [महत्त्वपूर्ण प्रभाव](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [निर्भरता](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); और
+  - [जोखिम](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [महत्त्वपूर्ण प्रभाव](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [निर्भरता](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); और
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरण की व्यवस्था*)।
 
 </details>
@@ -30,7 +30,7 @@
 
 - [अध्याय आठ प्रणाली संरेखण प्रमाणन](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) और [उपखंड 8-B — प्रणाली संरेखण प्रमाणन — मूल्यांकन](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) प्रमाणन और समीक्षा में प्रणाली वर्गीकरण लागू करते हैं।
 - [अध्याय तीन की मूलभूत परिभाषाएँ](core_03.000_definitions_home.md#chapter-three-foundational-definitions) *जोखिम*, *महत्त्वपूर्ण प्रभाव* और *निर्भरता* की प्रामाणिक परिभाषाएँ निर्धारित करता है। यह उपखंड उन अर्थों का उपयोग करके प्रणालियों का वर्गीकरण तय करता है।
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरण की व्यवस्था*) वर्गीकरण दर्ज करने, प्रकट करने, लेखापरीक्षा करने और उसे चुनौती देने की प्रक्रियाएँ तय करता है। §9 (*वर्गीकरण को चुनौती देने की सरल प्रक्रिया*) बताता है कि [क्षेत्र-विशिष्ट महत्त्व](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) संबंधी चुनौती इस मार्ग पर कैसे चलती है।
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरण की व्यवस्था*) वर्गीकरण दर्ज करने, प्रकट करने, लेखापरीक्षा करने और उसे चुनौती देने की प्रक्रियाएँ तय करता है। §9 (*वर्गीकरण को चुनौती देने की सरल प्रक्रिया*) बताता है कि [क्षेत्र-विशिष्ट महत्त्व](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) संबंधी चुनौती इस मार्ग पर कैसे चलती है।
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*अत्यावश्यक प्रणालियों का न्यास*) न्यासियों के दायित्व तय करता है। [उपखंड 9-A §6 न्यासी के रूप में वर्गीकरण](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) तय करता है कि न्यासी कौन है।
 
 **उपखंड का दायरा:** इसमें शामिल हैं:

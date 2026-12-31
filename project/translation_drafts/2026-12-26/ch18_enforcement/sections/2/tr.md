@@ -16,8 +16,8 @@ Bir sistem ödüllendirdiği şeyden daha fazlasını elde eder ([Sistemlerin ö
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu bölümün taşıdığı dayanaklar:
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): bağlayıcı karar ancak gerekli eylem veya kaçınma fiilen gerçekleştiğinde uygulanmış sayılır;
-    - [Zamanlılık](definitions/apex_timeliness_leg.md#timeliness): hükmedilen giderimler süresiz gecikme olmadan sağlanır;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): bağlayıcı karar ancak gerekli eylem veya kaçınma fiilen gerçekleştiğinde uygulanmış sayılır;
+    - [Zamanlılık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): hükmedilen giderimler süresiz gecikme olmadan sağlanır;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu bölümün hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlıklar kendilerine borçlu olunan giderimleri alır;
     - [Süreklilik](core_00.000_preamble.md#continuity): zarar vermek kazanç getirmeyi bırakır ve bu ortak sistemleri korur;

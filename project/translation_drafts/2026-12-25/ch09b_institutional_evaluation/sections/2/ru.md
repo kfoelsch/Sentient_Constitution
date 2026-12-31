@@ -55,9 +55,9 @@ flowchart TB
 
 - Преамбула
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): звенья, охватываемые этим файлом:
-    - [Участие](definitions/apex_participation_leg.md#participation): затронутые институтом могут выразить озабоченность при его оценке;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): институт оценивается по тому, что он действительно решает и контролирует;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): чем выше класс, тем независимее проверка;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): затронутые институтом могут выразить озабоченность при его оценке;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): институт оценивается по тому, что он действительно решает и контролирует;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): чем выше класс, тем независимее проверка;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит этот файл:
     - [Процветание](core_00.000_preamble.md#flourishing): сертификация предоставляется только институтам, решения которых служат затронутым ими обладающим чувствительностью существам;
     - [Непрерывность](core_00.000_preamble.md#continuity): оценка выявляет слабости до того, как они поставят под угрозу общие системы;

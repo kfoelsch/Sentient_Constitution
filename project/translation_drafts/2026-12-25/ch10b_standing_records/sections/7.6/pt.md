@@ -14,7 +14,7 @@
 - **Custodiante excluído e custódia:**
   - **Custodiante excluído:** Ele:
     - **Registra:** pedido e conflito sob *Entrada atribuída*.
-    - **Preserva:** Registro e provas inalterados sob [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+    - **Preserva:** Registro e provas inalterados sob [Preservação de provas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
     - **Mantém aberta:** a via de contestação publicada.
     - **Não registra:** novas versões durante o conflito.
   - **Destino da custódia:** Passa com trilha completa a:

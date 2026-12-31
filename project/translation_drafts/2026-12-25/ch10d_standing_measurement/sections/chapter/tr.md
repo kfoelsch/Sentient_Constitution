@@ -38,7 +38,7 @@
   - Bu dosyadaki alt bölümler:
     - [Alt öz 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Soru 3 etkileri ve bütünleştirme*);
     - [Bölüm On Dört](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*yalnız tanım — Soru 2 ölçümünü yeniden açmaz*).
-  - Birlikte okuyun: [*Statü Durumu, Katkı ve İhlal*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*kanonik tanıma yönlendirme*).
+  - Birlikte okuyun: [*Statü Durumu, Katkı ve İhlal*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*kanonik tanıma yönlendirme*).
   - Çözümlü örnekler (kural eklemez), [CJS-14.105 Uygulama örnekleri](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) içinde ([§10 Ölçüm Örnekleri](#10-measurement-illustrations) bakın):
     - [CJS-14.105 §8 İşbirlikçi Kıyı Restorasyonu (Katkı Ölçümü)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) doğrulanmış katkıyı ölçer; ve
     - [CJS-14.105 §9 Gizlenen Test Sonuçlarıyla Havza Muhafızı İhmali (İhlal Ölçümü)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) doğrulanmış ihlali ölçer.

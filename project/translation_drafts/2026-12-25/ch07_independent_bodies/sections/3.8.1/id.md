@@ -9,5 +9,5 @@
 
 Saat pengadopsi berbagi badan atau memakai badan pihak lain, perlindungan setiap pengadopsi tetap berlaku.
 
-- Badan bersama atau pinjaman: tugas dan perlindungan tetap berlaku bagi tiap pengadopsi dan makhluk sentiennya, termasuk akses catatan, jalur tantangan, dan audit wajib. Tiap pengadopsi mencantumkan badan serta tautan perjanjian terbit dalam daftar institusi [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) menurut [22 §12.4.2](core_20.000_amendment_ratification.md#1242-adoption-charter);
+- Badan bersama atau pinjaman: tugas dan perlindungan tetap berlaku bagi tiap pengadopsi dan makhluk sentiennya, termasuk akses catatan, jalur tantangan, dan audit wajib. Tiap pengadopsi mencantumkan badan serta tautan perjanjian terbit dalam daftar institusi [Adoption Charter](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) menurut [22 §12.4.2](core_20.000_amendment_ratification.md#1242-adoption-charter);
 - Menggunakan badan pihak lain: perjanjian terbit menjaga jalur tantangan dan privasi tiap makhluk sentien pengguna serta menyebut kontribusinya pada batas pendanaan dan cadangan.

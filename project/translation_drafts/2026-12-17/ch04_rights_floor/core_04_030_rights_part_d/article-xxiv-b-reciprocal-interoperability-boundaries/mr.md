@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
 
-- [अवलंबित्व](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [शक्यता](definitions/harm_and_proportionality.md#defa-i3-feasibility) · [O](definitions/harm_and_proportionality.md#defa-i3-feasibility) · [M](definitions/harm_and_proportionality.md#feasibility-a) · [A](definitions/harm_and_proportionality.md#feasibility-a) · [C](definitions/harm_and_proportionality.md#feasibility-c)
-- [प्रमाणबद्धता](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [अवलंबित्व](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [शक्यता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i3-feasibility) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i3-feasibility) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#feasibility-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#feasibility-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#feasibility-c)
+- [प्रमाणबद्धता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 

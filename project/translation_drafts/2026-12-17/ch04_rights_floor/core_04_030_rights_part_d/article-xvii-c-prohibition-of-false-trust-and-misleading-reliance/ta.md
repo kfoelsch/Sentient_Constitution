@@ -7,15 +7,15 @@
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
 - மேல்நிலை: கோட்பாடுகள்: அத்தியாயம் இரண்டு [§5 உண்மை](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 நம்பிக்கையும் நம்பகத்தன்மையும்](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), மற்றும் [§12.2 அறிவுசார் வெளிப்படுத்தல் கட்டுப்பாடுகள்](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
-- இதனுடன் வாசிக்கவும்: அத்தியாயம் மூன்று [நம்பிக்கை](definitions/stewardship_and_trust.md#defc41-trust) மற்றும் [நம்பகத்தன்மை](definitions/stewardship_and_trust.md#defc43-trustworthiness): எது நியாயமற்ற நம்பிக்கையாகக் கருதப்படுகிறது, நம்பகத்தன்மை எவ்வாறு மதிப்பிடப்படுகிறது என்பதற்காக.
+- இதனுடன் வாசிக்கவும்: அத்தியாயம் மூன்று [நம்பிக்கை](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) மற்றும் [நம்பகத்தன்மை](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness): எது நியாயமற்ற நம்பிக்கையாகக் கருதப்படுகிறது, நம்பகத்தன்மை எவ்வாறு மதிப்பிடப்படுகிறது என்பதற்காக.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [நம்பிக்கை](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [நம்பகத்தன்மை](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [நம்பிக்கை](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [நம்பகத்தன்மை](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

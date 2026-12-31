@@ -16,8 +16,8 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): इस अध्याय के अंतर्गत आने वाले पक्ष:
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): गारंटी कमजोर करने वाले हर परिवर्तन की पहचान और उसका औचित्य आवश्यक है;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): हर परिवर्तन की तुलना संविधान की गारंटियों से होती है;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): गारंटी कमजोर करने वाले हर परिवर्तन की पहचान और उसका औचित्य आवश्यक है;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): हर परिवर्तन की तुलना संविधान की गारंटियों से होती है;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह अध्याय सेवा करता है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): जिन संरक्षणों पर सचेतन प्राणी निर्भर हैं उन्हें चुपचाप नहीं हटाया जा सकता;
     - [निरंतरता](core_00.000_preamble.md#continuity): समय और सत्ता के बदलावों में गारंटियां बनी रहती हैं;

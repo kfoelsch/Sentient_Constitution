@@ -26,9 +26,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): опоры, которые поддерживает этот файл:
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): каждый обязательный выбор оставляет проверяемую запись результата;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): результаты открыты для независимой проверки;
-    - [Участие](definitions/apex_participation_leg.md#participation): затронутых выслушивают до обязательного выбора;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): каждый обязательный выбор оставляет проверяемую запись результата;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): результаты открыты для независимой проверки;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): затронутых выслушивают до обязательного выбора;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит этот файл:
     - [Процветание](core_00.000_preamble.md#flourishing): разумные существа имеют справедливый голос в обязательном для них выборе;
     - [Непрерывность](core_00.000_preamble.md#continuity): споры разрешаются процессом, которому доверяют все стороны;

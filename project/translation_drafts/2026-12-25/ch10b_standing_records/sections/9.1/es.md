@@ -21,10 +21,10 @@ Una presentación ante el registrador equivocado se remite conservando su fecha.
 
 **Qué hace un registrador:**
 - Recibe la Carta con su Mapa de Funciones y declaración del control de formación, y registra versión y fecha de presentación. Cualquiera puede presentar, incluida una Parte Operativa Clase P que elija publicar.
-- Comprueba solo integridad según el mínimo de [Capítulo Cinco §5 Qué deben declarar las Cartas del Sistema e Institucionales](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state): cada elemento está presente, cada [Referencia de Carta](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) resuelve y quien presenta es la autoridad gobernante o actúa por ella.
+- Comprueba solo integridad según el mínimo de [Capítulo Cinco §5 Qué deben declarar las Cartas del Sistema e Institucionales](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state): cada elemento está presente, cada [Referencia de Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) resuelve y quien presenta es la autoridad gobernante o actúa por ella.
 - Da recibo fechado que indica integridad o enumera lo faltante.
 - Mantiene registro público de presentaciones, versiones, enmiendas y fechas de revisión. Ambos tipos comparten un formato.
-- Recibe solicitudes según [Capítulo Cinco §3.6 Si falta una Carta del Sistema o Institucional](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) e informes internos de cruce según [Materialidad específica del dominio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), y los pasa al órgano de triaje para remisión según **CF-15.415 §4** (*Órgano de triaje de admisión*) sin juzgarlos.
+- Recibe solicitudes según [Capítulo Cinco §3.6 Si falta una Carta del Sistema o Institucional](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) e informes internos de cruce según [Materialidad específica del dominio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), y los pasa al órgano de triaje para remisión según **CF-15.415 §4** (*Órgano de triaje de admisión*) sin juzgarlos.
 
 **Qué no hace:**
 - No concede ni deniega permiso para formar u operar.

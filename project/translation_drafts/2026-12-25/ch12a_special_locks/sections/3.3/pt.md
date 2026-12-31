@@ -32,7 +32,7 @@
       - passar na verificação de formação ou certificação;
   - retaliar por qualquer meio contra denunciante protegido ou senciente que recusou instrução ilícita ou anticonstitucional, quando relato ou recusa dizia respeito à instituição ou empresa.
 - **Supressão e recompensas:**
-  - suprimir, ocultar ou recusar receber relato de [Denúncia protegida](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) feito pela instituição ou empresa, inclusive relato interno de ultrapassagem do limite de [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); ou
+  - suprimir, ocultar ou recusar receber relato de [Denúncia protegida](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) feito pela instituição ou empresa, inclusive relato interno de ultrapassagem do limite de [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); ou
   - manter conscientemente recompensa desalinhada recebida pela instituição ou empresa após aviso sob [Capítulo Doze §4.4.2 Recompensas desalinhadas](core_12.000_violation_consequences.md#442-misaligned-rewards).
 
 **O que o bloqueio fecha:**
@@ -47,7 +47,7 @@
 - **Por si só não restringe:**
   - **Outras instituições e participação:**
     - formar ou liderar instituição ou empresa fora da via restringida;
-    - integrar, trabalhar, receber serviços ou ser [Parte interessada](definitions/collective_choice_and_association.md#defp-s61-stakeholder) de qualquer instituição ou empresa, inclusive a envolvida, em função sem autoridade de governo, controle ou propriedade;
+    - integrar, trabalhar, receber serviços ou ser [Parte interessada](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) de qualquer instituição ou empresa, inclusive a envolvida, em função sem autoridade de governo, controle ou propriedade;
   - **A instituição, as participações e os mínimos:**
     - a existência ou operação da instituição ou empresa, que outro titular legítimo pode liderar;
     - participações passivas sem controle, voto ou voz nas nomeações, embora a reparação devida continue cobrável delas; nem

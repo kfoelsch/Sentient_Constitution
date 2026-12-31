@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
-- 上流: [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- 上流: [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - 併読: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -20,7 +20,7 @@
 
 *平易に言えば、小規模事業者は自らの事務を運営する。境界を越える行為にのみ憲法上の席が必要で、繰り返し適用する方針は一度だけ数える。*
 
-一人または少数のセンティエントが運営する小規模事業者は、[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)の下で行為が境界を越えない限り、憲法上の席を置かず自らの事務を決定する。
+一人または少数のセンティエントが運営する小規模事業者は、[Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)の下で行為が境界を越えない限り、憲法上の席を置かず自らの事務を決定する。
 
 - **自らの決定：** 事業者が市場条件を左右できず、取引相手が取引を断れる場合、次は重大な拘束力を持つ行為ではない。
   - 何を作り販売するか

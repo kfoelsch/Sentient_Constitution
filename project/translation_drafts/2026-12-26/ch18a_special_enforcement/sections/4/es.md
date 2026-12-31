@@ -19,7 +19,7 @@
 
 <br>
 
-Congelar, incautar, tomar y recuperar dinero, fondos y otros bienes sirve a la [reparación](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): asegurar lo que se debe a los seres sintientes perjudicados por una infracción e impedir que los bienes se trasladen o utilicen para causar más daño. El texto completo está en [Subcore 18-B §3 Dinero, Bienes e Incautación](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Sus garantías son:
+Congelar, incautar, tomar y recuperar dinero, fondos y otros bienes sirve a la [reparación](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation): asegurar lo que se debe a los seres sintientes perjudicados por una infracción e impedir que los bienes se trasladen o utilicen para causar más daño. El texto completo está en [Subcore 18-B §3 Dinero, Bienes e Incautación](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Sus garantías son:
 
 - **Congelaciones y límites:**
   - **Congelar primero y poner fin a la congelación:** la congelación precede a toda incautación y no dura más que el límite máximo del nivel del asunto ([Subcore 18-B §3.1 Congelaciones](subcore_18.020_special_enforcement_procedure.md#31-freezes)).

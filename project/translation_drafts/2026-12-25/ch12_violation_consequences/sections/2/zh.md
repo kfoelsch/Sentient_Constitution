@@ -16,8 +16,8 @@
 
 - 序言：
   - [宪法四原则](core_00.000_preamble.md#constitutional-tetrad)：本章涉及的支柱：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：造成经核实损害者必须修复；
-    - [及时性](definitions/apex_timeliness_leg.md#timeliness)：在损害扩散前优先修复和预防；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：造成经核实损害者必须修复；
+    - [及时性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：在损害扩散前优先修复和预防；
   - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims)：本章服务的两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：尽可能使受害者获得完整弥补；
     - [延续](core_00.000_preamble.md#continuity)：防止损害重现可保护共享系统；

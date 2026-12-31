@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
 - 上游：[第X-B条](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)（*治理参与与投票权*）。
-- 参阅：[感知性非排除](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)。
+- 参阅：[感知性非排除](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)。
 
 </details>
 
@@ -23,7 +23,7 @@
 
 - **不得设年龄门槛：****仅日历年龄或生命阶段**不得取消资格。
 - **居住期并非年龄规则：**[第6节 加入选民群体](#6-joining-the-electorate)的居住期对所有感知主体一视同仁。
-- **能力要求：**能力、容量或角色适任要求须满足**第三章及其子核心**（[**实质公平**](definitions/community_and_fairness.md#defp-s35-substantive-fairness)、[**比例性**](definitions/harm_and_proportionality.md#defa-i7-proportionality)和[**必要性**](definitions/harm_and_proportionality.md#defa-i6-necessity)），不得构成**隐蔽年龄歧视**。
+- **能力要求：**能力、容量或角色适任要求须满足**第三章及其子核心**（[**实质公平**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)、[**比例性**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)和[**必要性**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)），不得构成**隐蔽年龄歧视**。
 - **暂停与恢复：**参与的暂停与恢复须**随适用资格锁定的施加与解除**，依相同宪法及纳入标准执行。
 
 <a id="6-joining-the-electorate"></a>

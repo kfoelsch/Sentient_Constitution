@@ -12,7 +12,7 @@
 
 - بالادست: [§6](#6-disputes-involving-external-legal-orders) چارچوب اختلاف بیرونی.
 - پایین‌دست: [§6.2](#62-preserved-internal-review-pathways) هنگامی که فرایند بیرونی کند یا ناکافی است.
-- همراه با: وظایف حقیقت و حسابرسی‌پذیری در [زیربخش‌های 3-A تا 3-C](subcore_03.010_definition_structure.md)، [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation) و [فصل چهارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) در موارد مربوط به حفظ سوابق.
+- همراه با: وظایف حقیقت و حسابرسی‌پذیری در [زیربخش‌های 3-A تا 3-C](subcore_03.010_definition_structure.md)، [حفظ شواهد](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) و [فصل چهارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) در موارد مربوط به حفظ سوابق.
 </details>
 
 <br>

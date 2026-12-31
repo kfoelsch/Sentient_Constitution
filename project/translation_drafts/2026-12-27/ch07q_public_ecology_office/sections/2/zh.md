@@ -25,7 +25,7 @@
 **依据:**
 
 - 序言:
-  - [宪法四元组](core_00.000_preamble.md#constitutional-tetrad): [问责](definitions/apex_accountability_leg.md#accountability) and [监督](definitions/apex_oversight_leg.md#oversight), 因为生态基线和修复结果均公开测量并审计;
+  - [宪法四元组](core_00.000_preamble.md#constitutional-tetrad): [问责](definitions/subcore_03.apex_accountability_leg.md#accountability) and [监督](definitions/subcore_03.apex_oversight_leg.md#oversight), 因为生态基线和修复结果均公开测量并审计;
   - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims): [延续](core_00.000_preamble.md#continuity) and [繁荣](core_00.000_preamble.md#flourishing), 因为生命系统恢复且有感知者在低迷期获得有尊严的工作;
 - 第二章:
   - [§4 安全](core_02.000_values_principles.md#4-safety-harm-constraint);

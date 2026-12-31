@@ -7,7 +7,7 @@
 
 #### 3.5 Когда необходимо принять Устав системы или Устав учреждения
 
-Охраняемая система или учреждение публикует свой [Устав системы ](definitions/systems_institutions_charters.md#defc-s911-system-charter) или [Институциональный устав ](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)] по следующему графику:
+Охраняемая система или учреждение публикует свой [Устав системы ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) или [Институциональный устав ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)] по следующему графику:
 
 - **Новая система или учреждение:** до того, как оно заработает или начнет осуществлять власть над другими.
 - **Тот, который уже действует:** при следующем рассмотрении классификации или сертификации или в окне разрешения после запроса в соответствии с [§3.6 Если Устав системы или Устав учреждения отсутствует ](#36-if-a-system-charter-or-institutional-charter-is-missing) , в зависимости от того, что наступит раньше. Пока это не произойдет, он используется по умолчанию.

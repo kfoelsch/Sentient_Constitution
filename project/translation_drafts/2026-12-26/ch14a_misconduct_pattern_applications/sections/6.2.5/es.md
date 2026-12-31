@@ -12,7 +12,7 @@
 Una decisión impugnada de no perseguir o ejecutar conforme a [§6.2 Negativa a aplicar, supresión o falta de persecución](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) no puede cerrar constitucionalmente ninguna de las siguientes vías:
 - **Investigación y pruebas:**
   - investigación independiente;
-  - [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - denuncias protegidas;
 - **Auditoría y legitimación:**
   - auditoría;

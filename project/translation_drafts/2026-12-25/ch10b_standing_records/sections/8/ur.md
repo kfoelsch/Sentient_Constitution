@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*کم از کم مواد؛ جائزے کی حیثیت*)؛
     - [§6.4](#64-versioning) (*نسخہ بندی*)؛
   - **شواہد:**
-    - [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*شواہد کی تحویل کی زنجیر*)۔
+    - [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*شواہد کی تحویل کی زنجیر*)۔
 - چوکڑی کے ستون: **جوابدہی** (ہر اندراج کے لیے ایک نامزد عامل جواب دہ ہے)؛ **نگرانی** (کوئی فریق اپنے دعوے کی خود تصدیق نہیں کرتا)۔ بنیادی مقاصد: **شگفتگی** اور **استمرار**۔
 - ساتھ پڑھیں:
   - **شواہد اور حسن نیت:**
     - [ذیلی باب 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*شہادت کا معیار جو تصدیق نشست اندراج کنندہ اور فریق کے بیانات پر لگاتی ہے*)
-    - [نیک نیتی](definitions/truth_and_publication.md#defa-i4-good-faith) (*صاف گوئی کا مفروضہ، درستگی کا نہیں*)؛
+    - [نیک نیتی](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*صاف گوئی کا مفروضہ، درستگی کا نہیں*)؛
   - **اعتراض:**
-    - [چیلنج پذیری](definitions/accountability_and_redress.md#defa-s17-contestability) اور
+    - [چیلنج پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) اور
     - [آرٹیکل XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*ریکارڈ پر اٹھایا اعتراض کسی دائر کرنے سے پہلے درج اور آگے بھیجا جاتا ہے*)
     - [سولہواں باب §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*فورم تک پہنچنے پر ریکارڈ کے اعتراضات*)
   - **وقت اور نقول:**

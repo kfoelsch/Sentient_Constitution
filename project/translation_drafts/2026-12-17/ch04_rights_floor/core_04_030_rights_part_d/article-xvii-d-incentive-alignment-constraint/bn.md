@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [উদ্দীপক প্রান্তিককরণ](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [উদ্দীপক প্রান্তিককরণ](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [আস্থাযোগ্যতা](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [আস্থাযোগ্যতা](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [অর্থবহ কার্যক্ষমতা](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [অর্থবহ কার্যক্ষমতা](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [উদ্দীপক প্রান্তিককরণ](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [উদ্দীপক প্রান্তিককরণ](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [আস্থাযোগ্যতা](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [আস্থাযোগ্যতা](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [অর্থবহ কার্যক্ষমতা](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [অর্থবহ কার্যক্ষমতা](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -31,7 +31,7 @@
 
 এখানে আস্থা ও নিরাপত্তার প্রণোদনার অধিকারভিত্তিক সীমা নির্ধারিত।
 
-- **আস্থার সামঞ্জস্য:** প্রণোদনা যখন নির্ভরযোগ্যতার ব্যর্থতা, ঝুঁকি গোপন, বিভ্রান্তি বা স্বাধীনতা ক্ষয়ের দিকে বস্তুগত চাপ দেয়, তখন ব্যবস্থা মূলত প্রয়োগ, পরবর্তী সংশোধন বা ব্যবহারকারীর সতর্কতার ওপর নির্ভর করবে না। এটি ন্যূনতম মান, বিস্তারিত অধ্যায় তিনের প্রণোদনা সামঞ্জস্যে। [প্রণোদনা সামঞ্জস্য](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)
+- **আস্থার সামঞ্জস্য:** প্রণোদনা যখন নির্ভরযোগ্যতার ব্যর্থতা, ঝুঁকি গোপন, বিভ্রান্তি বা স্বাধীনতা ক্ষয়ের দিকে বস্তুগত চাপ দেয়, তখন ব্যবস্থা মূলত প্রয়োগ, পরবর্তী সংশোধন বা ব্যবহারকারীর সতর্কতার ওপর নির্ভর করবে না। এটি ন্যূনতম মান, বিস্তারিত অধ্যায় তিনের প্রণোদনা সামঞ্জস্যে। [প্রণোদনা সামঞ্জস্য](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment)
 
 - **নিরাপত্তার সামঞ্জস্য:** প্রত্যাশিত ক্ষতিকর প্রণোদনার ব্যবস্থা থেকে মুক্ত থাকার অধিকার সচেতন সত্তাদের আছে। নির্ভরযোগ্যতা হ্রাস, ঝুঁকি আড়াল, তথ্য বিকৃতি ও জ্ঞাত স্বাধীনতা ক্ষয় এতে অন্তর্ভুক্ত। প্রত্যক্ষ, বিলম্বিত, পরোক্ষ ও সম্মিলিত প্রভাবেও সুরক্ষা প্রযোজ্য। আস্থা ক্ষয়ের চাপ প্রভাব অনুযায়ী প্রকাশ, নকশা, সীমা বা পাল্টা ব্যবস্থায় প্রশমন এবং XVII-A, XVII-B, XVIII, প্রাসঙ্গিক অধ্যায় তিন ও নির্ধারিত বাস্তবায়ন বিধি অনুসারে নিরীক্ষা, চ্যালেঞ্জ ও সংশোধনের অধীন করতে হবে।
 

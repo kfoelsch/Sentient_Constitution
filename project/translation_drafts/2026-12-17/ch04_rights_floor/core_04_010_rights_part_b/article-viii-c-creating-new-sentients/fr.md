@@ -11,15 +11,15 @@
 
 - En amont : Principes : [Chapitre Deux §7 Liberté](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 Discipline des limitations](core_02.000_values_principles.md#71-limitation-discipline) et [§12.1.5 Principe de contrainte la moins restrictive, limitée dans le temps et révisable](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 - En aval: **VIII-D** (*Création à grande échelle*), **VIII-E** (*Êtres sentients dérivés et relation au système parent*), **X-B** (*Participation à la gouvernance et droit de vote*).
-- Lire avec: **VIII-C**; [*Dérivation, instanciation et relation au système parent*](definitions/development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [Famille, soins, autonomie reproductive et instanciation](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · Consentement à l’instanciation.
+- Lire avec: **VIII-C**; [*Dérivation, instanciation et relation au système parent*](definitions/subcore_03.participation_development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [Famille, soins, autonomie reproductive et instanciation](definitions/subcore_03.participation_development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · Consentement à l’instanciation.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions · Évaluation · Conformité</span></strong></summary>
 
-- [Consentement à l’instanciation](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
-- [Norme de l’intérêt supérieur](definitions/development_family_care.md#defp31-best-interest-standard) · [O](definitions/development_family_care.md#defp31-best-interest-standard) · [M](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/development_family_care.md#best-interest-standard-constitutional-c)
-- [Capacité graduée](definitions/development_family_care.md#defp33-graduated-capability) · [O](definitions/development_family_care.md#defp33-graduated-capability) · [M](definitions/development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/development_family_care.md#graduated-capability-constitutional-c)
+- [Consentement à l’instanciation](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
+- [Norme de l’intérêt supérieur](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [O](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [M](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-c)
+- [Capacité graduée](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [O](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [M](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-c)
 
 </details>
 
@@ -35,7 +35,7 @@ Cet article fixe les règles de consentement à la création, les interdictions 
   - les règles de consentement et de non-imposition de l’**Article XII-B** (*Non-imposition et consentement dans l’association*), appliquées à la personne habilitée à consentir au nom du nouvel être sentient :
     - un nouvel être sentient ne peut consentir à sa propre création ; une personne habilitée doit donc consentir pour lui ;
     - la personne qui consent doit agir dans l’intérêt supérieur du nouvel être et lui donner une voix accrue à mesure que ses capacités progressent, conformément à l’**Article VIII-F** (*Êtres sentients en développement, intérêt supérieur et capacité graduée*) ;
-  - le *Consentement à l’instanciation* du **Chapitre Trois**. [Consentement à l’instanciation](definitions/development_family_care.md#defp-s43-instantiation-consent)
+  - le *Consentement à l’instanciation* du **Chapitre Trois**. [Consentement à l’instanciation](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 
   Les créations suivantes entrant dans ce champ ne sont pas conformes lorsque le Plancher des droits du Chapitre Quatre des êtres sentients qui en résultent ne peut être respecté :
   - instanciation de masse ;
@@ -46,7 +46,7 @@ Cet article fixe les règles de consentement à la création, les interdictions 
 
 **Votes et loyauté:**
 
-- Créer des êtres ou inciter des branches à se déclarer distinctes pour modifier un vote de gouvernance enfreint la définition du consentement à l’instanciation du chapitre Trois. Les droits propres des êtres créés demeurent entiers. [Consentement à l’instanciation](definitions/development_family_care.md#defp-s43-instantiation-consent)
+- Créer des êtres ou inciter des branches à se déclarer distinctes pour modifier un vote de gouvernance enfreint la définition du consentement à l’instanciation du chapitre Trois. Les droits propres des êtres créés demeurent entiers. [Consentement à l’instanciation](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 - Nul ne peut entraîner, régler ou instruire un nouvel être pour qu’il privilégie son créateur ou soutienne un candidat, parti ou camp dans un vote. Le réexamen peut étudier les méthodes du créateur sans tester, prédire ou juger le vote du nouvel être. La seule violation du créateur ne réduit pas son vote.
 
 **Enseigner au nouvel être:**
@@ -60,4 +60,4 @@ Une violation vérifiée de cet article ou de VIII-D, sous réserve de la règle
   **La grossesse et la naissance ordinaires**, intentionnelles ou accidentelles, ne constituent pas un manquement au **Consentement à l’instanciation**. À la place :
   - le choix de se reproduire relève de l’**Article VIII-B** (*Autonomie reproductive et de filiation*) ;
   - les soins à un enfant après la naissance relèvent de l’**Article VIII-F** (*Êtres sentients en développement, intérêt supérieur et capacité graduée*) et de la *Norme de l’intérêt supérieur* du **Chapitre Trois** ;
-  - forcer quelqu’un à commencer ou poursuivre une grossesse constitue un manquement à l’**Article VIII-B**, non au Consentement à l’instanciation. [Norme de l’intérêt supérieur](definitions/development_family_care.md#defp31-best-interest-standard)
+  - forcer quelqu’un à commencer ou poursuivre une grossesse constitue un manquement à l’**Article VIII-B**, non au Consentement à l’instanciation. [Norme de l’intérêt supérieur](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard)

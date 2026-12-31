@@ -12,7 +12,7 @@
 
 - 上游：[第6节](#6-disputes-involving-external-legal-orders)为外部争议框架。
 - 下游：外部程序缓慢或不足时见[§6.2](#62-preserved-internal-review-pathways)。
-- 参阅：[子核心3-A至3-C](subcore_03.010_definition_structure.md)、[证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)和[第四章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）中适用于记录保存的真相及可审计义务。
+- 参阅：[子核心3-A至3-C](subcore_03.010_definition_structure.md)、[证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)和[第四章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）中适用于记录保存的真相及可审计义务。
 </details>
 
 <br>

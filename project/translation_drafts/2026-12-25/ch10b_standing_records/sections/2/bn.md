@@ -26,8 +26,8 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইল যে স্তম্ভগুলো বহন করে
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): অবস্থান স্থির তথ্যের ওপর নির্ভর করে, ফলে কৃতিত্ব ও দোষ সঠিক পক্ষের কাছে যায়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): কেউ নির্ভর করার আগে তথ্য যাচাই ও লিপিবদ্ধ করা হয়;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): অবস্থান স্থির তথ্যের ওপর নির্ভর করে, ফলে কৃতিত্ব ও দোষ সঠিক পক্ষের কাছে যায়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): কেউ নির্ভর করার আগে তথ্য যাচাই ও লিপিবদ্ধ করা হয়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইল যে দুটি লক্ষ্য পূরণ করে
     - [বিকাশ](core_00.000_preamble.md#flourishing): কোনো সংবেদনশীল সত্তাকে গুজব বা জনপ্রিয়তা দিয়ে বিচার করা হয় না;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): নির্ভরযোগ্য নথি সময়ের সঙ্গে অবস্থান ব্যবস্থার বিশ্বাসযোগ্যতা বজায় রাখে;

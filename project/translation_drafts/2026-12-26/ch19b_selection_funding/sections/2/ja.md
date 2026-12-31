@@ -25,9 +25,9 @@
 
 - 前文：
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad)：本書が担う要素。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：各寄付を実際の出所まで追跡できる。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：独立した席が身元保護申請を決定し、より高い上限を審査する。
-    - [参加](definitions/apex_participation_leg.md#participation)：統治者を決めるのは外部資金でなく権限付与共同体である。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：各寄付を実際の出所まで追跡できる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：独立した席が身元保護申請を決定し、より高い上限を審査する。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：統治者を決めるのは外部資金でなく権限付与共同体である。
   - [二つの憲法目標](core_00.000_preamble.md#two-constitutional-aims)：本書が資する両目標。
     - [繁栄](core_00.000_preamble.md#flourishing)：統治者は資金提供者でなく仕える感覚主体に責任を負う。
     - [継続性](core_00.000_preamble.md#continuity)：結果審査は新たな影響経路が定着する前に捉える。

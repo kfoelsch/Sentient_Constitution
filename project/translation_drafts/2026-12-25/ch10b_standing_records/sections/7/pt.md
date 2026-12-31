@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*fóruns podem abrir, atualizar, corrigir ou afastar*);
   - **Definições e provas:**
     - [Subnúcleos 3-A a 3-C](subcore_03.010_definition_structure.md) (*registro, verificação e rastreabilidade*);
-    - [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*cadeia de custódia de provas*).
+    - [Preservação de provas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*cadeia de custódia de provas*).
 - Componentes da Tétrade: **responsabilização** (agente nomeado responde por cada entrada); **supervisão** (ninguém verifica sua própria alegação). Fins: **Florescimento** e **Continuidade**.
 - Ler com:
   - **Cartas de Sistemas e Instituições:**
-    - [*Carta de Sistema*](definitions/systems_institutions_charters.md#defc-s911-system-charter) e
-    - [*Carta Institucional*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*documentos de escopo publicados cujo Mapa nomeia autoridade e custodiante*);
+    - [*Carta de Sistema*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) e
+    - [*Carta Institucional*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*documentos de escopo publicados cujo Mapa nomeia autoridade e custodiante*);
     - [Capítulo Cinco §6 Mapa de Funções da Carta e custódia de Registros](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*Conteúdo, revisão e modelo de formação de Cartas*) — campo de custódia dos Registros.
   - **Assentos e mapas de funções:**

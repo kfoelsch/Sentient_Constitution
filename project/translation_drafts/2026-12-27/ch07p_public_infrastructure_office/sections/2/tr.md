@@ -25,7 +25,7 @@ Seçilmiş meclisler döngüyle birlikte harcama baskısı görür. Patlama geli
 **Dayanak:**
 
 - Başlangıç:
-  - [Anayasal dörtlü](core_00.000_preamble.md#constitutional-tetrad): [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability) and [Gözetim](definitions/apex_oversight_leg.md#oversight), çünkü varlık durumu, proje maliyetleri ve rezerv çekişleri yayımlanır ve denetlenir;
+  - [Anayasal dörtlü](core_00.000_preamble.md#constitutional-tetrad): [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight), çünkü varlık durumu, proje maliyetleri ve rezerv çekişleri yayımlanır ve denetlenir;
   - [İki anayasal amaç](core_00.000_preamble.md#two-constitutional-aims): [Süreklilik](core_00.000_preamble.md#continuity) and [Serpilme](core_00.000_preamble.md#flourishing), çünkü ortak altyapı korunur ve durgunluklar kalıcı üretim kapasitesi yaratır;
 - İkinci Bölüm:
   - [İkinci Bölüm §9.1 Üretim kapasitesi](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

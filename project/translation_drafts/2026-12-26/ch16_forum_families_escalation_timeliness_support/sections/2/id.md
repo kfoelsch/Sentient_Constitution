@@ -16,10 +16,10 @@ Sengketa yang berbeda memerlukan keahlian berbeda, dan beberapa pertanyaan terla
 
 - Preambul:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa bab ini:
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): makhluk sadar dapat mencapai forum dengan keahlian yang tepat;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): pertanyaan sulit diteruskan ke forum yang wajib menjawab;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): dukungan dan eskalasi menjaga forum tetap jujur dan mampu;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): batas waktu memastikan keputusan tepat waktu;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): makhluk sadar dapat mencapai forum dengan keahlian yang tepat;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): pertanyaan sulit diteruskan ke forum yang wajib menjawab;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): dukungan dan eskalasi menjaga forum tetap jujur dan mampu;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): batas waktu memastikan keputusan tepat waktu;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani bab ini:
     - [Berkembang](core_00.000_preamble.md#flourishing): makhluk sadar memperoleh keputusan yang dapat diandalkan;
     - [Kesinambungan](core_00.000_preamble.md#continuity): forum tetap mampu saat beban perkara dan pertanyaan berubah;

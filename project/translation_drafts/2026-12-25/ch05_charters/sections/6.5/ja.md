@@ -21,7 +21,7 @@
 
   - 基準の目的は、対象者、請求者、異議申立人に圧力をかけられず、それらに偏らず、記録を安全かつ異議申立て可能に保つ主体が席を占めることである。
 
-  - 新任者はそれらの実質支配線の外にあり、同じ記録で二席を兼ねず、相互・循環的な兼務をせず、記録と監査証跡を保全し、異議を受領日に送付し、料金を取らず、資金提供者と統治者を開示する。 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)
+  - 新任者はそれらの実質支配線の外にあり、同じ記録で二席を兼ねず、相互・循環的な兼務をせず、記録と監査証跡を保全し、異議を受領日に送付し、料金を取らず、資金提供者と統治者を開示する。 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 
   - **空席：**実際の空席はこの項目ではなく、[§6.7](#67-gaps-in-the-map-for-operator-standing-records)に従って扱う。
 

@@ -25,8 +25,8 @@
 
 - 전문:
   - [헌법 사중 요소](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담당하는 요소:
-    - [책임](definitions/apex_accountability_leg.md#accountability): 반복 공격에 일관되게 대응한다;
-    - [감독](definitions/apex_oversight_leg.md#oversight): 심사자는 같은 유형을 같은 방식으로 인식한다;
+    - [책임](definitions/subcore_03.apex_accountability_leg.md#accountability): 반복 공격에 일관되게 대응한다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 심사자는 같은 유형을 같은 방식으로 인식한다;
   - [두 헌법적 목적](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 감각 있는 존재를 반복될 전술에서 보호한다;
     - [연속성](core_00.000_preamble.md#continuity): 유형을 일찍 인식해 보호의 약화를 막는다.

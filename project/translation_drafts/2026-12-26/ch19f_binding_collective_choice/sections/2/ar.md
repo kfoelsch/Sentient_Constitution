@@ -25,9 +25,9 @@
 
 - الديباجة:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): الأركان التي يحملها هذا الملف:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): يترك كل اختيار ملزم سجلاً للنتيجة يمكن فحصه؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): النتائج متاحة للتحقق المستقل؛
-    - [Participation](definitions/apex_participation_leg.md#participation): يُسمع المتأثرون قبل الاختيار الملزم؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): يترك كل اختيار ملزم سجلاً للنتيجة يمكن فحصه؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): النتائج متاحة للتحقق المستقل؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): يُسمع المتأثرون قبل الاختيار الملزم؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما هذا الملف:
     - [Flourishing](core_00.000_preamble.md#flourishing): للكائنات الواعية رأي منصف في الخيارات التي تلزمها؛
     - [Continuity](core_00.000_preamble.md#continuity): تُحسم النزاعات بعملية تثق بها جميع الأطراف؛

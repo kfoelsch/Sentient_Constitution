@@ -14,17 +14,17 @@
 
 - Antecedentes:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [Registro de Acto Materialmente Vinculante](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [Acción Atribuible](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [Integridad de Atribución](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [Integridad del Registro](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [Registro de Acto Materialmente Vinculante](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [Acción Atribuible](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [Integridad de Atribución](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [Integridad del Registro](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - Consecuencias: [acción atribuible inspeccionable CS-19.305 §10](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — reglas compartidas de puestos](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*formato base verificable por máquina, apoyo al proceso y no segunda definición*).
 - Leer con: [§5 Enrutamiento al Puesto Incorrecto](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *En términos sencillos: todo acto materialmente vinculante tiene un Registro de Acto que muestra qué ocurrió, quién ocupó cada puesto, qué se decidió y adónde se remite una impugnación.*
 
-Todo acto materialmente vinculante debe tener un [Registro de Acto Materialmente Vinculante](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) identificable (**Registro de Acto**). El Registro de Acto puede formar parte de un registro oficial aplicable y específico del proceso o de un conjunto atribuible de registros oficiales enlazados que preserve la integridad. No hace falta un documento duplicado separado si el registro oficial existente o el conjunto enlazado identifica claramente todos los elementos exigidos, conserva sus enlaces e historial de versiones y sigue siendo accesible por la vía autorizada del registro oficial.
+Todo acto materialmente vinculante debe tener un [Registro de Acto Materialmente Vinculante](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) identificable (**Registro de Acto**). El Registro de Acto puede formar parte de un registro oficial aplicable y específico del proceso o de un conjunto atribuible de registros oficiales enlazados que preserve la integridad. No hace falta un documento duplicado separado si el registro oficial existente o el conjunto enlazado identifica claramente todos los elementos exigidos, conserva sus enlaces e historial de versiones y sigue siendo accesible por la vía autorizada del registro oficial.
 
 El Registro de Acto debe identificar, como mínimo:
 

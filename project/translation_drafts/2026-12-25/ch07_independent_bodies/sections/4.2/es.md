@@ -10,7 +10,7 @@
 El organismo mantiene una reserva que lo protege de los fallos fiscales de quien lo paga y cubre los aumentos de trabajo:
 
 - **Cuánto:**
-  - **Mínimo:** la reserva contiene al menos el piso del organismo para un [ciclo de financiación](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle). Una vez alcanzado el mínimo por primera vez, quedar por debajo constituye una insuficiencia de financiación;
+  - **Mínimo:** la reserva contiene al menos el piso del organismo para un [ciclo de financiación](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle). Una vez alcanzado el mínimo por primera vez, quedar por debajo constituye una insuficiencia de financiación;
   - **Meta:** la meta publicada es por defecto el piso del organismo para tres ciclos. El texto de designación puede fijar una meta mayor, nunca menor; y
   - **Al alcanzar la meta:** cesan las contribuciones programadas. Solo se reanudan para restaurar la reserva tras una extracción o para alcanzar una meta superior cuando sube el piso. Los rendimientos de la reserva permanecen en ella.
 - **Constitución y restauración:**

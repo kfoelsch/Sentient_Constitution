@@ -24,10 +24,10 @@
 
 - อารัมภบท:
   - [องค์ประกอบสี่ประการของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): ทั้งสี่องค์ประกอบพึ่งเวทีปกติที่กำหนดไว้
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ผู้มีความรู้สึกหาเวทีได้โดยไม่ต้องมีแผนที่จากทนาย
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): รู้เวทีหลักล่วงหน้า
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): จุดจัดส่งตัดสินคดีไม่ได้
-    - [ความทันท่วงที](definitions/apex_timeliness_leg.md#timeliness): คดีไม่ค้างขณะฝ่ายโต้แย้งเรื่องเวที
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): ผู้มีความรู้สึกหาเวทีได้โดยไม่ต้องมีแผนที่จากทนาย
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): รู้เวทีหลักล่วงหน้า
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): จุดจัดส่งตัดสินคดีไม่ได้
+    - [ความทันท่วงที](definitions/subcore_03.apex_timeliness_leg.md#timeliness): คดีไม่ค้างขณะฝ่ายโต้แย้งเรื่องเวที
   - [จุดมุ่งหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): [ความต่อเนื่อง](core_00.000_preamble.md#continuity), ข้อพิพาทถึงเวทีถูกต้องเร็วทำความเสียหายถาวรน้อยลง
 - หลักบทที่สอง:
   - [§3.1 ความเป็นธรรม](core_02.000_values_principles.md#31-fairness): เวทีปกติที่กำหนดตายตัวเป็นเรื่องความเป็นธรรมก่อน

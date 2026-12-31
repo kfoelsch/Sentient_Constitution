@@ -10,9 +10,9 @@
 
 *กล่าวอย่างง่าย ช่องว่างที่กว้างขึ้นระหว่างข้อจำกัดที่ออกกับการเยียวยาที่ให้เป็นสัญญาณเตือน*
 
-อัตราส่วนข้อจำกัดที่ออกต่อการเยียวยาที่เริ่มและการฟื้นฟูที่ตัดสินเป็นตัวชี้วัดผลการปฏิบัติตามรัฐธรรมนูญใน [กลุ่มการวัดผลตามรัฐธรรมนูญ](definitions/apex_constitutional_performance.md#measuring-constitutional-performance) อัตราส่วนที่กว้างขึ้นต่อเนื่องเป็นหลักฐานของ
+อัตราส่วนข้อจำกัดที่ออกต่อการเยียวยาที่เริ่มและการฟื้นฟูที่ตัดสินเป็นตัวชี้วัดผลการปฏิบัติตามรัฐธรรมนูญใน [กลุ่มการวัดผลตามรัฐธรรมนูญ](definitions/subcore_03.apex_constitutional_performance.md#measuring-constitutional-performance) อัตราส่วนที่กว้างขึ้นต่อเนื่องเป็นหลักฐานของ
 
-- [ภาระที่หลีกเลี่ยงได้](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) ฝั่งการละเมิด และ
+- [ภาระที่หลีกเลี่ยงได้](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) ฝั่งการละเมิด และ
 - ความล้มเหลวของช่องทางบนกระดาษตาม [§5 ความเป็นจริงในการบังคับใช้และระบบเยียวยา](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) ฝั่งเยียวยา
 
 อัตราส่วนนี้มิใช่ตัววัดการดำเนินงานที่เป็นกลาง

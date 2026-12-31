@@ -15,9 +15,9 @@
 
 - పీఠిక:
   - [రాజ్యాంగ నాలుగు విధులు](core_00.000_preamble.md#constitutional-tetrad):
-    - [భాగస్వామ్యం](definitions/apex_participation_leg.md#participation): ప్రభావితులు ఆధారపడే ముందు పరిమితులను చదవవచ్చు.
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): ప్రతి పాత్రకు పేరుగల బాధ్యతగల పదవీధారి ఉంటారు.
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): సమీక్షకులు చేసిన పనిని వాగ్దానంతో పోలుస్తారు.
+    - [భాగస్వామ్యం](definitions/subcore_03.apex_participation_leg.md#participation): ప్రభావితులు ఆధారపడే ముందు పరిమితులను చదవవచ్చు.
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి పాత్రకు పేరుగల బాధ్యతగల పదవీధారి ఉంటారు.
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): సమీక్షకులు చేసిన పనిని వాగ్దానంతో పోలుస్తారు.
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims):
     - [వికాసం](core_00.000_preamble.md#flourishing): చైతన్యజీవులు ప్రచురిత పరిమితులు పాటించే వ్యవస్థలు, సంస్థలపై ఆధారపడవచ్చు.
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): రాసిన పరిమితులు పెరుగుతున్న వ్యవస్థ లేదా సంస్థను పరిధిలో ఉంచుతాయి.

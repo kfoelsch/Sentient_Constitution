@@ -12,7 +12,7 @@
 
 > Este archivo es parte de la Constitución Senciente y solo obliga junto con el resto del núcleo, leído como un texto único. Contiene el Capítulo Seis, requisito transversal de independencia funcional y separación de funciones. Sigue al Capítulo Cinco, que establece la Carta que contiene el mapa publicado de puestos, y precede a los procesos constitucionales que comienzan con la certificación de alineación del sistema. [Carta de Sistema o Carta Institucional](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [S8-B — certificación de alineación del sistema](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 >
-> - Titular constitucional: separación de funciones de los actos materialmente vinculantes mediante puestos distintos, contenido mínimo universal del registro del acto, independencia respecto del actor y su línea de control material, asignación publicada, gestión de conflictos, vacantes, sustituciones y puestos incorrectos, alojamiento conjunto proporcional, traspasos atribuibles y condiciones mínimas de independencia para procesos posteriores. Los requisitos estándar de los Organismos Independientes pasaron al Capítulo Siete el 2026-11-20. [Registro de Acto Materialmente Vinculante](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line)
+> - Titular constitucional: separación de funciones de los actos materialmente vinculantes mediante puestos distintos, contenido mínimo universal del registro del acto, independencia respecto del actor y su línea de control material, asignación publicada, gestión de conflictos, vacantes, sustituciones y puestos incorrectos, alojamiento conjunto proporcional, traspasos atribuibles y condiciones mínimas de independencia para procesos posteriores. Los requisitos estándar de los Organismos Independientes pasaron al Capítulo Siete el 2026-11-20. [Registro de Acto Materialmente Vinculante](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [Línea de Control Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 > - La fuente de principios exige preservar la independencia funcional y remite a la arquitectura de puestos de este capítulo. [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - Establece la asignación institucional en el Mapa de funciones de la Carta, mínimos de personal, nueve tipos de puestos, composición de órganos delegados y separación de investigaciones. [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - Los textos de implementación asignan y concretan los puestos. Pueden ser más estrictos y añadir tipos de autoridad especial acotada, sin restringir este capítulo. [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
@@ -48,11 +48,11 @@
   - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - Leer con:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
-  - [Acción Atribuible](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [Integridad de Atribución](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [Auditabilidad](definitions/transparency_and_audit.md#defo11-auditability);
-  - [Impugnabilidad](definitions/accountability_and_redress.md#defa-s17-contestability);
-  - [Proporcionalidad](definitions/harm_and_proportionality.md#defa-i7-proportionality);
+  - [Acción Atribuible](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [Integridad de Atribución](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [Auditabilidad](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability);
+  - [Impugnabilidad](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+  - [Proporcionalidad](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality);
 </details>
 
 <br>

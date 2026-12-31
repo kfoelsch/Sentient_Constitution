@@ -24,10 +24,10 @@ Un derecho a impugnar depende del foro que lo escucha. Si los adoptantes permiti
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): las partes que cubre este archivo:
-    - [Participación](definitions/apex_participation_leg.md#participation): un ser sintiente presenta sin necesitar institución alguna y sabe adónde va cada impugnación;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): nadie conoce una impugnación de su propia determinación;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): la captura y las fallas procesales van a un Foro de Integridad con respaldo;
-    - [Oportunidad](definitions/apex_timeliness_leg.md#timeliness): los plazos de cada nivel corren desde la recepción de cada impugnación;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): un ser sintiente presenta sin necesitar institución alguna y sabe adónde va cada impugnación;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): nadie conoce una impugnación de su propia determinación;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): la captura y las fallas procesales van a un Foro de Integridad con respaldo;
+    - [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): los plazos de cada nivel corren desde la recepción de cada impugnación;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines, a los que sirve este archivo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): pueden corregirse los Registros de Posición erróneos o mal utilizados;
     - [Continuidad](core_00.000_preamble.md#continuity): una Transición de Adopción se mantiene honesta sin repetirla;

@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*เนื้อหาขั้นต่ำ สถานะทบทวน*);
     - [§6.4](#64-versioning) (*การจัดการรุ่น*);
   - **หลักฐาน:**
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*สายการเก็บหลักฐาน*)
+    - [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*สายการเก็บหลักฐาน*)
 - องค์ประกอบสี่: **ความรับผิดชอบ** (ผู้รับผิดแต่ละรายการ) **การกำกับ** (ไม่ตรวจข้ออ้างตนเอง) เป้าหมายหลัก **ความรุ่งเรือง** และ **ความต่อเนื่อง**
 - อ่านร่วม:
   - **หลักฐานและเจตนาดี:**
     - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*มาตรฐานหลักฐานที่ที่นั่งตรวจสอบใช้กับคำกล่าวผู้บันทึกและฝ่าย*);
-    - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) (*สันนิษฐานความตรงไปตรงมา ไม่ใช่ความถูกต้อง*);
+    - [Good Faith](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*สันนิษฐานความตรงไปตรงมา ไม่ใช่ความถูกต้อง*);
   - **ข้อทักท้วง:**
-    - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) และ
+    - [Contestability](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) และ
     - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*ข้อทักท้วงบันทึกสถานะถูกลงและส่งต่อก่อนการยื่นใด ๆ*);
     - [Chapter Fifteen §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*ข้อพิพาทบันทึกสถานะเมื่อถึงเวที*);
   - **เวลาและสำเนา:**

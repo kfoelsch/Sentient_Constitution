@@ -13,7 +13,7 @@
 
 - Antecedente: [Capítulo Dezenove Contrato Constitucional, Legitimidade, Autorização e Custódia](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship).
 - Ler com:
-  - [Divulgação da base de supervisão pública](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
+  - [Divulgação da base de supervisão pública](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [Subnúcleo 4-B §6 Base Tipo O para sistemas e instituições das classes A/B/C](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions); e
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparência, participação e vias acessíveis de contestação e serviço*).
 

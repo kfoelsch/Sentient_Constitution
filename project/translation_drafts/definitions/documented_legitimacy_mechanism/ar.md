@@ -1,6 +1,6 @@
 # Def.I-I6 - ar
 
-<!-- AI-assisted draft, unreviewed. Source: definitions/corpus_and_authority.md, definition SHA-256 cb47df3d772977779dd8d8ea4dc1d1e878e76e4debcf3727a5522f61a2a77e63. -->
+<!-- AI-assisted draft, unreviewed. Source: definitions/corpus_and_authority.md, definition SHA-256 964804ae81f6668dde296f8cbb16be30574abbb8c136558f8a7496980943362a. -->
 
 <a id="documented-legitimacy-mechanism"></a>
 
@@ -19,10 +19,10 @@
   - [المادة X-B: المشاركة في الحوكمة واستحقاق التصويت](../../../../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)؛
   - [المادة XIV-A: مشاركة أصحاب المصلحة في النظام وتمثيلهم](../../../../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation).
 - يُقرأ مع:
-  - [طبقة العقد الدستوري](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer)،
-  - [الاختيار الدستوري التأسيسي](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)،
-  - [الحوكمة](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance)،
-  - [قابلية الاعتراض](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - [طبقة العقد الدستوري](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer)،
+  - [الاختيار الدستوري التأسيسي](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)،
+  - [الحوكمة](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance)،
+  - [قابلية الاعتراض](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 - الطبقة: **طبقة العقد الدستوري (CCL)**. وهي متميزة عن **مشاركة أصحاب المصلحة في النظام (SSP)** داخل الأنظمة المفوضة بالفعل.
 
 </details>
@@ -44,27 +44,27 @@
     - **ليس دفاعًا:** لا يخول أي مما يلي أحدًا أن يحكم:
       - الصمت أو مجرد استخدام نظام أو الحضور في السوق أو التوافق التسويقي؛ أو
       - العرف غير المكتوب أو القاعدة غير المنشورة.
-  - **خارج النطاق:** القرارات العادية لأصحاب المصلحة داخل أنظمة مفوضة بالفعل، التي تتبع [وزن أصحاب المصلحة](../../../../z_subcore_definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) بموجب المادة X-C (دور أصحاب المصلحة وحقوق المشاركة) والمادة XIV (مشاركة أصحاب المصلحة في النظام وتمثيلهم والإجراءات الواجبة).
+  - **خارج النطاق:** القرارات العادية لأصحاب المصلحة داخل أنظمة مفوضة بالفعل، التي تتبع [وزن أصحاب المصلحة](../../../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) بموجب المادة X-C (دور أصحاب المصلحة وحقوق المشاركة) والمادة XIV (مشاركة أصحاب المصلحة في النظام وتمثيلهم والإجراءات الواجبة).
 <a id="documented-legitimacy-mechanism-a"></a>
 - **كيفية القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — هل تجعل بنى المكافآت وقوة السوق وواجب الإجابة الالتزامات فعلية؟ يُستخدم هنا لسؤال ما إذا كان ادعاء الحكم يرجع إلى قاعدة منشورة قابلة للتدقيق يستطيع المحكومون فحصها والطعن فيها، لا إلى الحجم أو الشعبية أو السيطرة.
+  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — هل تجعل بنى المكافآت وقوة السوق وواجب الإجابة الالتزامات فعلية؟ يُستخدم هنا لسؤال ما إذا كان ادعاء الحكم يرجع إلى قاعدة منشورة قابلة للتدقيق يستطيع المحكومون فحصها والطعن فيها، لا إلى الحجم أو الشعبية أو السيطرة.
 
     **التقييم الأساسي:**
     - **هل توجد آلية صالحة؟**
       - تحقق من وجود آلية اختيرت عمدًا ونشرت حيث يستطيع المتأثرون العثور عليها.
       - تحقق من انتمائها إلى فئة معترف بها في [الفصل التاسع عشر §3.1 فئات الآليات وقابلية التدقيق والتعددية](../../../../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism)، أو كونها هجينة تجتاز شروط الشرعية في المادة XIV-A (مشاركة أصحاب المصلحة في النظام وتمثيلهم).
     - **هل يمكن تدقيقها والطعن فيها؟**
-      - تحقق من قابلية التدقيق: تبين السجلات مدى السلطة وتكرار تجديدها أو إعادة تفويضها والحدود الجوهرية للسلطة المفوضة، بما يتناسب مع تصنيف النظام و[الأثر الجوهري](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact).
-      - تحقق من وجود طرق طعن [قابلة للاعتراض](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) عندما يُنازع في التفويض أو ينحرف أو يُستحوذ عليه، ومن مسار للخلافة السلمية أو إعادة التفويض حيثما أمكن.
+      - تحقق من قابلية التدقيق: تبين السجلات مدى السلطة وتكرار تجديدها أو إعادة تفويضها والحدود الجوهرية للسلطة المفوضة، بما يتناسب مع تصنيف النظام و[الأثر الجوهري](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact).
+      - تحقق من وجود طرق طعن [قابلة للاعتراض](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) عندما يُنازع في التفويض أو ينحرف أو يُستحوذ عليه، ومن مسار للخلافة السلمية أو إعادة التفويض حيثما أمكن.
     - **حالات خاصة:**
-      - عندما تقرر الآلية [الاختيار الدستوري التأسيسي](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)، تحقق من منح كل كائن واعٍ مؤهل صوتًا متساويًا وفق الحد الأدنى للمساواة السياسية ([الفصل التاسع عشر §6.1 الاستحقاق والأهلية](../../../../core_19.000_governance.md#61-entitlement-and-eligibility)).
+      - عندما تقرر الآلية [الاختيار الدستوري التأسيسي](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)، تحقق من منح كل كائن واعٍ مؤهل صوتًا متساويًا وفق الحد الأدنى للمساواة السياسية ([الفصل التاسع عشر §6.1 الاستحقاق والأهلية](../../../../core_19.000_governance.md#61-entitlement-and-eligibility)).
       - عند استخدام القرعة، طبّق الحد الأدنى لنزاهة القرعة في الفصل التاسع عشر §3.1 (فئات الآليات وقابلية التدقيق والتعددية).
 <a id="documented-legitimacy-mechanism-c"></a>
 - **ما يجب أن يصمد**
   - **الإخفاق الأولي:** ادعاء سلطة الحكم أو ممارستها دون آلية شرعية موثقة، أو اعتبار الصمت أو الاستخدام أو الحضور السوقي أو العلامة التجارية آلية كهذه.
   - **الإخفاق الثانوي:** آلية لا يمكن تدقيقها أو الطعن فيها، بشروط غير منشورة أو بلا طرق اعتراض أو باستمرار سلطة لا يمكن مراجعتها حين كان تجديد التفويض ممكنًا.
   - **الإخفاق الثالث:**
-    - إدخال الترجيح بحسب الأثر في الآلية لتجاوز حد المساواة السياسية في [الاختيار الدستوري التأسيسي](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)؛ أو
+    - إدخال الترجيح بحسب الأثر في الآلية لتجاوز حد المساواة السياسية في [الاختيار الدستوري التأسيسي](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)؛ أو
     - استخدام القرعة أو المجالس أو غيرها من أشكال المشاركة كمسرح للشرعية بينما تتحكم سلطة ذات مصلحة في جدول الأعمال أو الأدلة أو التيسير أو الرد.
 
 ---

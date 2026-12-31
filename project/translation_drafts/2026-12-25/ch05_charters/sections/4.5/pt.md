@@ -10,7 +10,7 @@
 O quarto limite se aplica a um ato nomeado, não à formação de uma Parte Operadora:
 
 - **Não é uma barreira à Parte Operadora:** a verificação de formação em [§7 Verificação de formação: posição e autenticidade de titulares de cargos](#7-formation-check-office-holder-standing-and-authenticity) não aplica esse limite.
-- **O que é:** uma [Autorização de Competência](definitions/standing.md#defa33-competency-clearance) que um adotante pode exigir, nos termos do **Artigo XIII-D** (*Licenças e autorizações profissionais*), antes de um ato nomeado ser realizado para terceiros, com base em uma conclusão publicada de risco por um fórum técnico.
+- **O que é:** uma [Autorização de Competência](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance) que um adotante pode exigir, nos termos do **Artigo XIII-D** (*Licenças e autorizações profissionais*), antes de um ato nomeado ser realizado para terceiros, com base em uma conclusão publicada de risco por um fórum técnico.
   - **Licença profissional:** exigida para atos que, se realizados mal, arriscam dano grave ou irreversível.
   - **Autorização profissional:** exigida para atos que, se realizados mal, arriscam dano real, porém menor.
 - **A que se aplica:** à realização do ato. Nunca impede que uma Parte Operadora se forme, publique sua Carta do Sistema ou Carta Institucional, ou opere.

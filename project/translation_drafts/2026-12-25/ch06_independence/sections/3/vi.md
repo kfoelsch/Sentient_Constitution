@@ -78,10 +78,10 @@ Các mũi tên chấm bên trong ô vị trí thể hiện vòng đời hồ sơ
 
 Mọi hành vi có hiệu lực ràng buộc trọng yếu đều có bốn vị trí khác nhau về chức năng. Chương Ba cung cấp ý nghĩa chuẩn tắc của các vị trí; mục này quy định cách phân công và các quy tắc không tương thích xuyên quy trình:
 
-1. **[Vị trí Khởi xướng](definitions/governance_architecture.md#defa-s32-initiating-seat)** — yêu cầu, đề xuất, vận hành, đưa ra yêu sách hoặc bằng cách khác bắt đầu hành vi.
-2. **[Vị trí Xác minh hoặc Cho phép](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — đối chiếu chứng cứ và thẩm quyền với tiêu chuẩn áp dụng, rồi xác minh, cho phép, từ chối hoặc đặt điều kiện cho hành vi.
-3. **[Vị trí Ghi Hồ sơ](definitions/governance_architecture.md#defa-s37-record-seat)** — ghi, lập phiên bản, lưu giữ, bảo quản và công bố [Hồ sơ Hành vi](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) về điều mà Vị trí Xác minh hoặc Cho phép đã xác định.
-4. **[Vị trí Khiếu nại](definitions/governance_architecture.md#defa-s31-contest-seat)** — nhận và xem xét khiếu nại, ra lệnh sửa chữa hoặc giới hạn khi được cho phép, và định tuyến vấn đề nằm ngoài thẩm quyền của mình.
+1. **[Vị trí Khởi xướng](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — yêu cầu, đề xuất, vận hành, đưa ra yêu sách hoặc bằng cách khác bắt đầu hành vi.
+2. **[Vị trí Xác minh hoặc Cho phép](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — đối chiếu chứng cứ và thẩm quyền với tiêu chuẩn áp dụng, rồi xác minh, cho phép, từ chối hoặc đặt điều kiện cho hành vi.
+3. **[Vị trí Ghi Hồ sơ](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — ghi, lập phiên bản, lưu giữ, bảo quản và công bố [Hồ sơ Hành vi](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) về điều mà Vị trí Xác minh hoặc Cho phép đã xác định.
+4. **[Vị trí Khiếu nại](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — nhận và xem xét khiếu nại, ra lệnh sửa chữa hoặc giới hạn khi được cho phép, và định tuyến vấn đề nằm ngoài thẩm quyền của mình.
 
 Các vị trí này áp dụng như nhau cho quản trị viên con người và AI. Nếu một hệ thống thực hiện hành vi, phê duyệt hành vi đó, rồi dùng nhật ký của chính nó làm bằng chứng, hệ thống đang cùng lúc nắm các vị trí khởi xướng, xác minh và ghi hồ sơ. Tự động hóa quy trình không làm cho việc kiểm tra trở nên độc lập.
 

@@ -16,8 +16,8 @@ Hệ thống không bao giờ công nhận đóng góp dạy rằng nỗ lực k
 
 - Lời nói đầu
   - [Bộ bốn hiến pháp](core_00.000_preamble.md#constitutional-tetrad): các thành tố chương này thể hiện
-    - [Tham gia](definitions/apex_participation_leg.md#participation): các thực thể có cảm nhận đóng góp thấy công việc tốt của mình được ghi nhận;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): đóng góp chỉ được ghi nhận khi đã xác minh;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): các thực thể có cảm nhận đóng góp thấy công việc tốt của mình được ghi nhận;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): đóng góp chỉ được ghi nhận khi đã xác minh;
   - [Hai mục tiêu hiến pháp](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà chương này phục vụ
     - [Phát triển hưng thịnh](core_00.000_preamble.md#flourishing): công việc tốt được khuyến khích mà không thể mua sự xóa bỏ tổn hại trước đây;
     - [Tính liên tục](core_00.000_preamble.md#continuity): khen thưởng đóng góp đã xác minh xây dựng các hệ thống chung mà mọi người dựa vào;

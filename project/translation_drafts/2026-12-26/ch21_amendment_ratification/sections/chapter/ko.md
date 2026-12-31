@@ -34,8 +34,8 @@
   - [제19장](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) 집단적 변경의 정당성 맥락.
 - 하위 절: [§§ 3–12](#3-amendment-procedure-requirements) 개정 절차, 절차 및 문서관리 유효성 심사(절차 심사 2~4), 비준.
 - 하위 연계:
-  - 채택 문서와 판본 관리는 제3장의 [*코퍼스*](definitions/corpus_and_authority.md#defi13-corpus) 정의와 연결된다.
-  - [문헌집과 권한 체계](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)은 관련 권한군을 정의한다(Def.I1).
+  - 채택 문서와 판본 관리는 제3장의 [*코퍼스*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) 정의와 연결된다.
+  - [문헌집과 권한 체계](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack)은 관련 권한군을 정의한다(Def.I1).
   - 무효 시정은 소관 이행 계층과 연계된다.
 - 함께 읽기: [서브코어 3-A부터 3-C](subcore_03.010_definition_structure.md) 절차 심사 2와 제3절의 공개, 입증 부담 및 추적성 요건.
 </details>

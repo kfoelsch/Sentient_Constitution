@@ -27,9 +27,9 @@ Satu bagian yang dapat disesuaikan pengadopsi ialah [§7.2 Pemungutan Kedua sete
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dimuat berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): pelanggaran berat dapat menahan suara mendasar sampai restitusi dilakukan;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): setiap pembatasan suara bersifat individual dan dapat ditinjau;
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): setiap makhluk berperasaan yang tinggal memilih dengan bobot sama atas pertanyaan mendasar;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): pelanggaran berat dapat menahan suara mendasar sampai restitusi dilakukan;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): setiap pembatasan suara bersifat individual dan dapat ditinjau;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): setiap makhluk berperasaan yang tinggal memilih dengan bobot sama atas pertanyaan mendasar;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): makhluk berperasaan benar-benar bersuara dalam aturan hidupnya;
     - [Kesinambungan](core_00.000_preamble.md#continuity): pemilih tidak dapat dibentuk ulang untuk mengukuhkan penguasa;

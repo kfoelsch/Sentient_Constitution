@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">出典</span></strong></summary>
 
 - 上流：[第XXXIII条](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（*採用移行の統治、継続性、基準の再設定*）。
-- 併読：[採用移行](definitions/adoption_and_transition.md#defc-i2-adoption-transition)。
+- 併読：[採用移行](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition)。
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 作業5：新機関とシステムを初日から整合させる](#8-push-5-align-new-institutions-and-systems-from-day-one)：新しい機関とシステムを最初から整合させる；
 - **作業の誠実性を保つもの：**
   - [§9 横断的能力、労働力、市民の準備](#9-cross-cutting-capability-workforce-and-civic-readiness)：提供義務を執行可能とする前に必要な訓練、読み書き、実用性の最低基準；
-  - [§10 検証済みの段階判断、退避手順、定常状態への引継ぎ](#10-verified-gates-off-ramps-and-steady-state-handoff)：五つの作業が検証済みの段階判断を支え、停滞時に退避手順を起動し、[採用憲章](definitions/adoption_and_transition.md#defc-i1-adoption-charter)に引き継がれる方法；
+  - [§10 検証済みの段階判断、退避手順、定常状態への引継ぎ](#10-verified-gates-off-ramps-and-steady-state-handoff)：五つの作業が検証済みの段階判断を支え、停滞時に退避手順を起動し、[採用憲章](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)に引き継がれる方法；
   - [§11 権利最低基準達成台帳](#11-rights-floor-attainment-ledger)：各達成台帳の規則。測定内容、検証方法、領域が失敗となる時点、公表方法を含む；および
   - [§12 執行準備と暫定保護](#12-enforcement-readiness-and-interim-protection)：権利の最低基準を執行可能と宣言する方法と、それまで有感覚主体を守るもの。

@@ -16,8 +16,8 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই অধ্যায় যে ভিত্তিগুলো বহন করে:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রয়োজনীয় কাজ বা বিরত থাকা বাস্তবে ঘটলেই আদেশ বাস্তবায়িত বলে গণ্য হয়;
-    - [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness): আদেশকৃত প্রতিকার অনির্দিষ্ট বিলম্ব ছাড়াই দেওয়া হয়;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রয়োজনীয় কাজ বা বিরত থাকা বাস্তবে ঘটলেই আদেশ বাস্তবায়িত বলে গণ্য হয়;
+    - [সময়ানুবর্তিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness): আদেশকৃত প্রতিকার অনির্দিষ্ট বিলম্ব ছাড়াই দেওয়া হয়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই অধ্যায় উভয় লক্ষ্য পূরণে কাজ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সংবেদনশীল সত্তারা তাদের প্রাপ্য প্রতিকার পায়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): ক্ষতি করে লাভ হওয়া বন্ধ হয়, ফলে যৌথ ব্যবস্থা সুরক্ষিত থাকে;

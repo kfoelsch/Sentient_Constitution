@@ -16,7 +16,7 @@ Cette sous-section met en œuvre sans restreindre [Sous-noyau 10-B §7 Garde du 
 
 **Quand il agit et ce qu’il prend :**
 - **Lacune de la Charte :** Dès sa consignation, pour les Registres d’opérateur concernés, il inscrit et garde chaque version autorisée par une autorité d’ouverture d’un Registre qu’il détient. Chaque Registre reste entier auprès d’un gardien.
-  - Le jour où un forum, registraire ou Autorité de secours reçoit l’avis, tout Registre d’opérateur détenu dans la [Ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line) de la Partie passe à cet organisme avec sa piste d’audit complète. Ces bureaux sont déjà exclus de tout Registre d’opérateur.
+  - Le jour où un forum, registraire ou Autorité de secours reçoit l’avis, tout Registre d’opérateur détenu dans la [Ligne de contrôle matériel](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) de la Partie passe à cet organisme avec sa piste d’audit complète. Ces bureaux sont déjà exclus de tout Registre d’opérateur.
   - En attendant le transfert, ce bureau n’a qu’un accès en lecture, n’inscrit aucune version et donne aussitôt une copie complète avec toute la piste.
   - Un gardien hors ligne conserve le Registre et inscrit durant la lacune chaque version autorisée par l’Autorité de secours ou un forum.
   - Si un forum constate que le gardien est dans la ligne, le Registre passe à cet organisme avec toute sa piste, comme pour un bureau interne.
@@ -27,7 +27,7 @@ Cette sous-section met en œuvre sans restreindre [Sous-noyau 10-B §7 Garde du 
 
 **Ce qu’il fait :**
 - Il consigne la demande et la transmet le jour de réception.
-- Il inscrit chaque version autorisée, la garde avec toute la piste selon [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) et publie la voie de contestation.
+- Il inscrit chaque version autorisée, la garde avec toute la piste selon [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) et publie la voie de contestation.
 - Il se nomme gardien au Registre avec le motif et la version en vigueur de la Charte.
 - Il consigne la contestation à réception, marque *en contestation*, avise le sujet et le demandeur et transmet au siège de contestation ou au forum superviseur selon [Sous-noyau 10-B §4.7 Limite du forum](subcore_10.020_standing_assessment.md#47-forum-boundary) si le siège est absent ou vacant.
 - Il rend la garde par transfert consigné à la fin du conflit ou de la lacune.

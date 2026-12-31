@@ -25,4 +25,4 @@
     - エネルギー、食料、住宅、主要材料、労働など必需品の費用動向。
     - 景気循環の現在位置と、景気後退の可能性、深さ、時期。
     - 自動化によって引き継がれる仕事を含む、仕事と雇用の変化。
-    - インフラの老朽化と更新を含む、[生産能力](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)の状態。
+    - インフラの老朽化と更新を含む、[生産能力](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)の状態。

@@ -23,8 +23,8 @@ Bu örnekler hiçbir sistemin kusursuzluğunu kanıtlamaz. Fikrin eski ve yaygı
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad) — Bu bölümün taşıdığı öğeler:
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): eylemin her adımından sorumlu bir koltuk vardır;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): bir taraf aynı eylemi başlatıp onaylayıp kaydedip yargılayamaz.
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): eylemin her adımından sorumlu bir koltuk vardır;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): bir taraf aynı eylemi başlatıp onaylayıp kaydedip yargılayamaz.
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims) — Bu bölümün hizmet ettiği iki amaç:
     - [Gelişim](core_00.000_preamble.md#flourishing): hatalar ve yalanlar duyarlı varlıklara zarar vermeden yakalanır;
     - [Süreklilik](core_00.000_preamble.md#continuity): ayrı görevler ele geçirmeyi ve yavaş çürümeyi zorlaştırır.

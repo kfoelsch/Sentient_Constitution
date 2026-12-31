@@ -14,17 +14,17 @@
 
 - 상위 근거: [제2장 §7 자유](core_02.000_values_principles.md#7-freedom-bounded-agency)와 [§7.1 제한의 규율](core_02.000_values_principles.md#71-limitation-discipline).
 - 하위 연계: **제VI-A조** (*존엄과 동등한 도덕적 지위*)의 존엄 최저선, **제VI-C조** (*차별 금지*), **제VII-A조** (*신체의 자기 소유권*), 합성·혼합 및 운영자 통제 창조에 관한 **제VIII-C조** (*파생, 인스턴스화 및 상위 시스템 관계*), 새로운 감응자가 존재한 뒤의 돌봄에 관한 **제VIII-F조** (*발달 중인 감응자, 최선의 이익 및 단계별 능력*).
-- 함께 읽을 항목: [가족, 돌봄, 재생산 자율성, 파생 및 인스턴스화](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (주제 그룹); 제3장의 *재생산 자율성*, *동의*, *강압과 조종*.
+- 함께 읽을 항목: [가족, 돌봄, 재생산 자율성, 파생 및 인스턴스화](definitions/subcore_03.participation_development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) (주제 그룹); 제3장의 *재생산 자율성*, *동의*, *강압과 조종*.
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [재생산 자율성](definitions/development_family_care.md#defp-s46-reproductive-autonomy) · [O](definitions/development_family_care.md#defp-s46-reproductive-autonomy) · [M](definitions/development_family_care.md#reproductive-autonomy-constitutional-a) · [A](definitions/development_family_care.md#reproductive-autonomy-constitutional-a) · [C](definitions/development_family_care.md#reproductive-autonomy-constitutional-c)
-- [동의](definitions/agency_consent_expression.md#defp-s12-consent) · [O](definitions/agency_consent_expression.md#defp-s12-consent) · [M](definitions/agency_consent_expression.md#consent-constitutional-a) · [A](definitions/agency_consent_expression.md#consent-constitutional-a) · [C](definitions/agency_consent_expression.md#consent-constitutional-c)
-- [필요성](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [비례성](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [재생산 자율성](definitions/subcore_03.participation_development_family_care.md#defp-s46-reproductive-autonomy) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s46-reproductive-autonomy) · [M](definitions/subcore_03.participation_development_family_care.md#reproductive-autonomy-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#reproductive-autonomy-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#reproductive-autonomy-constitutional-c)
+- [동의](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [M](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-c)
+- [필요성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [비례성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 

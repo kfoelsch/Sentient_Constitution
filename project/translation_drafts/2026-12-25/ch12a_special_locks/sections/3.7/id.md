@@ -25,7 +25,7 @@ Kunci wajib setelah pemicunya terpenuhi dan berlaku dengan syarat sama pada seti
 - **Jalur terbatas:**
   - wewenang perawatan, perwalian, penatalayanan, atau sistem induk atas makhluk berkembang atau bergantung menurut **Pasal VIII-A** (*Hubungan Keluarga dan Perawatan*), **Pasal VIII-E** (*Makhluk Turunan dan Hubungan Sistem Induk*), dan **Pasal VIII-F** (*Makhluk Berkembang, Kepentingan Terbaik, dan Kapabilitas Bertahap*);
   - peran dengan akses tanpa pengawasan kepada makhluk berkembang atau bergantung; dan
-  - memberi persetujuan atas nama makhluk baru menurut definisi Bab Tiga tentang [*Persetujuan Instansiasi*](definitions/development_family_care.md#defp-s43-instantiation-consent).
+  - memberi persetujuan atas nama makhluk baru menurut definisi Bab Tiga tentang [*Persetujuan Instansiasi*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent).
 - **Tidak dengan sendirinya membatasi:**
   - kontak diawasi yang dinilai aman dan demi kepentingan terbaik tanggungan oleh forum peninjau;
   - reproduksi tubuh yang tetap di bawah **Pasal VIII-B** (*Otonomi Reproduksi dan Garis Keturunan*), atau penciptaan makhluk lain yang hanya dapat dijangkau Kunci Penciptaan dalam [Bab Dua Belas §4.4.7 Kunci Kapasitas](core_12.000_violation_consequences.md#447-capacity-locks) berdasarkan catatan integrasinya sendiri; atau
@@ -34,7 +34,7 @@ Kunci wajib setelah pemicunya terpenuhi dan berlaku dengan syarat sama pada seti
 **Batas kunci:**
 
 - **Makhluk yang lahir atau diturunkan kemudian:** bila anak lahir dari subjek, atau makhluk diturunkan darinya selama kunci berlaku, kunci berlaku atas wewenang perawatan terhadap makhluk itu sejak awal.
-- **Pemisahan:** bila kunci memisahkan hubungan perawatan terlindungi, **Pasal VIII-G** (*Tidak Dipisahkan*) dan [Bab Dua Belas §4.1.5 Batas Pemisahan](core_12.000_violation_consequences.md#415-separation-limits) berlaku, dan definisi Bab Tiga tentang [*Standar Kepentingan Terbaik*](definitions/development_family_care.md#defp31-best-interest-standard) mengatur bagi tanggungan.
+- **Pemisahan:** bila kunci memisahkan hubungan perawatan terlindungi, **Pasal VIII-G** (*Tidak Dipisahkan*) dan [Bab Dua Belas §4.1.5 Batas Pemisahan](core_12.000_violation_consequences.md#415-separation-limits) berlaku, dan definisi Bab Tiga tentang [*Standar Kepentingan Terbaik*](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) mengatur bagi tanggungan.
 - **Batas tubuh dan pikiran:** [batas tubuh dan pikiran](core_12.000_violation_consequences.md#body-and-mind-limit) dalam Bab Dua Belas §4.4.7 Kunci Kapasitas berlaku pada kunci ini.
 
 **Risiko dan kepentingan terlindungi:**
@@ -49,5 +49,5 @@ Kunci wajib setelah pemicunya terpenuhi dan berlaku dengan syarat sama pada seti
   - koreksi yang ditawarkan dengan syarat adil telah selesai dan diverifikasi independen;
   - peninjau independen menemukan bahwa wewenang yang dipulihkan aman dan demi kepentingan terbaik setiap tanggungan terkait; dan
   - pemulihan berlangsung bertahap, dimulai dengan kontak diawasi.
-- **Jalur peninjauan:** peninjauan independen oleh forum berwenang. Tanggungan memiliki wakil independen dan preferensinya sendiri didengar menurut definisi Bab Tiga tentang [*Kapabilitas Bertahap*](definitions/development_family_care.md#defp33-graduated-capability).
+- **Jalur peninjauan:** peninjauan independen oleh forum berwenang. Tanggungan memiliki wakil independen dan preferensinya sendiri didengar menurut definisi Bab Tiga tentang [*Kapabilitas Bertahap*](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability).
 - **Titik penilaian ulang:** pada interval yang tercatat dalam catatan integrasi dan berdasarkan bukti baru terverifikasi. Waktu saja tidak mencabut kunci.

@@ -25,9 +25,9 @@
 
 - 序言：
   - [宪制四要素](core_00.000_preamble.md#constitutional-tetrad)：本文件承载的要素：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：每项具有约束力的选择均留下可核查的结果记录；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：结果开放供独立核验；
-    - [参与](definitions/apex_participation_leg.md#participation)：作出具有约束力的选择前听取受影响者意见；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：每项具有约束力的选择均留下可核查的结果记录；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：结果开放供独立核验；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：作出具有约束力的选择前听取受影响者意见；
   - [两项宪制目标](core_00.000_preamble.md#two-constitutional-aims)：本文件服务于两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：感知主体对约束自身的选择拥有公平的发言权；
     - [连续性](core_00.000_preamble.md#continuity)：争议通过各方均可信任的程序解决；

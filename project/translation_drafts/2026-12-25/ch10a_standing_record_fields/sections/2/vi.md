@@ -25,9 +25,9 @@ Hồ sơ Địa vị di chuyển giữa các bên áp dụng, diễn đàn và h
 
 - Lời mở đầu:
   - [Bộ Tứ Hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành tố tệp này bao quát:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mỗi Hồ sơ Địa vị nêu người xác minh và lưu giữ, và không ai giữ hồ sơ của chính mình;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): mỗi Hồ sơ liệt kê tài liệu giúp rà soát và cách phản đối;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): công việc không lương và không chính thức có thể được công nhận không cần nhóm, Hiến chương Hệ thống hay Thể chế hoặc thể chế chính thức;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mỗi Hồ sơ Địa vị nêu người xác minh và lưu giữ, và không ai giữ hồ sơ của chính mình;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): mỗi Hồ sơ liệt kê tài liệu giúp rà soát và cách phản đối;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): công việc không lương và không chính thức có thể được công nhận không cần nhóm, Hiến chương Hệ thống hay Thể chế hoặc thể chế chính thức;
   - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà tệp này phục vụ:
     - [Phồn vinh](core_00.000_preamble.md#flourishing): chăm sóc, giảng dạy, sửa chữa và tương trợ được công nhận theo tiêu chuẩn bình đẳng;
     - [Tính liên tục](core_00.000_preamble.md#continuity): trợ giúp và tổn hại sinh thái, hạ tầng được nêu trong các loại sự kiện;

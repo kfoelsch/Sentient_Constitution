@@ -31,7 +31,7 @@
     - Forum menamai izin bila temuan menunjukkan kerugian nyata tetapi lebih ringan, seperti luka bakar kimia atau infeksi dalam kosmetologi atau penyakit bawaan makanan dalam penanganan pangan.
 - **Pengujian dan peninjauan:**
   - **Uji Beban yang Dapat Dihindari (tidak ada langkah lebih ringan yang melindungi):**
-    - Lisensi atau izin adalah biaya kepatuhan bagi makhluk yang harus memperolehnya, sehingga hanya berlaku jika bukan [Beban yang Dapat Dihindari](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
+    - Lisensi atau izin adalah biaya kepatuhan bagi makhluk yang harus memperolehnya, sehingga hanya berlaku jika bukan [Beban yang Dapat Dihindari](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
     - Badan pengadopsi menunjukkan, berdasarkan temuan Kantor Risiko Publik, bahwa syarat perlu dan proporsional terhadap kerugian, sebab pengungkapan, pendaftaran, gelar terlindungi, kewajiban pihak pengoperasi yang menaungi atau mempekerjakan, dan pengawasan pelajar tidak melindungi mereka yang berisiko.
     - Uji diterapkan pada tiap tindakan terdaftar dan tiap tingkat praktik.
     - Semakin kecil kerugian dalam temuan, semakin mungkin langkah ringan mencukupi.
@@ -72,7 +72,7 @@
     - Pelajar dapat bertindak di bawah pengawas pemegang lisensi atau izin.
     - Tindakan darurat atau tindakan saat pemegang lisensi atau izin tak dapat dijangkau tepat waktu tidak dilarang.
   - **Waktu dan pembaruan:**
-    - Keputusan mengikuti batas waktu [Pasal XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Penyelesaian Tepat Waktu dan Batas Antipenundaan*), dan biaya serta tunggu tak boleh menjadi penghalang ([Beban yang Dapat Dihindari](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+    - Keputusan mengikuti batas waktu [Pasal XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Penyelesaian Tepat Waktu dan Batas Antipenundaan*), dan biaya serta tunggu tak boleh menjadi penghalang ([Beban yang Dapat Dihindari](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
     - Pada tiap peninjauan syarat berlanjut hanya bila kantor memperbarui temuan dan Beban yang Dapat Dihindari dibuktikan kembali. Tinjauan terlewat dieskalasikan dan tidak mengakhirinya. Hasil peninjauan diterbitkan.
 
 **Pengamanan:**

@@ -23,7 +23,7 @@
 
 - 엄격 심사,
 - 실질적으로 필요한 경우 잠정 정지,
-- [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation) 및
+- [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) 및
 - 시정 공표.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

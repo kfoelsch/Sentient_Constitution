@@ -34,28 +34,28 @@
 - தலைப்பு வழிநடத்தல் (உடன் வாசித்தல் கட்டாயம்): [பன்னிரண்டாம் அத்தியாயம் §4.5 சிறப்புப் பூட்டுகள்](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*அதே உண்மைத் தொகுதிக்கான கேள்வி 3 கட்டுப்பட்ட பாதைப் பூட்டு வழிநடத்தல் — பொது பூட்டுகள்; மன்ற ஒருமைப்பாட்டுத் தூண்டுதலில் மட்டும் மன்றச் சேவை*); [துணைமையம் 10-F §4.4 செயலாக்க வரிசை](subcore_10.060_standing_integration.md#44-processing-order) (S10-F §4.4) (*அரசியலமைப்பு எதிர்ப்பு முறைகேடு மறுஆய்வு நுழைவாயில்*).
 - இவற்றுடன் படிக்கவும்:
   - **பொறுப்பேற்பும் எதிர்ப்பும்:**
-    - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability),
-    - [எதிர்ப்புத் திறன்](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [தடை](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [எதிர்ப்புத் திறன்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [தடை](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **கைப்பற்றலும் தணிக்கையும்:**
-    - [தீர்வுப் பாதைகளைக் கைப்பற்றல்](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [தணிக்கைத் திறன்](definitions/transparency_and_audit.md#defo11-auditability),
+    - [தீர்வுப் பாதைகளைக் கைப்பற்றல்](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [தணிக்கைத் திறன்](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **சான்றும் காலத்தன்மையும்:**
-    - [ஆதாரப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation), மற்றும்
-    - [உரியகாலத் தீர்வு](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [ஆதாரப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), மற்றும்
+    - [உரியகாலத் தீர்வு](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [தடை](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [எதிர்ப்புத் திறன்](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [தீர்வுப் பாதைகளைக் கைப்பற்றல்](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [தணிக்கைத் திறன்](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [ஆதாரப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [உரியகாலத் தீர்வு](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [தடை](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [எதிர்ப்புத் திறன்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [தீர்வுப் பாதைகளைக் கைப்பற்றல்](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [தணிக்கைத் திறன்](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [ஆதாரப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [உரியகாலத் தீர்வு](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *எளிய சொற்களில், பொறுப்பேற்பை உண்மையாக்கும் சான்று, சரிபார்ப்பு, மன்றங்கள், நிலைப்பாட்டுப் பதிவுகள், நிவாரணக் காலங்கள் அல்லது எதிர்ப்புப் பாதைகளைத் தாக்குவது ஏழாவது வகைப்பாட்டு அளவுகோல் அல்ல. சரிபார்க்கப்பட்ட விளைவு ஏற்கெனவே மேலிடத்தில் இருந்தால் அதே ஆறு சோதனைகள் நடைபெறும். அவ்விடங்களுக்குக் கீழான சாதாரணத் தடை வழக்கமான நிலைப்பாட்டு நடைமுறையிலேயே இருக்கும்.*
 
-**பொறுப்பேற்பைத் தடுத்தல்** தனி ACMD அளவுகோல் அல்ல. சான்றின் ஒருமைப்பாடு, சரிபார்ப்பு, மன்ற நடைமுறை, நிலைப்பாட்டுப் பதிவுகள், நிவாரணக் காலங்கள் அல்லது எதிர்ப்பு மற்றும் ஈட்டுப் பாதைகள் ஆகிய பொறுப்பேற்புக் கருவிகளைச் செயலிழக்கச் செய்யும் சரிபார்க்கப்பட்ட **நடத்தையை** இது குறிக்கிறது. பெரும்பாலும் கட்டமைப்பு நிலையைக் குறிக்கும் [தீர்வுப் பாதைகளைக் கைப்பற்றல்](definitions/capture_and_resistance.md#capture-of-resolution-pathways) என்பதிலிருந்து இதை வேறுபடுத்துக. அந்தச் செயலிழப்பை உருவாக்கும், பேணும் அல்லது பயன்படுத்தும் நடத்தையை இப்பிரிவு மதிப்பிடுகிறது.
+**பொறுப்பேற்பைத் தடுத்தல்** தனி ACMD அளவுகோல் அல்ல. சான்றின் ஒருமைப்பாடு, சரிபார்ப்பு, மன்ற நடைமுறை, நிலைப்பாட்டுப் பதிவுகள், நிவாரணக் காலங்கள் அல்லது எதிர்ப்பு மற்றும் ஈட்டுப் பாதைகள் ஆகிய பொறுப்பேற்புக் கருவிகளைச் செயலிழக்கச் செய்யும் சரிபார்க்கப்பட்ட **நடத்தையை** இது குறிக்கிறது. பெரும்பாலும் கட்டமைப்பு நிலையைக் குறிக்கும் [தீர்வுப் பாதைகளைக் கைப்பற்றல்](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) என்பதிலிருந்து இதை வேறுபடுத்துக. அந்தச் செயலிழப்பை உருவாக்கும், பேணும் அல்லது பயன்படுத்தும் நடத்தையை இப்பிரிவு மதிப்பிடுகிறது.
 
 **மௌனம் தடையல்ல:** [**உறுப்பு XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*மௌன உரிமை*) கீழ் உணர்வுள்ள உயிர் மௌன உரிமையைப் பயன்படுத்துவது ஒருபோதும் பொறுப்பேற்புத் தடை அல்ல. பதிவுகளையும் சான்றுகளையும் அழித்தல், மறைத்தல் அல்லது பொய்யாக்குதல் தடையாகும்.
 

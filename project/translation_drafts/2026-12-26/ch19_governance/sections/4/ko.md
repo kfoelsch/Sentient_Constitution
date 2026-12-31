@@ -13,8 +13,8 @@
 - 상위:
   - [§3](#3-authorization-and-legitimacy-of-governing-authority)의 권한 부여 전제.
   - [제3장](core_03.000_definitions_home.md#chapter-three-foundational-definitions)(3.000)의 정의 관점에서
-  - [인식적 무결성](definitions/truth_and_publication.md#defo21-epistemic-integrity),
-  - [중대성](definitions/materiality_and_scrutiny.md#defo-s16-materiality) 및 연방 맥락의 관련 정의.
+  - [인식적 무결성](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
+  - [중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) 및 연방 맥락의 관련 정의.
 - 하위 연계: 정당성의 충분성은 [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate)와 연결되며 관찰 가능한 무결성은 해당하는 경우 [하위 코어 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)(S10-B)의 **축 I / II** 평가에 반영된다.
 - 함께 읽기: 결과, 관찰 가능성 및 위에서 언급한 검증 요건에 대한 [하위 코어 3-A~3-C](subcore_03.010_definition_structure.md) 정의의 추적 가능성.
 </details>

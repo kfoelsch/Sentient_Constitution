@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*минимальное содержание; статус пересмотра*);
     - [§6.4](#64-versioning) (*версии*);
   - **Доказательства:**
-    - [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*цепочка хранения доказательств*).
+    - [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*цепочка хранения доказательств*).
 - Компоненты Тетрады: **подотчетность** (за каждую запись отвечает названный участник); **надзор** (никто не проверяет собственное утверждение). Основные цели: **Процветание** и **Непрерывность**.
 - Читать вместе с:
   - **Доказательства и добросовестность:**
     - [Подкорпус 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*стандарт доказательств для заявлений регистратора и сторон*);
-    - [Добросовестность](definitions/truth_and_publication.md#defa-i4-good-faith) (*презумпция искренности, не точности*);
+    - [Добросовестность](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*презумпция искренности, не точности*);
   - **Оспаривание:**
-    - [Оспоримость](definitions/accountability_and_redress.md#defa-s17-contestability) and
+    - [Оспоримость](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) and
     - [Статья XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*оспаривание Реестра записывается и направляется до подачи дела*);
     - [Глава Пятнадцать §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*оспаривания Реестров после поступления на форум*);
   - **Сроки и копии:**

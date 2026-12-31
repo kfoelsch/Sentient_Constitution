@@ -14,6 +14,6 @@ Los términos completos figuran en [Subnúcleo 12-A — §3.2 Bloqueo de posici�
 
 - **Desencadenante:** hallazgo verificado de que el sujeto corrompió, capturó, coaccionó, manipuló o abusó materialmente de una vía de participación de partes interesadas.
 - **Qué cierra:** votos ponderados por interés, elección vinculante, autoridad de representación y vías comparables en el sistema, institución o ámbito decisorio delimitado afectados.
-- **Qué deja abierto:** condición de [Parte interesada](definitions/collective_choice_and_association.md#defp-s61-stakeholder), vía de votación de gobernanza y Elección Constitucional Fundacional, mínimos del Piso de Derechos, acceso crítico para sobrevivir y vías obligatorias de auditoría, impugnación y reparación.
+- **Qué deja abierto:** condición de [Parte interesada](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder), vía de votación de gobernanza y Elección Constitucional Fundacional, mínimos del Piso de Derechos, acceso crítico para sobrevivir y vías obligatorias de auditoría, impugnación y reparación.
 - **Cómo se levanta:** solo por hallazgo independiente de restauración, fuera de la vía capturada, de reducción material del riesgo de recurrencia. Contribución previa, reputación, tamaño del interés, indispensabilidad o disculpa no bastan por sí solos.
 - **Sin sustitución:** no sustituye un bloqueo de votación de gobernanza ni este lo sustituye.

@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">موضع النص (غير إجرائي): بنية الملف وقواعد القراءة</span></strong></summary>
 
-> هذا الملف **جزء من دستور الكائنات الواعية**: ملف [متن فرعي](definitions/corpus_and_authority.md#subcore) ملحق بـ[الفصل العشرون: عدم التراجع وصحة التعديل الموضوعية](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)، وله قوة الفصل نفسها، ولا يلزم إلا مع المتن الأساسي وبقية المتن الفرعي مقروءة كنص واحد. هو **المتن الفرعي 20-A**. أضيف في 2026-11-23 ويحوي تفاصيل كانت في الفصل العشرين §§3 و4 و6 و7.
+> هذا الملف **جزء من دستور الكائنات الواعية**: ملف [متن فرعي](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) ملحق بـ[الفصل العشرون: عدم التراجع وصحة التعديل الموضوعية](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)، وله قوة الفصل نفسها، ولا يلزم إلا مع المتن الأساسي وبقية المتن الفرعي مقروءة كنص واحد. هو **المتن الفرعي 20-A**. أضيف في 2026-11-23 ويحوي تفاصيل كانت في الفصل العشرين §§3 و4 و6 و7.
 >
 > **في المنبع:** [الفصل العشرون](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)، وفيه الحد الأدنى لعدم التراجع والاختبار الموضوعي 1 وبند منع التحايل كاملة، وسطر لكل قاعدة هنا.
 > **في المصب:** [الفصل الحادي والعشرون: الاختبارات الإجرائية 2 إلى 4 والأثر المؤقت والتعامل مع التغيير الباطل](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity).

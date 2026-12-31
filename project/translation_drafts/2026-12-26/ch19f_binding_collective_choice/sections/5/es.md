@@ -29,9 +29,9 @@
 
 La Carta del Sistema o Institucional rectora remite a las reglas de [§4 Decision-Resolution Requirements for Binding Stakeholder Choice](#4-decision-resolution-requirements-for-binding-stakeholder-choice) en vez de repetirlas:
 
-- **Lo que declara:** una [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) o [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) rectora declara su ámbito operativo.
+- **Lo que declara:** una [System Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) o [Institutional Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) rectora declara su ámbito operativo.
 - **Lo que señala:** donde se aplique el alcance de admisión Def.P2, debe **remitir** a las reglas publicadas que satisfacen [§4 Decision-Resolution Requirements for Binding Stakeholder Choice](#4-decision-resolution-requirements-for-binding-stakeholder-choice) ([Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state), punto 8).
 - **Lo que permanece aquí:** la Carta no contiene la secuencia, modelo de ponderación ni registro de conflictos de derechos. Permanecen en este archivo y en las definiciones del Capítulo Tres que nombra.
-- **Campo de referencia:** [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) es exigido por el campo 9 de [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*Contenido, revisión y plantilla de formación de Cartas del Sistema e Institucionales*).
+- **Campo de referencia:** [Charter Pointer](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) es exigido por el campo 9 de [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*Contenido, revisión y plantilla de formación de Cartas del Sistema e Institucionales*).
 
 <a id="6-related-rules-elsewhere"></a>

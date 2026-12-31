@@ -32,7 +32,7 @@
       - ผ่านการตรวจการก่อตั้งหรือการรับรอง
   - ตอบโต้ผู้รายงานที่ได้รับการคุ้มครองหรือผู้ปฏิเสธคำสั่งผิดกฎหมายหรือขัดรัฐธรรมนูญไม่ว่าด้วยวิธีใด เมื่อรายงานหรือการปฏิเสธเกี่ยวกับสถาบันหรือกิจการนั้น
 - **การปิดกั้นและรางวัล:**
-  - ปิดกั้น ฝังเรื่อง หรือปฏิเสธรับรายงาน [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) ผ่านสถาบันหรือกิจการ รวมถึงรายงานคนในเรื่องการข้ามเส้น [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) หรือ
+  - ปิดกั้น ฝังเรื่อง หรือปฏิเสธรับรายงาน [Protected Reporting (Whistleblowing)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) ผ่านสถาบันหรือกิจการ รวมถึงรายงานคนในเรื่องการข้ามเส้น [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) หรือ
   - จงใจเก็บรางวัลที่ไม่สอดคล้องซึ่งได้รับผ่านสถาบันหรือกิจการหลังได้รับแจ้งตาม [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards)
 
 **สิ่งที่การระงับปิดกั้น**
@@ -47,7 +47,7 @@
 - **สิ่งที่การระงับนี้เพียงอย่างเดียวไม่จำกัด:**
   - **สถาบันอื่นและส่วนได้เสีย:**
     - ก่อตั้งหรือนำสถาบันหรือกิจการนอกช่องทางที่ถูกระงับ
-    - เข้าร่วม ทำงาน รับบริการ หรือเป็น [ผู้มีส่วนได้เสีย](definitions/collective_choice_and_association.md#defp-s61-stakeholder) ของสถาบันหรือกิจการใด รวมถึงแห่งนั้น ในบทบาทที่ไม่มีอำนาจปกครอง ควบคุม หรือเป็นเจ้าของ
+    - เข้าร่วม ทำงาน รับบริการ หรือเป็น [ผู้มีส่วนได้เสีย](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) ของสถาบันหรือกิจการใด รวมถึงแห่งนั้น ในบทบาทที่ไม่มีอำนาจปกครอง ควบคุม หรือเป็นเจ้าของ
   - **สถาบัน การถือครอง และขั้นต่ำ:**
     - การมีอยู่หรือดำเนินงานของสถาบันหรือกิจการเอง ซึ่งผู้มีอำนาจโดยชอบอีกคนอาจนำได้
     - การถือครองแบบไม่มีอำนาจควบคุม ลงคะแนน หรือเสนอความเห็นในการแต่งตั้ง แม้ยังเรียกเก็บการเยียวยาที่ค้างจากส่วนนี้ได้ หรือ

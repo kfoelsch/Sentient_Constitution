@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
-- المرجع السابق: [المادية الخاصة بالمجال](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [الفصل 5 §3 متى تلزم مواثيق النظام والمؤسسة](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- المرجع السابق: [المادية الخاصة بالمجال](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [الفصل 5 §3 متى تلزم مواثيق النظام والمؤسسة](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - يقرأ مع: [الفصل 6 §7 التدرج النسبي والاستضافة المشتركة](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -21,7 +21,7 @@
 
 *بعبارة واضحة: تدير المنشأة الصغيرة شؤونها بنفسها. ولا تحتاج إلى مقاعد دستورية إلا لفعل يتجاوز خطاً معيناً، وتُحسب السياسة التي تطبقها مراراً مرة واحدة.*
 
-تقرر المنشأة الصغيرة، التي يديرها كائن واع واحد أو بضعة كائنات واعية، شؤونها دون شغل مقاعد دستورية إلا إذا تجاوز الفعل خطاً وفق [المادية الخاصة بالمجال](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality):
+تقرر المنشأة الصغيرة، التي يديرها كائن واع واحد أو بضعة كائنات واعية، شؤونها دون شغل مقاعد دستورية إلا إذا تجاوز الفعل خطاً وفق [المادية الخاصة بالمجال](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality):
 
 - **قراراتها الخاصة:** لا تكون أفعالاً ملزمة مادياً حين لا تستطيع المنشأة تشكيل شروط السوق ويستطيع من يتعامل معها الانصراف:
   - ما تصنعه أو تبيعه؛

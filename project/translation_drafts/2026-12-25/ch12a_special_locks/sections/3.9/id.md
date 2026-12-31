@@ -14,7 +14,7 @@
 **Pemicu:** semua hal berikut harus benar:
 
 - temuan pelanggaran telah diverifikasi;
-- temuan menunjukkan satu atau lebih kegagalan berikut dalam menangani risiko bagi orang lain yang material menurut [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
+- temuan menunjukkan satu atau lebih kegagalan berikut dalam menangani risiko bagi orang lain yang material menurut [Materialitas Khusus Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
 - orang lain mengalami kerugian material atau ditempatkan dalam bahaya material akibat kegagalan itu; dan
 - temuan masih terbuka, kerugian belum diperbaiki secara berarti, atau masa kunci belum berakhir.
 
@@ -31,7 +31,7 @@ Kunci wajib setelah pemicunya terpenuhi dan berlaku dengan syarat sama pada seti
 
 **Yang ditutup kunci:**
 
-- **Pada skala:** risiko berada *pada skala* bila material bagi orang lain menurut [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) dan pembawanya Kelas C atau lebih tinggi, atau dapat menimbulkan [Kerugian Tak Terpulihkan](definitions/harm_and_proportionality.md#defa16-irreversible-harm) pada siapa pun.
+- **Pada skala:** risiko berada *pada skala* bila material bagi orang lain menurut [Materialitas Khusus Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) dan pembawanya Kelas C atau lebih tinggi, atau dapat menimbulkan [Kerugian Tak Terpulihkan](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) pada siapa pun.
 - **Jalur terbatas:**
   - **Posisi:** setiap jabatan, kursi, peran, kontrak, atau pengaturan di bidang apa pun yang memungkinkan subjek memutuskan, menyetujui, mengarahkan, menetapkan syarat, memberi nasihat, mengaudit, atau memengaruhi pengambilan atau pengelolaan risiko material pada skala bagi orang lain;
   - **Ekspansi:** memulai atau memperluas pengambilan risiko material pada skala di bidang mana pun melalui wewenang baru, pembentukan, kepemimpinan, kendali, atau kepemilikan Pihak Operasional yang melakukannya, atau melalui jangkauan, pengguna, otomasi, kecepatan, atau daya ungkit lebih besar;

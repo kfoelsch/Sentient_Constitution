@@ -15,7 +15,7 @@
 - Sonraki hükümler: Yönetime katılım ve statü şuralardadır
   - [X-B Maddesi: Yönetime Katılım ve Oy Hakkı](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [XXVIII Maddesi: Statü ve Katılım Durumu](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status); kurucu anayasal seçim ve paydaş mekanizması şuralardadır
-  - [Üçüncü Bölüm — Kurucu Anayasal Seçim](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) ve ilgili
+  - [Üçüncü Bölüm — Kurucu Anayasal Seçim](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) ve ilgili
   - [Üçüncü Bölüm](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) maddeleri, bağlayıcı metin yolları olarak;
   - **On Dördüncü Bölüm** (*Anayasaya Aykırı Davranış*), uygun **İhlal Ekseni 7, 8 veya 9. yuva** bulguları için **kesin anayasaya aykırı davranış tespiti (ACMD)** ve bu alt kısımdaki **anayasaya aykırı davranış — giderim ön koşulu** hükmüne bağlı adil usul güvenceleri.
 - Birlikte okuyun:

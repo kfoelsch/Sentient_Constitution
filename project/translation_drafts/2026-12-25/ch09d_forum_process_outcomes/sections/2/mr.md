@@ -26,10 +26,10 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलने सांभाळलेले आधारस्तंभ:
-    - [सहभाग](definitions/apex_participation_leg.md#participation): संस्थेमुळे प्रभावित संवेदनक्षम जीव चिंता मांडू शकतात आणि प्रमाणनाला आक्षेप घेऊ शकतात;
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): संस्थेच्या नियंत्रणाबाहेरील मंच निर्णय घेतो आणि त्याची कारणे संस्थात्मक प्रमाणन नोंदीत प्रकाशित होतात;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): संस्था स्वतःचा पुनरावलोकनकर्ता कधीही निवडत नाही;
-    - [वेळेचे पालन](definitions/apex_timeliness_leg.md#timeliness): पुनरावलोकन ठरलेल्या कालमर्यादेत पूर्ण होते;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): संस्थेमुळे प्रभावित संवेदनक्षम जीव चिंता मांडू शकतात आणि प्रमाणनाला आक्षेप घेऊ शकतात;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): संस्थेच्या नियंत्रणाबाहेरील मंच निर्णय घेतो आणि त्याची कारणे संस्थात्मक प्रमाणन नोंदीत प्रकाशित होतात;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): संस्था स्वतःचा पुनरावलोकनकर्ता कधीही निवडत नाही;
+    - [वेळेचे पालन](definitions/subcore_03.apex_timeliness_leg.md#timeliness): पुनरावलोकन ठरलेल्या कालमर्यादेत पूर्ण होते;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांना सेवा देते:
     - [भरभराट](core_00.000_preamble.md#flourishing): संवेदनक्षम जीव प्रमाणित संस्थेवर विश्वास ठेवू शकतात;
     - [सातत्य](core_00.000_preamble.md#continuity): स्वतंत्र पुनरावलोकन ताब्यात घेतलेल्या संस्थांकडे सामायिक सत्ता राहू देत नाही;

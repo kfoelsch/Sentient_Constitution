@@ -7,7 +7,7 @@
 
 ### Điều XXXII: Tiến hóa hiến pháp và chống cố thủ
 
-<strong><span style="color: #2563eb;">Định nghĩa:</span></strong>[Quản trị](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">Định nghĩa:</span></strong>[Quản trị](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *Nói đơn giản: **Điều XXXII** (*Tiến hóa hiến pháp và chống cố thủ*) đặt ra ngưỡng chống khóa chặt vĩnh viễn trong cách chúng ta tự quản trị. Các quy tắc về ai quyết định, hữu thể có tri giác tham gia thế nào, phiếu được tính trọng số ra sao và tiền được phân bổ thế nào phải liên tục chứng minh rằng chúng vẫn phục vụ Hiến pháp — không được đóng băng chỉ vì đã cũ, quen thuộc hoặc thuận tiện cho người đang nắm quyền. Khi chính Hiến pháp tiến hóa, thay đổi phải diễn ra công khai và nêu rõ lý do — không qua lối tắt khẩn cấp hoặc thủ thuật triển khai bị che giấu. Phải tăng tốc rà soát khi xuất hiện dấu hiệu chiếm đoạt, loại trừ hoặc thất bại.*
 

@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義（O · M · A · C）</span></strong></summary>
 
-- [監査可能性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [残虐行為](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [救済と是正](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [監査可能性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [残虐行為](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
+- [救済と是正](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
@@ -53,7 +53,7 @@
   - 是正
 
   重大な憲法違反が示された場合、秘密を救済の妨害に用いてはならない。
-- **残虐行為の可能性に関する義務的報告：**秘密、情報または安全保障作戦に関連して、[残虐行為](definitions/harm_and_proportionality.md#defa13-cruelty)、拷問または強制的虐待の可能性を目撃した、または信頼できる理由に基づき疑うすべての構成員、職員、請負業者、運用担当者、監督審査者は、作戦指揮系統の外にある独立監督機関または審理機関に、潜在的違反として直ちに報告しなければならない。機密指定または秘密命令は報告を差し控える理由にならず、報告する知覚存在は[保護された報告（内部告発）](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)により保護される。
+- **残虐行為の可能性に関する義務的報告：**秘密、情報または安全保障作戦に関連して、[残虐行為](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty)、拷問または強制的虐待の可能性を目撃した、または信頼できる理由に基づき疑うすべての構成員、職員、請負業者、運用担当者、監督審査者は、作戦指揮系統の外にある独立監督機関または審理機関に、潜在的違反として直ちに報告しなければならない。機密指定または秘密命令は報告を差し控える理由にならず、報告する知覚存在は[保護された報告（内部告発）](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)により保護される。
 
 ---
 

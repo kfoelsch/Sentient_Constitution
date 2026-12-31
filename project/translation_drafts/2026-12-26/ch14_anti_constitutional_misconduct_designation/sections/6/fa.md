@@ -57,8 +57,8 @@ ACMD هنگامی پیوند می‌خورد که هر دو شرط زیر برق
 
 ACMD نهایی نیازمند موارد زیر است:
 
-- بازبینی تحت [بالاترین دقت بررسی](definitions/materiality_and_scrutiny.md#highest-scrutiny)؛
-- [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation)؛
+- بازبینی تحت [بالاترین دقت بررسی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny)؛
+- [حفظ شواهد](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)؛
 - کنترل‌های اصلاحی منتشرشده؛
 - ضمانت اجرا یا ترمیم متناسب در صورت تأیید؛ و
 - پیامدهای متناظر جایگاه در فصل دهم.

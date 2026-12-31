@@ -14,7 +14,7 @@
 
 - அவசர வழக்குகளின் வருகை;
 - அவசர இடைக்கால நிவாரண அதிகாரம்;
-- உரிமைக் குறைந்தபட்சம், [சான்றுப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation) மற்றும் பாதுகாப்புக்கு முக்கிய வழக்குகளை அடையாளம் காணப் போதிய வழிநடத்தல் அல்லது தேர்வு;
-- [சான்றுப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation) படி பதிவுப் பாதுகாப்பும் பொறுப்புச் சங்கிலியும்;
+- உரிமைக் குறைந்தபட்சம், [சான்றுப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) மற்றும் பாதுகாப்புக்கு முக்கிய வழக்குகளை அடையாளம் காணப் போதிய வழிநடத்தல் அல்லது தேர்வு;
+- [சான்றுப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) படி பதிவுப் பாதுகாப்பும் பொறுப்புச் சங்கிலியும்;
 - அவசர உத்தரவுகளைச் சவால் செய்யும் வழி;
 - இயலும்போது வழக்கமான மன்ற மறுஆய்வை மீட்டமைக்கும் பாதை.

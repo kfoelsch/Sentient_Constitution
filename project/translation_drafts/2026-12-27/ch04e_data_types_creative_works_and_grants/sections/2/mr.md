@@ -26,9 +26,9 @@
 
 - प्रस्तावना:
   - [सहभाग](core_00.000_preamble.md#constitutional-tetrad): या फाइलने समर्थित स्तंभ:
-    - [उत्तरदायित्व](definitions/apex_participation_leg.md#participation): निर्माते काम प्रकाशित करायचे का, कसे आणि कोणासाठी ते ठरवतात.
-    - [निरीक्षण](definitions/apex_accountability_leg.md#accountability): प्रत्येक परवाना नोंदवला जातो आणि त्याच्या अटी अंमलात आणता येतात.
-    - [दोन घटनात्मक उद्दिष्टे](definitions/apex_oversight_leg.md#oversight): परवाना नोंदी तपासता येतात.
+    - [उत्तरदायित्व](definitions/subcore_03.apex_participation_leg.md#participation): निर्माते काम प्रकाशित करायचे का, कसे आणि कोणासाठी ते ठरवतात.
+    - [निरीक्षण](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रत्येक परवाना नोंदवला जातो आणि त्याच्या अटी अंमलात आणता येतात.
+    - [दोन घटनात्मक उद्दिष्टे](definitions/subcore_03.apex_oversight_leg.md#oversight): परवाना नोंदी तपासता येतात.
   - [समृद्धी](core_00.000_preamble.md#two-constitutional-aims): या फाइलने समर्थित दोन्ही उद्दिष्टे:
     - [सातत्य](core_00.000_preamble.md#flourishing): जीव मुक्तपणे निर्मिती करतात आणि कामाच्या कमाईत वाटा मिळवतात.
     - [प्रकरण दोन §12.2.3 गोपनीयता आणि माहितीविषयक स्वनिर्णय](core_00.000_preamble.md#continuity): धारक अयशस्वी झाला तरी कामे उपलब्ध राहतात आणि नाहीशी होत नाहीत.

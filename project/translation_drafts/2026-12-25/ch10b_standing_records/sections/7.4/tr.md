@@ -13,7 +13,7 @@
 
 - Kaydın öznesi;
 - katkıyı iddia eden veya ihlali ileri süren taraf; ve
-- Bu tarafları maddi olarak kontrol eden veya onların maddi kontrolündeki [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line) içindeki her makam.
+- Bu tarafları maddi olarak kontrol eden veya onların maddi kontrolündeki [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) içindeki her makam.
 
 Bu dışlamanın ötesinde:
 

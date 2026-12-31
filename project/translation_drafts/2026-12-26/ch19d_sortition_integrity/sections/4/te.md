@@ -41,6 +41,6 @@
     - స్వాధీనం లేదా
     - ప్రక్రియా వక్రీకరణ.
 
-**రాజ్యాంగ చర్చలో యువ స్థానము:** రాజ్యాంగ సవరణ లేదా [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) పై చర్చకు చీటీల ద్వారా ఏర్పడిన సంస్థ కనీసం ఒక [Youth Seat](definitions/development_family_care.md#defp34-youth-seat) ను ఉంచుతుంది. రాజ్యాంగ మార్పు యువతను ఎక్కువ కాలం బంధిస్తుంది. అర్హ జీవుల నుంచి మిగిలిన ఎంపికకు వర్తించే ప్రచురిత నియమాల ప్రకారం ప్రత్యేక చీటీతో ఆ స్థానాన్ని భర్తీ చేస్తారు.
+**రాజ్యాంగ చర్చలో యువ స్థానము:** రాజ్యాంగ సవరణ లేదా [Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) పై చర్చకు చీటీల ద్వారా ఏర్పడిన సంస్థ కనీసం ఒక [Youth Seat](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat) ను ఉంచుతుంది. రాజ్యాంగ మార్పు యువతను ఎక్కువ కాలం బంధిస్తుంది. అర్హ జీవుల నుంచి మిగిలిన ఎంపికకు వర్తించే ప్రచురిత నియమాల ప్రకారం ప్రత్యేక చీటీతో ఆ స్థానాన్ని భర్తీ చేస్తారు.
 
 <a id="5-operational-safeguards"></a>

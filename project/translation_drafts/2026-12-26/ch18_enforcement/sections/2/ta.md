@@ -16,8 +16,8 @@
 
 - முன்னுரை:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): இவ்வத்தியாயம் தாங்கும் கூறுகள்:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): தேவையான செயல் அல்லது தவிர்ப்பு நடந்தால்தான் ஆணை நிறைவேறியதாகும்;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): ஆணையிட்ட நிவாரணம் காலவரையற்ற தாமதமின்றி வழங்கப்படும்;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): தேவையான செயல் அல்லது தவிர்ப்பு நடந்தால்தான் ஆணை நிறைவேறியதாகும்;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ஆணையிட்ட நிவாரணம் காலவரையற்ற தாமதமின்றி வழங்கப்படும்;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): இவ்வத்தியாயம் சேவை செய்யும் இரு நோக்கங்கள்:
     - [Flourishing](core_00.000_preamble.md#flourishing): உணர்வுள்ளோருக்குரிய நிவாரணம் கிடைக்கிறது;
     - [Continuity](core_00.000_preamble.md#continuity): தீங்கால் லாபம் கிடைக்காமல் பொதுவான அமைப்புகள் பாதுகாக்கப்படுகின்றன;

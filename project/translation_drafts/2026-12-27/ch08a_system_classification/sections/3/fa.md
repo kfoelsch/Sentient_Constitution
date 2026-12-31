@@ -13,10 +13,10 @@
 
 - بالادست: [زیرمجموعه 8-B ارزیابی گواهی هم‌راستایی سامانه](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - همراه با این بخوانید:
-  - [خطر](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [شکست آبشاری](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [اثر بااهمیت](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)؛ و
-  - [وابستگی](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [خطر](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [شکست آبشاری](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [اثر بااهمیت](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)؛ و
+  - [وابستگی](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 

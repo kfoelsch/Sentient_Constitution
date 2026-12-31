@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">அத்தியாயம் பதின்மூன்று §5.4</span></strong></summary>
 
 - தடம்: [உறுப்புரை XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*கட்டுப்பாட்டுக் கடமைகள், வழங்கல் கடமைகள் மற்றும் அமலாக்கத் தயார்நிலை*).
-- மூல விதி: [செயல்பாடு தொடக்கம்](definitions/system_certification.md#defc-i18-go-live).
+- மூல விதி: [செயல்பாடு தொடக்கம்](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
 
 </details>
 

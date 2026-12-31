@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 Di dalam sistem, institusi, atau bidang keputusan yang sudah disahkan, sengketa biasa berjalan dalam dua langkah:
 
-- Pertama, sengketa memakai jalur keberatan dan proses hukum [Partisipasi Sistem Pemangku Kepentingan](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) yang dipublikasikan.
+- Pertama, sengketa memakai jalur keberatan dan proses hukum [Partisipasi Sistem Pemangku Kepentingan](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) yang dipublikasikan.
 - Bab ini mengirim perkara ke forum yang sesuai dengan kepentingan utamanya menurut **bagian 4** bila jalur itu:
   - membiarkan hasil tetap disengketakan;
   - tidak ada;

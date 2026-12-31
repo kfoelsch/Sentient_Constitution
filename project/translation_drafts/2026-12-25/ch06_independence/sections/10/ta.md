@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [அத்தியாயம் 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [அத்தியாயம் 19](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- உடன் படிக்கவும்: [அதிகார அடுக்கு மற்றும் உள் படிநிலை](definitions/corpus_and_authority.md#owner-non-relocation); [முதல் அத்தியாயத்தின் பொறுப்பாளர் பதிவேடு](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- உடன் படிக்கவும்: [அதிகார அடுக்கு மற்றும் உள் படிநிலை](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [முதல் அத்தியாயத்தின் பொறுப்பாளர் பதிவேடு](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *எளிய சொற்களில்: ஒவ்வொரு செயல்முறையும் எதை மதிப்பிட வேண்டும், பதிவு செய்ய வேண்டும், தீர்மானிக்க வேண்டும், எவ்வாறு தீர்வு வழங்க வேண்டும் என்பதைப் பிந்தைய அத்தியாயங்கள் கூறுகின்றன. அவ்வாறு செய்யும்போது அதிகாரம் எப்படிப் பிரிக்கப்பட வேண்டும் என்பதை இந்த அத்தியாயம் கூறுகிறது.*

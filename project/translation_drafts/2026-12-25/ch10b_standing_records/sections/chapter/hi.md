@@ -53,7 +53,7 @@
       - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*न्याय की सीमाएँ*);
       - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*समयबद्ध समाधान*).
 - **पठन सहायता:**
-  - साथ पढ़ें: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*मानक परिभाषा प्रेषण*).
+  - साथ पढ़ें: [*Standing State, Contribution, and Violation*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*मानक परिभाषा प्रेषण*).
   - साथ पढ़ें: [README.md](README.md) (*पठन क्रम*); [doc_architecture.md](doc_architecture.md) (*अपनाए जाने तक गैर-बाध्यकारी संपादकीय मानचित्र*).
   - कार्य किए उदाहरण (कोई नियम नहीं जोड़ते): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) का हर पूर्ण उदाहरण प्रश्न 1 पर खुलता है, जैसे:
     - [CJS-14.105 §1 Child Neglect / Care-Duty Failure (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

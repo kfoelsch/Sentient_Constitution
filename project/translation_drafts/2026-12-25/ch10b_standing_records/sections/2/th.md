@@ -26,8 +26,8 @@
 
 - คำนำ
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): หลักที่ไฟล์นี้รองรับ:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): สถานะอาศัยข้อเท็จจริงที่ยุติแล้วเพื่อให้เครดิตและโทษถึงฝ่ายที่ถูกต้อง;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ยืนยันและบันทึกข้อเท็จจริงก่อนผู้ใดอาศัย;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): สถานะอาศัยข้อเท็จจริงที่ยุติแล้วเพื่อให้เครดิตและโทษถึงฝ่ายที่ถูกต้อง;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ยืนยันและบันทึกข้อเท็จจริงก่อนผู้ใดอาศัย;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่ไฟล์นี้รองรับ:
     - [Flourishing](core_00.000_preamble.md#flourishing): ไม่ตัดสินผู้มีความรู้สึกจากข่าวลือหรือความนิยม;
     - [Continuity](core_00.000_preamble.md#continuity): บันทึกเชื่อถือได้รักษาความน่าเชื่อถือของระบบสถานะตามเวลา;

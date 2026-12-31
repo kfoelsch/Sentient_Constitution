@@ -26,8 +26,8 @@
 
 - 전문:
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담당하는 요소:
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 고장 피해가 가장 큰 곳에 가장 무거운 의무가 부과된다;
-    - [감독](definitions/apex_oversight_leg.md#oversight): 등급이 검토의 엄격성을 정한다;
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 고장 피해가 가장 큰 곳에 가장 무거운 의무가 부과된다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 등급이 검토의 엄격성을 정한다;
   - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목표:
     - [번영](core_00.000_preamble.md#flourishing): 가장 의존하는 곳에서 가장 큰 보호를 받는다;
     - [지속성](core_00.000_preamble.md#continuity): 중요한 공유 시스템은 가장 강한 관리를 받는다;

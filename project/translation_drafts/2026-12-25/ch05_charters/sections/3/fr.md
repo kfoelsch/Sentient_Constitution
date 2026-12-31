@@ -13,32 +13,32 @@
 - Amont:
   - [§4](#4-the-right-to-form-and-five-narrow-limits);
   - [enjeu matériel](core_00.000_preamble.md#material-stake);
-  - [proportionnalité](definitions/harm_and_proportionality.md#defa-i7-proportionality); revendication de propriété en ouverture du chapitre;
+  - [proportionnalité](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality); revendication de propriété en ouverture du chapitre;
   - [Chapitre Deux §17 Gouvernance sous discipline de gestion responsable](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
-  - [supervision](definitions/apex_oversight_leg.md#oversight-constitutional);
-  - [reddition de comptes](definitions/apex_accountability_leg.md#accountability).
+  - [supervision](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional);
+  - [reddition de comptes](definitions/subcore_03.apex_accountability_leg.md#accountability).
 - Application en aval: [§5](#5-what-system-and-institutional-charters-must-state); [S8-B §3 Évaluation de la classe du système](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (S8-B §3) (*classe et profondeur de certification*); [S9-B §3.1 classe d’une Institution](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1) (*classe d’une Institution*); **CS-8.305** (*Mécanisme de classification des systèmes*) et **S8-A** (*Classification des systèmes*) pour le catalogue des classes.
 - À lire avec:
   - **CI-6.205 §6** (*Contenu des chartes de système et institutionnelles, révision et modèle de formation*);
   - [S10-B §9.1 Registres institutionnels et locaux](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars);
   - **CI-8.210** (*Obligations institutionnelles liées à la classification*);
-  - [Charte de système](definitions/systems_institutions_charters.md#defc-s911-system-charter);
-  - [Charte institutionnelle](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
+  - [Charte de système](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter);
+  - [Charte institutionnelle](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter);
   - [XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Formation institutionnelle et création d’entreprises*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions (O · M · A · C)</span></strong></summary>
 
-- [Charte de système](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [Charte institutionnelle](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
-- [Gouvernance proportionnée à la classification](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
+- [Charte de système](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [Charte institutionnelle](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
+- [Gouvernance proportionnée à la classification](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
 <br>
 
-*Avant de juger si un système ou une institution a respecté ses limites, celles-ci doivent être écrites et lisibles par tous. Un système ayant un effet matériel sur autrui dans l’un des neuf domaines de [Matérialité propre à chaque domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) exige une charte publiée. Une institution publie celle qui correspond aux systèmes qu’elle exploite. En classe P elle est facultative, à l’exemple d’un cercle qui offre des courtepointes aux réfugiés.*
+*Avant de juger si un système ou une institution a respecté ses limites, celles-ci doivent être écrites et lisibles par tous. Un système ayant un effet matériel sur autrui dans l’un des neuf domaines de [Matérialité propre à chaque domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) exige une charte publiée. Une institution publie celle qui correspond aux systèmes qu’elle exploite. En classe P elle est facultative, à l’exemple d’un cercle qui offre des courtepointes aux réfugiés.*
 
 La charte de système ou institutionnelle est la portée publiée d’une partie constituée, indiquant son autorité revendiquée, ses exclusions et les titulaires de chaque siège lorsqu’elle agit. Les sièges du chapitre six sont placés dans cette portée et la certification du chapitre huit la compare à l’activité réelle. La publication est obligatoire à partir de la classe L et facultative en P. Qui doit publier doit aussi maintenir l’exactitude.
 

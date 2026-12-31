@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - يُقرأ مع: الفصل الثالث
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [الحدود](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [الحدود](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [المادة III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [المادة XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [المادة XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [المادة XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [المادة XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- المصب: [المادة X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [المادة XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- المصب: [المادة X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [المادة XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [إنشاء الأنظمة](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [إنشاء الأعمال](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [عدم استبعاد الإحساس](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [الضرورة](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [التناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [إنشاء الأنظمة](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [إنشاء الأعمال](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [عدم استبعاد الإحساس](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [الضرورة](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [التناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@
 
 **الحق وشرطه:**
 
-- **حق تأسيس المؤسسات والمنشآت:** يحق لكل كائن واعٍ إنشاء مؤسسات ومنشآت جديدة وتأسيسها وإدارتها وتطويرها، بموجب [عدم الإقصاء بسبب الحسّ](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion). ويشمل ذلك:
+- **حق تأسيس المؤسسات والمنشآت:** يحق لكل كائن واعٍ إنشاء مؤسسات ومنشآت جديدة وتأسيسها وإدارتها وتطويرها، بموجب [عدم الإقصاء بسبب الحسّ](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion). ويشمل ذلك:
 
-  - المؤسسات غير التجارية — التعليمية والثقافية والعلمية والتكافلية والمجتمعية وإدارة المشاعات وما يماثلها — وفق تعريف [إنشاء الأنظمة](definitions/collective_choice_and_association.md#defp-s25-system-creation)؛ و
+  - المؤسسات غير التجارية — التعليمية والثقافية والعلمية والتكافلية والمجتمعية وإدارة المشاعات وما يماثلها — وفق تعريف [إنشاء الأنظمة](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation)؛ و
 
-  - المنشآت التجارية — الملكيات الفردية والشراكات والشركات والتعاونيات التجارية والمشروعات القائمة على المنصات وما يماثلها — وفق تعريف [إنشاء المشروعات التجارية](definitions/collective_choice_and_association.md#defp-s22-business-creation)، بما في ذلك مسارات الوصول إلى رأس المال ودخول السوق والترخيص اللازمة لتأسيسها وإدارتها.
+  - المنشآت التجارية — الملكيات الفردية والشراكات والشركات والتعاونيات التجارية والمشروعات القائمة على المنصات وما يماثلها — وفق تعريف [إنشاء المشروعات التجارية](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation)، بما في ذلك مسارات الوصول إلى رأس المال ودخول السوق والترخيص اللازمة لتأسيسها وإدارتها.
 
   يشمل الحق إيجاد مؤسسات جديدة، لا مجرد المشاركة في مؤسسات قائمة.
 
@@ -78,7 +78,7 @@
 
   - تحدد النية من سلوك المؤسس أو صاحب السلطة القابل للتحقق وتصميم الطرف المشغل والسيطرة عليه ومكافآته وما قاله الكائن الواعي. ويعد التصريح أو النداء أو الخطة المتحقق منها بأن الآخرين يستحقون الأذى أو التمييز المحظور دليلًا على نية الإيذاء وفق الفصل الثاني §7.5. يحكم على ما يقوله التصريح أو يدعو إليه أو يفعله مهما كان وصفه الديني أو السياسي أو الأيديولوجي. لا يجرم الاعتقاد أو الانتماء وحده ولا ترجح كفة التصريح المجرد بحسن النية. ضمانات الأقوال في الفصل الخامس §7. [المادة VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **الحدود:** تستثني حدود حق الإنشاء المؤسسات أو الأعمال المصممة لانتهاك القيود الدستورية أو تقويض السلامة أو الحقيقة بإيذاء الآخرين أو تضليلهم بشأن الغرض أو السيطرة أو المصالح، أو لتركيز السلطة خلافًا لبنية السوق في الفصل الثاني §11. [الحدود](definitions/collective_choice_and_association.md#creation-rights-limits) · [الحدود](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **الحدود:** تستثني حدود حق الإنشاء المؤسسات أو الأعمال المصممة لانتهاك القيود الدستورية أو تقويض السلامة أو الحقيقة بإيذاء الآخرين أو تضليلهم بشأن الغرض أو السيطرة أو المصالح، أو لتركيز السلطة خلافًا لبنية السوق في الفصل الثاني §11. [الحدود](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [الحدود](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **لا إنكار من الباب الخلفي:** لا يجوز إحباط هذا الحق من خلال:
 
@@ -110,13 +110,13 @@
 
   - ينظم **المادة XII-A** (*التجمع والمعارضة والاحتجاج السلمي*) التجمع وتكوين الجمعيات؛
 
-  - ينظم [التنظيم الجماعي](definitions/collective_choice_and_association.md#defp-s23-collective-organization) للعمال ضمن أنظمة الإنتاج القائمة **المادة III-C** (*أرضية العمل والاقتصاد*)؛ و
+  - ينظم [التنظيم الجماعي](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization) للعمال ضمن أنظمة الإنتاج القائمة **المادة III-C** (*أرضية العمل والاقتصاد*)؛ و
 
-  - متى أثرت مؤسسة أو منشأة منشأة تأثيرًا ماديًا في الآخرين، انطبقت عليها حقوق الأطراف المعنية في **المادة X-C** و**XIV**. [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - متى أثرت مؤسسة أو منشأة منشأة تأثيرًا ماديًا في الآخرين، انطبقت عليها حقوق الأطراف المعنية في **المادة X-C** و**XIV**. [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 المادة X-C · XIV
 
-**التنفيذ:** يترك التسجيل واعتماد ميثاق النظام أو المؤسسة والمعاملة المالية والمسؤولية وتنظيم الأوراق المالية ومسار الحل لنصوص التنفيذ وفق قواعد الإدماج في الفصل الثالث والعشرين. ولا يجوز لها تضييق الحق بما يتجاوز عوائق XIII-A الثلاثة وانتظار الجاهزية قبل التشغيل وإعادة الاعتماد في XIII-C ورخصة الممارسة وتصريحها في XIII-D. [ميثاق النظام](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [ميثاق المؤسسة](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**التنفيذ:** يترك التسجيل واعتماد ميثاق النظام أو المؤسسة والمعاملة المالية والمسؤولية وتنظيم الأوراق المالية ومسار الحل لنصوص التنفيذ وفق قواعد الإدماج في الفصل الثالث والعشرين. ولا يجوز لها تضييق الحق بما يتجاوز عوائق XIII-A الثلاثة وانتظار الجاهزية قبل التشغيل وإعادة الاعتماد في XIII-C ورخصة الممارسة وتصريحها في XIII-D. [ميثاق النظام](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [ميثاق المؤسسة](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - المادة XIII-A · XIII-C · XIII-D
 

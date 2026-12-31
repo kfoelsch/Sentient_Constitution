@@ -24,4 +24,4 @@
 
 本節は区分上限と第5節の**緊急封じ込め後の異議回復**規則を再利用する。[§5 適時の解決、重要度の区分、遅延防止規律](#time-scale-settings)の緊急設定の3日保護措置上限以外に第二の期間表を加えない。
 
-協調的侵害が複数システムまたは統治機関に及ぶ場合、[副本文6-A §6 統治機関が侵害された場合の継続](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised)は同じ時計、継続負担、審査最低基準の下で広域対応と[暫定継続権限](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority)を規律する。
+協調的侵害が複数システムまたは統治機関に及ぶ場合、[副本文6-A §6 統治機関が侵害された場合の継続](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised)は同じ時計、継続負担、審査最低基準の下で広域対応と[暫定継続権限](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority)を規律する。

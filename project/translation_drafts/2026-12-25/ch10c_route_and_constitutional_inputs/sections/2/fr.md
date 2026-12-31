@@ -25,8 +25,8 @@ Les Registres du statut circulent entre adoptants et servent à en tirer les eff
 
 - Préambule :
 - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers couverts par ce fichier :
-  - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : chaque mesure nomme la voie et les sources sur lesquelles elle repose ;
-  - [Surveillance](definitions/apex_oversight_leg.md#oversight) : les examinateurs peuvent vérifier une mesure avec les mêmes tableaux partout ;
+  - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : chaque mesure nomme la voie et les sources sur lesquelles elle repose ;
+  - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : les examinateurs peuvent vérifier une mesure avec les mêmes tableaux partout ;
 - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : les deux buts servis par ce fichier :
   - [Épanouissement](core_00.000_preamble.md#flourishing) : soins, réparation, enseignement et autonomie sont nommés comme voies de bénéfice ;
   - [Continuité](core_00.000_preamble.md#continuity) : écologie et diligence forment un domaine propre sur les deux axes ;

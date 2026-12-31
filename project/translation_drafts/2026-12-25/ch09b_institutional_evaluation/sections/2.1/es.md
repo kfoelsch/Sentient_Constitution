@@ -9,7 +9,7 @@
 
 #### 1.1 Quién se certifica
 
-Este capítulo abarca a las Instituciones de Clase L o superior, cuya clase se determina conforme a [§3.1 Clase institucional](#31-institution-class). Incluye una Institución que no opere ningún Sistema: no tiene un Registro de Certificación del Sistema que citar, y su clase se determina por su propio impacto. El **portafolio** de una Institución es el conjunto de Sistemas que opera, administra o controla materialmente ([Portafolio](definitions/efficiency_capacity_dependency.md#defc-i33-portfolio)).
+Este capítulo abarca a las Instituciones de Clase L o superior, cuya clase se determina conforme a [§3.1 Clase institucional](#31-institution-class). Incluye una Institución que no opere ningún Sistema: no tiene un Registro de Certificación del Sistema que citar, y su clase se determina por su propio impacto. El **portafolio** de una Institución es el conjunto de Sistemas que opera, administra o controla materialmente ([Portafolio](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i33-portfolio)).
 
 - **Por clase:**
   - **Clases A, B, C y L:** el proceso se aplica, escalado por clase conforme a [§3.2 Escalamiento por clase](#32-scaling-by-class).

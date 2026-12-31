@@ -35,7 +35,7 @@
 - **Con đường bị hạn chế:**
   - tái lập, hồi sinh, đăng ký lại hay vận hành Bên được thành lập đã giải thể dưới bất kỳ tên hay hình thức nào;
   - bên kế nhiệm, thực thể bị kiểm soát và mọi thực thể do người đứng tên, vỏ bọc hay đại diện nắm giữ mà qua đó cùng hoạt động tiếp tục dưới cùng trung tâm quyền lực; và
-  - mọi Bên vận hành là một hoạt động chung với bất kỳ bên nào trong số đó theo phép thử kiểm soát chung tại [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Đó là hoạt động đã giải thể đang tiếp diễn, được chứng minh bằng một trong các sự kiện sau:
+  - mọi Bên vận hành là một hoạt động chung với bất kỳ bên nào trong số đó theo phép thử kiểm soát chung tại [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Đó là hoạt động đã giải thể đang tiếp diễn, được chứng minh bằng một trong các sự kiện sau:
     - cùng các chủ thể, chức vụ hay Bên vận hành có thể chỉ đạo hoặc bác bỏ việc bên mới làm và đã có thể làm vậy với bên giải thể; hoặc
     - bên mới thực hiện cùng hoạt động với bên giải thể, như các phần của một dịch vụ.
   - Khóa đi theo hoạt động và kiểm soát bất kể tên gọi. Đổi tên, hình thức, trụ sở hay người nắm giữ không đưa thực thể ra ngoài khóa ([Chương Mười ba §5.4 Thẩm quyền chống né tránh và xem xét quyền kiểm soát](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).

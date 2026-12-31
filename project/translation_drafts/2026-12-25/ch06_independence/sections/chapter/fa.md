@@ -12,7 +12,7 @@
 
 > این پرونده بخشی از قانون اساسی موجودات حساس است و تنها همراه با بقیه متن اصلی به صورت یک متن الزام‌آور است. فصل شش شرط فراگیر استقلال کارکردی و تفکیک وظایف را بیان می‌کند. پس از فصل پنج درباره منشور دارای نقشه کرسی‌ها و پیش از فرایندهای قانون اساسی با آغاز گواهی هم‌راستایی سیستم قرار دارد. [منشور سامانه یا منشور نهادی](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [S8-B — گواهی هم‌ترازی سامانه](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 >
-> - مالکیت قانون اساسی: تفکیک وظایف اعمال الزام‌آور مادی با کرسی‌های جدا، حداقل سابقه عمل، استقلال از عامل و خط کنترل مادی او، جایابی منتشرشده، ارجاع تعارض و جای خالی و جانشینی و کرسی نادرست، میزبانی متناسب، تحویل قابل انتساب و حداقل استقلال فرایندهای بعدی. شروط نهادهای مستقل به فصل هفت در 2026-11-20 منتقل شد. [سابقهٔ عمل الزام‌آور مادی](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [خط کنترل مادی](definitions/governance_architecture.md#defa-s48-material-control-line)
+> - مالکیت قانون اساسی: تفکیک وظایف اعمال الزام‌آور مادی با کرسی‌های جدا، حداقل سابقه عمل، استقلال از عامل و خط کنترل مادی او، جایابی منتشرشده، ارجاع تعارض و جای خالی و جانشینی و کرسی نادرست، میزبانی متناسب، تحویل قابل انتساب و حداقل استقلال فرایندهای بعدی. شروط نهادهای مستقل به فصل هفت در 2026-11-20 منتقل شد. [سابقهٔ عمل الزام‌آور مادی](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [خط کنترل مادی](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 > - منبع اصول حفظ استقلال کارکردی را می‌خواهد و به ساختار کرسی‌های اینجا ارجاع می‌دهد. [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - جایابی نهادی در نقشه نقش منشور، حداقل کارکنان، نه نوع کرسی، ترکیب نهادهای تفویضی و تفکیک تحقیق را تعیین می‌کند. [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - متون اجرایی کرسی‌ها را جایابی و عملیاتی می‌کنند. می‌توانند سخت‌گیرانه‌تر باشند و انواع محدود اختیار ویژه بیفزایند، ولی این فصل را محدود نمی‌کنند. [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
@@ -48,11 +48,11 @@
   - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - همراه بخوانید:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
-  - [اقدام قابل انتساب](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [یکپارچگی انتساب](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [ممیزی‌پذیری](definitions/transparency_and_audit.md#defo11-auditability);
-  - [اعتراض‌پذیری](definitions/accountability_and_redress.md#defa-s17-contestability);
-  - [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality);
+  - [اقدام قابل انتساب](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [یکپارچگی انتساب](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [ممیزی‌پذیری](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability);
+  - [اعتراض‌پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+  - [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality);
 </details>
 
 <br>

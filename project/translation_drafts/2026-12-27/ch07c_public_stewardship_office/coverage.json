@@ -2812,103 +2812,103 @@
     "4.3.1": {
       "source_title": "4.3.1 Population and the Economy",
       "source_anchor": "431-population-and-the-economy",
-      "source_section_sha256": "79d3618db8daea83871c23b77d2a93da894809f4f5efb8241721a4ae2f8b2f9e",
+      "source_section_sha256": "fc979ca3cbe8b6a1ddf580ad6765b00acaf7b7d457b4f7679c4612f6f88914cf",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/ar.md",
-          "draft_sha256": "31daad663748385c94b8eecbacc6188a5773d708d09353704846003e13efe006"
+          "draft_sha256": "9c78cdf358a878c32749760eeaddbfc9f681d49e41dd67cf6a8c95190a651476"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/bn.md",
-          "draft_sha256": "6d1597764e3b1c6b823ced969df470c66f37667d6356c312cf29ca519124a6ce"
+          "draft_sha256": "b3aad25e5d1011bca3ecea380d406a6c733392328a959338ee7e608de7e996e3"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/es.md",
-          "draft_sha256": "e70685e0ff0cac10625d4da6c375f4538e0238f8214f2e0f201e6c5f2c0bf5b8"
+          "draft_sha256": "8e80ea2cb305191ea24324ba4bf47eeb1b314543116de81420c15cd9b3ff58b1"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/fa.md",
-          "draft_sha256": "340ff30c56b470825dea23dcd413101849b6d4c640e1905d86d743bf3a50cca7"
+          "draft_sha256": "7efaa63d3d0d2f153bb0ec5bdadb4a01b6aafabbcc60cf235a46e84ffe836805"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/fr.md",
-          "draft_sha256": "5433ab9f4dd706a879ef5f4fe82d11866bb893267c7002fb5a871bedae866493"
+          "draft_sha256": "eeac0f81def6e3a2e7834d32390717a326aceffb0985c7a5ce109abda83f3a26"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/hi.md",
-          "draft_sha256": "374032d80ae4879056baad143ffa9bd8dc7a4e92ea44e204a10286b9f05f0499"
+          "draft_sha256": "28ba862ed03b42f63a53564bef00593381fc94b2471b1613e038373490586be7"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/id.md",
-          "draft_sha256": "9de138d7c7fabe6793c4d5bd5f399444c19fd561bc7b9848d49140cfbe83ef69"
+          "draft_sha256": "d9b41063f53b2f1ae1c7b773114931e4ace617d3b494ced262471ab4f0bee930"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/ja.md",
-          "draft_sha256": "aae85a8b22594b647281013139fb034940b448b34a4b1d833d4a94829e16ac98"
+          "draft_sha256": "fd28b9505aaa47eae35a1cf7634bb7bf59c02fcc7dcf2c6f0a239ed833ab3447"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/ko.md",
-          "draft_sha256": "fa5b6f682c2374a471b85b16cc4a01c2935b11640f5ea22f47620d94f23cb7bb"
+          "draft_sha256": "54e03dd72799d9728c51028d20f32648c13f63d95daeb7570281c0e847378bb3"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/mr.md",
-          "draft_sha256": "d5c66fccf9baa7ee8fdd270c1875252150fe54e45f1b1841884711c7038c4781"
+          "draft_sha256": "bc6e99eb13caab169893e7e5b4e70f71d47183068de4674355b6e7966e2c15d6"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/pt.md",
-          "draft_sha256": "144f8311f3e798734fb29561a17042821184ce742c35b9b44dbbf4054dca5c7c"
+          "draft_sha256": "84c5ab49be6b343fd20af6529c461926b6b70584211022e4dc5592f832dfd3c1"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/ru.md",
-          "draft_sha256": "291378b59164a26eecee962901bd58a995aa1a4c45052db5cff7a78ccb9674d5"
+          "draft_sha256": "c733e31593056fbb31846cd3d771b3f513d67614e0d7d0103374623f66744049"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/ta.md",
-          "draft_sha256": "4314ca0fd43bca59de83ffac3db5b8e393ab82ddab70f4f0ed38bd4c60884888"
+          "draft_sha256": "3d32c4d62ca17646003976d196f17c813a0d6e8cc6455c15b0f6af0fcfa43e51"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/te.md",
-          "draft_sha256": "4d6bff7ef2677ee89d79b9ff2a836dabd2d3c273cbfe0da0fe088ec1f80fa2ce"
+          "draft_sha256": "dac75eb3cf906cb3e940d1b178bb3b1aed756140b0a00b8e4de7ef9f5b906d13"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/th.md",
-          "draft_sha256": "b551c655d26dde74c37c77cf2e3e8d8ee1d3f8b35e3bc1cc6ea780ce70cf4cee"
+          "draft_sha256": "d0c312d3689c1d3f1d81d34cecba4ca7f2d5c1b8b19fa694337057bd6ed4b217"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/tr.md",
-          "draft_sha256": "638338de04861f30f25e28558b3ea80773619a6f221292554e365153717b7989"
+          "draft_sha256": "f388acd2adcf466f4a7a1ecf164c55f3ef497305f882dfd3195839f03a7d56d6"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/ur.md",
-          "draft_sha256": "a357fb7b9f506a338163463083a12f817e2ec7b931ac59493a068a9132843644"
+          "draft_sha256": "0d6cb3fc195e5dbb20b28e996f87e7b9feec77f7e03abbbbf92e94a5ba3b7b9e"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/vi.md",
-          "draft_sha256": "d4829ad873b7350c74c983776a721e4f9be9f1ac8a2510ebd3595c6ea5bf3d77"
+          "draft_sha256": "3b96a3882859acc05b041b896861df7aa69f50efa7e296f5ca68194f547d2425"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.3.1/zh.md",
-          "draft_sha256": "71052d7fa69f7d30d8168b15083f448e0582ba7fdaefb4ca795c95227065e045"
+          "draft_sha256": "2441e5eb856e424f8c0c42c574a0af0d359f47c3a721b9d018347137eb60ec8b"
         }
       }
     },

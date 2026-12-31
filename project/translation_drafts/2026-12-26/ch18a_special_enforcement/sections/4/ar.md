@@ -19,7 +19,7 @@
 
 <br>
 
-يخدم تجميد الأموال والموارد المالية والأصول الأخرى وحجزها وأخذها واستردادها [جبر الضرر](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)، بضمان ما يستحقه الكائنات الواعية التي تضررت من الانتهاك، ومنع نقل الأصول أو استخدامها لإحداث ضرر إضافي. يرد النص الكامل في [الفرع الدستوري 18-B §3 المال والأصول والحجز](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). وضماناته هي:
+يخدم تجميد الأموال والموارد المالية والأصول الأخرى وحجزها وأخذها واستردادها [جبر الضرر](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)، بضمان ما يستحقه الكائنات الواعية التي تضررت من الانتهاك، ومنع نقل الأصول أو استخدامها لإحداث ضرر إضافي. يرد النص الكامل في [الفرع الدستوري 18-B §3 المال والأصول والحجز](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). وضماناته هي:
 
 - **التجميد وحدوده:**
   - **التجميد أولاً وانتهاؤه:** يسبق التجميد أي حجز، ولا يدوم أكثر من الحد الأقصى للفئة التي تنتمي إليها القضية ([الفرع الدستوري 18-B §3.1 التجميد](subcore_18.020_special_enforcement_procedure.md#31-freezes)).

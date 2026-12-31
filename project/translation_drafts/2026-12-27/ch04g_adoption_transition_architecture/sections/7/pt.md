@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Capítulo Treze §5.4</span></strong></summary>
 
 - Traço: [Artigo XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Instâncias existentes, preservação e exceção de recompensas desalinhadas*) and [Artigo XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Propriedade e sistemas não conformes e incentivos à entrega voluntária*).
-- Origem: [Reparação de ativos](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- Origem: [Reparação de ativos](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

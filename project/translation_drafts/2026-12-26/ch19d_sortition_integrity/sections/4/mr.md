@@ -41,4 +41,4 @@
     - ताबा; किंवा
     - प्रक्रियेचा विपर्यास.
 
-**घटनात्मक विचारविनिमयातील युवा जागा:** संविधानातील प्रस्तावित दुरुस्ती किंवा [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) वर विचार करण्यासाठी सोडतीने निवडलेली संस्था किमान एक [Youth Seat](definitions/development_family_care.md#defp34-youth-seat) राखते, कारण घटनात्मक बदल तरुणांना सर्वाधिक काळ बांधतो. उर्वरित सोडतीच्या त्याच प्रकाशित नियमांनुसार पात्र जीवांतून स्वतंत्र सोडतीने ही जागा भरली जाते.
+**घटनात्मक विचारविनिमयातील युवा जागा:** संविधानातील प्रस्तावित दुरुस्ती किंवा [Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) वर विचार करण्यासाठी सोडतीने निवडलेली संस्था किमान एक [Youth Seat](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat) राखते, कारण घटनात्मक बदल तरुणांना सर्वाधिक काळ बांधतो. उर्वरित सोडतीच्या त्याच प्रकाशित नियमांनुसार पात्र जीवांतून स्वतंत्र सोडतीने ही जागा भरली जाते.

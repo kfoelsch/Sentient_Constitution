@@ -16,8 +16,8 @@ Katkıyı hiç tanımayan sistem, çabanın önemsiz olduğunu öğretir. Katkı
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bölümün taşıdığı bileşenler:
-    - [Katılım](definitions/apex_participation_leg.md#participation): katkı sunan duyarlı varlıklar iyi çalışmalarının sayıldığını görür;
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): katkı yalnızca doğrulandığında kayda değer görülür;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): katkı sunan duyarlı varlıklar iyi çalışmalarının sayıldığını görür;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): katkı yalnızca doğrulandığında kayda değer görülür;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bölümün hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): iyi çalışma teşvik edilir, geçmiş zarar için bedel ödeme yoluna dönüşmez;
     - [Süreklilik](core_00.000_preamble.md#continuity): doğrulanmış katkıyı ödüllendirmek herkesin bağlı olduğu ortak sistemleri güçlendirir;

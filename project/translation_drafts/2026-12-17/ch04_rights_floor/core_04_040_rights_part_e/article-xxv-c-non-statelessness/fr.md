@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions (O · M · A · C)</span></strong></summary>
 
-- [Interdiction de l’absence de statut](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Interdiction de l’absence de statut](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 <br>
@@ -36,10 +36,10 @@ Les droits ne fonctionnent que si un gouvernement ou une communauté est tenu de
 - **Garantie :** aucun être sentient ne peut être privé de tout régime qui :
   - reconnaît son socle fondamental de droits ;
   - statue sur son statut au titre de l’**Article XXVIII** (*Statut et participation*) ; et
-  - fournit des voies de [Réparation et remédiation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
+  - fournit des voies de [Réparation et remédiation](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation).
 
-  Chaque fonction doit être réelle, pas seulement formelle : l’être sentient doit pouvoir y accéder par un forum qui l’entend. Il s’agit d’un **socle de reconnaissance excluant l’absence totale de régime**, applicable conformément à la [Non-exclusion des êtres sentients](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
-- **La reconnaissance n’est ni l’accueil ni la citoyenneté :** reconnaître signifie qu’un régime répond des trois fonctions ci-dessus. Cela ne donne pas, à lui seul, le droit de résider dans ce régime, d’y être accueilli ou d’y obtenir pleinement le droit de participation politique territoriale, conformément à la définition du Chapitre Trois sur la [reconnaissance par rapport à l’accueil](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting). L’**Article XXV-E** (*Êtres sentients reconnus et participation non territoriale*) définit les garanties de participation et de contribution indépendantes de la géographie.
+  Chaque fonction doit être réelle, pas seulement formelle : l’être sentient doit pouvoir y accéder par un forum qui l’entend. Il s’agit d’un **socle de reconnaissance excluant l’absence totale de régime**, applicable conformément à la [Non-exclusion des êtres sentients](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- **La reconnaissance n’est ni l’accueil ni la citoyenneté :** reconnaître signifie qu’un régime répond des trois fonctions ci-dessus. Cela ne donne pas, à lui seul, le droit de résider dans ce régime, d’y être accueilli ou d’y obtenir pleinement le droit de participation politique territoriale, conformément à la définition du Chapitre Trois sur la [reconnaissance par rapport à l’accueil](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting). L’**Article XXV-E** (*Êtres sentients reconnus et participation non territoriale*) définit les garanties de participation et de contribution indépendantes de la géographie.
 
 **Éléments hors champ :**
 

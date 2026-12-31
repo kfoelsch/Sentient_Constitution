@@ -25,9 +25,9 @@
 
 - முன்னுரை:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு உள்ளடக்கும் கூறுகள்:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): தேர்வுத் தோல்வி, முறைகேடு, கைப்பற்றலை எதிர்க்கலாம்;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): குலுக்கலும் விதிகளும் தணிக்கக்கூடியவை;
-    - [Participation](definitions/apex_participation_leg.md#participation): தகுதியுள்ள எவரும் குலுக்கலில் வரலாம், பணியாற்ற ஆதரவு கிடைக்கும்;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): தேர்வுத் தோல்வி, முறைகேடு, கைப்பற்றலை எதிர்க்கலாம்;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): குலுக்கலும் விதிகளும் தணிக்கக்கூடியவை;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): தகுதியுள்ள எவரும் குலுக்கலில் வரலாம், பணியாற்ற ஆதரவு கிடைக்கும்;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவைசெய்யும் இரு நோக்கங்கள்:
     - [Flourishing](core_00.000_preamble.md#flourishing): குலுக்கலில் தேர்ந்த அமைப்புகள் ஆதரவளிப்போருக்குப் பதில் சமூகத்திற்குச் சேவைசெய்கின்றன;
     - [Continuity](core_00.000_preamble.md#continuity): சுழற்சி, மாற்று விதிகள் அமைப்புகள் வேரூன்றுவதைத் தடுக்கின்றன;

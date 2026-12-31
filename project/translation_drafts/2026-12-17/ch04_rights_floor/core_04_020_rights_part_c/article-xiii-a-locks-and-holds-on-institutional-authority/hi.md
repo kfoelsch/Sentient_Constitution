@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [सचेत सत्ता का गैर-बहिष्कार](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [आवश्यकता](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [आनुपातिकता](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [सचेत सत्ता का गैर-बहिष्कार](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [आवश्यकता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [आनुपातिकता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -31,7 +31,7 @@ XIII-B के अनुसार हर सचेत सत्ता को स�
 - लॉक के रास्ते अधिकार लेना या चलाना निषिद्ध है। स्वयं या दूसरों से उत्तराधिकारी बनाना, जिसमें वित्तपोषण, डिजाइन और निर्देशन शामिल हैं, अधिकार लेना है।
 - लॉक हटने या सीमित होने पर समाप्त होता है और उससे आगे नहीं जाता।
 
-- अंतरिम रोक: अध्याय 16 §4 के अनुसार सक्षम मंच नामित सत्ता पर रोक लगाता है जब घोषित उद्देश्य या संवैधानिक सीमाओं से विचलन अथवा गठन या संचालन में धोखा देने या हानि का इरादा अधिक संभावित हो। [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+- अंतरिम रोक: अध्याय 16 §4 के अनुसार सक्षम मंच नामित सत्ता पर रोक लगाता है जब घोषित उद्देश्य या संवैधानिक सीमाओं से विचलन अथवा गठन या संचालन में धोखा देने या हानि का इरादा अधिक संभावित हो। [Interim Hold](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
 - यह नामित संस्था में निर्दिष्ट अधिकार लेने या नई संस्था में ले जाने से रोकती है, सामान्य गठन से नहीं।
 - उसी धारा के अनुसार समाप्त होती है। यह उल्लंघन का निष्कर्ष, लॉक, स्थिति रिकॉर्ड या प्रभाव नहीं है।
 

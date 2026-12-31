@@ -21,11 +21,11 @@
 <details>
 <summary><strong>关联</strong></summary>
 
-- [残酷行为](definitions/harm_and_proportionality.md#defa13-cruelty) · [残酷行为](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [受保护的内部状态边界](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary) · [受保护的内部状态边界](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary) · [M](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [A](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [C](definitions/privacy_and_information.md#protected-internal-state-boundary-constitutional-c)
-- [受保护特征](definitions/community_and_fairness.md#defp-s33-protected-characteristics) · [受保护特征](definitions/community_and_fairness.md#defp-s33-protected-characteristics) · [M](definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
-- [救济与补救](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [救济与补救](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [行为记录](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [行为记录](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
+- [残酷行为](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [残酷行为](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
+- [受保护的内部状态边界](definitions/subcore_03.continuity_privacy_and_information.md#defc23-protected-internal-state-boundary) · [受保护的内部状态边界](definitions/subcore_03.continuity_privacy_and_information.md#defc23-protected-internal-state-boundary) · [M](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#protected-internal-state-boundary-constitutional-c)
+- [受保护特征](definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics) · [受保护特征](definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics) · [M](definitions/subcore_03.participation_community_and_fairness.md#protected-characteristics-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#protected-characteristics-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#protected-characteristics-constitutional-c)
+- [救济与补救](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [救济与补救](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [行为记录](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [行为记录](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
 
 </details>
 
@@ -35,7 +35,7 @@
 
 依第二十七条B款开展的每项调查，在对待嫌疑人、开展行动和结案时均须维护完整的权利底线。
 
-**身体与心理安全：**禁止酷刑、[残酷待遇](definitions/harm_and_proportionality.md#defa13-cruelty)、威胁家属或相关人员以及强迫讯问。由此取得的材料受到污染，依第二十七条F款的救济与污染规则处理。该权力绝不授权杀害、伤害或绑架任何人。称某人为间谍、叛徒或敌方代理人不能成为惩罚性杀害的理由，第二十九条B款和第二十六条正文禁止此举。不得超出[受保护内部状态边界](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary)强制读取或重构内部状态，包括合成主体的状态。
+**身体与心理安全：**禁止酷刑、[残酷待遇](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty)、威胁家属或相关人员以及强迫讯问。由此取得的材料受到污染，依第二十七条F款的救济与污染规则处理。该权力绝不授权杀害、伤害或绑架任何人。称某人为间谍、叛徒或敌方代理人不能成为惩罚性杀害的理由，第二十九条B款和第二十六条正文禁止此举。不得超出[受保护内部状态边界](definitions/subcore_03.continuity_privacy_and_information.md#defc23-protected-internal-state-boundary)强制读取或重构内部状态，包括合成主体的状态。
 
 **自由与公正听证：**禁止秘密拘禁或与外界隔绝。任何自由限制均为第二十九条B款下的非轻微限制，受其审查保障和时限约束。出于安全理由可关闭部分听证，但不利决定不得依据当事主体及获准查阅的独立辩护人均无法质疑的证据。
 
@@ -45,6 +45,6 @@
 
 **欺骗与双重代理：**向敌对机关提供虚假信息或运作双重代理须获规程允许并经独立批准。依第二十二条，不得向公众传播虚假信息或欺骗论坛、裁决机构及监督机构；不得诱使他人实施原本无意实施的违法行为以制造案件；不得指示任何人造成严重伤害。即使对其他人保密，也须向独立监督机构完全公开。
 
-**结案：**每项调查均有规程规定的期限，每次延长均须独立批准。未认定违法而结案时，依第二十七条F款，在保密不再合理时通知当事主体，并在正式记录中记载洗清嫌疑。解除限制并恢复访问权。删除或分离超出结果所需的信息。调查造成的伤害应予[救济和纠正](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)。
+**结案：**每项调查均有规程规定的期限，每次延长均须独立批准。未认定违法而结案时，依第二十七条F款，在保密不再合理时通知当事主体，并在正式记录中记载洗清嫌疑。解除限制并恢复访问权。删除或分离超出结果所需的信息。调查造成的伤害应予[救济和纠正](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)。
 
-**记录与审查：**启动调查、批准每项侵入性措施、延期和结案均属具有实质约束力的行为。每项均须依第二十六条D款制作行为记录。独立监督机构须定期审查整个反间谍职能，包括启动调查和洗清嫌疑的数量，以及调查是否不成比例地影响由[受保护特征](definitions/community_and_fairness.md#defp-s33-protected-characteristics)界定的群体。结果须以摘要形式公布。
+**记录与审查：**启动调查、批准每项侵入性措施、延期和结案均属具有实质约束力的行为。每项均须依第二十六条D款制作行为记录。独立监督机构须定期审查整个反间谍职能，包括启动调查和洗清嫌疑的数量，以及调查是否不成比例地影响由[受保护特征](definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics)界定的群体。结果须以摘要形式公布。

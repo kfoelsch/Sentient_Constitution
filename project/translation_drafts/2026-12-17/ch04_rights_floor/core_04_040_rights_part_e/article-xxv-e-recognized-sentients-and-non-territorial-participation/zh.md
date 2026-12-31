@@ -18,9 +18,9 @@ status: AI-assisted draft; requires human review
 +<details>
 +<summary><strong><span style="color: #2563eb;">定义（O · M · A · C）</span></strong></summary>
 +
-+- [获承认的有感知者](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-+- [非无国籍状态](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-+- [不得排除有感知者](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
++- [获承认的有感知者](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-c)
++- [非无国籍状态](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
++- [不得排除有感知者](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-c)
 +
 +</details>
 +
@@ -28,7 +28,7 @@ status: AI-assisted draft; requires human review
 +
 +*简而言之：社区无需控制土地，也可采纳本宪法并承认有感知者。无论您居住在何处，或运行于何种承载基础之上，您都拥有切实途径来获得承认、参与、贡献、建立资格地位并获得公平补救，地理位置不得成为障碍。*
 +
-+[获承认的有感知者](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient)是指任何被采纳本宪法的制度（领土制、虚拟制或联邦制）承认为享有本宪法下基本权利底线保护、资格地位裁定和补救途径的有感知者，无论其物理位置或承载基础为何。
++[获承认的有感知者](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient)是指任何被采纳本宪法的制度（领土制、虚拟制或联邦制）承认为享有本宪法下基本权利底线保护、资格地位裁定和补救途径的有感知者，无论其物理位置或承载基础为何。
 +
 +**虚拟且不受地理限制的参与：**
 +
@@ -36,7 +36,7 @@ status: AI-assisted draft; requires human review
 +- **随处参与和贡献：**每位获承认的有感知者均享有不受地理限制的切实途径，以便：
 +  - 参与非领土社区生活、审议和自愿结社；
 +  - 提供工作、研究、守护和专业知识，并依**第二十八条**（*资格地位与参与状态*）取得贡献资格地位和能力许可；以及
-+  - 使用独立论坛和[补救与修复](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)。
++  - 使用独立论坛和[补救与修复](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)。
 +
 +  不得以物理边界、外部国家公民身份、没有物理居所或承载基础为由，阻止有感知者在虚拟或非领土采纳社区寻求承认、参与或贡献。
 +- **非领土参与与地方领土选举权：**承认保障基本权利底线资格地位、贡献途径和非领土社区参与。如果采纳制度也治理物理领土（例如土地、地方基础设施或物理居住地），可依**第十-B条**（*治理参与与投票资格*）和[子核心 19-C 投票资格](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement)，将仅限地方领土事务的投票或物理接待与地方利益关系或居住联系起来，但不得削减获承认有感知者的基本权利、贡献信用或非领土参与。

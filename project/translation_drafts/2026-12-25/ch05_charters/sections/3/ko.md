@@ -13,32 +13,32 @@
 - 상위 근거:
   - [§4](#4-the-right-to-form-and-five-narrow-limits);
   - [중대한 이해관계](core_00.000_preamble.md#material-stake);
-  - [비례성](definitions/harm_and_proportionality.md#defa-i7-proportionality); 장 시작 부분의 소유권 주장;
+  - [비례성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality); 장 시작 부분의 소유권 주장;
   - [제2장 §17 수탁 관리 규율 아래의 거버넌스](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
-  - [감독](definitions/apex_oversight_leg.md#oversight-constitutional);
-  - [책임성](definitions/apex_accountability_leg.md#accountability).
+  - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional);
+  - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability).
 - 하위 적용: [§5](#5-what-system-and-institutional-charters-must-state); [S8-B §3 시스템 등급 평가](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (S8-B §3) (*등급과 인증 깊이*); [S9-B §3.1 기관 등급](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1) (*기관 등급*); **CS-8.305** (*시스템 분류 체계*) 및 **S8-A** (*시스템 분류*) 등급 목록을 위해.
 - 함께 읽기:
   - **CI-6.205 §6** (*시스템 헌장과 기관 헌장의 내용, 검토 및 설립 양식*);
   - [S10-B §9.1 기관 및 지역 등록관](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars);
   - **CI-8.210** (*분류 관련 기관 의무*);
-  - [시스템 헌장](definitions/systems_institutions_charters.md#defc-s911-system-charter);
-  - [기관 헌장](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
+  - [시스템 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter);
+  - [기관 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter);
   - [XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*기관 설립과 사업 창출*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [시스템 헌장](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [기관 헌장](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
-- [분류에 따른 거버넌스](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
+- [시스템 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [기관 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
+- [분류에 따른 거버넌스](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
 
 <br>
 
-*시스템이나 기관이 한계 안에 있었는지 판단하려면 누구나 읽을 수 있도록 한계를 써야 한다. [영역별 중요성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 아홉 영역 중 하나라도 타인에게 실질적 영향을 주는 시스템은 공개 헌장이 필요하다. 기관은 운영하는 시스템에 맞는 헌장을 공개한다. P등급은 자율이며 난민에게 이불을 주는 바느질 모임이 그 예다.*
+*시스템이나 기관이 한계 안에 있었는지 판단하려면 누구나 읽을 수 있도록 한계를 써야 한다. [영역별 중요성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 아홉 영역 중 하나라도 타인에게 실질적 영향을 주는 시스템은 공개 헌장이 필요하다. 기관은 운영하는 시스템에 맞는 헌장을 공개한다. P등급은 자율이며 난민에게 이불을 주는 바느질 모임이 그 예다.*
 
 시스템 또는 기관 헌장은 헌장 당사자의 공개 범위로, 주장하는 권한과 주장하지 않는 권한, 행위 시 각 좌석의 보유자를 명시한다. 제6장 좌석은 이 범위에 배치되고 제8장 인증은 실제 운영과 대조한다. L등급 이상은 공개가 의무이고 P등급은 자율이다. 공개 의무가 있으면 정확성도 유지해야 한다.
 

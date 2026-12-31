@@ -13,12 +13,12 @@
 **وضعیت دسترسی:** محدود به‌طور پیش‌فرض ([Subcore 4-A §4 رده‌های وضعیت دسترسی](subcore_04.010_data_types.md#4-access-posture-bands)؛ [Subcore 4-A §7 طبقه‌بندی داده‌ها](subcore_04.010_data_types.md#7-data-classifications)).
 
 **حوزه‌های حریم خصوصی:**
-- [حریم خصوصی اطلاعاتی](definitions/privacy_and_information.md#defc22-privacy-informational) — اطلاعات شخصی و شباهت
-- [حفاظت از داده هویت](definitions/privacy_and_information.md#defc21-identity-data-protection) — استنباط مرتبط با هویت
-- [رابط شباهت و بازنمایی مستند](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) و [ماده IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*مالکیت بر شباهت و شهرت*) — شباهت و صدا
+- [حریم خصوصی اطلاعاتی](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — اطلاعات شخصی و شباهت
+- [حفاظت از داده هویت](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — استنباط مرتبط با هویت
+- [رابط شباهت و بازنمایی مستند](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) و [ماده IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*مالکیت بر شباهت و شهرت*) — شباهت و صدا
 - [ماده VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*مالکیت بر بدن*) — سوابق سلامت، زیست‌سنجی و مرتبط با بستر
 - [ماده IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*حقوق داده‌های تجربی و مشتق*) — داده خود موجود از تعاملاتش
-- [مرز نظارت](definitions/privacy_and_information.md#defc24-surveillance-boundary) — ثبت، پایش و پیگیری فعالیت موجودات
+- [مرز نظارت](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — ثبت، پایش و پیگیری فعالیت موجودات
 
 **تعریف:** اطلاعات درباره موجودی شناخته‌شده یا به‌طور معقول قابل شناسایی، از جمله موجود درگذشته، و اطلاعاتی که به‌تنهایی یا همراه اطلاعات دیگری که به‌طور معقول در دسترس است بتوان آن را به او مرتبط کرد. اطلاعات شخصی، روابط، رفتار، سلامت، امور مالی، هویت، انتساب و مشارکت و نیز استنباط‌ها درباره موجود را شامل می‌شود. نام مستعار، حذف نام، انتشار قبلی یا تغییر دارنده تا زمانی که شناسایی دوباره به‌طور معقول ممکن است، رفتار نوع I را پایان نمی‌دهد. مواد هویت و تأیید مانند اعتبارنامه، کلید، امضا و شناسه، هرگاه کار شناسایی یا احراز هویت کنند **همچنین نوع K** هستند ([§6 نوع K](#6-type-k-key--identity-and-verification-data)). نمونه‌ها:
 - **اعتبارنامه‌ها و شناسه‌ها:**

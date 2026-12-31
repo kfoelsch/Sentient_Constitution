@@ -41,7 +41,7 @@ Her sertifikasyon geçişi, [Alt çekirdek 9-B §4 Tüm Kurum Sertifikasyonu De�
    - [Alt çekirdek 8-B §4.3 Zamansal Tutarlılık Kısıtı](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint) uygulanır. Güvenlik, Doğruluk veya esenliğe yönelik öngörülebilir orta ya da uzun vadeli zarar ele alınmadığında yakın vadeli ölçütler, yerel uyum ve kısa vadeli verimlilik yeterli değildir. Bu bedelle kısa vadeli sonuçlara ödeme yapan yapı bulgudur.
    - Teşvik bütünlüğüne ilişkin kurumsal görevler **CI-4.215** (*Kaynak gözetimi ve teşvik bütünlüğü*) içinde kalır ve tekrarlanmadan alıntılanır.
 5. **Görev Haritası ve muhafaza:**
-   - [Şartın Görev Haritası](definitions/systems_institutions_charters.md#defc-s92-charter-role-map), mevcut, belirtildiği gibi doldurulmuş veya ikame edilmiş ve kurumun konu olduğu her Kurumsal Sertifikasyon Kaydı bakımından kurumdan [bağımsız](definitions/governance_architecture.md#independence) görevleri adlandırır.
+   - [Şartın Görev Haritası](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map), mevcut, belirtildiği gibi doldurulmuş veya ikame edilmiş ve kurumun konu olduğu her Kurumsal Sertifikasyon Kaydı bakımından kurumdan [bağımsız](definitions/subcore_03.accountability_governance_architecture.md#independence) görevleri adlandırır.
    - Bağımsız yol fiilen kullanılabilir.
    - Atanmamış bir yer, işlemeyen bir görev veya kurumun kendi hattı içindeki kayıt muhafızı bulgudur.
 6. **Atıf yapılan her sistem sertifikasyonunun güncelliği:**
@@ -54,7 +54,7 @@ Her sertifikasyon geçişi, [Alt çekirdek 9-B §4 Tüm Kurum Sertifikasyonu De�
        - görev sahibini gerçekte kimin yönettiği;
        - görev sahibine ne için ödeme ve terfi verildiği;
        - görev sahibinin işlevde doğrulanabilir olarak ne yaptığı ve
-       - [korunan bir bildirimde](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) bulunan veya hukuka ya da Anayasaya aykırı bir talimatı reddeden ([İkinci Bölüm §16.5 Direnme Görevi](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) görev sahibi dahil herhangi birinin bunun için cezalandırılıp cezalandırılmadığı.
+       - [korunan bir bildirimde](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) bulunan veya hukuka ya da Anayasaya aykırı bir talimatı reddeden ([İkinci Bölüm §16.5 Direnme Görevi](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) görev sahibi dahil herhangi birinin bunun için cezalandırılıp cezalandırılmadığı.
      - Kapsanan bir görevde bulunmayan personel tek tek kontrol edilmez. Personel güvenceleri kontrolü ([Beşinci Bölüm §7.6 Personel Güvenceleri Kontrolü](core_05.000_charters.md#76-staff-safeguards-check)) onları kapsar ve forumlar bunu da gözlenen işleyişe göre test eder. Şunları sorar:
        - kurumun atama, ücret, terfi ve görevden alma kuralları belirtilen amaca karşı çalışmayı ödüllendirmiyor mu;
        - korunan bir bildirim yolu var mı ve bu yolu kullanan veya hukuka ya da Anayasaya aykırı talimatı reddeden hiçbir personel cezalandırılmamış mı ve

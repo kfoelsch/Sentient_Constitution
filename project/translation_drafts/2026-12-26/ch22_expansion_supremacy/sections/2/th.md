@@ -16,8 +16,8 @@
 
 - อารัมภบท:
   - [หลักสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่บทนี้รับผิดชอบ:
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): รัฐธรรมนูญไม่หลังกฎหมายอื่นหรือใช้อำนาจลบล้างอย่างลับ ๆ;
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): ระบุความสัมพันธ์กับกฎหมายอื่นให้ทุกคนเห็น;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): รัฐธรรมนูญไม่หลังกฎหมายอื่นหรือใช้อำนาจลบล้างอย่างลับ ๆ;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): ระบุความสัมพันธ์กับกฎหมายอื่นให้ทุกคนเห็น;
   - [เป้าหมายสองประการตามรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims) ที่บทนี้รับใช้:
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing): สิ่งมีความรู้สึกยังได้รับการคุ้มครองทุกแห่งที่รัฐธรรมนูญใช้บังคับ;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): รัฐธรรมนูญเติบโตได้โดยคงความสมบูรณ์;

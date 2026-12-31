@@ -14,17 +14,17 @@
 
 - 上游依据:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [实质性约束行为记录](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [可归责行为](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [归责完整性](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [记录完整性](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [实质性约束行为记录](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [可归责行为](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [归责完整性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [记录完整性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - 下游应用: [CS-19.305 §10 可检查的可归责行为](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — 共同席位规则](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*机器可核查的基本表单，支持流程，不构成第二定义*).
 - 参阅: [§5 错误席位转交](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *简言之：每项实质性约束行为都有一份行为记录，说明发生了什么、谁担任各席位、作出了什么决定，以及质疑应提交至何处。*
 
-每项实质性约束行为都必须有一份可识别的[实质性约束行为记录](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)（**行为记录**）。行为记录可以纳入一份适用的流程特定正式记录中，也可以由一组可归责且保持完整性的相互关联正式记录组成。如果现有正式记录或关联记录组清楚识别所有必要要素、保留它们之间的链接及版本历史，并可通过授权的正式记录路径访问，则无需另行制作重复文件。
+每项实质性约束行为都必须有一份可识别的[实质性约束行为记录](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)（**行为记录**）。行为记录可以纳入一份适用的流程特定正式记录中，也可以由一组可归责且保持完整性的相互关联正式记录组成。如果现有正式记录或关联记录组清楚识别所有必要要素、保留它们之间的链接及版本历史，并可通过授权的正式记录路径访问，则无需另行制作重复文件。
 
 行为记录至少必须标明：
 

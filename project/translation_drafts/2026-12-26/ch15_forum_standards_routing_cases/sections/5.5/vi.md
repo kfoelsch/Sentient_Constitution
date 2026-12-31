@@ -9,7 +9,7 @@
 
 #### 5.5 Phản đối Hồ sơ Tư cách
 
-Phản đối Hồ sơ Tư cách là [Vụ việc rà soát](definitions/forums_and_routing.md#defa215-review-case). Quy tắc đầy đủ tại [Tiểu lõi 15-B §6 Khiếu nại Hồ sơ Vị thế](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). Bảo đảm gồm:
+Phản đối Hồ sơ Tư cách là [Vụ việc rà soát](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Quy tắc đầy đủ tại [Tiểu lõi 15-B §6 Khiếu nại Hồ sơ Vị thế](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). Bảo đảm gồm:
 
 - **Bất cứ lúc nào, từ khi nhận:** có thể phản đối Hồ sơ trước hay sau mọi lần nộp. Phản đối được ghi và Hồ sơ đặt *đang bị phản đối*; thời hạn theo tầng tính từ khi nhận.
 - **Không bao giờ về người lập:** phản đối Hồ sơ do Cơ quan Hồ sơ Dự phòng mở đến diễn đàn có thẩm quyền, không về cơ quan đó.

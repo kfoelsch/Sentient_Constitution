@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [유인 정렬](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [유인 정렬](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [신뢰성](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [신뢰성](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [의미 있는 행위주체성](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [의미 있는 행위주체성](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [유인 정렬](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [유인 정렬](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [신뢰성](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [신뢰성](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [의미 있는 행위주체성](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [의미 있는 행위주체성](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -31,7 +31,7 @@
 
 이 조는 신뢰와 안전 유인에 관한 권리 수준의 제약을 정한다.
 
-- **신뢰 정렬:** 유인이 신뢰성 실패, 위험 은폐, 기만, 자율성 훼손을 실질적으로 압박하면 시스템은 집행, 사후 수정, 이용자 경계에 주로 의존해서는 안 된다. 이는 최저 기준이며 세부 내용은 제3장 유인 정렬에 있다. [유인 정렬](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)
+- **신뢰 정렬:** 유인이 신뢰성 실패, 위험 은폐, 기만, 자율성 훼손을 실질적으로 압박하면 시스템은 집행, 사후 수정, 이용자 경계에 주로 의존해서는 안 된다. 이는 최저 기준이며 세부 내용은 제3장 유인 정렬에 있다. [유인 정렬](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment)
 
 - **안전 정렬:** 감각 있는 존재는 유인이 예측 가능한 해를 만드는 시스템에 노출되지 않을 권리가 있다. 신뢰성 저하, 위험 은폐, 정보 왜곡, 충분한 정보에 기반한 자율성 훼손이 포함된다. 직접, 지연, 간접, 누적 효과에도 적용된다. 신뢰를 해치는 압력은 영향에 비례해 공개하고 설계, 제약, 상쇄 장치로 완화하며 XVII-A, XVII-B, XVIII, 관련 제3장 및 지정된 시행 의무에 따라 감사, 이의 제기, 수정의 대상이 되어야 한다.
 

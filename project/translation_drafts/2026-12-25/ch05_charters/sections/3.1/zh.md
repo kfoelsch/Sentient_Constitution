@@ -7,11 +7,11 @@
 
 #### 3.1 谁必须发布
 
-L 类或更高类别的系统必须发布并维护[系统章程](definitions/systems_institutions_charters.md#defc-s911-system-charter)。L 类或更高类别的机构必须发布并维护适合其所运营系统的章程：
+L 类或更高类别的系统必须发布并维护[系统章程](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter)。L 类或更高类别的机构必须发布并维护适合其所运营系统的章程：
 
 | 机构运营、受托管理或实质控制的对象 | 应发布的文件 |
 | --- | --- |
-| 恰好一个需要系统章程的系统 | 只发布该系统章程，不另行发布第二份文件。章程须将机构列为受托管理者，并同时作为[机构章程](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)：一份文件涵盖两者。 |
+| 恰好一个需要系统章程的系统 | 只发布该系统章程，不另行发布第二份文件。章程须将机构列为受托管理者，并同时作为[机构章程](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)：一份文件涵盖两者。 |
 | 多于一个此类系统 | 发布机构章程，其中纳入这些系统各自现行的系统章程，并说明机构为何运营这些系统（[§5 章程必须载明的事项](#5-what-system-and-institutional-charters-must-state)）。 |
 | 没有此类系统 | 发布机构章程，载明该机构在[§5 章程必须载明的事项](#5-what-system-and-institutional-charters-must-state)中自身适用的项目；无需纳入系统章程。 |
 

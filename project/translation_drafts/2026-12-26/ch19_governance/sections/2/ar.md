@@ -16,10 +16,10 @@
 
 - الديباجة:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): الأركان التي يحملها هذا الفصل:
-    - [Participation](definitions/apex_participation_leg.md#participation): للمحكومين رأي فيمن يحكمهم وكيف؛
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): يجب اكتساب سلطة الحكم والمحافظة عليها والمساءلة عنها؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): المشروعية مفتوحة للمراجعة ولا يكفي ادعاؤها؛
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): تسقط السلطة أو تجدد في وقتها ولا تحاز للأبد؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): للمحكومين رأي فيمن يحكمهم وكيف؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): يجب اكتساب سلطة الحكم والمحافظة عليها والمساءلة عنها؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): المشروعية مفتوحة للمراجعة ولا يكفي ادعاؤها؛
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): تسقط السلطة أو تجدد في وقتها ولا تحاز للأبد؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): كلا الهدفين اللذين يخدمهما الفصل:
     - [Flourishing](core_00.000_preamble.md#flourishing): تستخدم سلطة الحكم لصالح الكائنات لا للسيطرة عليها؛
     - [Continuity](core_00.000_preamble.md#continuity): يبقي الحكم المشروع النظم المشتركة مستقرة عبر الأجيال؛

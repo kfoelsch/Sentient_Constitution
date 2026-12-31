@@ -26,7 +26,7 @@
 
 మూడు అధ్యాయాలు ఒకే గొలుసుగా పనిచేస్తాయి:
 
-- ఏర్పడిన పక్షం ఏమి చేస్తానని ప్రకటిస్తుంది, పనిచేసేటప్పుడు ప్రతి స్థానంలో ఎవరు ఉండవచ్చో చెబుతుంది ([C-S93](definitions/systems_institutions_charters.md#defc-s93-chartered-party)).
+- ఏర్పడిన పక్షం ఏమి చేస్తానని ప్రకటిస్తుంది, పనిచేసేటప్పుడు ప్రతి స్థానంలో ఎవరు ఉండవచ్చో చెబుతుంది ([C-S93](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party)).
 - ఆ స్థానాలను ఎలా వేరుగా ఉంచాలో చెబుతుంది ([6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)).
 - సిస్టమ్‌ను, వేరుగా సంస్థను ధృవీకరిస్తుంది. ప్రతిదీ స్థానాలను ఉపయోగించే ఒక బంధన చర్య. ఫలితాలను సిస్టమ్ లేదా సంస్థాగత చార్టర్‌కు పంపుతుంది. ([8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)).
 

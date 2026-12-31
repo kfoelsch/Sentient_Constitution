@@ -25,9 +25,9 @@ Jaminan Subinti 10-F bergantung pada urutan langkah dan isi catatan integrasi. M
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap hasil menyebut Catatan Kedudukan dan aturan yang mendasarinya;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): penelaah dapat memeriksa setiap langkah, termasuk yang dilakukan manual saat gangguan;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): langkah yang telah ditetapkan berjalan otomatis dan gangguan tidak menghentikan batas waktu;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap hasil menyebut Catatan Kedudukan dan aturan yang mendasarinya;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): penelaah dapat memeriksa setiap langkah, termasuk yang dilakukan manual saat gangguan;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): langkah yang telah ditetapkan berjalan otomatis dan gangguan tidak menghentikan batas waktu;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Perkembangan](core_00.000_preamble.md#flourishing): makhluk berkesadaran dapat melihat tepat mengapa jalur bersyarat terbuka atau tertutup;
     - [Kesinambungan](core_00.000_preamble.md#continuity): keputusan tetap berjalan dengan cara yang sama ketika teknologi gagal;

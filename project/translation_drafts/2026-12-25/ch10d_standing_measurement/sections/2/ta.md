@@ -26,8 +26,8 @@
 
 - - முன்னுரை:
   - - [அரசியலமைப்பு நாற்கூறு](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு சாரும் கூறுகள்
-    - - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): உதவியும் தீங்கும் அனைவருக்கும் ஒரே முறையில் அளவிடப்படுகின்றன;
-    - - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): அளவு நியாயமாகப் பயன்படுத்தப்பட்டதா எனப் பொதுவான அளவுகோல் காட்டுகிறது;
+    - - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): உதவியும் தீங்கும் அனைவருக்கும் ஒரே முறையில் அளவிடப்படுகின்றன;
+    - - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): அளவு நியாயமாகப் பயன்படுத்தப்பட்டதா எனப் பொதுவான அளவுகோல் காட்டுகிறது;
   - - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவையாற்றும் இரு நோக்கங்கள்
     - - [செழிப்பு](core_00.000_preamble.md#flourishing): ஒத்த நிகழ்வுகளுக்கு ஒத்த அளவு நியாயமான நடத்தையின் அடிப்படை;
     - - [தொடர்ச்சி](core_00.000_preamble.md#continuity): நிலையான அளவுகோல் ஆண்டுகளுக்கிடையே அளவுகளை ஒப்பிட உதவும்;

@@ -12,7 +12,7 @@
 
 > یہ فائل حساس ہستیوں کے آئین کا حصہ ہے اور باقی بنیادی متن کے ساتھ ایک متن کے طور پر پڑھنے پر ہی پابند ہے۔ چھٹا باب عملوں میں فعلی آزادی اور فرائض کی علیحدگی کی شرط بیان کرتا ہے۔ یہ شائع شدہ نشست نقشے والے چارٹر کے پانچویں باب کے بعد اور نظام کی مطابقت کی تصدیق سے شروع ہونے والے آئینی عملوں سے پہلے ہے۔ [نظام کا منشور یا ادارہ جاتی منشور](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [S8-B — نظام کی مطابقت کی تصدیق](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 >
-> - آئینی ذمہ داری: الگ نشستوں سے مادی طور پر پابند اعمال کے فرائض کی علیحدگی، عمل کے ریکارڈ کا کم از کم مواد، عامل اور اس کی مادی کنٹرول لائن سے آزادی، شائع شدہ تعیناتی، تنازع، خالی نشست، متبادل اور غلط نشست کی راہ، متناسب مشترک بندوبست، قابل انتساب حوالگی اور بعد کے عملوں کی کم از کم آزادی۔ آزاد اداروں کے معیاری تقاضے 2026-11-20 کو ساتویں باب میں منتقل ہوئے۔ [مادی طور پر پابند عمل کے ریکارڈ](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [مادی کنٹرول لائن](definitions/governance_architecture.md#defa-s48-material-control-line)
+> - آئینی ذمہ داری: الگ نشستوں سے مادی طور پر پابند اعمال کے فرائض کی علیحدگی، عمل کے ریکارڈ کا کم از کم مواد، عامل اور اس کی مادی کنٹرول لائن سے آزادی، شائع شدہ تعیناتی، تنازع، خالی نشست، متبادل اور غلط نشست کی راہ، متناسب مشترک بندوبست، قابل انتساب حوالگی اور بعد کے عملوں کی کم از کم آزادی۔ آزاد اداروں کے معیاری تقاضے 2026-11-20 کو ساتویں باب میں منتقل ہوئے۔ [مادی طور پر پابند عمل کے ریکارڈ](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [مادی کنٹرول لائن](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 > - اصول کا ماخذ فعلی آزادی برقرار رکھنے کا تقاضا کرتا ہے اور یہاں نشستوں کی ساخت کی طرف رہنمائی کرتا ہے۔ [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - یہ چارٹر کردار نقشے پر ادارہ جاتی نشستیں، کم از کم عملہ، نو نشست اقسام، تفویض کردہ اداروں کی تشکیل اور تحقیقات کی علیحدگی طے کرتا ہے۔ [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - نفاذ کا متن نشستیں متعین اور فعال کرتا ہے۔ سخت شرائط اور محدود خصوصی اختیار کی اقسام شامل کر سکتا ہے، اس باب کو محدود نہیں کر سکتا۔ [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
@@ -48,11 +48,11 @@
   - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - ساتھ پڑھیں:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
-  - [قابل انتساب عمل](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [انتساب کی سالمیت](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [قابل آڈٹ ہونا](definitions/transparency_and_audit.md#defo11-auditability);
-  - [قابل اعتراض ہونا](definitions/accountability_and_redress.md#defa-s17-contestability);
-  - [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality);
+  - [قابل انتساب عمل](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [انتساب کی سالمیت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [قابل آڈٹ ہونا](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability);
+  - [قابل اعتراض ہونا](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+  - [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality);
 </details>
 
 <br>

@@ -7,7 +7,7 @@
 
 ### Статья XXXII: конституционная эволюция и недопущение закрепления
 
-<strong><span style="color: #2563eb;">Определение:</span></strong> [Управление](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">Определение:</span></strong> [Управление](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *Проще говоря: **Статья XXXII** (*Конституционная эволюция и недопущение закрепления*) устанавливает запрет на постоянную фиксацию порядка управления. Правила о том, кто принимает решения, как участвуют разумные существа, как взвешиваются голоса и как распределяются средства, должны постоянно подтверждать, что они по-прежнему служат Конституции. Они не могут застыть только потому, что они старые, привычные или удобны уже находящимся у власти. Если развивается сама Конституция, изменения должны происходить открыто и с изложением оснований — не через чрезвычайные обходные пути или скрытые приёмы реализации. Пересмотр необходимо ускорять при появлении признаков захвата, исключения или сбоя.*
 

@@ -20,7 +20,7 @@
 
 *쉽게 말해 의회는 세금을 제정하거나 유지하기 전에 다음 질문 모두에 서면으로 그렇다고 답할 수 있어야 한다.*
 
-모든 세금과 그 변경은 이 기준을 충족해야 한다. 의회는 [행위 기록](definitions/governance_architecture.md#act-record)에 각 기준을 어떻게 충족하는지 밝힌다.
+모든 세금과 그 변경은 이 기준을 충족해야 한다. 의회는 [행위 기록](definitions/subcore_03.accountability_governance_architecture.md#act-record)에 각 기준을 어떻게 충족하는지 밝힌다.
 
 - **공정과 공개:**
   - **적법과 공개:**

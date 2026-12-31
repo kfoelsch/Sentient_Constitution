@@ -18,20 +18,20 @@
   - **CF-15.410** (*formación del panel, divulgación, recusación y constitución lícita del tribunal*).
 - Remisión al foro: [Capítulo Quince §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) (*Sede predeterminada e intereses principales*); [Capítulo Quince §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) (*regla contra juzgarse a sí mismo entre foros*).
 - Leer con:
-  - [Equidad procesal](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
-  - [Impugnabilidad](definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Captura del sistema](definitions/capture_and_resistance.md#defc-s102-system-capture), y
-  - [Familia de foros, constitucional](definitions/forums_and_routing.md#defa26-forum-family-constitutional).
+  - [Equidad procesal](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness),
+  - [Impugnabilidad](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [Captura del sistema](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture), y
+  - [Familia de foros, constitucional](definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definiciones (O · M · A · C)</span></strong></summary>
 
-- [Equidad procesal](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Impugnabilidad](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Captura del sistema](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
-- [Familia de foros, constitucional](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/forums_and_routing.md#forum-family-constitutional-c)
+- [Equidad procesal](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Impugnabilidad](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Captura del sistema](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
+- [Familia de foros, constitucional](definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional) · [M](definitions/subcore_03.accountability_forums_and_routing.md#forum-family-constitutional-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#forum-family-constitutional-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#forum-family-constitutional-c)
 
 </details>
 

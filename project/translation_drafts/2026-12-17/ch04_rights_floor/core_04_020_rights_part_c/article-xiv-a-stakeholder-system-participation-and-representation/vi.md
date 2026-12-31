@@ -16,7 +16,7 @@
 - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [Tứ diện Hiến pháp](core_00.000_preamble.md#constitutional-tetrad)
 - [lợi ích vật chất](core_00.000_preamble.md#material-stake)
-- [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)
+- [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)
 - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 - Tầng: **Sự tham gia của Bên liên quan trong Hệ thống (SSP)**. Khác với ủy quyền tại **Tầng Hợp đồng Hiến pháp (CCL)**.
 
@@ -25,10 +25,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Bên liên quan](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
-- [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Công bằng thủ tục](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Khả năng bị phản đối](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Bên liên quan](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-c)
+- [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Công bằng thủ tục](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Khả năng bị phản đối](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -44,14 +44,14 @@
   - cơ hội thực tế để bên liên quan bị ảnh hưởng phản đối quyết định, phù hợp với các bảo vệ về triển khai xét xử đã được thông qua.
 - **Đại diện và tư cách trong quyết định có tác động lớn:** Đối với quyết định có tác động vật chất lớn, thiết kế quản trị phải:
   - lập hồ sơ về việc lập bản đồ các nhóm bên liên quan;
-  - duy trì con đường đại diện cho từng nhóm chịu ảnh hưởng đáng kể. Nếu quyết định ảnh hưởng đáng kể đến [chủ thể có cảm nhận đang phát triển](definitions/development_family_care.md#defp32-developing-sentient) hoặc ràng buộc các thế hệ tương lai theo [Trách nhiệm Liên thế hệ](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), Con đường mặc định là một Ghế Thanh niên trong cơ quan quyết định hoặc tư vấn. Chỉ dùng con đường khác khi hồ sơ quyết định cho thấy con đường đó đem lại tiếng nói bình đẳng. ([Ghế Thanh niên](definitions/development_family_care.md#defp34-youth-seat)).
+  - duy trì con đường đại diện cho từng nhóm chịu ảnh hưởng đáng kể. Nếu quyết định ảnh hưởng đáng kể đến [chủ thể có cảm nhận đang phát triển](definitions/subcore_03.participation_development_family_care.md#defp32-developing-sentient) hoặc ràng buộc các thế hệ tương lai theo [Trách nhiệm Liên thế hệ](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), Con đường mặc định là một Ghế Thanh niên trong cơ quan quyết định hoặc tư vấn. Chỉ dùng con đường khác khi hồ sơ quyết định cho thấy con đường đó đem lại tiếng nói bình đẳng. ([Ghế Thanh niên](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat)).
   - bảo toàn tư cách thủ tục cho các nhóm chịu ảnh hưởng do phụ thuộc và nhóm rủi ro cao, kể cả khi họ không có quyền lực thị trường hoặc thể chế thông thường.
 - **Cổng chính danh trước khi thông qua ràng buộc:** Không quyết định nào có tác động vật chất lớn có hiệu lực ràng buộc nếu chưa hoàn tất và ghi hồ sơ các bước kiểm tra tính chính đáng trước khi thông qua. Hồ sơ kiểm tra phải bao gồm:
   - mức độ đầy đủ của sự tham gia;
   - phạm vi bao phủ các nhóm chịu ảnh hưởng;
   - ghi nhận ý kiến bất đồng;
   - giải thích cách đánh giá các phương án khác có liên quan đáng kể nhưng không được chọn.
-- **Hồ sơ Hành vi:** Khi quyết định đó là một [hành vi ràng buộc vật chất](definitions/governance_architecture.md#defa-s33-materially-binding-act), [Hồ sơ Hành vi](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) phải chứa hoặc dẫn liên kết đến:
+- **Hồ sơ Hành vi:** Khi quyết định đó là một [hành vi ràng buộc vật chất](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act), [Hồ sơ Hành vi](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) phải chứa hoặc dẫn liên kết đến:
   - bản đồ các nhóm bên liên quan và con đường đại diện đã sử dụng;
   - hồ sơ tham gia, các bước kiểm tra tính chính đáng và phần giải thích đã đưa ra;
   - con đường phản đối và tình trạng xử lý.

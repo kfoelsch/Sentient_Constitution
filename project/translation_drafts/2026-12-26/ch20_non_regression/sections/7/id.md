@@ -16,7 +16,7 @@
   - [Subinti 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) dan [Bab Empat Belas](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) pemilik kanonis.
 - Hilir: teks pelaksanaan untuk mekanisme pelaksanaan peninjauan.
 - Baca bersama:
-  - [Susunan Kewenangan dan Hierarki Internal](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [Susunan Kewenangan dan Hierarki Internal](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [Bab Satu — daftar pemilik konstitusional](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) tentang jalur perubahan dan penggabungan;
   - [Bab Dua puluh satu](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) untuk uji prosedural yang tidak menggandakan taksonomi klasifikasi slot.

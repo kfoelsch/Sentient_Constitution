@@ -11,16 +11,16 @@
 
 - 上游：原则：[第二章 §7 自由](core_02.000_values_principles.md#7-freedom-bounded-agency)及[§7.1 限制纪律](core_02.000_values_principles.md#71-limitation-discipline)。
 - 下游：**第 VI-A 条**（*尊严与平等道德地位*）的尊严底线、**第 VI-C 条**（*不歧视*）、**第 VII-A 条**（*身体的自我所有权*）；**第 VIII-C 条**（*衍生、实例化与母系统关系*）规范合成、混合及运营者控制的创造；新有感知能力者诞生后的照护由**第 VIII-F 条**（*发展中的有感知能力者、最佳利益与渐进能力*）规范。
-- 与[家庭、照护、生育自主权与实例化](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation)（主题组归属），以及第三章的*生育自主权*、*同意*、*胁迫与操纵*一并阅读。
+- 与[家庭、照护、生育自主权与实例化](definitions/subcore_03.participation_development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation)（主题组归属），以及第三章的*生育自主权*、*同意*、*胁迫与操纵*一并阅读。
 
 </details>
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [生育自主权](definitions/development_family_care.md#defp-s46-reproductive-autonomy) · [O](definitions/development_family_care.md#defp-s46-reproductive-autonomy) · [M](definitions/development_family_care.md#reproductive-autonomy-constitutional-a) · [A](definitions/development_family_care.md#reproductive-autonomy-constitutional-a) · [C](definitions/development_family_care.md#reproductive-autonomy-constitutional-c)
-- [同意](definitions/agency_consent_expression.md#defp-s12-consent) · [O](definitions/agency_consent_expression.md#defp-s12-consent) · [M](definitions/agency_consent_expression.md#consent-constitutional-a) · [A](definitions/agency_consent_expression.md#consent-constitutional-a) · [C](definitions/agency_consent_expression.md#consent-constitutional-c)
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [生育自主权](definitions/subcore_03.participation_development_family_care.md#defp-s46-reproductive-autonomy) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s46-reproductive-autonomy) · [M](definitions/subcore_03.participation_development_family_care.md#reproductive-autonomy-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#reproductive-autonomy-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#reproductive-autonomy-constitutional-c)
+- [同意](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [M](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-c)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 <br>

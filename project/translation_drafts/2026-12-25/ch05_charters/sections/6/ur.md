@@ -31,15 +31,15 @@
   - **CI-6.205 §2** ;
   - **CI-19.205 §5** ;
   - [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries).
-- کے ساتھ پڑھیں: [مادی کنٹرول کی لکیر](definitions/governance_architecture.md#defa-s48-material-control-line); [حیثیت کا ریکارڈ](definitions/standing.md#defa312-standing-record).
+- کے ساتھ پڑھیں: [مادی کنٹرول کی لکیر](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); [حیثیت کا ریکارڈ](definitions/subcore_03.accountability_standing.md#defa312-standing-record).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [چارٹر رول کا نقشہ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/systems_institutions_charters.md#charter-role-map-a) · [A](definitions/systems_institutions_charters.md#charter-role-map-a) · [C](definitions/systems_institutions_charters.md#charter-role-map-c)
-- [سسٹم چارٹر](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/systems_institutions_charters.md#system-charter-a) · [A](definitions/systems_institutions_charters.md#system-charter-a) · [C](definitions/systems_institutions_charters.md#system-charter-c)
-- [ادارہ جاتی چارٹر](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/systems_institutions_charters.md#institutional-charter-a) · [A](definitions/systems_institutions_charters.md#institutional-charter-a) · [C](definitions/systems_institutions_charters.md#institutional-charter-c)
+- [چارٹر رول کا نقشہ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#charter-role-map-c)
+- [سسٹم چارٹر](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-charter-c)
+- [ادارہ جاتی چارٹر](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#institutional-charter-c)
 
 </details>
 
@@ -47,4 +47,4 @@
 
 *سادہ الفاظ میں: سسٹم چارٹر یا انسٹی ٹیوشنل چارٹر وہ ہے جہاں سیٹوں کے نام ہوتے ہیں۔ اس میں ایک شائع شدہ فہرست ہوتی ہے جو اس کے احاطہ کیے گئے اعمال کے لیے ہر نشست پر فائز ہو سکتا ہے، اس لیے کوئی پارٹی اپنا چیکر منتخب نہیں کر سکتی۔ ایک درست سیٹ پلیسمنٹ کے طور پر شمار ہونے والے قواعد باب آٹھ میں رہتے ہیں۔ کھڑے ریکارڈ کو محفوظ رکھنا کوئی الگ فہرست نہیں ہے: یہ وہی نقشہ ہے۔*
 
-ہر نظام کا چارٹر یا ادارہ جاتی چارٹر ایک رکھتا ہے۔ [چارٹر رول کا نقشہ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map): ہر نشست پر کون ہے اس کی شائع شدہ فہرست۔ [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) ہر اس اختیار کرنے والے سے اس کی ضرورت ہوتی ہے جو مادی طور پر پابند کارروائیاں کرتا ہے اور کہتا ہے کہ اسے کیا نام دینا چاہئے۔ یہ سیکشن کہتا ہے کہ سسٹم چارٹر یا ادارہ جاتی چارٹر اس کے ساتھ کیا کرتا ہے۔
+ہر نظام کا چارٹر یا ادارہ جاتی چارٹر ایک رکھتا ہے۔ [چارٹر رول کا نقشہ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map): ہر نشست پر کون ہے اس کی شائع شدہ فہرست۔ [6 §6](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) ہر اس اختیار کرنے والے سے اس کی ضرورت ہوتی ہے جو مادی طور پر پابند کارروائیاں کرتا ہے اور کہتا ہے کہ اسے کیا نام دینا چاہئے۔ یہ سیکشن کہتا ہے کہ سسٹم چارٹر یا ادارہ جاتی چارٹر اس کے ساتھ کیا کرتا ہے۔

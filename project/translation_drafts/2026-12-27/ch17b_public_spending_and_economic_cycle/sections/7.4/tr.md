@@ -12,7 +12,7 @@ Formül şu koşullarda uygulanır:
 
 - **Yumuşak değişim:**
   - **Ani kayıp yok:** Fark kapanırken veya ekosistem toparlanırken ağırlık aşamalı azalır, böylece bölge iyi yaptığı için cezalandırılmaz.
-  - **Zaman içinde değerlendirme:** Tutarlar her yıl değil her [finansman döngüsü](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) üzerinden karşılaştırılır. Bölüm 6 uyarınca durgun bölgeye gönderilen ek iş ayrı gösterilir.
+  - **Zaman içinde değerlendirme:** Tutarlar her yıl değil her [finansman döngüsü](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) üzerinden karşılaştırılır. Bölüm 6 uyarınca durgun bölgeye gönderilen ek iş ayrı gösterilir.
 - **Nereye gider:**
   - **Verilme nedenine:** Ekonomik fark için verilen para farkı kapatmaya harcanır ve düşük gelirli yarıya ulaşır. Çevre parası koruma ve onarıma harcanır. Bölge iki sonucu da gösterir.
   - **Eklenir, yer değiştirmez:** Bölge bu para geldi diye aynı amaçtaki kendi harcamasını kesmez.

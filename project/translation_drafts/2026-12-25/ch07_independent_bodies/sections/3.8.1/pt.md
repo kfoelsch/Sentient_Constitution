@@ -9,5 +9,5 @@
 
 Quando adotantes compartilham um órgão ou usam o de outro, os seres de cada um mantêm suas proteções.
 
-- Órgãos compartilhados ou emprestados: deveres e proteções continuam para cada adotante e seus seres, inclusive acesso a registros, vias de contestação e auditorias exigidas. Cada adotante lista o órgão e o link do acordo publicado no rol institucional de [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) sob [22 §12.4.2](core_20.000_amendment_ratification.md#1242-adoption-charter);
+- Órgãos compartilhados ou emprestados: deveres e proteções continuam para cada adotante e seus seres, inclusive acesso a registros, vias de contestação e auditorias exigidas. Cada adotante lista o órgão e o link do acordo publicado no rol institucional de [Adoption Charter](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) sob [22 §12.4.2](core_20.000_amendment_ratification.md#1242-adoption-charter);
 - Uso do órgão de outro: o acordo publicado preserva a contestação e privacidade de cada ser do usuário e indica sua contribuição ao piso e à reserva.

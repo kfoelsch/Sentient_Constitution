@@ -32,7 +32,7 @@
       - गठन जाँच या प्रमाणन पार करना;
   - किसी संरक्षित सूचनादाता या गैरकानूनी अथवा असंवैधानिक निर्देश मानने से इनकार करने वाले चेतन से किसी भी तरीके से प्रतिशोध लेना, जहाँ रिपोर्ट या इनकार उस संस्था या उद्यम से संबंधित था;
 - **दबाना और पुरस्कार:**
-  - संस्था या उद्यम के माध्यम से की गई [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) रिपोर्ट को दबाना, दफनाना या लेने से इनकार करना, जिसमें [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) की सीमा पार होने की अंदरूनी व्यक्ति की रिपोर्ट शामिल है; या
+  - संस्था या उद्यम के माध्यम से की गई [Protected Reporting (Whistleblowing)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) रिपोर्ट को दबाना, दफनाना या लेने से इनकार करना, जिसमें [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) की सीमा पार होने की अंदरूनी व्यक्ति की रिपोर्ट शामिल है; या
   - [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) के अंतर्गत सूचना मिलने के बाद संस्था या उद्यम से मिले असंगत पुरस्कार को जानते हुए रखना।
 
 **रोक क्या बंद करती है**
@@ -47,7 +47,7 @@
 - **अपने आप प्रतिबंधित नहीं करता:**
   - **अन्य संस्थाएँ और हिस्सेदारी:**
     - प्रतिबंधित मार्ग से बाहर किसी संस्था या उद्यम को बनाना या उसका नेतृत्व करना;
-    - संबंधित संस्था सहित किसी संस्था या उद्यम से जुड़ना, उसमें काम करना, उसकी सेवा लेना या उसका [हितधारक](definitions/collective_choice_and_association.md#defp-s61-stakeholder) होना, ऐसी भूमिका में जिसमें शासन, नियंत्रण या स्वामित्व का अधिकार न हो;
+    - संबंधित संस्था सहित किसी संस्था या उद्यम से जुड़ना, उसमें काम करना, उसकी सेवा लेना या उसका [हितधारक](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) होना, ऐसी भूमिका में जिसमें शासन, नियंत्रण या स्वामित्व का अधिकार न हो;
   - **संस्था, संपत्ति और न्यूनतम अधिकार:**
     - स्वयं संस्था या उद्यम का अस्तित्व या संचालन, जिसका नेतृत्व कोई अन्य वैध धारक कर सकता है;
     - निष्क्रिय हिस्सेदारी जिसमें नियंत्रण, मत या नियुक्तियों पर राय का अधिकार न हो, हालाँकि उससे देय उपचार वसूल किया जा सकता है; या

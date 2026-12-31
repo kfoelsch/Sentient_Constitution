@@ -16,9 +16,9 @@
 
 - دیباچه:
   - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این فصل پشتیبانی می‌کند:
-    - [مشارکت](definitions/apex_participation_leg.md#participation): حس‌مندان مجالس خود را برمی‌گزینند، می‌توانند پرسش‌ها را به برگه رأی ببرند و هر رأی را ببینند؛
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): اعضا و قوه‌های اجرایی در هر سابقه عمل پاسخگو هستند و می‌توان آن‌ها را جایگزین کرد؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): مجالس از قوه اجرایی پرسش می‌کنند و آن را برکنار می‌کنند و مجامع هر عمل مجلس را بررسی می‌کنند؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): حس‌مندان مجالس خود را برمی‌گزینند، می‌توانند پرسش‌ها را به برگه رأی ببرند و هر رأی را ببینند؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): اعضا و قوه‌های اجرایی در هر سابقه عمل پاسخگو هستند و می‌توان آن‌ها را جایگزین کرد؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): مجالس از قوه اجرایی پرسش می‌کنند و آن را برکنار می‌کنند و مجامع هر عمل مجلس را بررسی می‌کنند؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این فصل در خدمت آن‌هاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): قواعد عمومی و بودجه‌ها نزدیک به جوامعی وضع می‌شوند که تحت آن‌ها زندگی می‌کنند؛
     - [پیوستگی](core_00.000_preamble.md#continuity): اضطرارهای نوع‌بندی‌شده به‌موقع پایان می‌یابند و انتخابات از سر گرفته می‌شود، تا خودحکمرانی از بحران جان به در برد؛

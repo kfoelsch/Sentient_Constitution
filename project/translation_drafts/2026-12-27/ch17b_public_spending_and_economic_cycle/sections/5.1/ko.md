@@ -10,8 +10,8 @@
 
 각 지표는 경제가 정상 상태에서 얼마나 벗어났는지 연속적으로 측정한다.
 
-- **전국:** [전국 경제 지표](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge)는 국가라고 자칭하는지와 무관하게 채택 주체 전체를 다룬다.
-- **지역:** [지역 경제 지표](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge)는 한 지역을 그 지역 자체의 정상 상태와 비교한다. 지역이 있는 채택 주체는 지역마다 하나씩 유지한다.
+- **전국:** [전국 경제 지표](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge)는 국가라고 자칭하는지와 무관하게 채택 주체 전체를 다룬다.
+- **지역:** [지역 경제 지표](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge)는 한 지역을 그 지역 자체의 정상 상태와 비교한다. 지역이 있는 채택 주체는 지역마다 하나씩 유지한다.
 
 같은 세 기준점이 각 지표의 척도를 정한다.
 

@@ -20,11 +20,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [자산 시정](definitions/reopening_and_review.md#defc-i4-asset-remediation) · [O](definitions/reopening_and_review.md#defc-i4-asset-remediation) · [M](definitions/reopening_and_review.md#asset-remediation-a) · [A](definitions/reopening_and_review.md#asset-remediation-a) · [C](definitions/reopening_and_review.md#asset-remediation-c)
-- [실질적 공정성](definitions/community_and_fairness.md#defp-s35-substantive-fairness) · [O](definitions/community_and_fairness.md#defp-s35-substantive-fairness) · [M](definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
-- [보호된 신고](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
-- [필요성](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [비례성](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [자산 시정](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) · [O](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) · [M](definitions/subcore_03.continuity_reopening_and_review.md#asset-remediation-a) · [A](definitions/subcore_03.continuity_reopening_and_review.md#asset-remediation-a) · [C](definitions/subcore_03.continuity_reopening_and_review.md#asset-remediation-c)
+- [실질적 공정성](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#substantive-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#substantive-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#substantive-fairness-constitutional-c)
+- [보호된 신고](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [필요성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [비례성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -36,13 +36,13 @@
 
 무언가를 합법적으로 소유하거나 사용한다면 채택 전환이 이를 자의적으로 빼앗을 수 없다. 다만 장 10이 위반을 기록에 남긴 뒤에도 해당 자산을 계속 가동하는 것이 알려진 대규모 헌법 위반을 명백히 지속시키는 경우, 소유권은 그 자산을 보호하지 않는다. 이때 전환은 피해를 막기 위해 조치할 수 있지만, 이 조항과 CI-4.275 §1부터 §3까지의 보호조치 아래에서만 가능하다. · [10-B 준수, 위반 및 적격성](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)
 
-제XXXIII-A조(“단계적 채택 및 권리 바닥의 연속성”)에 따른 문서화된 채택 전환 계획은 아래 보호조치를 전제로, 채택 전환 기간에만 중대하게 비준수인 시스템이나 재산의 신속한 시정을 허가할 수 있다. 범위, 허용 조치 및 절차는 CI-4.275 §1부터 §3에 규정되어 있다. · [자산 시정](definitions/reopening_and_review.md#defc-i4-asset-remediation)
+제XXXIII-A조(“단계적 채택 및 권리 바닥의 연속성”)에 따른 문서화된 채택 전환 계획은 아래 보호조치를 전제로, 채택 전환 기간에만 중대하게 비준수인 시스템이나 재산의 신속한 시정을 허가할 수 있다. 범위, 허용 조치 및 절차는 CI-4.275 §1부터 §3에 규정되어 있다. · [자산 시정](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation)
 
 채택 전환 범위의 박탈 또는 인센티브 프로그램은 다음을 충족해야 한다.
 
 - 입증 가능한 **필요성**과 **비례성**을 갖추고 최소 제한·기간 한정·심사 가능 제약 원칙을 준수할 것.
 - 조치와 함께 통지와 명시된 사유를 제공하고, 연기가 엄격히 필요한 경우에는 restore-challenge 기간 안에 이를 복구할 것(장 17 §5). 실행 가능한 이의제기 경로도 제공할 것.
-- 제VI-C조와 V-B조 및 실질적 공정성에 따라 **차별적**, **구실을 위한**, **선택적** 집행을 방지할 것. · [최소 제한, 기한 및 심사 가능한 제약 원칙](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 적시 해결](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [실질적 공정성](definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+- 제VI-C조와 V-B조 및 실질적 공정성에 따라 **차별적**, **구실을 위한**, **선택적** 집행을 방지할 것. · [최소 제한, 기한 및 심사 가능한 제약 원칙](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) · [17 §5 적시 해결](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) · [실질적 공정성](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)
 
 박탈 또는 제한의 주된 효과가 시정, 원상회복, 보존 또는 장래 보호를 초과하면 제XXIX-B조(“제한의 하한”)가 적용된다.
 

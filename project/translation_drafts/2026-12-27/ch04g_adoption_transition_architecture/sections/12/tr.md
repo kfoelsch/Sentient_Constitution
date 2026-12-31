@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Üst kaynak: [Madde XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Aşamalı benimseme ve haklar tabanının sürekliliği*), [Madde XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Kısıtlama görevleri, sunum görevleri ve uygulama hazırlığı*), and [Madde XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Başarısızlık çıkışları, yeniden temel belirleme ve izlenebilirlik*).
-- Birlikte okuyun: [§11 Haklar Tabanına Erişim Sicili](#11-rights-floor-attainment-ledger) and [Kısıtlama Kaydı](definitions/adoption_and_transition.md#defc-i45-restraint-record).
+- Birlikte okuyun: [§11 Haklar Tabanına Erişim Sicili](#11-rights-floor-attainment-ledger) and [Kısıtlama Kaydı](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record).
 
 </details>
 

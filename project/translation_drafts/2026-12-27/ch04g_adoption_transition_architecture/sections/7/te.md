@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">సంబంధాలు</span></strong></summary>
 
 - పైస్థాయి: [ఆర్టికల్ XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*ప్రస్తుత రూపాలు, పరిరక్షణ, తప్పుగా అమరిన ప్రోత్సాహకాల మినహాయింపు*) మరియు [ఆర్టికల్ XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*అననుగుణ ఆస్తులు, వ్యవస్థలు, స్వచ్ఛంద బదిలీ ప్రోత్సాహకాలు*).
-- చదవవలసినది: [ఆస్తి సరిదిద్దడం](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- చదవవలసినది: [ఆస్తి సరిదిద్దడం](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

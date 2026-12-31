@@ -15,14 +15,14 @@
 - অখণ্ডতা ও শাসনের প্রেক্ষাপট: চূড়ান্ত চতুর্দশ অধ্যায়ের নির্ধারণ প্রধান বিবেচ্য হলে অখণ্ডতা-শ্রেণির নির্দেশনার জন্য [পঞ্চদশ অধ্যায়](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000); শাসন কর্তৃত্ব, নির্বাচন বা তত্ত্বাবধানের বৈধতা গুরুত্বপূর্ণভাবে বিকৃত হলে [ঊনবিংশ অধ্যায়](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000)।
 - সঙ্গে পড়ুন:
   - **জবাবদিহি ও নিরীক্ষা:**
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability),
-    - [নিরীক্ষাযোগ্যতা](definitions/transparency_and_audit.md#defo11-auditability), স্বার্থসংঘাতের নিয়ন্ত্রণ,
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [নিরীক্ষাযোগ্যতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), স্বার্থসংঘাতের নিয়ন্ত্রণ,
   - **প্রণোদনা ও তদারকি:**
-    - [প্রণোদনার সামঞ্জস্য](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight-constitutional),
+    - [প্রণোদনার সামঞ্জস্য](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional),
   - **ন্যায্যতা ও দখল:**
-    - [প্রক্রিয়াগত ন্যায্যতা](definitions/community_and_fairness.md#defp-s31-procedural-fairness), and
-    - [ব্যবস্থার দখল](definitions/capture_and_resistance.md#defc-s102-system-capture).
+    - [প্রক্রিয়াগত ন্যায্যতা](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), and
+    - [ব্যবস্থার দখল](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 - বাস্তবায়নের প্রেক্ষাপট: প্রাসঙ্গিক ক্ষেত্রে [CJS-3.110 §6 — অখণ্ডতা নিশ্চিতকরণ ও স্থিতিস্থাপকতার কার্যক্রম](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)-এর গৃহীত দুর্নীতিবিরোধী ও অনুচিত প্রভাব নিরীক্ষাযোগ্যতার নিয়ন্ত্রণ এবং **[CS-19.305 — গুরুত্বপূর্ণ ব্যবস্থার তত্ত্বাবধান](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) ও [CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship) (*সম্পদ বরাদ্দ ও অর্থায়নের তত্ত্বাবধান*)**-এর গৃহীত প্রণোদনা শাসন ও অর্থায়ন তত্ত্বাবধানের নিয়ন্ত্রণ।
 
 </details>
@@ -30,12 +30,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞাসমূহ (O · M · A · C)</span></strong></summary>
 
-- [জবাবদিহি](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [নিরীক্ষাযোগ্যতা](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [প্রণোদনার সামঞ্জস্য](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [তদারকি](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [প্রক্রিয়াগত ন্যায্যতা](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [ব্যবস্থার দখল](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [নিরীক্ষাযোগ্যতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [প্রণোদনার সামঞ্জস্য](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [প্রক্রিয়াগত ন্যায্যতা](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [ব্যবস্থার দখল](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

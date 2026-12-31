@@ -13,10 +13,10 @@
 - Composante du groupe : aucune. Cette entrée est autonome dans la bande de continuité.
 - En aval : [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (Adoption par phases et continuité des seuils de droits) ; [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (Constitution et gouvernance de la migration de la transition d’adoption) ; [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (Gouvernance de la transition d’adoption et évolution institutionnelle).
 - Lire avec :
-  - [Mise en service](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live),
-  - [Seuil de transition d’adoption](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [Critères des seuils de transition d’adoption](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), et
-  - [Réversibilité](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [Mise en service](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live),
+  - [Seuil de transition d’adoption](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate),
+  - [Critères des seuils de transition d’adoption](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), et
+  - [Réversibilité](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -38,20 +38,20 @@ En termes simples, la **transition d’adoption** est la période pendant laquel
       - **Autorité et mesures correctives :**
         - l’autorité provisoire, ses limites et sa nouvelle autorisation ;
         - les voies de sortie en cas d’échec et le réétalonnage ; et
-        - la [remédiation des actifs](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation) limitée à la transition d’adoption.
+        - la [remédiation des actifs](../../../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) limitée à la transition d’adoption.
     - **Règle :** suivre le passage du fonctionnement hérité au fonctionnement constitutionnel à compter de la date d’effet du document d’adoption selon l’[Article XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Gouvernance, continuité et réétalonnage de la transition d’adoption).
     - **N’est pas une défense :** un changement opérationnel ordinaire ne constitue pas une transition d’adoption.
   - **Hors champ :**
     - le passage d’un système à une classe d’impact supérieur, régi par l’Article XXIII-C (Passage à des régimes d’obligations supérieures), qui ne relève pas de cette entrée ;
-    - la mise en service d’un nouveau système ou une expansion matérielle, régie par la [Mise en service](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live) ;
+    - la mise en service d’un nouveau système ou une expansion matérielle, régie par la [Mise en service](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live) ;
     - les changements de mode ou d’état des opérations de continuité, la migration ordinaire entre fournisseurs ou formats, et le changement d’autorité entre opérateurs ; et
     - le déplacement du travail et le changement de carrière individuel —
     relèvent de leurs propres dispositions.
-  - **Dépend de :** [Critères des seuils de transition d’adoption](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+  - **Dépend de :** [Critères des seuils de transition d’adoption](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
   - Les règles opérationnelles figurent dans l’[Article XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Gouvernance, continuité et réétalonnage de la transition d’adoption) et ses sous-articles. Cette entrée donne seulement le sens du chapitre trois (Définitions fondamentales). Le mot isolé « transition » garde son sens ordinaire dans le corpus et le terme défini s’écrit toujours transition d’adoption.
 <a id="adoption-transition-a"></a>
 - **Comment mesurer et évaluer**
-  - **Mesure principale :** [Famille de mesure de la continuité](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — Les êtres sensibles et les systèmes peuvent-ils durer sur le plan écologique, de façon fiable et malgré les défaillances ?
+  - **Mesure principale :** [Famille de mesure de la continuité](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — Les êtres sensibles et les systèmes peuvent-ils durer sur le plan écologique, de façon fiable et malgré les défaillances ?
 
     **Évaluation principale :** vérifier si :
     1. la transition d’adoption suit un plan publié par phases dont les seuils s’ouvrent lorsque les critères publiés sont remplis sur preuves vérifiées, et non par le temps écoulé, la commodité ou la pression ;

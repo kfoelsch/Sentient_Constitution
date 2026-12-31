@@ -20,7 +20,7 @@
     - [하위 핵심 3-B 제3절 — 정의 완전성과 회피 방지 제약](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [하위 핵심 3-C 제3절 — 배타적 집행과 부담 배분](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [하위 핵심 3-C 제7절 — 준수 증거 기준](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- 함께 읽기: [하위 핵심 3-N — 예견 가능성과 합리적으로 예견 가능한 것](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — 하위 핵심 3-A부터 3-C까지의 각 ‘합리적으로 예견 가능’의 작동 의미.
+- 함께 읽기: [하위 핵심 3-N — 예견 가능성과 합리적으로 예견 가능한 것](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — 하위 핵심 3-A부터 3-C까지의 각 ‘합리적으로 예견 가능’의 작동 의미.
 
 </details>
 

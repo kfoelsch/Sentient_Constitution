@@ -31,4 +31,4 @@
 
 <br>
 
-**Thẩm quyền cai quản** là quyền đưa ra hoặc thi hành quyết định ảnh hưởng đáng kể đến hữu cảm theo Hiến pháp này. Nó phải dựa trên [**cơ chế chính đáng được lập thành văn bản**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) do bên thông qua chọn và công bố.
+**Thẩm quyền cai quản** là quyền đưa ra hoặc thi hành quyết định ảnh hưởng đáng kể đến hữu cảm theo Hiến pháp này. Nó phải dựa trên [**cơ chế chính đáng được lập thành văn bản**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) do bên thông qua chọn và công bố.

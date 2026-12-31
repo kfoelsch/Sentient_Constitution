@@ -22,9 +22,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">追踪</span></strong></summary>
 
-- 上游: [§3](#3-four-seat-constitutional-requirement); [重大利害](core_00.000_preamble.md#material-stake); [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity); [比例原则](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+- 上游: [§3](#3-four-seat-constitutional-requirement); [重大利害](core_00.000_preamble.md#material-stake); [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity); [比例原则](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality).
 - 下游: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-23.110 §4](corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md#cjs-23110-4-class-scaled-seat-staffing-and-competency-redundancy) (*按类别配置席位人员与能力冗余*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*职能分离与席位配置*).
-- 结合阅读: [可避免的负担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*防降级程序*).
+- 结合阅读: [可避免的负担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*防降级程序*).
 
 </details>
 

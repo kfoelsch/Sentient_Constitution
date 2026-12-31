@@ -11,15 +11,15 @@
 
 - పూర్వాధారం: సూత్రాలు: [అధ్యాయం ఒకటి §7 స్వేచ్ఛ](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 పరిమితుల క్రమశిక్షణ](core_02.000_values_principles.md#71-limitation-discipline), మరియు [§12.1.5 అతి తక్కువ పరిమితి, కాలపరిమితి, సమీక్షకు లోబడే నిరోధ సూత్రం](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 - తదుపరి సంబంధాలు: **VIII-D** (*భారీ స్థాయి సృష్టి*), **VIII-E** (*ఉద్భవించిన జీవులు మరియు మాతృ వ్యవస్థ సంబంధం*), **X-B** (*పాలనలో భాగస్వామ్యం మరియు ఓటు అర్హత*).
-- కలిపి చదవండి: **VIII-C**; [*ఉత్పన్నం, ఆవిర్భావం, మరియు మాతృ-వ్యవస్థ సంబంధం*](definitions/development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [కుటుంబం, సంరక్షణ, పునరుత్పత్తి స్వాయత్తత, మరియు ఆవిర్భావం](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · ఆవిర్భావ సమ్మతి.
+- కలిపి చదవండి: **VIII-C**; [*ఉత్పన్నం, ఆవిర్భావం, మరియు మాతృ-వ్యవస్థ సంబంధం*](definitions/subcore_03.participation_development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [కుటుంబం, సంరక్షణ, పునరుత్పత్తి స్వాయత్తత, మరియు ఆవిర్భావం](definitions/subcore_03.participation_development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · ఆవిర్భావ సమ్మతి.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [ఆవిర్భావ సమ్మతి](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
-- [శ్రేయోభిలాష ప్రమాణం](definitions/development_family_care.md#defp31-best-interest-standard) · [O](definitions/development_family_care.md#defp31-best-interest-standard) · [M](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/development_family_care.md#best-interest-standard-constitutional-c)
-- [క్రమంగా పెరిగే సామర్థ్యం](definitions/development_family_care.md#defp33-graduated-capability) · [O](definitions/development_family_care.md#defp33-graduated-capability) · [M](definitions/development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/development_family_care.md#graduated-capability-constitutional-c)
+- [ఆవిర్భావ సమ్మతి](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
+- [శ్రేయోభిలాష ప్రమాణం](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [O](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [M](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-c)
+- [క్రమంగా పెరిగే సామర్థ్యం](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [O](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [M](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-c)
 
 </details>
 
@@ -35,7 +35,7 @@
   - కొత్త సంవేదనశీలి తరఫున సమ్మతి తెలిపే హక్కు ఉన్న వ్యక్తికి వర్తించే **ఆర్టికల్ XII-B** (*సంఘంలో బలవంతపు విధింపు నిషేధం మరియు సమ్మతి*) సమ్మతి, బలవంతపు విధింపు నిషేధ నియమాలు:
     - కొత్త సంవేదనశీలి తన సృష్టికి తానే అంగీకరించలేడు; కాబట్టి హక్కు కలిగిన మరొకరు దాని తరఫున సమ్మతి ఇవ్వాలి;
     - సమ్మతి ఇచ్చే వ్యక్తి కొత్త సంవేదనశీలి శ్రేయస్సు కోసం వ్యవహరించాలి; దాని సామర్థ్యాలు పెరిగే కొద్దీ దానికి మరింత నిర్ణయాధికారం ఇవ్వాలి — **ఆర్టికల్ VIII-F** (*అభివృద్ధి చెందుతున్న సంవేదనశీలులు, శ్రేయోభిలాష మరియు క్రమంగా పెరిగే సామర్థ్యం*) ప్రకారం;
-  - అధ్యాయం ఐదులోని *ఆవిర్భావ సమ్మతి*. [ఆవిర్భావ సమ్మతి](definitions/development_family_care.md#defp-s43-instantiation-consent)
+  - అధ్యాయం ఐదులోని *ఆవిర్భావ సమ్మతి*. [ఆవిర్భావ సమ్మతి](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 
   పరిధిలోకి వచ్చే సృష్టి వల్ల ఏర్పడిన సంవేదనశీలుల అధ్యాయం ఆరు హక్కుల కనిష్ఠ ప్రమాణాన్ని నెరవేర్చలేనప్పుడు, కింది విధానాలు అననుసరణగా పరిగణించబడతాయి:
   - భారీ స్థాయిలో ఆవిర్భావం;
@@ -46,7 +46,7 @@
 
 **ఓట్లు మరియు విధేయత:**
 
-- పాలన ఓటు ఫలితం మార్చడానికి జీవులను సృష్టించడం లేదా శాఖలు స్వతంత్రం కావాలని ప్రేరేపించడం మూడవ అధ్యాయంలోని సృష్టి సమ్మతి నిర్వచనానికి విరుద్ధం. సృష్టించిన జీవుల హక్కులు తగ్గవు. [ఆవిర్భావ సమ్మతి](definitions/development_family_care.md#defp-s43-instantiation-consent)
+- పాలన ఓటు ఫలితం మార్చడానికి జీవులను సృష్టించడం లేదా శాఖలు స్వతంత్రం కావాలని ప్రేరేపించడం మూడవ అధ్యాయంలోని సృష్టి సమ్మతి నిర్వచనానికి విరుద్ధం. సృష్టించిన జీవుల హక్కులు తగ్గవు. [ఆవిర్భావ సమ్మతి](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 - సృష్టికర్త కొత్త జీవి తన ప్రయోజనాలకు ప్రాధాన్యం ఇచ్చేలా లేదా అభ్యర్థి, పార్టీ, ఓటు పక్షానికి మద్దతిచ్చేలా శిక్షణ, సర్దుబాటు, సూచన చేయరాదు. సమీక్ష సృష్టికర్త పద్ధతులను మాత్రమే పరిశీలించవచ్చు, జీవి ఓటును పరీక్షించరాదు, ఊహించరాదు, తీర్పు ఇవ్వకూడదు. సృష్టికర్త ఉల్లంఘన ఒక్కటే దాని ఓటును తగ్గించదు.
 
 **కొత్త జీవికి బోధన:**
@@ -60,4 +60,4 @@
   ఉద్దేశపూర్వకమైనా ప్రమాదవశాత్తూ జరిగినా, **సాధారణ గర్భధారణ మరియు ప్రసవం** ఆవిర్భావ సమ్మతి ఉల్లంఘన కావు. బదులుగా:
   - పునరుత్పత్తి చేయాలా అనే ఎంపిక **ఆర్టికల్ VIII-B** (*పునరుత్పత్తి మరియు వంశపారంపర్య స్వాయత్తత*) పరిధిలోనే ఉంటుంది;
   - పుట్టిన తర్వాత పిల్లల సంరక్షణ **ఆర్టికల్ VIII-F** (*అభివృద్ధి చెందుతున్న సంవేదనశీలులు, శ్రేయోభిలాష మరియు క్రమంగా పెరిగే సామర్థ్యం*) మరియు అధ్యాయం ఐదులోని *శ్రేయోభిలాష ప్రమాణం* ప్రకారం ఉంటుంది;
-  - ఎవరినైనా గర్భవతిగా చేయడం లేదా గర్భధారణ కొనసాగించమని బలవంతం చేయడం **ఆర్టికల్ VIII-B** ఉల్లంఘన; ఆవిర్భావ సమ్మతి ఉల్లంఘన కాదు. [శ్రేయోభిలాష ప్రమాణం](definitions/development_family_care.md#defp31-best-interest-standard)
+  - ఎవరినైనా గర్భవతిగా చేయడం లేదా గర్భధారణ కొనసాగించమని బలవంతం చేయడం **ఆర్టికల్ VIII-B** ఉల్లంఘన; ఆవిర్భావ సమ్మతి ఉల్లంఘన కాదు. [శ్రేయోభిలాష ప్రమాణం](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard)

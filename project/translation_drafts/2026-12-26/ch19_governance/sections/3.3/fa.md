@@ -32,7 +32,7 @@
         - اختیاری که به‌طور اساسی ناهمسو یا تسخیر شده است؛
         - انکار مسیر انتقال مسالمت‌آمیز؛ یا
         - تهدید **کف حقوق** که طبق **فصل چهارم** و رویه اجرایی پذیرفته‌شده رسیدگی می‌شود.
-    - **الزامات پلکانی:** متن اجرایی تعیین‌شده می‌تواند الزاماتی بگذارد که با گذشت دوره کاهش یابند، اگر بر اساس **فصل دوم** و **فصل سوم، شامل زیربخش آن**، [**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness)، [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity) و [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) را برآورده کنند.
+    - **الزامات پلکانی:** متن اجرایی تعیین‌شده می‌تواند الزاماتی بگذارد که با گذشت دوره کاهش یابند، اگر بر اساس **فصل دوم** و **فصل سوم، شامل زیربخش آن**، [**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)، [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) و [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) را برآورده کنند.
 - **انصاف رویه‌ای:** رویه‌های عزل باید این موارد را برآورده کنند:
     - الزامات قابل اعمال **فصل چهارم** از خانواده **ماده چهاردهم** (*مشارکت و نمایندگی ذی‌نفعان در نظام و دادرسی منصفانه*)؛ و
     - **ماده چهاردهم-ج** (*نقش‌های داخلی، پاسخگویی و الزامات دادرسی منصفانه*) در مواردی که فرایند نقش داخلی اعمال می‌شود.

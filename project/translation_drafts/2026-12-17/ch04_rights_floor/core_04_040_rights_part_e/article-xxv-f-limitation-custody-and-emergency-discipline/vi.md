@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Tính tương xứng](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [Tính tương xứng](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [MỘT](definitions/harm_and_proportionality.md#proportionality-a) · [MỘT](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Không để rơi vào tình trạng vô quốc tịch](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [Không để rơi vào tình trạng vô quốc tịch](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Tính tương xứng](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [Tính tương xứng](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [MỘT](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [MỘT](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Không để rơi vào tình trạng vô quốc tịch](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [Không để rơi vào tình trạng vô quốc tịch](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@ Giới hạn đi lại, di cư hoặc nơi lánh nạn phải đáp ứng sự c
 
 - **Khẩn cấp:** Chương Mười sáu §5.1 đòi hỏi thời hạn, căn cứ cá nhân, xem xét tương xứng và phục hồi. Lý do chung về an ninh biên giới hay năng lực không biện minh hạn chế lâu dài. Sự cần thiết và tương xứng phải được chứng minh và ghi nhận độc lập.
 
-- **Cấm từ chối gián tiếp:** Cơ chế hành chính, quan liêu hay phân bổ được đánh giá theo tác động thực tế. Trì hoãn để làm kiệt sức, loại trừ bằng chứng chỉ trái nguyên tắc không loại trừ thực thể có cảm nhận, và chuyển tới dịch vụ không tương đương là không phù hợp. [Không loại trừ thực thể có cảm nhận](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **Cấm từ chối gián tiếp:** Cơ chế hành chính, quan liêu hay phân bổ được đánh giá theo tác động thực tế. Trì hoãn để làm kiệt sức, loại trừ bằng chứng chỉ trái nguyên tắc không loại trừ thực thể có cảm nhận, và chuyển tới dịch vụ không tương đương là không phù hợp. [Không loại trừ thực thể có cảm nhận](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

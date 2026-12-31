@@ -25,9 +25,9 @@ Tính công bằng của một cuộc bỏ phiếu ràng buộc phụ thuộc v�
 
 - Lời mở đầu:
   - [Bốn Trụ cột Hiến pháp](core_00.000_preamble.md#constitutional-tetrad): các trụ cột mà tệp này phục vụ:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mỗi lựa chọn ràng buộc để lại hồ sơ kết quả có thể kiểm tra;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): kết quả được mở cho việc xác minh độc lập;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): người bị ảnh hưởng được lắng nghe trước lựa chọn ràng buộc;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mỗi lựa chọn ràng buộc để lại hồ sơ kết quả có thể kiểm tra;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): kết quả được mở cho việc xác minh độc lập;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): người bị ảnh hưởng được lắng nghe trước lựa chọn ràng buộc;
   - [Hai Mục tiêu Hiến pháp](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà tệp này phục vụ:
     - [Hưng thịnh](core_00.000_preamble.md#flourishing): các chủ thể cảm nhận có tiếng nói công bằng trong lựa chọn ràng buộc họ;
     - [Tính liên tục](core_00.000_preamble.md#continuity): tranh chấp được giải quyết qua quy trình mà mọi phía có thể tin cậy;

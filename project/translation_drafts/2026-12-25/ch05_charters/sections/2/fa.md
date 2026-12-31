@@ -15,9 +15,9 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad):
-    - [مشارکت](definitions/apex_participation_leg.md#participation): متأثران پیش از اتکا می‌توانند حدود را بخوانند.
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر نقش را صاحب منصب مشخصی بر عهده دارد که پاسخگوست.
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): ناظران عمل را با وعده مقایسه می‌کنند.
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): متأثران پیش از اتکا می‌توانند حدود را بخوانند.
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر نقش را صاحب منصب مشخصی بر عهده دارد که پاسخگوست.
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): ناظران عمل را با وعده مقایسه می‌کنند.
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims):
     - [شکوفایی](core_00.000_preamble.md#flourishing): موجودات ذی‌شعور می‌توانند به نظام‌ها و نهادهای پایبند به حدود علنی تکیه کنند.
     - [تداوم](core_00.000_preamble.md#continuity): حدود مکتوب با رشد نظام یا نهاد آن را در محدوده نگه می‌دارند.

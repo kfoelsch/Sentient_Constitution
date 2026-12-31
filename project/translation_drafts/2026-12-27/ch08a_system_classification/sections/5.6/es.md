@@ -8,7 +8,7 @@
 <a id="56-class-p-ordinary-community-activity"></a>
 #### 5.6 Clase P Actividad comunitaria ordinaria
 
-Un grupo comunitario ordinario sigue en Clase P mientras sus actividades queden por debajo de toda línea de [Materialidad específica del dominio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Esto vale aunque tenga muchos miembros, se reúna a menudo y sea muy importante para quienes ayuda. Por ejemplo, un círculo que regala colchas a refugiados recién llegados es de Clase P.
+Un grupo comunitario ordinario sigue en Clase P mientras sus actividades queden por debajo de toda línea de [Materialidad específica del dominio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Esto vale aunque tenga muchos miembros, se reúna a menudo y sea muy importante para quienes ayuda. Por ejemplo, un círculo que regala colchas a refugiados recién llegados es de Clase P.
 
 **El tamaño es razón para comprobar, no una respuesta.** Muchos miembros o reuniones frecuentes son motivo para comprobar si el grupo cruzó alguna línea. Por sí solos nunca determinan la clase del sistema.
 

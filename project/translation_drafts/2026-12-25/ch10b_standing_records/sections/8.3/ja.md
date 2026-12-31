@@ -12,8 +12,8 @@
 異議は到着した瞬間から次の条件で扱う。
 
 - **状態と送付**
-  - **状態であり停止ではない。** [*Under challenge*](definitions/accountability_and_redress.md#defa-s124-under-challenge)は状態である。地位記録は閲覧可能なままで旧版も残り、10-Fの効果のための異議対象版への依拠は、争議席またはフォーラムが命じた場合にのみ停止する。
-  - **記録、状態設定、通知、送付。** [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability)はフォーラムから始まるのではない。影響を受ける当事者が記録、版、または主張された効果に対し、保管者、記録開設権者、または機関のいずれかの部局に異議を述べたとき、保管者は受領した瞬間に以下を行う。
+  - **状態であり停止ではない。** [*Under challenge*](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s124-under-challenge)は状態である。地位記録は閲覧可能なままで旧版も残り、10-Fの効果のための異議対象版への依拠は、争議席またはフォーラムが命じた場合にのみ停止する。
+  - **記録、状態設定、通知、送付。** [Contestability](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)はフォーラムから始まるのではない。影響を受ける当事者が記録、版、または主張された効果に対し、保管者、記録開設権者、または機関のいずれかの部局に異議を述べたとき、保管者は受領した瞬間に以下を行う。
     - **記録。** 上記の*実施者を明記した記入*に従い異議を地位記録に記す。
     - **状態設定。** **6.1節**の審査状態を*異議審理中*とする。
     - **通知。** 対象者と請求者がいればその者に通知する。また、

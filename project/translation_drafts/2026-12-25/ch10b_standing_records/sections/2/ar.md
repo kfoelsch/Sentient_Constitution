@@ -26,8 +26,8 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الأركان التي يحملها هذا الملف:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): تستند المكانة إلى وقائع محسومة فيوجه الفضل واللوم إلى الطرف الصحيح؛
-    - [الإشراف](definitions/apex_oversight_leg.md#oversight): تتحقق الوقائع وتدون قبل أن يعتمد عليها أحد؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): تستند المكانة إلى وقائع محسومة فيوجه الفضل واللوم إلى الطرف الصحيح؛
+    - [الإشراف](definitions/subcore_03.apex_oversight_leg.md#oversight): تتحقق الوقائع وتدون قبل أن يعتمد عليها أحد؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما هذا الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): لا يحكم على أي كائن واعٍ بالشائعة أو الشعبية؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تحافظ السجلات الموثوقة على جدارة نظام المكانة بالثقة عبر الزمن؛

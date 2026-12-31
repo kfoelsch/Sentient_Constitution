@@ -12,7 +12,7 @@ Công thức được áp dụng theo các điều kiện này:
 
 - **Thay đổi dần:**
   - **Không mất đột ngột:** Trọng số giảm dần khi khoảng cách thu hẹp hoặc hệ sinh thái phục hồi, để vùng không bị phạt vì làm tốt.
-  - **Đánh giá qua thời gian:** Các mức tiền được so theo từng [chu kỳ tài trợ](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), không phải từng năm. Công việc thêm gửi tới vùng suy thoái theo mục 6 được trình bày riêng.
+  - **Đánh giá qua thời gian:** Các mức tiền được so theo từng [chu kỳ tài trợ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle), không phải từng năm. Công việc thêm gửi tới vùng suy thoái theo mục 6 được trình bày riêng.
 - **Tiền đi đâu:**
   - **Theo lý do cấp:** Tiền cấp vì khoảng cách kinh tế được chi để khép khoảng cách và đến được nửa thu nhập thấp hơn. Tiền môi trường chi cho bảo vệ và sửa chữa. Vùng cho thấy kết quả cả hai.
   - **Bổ sung, không thay thế:** Vùng không cắt chi tiêu của mình cho cùng mục đích vì tiền này đến.

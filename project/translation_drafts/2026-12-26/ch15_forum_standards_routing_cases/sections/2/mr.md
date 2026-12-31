@@ -16,10 +16,10 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): चारही घटक एका मंचावर एकत्र येतात:
-    - [सहभाग](definitions/apex_participation_leg.md#participation): परिणाम झालेल्या संवेदनक्षम जीवाचे म्हणणे ऐकले पाहिजे;
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): निर्णयाची जबाबदारी कोणीतरी घेतली पाहिजे;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): स्वतंत्र संस्था केलेल्या कामाची तपासणी करते;
-    - [समयोचितता](definitions/apex_timeliness_leg.md#timeliness): खूप उशिरा मिळालेला उपाय हा उपाय नाही;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): परिणाम झालेल्या संवेदनक्षम जीवाचे म्हणणे ऐकले पाहिजे;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): निर्णयाची जबाबदारी कोणीतरी घेतली पाहिजे;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): स्वतंत्र संस्था केलेल्या कामाची तपासणी करते;
+    - [समयोचितता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): खूप उशिरा मिळालेला उपाय हा उपाय नाही;
   - [दोन संवैधानिक ध्येये](core_00.000_preamble.md#two-constitutional-aims): [सातत्य](core_00.000_preamble.md#continuity), कारण न सुटलेले वाद संवेदनक्षम जीव अवलंबून असलेल्या सामायिक प्रणाली झिजवतात;
 - अध्याय दोनची तत्त्वे:
   - [§3.1 न्याय्यता](core_02.000_values_principles.md#31-fairness): सर्वांत महत्त्वाचे म्हणजे मंच न्याय्य असला पाहिजे, अन्यथा हे काहीही टिकत नाही;

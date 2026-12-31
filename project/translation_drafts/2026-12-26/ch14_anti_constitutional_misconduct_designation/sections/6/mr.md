@@ -57,8 +57,8 @@
 
 अंतिम ACMD साठी पुढील गोष्टी आवश्यक आहेत.
 
-- [सर्वोच्च छाननी](definitions/materiality_and_scrutiny.md#highest-scrutiny) अंतर्गत समीक्षा,
-- [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation),
+- [सर्वोच्च छाननी](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny) अंतर्गत समीक्षा,
+- [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation),
 - प्रकाशित सुधारणा नियंत्रणे,
 - पुष्टी झाल्यावर प्रमाणबद्ध निर्बंध किंवा दुरुस्ती, आणि
 - दहाव्या प्रकरणातील संबंधित स्थान परिणाम.

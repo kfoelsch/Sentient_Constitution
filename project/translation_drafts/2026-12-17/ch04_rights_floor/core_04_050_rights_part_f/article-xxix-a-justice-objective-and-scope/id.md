@@ -15,16 +15,16 @@
   - [Bab Dua §3.3 Proses Anti-Penghinaan](core_02.000_values_principles.md#33-anti-degrading-process) (2.000 §3.3), dan
   - [§20 Penerapan Terpadu](core_02.050_governance_incentive_application.md#20-integrated-application).
 - Tindak lanjut: [Bab Dua Belas §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*Pelanggaran, Koreksi, dan Pencegahan*); [Pasal XXIX-B](#article-xxix-b-restriction-floors) (*Batas Restriksi*).
-- Baca bersama: [Kekejaman](definitions/harm_and_proportionality.md#defa13-cruelty) (*Bab Tiga menetapkan batas anti-kekejaman: penderitaan tidak boleh menjadi tujuan pada dirinya sendiri*).
+- Baca bersama: [Kekejaman](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) (*Bab Tiga menetapkan batas anti-kekejaman: penderitaan tidak boleh menjadi tujuan pada dirinya sendiri*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi (O · M · A · C)</span></strong></summary>
 
-- [Adjudikasi dan Penyelesaian Sengketa](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
-- [Kekejaman](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [Pemulihan dan Remediasi](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [Akuntabilitas](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Adjudikasi dan Penyelesaian Sengketa](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [Kekejaman](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
+- [Pemulihan dan Remediasi](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
 
 </details>
 <br>
@@ -38,5 +38,5 @@ Pasal ini menetapkan tujuan dan cakupan keadilan serta batas anti-kekejaman:
   - memastikan koreksi melalui restitusi, remediasi, dan perubahan perilaku atau sistem;
   - mencegah pengulangan melalui rehabilitasi, perlindungan, dan kendali tahan lama lainnya jika memungkinkan;
   - membebankan penghargaan dan konsekuensi kepada pelaku yang tepat — didukung bukti pada catatan resmi — menurut **Subcore 10-B dan 10-D** (*Catatan Status dan Pengukuran Status*).
-- **Batas anti-kekejaman:** keadilan tidak boleh dijalankan untuk menimbulkan penderitaan sebagai tujuan pada dirinya sendiri. Landasan Bab Tiga untuk batas ini adalah [Kekejaman](definitions/harm_and_proportionality.md#defa13-cruelty).
+- **Batas anti-kekejaman:** keadilan tidak boleh dijalankan untuk menimbulkan penderitaan sebagai tujuan pada dirinya sendiri. Landasan Bab Tiga untuk batas ini adalah [Kekejaman](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty).
 <a id="article-xxix-b-restriction-floors"></a>

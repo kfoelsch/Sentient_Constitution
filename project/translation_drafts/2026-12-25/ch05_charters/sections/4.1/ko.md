@@ -7,7 +7,7 @@
 
 #### 4.1 형성할 권리
 
-누구나 새로운 시스템이나 기관, 사업을 형성할 수 있습니다. 해당 권리는 [XIII-B조](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)(*기관 설립 및 사업 창출*)에 명시되어 있습니다. 이 장은 다음에 오는 의무를 추가합니다. 운영 주체가 수행하는 작업이 [도메인 특정 중요성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 9개 영역 중 하나에서 다른 사람에게 중요한 경우, 수행 권한이 무엇을 주장하는지 미리 공개적으로 말해야 합니다([§3 시스템 및 기관 헌장가 필요한 경우](#3-when-system-and-institutional-charters-are-required)). 시스템 헌장 또는 기관 헌장를 채택하면 해당 권리 또는 권리 바닥 보호를 좁히기 위해 읽어서는 안 됩니다.
+누구나 새로운 시스템이나 기관, 사업을 형성할 수 있습니다. 해당 권리는 [XIII-B조](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)(*기관 설립 및 사업 창출*)에 명시되어 있습니다. 이 장은 다음에 오는 의무를 추가합니다. 운영 주체가 수행하는 작업이 [도메인 특정 중요성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 9개 영역 중 하나에서 다른 사람에게 중요한 경우, 수행 권한이 무엇을 주장하는지 미리 공개적으로 말해야 합니다([§3 시스템 및 기관 헌장가 필요한 경우](#3-when-system-and-institutional-charters-are-required)). 시스템 헌장 또는 기관 헌장를 채택하면 해당 권리 또는 권리 바닥 보호를 좁히기 위해 읽어서는 안 됩니다.
 
 **형성할 권리의 적용 대상이 아닌 경우.** [§4.2 첫 번째 제한: 감지자에 대한 미해제 lock](#42-first-limit-an-outstanding-lock-on-a-sentient), [§4.3 두 번째 제한: 특정 검증 사실에 근거한 단기 보류](#43-second-limit-a-short-hold-on-specific-verified-facts), [§4.4 세 번째 제한: 운영 주체 자체에 대한 lock](#44-third-limit-a-lock-on-the-operating-party-itself)의 세 관문을 제외하면, **Article XIII-B** (*기관 형성과 사업 창설*)는 다음을 보호하지 않는다.
 

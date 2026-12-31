@@ -19,7 +19,7 @@
 
 *쉽게 말해 채택 전환에서 무엇을 다투고 누가 심리하며 기관이 할 수 있는 일과 없는 일을 정한다.*
 
-[채택 전환 기록](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)의 이의는 [심사 사건](definitions/forums_and_routing.md#defa215-review-case)이다. 채택자는 [제XXXIII-A조](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)(*단계적 채택과 권리 최저선 연속성*)에 따라 전환 기록을 보관·공표하며 이 절은 그 의무를 바꾸지 않는다. 영향받은 감각 주체, 기관, 공동체 또는 감독 기구는 다음을 다툴 수 있다.
+[채택 전환 기록](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record)의 이의는 [심사 사건](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)이다. 채택자는 [제XXXIII-A조](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)(*단계적 채택과 권리 최저선 연속성*)에 따라 전환 기록을 보관·공표하며 이 절은 그 의무를 바꾸지 않는다. 영향받은 감각 주체, 기관, 공동체 또는 감독 기구는 다음을 다툴 수 있다.
 
 - **관문과 준비:**
   - 관문 결정, 기준 또는 근거 증거;
@@ -56,4 +56,4 @@
 
 기관은 계획, 관문 기준이나 목표를 **정하지 않고** 고정 권리 최저선을 낮추거나 채택 전환을 다시 수행하지 않는다. 계류 이의는 발효일부터 구속하는 자제 의무를 중지하지 않으며 **제16장 제5절**(*적시 해결, 중요성 등급 및 지연 방지 규율*) 기간은 접수부터 시작한다.
 
-**채택 헌장 항목.** 채택자의 [채택 헌장](definitions/adoption_and_transition.md#defc-i1-adoption-charter) 항목(기록 관리자, 관문 점검 연락처, 기관 권한 배정 등) 이의에는 심리자와 기관 권한을 포함해 이 절을 동일하게 적용한다. 채택자가 부여하는 신뢰 수준 이의는 이 절이 아니라 [제13장 §3.4 채택자와 신뢰 수준 전반의 관문 점검](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)에 따른다.
+**채택 헌장 항목.** 채택자의 [채택 헌장](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) 항목(기록 관리자, 관문 점검 연락처, 기관 권한 배정 등) 이의에는 심리자와 기관 권한을 포함해 이 절을 동일하게 적용한다. 채택자가 부여하는 신뢰 수준 이의는 이 절이 아니라 [제13장 §3.4 채택자와 신뢰 수준 전반의 관문 점검](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)에 따른다.

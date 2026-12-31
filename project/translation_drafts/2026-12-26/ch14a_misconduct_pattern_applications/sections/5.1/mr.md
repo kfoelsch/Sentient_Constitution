@@ -15,14 +15,14 @@
 - अखंडता व शासन संदर्भ: चौदाव्या प्रकरणाचा अंतिम दर्जा मुख्य हित असताना अखंडता कुटुंब मार्गीकरणासाठी [पंधरावे प्रकरण](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000), आणि शासन अधिकार, निवड किंवा विश्वस्त वैधता महत्त्वपूर्णरीत्या विकृत असताना [प्रकरण एकोणीस](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
 - सोबत वाचा:
   - **उत्तरदायित्व व लेखापरीक्षण:**
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability),
-    - [लेखापरीक्षणक्षमता](definitions/transparency_and_audit.md#defo11-auditability), हितसंघर्ष नियंत्रणे,
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [लेखापरीक्षणक्षमता](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), हितसंघर्ष नियंत्रणे,
   - **प्रोत्साहने व देखरेख:**
-    - [प्रोत्साहन सुसंगती](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight-constitutional),
+    - [प्रोत्साहन सुसंगती](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional),
   - **न्याय्यता व ताबा:**
-    - [प्रक्रियात्मक न्याय्यता](definitions/community_and_fairness.md#defp-s31-procedural-fairness), आणि
-    - [प्रणाली ताबा](definitions/capture_and_resistance.md#defc-s102-system-capture).
+    - [प्रक्रियात्मक न्याय्यता](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), आणि
+    - [प्रणाली ताबा](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 - अंमलबजावणी संदर्भ: स्वीकारलेले [CJS-3.110 §6 — अखंडता हमी व लवचिकता संचालन](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) मधील भ्रष्टाचारविरोधी व अनुचित प्रभाव लेखापरीक्षण नियंत्रण आणि **[CS-19.305 — अत्यावश्यक प्रणालीचे विश्वस्त व्यवस्थापन](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** व **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*संसाधन वाटप व निधी व्यवस्थापन*) मधील प्रोत्साहन शासन व निधी व्यवस्थापन नियंत्रण, महत्त्वाचे असताना.
 
 </details>
@@ -30,12 +30,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
 
-- [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [लेखापरीक्षणक्षमता](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [प्रोत्साहन सुसंगती](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [देखरेख](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [प्रक्रियात्मक न्याय्यता](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [प्रणाली ताबा](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [लेखापरीक्षणक्षमता](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [प्रोत्साहन सुसंगती](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [प्रक्रियात्मक न्याय्यता](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [प्रणाली ताबा](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

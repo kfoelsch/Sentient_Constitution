@@ -12,7 +12,7 @@
 
 - 선행: [§6](#6-disputes-involving-external-legal-orders) 외부 분쟁의 틀.
 - 후속: 외부 절차가 느리거나 불충분한 경우 [§6.2](#62-preserved-internal-review-pathways).
-- 함께 읽기: 기록 보존에 적용되는 [서브코어 3-A부터 3-C](subcore_03.010_definition_structure.md), [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation) 및 [제4장](core_04.000_rights_part_a.md#chapter-four-foundational-rights)(4.000)의 진실과 감사 가능성 의무.
+- 함께 읽기: 기록 보존에 적용되는 [서브코어 3-A부터 3-C](subcore_03.010_definition_structure.md), [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) 및 [제4장](core_04.000_rights_part_a.md#chapter-four-foundational-rights)(4.000)의 진실과 감사 가능성 의무.
 </details>
 
 <br>

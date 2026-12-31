@@ -16,10 +16,10 @@
 
 - อารัมภบท:
   - [องค์ประกอบสี่ประการของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบที่บทนี้รับผิดชอบ:
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): สิ่งมีความรู้สึกเข้าถึงเวทีที่มีความเชี่ยวชาญเหมาะสมได้
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): คำถามยากถูกส่งไปยังเวทีที่ต้องตอบ
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): การสนับสนุนและการยกระดับทำให้เวทีซื่อตรงและมีความสามารถ
-    - [ความทันท่วงที](definitions/apex_timeliness_leg.md#timeliness): กรอบเวลาทำให้มีคำตัดสินทันเวลา
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): สิ่งมีความรู้สึกเข้าถึงเวทีที่มีความเชี่ยวชาญเหมาะสมได้
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): คำถามยากถูกส่งไปยังเวทีที่ต้องตอบ
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): การสนับสนุนและการยกระดับทำให้เวทีซื่อตรงและมีความสามารถ
+    - [ความทันท่วงที](definitions/subcore_03.apex_timeliness_leg.md#timeliness): กรอบเวลาทำให้มีคำตัดสินทันเวลา
   - [จุดมุ่งหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): จุดมุ่งหมายทั้งสองที่บทนี้รองรับ:
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing): สิ่งมีความรู้สึกได้คำตัดสินที่พึ่งพาได้
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): เวทียังคงมีความสามารถเมื่อจำนวนคดีและคำถามเปลี่ยนไป

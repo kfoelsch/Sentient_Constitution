@@ -39,7 +39,7 @@
 
 **যৌথ সম্পদ ব্যবস্থার সনদায়ন:**
 
-- বস্তুগতভাবে প্রভাবশালী ব্যবস্থা অন্য ব্যবস্থা বা সংজ্ঞ প্রাণী নির্ভর করে এমন ভাগ করা অবকাঠামো বা ভিত্তিগত নির্ভরতা বরাদ্দ, রাউট, অর্থায়ন বা নিষ্কাশন করলে [ব্যবস্থা-সারিবদ্ধতা প্রত্যয়ন](definitions/system_certification.md#defc-s81-system-alignment-certification) [উপকেন্দ্র 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)-এর অধীনে প্রযোজ্য।
+- বস্তুগতভাবে প্রভাবশালী ব্যবস্থা অন্য ব্যবস্থা বা সংজ্ঞ প্রাণী নির্ভর করে এমন ভাগ করা অবকাঠামো বা ভিত্তিগত নির্ভরতা বরাদ্দ, রাউট, অর্থায়ন বা নিষ্কাশন করলে [ব্যবস্থা-সারিবদ্ধতা প্রত্যয়ন](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) [উপকেন্দ্র 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)-এর অধীনে প্রযোজ্য।
   - **শ্রেণি পর্যালোচনার গভীরতা নির্ধারণ করে:** ব্যবস্থাটি কতটা নিবিড়ভাবে পরীক্ষা হবে তা তার [উপকেন্দ্র 8-B — ব্যবস্থার শ্রেণি](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)-র উপর নির্ভর করে। শ্রেণি নির্ধারিত হবে ব্যবস্থা বাস্তবে কী করে, অন্যরা কতটা তার উপর নির্ভর করে, এবং কী ভুল হতে পারে—পরিচালক তাকে কী নামে ডাকে তা দিয়ে নয়।
   - **উচ্চতর শ্রেণিতে আরও প্রমাণ:** শ্রেণি যত উঁচু, ব্যবস্থা তার [উপকেন্দ্র 8-B — ন্যায্য অংশ ফেরত](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) তার প্রমাণ তত শক্ত হতে হবে, এবং পুনঃপরীক্ষা আরও ঘন ঘন হবে।
   - **বৃদ্ধি হলে পুনঃশ্রেণিবিন্যাস:** অন্যরা ব্যবস্থাটির উপর বেশি নির্ভরশীল হলে, উচ্চতর শ্রেণিতে সেটিকে পুনঃশ্রেণিবদ্ধ ও পুনঃপ্রত্যয়িত করতে হবে।

@@ -11,6 +11,6 @@
 
 - **調整される事項：**憲章の詳細さ、審査頻度、審査の独立性は級と[重要な利害](core_00.000_preamble.md#material-stake)に応じて調整する。
 
-- **L級：**[分類に応じた統治](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)が認める場合、L級のシステムまたは機関の憲章は簡潔にし、記録も簡略化できる。ただし必須項目すべてを扱わなければならない。
+- **L級：**[分類に応じた統治](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)が認める場合、L級のシステムまたは機関の憲章は簡潔にし、記録も簡略化できる。ただし必須項目すべてを扱わなければならない。
 
 - **審査頻度：**憲章は審査の頻度を決めない。頻度は級に基づく。

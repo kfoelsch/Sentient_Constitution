@@ -35,7 +35,7 @@
 - **Jalur terbatas:**
   - membentuk kembali, menghidupkan, mendaftarkan ulang, atau menjalankan Pihak Berpiagam yang dibubarkan, dengan nama atau bentuk apa pun;
   - penerus, entitas terkendali, dan entitas yang dipegang nominee, badan cangkang, atau proksi tempat kegiatan sama berlanjut di bawah pusat kekuasaan sama; dan
-  - Pihak Operasional mana pun yang merupakan satu operasi dengan salah satunya menurut uji kendali bersama dalam [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Itu operasi yang dibubarkan yang berlanjut, ditunjukkan oleh salah satu berikut:
+  - Pihak Operasional mana pun yang merupakan satu operasi dengan salah satunya menurut uji kendali bersama dalam [Materialitas Khusus Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Itu operasi yang dibubarkan yang berlanjut, ditunjukkan oleh salah satu berikut:
     - makhluk, kantor, atau Pihak Operasional yang sama dapat mengarahkan atau mengesampingkan tindakan pihak baru dan dahulu dapat melakukan hal yang sama pada pihak bubar; atau
     - pihak baru menjalankan kegiatan sama dengan pihak bubar sebagai bagian dari satu layanan.
   - Kunci mengikuti kegiatan dan kendali, bukan label. Perubahan nama, bentuk, tempat, atau pemegang tidak mengeluarkan entitas darinya ([Bab Tiga Belas §5.4 Anti-Pengelakan dan Wewenang Penelusuran](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).

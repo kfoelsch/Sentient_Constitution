@@ -43,9 +43,9 @@
 
 **모든 하위 조에 적용되는 원칙.** 제III-A조부터 III-F조는 각각 제2장의 세 원칙을 해당 영역에 적용한다.
 
-- **공정한 접근**([§3.1 공정성](core_02.000_values_principles.md#31-fairness)): [보호 특성](definitions/community_and_fairness.md#defp-s33-protected-characteristics), 그 [대리 지표](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact) 또는 자의적 분류 때문에 이 조가 보호하는 것에 대한 경로를 차단하거나 지나치게 비싸게 하거나 편향시켜서는 안 된다.
-- **접근성**([§5.2 쉬운 언어 접근성](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)): 감각적 존재는 필요한 [접근성](definitions/community_and_fairness.md#defp-i1-accessibility)를 통해 경로를 이해하고 실제로 이용할 수 있어야 한다. 서류상의 접근만으로는 부족하다.
-- **제한**([§7.1 제한의 규율](core_02.000_values_principles.md#71-limitation-discipline)): 모든 제한이나 차등 대우는 [필요한](definitions/harm_and_proportionality.md#defa-i6-necessity)하고 [비례적인](definitions/harm_and_proportionality.md#defa-i7-proportionality)해야 하며, 가능하면 되돌릴 수 있고 감독을 받아야 한다.
+- **공정한 접근**([§3.1 공정성](core_02.000_values_principles.md#31-fairness)): [보호 특성](definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics), 그 [대리 지표](definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact) 또는 자의적 분류 때문에 이 조가 보호하는 것에 대한 경로를 차단하거나 지나치게 비싸게 하거나 편향시켜서는 안 된다.
+- **접근성**([§5.2 쉬운 언어 접근성](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)): 감각적 존재는 필요한 [접근성](definitions/subcore_03.participation_community_and_fairness.md#defp-i1-accessibility)를 통해 경로를 이해하고 실제로 이용할 수 있어야 한다. 서류상의 접근만으로는 부족하다.
+- **제한**([§7.1 제한의 규율](core_02.000_values_principles.md#71-limitation-discipline)): 모든 제한이나 차등 대우는 [필요한](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)하고 [비례적인](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)해야 하며, 가능하면 되돌릴 수 있고 감독을 받아야 한다.
 
 - 합법적 재정 및 배분 방식으로, 이전, 현물 제공, 혼합 설계를 포함할 수 있으며 단일 재원 모델을 지정하지 않는다.
 - 자격, 지원을 받기 위한 거주지, 비용 변화에 따른 급여 수준 갱신 규칙.
@@ -54,4 +54,4 @@
 
 **재정 방향:** 수수료와 요금은 생존 관련 투입물에 대한 최소 접근을 저해해서는 안 된다. 상세한 재정 방향은 이 조에 열거된 시행 문서가 규율한다.
 
-**의존 시스템:** 감각적 존재가 상당히 의존하는 일부 시스템은 생존 필수품, 신체 유지·의료 서비스 또는 노동 조건에 대한 접근을 통제한다. 이를 공급, 배분, 가격 책정, 호스팅 또는 차단할 수 있다. 이 시스템에는 [하위 핵심 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)에 따른 [시스템 정합성 인증](definitions/system_certification.md#defc-s81-system-alignment-certification)이 적용된다. 그 작동 방식은 이 조의 권리 최저 기준을 축소해서는 안 된다.
+**의존 시스템:** 감각적 존재가 상당히 의존하는 일부 시스템은 생존 필수품, 신체 유지·의료 서비스 또는 노동 조건에 대한 접근을 통제한다. 이를 공급, 배분, 가격 책정, 호스팅 또는 차단할 수 있다. 이 시스템에는 [하위 핵심 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)에 따른 [시스템 정합성 인증](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)이 적용된다. 그 작동 방식은 이 조의 권리 최저 기준을 축소해서는 안 된다.

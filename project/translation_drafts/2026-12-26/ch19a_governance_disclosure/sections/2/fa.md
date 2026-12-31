@@ -25,9 +25,9 @@
 
 - دیباچه:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): جنبه‌هایی که این فایل در بر دارد:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): رخدادها، تعارض‌ها و مجازات‌ها به نام نهاد مربوط گزارش می‌شوند؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): نتایج اطمینان‌بخشی بیرونی و اقدامات نظارتی منتشر می‌شوند؛
-    - [Participation](definitions/apex_participation_leg.md#participation): موجودات ذی‌شعور پیش از اتکا به نهاد یا اعتراض به آن می‌توانند کارهایش را بخوانند؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): رخدادها، تعارض‌ها و مجازات‌ها به نام نهاد مربوط گزارش می‌شوند؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): نتایج اطمینان‌بخشی بیرونی و اقدامات نظارتی منتشر می‌شوند؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): موجودات ذی‌شعور پیش از اتکا به نهاد یا اعتراض به آن می‌توانند کارهایش را بخوانند؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این فایل به آنها خدمت می‌کند:
     - [Flourishing](core_00.000_preamble.md#flourishing): موجودات ذی‌شعور می‌بینند نهاد به آنها خدمت می‌کند یا نه؛
     - [Continuity](core_00.000_preamble.md#continuity): گزارش‌ها در طول زمان نشان می‌دهند مشکلات رفع می‌شوند یا رشد می‌کنند؛

@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [Bölüm 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [Bölüm 19](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- Birlikte okuyun: [Yetki Hiyerarşisi ve İç Düzen](definitions/corpus_and_authority.md#owner-non-relocation); [Birinci Bölüm sorumluluk sicili](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- Birlikte okuyun: [Yetki Hiyerarşisi ve İç Düzen](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [Birinci Bölüm sorumluluk sicili](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *Sade bir ifadeyle: sonraki bölümler her sürece neyi değerlendireceğini, kaydedeceğini, karara bağlayacağını ve telafi edeceğini söyler. Bu bölüm, bunları yaparken yetkinin nasıl ayrılması gerektiğini açıklar.*

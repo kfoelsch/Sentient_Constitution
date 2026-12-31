@@ -26,8 +26,8 @@
 
 - - تمہید:
   - - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس فائل کے ارکان
-    - - [جواب دہی](definitions/apex_accountability_leg.md#accountability): مدد اور نقصان سب کے لیے یکساں ناپے جاتے ہیں؛
-    - - [نگرانی](definitions/apex_oversight_leg.md#oversight): مشترک پیمانہ سب کو دکھاتا ہے کہ پیمائش منصفانہ تھی یا نہیں؛
+    - - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): مدد اور نقصان سب کے لیے یکساں ناپے جاتے ہیں؛
+    - - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): مشترک پیمانہ سب کو دکھاتا ہے کہ پیمائش منصفانہ تھی یا نہیں؛
   - - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے
     - - [فروغ](core_00.000_preamble.md#flourishing): یکساں معاملات کی یکساں پیمائش منصفانہ سلوک کی بنیاد ہے؛
     - - [تسلسل](core_00.000_preamble.md#continuity): مستحکم پیمانہ سال بہ سال موازنہ ممکن رکھتا ہے؛

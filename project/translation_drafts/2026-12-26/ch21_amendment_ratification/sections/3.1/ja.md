@@ -12,17 +12,17 @@
 
 - 上流：[§1](#1-purpose-role-and-scope) *目的*。
 - 下流：[§3.2](#32-proposal-hearing-and-comment-window) 提案、聴聞、意見提出期間。
-- 併読：[第3章 *コーパス*](definitions/corpus_and_authority.md#defi13-corpus) と [*サブコア*](definitions/corpus_and_authority.md#subcore)。
+- 併読：[第3章 *コーパス*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) と [*サブコア*](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)。
 </details>
 
 <br>
 
 *平たく言えば、同じ手続が中核、サブコア、実施文書を改正する。実施文書の編集に紛れ込ませて中核本文を変えることはできない。*
 
-この手続は本憲法の全階層とその[コーパス](definitions/corpus_and_authority.md#defi13-corpus)を改正する。
+この手続は本憲法の全階層とその[コーパス](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)を改正する。
 
 - **中核ファイル：**中核の変更は本憲法の改正である。
-- **サブコアファイル：**[サブコア](definitions/corpus_and_authority.md#subcore)の変更は本憲法の改正である。
+- **サブコアファイル：**[サブコア](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)の変更は本憲法の改正である。
 - **実施文書：**コーパスに掲載された実施文書も同じ手続で改正する。
 
 そのような変更はすべて本章全体に従い、権利に影響する場合は**第4節**の厳格審査も受ける。中核またはサブコアの本文を実施文書の編集として変更してはならない。

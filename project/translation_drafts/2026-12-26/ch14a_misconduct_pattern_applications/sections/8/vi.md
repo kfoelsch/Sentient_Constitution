@@ -34,28 +34,28 @@
 - Định tuyến chủ đề (bắt buộc đọc cùng): [Chương Mười hai §4.5 Hạn chế đặc biệt](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Câu hỏi 3: định tuyến khóa đường có điều kiện cho cùng nhóm sự kiện, chỉ khóa chung; Dịch vụ Diễn đàn chỉ khi kích hoạt liêm chính diễn đàn*); [Tiểu lõi 10-F §4.4 Thứ tự Xử lý](subcore_10.060_standing_integration.md#44-processing-order) (S10-F §4.4) (*lối vào Xem xét Sai phạm Phản hiến pháp*).
 - Đọc cùng:
   - **Trách nhiệm giải trình và phản đối:**
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability),
-    - [Khả năng Phản đối](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [Cản trở](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [Khả năng Phản đối](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [Cản trở](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **Thao túng và kiểm toán:**
-    - [Thao túng Đường Giải quyết](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [Khả năng Kiểm toán](definitions/transparency_and_audit.md#defo11-auditability),
+    - [Thao túng Đường Giải quyết](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [Khả năng Kiểm toán](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **Chứng cứ và tính kịp thời:**
-    - [Bảo toàn chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation), và
-    - [Giải quyết Kịp thời](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [Bảo toàn chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), và
+    - [Giải quyết Kịp thời](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa (O · M · A · C)</span></strong></summary>
 
-- [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Cản trở](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [Khả năng Phản đối](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Thao túng Đường Giải quyết](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [Khả năng Kiểm toán](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Bảo toàn chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [Giải quyết Kịp thời](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Cản trở](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [Khả năng Phản đối](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Thao túng Đường Giải quyết](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [Khả năng Kiểm toán](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Bảo toàn chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [Giải quyết Kịp thời](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *Nói đơn giản, tấn công cơ chế làm trách nhiệm giải trình có thực, gồm chứng cứ, xác minh, diễn đàn, Hồ sơ Tư cách, thời hạn khắc phục hay đường phản đối, không là tiêu chí thứ bảy. Khi tác động đã xác minh ở vị trí cao, vẫn áp dụng sáu kiểm tra đó. Cản trở thông thường dưới các vị trí ấy tiếp tục theo quy trình tư cách thông thường.*
 
-**Cản trở trách nhiệm giải trình** không là tiêu chí ACMD riêng. Nó chỉ **hành vi** đã xác minh làm tê liệt cơ chế giải trình: toàn vẹn chứng cứ, xác minh, quy trình diễn đàn, Hồ sơ Tư cách, thời hạn khắc phục hoặc đường phản đối và bồi hoàn. Phân biệt với [Thao túng Đường Giải quyết](definitions/capture_and_resistance.md#capture-of-resolution-pathways), vốn thường chỉ tình trạng cấu trúc. Mục này đánh giá hành vi tạo, duy trì hoặc khai thác sự tê liệt đó.
+**Cản trở trách nhiệm giải trình** không là tiêu chí ACMD riêng. Nó chỉ **hành vi** đã xác minh làm tê liệt cơ chế giải trình: toàn vẹn chứng cứ, xác minh, quy trình diễn đàn, Hồ sơ Tư cách, thời hạn khắc phục hoặc đường phản đối và bồi hoàn. Phân biệt với [Thao túng Đường Giải quyết](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways), vốn thường chỉ tình trạng cấu trúc. Mục này đánh giá hành vi tạo, duy trì hoặc khai thác sự tê liệt đó.
 
 **Im lặng không là cản trở:** sinh thể có cảm giác sử dụng quyền im lặng theo [**Điều XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Quyền Im lặng*) không bao giờ cản trở trách nhiệm giải trình. Hủy, giấu hoặc làm giả hồ sơ và chứng cứ thì có.
 
