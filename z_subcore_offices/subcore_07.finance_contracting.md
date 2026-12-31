@@ -588,23 +588,57 @@ These rules protect everyone the work can harm, including workers, users, and ne
 <a id="613-change-orders"></a>
 ##### 6.1.3 Change Orders
 
-*In plain terms: a contractor cannot bid low and then make its money on changes.*
+*In plain terms: a contractor cannot win with a low bid and then make up the difference by changing the deal. The office looks at all the changes together to decide whether the work must go back out for bids.*
 
-The buying body records each proposed amendment or extension against the original award and any competed terms. The office assesses all changes together, recalculates the tier using total cost and risk and applies the resulting review requirements. Dividing a change never avoids review.
+<a id="6131-how-the-office-reviews-changes"></a>
+###### 6.1.3.1 How the Office Reviews Changes
 
-A purchase that becomes material must follow the new tier before the change takes effect. A direct award cannot expand beyond its published justification.
+For each proposed change or extension, the buying body records how it differs from the original award and the terms bidders competed on.
 
-**New competition:** return the affected work to open bidding if the changes together:
+The office considers the proposed change together with all earlier changes. It uses the total cost and risk to work out which tier now applies and follows that tier's review rules. Splitting one change into several smaller ones cannot avoid review.
 
-- could reasonably have attracted other bidders or changed the winner;
-- substantially expand the work or materially shift the financial balance in the contractor's favor beyond the terms originally competed; or
-- transfer control to a materially different party, except for an authorized succession that preserves qualification and does not otherwise require a new competition.
+If a Routine purchase becomes material, the new tier's requirements must be met before the change takes effect. If the contract was awarded directly, the contract as changed or extended must still fit the published reason for skipping open bidding.
 
-**Before approval:** publish the original and proposed terms side by side, cumulative cost and scope changes, the revised tier and reasons for the chosen route. A qualified reviewer independent of both sides must verify the assessment before any material amendment takes effect. A decision to bypass competition can be challenged under §8.3 (*Challenge and Sharing*).
+<a id="6132-when-the-work-must-go-back-out-for-bids"></a>
+###### 6.1.3.2 When the Work Must Go Back Out for Bids
 
-**Urgent protection:** work needed immediately to remove a serious danger may proceed only to the extent and for the time needed to make the situation safe. Record why waiting was unsafe and complete publication and independent review as soon as safe. Declared emergencies follow §4.4 (*When Open Bidding May Be Skipped*). Neither route authorizes unrelated work.
+The affected work must go back to open bidding if the changes, taken together, meet any of these tests:
 
-Publish the cause and audit the increase whenever a single or cumulative price increase exceeds the published threshold. Cost overruns reduce or forfeit performance bonuses and count directly against the contractor's cost-performance score in the ledger, unless they were caused by a documented scope change ordered by the buying body or by a safety change that does not count as its overrun under [§6.1.2 Safety and Risk Elimination](#612-safety-and-risk-elimination).
+- **Competition:** had the new terms been offered at the start, they could reasonably have attracted other bidders or changed who won.
+- **Work:** the changes substantially expand what the contractor will do.
+- **Money:** the changes give the contractor a material financial advantage beyond what the original bidding terms offered.
+- **Control:** control passes to a materially different party. An authorized successor may take over without new bidding only if it still meets the qualifications and no other reason requires new bidding.
+
+<a id="6133-what-must-be-published-and-verified"></a>
+###### 6.1.3.3 What Must Be Published and Verified
+
+Before a change is approved, publish:
+
+- the original and proposed terms side by side;
+- how much the cost and the work have changed in total;
+- which tier now applies; and
+- why the work will or will not go back to open bidding.
+
+Before a material change takes effect, a qualified reviewer independent of both the buying body and the contractor must verify the office's assessment. A decision to skip open bidding can be challenged under §8.3 (*Challenge and Sharing*).
+
+<a id="6134-when-safety-work-cannot-wait"></a>
+###### 6.1.3.4 When Safety Work Cannot Wait
+
+If a serious danger requires immediate action, work may begin at once. Only the work needed to make the situation safe may proceed, and only for as long as that takes.
+
+Record why it was unsafe to wait. Complete publication and independent review as soon as it is safe to do so.
+
+Declared emergencies follow §4.4 (*When Open Bidding May Be Skipped*). Neither a safety risk nor a declared emergency authorizes unrelated work.
+
+<a id="6135-price-increases-and-cost-overruns"></a>
+###### 6.1.3.5 Price Increases and Cost Overruns
+
+If a single price increase or several increases together exceed the published threshold, publish the cause and audit the increase.
+
+A cost overrun reduces or cancels the contractor's performance bonus and lowers its cost score in the ledger. Neither consequence applies to costs caused by:
+
+- a documented change in the work that the buying body ordered; or
+- a safety change that [§6.1.2 Safety and Risk Elimination](#612-safety-and-risk-elimination) excludes from the contractor's overruns.
 
 <a id="62-managing-the-contract"></a>
 #### 6.2 Managing the Contract
