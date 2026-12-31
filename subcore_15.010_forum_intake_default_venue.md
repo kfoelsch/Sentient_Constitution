@@ -185,7 +185,7 @@ These rules limit how the table's default leads interact. They do not replace [C
 
 <br>
 
-*In plain terms: a few kinds of case have their own lead forum: misconduct designations, forum-bias disputes, technical questions, danger stops, unsafe homes, public contract awards, and system-alignment sign-off.*
+*In plain terms: a few kinds of case have their own lead forum: misconduct designations, forum-bias disputes, technical questions, danger stops, unsafe homes, public contract awards and rebidding, and system-alignment sign-off.*
 
 These rules apply on top of the default venue table in **section 5**. **Section 6** limits how the table's default leads interact.
 
@@ -202,7 +202,7 @@ Four kinds of case go to **Integrity** forums by default:
 - **Forum-bias disputes:** This covers fights mainly about a panelist who should have stepped aside, biased panel participation, or a comparable forum-integrity violation. Including on a **Constitutional** forum panel under **[Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*)**, route it to **Integrity** forums first:
   - Under **Chapter Fifteen section 6**, a forum cannot be the sole final judge of its own bias: a **Constitutional** forum cannot be the only final forum deciding whether its own panelist should have recused.
   - **[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks):** standing-lock discipline. **[Subcore 14-A §6.3 Forum Recusal Failure and Biased Panel Participation](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation):** named misconduct pattern.
-- **Public contract awards:** A challenge to how a public contract was awarded goes to the [Public Contracting Chamber](core_16.000_forum_families_escalation_timeliness_support.md#public-contracting-chamber) of the **Integrity** forums, even though the buying body is an institution.
+- **Public contract awards:** A challenge to the bidding process or award, or to whether a later amendment, extension or substitution requires competition, goes to the [Public Contracting Chamber](core_16.000_forum_families_escalation_timeliness_support.md#public-contracting-chamber) of the **Integrity** forums, even though the buying body is an institution.
 - **System-alignment sign-off:**
   - Official **constitutional alignment certification** for new materially impactful systems, and **ongoing alignment validation** for existing ones, default to **Integrity** as lead. So does institutional alignment certification of an Institution, which keeps **Institutional** forums as holders of the institutional mandate and duty-compliance components.
   - Integrity uses technical-forum inputs plus constitutional, institutional, ecological, rights, and anti-capture requirements.

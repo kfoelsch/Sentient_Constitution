@@ -327,7 +327,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 - Chapter Fourteen ACMD where it is the primary stake;
 - official system-alignment and institutional-alignment certification, validation, and recertification;
 - capacity failure of public institutions, including chronic handovers;
-- challenges to public contract awards, heard by the [Public Contracting Chamber](#public-contracting-chamber).
+- challenges to public contract awards and decisions on rebidding changes, heard by the [Public Contracting Chamber](#public-contracting-chamber).
 
 **Family sequencing.** Related matters may start in the nearest track with jurisdiction, use a lawful institutional internal integrity process first where safeguards hold, and keep one **Integrity** lead record for **alignment** coordination — without displacing other families' **primary-stakes** merits.
 - **Sentient** first may apply when peer disputes can be fully resolved without final institutional or constitutional determination; institutional or constitutional aspects may be frozen or split with explicit preclusion rules.
@@ -343,9 +343,9 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 
 <a id="public-contracting-chamber"></a>
 
-**Public Contracting Chamber.** The **Public Contracting Chamber** is a standing chamber of the Integrity Forums that hears challenges to how public contracts are awarded. Contract challenges need their own chamber because most ask whether a contest was fair, some also need expert knowledge of the work, and a signing waits on the answer. They need no separate family, because fairness of process is already this family's primary stake.
+**Public Contracting Chamber.** The **Public Contracting Chamber** is a standing chamber of the Integrity Forums that hears challenges to how public contracts are awarded and whether later changes require competition. Contract challenges need their own chamber because most ask whether a contest was fair, some also need expert knowledge of the work, and a signing waits on the answer. They need no separate family, because fairness of process is already this family's primary stake.
 - *Its cases and panels:*
-  - **What it hears:** a challenge to a tailored specification, a bid score, an award decision, or an award made without open bidding, under [Public Contracting Office §8 Records, Audit, and Challenge](z_subcore_offices/subcore_07.finance_contracting.md#8-records-audit-and-challenge). It leads even though the buying body is an institution and a necessary party.
+  - **What it hears:** challenges to specifications, bidding time, qualification, scoring and awards with or without open bidding. It also hears whether an amendment, extension or substitution requires competition under [Public Contracting Office §8 Records, Audit, and Challenge](z_subcore_offices/subcore_07.finance_contracting.md#8-records-audit-and-challenge). It leads even though the buying body is an institution and a necessary party.
   - **Who sits:** panels are formed under the family's published panel rules. Where technical scoring or a technical specification is disputed, at least one panel member is an expert in that kind of work. Experts never make up the whole panel, and none may have a [material stake](core_00.000_preamble.md#material-stake) in a bidder.
   - **How fast:** a challenge that holds a signing is handled as at least Tier B, so its outer bound is the Tier B one in [§5.2 Stages and Outer Bounds](#52-stages-and-outer-bounds).
 - *Its powers and limits:*

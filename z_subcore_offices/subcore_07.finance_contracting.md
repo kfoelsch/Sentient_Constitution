@@ -75,7 +75,7 @@ These are public contracts, and the rules of this subcore apply to them:
   - a **concession**, which lets a private party run a public asset or service and earn from it, such as a toll road.
 - **Private parties using public money:**
   - a purchase by a private body, where public money pays more than half of its cost; and
-  - subcontracts under a public contract, but only for the rules on ownership, payment, and safety.
+  - all subcontracts down the public contracting chain for ownership, payment and safety. The disclosure, qualification and replacement rules in §5.2 (*Real Owners and Renamed Firms*) also apply to material subcontractors.
 
 In this subcore, the *buying body* is whoever makes the purchase, sale, lease, or concession.
 
@@ -102,7 +102,7 @@ The office runs fair bidding and tracks contractor performance. It does not:
 
 - **Decide budgets or projects:** choose what public bodies buy or how much they spend, or override a buying body's lawful functional requirements. It may reject specifications that violate anti-tailoring, safety, or Rights-Floor rules, and publishes its reasons;
 - **Debar or sanction on its own:** bar a contractor from bidding on its own say-so, or impose fines. It publishes a report on suspected bid-rigging, fraud, shell-company concealment, or procurement capture, and refers it to an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) for a verified violation finding and any standing lock; or
-- **Set private contracts:** dictate commercial terms between private parties.
+- **Set private contracts:** dictate commercial terms outside the public contract duties in §1.1 (*Contracts Covered*).
 
 <a id="14-guarantees-to-every-sentient"></a>
 #### 1.4 Guarantees to Every Sentient
@@ -112,7 +112,7 @@ The office runs fair bidding and tracks contractor performance. It does not:
 The office guarantees every sentient that:
 
 - **Fair contests:**
-  - every material public contract is competed openly, except for the three reasons in [§4.4 When Open Bidding May Be Skipped](#44-when-open-bidding-may-be-skipped), on scoring weights published before bids open, with blind technical evaluation where feasible and pre-competed standby rosters for emergencies;
+  - every material public contract is competed openly, except for the three reasons in [§4.4 When Open Bidding May Be Skipped](#44-when-open-bidding-may-be-skipped), on scoring weights published before inviting bids, with blind technical evaluation where feasible and pre-competed standby rosters for emergencies;
   - new and small contractors are never penalized for lacking prior public history and can compete through modular smaller lots; and
   - a losing bidder learns the reasons and can challenge the award before the contract is signed;
 - **Honest results:**
@@ -192,15 +192,12 @@ The Public Contracting Office is an Independent Office and meets [Chapter Seven 
 The office runs one open public bidding platform serving all public institutions, scaled by the tiers of [§4.2 Materiality Tiers](#42-materiality-tiers) so oversight never paralyzes routine or emergency operations:
 
 - **Anti-tailoring and open notice:** bid specifications must state functional and performance needs rather than brand names or tailored clauses designed to favor one vendor. Every material solicitation is published openly with equal access to questions and answers.
-- **Pre-published mechanical scoring:**
-  - **Weights published first:** before bids open, the office publishes the exact scoring weights combining:
-    - bid price;
-    - lifecycle cost;
-    - verified past cost-and-quality performance; and
-    - technical compliance.
+- **Two stages:** before inviting bids, the office publishes the requirements, scoring formula and exact weights. It applies them in order:
+  - **Qualification:** a bid must meet the Rights Floor and all mandatory safety and legal requirements. It must also meet the minimum technical capability, reliability and other protections the work requires. Require only what is necessary and proportionate. Accept equivalent methods and proof. No score can excuse failure.
+  - **Comparison:** score qualifying bids on price and lifecycle cost under §4.3 (*Planning before Bidding*), verified past cost and quality, and technical merit above the minimum. Include durability, resilience and other relevant benefits on the published terms. Apply §5.3 (*New-Entrant Fairness*) to bidders without public scores.
   - **Blind review:** technical proposals are evaluated blind where feasible so evaluators cannot see who submitted them.
 - **Selling, leasing, and concessions:** the same rules apply, with these changes:
-  - the scoring weighs what the public receives and how well users will be served, in place of the lowest price; and
+  - the comparison weighs what the public receives and how well users will be served in place of purchase price; and
   - the cost used to size the contract is the independent valuation of what the public gives up over the whole term.
 - **Vendor-concentration caps:** the office monitors market share across public contracts and enforces per-contractor concentration limits consistent with [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) so no single supplier captures essential public supply.
 
@@ -291,6 +288,25 @@ Before a material contract goes to bidding, the buying body completes these step
 - **Its own estimate:** it works out what the purchase should cost over its whole life, and publishes that estimate when the bids are opened.
 - **Compared with past projects:** for Large and Huge contracts, the cost and schedule are set against how similar finished projects turned out. Any more hopeful figure is explained in public.
 
+**Whole-life cost:** the buying body publishes the calculation method with the invitation. It includes all relevant costs and credits:
+
+- purchase, installation, training and compatibility;
+- energy, other resources, staffing and maintenance;
+- expected failure and downtime, replacement, supplier switching and data migration; and
+- decommissioning and disposal, less residual value and material recovery proceeds.
+
+Publish the time horizon, assumptions, discounting method and how uncertainty affects the comparison. Count each cost and benefit once. If the price is scored separately, remove it from the remaining costs. Justify any extra emphasis on initial affordability.
+
+**Time to bid:** the office sets and publishes minimum response periods by tier and complexity in civil workdays, using evidence of the time suppliers need to prepare. It reviews the periods against actual experience, including that of new entrants. Time runs from access to the complete invitation.
+
+The office gives all potential bidders the same notices, answers and revised deadlines. Extend the period enough to restore lost time and allow a fair response to:
+
+- changed specifications or significant clarifications;
+- late information, documents or site access; or
+- a platform failure that impairs participation.
+
+If a change could attract different bidders, reopen the invitation for the full applicable period. Scoring weights stay fixed for each competition.
+
 <a id="44-when-open-bidding-may-be-skipped"></a>
 #### 4.4 When Open Bidding May Be Skipped
 
@@ -318,10 +334,18 @@ An order under a standing contract, or a purchase in the Routine tier, needs no 
 Before a material contract is awarded, the office checks for three warning signs:
 
 - **Very low bids:** a bid far below the average bid or the buyer's own estimate (by default, more than 10% below either) must be explained by the bidder. It is rejected only if the explanation does not show that the work can be done properly at that price.
-- **Only one bidder:** the buying body publishes why it thinks no one else bid. The office then lets the award go on, or has the contract bid again on terms that more firms can meet.
+  - Compare the median bid, independent benchmarks and earlier prices adjusted for changed conditions. Investigate unexplained discrepancies even below the warning threshold.
+  - Check labor and safety costs, expected changes and dependence on future purchases. Credit verified innovations that make delivery cheaper.
+- **Only one independent bid:** the buying body publishes why it found no independent alternative. The office then lets the award go on, or has the contract bid again on terms that more firms can meet.
 - **Signs of collusion:** the office screens bids for patterns that suggest bidders have arranged the result. It refers a pattern it cannot explain to the [Public Market Integrity Office](subcore_07.markets_market_integrity.md#public-market-integrity-office).
 
-A warning sign is a reason to look, never a finding of wrongdoing.
+**Independent competition:** before award the office verifies ownership and control against the ledger and independent records. Count total bids and independently controlled offers separately. Count offers under common effective control once for competition monitoring. Check for:
+
+- shared owners, directors or decision-makers and undisclosed financial ties;
+- links between bidders and proposed subcontractors; and
+- recurring winning groups, rotating winners and substantial work passed to losing bidders. Repeat the competition review on later subcontracting changes.
+
+Give affected bidders a chance to explain and record the reasons for the assessment. A connection or warning sign alone proves no wrongdoing and cannot disqualify a bidder.
 
 <a id="46-award-and-the-pause-before-signing"></a>
 #### 4.6 Award and the Pause before Signing
@@ -376,6 +400,14 @@ The ledger draws on the beneficial-ownership and controlling-entity disclosure r
 
 - **Kept current:** every material bidder must keep its beneficial owners, controlling entities, and key project principals current in the ledger.
 - **Scores follow the owners:** past cost and quality scores follow those beneficial owners and principals across legal entities, so a poor performer cannot erase its history by dissolving and re-incorporating under a new shell name.
+
+**Who will do the work:** a subcontractor is material if its capability affects selection, it performs a substantial share of the work or its failure could compromise safety or continuity. Throughout the subcontracting chain:
+
+- the bidder discloses the proposed work share, owners, qualifications and capacity before award;
+- the office verifies those facts and checks applicable forum exclusions and restrictions; and
+- before a later appointment or substitution the office verifies the same facts and restrictions again. A replacement must meet equivalent requirements for any capability relied on in selection. Apply §6.1.3 (*Change Orders*) if the change could affect competition.
+
+The main contractor remains responsible for the whole result. Before any material subcontractor starts, the office verifies its qualifications, capacity, ownership and eligibility even if no bidding was required.
 
 <a id="53-new-entrant-fairness"></a>
 #### 5.3 New-Entrant Fairness
@@ -447,7 +479,7 @@ A contractor can recover from a low rating:
 
 *In plain terms: someone is responsible for every contract after it is signed, and everyone who does the work is paid on time. Public contracts put safety first, reward lasting quality and honest cost control, hold back part of the payout until real durability is verified, and stop contractors from bidding low and profiting off change orders.*
 
-The office sets how material contracts are run after signing, in the four subsections below.
+The office sets how material contracts are run after signing, in the four subsections below. Every amendment, even to a Routine purchase, counts toward the tier under §6.1.3 (*Change Orders*).
 
 <a id="61-incentives-safety-and-change-orders"></a>
 #### 6.1 Incentives, Safety, and Change Orders
@@ -476,7 +508,7 @@ These rules protect everyone the work can harm, including workers, users, and ne
   2. protection built into the work or the equipment;
   3. safe procedures and training; and
   4. protective gear.
-- **No bonus over a serious safety failure:** a contractor forfeits its performance bonus, whatever its cost and schedule results, where independent review verifies that it caused serious harm by failing in its safety duties, or knowingly left a serious danger in place. It may respond and challenge the finding as [§5.4 Right to Respond and Challenge](#54-right-to-respond-and-challenge) provides for a rating.
+- **No bonus over a serious safety failure:** regardless of cost or schedule, a contractor loses its bonus if independent review verifies it caused serious harm by failing its safety duties or knowingly left a serious danger in place. It may respond and challenge the finding as [§5.4 Right to Respond and Challenge](#54-right-to-respond-and-challenge) provides for a rating.
 - **Paid for removing danger, not for low counts:** safety bonuses reward dangers found, reported, and removed. They never depend on a low number of reported injuries or incidents, because that would pay for silence.
 - **Safety and the score:** independent review decides each point below, and the contractor may respond and challenge a finding in the same way.
   - **Acting for safety never costs it:** once a qualified reviewer independent of the contractor and the buying body confirms that the danger was real:
@@ -491,7 +523,21 @@ These rules protect everyone the work can harm, including workers, users, and ne
 
 *In plain terms: a contractor cannot bid low and then make its money on changes.*
 
-Any post-award price increase above a published threshold must be published with its cause and audited. Cost overruns reduce or forfeit performance bonuses and count directly against the contractor's cost-performance score in the ledger, unless they were caused by a documented scope change ordered by the buying body or by a safety change that does not count as its overrun under [§6.1.2 Safety and Risk Elimination](#612-safety-and-risk-elimination).
+The buying body records each proposed amendment or extension against the original award and any competed terms. The office assesses all changes together, recalculates the tier using total cost and risk and applies the resulting review requirements. Dividing a change never avoids review.
+
+A purchase that becomes material must follow the new tier before the change takes effect. A direct award cannot expand beyond its published justification.
+
+**New competition:** return the affected work to open bidding if the changes together:
+
+- could reasonably have attracted other bidders or changed the winner;
+- substantially expand the work or materially shift the financial balance in the contractor's favor beyond the terms originally competed; or
+- transfer control to a materially different party, except for an authorized succession that preserves qualification and does not otherwise require a new competition.
+
+**Before approval:** publish the original and proposed terms side by side, cumulative cost and scope changes, the revised tier and reasons for the chosen route. A qualified reviewer independent of both sides must verify the assessment before any material amendment takes effect. A decision to bypass competition can be challenged under §8.3 (*Challenge and Sharing*).
+
+**Urgent protection:** work needed immediately to remove a serious danger may proceed only to the extent and for the time needed to make the situation safe. Record why waiting was unsafe and complete publication and independent review as soon as safe. Declared emergencies follow §4.4 (*When Open Bidding May Be Skipped*). Neither route authorizes unrelated work.
+
+Publish the cause and audit the increase whenever a single or cumulative price increase exceeds the published threshold. Cost overruns reduce or forfeit performance bonuses and count directly against the contractor's cost-performance score in the ledger, unless they were caused by a documented scope change ordered by the buying body or by a safety change that does not count as its overrun under [§6.1.2 Safety and Risk Elimination](#612-safety-and-risk-elimination).
 
 <a id="62-managing-the-contract"></a>
 #### 6.2 Managing the Contract
@@ -556,9 +602,15 @@ Ending a contract for poor performance follows these steps:
 
 Payment on a material contract follows these rules:
 
-- **Paid on time:** the **contract payment period** is 30 days from a valid invoice. It binds the buying body toward the contractor, and the contractor toward each subcontractor.
+- **Paid on time:** the **contract payment period** is 30 days from a valid invoice. It binds every payer down the chain from receipt of the invoice. No payer may wait for payment from someone else.
 - **Protected account:** on Large and Huge contracts, money owed to subcontractors is held in a separate account that the main contractor and its creditors cannot use for anything else.
 - **Late payment counts:** a subcontractor may report late payment to the office. A verified pattern is entered in the contractor's ledger record, and a buying body that pays late is named in the yearly report.
+
+**Invoice disputes:** each payer publishes invoice requirements before work starts and records receipt. On receipt it must notify the payee in writing of any apparent deficiency, with the amount disputed, evidence and correction needed. Give the same notice on discovery of a hidden defect. The original deadline holds for undisputed amounts. Minor errors or their correction never restart the clock.
+
+**Late payment:** the payer automatically owes compensation on each unjustifiably overdue amount from the original due date through payment. The office publishes the formula before bids or direct awards, using the cost of money on the overdue balance for the time unpaid. A rejected dispute does not reset the due date.
+
+Any subcontractor may challenge withholding directly under §8.3 (*Challenge and Sharing*) without the main contractor's consent. Retaliation for reporting or challenging nonpayment is prohibited.
 
 <a id="64-if-a-contractor-fails"></a>
 #### 6.4 If a Contractor Fails
@@ -571,6 +623,14 @@ Where a contract supplies something that must not stop, such as care, water, or 
 - **Kept current:** both plans are reviewed each year, and the buying body tests its own.
 - **Early warning:** the contractor reports at once any serious threat to its ability to finish, and the contract manager checks its finances each year.
 - **The service comes first:** when a contractor fails, the buying body puts its plan into effect at once, using a standing contract where one fits.
+
+**Changing suppliers:** wherever switching could materially disrupt a public function, the buying body includes these terms in the invitation and contract, even if the original supplier remains in business:
+
+- the public institution retains control of essential records, with usable data exports and open, documented interfaces;
+- successors can obtain operating documentation and the rights needed to maintain or replace essential components, subject to existing data protections; and
+- the buying body publishes exit costs and tests transfer procedures before acceptance and at each continuity test. An independent reviewer verifies from the test that another qualified supplier could take over.
+
+Include the cost of transfer in §4.3 (*Planning before Bidding*).
 
 <a id="7-working-with-other-institutions"></a>
 ### 7. Working with Other Institutions
@@ -606,8 +666,8 @@ These offices check disclosures, costs, incentives, and performance.
 
 - **The Public Disclosure Office:** cross-checks bidder beneficial-ownership filings against lobbying, gift, and influence disclosures maintained by the [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office).
 - **The Public Audit Office:** the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) audits unit-cost benchmarks, how purchases are sized into tiers, material change orders, emergency standby awards, awards made without open bidding, and random samples of routine small purchases.
-- **The Public Compensation Office:** aligns public-contract outcome incentive rules against proxy divergence with the [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office).
-- **The Public Standards Office:** receives post-build durability inspections and open performance benchmarks from [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
+- **The Public Compensation Office:** the Public Contracting Office checks contract incentives for proxy divergence with the [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office).
+- **The Public Standards Office:** the Public Contracting Office receives post-build durability inspection results and open performance benchmarks from the [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
 
 <a id="73-exclusion-and-return"></a>
 #### 7.3 Exclusion and Return
@@ -694,13 +754,26 @@ The three parts below add what is particular to this office.
 <a id="81-public-trail"></a>
 #### 8.1 Public Trail
 
-*In plain terms: almost everything about a public contract is open. Only real trade secrets and personal data are protected.*
+*In plain terms: anyone can follow the contract from planning to completion. During bidding, competitors cannot see each other's offers.*
 
 Records are typed under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications):
 
 - **Open:** solicitations, pre-published scoring weights, anonymized bid tallies, winning contract prices, change orders, beneficial-ownership disclosures, unit-cost benchmarks, and contractor cost-and-quality ratings are **Type O** (*Open Public Oversight Baseline Disclosure Data*);
 - **Protected:** narrow verified proprietary technical methods submitted in a bid are **Type F** (*Confidential Business and Functional Information*), without ever hiding price, ownership, hazards, or performance outcomes; and
 - **Personal:** any personal data of individual sentients stays **Type I** (*Personal Data*).
+
+**During bidding:** publish the requirements and scoring method, and give everyone the same answers without identifying the questioner. Protect submitted bids until opening. Where Chapter Four (*Foundational Rights*) permits, withhold the identities and number of participants from competitors while bidding is open. Record the reason and duration of each restriction. Preserve full authorized independent audit access.
+
+Lift each temporary restriction as soon as its reason ends. With the award publish the reasons, scores, winning terms, ownership and competition findings under the data rules above. Give each bidder the reasons required by §4.6 (*Award and the Pause before Signing*). No temporary restriction changes the data class of a procurement document.
+
+**One contract file across institutions:** assign each procurement a persistent identifier at planning. Use an open, documented, interoperable standard to link the following records, retaining previous versions and dated corrections:
+
+- plans, budget approvals, solicitations, bids and amendments;
+- awards, contractors, subcontracts and changes of control;
+- invoices, payments, inspections and performance results; and
+- complaints, decisions, termination and completion.
+
+Apply the same protections to linked procurement documents and identifiers as to the underlying information.
 
 <a id="82-yearly-report"></a>
 #### 8.2 Yearly Report
@@ -715,7 +788,7 @@ The office reports on:
   - awards made without open bidding, and the reasons; and
   - emergency standby activations.
 - *How open the competition was:*
-  - average bidder competition, and contracts with one bidder;
+  - average total and independent bid counts, including contests with only one bidder or one independent bid;
   - new-entrant win rates; and
   - vendor-concentration metrics.
 - *How contracts turned out:*
@@ -725,6 +798,8 @@ The office reports on:
   - contracts ended for poor performance, and the reasons.
 - *What was passed on:* integrity referrals.
 
+The report also gives trends in the measures under §9.1 (*Processes It Watches*), what the office investigated and what it corrected.
+
 <a id="83-challenge-and-sharing"></a>
 #### 8.3 Challenge and Sharing
 
@@ -732,7 +807,10 @@ The office reports on:
 
 These rules add to the ones that apply in full:
 
-- **Challenge:** a bidder, buying body, or affected sentient may challenge a tailored specification, bid score, award decision, award made without open bidding, past-performance rating, or decision to end a contract for poor performance. The [Public Contracting Chamber](../core_16.000_forum_families_escalation_timeliness_support.md#public-contracting-chamber) hears all of these except a challenge to a rating or to the ending of a contract, which follow the default venue rules.
+- **Challenge:** a bidder, buying body or affected sentient may challenge a decision. The [Public Contracting Chamber](../core_16.000_forum_families_escalation_timeliness_support.md#public-contracting-chamber) hears challenges to:
+  - specifications, bidding time, qualification, scoring or award, including an award without open bidding; and
+  - whether an amendment, extension or substitution requires competition.
+- **Other disputes:** challenges to ratings, termination for poor performance and withheld payment follow the default venue rules. Subcontractors may file directly.
 - **Scaling:** a small adopter may also share the contractor performance ledger with other adopters, keeping each adopter's budgets and local participation intact.
 
 <a id="9-statistical-process-control"></a>
@@ -760,6 +838,15 @@ The office watches at least these processes:
 - **Bidding:** number of bidders, contracts with only one, awards made without open bidding, protests upheld, and time to award.
 - **Ledger accuracy:** entries in the ownership and past-performance ledger later corrected.
 
+The office also compares:
+
+- **Competition:** independent bids per contest, recurring winning groups and repeated emergency awards;
+- **Changes:** original and final scope, cumulative amendment value and subcontractor replacements;
+- **Costs and payment:** actual operating costs against forecasts, switching costs and invoice rejection and resubmission rates; and
+- **Safety:** hazards eliminated and how often they recur.
+
+These measures guide investigation. None establishes misconduct on its own.
+
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
@@ -772,7 +859,7 @@ The office also watches these incidents, counting near misses beside incidents:
 
 - **Bids:** bids or scores seen before bids open, scoring weights changed after publication, and bids altered after submission, under §4 (*Open Fair Bidding and Materiality Tiers*);
 - **Protected bid material:** access to proprietary technical methods protected as Type F outside an assigned task, under §8 (*Records, Audit, and Challenge*); and
-- **Ledger and payments:** ledger and ownership entries changed outside the office's recorded process, and payments to anyone other than the contractor of record, under §5 (*Past-Performance Ledger and New-Entrant Fairness*).
+- **Ledger and payments:** changes to ledger or ownership entries outside the recorded process under §5 (*Past-Performance Ledger and New-Entrant Fairness*) and payments to unauthorized recipients. This excludes payments properly due to verified subcontractors or protected accounts under §6.3 (*Paying Contractors and Subcontractors*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](../core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
 

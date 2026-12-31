@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3178
+# Archived doc_architecture move history: moves 3136–3179
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -97,3 +97,5 @@ Links here and in other files are repointed. Signed files change only in those l
 **Three thousand one hundred and seventy-seventh move (Show where the assembly seat rules fit among the draws, custodian, asked in session, 2026-12-30; clarification).** The custodian could not tell how the sealed assignments of Subcore 19-D §14.5 line up with the four draws at a sitting. The section now opens by saying that all of it happens inside the last one, the candidate draw, in three stages. The two lists made before the draw and the two results the picking group seals are rewritten in plain words, with an example. The method is the same.
 
 **Three thousand one hundred and seventy-eighth move (Use P for population in the seat formula, custodian, asked in session, 2026-12-30; wording only).** The steps for setting seat targets in Subcore 19-D §14.5 called the total resident population *T*. At the custodian's request, they now call it *P*. The formula is the same.
+
+**Three thousand one hundred and seventy-ninth move (Migrate quarterly and Leap Year breakdown bullets from Subcore 4-I §4.2 into §5.2 and §5.3, antigravity, asked in session, 2026-12-30; readability and reorganization).** Replaced the three dense breakdown bullets under the §4.2 table in `subcore_04.090_civil_calendar.md` with one plain-language sentence pointing to §5.2 and §5.3. Moved the quarterly and complete-trio explanation into §5.2 (*Permanent Alignment with Seven-Day Liturgical Cycles*) right after the §5.1 block table, and moved the `371`-day Leap Year weekly totals (`21 / 53`) into §5.3 (*Solar Alignment and the Seven-Day Leap Week*); refreshed AI indexes (`validate_ai_manifests.py --refresh`).
