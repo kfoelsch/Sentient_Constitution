@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-30T23:47:45+00:00",
+  "generated_at": "2026-12-31T00:03:32+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -1417,7 +1417,7 @@
 [52,"#5-the-perennial-year-quarterly-rhythm-and-leap-weeks","5. The Perennial Year, Quarterly Rhythm, and Leap Weeks"],
 [52,"#6-seasonal-holiday-breaks-minor-holidays-and-worldview-accommodations","6. Seasonal Holiday Breaks, Minor Holidays, and Worldview Accommodations"],
 [52,"#61-four-seasonal-holiday-breaks","6.1 Four Seasonal Holiday Breaks"],
-[52,"#62-floating-observance-days-and-worship-accommodations","6.2 Floating Observance Days and Worship Accommodations"],
+[52,"#62-paid-time-off-floor-floating-observance-days-and-worship-accommodations","6.2 Paid Time Off Floor, Floating Observance Days, and Worship Accommodations"],
 [52,"#7-elections-and-public-votes-on-days-off","7. Elections and Public Votes on Days Off"],
 [52,"#71-mandatory-day-off-voting","7.1 Mandatory Day-Off Voting"],
 [52,"#73-multi-day-weekend-voting-window-and-worker-access","7.3 Multi-Day Weekend Voting Window and Worker Access"],

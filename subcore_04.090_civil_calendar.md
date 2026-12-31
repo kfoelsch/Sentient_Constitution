@@ -7,7 +7,7 @@
 >
 > **Upstream:** [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*); [Article III-E](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*); [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*); [Article XI-A](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) (*Freedom of Conscience, Religion, and Comparable Worldview*); [Chapter Two §17.2 Institutional Secularism and Worldview Neutrality](core_02.050_governance_incentive_application.md#172-institutional-secularism-and-worldview-neutrality).
 > **Read with:** [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office); [Public Labor Office](z_subcore_offices/subcore_07.markets_labor.md#public-labor-office); [Public Compensation Office](z_subcore_offices/subcore_07.finance_compensation.md#public-compensation-office); [Subcore 4-G Adoption Transition Architecture](subcore_04.070_adoption_transition_architecture.md#subcore-4-g-adoption-transition-architecture-and-operational-pushes).
-> **Downstream:** adopted implementation text that sets local holiday names, exact daily-hour ceilings, floating observance floors, Leap Week placement, and early-voting hours.
+> **Downstream:** adopted implementation text that sets local holiday names, lower daily-hour ceilings, paid-time-off allowances above the two-civil-week floor, Leap Week placement, and early-voting hours.
 
 </details>
 
@@ -198,7 +198,7 @@ Head-to-head comparison of a standard `364`-day civil year against a typical leg
 | **Weekly worship alignment** | Fixed to one tradition's weekend | `20 / 52` complete `Fri–Sat–Sun` trios + `16 / 52` Friday half-days |
 | **Elections** | Often on ordinary workdays | Always on civil days off (Monday pad days + weekend voting window) |
 
-Across each standard `364`-day civil year, the calendar supplies **140 full civil days off** (`38.5%` of the civil year)—`96` civil weekend days (`32` civil weeks × `3`), `12` Monday pad days, and `32` seasonal holiday break days (`4` × `8`)—plus `32` midweek half-days (`156` rest-day equivalents, or `42.9%` of the civil year), before floating observance days under [§6.2 Floating Observance Days and Worship Accommodations](#62-floating-observance-days-and-worship-accommodations) or individual leave.
+Across each standard `364`-day civil year, the calendar supplies **140 full civil days off** (`38.5%` of the civil year)—`96` civil weekend days (`32` civil weeks × `3`), `12` Monday pad days, and `32` seasonal holiday break days (`4` × `8`)—plus `32` midweek half-days (`156` rest-day equivalents, or `42.9%` of the civil year), before the unconditional two-civil-week **paid-time-off floor** (`14` working days: `12` full workdays + `2` Halfdays) under [§6.2 Paid Time Off Floor, Floating Observance Days, and Worship Accommodations](#62-paid-time-off-floor-floating-observance-days-and-worship-accommodations) or any higher leave allowance.
 
 <a id="44-regular-working-hours"></a>
 #### 4.4 Regular Working Hours
@@ -327,12 +327,13 @@ Each civil quarter closes with an **eight-day seasonal holiday break** (Monday t
 - **Three non-sectarian seasonal breaks:** anchored to the remaining three quarterly seasonal windows (Spring, Summer, and Autumn), framed in secular, worldview-neutral civic terms under [Chapter Two §17.2 Institutional Secularism and Worldview Neutrality](core_02.050_governance_incentive_application.md#172-institutional-secularism-and-worldview-neutrality) and positioned to overlap broadly with major non-Christian and cross-cultural festival seasons rather than establishing any single religion; and
 - **Local cultural naming:** adopters may publish local civic names for the four seasonal holiday breaks consistent with worldview neutrality.
 
-<a id="62-floating-observance-days-and-worship-accommodations"></a>
-#### 6.2 Floating Observance Days and Worship Accommodations
+<a id="62-paid-time-off-floor-floating-observance-days-and-worship-accommodations"></a>
+#### 6.2 Paid Time Off Floor, Floating Observance Days, and Worship Accommodations
 
-Because pure lunar holidays (such as Eid al-Fitr and Eid al-Adha) migrate across all four seasons and lunisolar holidays (such as Diwali, Holi, Passover, Yom Kippur, Vesak, and Lunar New Year) shift across the solar calendar, fixed seasonal breaks cannot cover every faith alone:
+Because pure lunar holidays (such as Eid al-Fitr and Eid al-Adha) migrate across all four seasons and lunisolar holidays (such as Diwali, Holi, Passover, Yom Kippur, Vesak, and Lunar New Year) shift across the solar calendar, fixed seasonal breaks cannot cover every faith alone. Every sentient therefore receives a unified paid-time-off bank with protected observance priority:
 
-- **Floating personal observance days:** every sentient receives a protected annual allowance of **floating observance days** (no fewer than the floor set in adopted implementation text) usable without penalty, retaliation, or forced disclosure of belief for religious, cultural, Indigenous, or conscience observances falling outside the four seasonal holiday breaks; and
+- **Unconditional two-civil-week paid-time-off floor:** every working sentient receives a minimum of **two civil weeks of paid time off** per civil year—`14` working days (`12` full workdays and `2` Halfdays, or `116` hours at the default regular working hours ceiling). This **paid-time-off floor** is unconditional: adopters and employers may provide more paid time off, never less;
+- **Floating personal observance days drawn from PTO:** religious, cultural, Indigenous, or conscience observances falling outside the four seasonal holiday breaks are drawn from this paid-time-off floor with **protected-priority scheduling**—employers and public bodies may not block, black out, penalize, retaliate against, or require disclosure of belief for observance use. Any remaining days in the paid-time-off floor stay freely usable for ordinary rest and personal leave; and
 - **Odd-week worship accommodations:** on odd civil weeks where Friday afternoon, Saturday, or Sunday falls during working hours, employers and public bodies must provide reasonable scheduling accommodations—such as shift swaps, flexible hours, or protected worship windows—consistent with [Article XI-A](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) (*Freedom of Conscience, Religion, and Comparable Worldview*).
 
 <a id="63-minor-civic-holidays"></a>
