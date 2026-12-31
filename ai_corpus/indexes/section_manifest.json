@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-31T00:06:21+00:00",
+  "generated_at": "2026-12-31T00:19:42+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1599,9 +1599,9 @@
       ]
     },
     "subcore_04.090_civil_calendar.md": {
-      "total_lines": 470,
+      "total_lines": 468,
       "sections": [
-        {"header":"SUBCORE 4-I: CIVIL CALENDAR","level":1,"line_start":2,"line_end":470,"anchor":"#subcore-4-i-civil-calendar"},
+        {"header":"SUBCORE 4-I: CIVIL CALENDAR","level":1,"line_start":2,"line_end":468,"anchor":"#subcore-4-i-civil-calendar"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":70,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why This Subcore Exists","level":3,"line_start":71,"line_end":106,"anchor":"#2-why-this-subcore-exists"},
         {"header":"3. The Ten-Day Civil Week and Workday Cadence","level":3,"line_start":107,"line_end":146,"anchor":"#3-the-ten-day-civil-week-and-workday-cadence"},
@@ -1627,15 +1627,14 @@
         {"header":"7.2 Monday Pad Days as Primary Election Days","level":4,"line_start":369,"line_end":378,"anchor":"#72-monday-pad-days-as-primary-election-days"},
         {"header":"7.3 Multi-Day Weekend Voting Window and Worker Access","level":4,"line_start":379,"line_end":387,"anchor":"#73-multi-day-weekend-voting-window-and-worker-access"},
         {"header":"7.4 Exclusion of Seasonal Holiday Breaks","level":4,"line_start":388,"line_end":392,"anchor":"#74-exclusion-of-seasonal-holiday-breaks"},
-        {"header":"8. Holiday-Work Pay, Compensatory Rest, and Essential Services","level":3,"line_start":393,"line_end":431,"anchor":"#8-holiday-work-pay-compensatory-rest-and-essential-services"},
-        {"header":"8.1 Double Pay Floor","level":4,"line_start":408,"line_end":412,"anchor":"#81-double-pay-floor"},
-        {"header":"8.2 Mandatory Compensatory Time Off","level":4,"line_start":413,"line_end":421,"anchor":"#82-mandatory-compensatory-time-off"},
-        {"header":"8.3 Substrate Parity and Anti-Substitution","level":4,"line_start":422,"line_end":426,"anchor":"#83-substrate-parity-and-anti-substitution"},
-        {"header":"8.4 Essential Services and Public Budgeting","level":4,"line_start":427,"line_end":431,"anchor":"#84-essential-services-and-public-budgeting"},
-        {"header":"9. Administration, Adoption Transition, and Challenge","level":3,"line_start":432,"line_end":470,"anchor":"#9-administration-adoption-transition-and-challenge"},
-        {"header":"9.1 Responsible Offices","level":4,"line_start":447,"line_end":456,"anchor":"#91-responsible-offices"},
-        {"header":"9.2 Adoption Transition","level":4,"line_start":457,"line_end":461,"anchor":"#92-adoption-transition"},
-        {"header":"9.3 Challenge and Remedy","level":4,"line_start":462,"line_end":470,"anchor":"#93-challenge-and-remedy"}
+        {"header":"8. Holiday-Work Pay, Compensatory Rest, and Essential Services","level":3,"line_start":393,"line_end":429,"anchor":"#8-holiday-work-pay-compensatory-rest-and-essential-services"},
+        {"header":"8.1 Double Pay Floor and Substrate Parity","level":4,"line_start":408,"line_end":415,"anchor":"#81-double-pay-floor-and-substrate-parity"},
+        {"header":"8.2 Mandatory Compensatory Time Off","level":4,"line_start":416,"line_end":424,"anchor":"#82-mandatory-compensatory-time-off"},
+        {"header":"8.3 Essential Services and Public Budgeting","level":4,"line_start":425,"line_end":429,"anchor":"#83-essential-services-and-public-budgeting"},
+        {"header":"9. Administration, Adoption Transition, and Challenge","level":3,"line_start":430,"line_end":468,"anchor":"#9-administration-adoption-transition-and-challenge"},
+        {"header":"9.1 Responsible Offices","level":4,"line_start":445,"line_end":454,"anchor":"#91-responsible-offices"},
+        {"header":"9.2 Adoption Transition","level":4,"line_start":455,"line_end":459,"anchor":"#92-adoption-transition"},
+        {"header":"9.3 Challenge and Remedy","level":4,"line_start":460,"line_end":468,"anchor":"#93-challenge-and-remedy"}
       ]
     },
     "subcore_06.010_constitutional_lanes.md": {
