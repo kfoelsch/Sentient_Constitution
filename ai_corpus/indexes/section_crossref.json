@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-31T20:54:46+00:00",
+  "generated_at": "2026-12-31T22:15:30+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -3526,7 +3526,7 @@
 [221,"#421-how-a-purchase-is-sized","4.2.1 How a Purchase Is Sized"],
 [221,"#423-declared-emergencies","4.2.3 Declared Emergencies"],
 [221,"#44-when-open-bidding-may-be-skipped","4.4 When Open Bidding May Be Skipped"],
-[221,"#45-checking-the-bids","4.5 Checking the Bids"],
+[221,"#454-signs-that-bidders-arranged-the-result","4.5.4 Signs That Bidders Arranged the Result"],
 [221,"#46-award-and-the-pause-before-signing","4.6 Award and the Pause before Signing"],
 [221,"#5-past-performance-ledger-and-new-entrant-fairness","5. Past-Performance Ledger and New-Entrant Fairness"],
 [221,"#52-real-owners-and-renamed-firms","5.2 Real Owners and Renamed Firms"],

@@ -357,23 +357,49 @@ An order under a standing contract, or a purchase in the Routine tier, needs no 
 <a id="45-checking-the-bids"></a>
 #### 4.5 Checking the Bids
 
-*In plain terms: a price that looks too good, a contest with one bidder, or bids that look arranged are all checked before anyone wins.*
+*In plain terms: can the bidder do the work properly at that price? Did the bidders compete independently, or did they agree in advance who would win?*
 
-Before a material contract is awarded, the office checks for three warning signs:
+Before a material contract is awarded, the office examines the bids as set out below. It gives affected bidders a chance to explain and records the reasons for its assessment. A link between bidders or a warning sign alone neither proves wrongdoing nor disqualifies a bidder.
 
-- **Very low bids:** a bid far below the average bid or the buyer's own estimate (by default, more than 10% below either) must be explained by the bidder. It is rejected only if the explanation does not show that the work can be done properly at that price.
-  - Compare the median bid, independent benchmarks and earlier prices adjusted for changed conditions. Investigate unexplained discrepancies even below the warning threshold.
-  - Check labor and safety costs, expected changes and dependence on future purchases. Credit verified innovations that make delivery cheaper.
-- **Only one independent bid:** the buying body publishes why it found no independent alternative. The office then lets the award go on, or has the contract bid again on terms that more firms can meet.
-- **Signs of collusion:** the office screens bids for patterns that suggest bidders have arranged the result. It refers a pattern it cannot explain to the [Public Market Integrity Office](subcore_07.markets_market_integrity.md#public-market-integrity-office).
+<a id="451-when-a-bid-looks-too-low"></a>
+##### 4.5.1 When a Bid Looks Too Low
 
-**Independent competition:** before award the office verifies ownership and control against the ledger and independent records. Count total bids and independently controlled offers separately. Count offers under common effective control once for competition monitoring. Check for:
+A bidder must explain how it can do the work properly if its price is far below the average bid or the buying body's own estimate. By default, the bidder must explain any price more than 10% below either figure.
 
-- shared owners, directors or decision-makers and undisclosed financial ties;
-- links between bidders and proposed subcontractors; and
-- recurring winning groups, rotating winners and substantial work passed to losing bidders. Repeat the competition review on later subcontracting changes.
+The office examines the price from three angles:
 
-Give affected bidders a chance to explain and record the reasons for the assessment. A connection or warning sign alone proves no wrongdoing and cannot disqualify a bidder.
+- **Other prices:** compare the bid with the median bid, independent estimates of typical prices and prices paid for similar work in the past. Adjust past prices for changes in conditions.
+- **Costs:** check what the bidder has allowed for labor, safety and expected changes to the work. Check whether the price depends on the buyer making more purchases later.
+- **Savings:** give the bidder credit for new ways of doing the work that have been shown to reduce costs.
+
+The office investigates unexplained price differences even below the warning threshold. It may reject a bid for a low price only if the bidder's explanation fails to show that it can do the work properly at that price.
+
+<a id="452-how-many-bids-are-independent"></a>
+##### 4.5.2 How Many Bids Are Independent
+
+The office uses the Contractor Performance and Ownership Ledger and independent records to verify who owns and controls each bidder. It looks for:
+
+- bidders with the same owners, directors or decision-makers;
+- financial ties that bidders have not disclosed; and
+- links between bidders and proposed subcontractors.
+
+The office counts all bids and separately counts independent bids. Bids under the same effective control count as one for measuring competition. For example, three bids controlled by one firm count as three bids in total but only one independent bid.
+
+<a id="453-when-there-is-only-one-independent-bid"></a>
+##### 4.5.3 When There Is Only One Independent Bid
+
+The buying body publishes why it found no independent alternative. The office then decides whether to let the award proceed or invite new bids on terms that more firms can meet.
+
+<a id="454-signs-that-bidders-arranged-the-result"></a>
+##### 4.5.4 Signs That Bidders Arranged the Result
+
+The office looks for patterns suggesting that bidders agreed in advance who would win. Examples include:
+
+- the same groups of firms repeatedly winning together;
+- firms taking turns winning contracts; and
+- winners giving a substantial share of the work to losing bidders.
+
+The office refers any pattern it cannot explain to the [Public Market Integrity Office](subcore_07.markets_market_integrity.md#public-market-integrity-office). Whenever subcontracting arrangements change, the office repeats its review of whether the bidders competed independently.
 
 <a id="46-award-and-the-pause-before-signing"></a>
 #### 4.6 Award and the Pause before Signing

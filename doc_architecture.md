@@ -1777,9 +1777,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3184:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3184_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3184_ARCHIVED_2026-12-31.md) (base commit `9e4b332557`). Entries retain their original wording.
-
-**Three thousand one hundred and eighty-fifth move (Spell out who comes first when an assembly seat is filled, custodian, asked in session, 2026-12-30; clarification).** Subcore 19-D §15.6 said that only candidates "in the highest group that applies" are considered, without naming the groups. It now lists the priority groups that §7.3.1 sets for a regional and for the national assembly, says what a further stratum is, and works through an example. The priorities are the same.
+**Historical moves 3136–3185:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3185_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3185_ARCHIVED_2026-12-31.md) (base commit `fa13d2099a`). Entries retain their original wording.
 
 **Three thousand one hundred and eighty-sixth move (Say that filled seats stay filled when more random numbers are drawn, custodian, asked in session, 2026-12-30; clarification).** Subcore 19-D §15.7 said that "no selection is repeated" when the random numbers run out. It now says that seats already filled stay filled, and that the new numbers are used only for what is still undecided.
 
@@ -1937,5 +1935,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and thirty-third move (Explain what to subtract from whole-life cost, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 gives remaining value and money from recovered materials their own deduction bullet, separate from disposal costs. The calculation is unchanged.
 
 **Three thousand two hundred and thirty-fourth move (Explain whole-life costs and divide planning before bidding, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 now separates plans and estimates, the calculation, its public explanation and time to bid. Four plain-language bullets explain what the buyer publishes. The scoring and supplier transfer references point to §4.3.2. No duty or deadline changes.
+
+**Three thousand two hundred and thirty-fifth move (Explain how bids are checked, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.5 separates low prices, independent bid counts, a single independent bid and signs of an arranged result. The default threshold, opportunity to explain and referral rules stay the same.
 
 **Next file:** [README.md](README.md)
