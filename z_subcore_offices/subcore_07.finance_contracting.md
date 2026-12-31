@@ -121,7 +121,10 @@ When each spending body runs its own procurement rules, specifications are easil
 The Public Contracting Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** its competency gate covers public procurement law, cost engineering, lifecycle quality auditing, anti-capture investigation, and contract-incentive design.
-- **Named parties:** every bidding firm and its affiliates. *No stake* and *After leaving* also bind every evaluator.
+- **Named parties:** every firm that bids on a public contract, and its affiliates.
+- **Evaluators:** two conflict rules in [Subcore 7-A §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.010_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) also bind every evaluator, whether or not they are a decision-maker or senior staff member:
+  - **No stake:** an evaluator may not hold a [material stake](../core_00.000_preamble.md#material-stake) in, work for, or advise any party the office deals with, including every named party; and
+  - **After leaving:** the cooling-off period of [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to an evaluator for every party their work in the office dealt with.
 
 <a id="4-open-fair-bidding-and-materiality-tiers"></a>
 ### 4. Open Fair Bidding and Materiality Tiers
