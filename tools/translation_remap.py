@@ -41,7 +41,7 @@ def title_key(title: str) -> str:
     return " ".join(NUMBER.sub("", title).casefold().split())
 
 
-def sections(file: str, text: str) -> list[Section]:
+def section_bodies(file: str, text: str) -> list[tuple[Section, str]]:
     """Extract heading-local text, ignoring headings inside fenced code."""
     lines = text.splitlines(keepends=True)
     starts = []
@@ -75,8 +75,12 @@ def sections(file: str, text: str) -> list[Section]:
     for n, (start, anchor, title) in enumerate(starts):
         end = starts[n + 1][0] if n + 1 < len(starts) else len(lines)
         body = "".join(line for line in lines[start:end] if not ANCHOR.fullmatch(line.strip()))
-        result.append(Section(file, anchor, title, hashlib.sha256(body.encode()).hexdigest()))
+        result.append((Section(file, anchor, title, hashlib.sha256(body.encode()).hexdigest()), body))
     return result
+
+
+def sections(file: str, text: str) -> list[Section]:
+    return [section for section, _ in section_bodies(file, text)]
 
 
 def match_sections(old: list[Section], current: list[Section]) -> list[dict]:

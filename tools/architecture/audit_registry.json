@@ -1408,6 +1408,11 @@
       "run": "auto",
       "writes": false
     },
+    "translation-terms-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",

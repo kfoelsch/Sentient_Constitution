@@ -1,7 +1,7 @@
 # Translation progress
 
 For a current overview, see the generated [translation status report](TRANSLATION_STATUS.md).
-For tools used and quality by language, see the [quality scorecard](TRANSLATION_QUALITY.md).
+For tools used and quality by language, see the [quality scorecard](TRANSLATION_QUALITY.md). For the words to use, see the [key-term list](KEY_TERMS.md).
 Run `make translation-status-report` for the terminal summary or
 `make translation-status-update` to refresh the report. Use
 `make translation-status-report TRANSLATION_ARGS="--chapter 18 --details"`

@@ -1321,6 +1321,7 @@ REGRESSION_TARGETS = \
 	translation-remap-test \
 	translation-stage-extract-test \
 	translation-status-report-test \
+	translation-terms-test \
 	fossil-anchor-audit \
 	fossil-anchor-audit-test \
 	reference-audit-test \
@@ -1558,6 +1559,9 @@ translation-stage-extract-test:
 translation-status-report-test:
 	$(PYTHON) tools/test_translation_status_report.py
 
+translation-terms-test:
+	$(PYTHON) tools/test_translation_terms.py
+
 archive-logs:
 	$(PYTHON) tools/archive_logs.py --root .
 
@@ -1686,13 +1690,19 @@ id-resolver-test:
 corpus-lookup-test:
 	$(PYTHON) tools/test_corpus_lookup.py
 
-.PHONY: translation-status-report translation-status-update
+.PHONY: translation-status-report translation-status-update translation-terms translation-terms-update translation-terms-test
 
 translation-status-report:
 	$(PYTHON) tools/translation_status_report.py $(TRANSLATION_ARGS)
 
 translation-status-update:
 	$(PYTHON) tools/translation_status_report.py --write
+
+translation-terms:
+	$(PYTHON) tools/translation_terms.py $(TRANSLATION_ARGS)
+
+translation-terms-update:
+	$(PYTHON) tools/translation_terms.py --write
 
 .PHONY: translation-audit translation-freshness-audit translation-structure-audit translation-link-audit translation-terminology-audit translation-manifest-init translation-manifest-sync translation-preannouncement-check
 

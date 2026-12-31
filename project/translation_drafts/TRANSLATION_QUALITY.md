@@ -6,7 +6,7 @@
 
 - **No language has one tool.** All 19 were done together, batch by batch. Quality follows the batch more than the language.
 - **The worst text is from Google Translate.** Six languages have it in the charters chapter: Russian, Telugu, Thai, Turkish, Urdu, and Vietnamese. It was carried into the December drafts, where it is labeled only "AI-assisted".
-- **The biggest problem in every language is key terms.** The word for "sentient" changes from section to section. In Hindi, Telugu, Thai, and Chinese it sometimes becomes "living thing" or "life", which would leave out AI.
+- **The biggest problem in almost every language is key terms.** The word for "sentient" changes from section to section. In Hindi, Telugu, Thai, and Chinese it sometimes becomes "living thing" or "life", which would leave out AI.
 - **Nothing has been reviewed by a fluent reader.** Of the 855 published entries in the review manifest, none are reviewed and none match the current English.
 
 ## Scorecard by language
@@ -85,7 +85,7 @@ Percent of each language's published text, by the batch that first wrote each li
 ## What to do next, in order
 
 1. **Replace the Google Translate text.** In the six languages, about 48% of the Chapter Five charters draft is unchanged from the October Google file, spread over 59 or 60 of 65 sections. Redraft those passages and stop using that script.
-2. **Settle the key terms, then enforce them.** Choose one word per language for about 25 terms, starting with "sentient" and "forum". Reject a draft that uses another word.
+2. **Settle the key terms, then enforce them.** The [key-term list](KEY_TERMS.md) now gives one working word per language for 25 terms, and `make translation-terms` counts how often the drafts use it. Next, fluent readers confirm the words, starting with "sentient" and those marked **Ask first**. Then new drafts must use the list.
 3. **Record the tool on every batch.** Each batch's `coverage.json` should name the tool, model version, and date. Without this, tools cannot be compared or swapped.
 4. **Run a blind tool test before more drafting.** Translate the same 10 passages with Codex, Gemini, and Claude. Hide which is which, and have a model that did not translate them and, where possible, a fluent reader pick the best. Choose per language.
 5. **Wait for settled English.** Of 1,415 complete drafted sections per language, 601 no longer match the English. Draft chapters only after they are signed and stable.
@@ -123,6 +123,7 @@ The best public evidence is the [WMT26 study](https://aclanthology.org/2026.wmt-
 - **Tool history:** each line of published text was traced to the commit that first added it, ignoring link and number changes.
 - **Reading:** three December passages (special locks §4.1.5, enforcement §3.2, charters §8.8) and up to three published passages per language were read against the English.
 - **Term match:** nine key terms were counted in the December sections that match the current English. Word endings and good synonyms make this undercount, so use it to see change over time, not to rank languages.
+- **Key-term list:** its counts cover 25 terms and use the new working words, so they differ from the term-match column above, which used each language's older glossary.
 - **Limits:** the reader was Claude (Opus 5.6), not a fluent human, and it is made by one of the companies whose tools are suggested for testing. The samples are small. Grades are a first estimate and do not count as review.
 
 ## Progress log
@@ -132,3 +133,4 @@ Add a row for each change. Keep old rows.
 | Date | Language | What changed | Tool and version | Grade before | Grade after | Checked by |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-31 | All 19 | Baseline | See above | — | See scorecard | Claude Opus 5.6, samples only |
+| 2026-12-31 | All 19 | Chose one working word for each of 25 key terms and added a check. No draft text changed | [Key-term list](KEY_TERMS.md), Claude Opus 5.6 | — | No change | Not yet checked by a fluent reader |
