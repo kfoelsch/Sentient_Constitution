@@ -52,7 +52,7 @@ Subcore 4-I is the constitutional owner of **the civil calendar**: the ten-day c
 
 - **The workweek, alignment, and year:**
   - the ten-day civil week and balanced workday cadence (**section 3**);
-  - alignment with the seven-day liturgical cycle and annual day-off totals (**section 4**); and
+  - alignment with the seven-day liturgical cycle, civil months, annual day-off totals, and working hours (**section 4**); and
   - the 364-day perennial civil year, ninety-one-day civil quarters, seven-day Leap Weeks, civil dates, and legal periods (**section 5**);
 - **Holidays, observances, and elections:**
   - the four seasonal holiday breaks, floating observance days, minor civic holidays, and schools, study, and care (**section 6**); and
@@ -94,7 +94,7 @@ Earlier attempts to replace the seven-day liturgical cycle failed, and this desi
 - **The French Republican calendar**, adopted in 1793 and abolished from 1806, replaced that cycle with the *décade* and broke the pattern of weekly worship. This calendar keeps the seven-day liturgical cycle unbroken beneath the civil week; and
 - **The Soviet continuous-work calendar**, begun in 1929 and ended in 1940, staggered days off so that families could not rest together. This calendar gives everyone the same standard days off.
 
-This exact pattern is untested, so [§4.5 Productivity, Fatigue, and Empirical Review](#45-productivity-fatigue-and-empirical-review) requires its effects to be measured and published.
+This exact pattern is untested, so [§4.6 Productivity, Fatigue, and Empirical Review](#46-productivity-fatigue-and-empirical-review) requires its effects to be measured and published.
 
 **Grounded in:**
 
@@ -144,7 +144,7 @@ To prevent cumulative fatigue across the working portion of the civil week, stan
 - **Second workday sprint (Days 5–7):** **Afterhalf**, **Secondmid**, and **Lastwork**—three standard workdays; and
 - **Civil weekend (Days 8–10):** **Firstrest**, **Midrest**, and **Lastrest**—three consecutive civil days off.
 
-Regular full-time work follows the default regular working hours ceiling set in [§4.4 Regular Working Hours](#44-regular-working-hours) (`9` hours per workday and `54` hours per civil week). Adopters may set lower ceilings in adopted implementation text as heavy physical work is automated. High-stakes safety-critical roles (such as emergency care, surgery, transit control, and crisis response) remain bound by stricter shift-length and fatigue caps under [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*).
+Regular full-time work follows the default regular working hours ceiling set in [§4.5 Regular Working Hours](#45-regular-working-hours) (`9` hours per workday and `54` hours per civil week). Adopters may set lower ceilings in adopted implementation text as heavy physical work is automated. High-stakes safety-critical roles (such as emergency care, surgery, transit control, and crisis response) remain bound by stricter shift-length and fatigue caps under [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*).
 
 <a id="33-substrate-parity"></a>
 #### 3.3 Substrate Parity
@@ -164,7 +164,7 @@ The rest cadence of this section applies to every sentient regardless of substra
 
 <br>
 
-*In plain terms: pairing every two ten-day civil weeks with a Monday pad day or an eight-day seasonal holiday break locks the calendar permanently to the seven-day liturgical cycle, giving sentients 20 full Fridays, Saturdays, and Sundays off together each civil year—plus 16 more Fridays off.*
+*In plain terms: the year has twelve numbered months, and each starts on a workday and ends on days off. Pairing every two ten-day civil weeks with a Monday pad day or an eight-day seasonal holiday break locks the calendar permanently to the seven-day liturgical cycle, giving sentients 20 full Fridays, Saturdays, and Sundays off together each civil year—plus 16 more Fridays off.*
 
 <a id="41-how-the-calendar-locks-together"></a>
 #### 4.1 How the Calendar Locks Together
@@ -175,8 +175,26 @@ A ten-day civil week with a three-day civil weekend and a midweek rest day pairs
 - **Perennial alignment:** that mathematical lock keeps the civil year perennial, gives all three Abrahamic weekly worship days off together on alternating civil weekends, and places the midweek rest day on Friday in every odd civil week; and
 - **Dedicated non-Sabbath days off:** the twelve Monday pad days each civil year supply dedicated non-Sabbath days off for minor civic holidays and elections.
 
-<a id="42-friday-saturday-and-sunday-totals"></a>
-#### 4.2 Friday, Saturday, and Sunday Totals
+<a id="42-civil-months"></a>
+#### 4.2 Civil Months
+
+The civil year has **twelve civil months**, three in each civil quarter. Every civil quarter repeats the same three, so each civil month begins on the same weekday every year:
+
+| Civil Month in the Quarter | Days of the Quarter | Length | Begins On | Ends With | Workdays |
+|---|---|---:|---|---|---:|
+| **First** (civil months 1, 4, 7, 10) | 1–31 | `31` days | Tuesday (**Firstwork**) | A civil weekend | `18` |
+| **Second** (civil months 2, 5, 8, 11) | 32–63 | `32` days | Friday (**Firstwork**) | A civil weekend and Monday pad day | `18` |
+| **Third** (civil months 3, 6, 9, 12) | 64–91 | `28` days | Tuesday (**Firstwork**) | A seasonal holiday break | `12` |
+
+No civil month splits a civil week. These rules apply:
+
+- **Leap Week:** in a Leap Year, the seven-day Leap Week belongs to civil month 12, which then has `35` days;
+- **Numbers, not Gregorian names:** civil months are numbered from 1 to 12, so that a civil date is never mistaken for a Gregorian one. Adopters may add local names that are not Gregorian month names and that respect worldview neutrality;
+- **Monthly pay and charges:** a wage, rent, or charge fixed by the civil month is the same in every civil month, whatever its length or number of workdays; and
+- **Legal deadlines:** a deadline or interval in months keeps running on Gregorian months unless the text says **civil month**, as [§5.4 Civil Dates and Legal Periods](#54-civil-dates-and-legal-periods) sets out.
+
+<a id="43-friday-saturday-and-sunday-totals"></a>
+#### 4.3 Friday, Saturday, and Sunday Totals
 
 Before individual floating observance days or personal leave, each standard `364`-day civil year (`52` seven-day liturgical cycles) provides the following structural days off:
 
@@ -190,8 +208,8 @@ Every one of the `20` Fridays, Saturdays, and Sundays off in weekends and breaks
 
 Saturday and Sunday are full workdays in `32` of the `52` seven-day liturgical cycles. A sentient who worships on either day therefore depends on the swap right in [§6.2 Paid Time Off Floor, Floating Observance Days, and Worship Accommodations](#62-paid-time-off-floor-floating-observance-days-and-worship-accommodations) for about `32` workdays each civil year. Swapping onto the midweek rest day keeps the three-day civil weekend whole.
 
-<a id="43-overall-annual-civil-days-off"></a>
-#### 4.3 Overall Annual Civil Days Off
+<a id="44-overall-annual-civil-days-off"></a>
+#### 4.4 Overall Annual Civil Days Off
 
 Head-to-head comparison of a standard `364`-day civil year against a typical legacy seven-day liturgical cycle calendar (`365`-day baseline of `5` workdays, `2` weekend days, and `11` single-day public holidays, before individual leave):
 
@@ -210,8 +228,8 @@ Head-to-head comparison of a standard `364`-day civil year against a typical leg
 
 Across each standard `364`-day civil year, the calendar supplies **172 full civil days off** (`47.3%` of the civil year)—`96` civil weekend days (`32` civil weeks × `3`), `32` midweek rest days, `12` Monday pad days, and `32` seasonal holiday break days (`4` × `8`)—before the unconditional two-civil-week **paid-time-off floor** (`12` workdays) under [§6.2 Paid Time Off Floor, Floating Observance Days, and Worship Accommodations](#62-paid-time-off-floor-floating-observance-days-and-worship-accommodations) or any higher leave allowance.
 
-<a id="44-regular-working-hours"></a>
-#### 4.4 Regular Working Hours
+<a id="45-regular-working-hours"></a>
+#### 4.5 Regular Working Hours
 
 Default **regular working hours ceiling** for standard full-time work in a `364`-day civil year compared against a typical legacy `2,000`-hour seven-day liturgical cycle baseline (`250` workdays × `8` hours, before individual leave):
 
@@ -230,8 +248,8 @@ This default **regular working hours ceiling** operates on three rules:
 - **Lower ceilings permitted:** adopters may enact lower regular working hours ceilings—generally or by sector as heavy physical labor is automated—and must maintain stricter fatigue caps for safety-critical roles under [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*); and
 - **Overtime and rest floor:** hours worked beyond the applicable regular working hours ceiling require overtime compensation under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) and may not be structured to defeat [Article III-E](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*).
 
-<a id="45-productivity-fatigue-and-empirical-review"></a>
-#### 4.5 Productivity, Fatigue, and Empirical Review
+<a id="46-productivity-fatigue-and-empirical-review"></a>
+#### 4.6 Productivity, Fatigue, and Empirical Review
 
 <details>
 <summary><strong><span style="color: #2563eb;">Empirical background (non-operative): working hours, fatigue, and productivity</span></strong></summary>
@@ -301,7 +319,7 @@ Because every pad-day block lasts `21` days (`3 × 7`) and every seasonal-break 
 
 - **Three four-day weekends (Blocks 1–3):** each pad-day block ends in a `Fri–Sat–Sun` civil weekend extended by its Monday pad day (`3` complete `Fri–Sat–Sun` weekends per civil quarter, or `12` per civil year);
 - **Two seasonal-break weekends (Block 4):** the seasonal-break block ends in an eleven-day seasonal holiday break (`Fri–Sun` civil weekend plus the eight-day `Mon–Mon` seasonal holiday break), which spans `2` complete `Fri–Sat–Sun` weekends (`8` per civil year across the four quarters); and
-- **Quarterly and annual totals:** together, those blocks yield **5 / 13** complete `Fri–Sat–Sun` weekends off per civil quarter (**20 / 52** per civil year), plus **4 / 13** odd-week Friday midweek rest days per civil quarter (**16 / 52** per civil year), matching [§4.2 Friday, Saturday, and Sunday Totals](#42-friday-saturday-and-sunday-totals).
+- **Quarterly and annual totals:** together, those blocks yield **5 / 13** complete `Fri–Sat–Sun` weekends off per civil quarter (**20 / 52** per civil year), plus **4 / 13** odd-week Friday midweek rest days per civil quarter (**16 / 52** per civil year), matching [§4.3 Friday, Saturday, and Sunday Totals](#43-friday-saturday-and-sunday-totals).
 
 <a id="53-solar-alignment-and-the-seven-day-leap-week"></a>
 #### 5.3 Solar Alignment and the Seven-Day Leap Week
@@ -322,9 +340,11 @@ To keep the 364-day civil year aligned with the solar year and seasons without b
 
 The civil calendar organizes work, rest, holidays, and elections. It does not change how this Constitution counts time for deadlines:
 
-- **Civil dates:** a civil date gives the civil year, the civil quarter, and the day of that quarter, from `1` to `91`. For example, `2027-Q2-15` is the fifteenth day of the second civil quarter of civil year 2027. Leap Week days are written `LW-1` to `LW-7`, as in `2029-LW-3`. A civil year takes the number of the Gregorian year in which it begins;
+- **Civil dates:** a civil date gives the civil year, the civil month, and the day of that month. The `M` marks it as a civil date. For example, `2027-M04-15` is the fifteenth day of civil month 4 of civil year 2027.
+  - **Leap Week days:** these are numbered `M12-29` to `M12-35`; and
+  - **Year number:** a civil year takes the number of the Gregorian year in which it begins;
 - **Legal periods keep their ordinary meaning:** in this Constitution and adopted implementation text, a **day** is a calendar day and a **week** has the length of one seven-day liturgical cycle, starting on any day. **Months** and **years**, including a calendar year, follow the Gregorian calendar and are counted under [Chapter Sixteen §5.4 Review Cadence and Delay](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Counting months and years*);
-- **Civil periods apply only when named:** a period runs on the civil calendar only where the text says **civil week**, **civil quarter**, or **civil year**; and
+- **Civil periods apply only when named:** a period runs on the civil calendar only where the text says **civil week**, **civil month**, **civil quarter**, or **civil year**; and
 - **Both dates on official records:** an official notice, order, or deadline that gives a civil date also gives the matching Gregorian date. If the two conflict, the Gregorian date controls, unless that would shorten a sentient's time to act.
 
 <a id="6-seasonal-holiday-breaks-minor-holidays-and-worldview-accommodations"></a>

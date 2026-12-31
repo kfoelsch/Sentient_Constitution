@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-31T02:12:45+00:00",
+  "generated_at": "2026-12-31T02:29:25+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -1412,8 +1412,8 @@
 [52,"#32-the-balanced-workday-cadence","3.2 The Balanced Workday Cadence"],
 [52,"#33-substrate-parity","3.3 Substrate Parity"],
 [52,"#4-seven-day-alignment-and-annual-day-off-totals","4. Seven-Day Alignment and Annual Day-Off Totals"],
-[52,"#44-regular-working-hours","4.4 Regular Working Hours"],
-[52,"#45-productivity-fatigue-and-empirical-review","4.5 Productivity, Fatigue, and Empirical Review"],
+[52,"#45-regular-working-hours","4.5 Regular Working Hours"],
+[52,"#46-productivity-fatigue-and-empirical-review","4.6 Productivity, Fatigue, and Empirical Review"],
 [52,"#5-the-perennial-year-quarterly-rhythm-and-leap-weeks","5. The Perennial Year, Quarterly Rhythm, and Leap Weeks"],
 [52,"#54-civil-dates-and-legal-periods","5.4 Civil Dates and Legal Periods"],
 [52,"#6-seasonal-holiday-breaks-minor-holidays-and-worldview-accommodations","6. Seasonal Holiday Breaks, Minor Holidays, and Worldview Accommodations"],
