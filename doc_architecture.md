@@ -1777,13 +1777,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3165:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3165_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3165_ARCHIVED_2026-12-31.md) (base commit `75c70d8a7`). Entries retain their original wording.
-
-**Three thousand one hundred and sixty-sixth move (Rebuild the public draws as five draws with one job each, custodian proposal, asked in session, 2026-12-30; changes meaning).** The custodian found the crew rules of Subcore 19-D too complex and proposed five draws, each named for what it picks: the pool draw, the location draw, the randomizer crew draw, the selection crew draw, and the candidate draw. The old randomizer draw is now the selection crew draw, and the old selection draw is now the candidate draw. No draw picks a crew for a later sitting any longer, and no location draw is needed in a month without a vacancy.
-
-The pool draw, held before each month's sitting, now also picks each facility's standby group, and the first members at the last facility used are the location crew. At the custodian's request, the Electoral Office holds the pool draw. So that no office controls both halves of it, the Public Backup Office is the picking group, and members of the last standby group watch. Sections 9.1.1, 10.3, 10.5, 10.6, 11.4, 12, and 13.2 follow, and the later parts of §12 are renumbered.
-
-The four-round blind draw is now the five-round blind draw in this file, in Chapter Seven §4, and in the Electoral Office file. Those two files only name what Subcore 19-D sets, so both keep their sign-off. The Public Draw definition and the Public Backup Office file follow.
+**Historical moves 3136–3166:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3166_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3166_ARCHIVED_2026-12-31.md) (base commit `f3c211df1`). Entries retain their original wording.
 
 **Three thousand one hundred and sixty-seventh move (Split the pool draw into three specific pool draws, custodian, asked in session, 2026-12-30; changes meaning).** One pool draw had filled the pool, picked one standby group for all purposes, and named the location crew. The custodian asked for three separate pool draws, each specific. In Subcore 19-D §10.3, the location pool draw now picks the location crew, the randomizer pool draw picks the standby randomizer group, and the selection pool draw picks the standby selection group. Filling the open places in a pool is now the membership draw, held every month. The pool draws are held only before a sitting.
 
@@ -1920,5 +1914,14 @@ The defaults of 10%, 30 days, and three measures were set in drafting and are op
 - **Safeguards:** only the chamber lifts the hold, with published reasons. Its panelists do not hear a later exclusion case, and another family hears a challenge where an Integrity Forum is the buyer.
 
 [Subcore 15-A §7.1](subcore_15.010_forum_intake_default_venue.md#71-cases-that-go-to-integrity-forums) routes these cases to the chamber, and its section 7 is now split into Integrity cases (§7.1) and Technical cases (§7.2) with their rules unchanged. [Public Contracting Office §4.6 and §8](z_subcore_offices/subcore_07.finance_contracting.md#46-award-and-the-pause-before-signing) name it.
+
+**Three thousand two hundred and sixteenth move (Add safety and risk elimination to public contracts, custodian, asked in session, 2026-12-31; changes meaning).** The custodian asked for safety and risk elimination among the contract incentives, and chose all four proposed rules. [Public Contracting Office §6.1](z_subcore_offices/subcore_07.finance_contracting.md#61-incentives-safety-and-change-orders) is retitled *Incentives, Safety, and Change Orders* and split into three parts. The new §6.1.2 says:
+
+- **Remove the risk first:** eliminate a danger at its source where practicable, then reduce it in a stated order.
+- **No bonus over a serious safety failure:** good cost and schedule results do not save it.
+- **Paid for removing danger:** safety bonuses never depend on low injury counts.
+- **Safety never costs the score:** confirmed safety stops and unforeseeable safety changes do not count as delay or overrun, and §6.1.3 now says so.
+
+The ledger's safety entry in §5.1 now also shows serious incidents, dangers removed, and how quickly they were fixed.
 
 **Next file:** [README.md](README.md)

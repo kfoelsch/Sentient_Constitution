@@ -318,7 +318,7 @@ For every completed or active material public contract, the ledger publishes:
 - **Cost:** the original bid price versus the final cost;
 - **Schedule:** how well the work kept to its schedule;
 - **Quality:** independent durability and defect inspection results, and warranty claims; and
-- **Safety:** the contractor's record of compliance.
+- **Safety:** the contractor's record of compliance, verified serious incidents, dangers it found and removed, and how quickly it fixed them.
 
 <a id="52-real-owners-and-renamed-firms"></a>
 #### 5.2 Real Owners and Renamed Firms
@@ -361,18 +361,49 @@ Before a negative performance rating enters the ledger, the contractor receives 
 
 <br>
 
-*In plain terms: someone is responsible for every contract after it is signed, and everyone who does the work is paid on time. Public contracts reward lasting quality and honest cost control, hold back part of the payout until real durability is verified, and stop contractors from bidding low and profiting off change orders.*
+*In plain terms: someone is responsible for every contract after it is signed, and everyone who does the work is paid on time. Public contracts put safety first, reward lasting quality and honest cost control, hold back part of the payout until real durability is verified, and stop contractors from bidding low and profiting off change orders.*
 
 The office sets how material contracts are run after signing, in the four subsections below.
 
-<a id="61-incentives-and-change-orders"></a>
-#### 6.1 Incentives and Change Orders
+<a id="61-incentives-safety-and-change-orders"></a>
+#### 6.1 Incentives, Safety, and Change Orders
 
-The office publishes standard outcome-based contract templates that public bodies apply across material contracts:
+The office publishes standard outcome-based contract templates that public bodies apply across material contracts. Each template carries the terms in the three parts below.
 
-- **Outcome-based performance incentives:** standard templates tie bonuses and deferred holdbacks to independently verified results — such as on-time delivery, defect-free durability after service begins, lifecycle energy or maintenance savings, and safe working conditions — never to volume of billing or speed that sacrifices safety.
+<a id="611-performance-incentives"></a>
+##### 6.1.1 Performance Incentives
+
+*In plain terms: a contractor earns its bonus for work that lasts, and part of the money waits until the work has proved itself.*
+
+Bonuses and holdbacks follow verified results:
+
+- **Outcome-based performance incentives:** standard templates tie bonuses and deferred holdbacks to independently verified results — such as on-time delivery, defect-free durability after service begins, lifecycle energy or maintenance savings, and dangers removed — never to volume of billing or speed that sacrifices safety.
 - **Deferred warranty holdbacks:** a published share of contract profit or bonus is held in escrow until independent post-delivery quality checks confirm the work performs as promised.
-- **Strict change-order accounting:** any post-award price increase above a published threshold must be published with its cause and audited. Cost overruns not caused by a documented scope change ordered by the buying body reduce or forfeit performance bonuses and count directly against the contractor's cost-performance score in the ledger.
+
+<a id="612-safety-and-risk-elimination"></a>
+##### 6.1.2 Safety and Risk Elimination
+
+*In plain terms: the best way to handle a danger is to remove it. No contractor earns a bonus over a serious safety failure, and none is punished for stopping work to keep someone safe.*
+
+These rules protect everyone the work can harm, including workers, users, and neighbors, from design through upkeep:
+
+- **Remove the risk first:** the contractor eliminates each foreseeable danger at its source where that is practicable. Where it is not, the contractor reduces the danger with the first of these that works, and adds later ones where danger remains:
+  1. a safer material, method, or design in its place;
+  2. protection built into the work or the equipment;
+  3. safe procedures and training; and
+  4. protective gear.
+- **No bonus over a serious safety failure:** a contractor forfeits its performance bonus, whatever its cost and schedule results, where independent review verifies that it caused serious harm by failing in its safety duties, or knowingly left a serious danger in place. It may respond and challenge the finding as [§5.4 Right to Respond and Challenge](#54-right-to-respond-and-challenge) provides for a rating.
+- **Paid for removing danger, not for low counts:** safety bonuses reward dangers found, reported, and removed. They never depend on a low number of reported injuries or incidents, because that would pay for silence.
+- **Safety never costs the contractor its score:** once a qualified reviewer independent of the contractor and the buying body confirms that the danger was real:
+  - time lost by stopping work for it does not count as delay; and
+  - a change that removes a danger the contractor could not have foreseen does not count as its cost overrun.
+
+<a id="613-change-orders"></a>
+##### 6.1.3 Change Orders
+
+*In plain terms: a contractor cannot bid low and then make its money on changes.*
+
+Any post-award price increase above a published threshold must be published with its cause and audited. Cost overruns reduce or forfeit performance bonuses and count directly against the contractor's cost-performance score in the ledger, unless they were caused by a documented scope change ordered by the buying body or by a safety change confirmed under [§6.1.2 Safety and Risk Elimination](#612-safety-and-risk-elimination).
 
 <a id="62-managing-the-contract"></a>
 #### 6.2 Managing the Contract
