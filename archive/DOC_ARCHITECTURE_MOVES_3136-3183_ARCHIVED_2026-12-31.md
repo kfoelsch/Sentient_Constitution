@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3182
+# Archived doc_architecture move history: moves 3136–3183
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -107,3 +107,5 @@ Links here and in other files are repointed. Signed files change only in those l
 **Three thousand one hundred and eighty-second move (Replace the seat formula with steps on paper, custodian, asked in session, 2026-12-30; clarification).** The custodian could not follow the formula that divides assembly seats among areas in Subcore 19-D §14.5. It is replaced by four steps: put the areas end to end in a line, find the step, mark the line from a random start, and count the marks. A worked example shows each one, and continues through filling the open seats. The new steps were tested against the old formula and give each result with the same chance.
 
 One detail changes: the random start is read one digit at a time instead of two, so that fewer numbers are skipped. The rest of the section is reworded with no change in the method.
+
+**Three thousand one hundred and eighty-third move (Name the ten civil weekdays and rebuild the Subcore 4-I §5.1 alignment grid, antigravity, asked in session, 2026-12-30; readability and naming).** Named the ten days of the civil week in `subcore_04.090_civil_calendar.md` §§3.1–3.2: **Firstwork**, **Firstmid**, **Forehalf**, **Halfday**, **Afterhalf**, **Secondmid**, **Lastwork**, **Firstrest**, **Midrest**, and **Lastrest**. Rebuilt the §5.1 quarterly alignment table into a day-by-day grid mapping each named civil day across Odd and Even civil weeks (plus Monday pad days and eight-day seasonal holiday breaks), updated §6.3 and §7.3 to use **Firstwork** and **Lastwork**, and refreshed AI indexes (`validate_ai_manifests.py --refresh`).

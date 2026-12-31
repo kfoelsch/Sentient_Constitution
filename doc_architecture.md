@@ -1777,9 +1777,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3182:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3182_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3182_ARCHIVED_2026-12-31.md) (base commit `1d032839bb`). Entries retain their original wording.
-
-**Three thousand one hundred and eighty-third move (Name the ten civil weekdays and rebuild the Subcore 4-I §5.1 alignment grid, antigravity, asked in session, 2026-12-30; readability and naming).** Named the ten days of the civil week in `subcore_04.090_civil_calendar.md` §§3.1–3.2: **Firstwork**, **Firstmid**, **Forehalf**, **Halfday**, **Afterhalf**, **Secondmid**, **Lastwork**, **Firstrest**, **Midrest**, and **Lastrest**. Rebuilt the §5.1 quarterly alignment table into a day-by-day grid mapping each named civil day across Odd and Even civil weeks (plus Monday pad days and eight-day seasonal holiday breaks), updated §6.3 and §7.3 to use **Firstwork** and **Lastwork**, and refreshed AI indexes (`validate_ai_manifests.py --refresh`).
+**Historical moves 3136–3183:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3183_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3183_ARCHIVED_2026-12-31.md) (base commit `d329e57d56`). Entries retain their original wording.
 
 **Three thousand one hundred and eighty-fourth move (Give regional and national assembly seats their own section in Subcore 19-D, custodian, asked in session, 2026-12-30; reorganization, changes no rule).** Section 14.5 had grown too long for one subsection. At the custodian's request, it is now §15 Regional and National Assembly Seats, with eight numbered subsections in place of its bold headings. The First Sitting after Adoption is now §14.5, and After the Draw is now §16. Links to the renumbered sections are repointed.
 
@@ -1937,5 +1935,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and thirty-first move (List the bid comparison criteria, custodian, asked in session, 2026-12-31; layout only).** Public Contracting Office §4 gives the comparison criteria separate subbullets and keeps the new-entrant rule beside past performance. No scoring rule or weight changes.
 
 **Three thousand two hundred and thirty-second move (Clarify how sales, leases and concessions are valued, custodian, asked in session, 2026-12-31; wording only).** Public Contracting Office §4 identifies the property or rights valued for each transaction and links the cost calculation to §4.2.1. The higher of the cost and risk tiers still governs.
+
+**Three thousand two hundred and thirty-third move (Explain what to subtract from whole-life cost, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 gives remaining value and money from recovered materials their own deduction bullet, separate from disposal costs. The calculation is unchanged.
 
 **Next file:** [README.md](README.md)

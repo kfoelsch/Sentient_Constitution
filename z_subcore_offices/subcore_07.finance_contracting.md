@@ -295,12 +295,14 @@ Before a material contract goes to bidding, the buying body completes these step
 - **Its own estimate:** it works out what the purchase should cost over its whole life, and publishes that estimate when the bids are opened.
 - **Compared with past projects:** for Large and Huge contracts, the cost and schedule are set against how similar finished projects turned out. Any more hopeful figure is explained in public.
 
-**Whole-life cost:** the buying body publishes the calculation method with the invitation. It includes all relevant costs and credits:
+**Whole-life cost:** the buying body publishes the calculation method with the invitation. It calculates the total as follows:
 
-- purchase, installation, training and compatibility;
-- energy, other resources, staffing and maintenance;
-- expected failure and downtime, replacement, supplier switching and data migration; and
-- decommissioning and disposal, less residual value and material recovery proceeds.
+- **Add the costs** of:
+  - purchase, installation, training and compatibility;
+  - energy, other resources, staffing and maintenance;
+  - expected failure and downtime, replacement, supplier switching and data migration; and
+  - decommissioning and disposal.
+- **Subtract what the public gets back:** the value of items it can reuse or resell, plus the money it expects from selling recovered materials.
 
 Publish the time horizon, assumptions, discounting method and how uncertainty affects the comparison. Count each cost and benefit once. If the price is scored separately, remove it from the remaining costs. Justify any extra emphasis on initial affordability.
 
