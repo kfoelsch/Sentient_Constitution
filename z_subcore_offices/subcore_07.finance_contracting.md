@@ -768,7 +768,7 @@ Any subcontractor may challenge withholding directly under §11.3 (*Challenge an
 
 <br>
 
-*In plain terms: if a contractor fails or blocks a handover, essential services must keep running. When there is no adequate alternative, an independent forum can allow temporary use of the equipment needed to keep a service going. The buyer cannot seize it on its own. The contract must spell out these protections whenever the service cannot stop or switching suppliers could materially disrupt a public function.*
+*In plain terms: if a service must not stop or changing suppliers could materially disrupt a public function, the contract must arrange in advance for someone else to use every essential asset. When the agreed conditions are met, the named operator can act at once. The buyer cannot seize property on its own.*
 
 <a id="91-keeping-services-running"></a>
 #### 9.1 Keeping Services Running
@@ -804,15 +804,33 @@ An inability to perform does not by itself show obstruction. Neither a good-fait
 
 The buying body activates the applicable continuity plan, preserves evidence and takes the obstruction to the forum with jurisdiction. It may seek [Interim Protection](../core_16.000_forum_families_escalation_timeliness_support.md#interim-protection) to preserve evidence or prevent imminent irreversible harm. Refusal or delay in carrying out a binding order falls under [Chapter Eighteen §6 Refusal, Stalling, and Evasion](../core_18.000_enforcement.md#6-refusal-stalling-and-evasion).
 
-<a id="94-temporary-use-without-a-declared-emergency"></a>
-#### 9.4 Temporary Use Without a Declared Emergency
+<a id="94-temporary-use-of-essential-assets"></a>
+#### 9.4 Temporary Use of Essential Assets
 
-Outside a declared emergency, the buying body may ask an independent forum with jurisdiction to authorize temporary use of specific contractor assets. For example, a water supplier may have stopped operating while its pumps are still the only way to keep water flowing.
+For example, a water supply contract can name the pumps a backup operator may use if the supplier stops pumping. When that happens, the operator can start the pumps under the agreement without waiting for a forum.
 
-<a id="941-what-the-buyer-must-show"></a>
-##### 9.4.1 What the Buyer Must Show
+<a id="941-permission-agreed-in-advance"></a>
+##### 9.4.1 Permission Agreed in Advance
 
-Only the forum may authorize use under this section, and only in advance. The buying body must show with evidence that:
+For every contract covered by [§9.6 Required Contract Terms](#96-required-contract-terms), the buying body and contractor must secure permission in advance for temporary use of **every asset essential to keeping the public function running or restoring it**. If the contractor lacks authority to grant that use, they must obtain permission from whoever holds that authority.
+
+The contract must identify each asset and specify:
+
+- what failure or blocked handover allows the operator to act and how to verify it;
+- who may use the asset, how to gain lawful access and what work is allowed;
+- when use must stop, how to return the asset and how the owner can challenge its use; and
+- how the owner will be paid under [§9.7 Compensation for Use or Seizure](#97-compensation-for-use-or-seizure).
+
+The parties keep these arrangements current as assets change and test access as part of the handover plan. Once the agreed conditions are met, the named operator may act immediately within the permission granted. No emergency declaration, fresh permission or forum order is needed while that permission remains valid.
+
+The operator documents what triggered its use, notifies the owner and accounts for each asset and its condition. It stops using the asset and returns it as soon as the need ends or the permission expires, whichever comes first. The agreement transfers no ownership and compels no one to work.
+
+<a id="942-when-a-forum-order-is-needed"></a>
+##### 9.4.2 When a Forum Order Is Needed
+
+Outside a declared emergency, if the necessary use is not already authorized, the buying body must obtain an order from an independent forum with jurisdiction before it can compel that use. The immediate danger rule in [§9.5 Emergencies and Seizure](#95-emergencies-and-seizure) still applies.
+
+The buying body must show with evidence that:
 
 - the contractor's failure or a blocked handover threatens to interrupt an essential public service or has already stopped it;
 - each asset requested is essential to keep that service running or restore it; and
@@ -820,8 +838,8 @@ Only the forum may authorize use under this section, and only in advance. The bu
 
 Insolvency, a payment dispute or the prospect of saving money alone cannot justify the order. The forum may protect the service without finding the contractor at fault.
 
-<a id="942-limits-on-the-order"></a>
-##### 9.4.2 Limits on the Order
+<a id="943-limits-on-the-order"></a>
+##### 9.4.3 Limits on the Order
 
 The forum gives the contractor and affected third parties notice and a chance to be heard. If it grants the request, its written order states:
 
@@ -839,7 +857,7 @@ Neither contract failure nor obstruction gives the buying body or the Public Con
 
 - **Declared emergencies:** only the designated authority may use the powers listed for that emergency under [Chapter Seventeen §8.1 Emergency Types and Their Powers](../core_17.000_assemblies.md#81-emergency-types-and-their-powers). Temporary stewardship of failed critical infrastructure does not give a general power to requisition property. Where requisition is authorized, compensation is required.
 - **Immediate danger:** if a sentient faces death or serious injury before a forum can act, only what is needed to end that danger may be seized under this exception. Independent review begins within the Tier A [prompt-review window](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) of 24 hours. Fear of losing evidence alone does not qualify.
-- **Enforcing an order:** only the authorized enforcement body may compel compliance under [Chapter Eighteen §4 Who Carries Out Binding Orders](../core_18.000_enforcement.md#4-who-carries-out-binding-orders). A temporary use order alone does not authorize forced entry, search or seizure.
+- **Enforcing an order:** only the authorized enforcement body may compel compliance under [Chapter Eighteen §4 Who Carries Out Binding Orders](../core_18.000_enforcement.md#4-who-carries-out-binding-orders). Neither advance permission to use an asset nor a temporary use order by itself authorizes forced entry, search or seizure.
 
 Any search or seizure must satisfy [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) and [Article VII-G](../core_04.010_rights_part_b.md#article-vii-g-warrants-and-how-searches-are-carried-out) (*Warrants and How Searches Are Carried Out*). Unrelated private information stays protected.
 
@@ -856,11 +874,11 @@ The buying body must include the terms below in the invitation to bid and in the
 These terms are required even when the contract is awarded without open bidding. The contract must state:
 
 - **Handover:** what the contractor must transfer, to whom and how, including the operating records, instructions and access needed to keep the service running. It must prohibit obstruction under [§9.3 When Someone Blocks a Handover](#93-when-someone-blocks-a-handover).
-- **Temporary use:** when the buying body may ask an independent forum for temporary use of essential assets under [§9.4 Temporary Use Without a Declared Emergency](#94-temporary-use-without-a-declared-emergency). Explain how the owner can challenge the order, how compensation works and when the assets must be returned.
+- **Temporary use:** the advance arrangements required for every essential asset under [§9.4 Temporary Use of Essential Assets](#94-temporary-use-of-essential-assets), when the operator may act immediately and when a forum order is required.
 - **Emergency powers and seizure:** who may act and what limits apply under [§9.5 Emergencies and Seizure](#95-emergencies-and-seizure). Signing the contract does not authorize a search, seizure or requisition.
 - **Compensation:** who pays, how to document a loss and how to challenge the amount under [§9.7 Compensation for Use or Seizure](#97-compensation-for-use-or-seizure). Include the rights of owners who are not parties to the contract.
 
-Including these terms does not by itself establish that any asset is essential or that the conditions for intervention have been met.
+The invitation must require these arrangements. The signed contract must include the actual permissions for each essential asset. A general promise to cooperate is insufficient. Naming an asset does not by itself show that the agreed conditions for its use have been met.
 
 <a id="97-compensation-for-use-or-seizure"></a>
 #### 9.7 Compensation for Use or Seizure

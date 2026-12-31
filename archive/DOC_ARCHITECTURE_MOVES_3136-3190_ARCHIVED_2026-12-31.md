@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3189
+# Archived doc_architecture move history: moves 3136–3190
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -121,3 +121,5 @@ One detail changes: the random start is read one digit at a time instead of two,
 **Three thousand one hundred and eighty-eighth move (Say what the lock for tampering with a draw closes, custodian, asked in session, 2026-12-30; clarification).** Subcore 19-D §16.3 said that the lock closes "every part in a public draw and every seat filled by one", among other things. It now says what a part in a draw is, which seats are meant, what else the lock closes, and what it leaves open. All of it restates Subcore 12-A §3.5, which still sets the rule.
 
 **Three thousand one hundred and eighty-ninth move (Clarify weekly worship accommodations in Subcore 4-I §6.2 as straight hours-for-hours swaps across all civil weeks, antigravity, asked in session, 2026-12-30; changes meaning).** Widened bullet 3 of `subcore_04.090_civil_calendar.md` §6.2 from odd civil weeks only to any civil week (Odd or Even) where a sentient's weekly worship day falls during working hours, specifying that accommodations operate as straight one-for-one hours-for-hours swaps (onto an off civil weekend day or via shift exchange) without loss of pay, extra leave cost, or drawing down the two-civil-week paid-time-off floor; refreshed AI indexes (`validate_ai_manifests.py --refresh`).
+
+**Three thousand one hundred and ninetieth move (Record the custodian's sign-off on Subcore 19-D, custodian, asked in session, 2026-12-30; record only).** The custodian signed off on Subcore 19-D Sortition Integrity, covering the whole file as of move 3188. `tools/architecture/custodian_signoff.json` now lists it.
