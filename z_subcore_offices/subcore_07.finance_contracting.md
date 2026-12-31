@@ -53,11 +53,15 @@ Public Contracting Office is the constitutional owner of:
 - **Its work:**
   - runs the open public bidding platform and enforces fair, non-tailored bid rules, and sets up standing contracts for any public institution (§4 *Open Fair Bidding and Materiality Tiers*);
   - keeps the public beneficial-ownership and cost-and-quality performance ledger with fair entry for new contractors (§5 *Past-Performance Ledger and New-Entrant Fairness*); and
-  - sets how contracts are managed, paid, and ended after signing, with standard outcome-based performance incentive templates and change-order discipline (§6 *Contract Management and Performance Incentives*);
+  - sets the rules that apply after signing:
+    - [§6 Incentives, Safety, and Change Orders](#6-incentives-safety-and-change-orders);
+    - [§7 Managing the Contract](#7-managing-the-contract);
+    - [§8 Paying Contractors and Subcontractors](#8-paying-contractors-and-subcontractors); and
+    - [§9 If a Contractor Fails](#9-if-a-contractor-fails);
 - **Its bounds:**
   - applies its rules to the contracts of [§1.1 Contracts Covered](#11-contracts-covered), and stays within the limits of [§1.3 What the Office Does Not Do](#13-what-the-office-does-not-do);
-  - works with other institutions (§7 *Working with Other Institutions*); and
-  - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
+  - works with other institutions (§10 *Working with Other Institutions*); and
+  - keeps a public trail and can be audited and challenged (§11 *Records, Audit, and Challenge*).
 
 <a id="11-contracts-covered"></a>
 #### 1.1 Contracts Covered
@@ -223,7 +227,7 @@ A **standing contract** agrees in advance the prices, quality, and response time
   - **Fast orders:** an institution orders under it without a new bid. Each order is published with its price, contractor, and result.
   - **Only what was bid:** an order outside the agreed kind of work, price, or total amount goes to open bidding.
   - **Bid again:** it ends within one [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) and is then bid again. No contract renews itself.
-  - **Ended early:** poor, late, or unsafe work can end it early under [§6.2.2 When a Contractor May Be Fired](#622-when-a-contractor-may-be-fired), and the result goes into the performance ledger.
+  - **Ended early:** poor, late, or unsafe work can end it early under [§7.2 When a Contractor May Be Fired](#72-when-a-contractor-may-be-fired), and the result goes into the performance ledger.
 
 Emergency standby contracts under [§4.2.3 Declared Emergencies](#423-declared-emergencies) are one kind of standing contract.
 
@@ -409,7 +413,7 @@ The office refers any pattern it cannot explain to the [Public Market Integrity 
 <a id="461-what-each-bidder-receives"></a>
 ##### 4.6.1 What Each Bidder Receives
 
-Once a winner is chosen for a material contract, each bidder receives its own scores, the winning bid's scores and the reasons for both. Information protected as Type F under §8 (*Records, Audit, and Challenge*) stays confidential.
+Once a winner is chosen for a material contract, each bidder receives its own scores, the winning bid's scores and the reasons for both. Information protected as Type F under §11 (*Records, Audit, and Challenge*) stays confidential.
 
 <a id="462-how-to-count-the-pause"></a>
 ##### 4.6.2 How to Count the Pause
@@ -456,7 +460,7 @@ For every completed or active material public contract, the ledger publishes:
 - **Cost:** the original bid price versus the final cost;
 - **Schedule:** how well the work kept to its schedule;
 - **Quality:** independent durability and defect inspection results, and warranty claims; and
-- **Safety:** the contractor's record of compliance, verified serious incidents, dangers it found and removed, how quickly it fixed them, and any verified negligence or gaming under [§6.1.2 Safety and Risk Elimination](#612-safety-and-risk-elimination).
+- **Safety:** the contractor's record of compliance, verified serious incidents, dangers it found and removed, how quickly it fixed them, and any verified negligence or gaming under [§6.2 Safety and Risk Elimination](#62-safety-and-risk-elimination).
 
 <a id="52-real-owners-and-renamed-firms"></a>
 #### 5.2 Real Owners and Renamed Firms
@@ -472,7 +476,7 @@ The ledger draws on the beneficial-ownership and controlling-entity disclosure r
 
 - the bidder discloses the proposed work share, owners, qualifications and capacity before award;
 - the office verifies those facts and checks applicable forum exclusions and restrictions; and
-- before a later appointment or substitution the office verifies the same facts and restrictions again. A replacement must meet equivalent requirements for any capability relied on in selection. Apply §6.1.3 (*Change Orders*) if the change could affect competition.
+- before a later appointment or substitution the office verifies the same facts and restrictions again. A replacement must meet equivalent requirements for any capability relied on in selection. Apply §6.3 (*Change Orders*) if the change could affect competition.
 
 The main contractor remains responsible for the whole result. Before any material subcontractor starts, the office verifies its qualifications, capacity, ownership and eligibility even if no bidding was required.
 
@@ -492,7 +496,7 @@ New and small contractors compete on these terms:
 
 *In plain terms: a contractor sees the evidence before a bad rating is published, and can answer or contest it.*
 
-Before a negative performance rating enters the ledger, the contractor receives the underlying evidence and may attach a published response or challenge the rating under §8 (*Records, Audit, and Challenge*).
+Before a negative performance rating enters the ledger, the contractor receives the underlying evidence and may attach a published response or challenge the rating under §11 (*Records, Audit, and Challenge*).
 
 <a id="55-what-a-rating-can-and-cannot-do"></a>
 #### 5.5 What a Rating Can and Cannot Do
@@ -531,8 +535,8 @@ A contractor can recover from a low rating:
 - **Good work counts:** new public work of any size, verified private work, and verified correction of the earlier problem all raise the rating.
 - **Shut out in practice:** a contractor whose rating alone has cost it every award it bid for in a [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) may ask for a review. The office looks again at the evidence behind the rating and tells the contractor what would raise the rating.
 
-<a id="6-contract-management-and-performance-incentives"></a>
-### 6. Contract Management and Performance Incentives
+<a id="6-incentives-safety-and-change-orders"></a>
+### 6. Incentives, Safety, and Change Orders
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -544,17 +548,14 @@ A contractor can recover from a low rating:
 
 <br>
 
-*In plain terms: someone is responsible for every contract after it is signed, and everyone who does the work is paid on time. Public contracts put safety first, reward lasting quality and honest cost control, hold back part of the payout until real durability is verified, and stop contractors from bidding low and profiting off change orders.*
-
-The office sets how material contracts are run after signing, in the four subsections below. Every amendment, even to a Routine purchase, counts toward the tier under §6.1.3 (*Change Orders*).
-
-<a id="61-incentives-safety-and-change-orders"></a>
-#### 6.1 Incentives, Safety, and Change Orders
+*In plain terms: public contracts put safety first, reward work that lasts and prevent contractors from profiting by bidding low and then changing the deal.*
 
 The office publishes standard outcome-based contract templates that public bodies apply across material contracts. Each template carries the terms in the three parts below.
 
-<a id="611-performance-incentives"></a>
-##### 6.1.1 Performance Incentives
+Every amendment, even to a Routine purchase, counts toward the tier under §6.3 (*Change Orders*).
+
+<a id="61-performance-incentives"></a>
+#### 6.1 Performance Incentives
 
 *In plain terms: a contractor earns its bonus for work that lasts, and part of the money waits until the work has proved itself.*
 
@@ -563,8 +564,8 @@ Bonuses and holdbacks follow verified results:
 - **Outcome-based performance incentives:** standard templates tie bonuses and deferred holdbacks to independently verified results — such as on-time delivery, defect-free durability after service begins, lifecycle energy or maintenance savings, and dangers removed — never to volume of billing or speed that sacrifices safety.
 - **Deferred warranty holdbacks:** a published share of contract profit or bonus is held in escrow until independent post-delivery quality checks confirm the work performs as promised.
 
-<a id="612-safety-and-risk-elimination"></a>
-##### 6.1.2 Safety and Risk Elimination
+<a id="62-safety-and-risk-elimination"></a>
+#### 6.2 Safety and Risk Elimination
 
 *In plain terms: the best way to handle a danger is to remove it. No contractor earns a bonus over a serious safety failure, and none is punished for stopping work to keep someone safe. A contractor that was careless, or that uses safety as an excuse, does pay for it.*
 
@@ -585,13 +586,13 @@ These rules protect everyone the work can harm, including workers, users, and ne
   - **Gaming does cost it:** the same applies where the contractor invents, exaggerates, hides, or saves up a danger to gain time, money, or a better score. It also repays any safety bonus gained that way, and the office refers the matter to an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
   - **Honest mistakes:** stopping work in [good faith](../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) for a danger that turns out not to be real is neither negligence nor gaming.
 
-<a id="613-change-orders"></a>
-##### 6.1.3 Change Orders
+<a id="63-change-orders"></a>
+#### 6.3 Change Orders
 
 *In plain terms: a contractor cannot win with a low bid and then make up the difference by changing the deal. The office looks at all the changes together to decide whether the work must go back out for bids.*
 
-<a id="6131-how-the-office-reviews-changes"></a>
-###### 6.1.3.1 How the Office Reviews Changes
+<a id="631-how-the-office-reviews-changes"></a>
+##### 6.3.1 How the Office Reviews Changes
 
 For each proposed change or extension, the buying body records how it differs from the original award and the terms bidders competed on.
 
@@ -599,8 +600,8 @@ The office considers the proposed change together with all earlier changes. It u
 
 If a Routine purchase becomes material, the new tier's requirements must be met before the change takes effect. If the contract was awarded directly, the contract as changed or extended must still fit the published reason for skipping open bidding.
 
-<a id="6132-when-the-work-must-go-back-out-for-bids"></a>
-###### 6.1.3.2 When the Work Must Go Back Out for Bids
+<a id="632-when-the-work-must-go-back-out-for-bids"></a>
+##### 6.3.2 When the Work Must Go Back Out for Bids
 
 The affected work must go back to open bidding if the changes, taken together, meet any of these tests:
 
@@ -609,8 +610,8 @@ The affected work must go back to open bidding if the changes, taken together, m
 - **Money:** the changes give the contractor a material financial advantage beyond what the original bidding terms offered.
 - **Control:** control passes to a materially different party. An authorized successor may take over without new bidding only if it still meets the qualifications and no other reason requires new bidding.
 
-<a id="6133-what-must-be-published-and-verified"></a>
-###### 6.1.3.3 What Must Be Published and Verified
+<a id="633-what-must-be-published-and-verified"></a>
+##### 6.3.3 What Must Be Published and Verified
 
 Before a change is approved, publish:
 
@@ -619,10 +620,10 @@ Before a change is approved, publish:
 - which tier now applies; and
 - why the work will or will not go back to open bidding.
 
-Before a material change takes effect, a qualified reviewer independent of both the buying body and the contractor must verify the office's assessment. A decision to skip open bidding can be challenged under §8.3 (*Challenge and Sharing*).
+Before a material change takes effect, a qualified reviewer independent of both the buying body and the contractor must verify the office's assessment. A decision to skip open bidding can be challenged under §11.3 (*Challenge and Sharing*).
 
-<a id="6134-when-safety-work-cannot-wait"></a>
-###### 6.1.3.4 When Safety Work Cannot Wait
+<a id="634-when-safety-work-cannot-wait"></a>
+##### 6.3.4 When Safety Work Cannot Wait
 
 If a serious danger requires immediate action, work may begin at once. Only the work needed to make the situation safe may proceed, and only for as long as that takes.
 
@@ -630,25 +631,35 @@ Record why it was unsafe to wait. Complete publication and independent review as
 
 Declared emergencies follow §4.4 (*When Open Bidding May Be Skipped*). Neither a safety risk nor a declared emergency authorizes unrelated work.
 
-<a id="6135-price-increases-and-cost-overruns"></a>
-###### 6.1.3.5 Price Increases and Cost Overruns
+<a id="635-price-increases-and-cost-overruns"></a>
+##### 6.3.5 Price Increases and Cost Overruns
 
 If a single price increase or several increases together exceed the published threshold, publish the cause and audit the increase.
 
 A cost overrun reduces or cancels the contractor's performance bonus and lowers its cost score in the ledger. Neither consequence applies to costs caused by:
 
 - a documented change in the work that the buying body ordered; or
-- a safety change that [§6.1.2 Safety and Risk Elimination](#612-safety-and-risk-elimination) excludes from the contractor's overruns.
+- a safety change that [§6.2 Safety and Risk Elimination](#62-safety-and-risk-elimination) excludes from the contractor's overruns.
 
-<a id="62-managing-the-contract"></a>
-#### 6.2 Managing the Contract
+<a id="7-managing-the-contract"></a>
+### 7. Managing the Contract
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
+- Read with: [§5 Past-Performance Ledger and New-Entrant Fairness](#5-past-performance-ledger-and-new-entrant-fairness).
+
+</details>
+
+<br>
 
 *In plain terms: someone answers for each contract, the public can see how it is going, and a contractor that does not perform can be fired, fairly and for stated reasons.*
 
 Every material contract is managed under the three parts below.
 
-<a id="621-running-the-contract"></a>
-##### 6.2.1 Running the Contract
+<a id="71-running-the-contract"></a>
+#### 7.1 Running the Contract
 
 *In plain terms: one named role-holder answers for each contract, and the public can see how it is going.*
 
@@ -659,8 +670,8 @@ Management follows these terms:
 - **One public file:** the plan, bids, contract, changes, payments, completion certificate, and final cost are kept together in one public contract file, in an open format that software can also read.
 - **Poor work is acted on:** a contractor that falls short gets a written chance to improve. If it does not, the failure is published and entered in the ledger under [§5.4 Right to Respond and Challenge](#54-right-to-respond-and-challenge), and the buying body decides whether to end the contract.
 
-<a id="622-when-a-contractor-may-be-fired"></a>
-##### 6.2.2 When a Contractor May Be Fired
+<a id="72-when-a-contractor-may-be-fired"></a>
+#### 7.2 When a Contractor May Be Fired
 
 *In plain terms: a contractor can be fired for failing to do the job, and never for politics, for speaking up, or for problems the buyer caused.*
 
@@ -677,29 +688,54 @@ The buying body may end a material contract early for poor performance, in whole
   - for a shortfall that the buying body caused, or that the contractor could neither foresee nor prevent.
 - **No looking away:** where an allowed reason continues and the buying body keeps the contractor, it publishes why.
 
-<a id="623-how-a-contractor-is-fired"></a>
-##### 6.2.3 How a Contractor Is Fired
+<a id="73-how-a-contractor-is-fired"></a>
+#### 7.3 How a Contractor Is Fired
 
 *In plain terms: the contractor is told what is wrong and gets a fair chance to fix it. Someone else checks the decision, the contractor is paid for good work already done, and the service keeps going.*
 
-Ending a contract for poor performance follows these steps:
+<a id="731-before-the-decision"></a>
+##### 7.3.1 Before the Decision
 
-- **Before the decision:**
-  - **Notice and a chance to correct:** the contractor receives the reasons and the evidence in writing, and may answer. It gets the time to correct that the contract set in advance, matched to the kind of work.
-  - **When there is no time:** the buying body may stop the work at once where there is a serious danger, abandonment, or verified fraud. The contractor still receives the reasons and may answer before the contract is ended.
-  - **A second look:** the contract manager proposes and someone else in the buying body decides. For a Large or Huge contract, a qualified reviewer independent of both sides first confirms that the reason is allowed and shown.
-- **After the decision:**
-  - **Published:** the decision, its reasons, and the contractor's answer go into the public contract file and the ledger.
-  - **Money:** the contractor is paid for work properly done. The buying body may recover the documented extra cost of finishing the work, first from money held back. Subcontractors are still paid under [§6.3 Paying Contractors and Subcontractors](#63-paying-contractors-and-subcontractors).
-  - **The work goes on:** the contractor hands over what a successor needs. The rest of the work goes to a standing contract that covers it or is bid again, unless [§4.4 When Open Bidding May Be Skipped](#44-when-open-bidding-may-be-skipped) applies.
-- **The contractor's protections:**
-  - **Challenge:** the contractor may challenge the decision before a forum. The challenge does not put it back on the job. If the decision was wrong, the forum has the ledger corrected and the contractor compensated.
-  - **Not a ban:** being fired counts in the contractor's past performance under [§5.5 What a Rating Can and Cannot Do](#55-what-a-rating-can-and-cannot-do), but only a forum can bar it from bidding, under [§7.3 Exclusion and Return](#73-exclusion-and-return).
+Before ending a contract for poor performance, the buying body follows these steps:
 
-<a id="63-paying-contractors-and-subcontractors"></a>
-#### 6.3 Paying Contractors and Subcontractors
+- **Notice and a chance to correct:** the contractor receives the reasons and the evidence in writing, and may answer. It gets the time to correct that the contract set in advance, matched to the kind of work.
+- **When there is no time:** the buying body may stop the work at once where there is a serious danger, abandonment, or verified fraud. The contractor still receives the reasons and may answer before the contract is ended.
+- **A second look:** the contract manager proposes and someone else in the buying body decides. For a Large or Huge contract, a qualified reviewer independent of both sides first confirms that the reason is allowed and shown.
+
+<a id="732-after-the-decision"></a>
+##### 7.3.2 After the Decision
+
+When the buying body ends the contract, these rules apply:
+
+- **Published:** the decision, its reasons, and the contractor's answer go into the public contract file and the ledger.
+- **Money:** the contractor is paid for work properly done. The buying body may recover the documented extra cost of finishing the work, first from money held back. Subcontractors are still paid under [§8 Paying Contractors and Subcontractors](#8-paying-contractors-and-subcontractors).
+- **The work goes on:** the contractor hands over what a successor needs. The rest of the work goes to a standing contract that covers it or is bid again, unless [§4.4 When Open Bidding May Be Skipped](#44-when-open-bidding-may-be-skipped) applies.
+
+<a id="733-the-contractors-protections"></a>
+##### 7.3.3 The Contractor's Protections
+
+A contractor that has been fired keeps these protections:
+
+- **Challenge:** the contractor may challenge the decision before a forum. The challenge does not put it back on the job. If the decision was wrong, the forum has the ledger corrected and the contractor compensated.
+- **Not a ban:** being fired counts in the contractor's past performance under [§5.5 What a Rating Can and Cannot Do](#55-what-a-rating-can-and-cannot-do), but only a forum can bar it from bidding, under [§10.3 Exclusion and Return](#103-exclusion-and-return).
+
+<a id="8-paying-contractors-and-subcontractors"></a>
+### 8. Paying Contractors and Subcontractors
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
+- Read with: [§11.3 Challenge and Sharing](#113-challenge-and-sharing).
+
+</details>
+
+<br>
 
 *In plain terms: everyone who does the work is paid on time, even if the main contractor goes under.*
+
+<a id="81-when-payment-is-due"></a>
+#### 8.1 When Payment Is Due
 
 Payment on a material contract follows these rules:
 
@@ -707,16 +743,35 @@ Payment on a material contract follows these rules:
 - **Protected account:** on Large and Huge contracts, money owed to subcontractors is held in a separate account that the main contractor and its creditors cannot use for anything else.
 - **Late payment counts:** a subcontractor may report late payment to the office. A verified pattern is entered in the contractor's ledger record, and a buying body that pays late is named in the yearly report.
 
-**Invoice disputes:** each payer publishes invoice requirements before work starts and records receipt. On receipt it must notify the payee in writing of any apparent deficiency, with the amount disputed, evidence and correction needed. Give the same notice on discovery of a hidden defect. The original deadline holds for undisputed amounts. Minor errors or their correction never restart the clock.
+<a id="82-invoice-disputes"></a>
+#### 8.2 Invoice Disputes
 
-**Late payment:** the payer automatically owes compensation on each unjustifiably overdue amount from the original due date through payment. The office publishes the formula before bids or direct awards, using the cost of money on the overdue balance for the time unpaid. A rejected dispute does not reset the due date.
+Each payer publishes invoice requirements before work starts and records receipt. On receipt it must notify the payee in writing of any apparent deficiency, with the amount disputed, evidence and correction needed. Give the same notice on discovery of a hidden defect. The original deadline holds for undisputed amounts. Minor errors or their correction never restart the clock.
 
-Any subcontractor may challenge withholding directly under §8.3 (*Challenge and Sharing*) without the main contractor's consent. Retaliation for reporting or challenging nonpayment is prohibited.
+<a id="83-late-payment-and-challenges"></a>
+#### 8.3 Late Payment and Challenges
 
-<a id="64-if-a-contractor-fails"></a>
-#### 6.4 If a Contractor Fails
+The payer automatically owes compensation on each unjustifiably overdue amount from the original due date through payment. The office publishes the formula before bids or direct awards, using the cost of money on the overdue balance for the time unpaid. A rejected dispute does not reset the due date.
+
+Any subcontractor may challenge withholding directly under §11.3 (*Challenge and Sharing*) without the main contractor's consent. Retaliation for reporting or challenging nonpayment is prohibited.
+
+<a id="9-if-a-contractor-fails"></a>
+### 9. If a Contractor Fails
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
+- Read with: [§4.1 Standing Contracts](#41-standing-contracts).
+
+</details>
+
+<br>
 
 *In plain terms: if a company collapses, the service it provides keeps going.*
+
+<a id="91-keeping-services-running"></a>
+#### 9.1 Keeping Services Running
 
 Where a contract supplies something that must not stop, such as care, water, or power, it includes a plan for the contractor's failure:
 
@@ -725,7 +780,10 @@ Where a contract supplies something that must not stop, such as care, water, or 
 - **Early warning:** the contractor reports at once any serious threat to its ability to finish, and the contract manager checks its finances each year.
 - **The service comes first:** when a contractor fails, the buying body puts its plan into effect at once, using a standing contract where one fits.
 
-**Changing suppliers:** wherever switching could materially disrupt a public function, the buying body includes these terms in the invitation and contract, even if the original supplier remains in business:
+<a id="92-changing-suppliers"></a>
+#### 9.2 Changing Suppliers
+
+Wherever switching could materially disrupt a public function, the buying body includes these terms in the invitation and contract, even if the original supplier remains in business:
 
 - the public institution retains control of essential records, with usable data exports and open, documented interfaces;
 - successors can obtain operating documentation and the rights needed to maintain or replace essential components, subject to existing data protections; and
@@ -733,8 +791,8 @@ Where a contract supplies something that must not stop, such as care, water, or 
 
 Include the cost of transfer in [§4.3.2 Calculating Whole-Life Cost](#432-calculating-whole-life-cost).
 
-<a id="7-working-with-other-institutions"></a>
-### 7. Working with Other Institutions
+<a id="10-working-with-other-institutions"></a>
+### 10. Working with Other Institutions
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -750,18 +808,18 @@ Include the cost of transfer in [§4.3.2 Calculating Whole-Life Cost](#432-calcu
 
 The office coordinates purchases and shares performance records with other institutions.
 
-<a id="71-purchasing-and-supply"></a>
-#### 7.1 Purchasing and Supply
+<a id="101-purchasing-and-supply"></a>
+#### 10.1 Purchasing and Supply
 
 *In plain terms: every public buyer works with this office in the same way. Two offices have an extra arrangement.*
 
-Every public institution buys through this office on the terms of sections 4 to 6. Two offices also rely on it in a way of their own:
+Every public institution buys through this office on the terms of sections 4 to 9. Two offices also rely on it in a way of their own:
 
 - **[Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office):** this office runs the bidding for its advance purchase commitments, which promise to buy food, utilities, treatment places, or school places before the supply exists.
 - **[Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office):** it receives the bidding and contractor records it needs to check major defense purchases.
 
-<a id="72-disclosure-audit-incentives-and-standards"></a>
-#### 7.2 Disclosure, Audit, Incentives, and Standards
+<a id="102-disclosure-audit-incentives-and-standards"></a>
+#### 10.2 Disclosure, Audit, Incentives, and Standards
 
 These offices check disclosures, costs, incentives, and performance.
 
@@ -770,41 +828,41 @@ These offices check disclosures, costs, incentives, and performance.
 - **The Public Compensation Office:** the Public Contracting Office checks contract incentives for proxy divergence with the [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office).
 - **The Public Standards Office:** the Public Contracting Office receives post-build durability inspection results and open performance benchmarks from the [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
 
-<a id="73-exclusion-and-return"></a>
-#### 7.3 Exclusion and Return
+<a id="103-exclusion-and-return"></a>
+#### 10.3 Exclusion and Return
 
 *In plain terms: being fired ends one contract, a low rating makes the next one harder to win, and only a forum can bar a firm from public work. A firm that fixes what went wrong can come back.*
 
 A contractor that does badly can face three different results, set out in the parts below.
 
-<a id="731-how-firing-low-ratings-and-exclusion-differ"></a>
-##### 7.3.1 How Firing, Low Ratings, and Exclusion Differ
+<a id="1031-how-firing-low-ratings-and-exclusion-differ"></a>
+##### 10.3.1 How Firing, Low Ratings, and Exclusion Differ
 
 *In plain terms: each result has its own decider and its own reach, and none turns into another by itself.*
 
 | Result | Who decides | What it does | What it does not do |
 |---|---|---|---|
-| **Fired** | the buying body, under [§6.2.2 When a Contractor May Be Fired](#622-when-a-contractor-may-be-fired) | ends one contract and enters the ledger | stop the contractor from bidding on others |
+| **Fired** | the buying body, under [§7.2 When a Contractor May Be Fired](#72-when-a-contractor-may-be-fired) | ends one contract and enters the ledger | stop the contractor from bidding on others |
 | **Low rating** | the office, from ledger evidence, under [§5.5 What a Rating Can and Cannot Do](#55-what-a-rating-can-and-cannot-do) | lowers the contractor's score in later bids | bar it from bidding, or set a score below which it cannot win |
 | **Exclusion** | an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) only | bars the contractor from public contracts, within the limits the forum sets | last longer or reach further than those limits |
 
 No public institution may keep its own list of unwelcome contractors, or refuse a bid because the bidder was once fired.
 
-<a id="732-when-a-forum-may-exclude"></a>
-##### 7.3.2 When a Forum May Exclude
+<a id="1032-when-a-forum-may-exclude"></a>
+##### 10.3.2 When a Forum May Exclude
 
 *In plain terms: exclusion is for firms the public cannot safely deal with, not for one bad job.*
 
 The forum may exclude a contractor only where a lesser step would not protect the public, and one of these is verified:
 
-- **Dishonesty:** fraud, bid-rigging, hidden ownership, or gaming under [§6.1.2 Safety and Risk Elimination](#612-safety-and-risk-elimination);
+- **Dishonesty:** fraud, bid-rigging, hidden ownership, or gaming under [§6.2 Safety and Risk Elimination](#62-safety-and-risk-elimination);
 - **Serious harm:** the contractor caused serious harm by failing in its safety duties, or knowingly left a serious danger in place; or
 - **Repeated failure:** a pattern of firings or serious failures shows that its public work is likely to fail again.
 
 The office refers a contractor to the forum when its ledger shows evidence of any of these. One firing for poor work is not a pattern.
 
-<a id="733-terms-of-exclusion-and-the-way-back"></a>
-##### 7.3.3 Terms of Exclusion and the Way Back
+<a id="1033-terms-of-exclusion-and-the-way-back"></a>
+##### 10.3.3 Terms of Exclusion and the Way Back
 
 *In plain terms: an exclusion has published reasons, a stated end, and a way back.*
 
@@ -812,14 +870,14 @@ The office carries out an exclusion on these terms:
 
 - **While it lasts:**
   - **Terms published:** the ledger shows the forum's reasons, how long the exclusion lasts, and what the contractor must repair or change. It covers no more kinds of work, and lasts no longer, than protecting the public requires.
-  - **Contracts already under way:** an exclusion does not end them by itself. Each buying body decides under [§6.2.2 When a Contractor May Be Fired](#622-when-a-contractor-may-be-fired), and publishes its reasons if it keeps the contractor.
+  - **Contracts already under way:** an exclusion does not end them by itself. Each buying body decides under [§7.2 When a Contractor May Be Fired](#72-when-a-contractor-may-be-fired), and publishes its reasons if it keeps the contractor.
   - **Follows the owners:** the exclusion reaches renamed firms as [§5.2 Real Owners and Renamed Firms](#52-real-owners-and-renamed-firms) provides for scores, within the limits the forum set.
 - **Return, and exclusions elsewhere:**
   - **The way back:** the forum decides on return under [Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](../core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes). A contractor allowed back may bid again, and its past record stays in the ledger.
   - **Exclusions elsewhere:** an exclusion by another adopter is a reason to look into a bidder, not an automatic bar. The office refers what it finds to an Integrity Forum.
 
-<a id="74-trained-buyers"></a>
-#### 7.4 Trained Buyers
+<a id="104-trained-buyers"></a>
+#### 10.4 Trained Buyers
 
 *In plain terms: those who spend public money on big contracts are trained for the size of contract they handle.*
 
@@ -829,8 +887,8 @@ Staff who plan, score, or manage material contracts for any buying body are trai
 - **Kept current:** certification is renewed on a published schedule.
 - **Help for small bodies:** a buying body without certified staff may ask the office to run the purchase for it, or share certified staff with another institution. It still decides what to buy.
 
-<a id="8-records-audit-and-challenge"></a>
-### 8. Records, Audit, and Challenge
+<a id="11-records-audit-and-challenge"></a>
+### 11. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -852,8 +910,8 @@ These apply in full:
 
 The three parts below add what is particular to this office.
 
-<a id="81-public-trail"></a>
-#### 8.1 Public Trail
+<a id="111-public-trail"></a>
+#### 11.1 Public Trail
 
 *In plain terms: anyone can follow the contract from planning to completion. During bidding, competitors cannot see each other's offers.*
 
@@ -876,8 +934,8 @@ Lift each temporary restriction as soon as its reason ends. With the award publi
 
 Apply the same protections to linked procurement documents and identifiers as to the underlying information.
 
-<a id="82-yearly-report"></a>
-#### 8.2 Yearly Report
+<a id="112-yearly-report"></a>
+#### 11.2 Yearly Report
 
 *In plain terms: the yearly report shows anyone how public contracts were awarded, how open the bidding was, and how the work turned out.*
 
@@ -899,10 +957,10 @@ The office reports on:
   - contracts ended for poor performance, and the reasons.
 - *What was passed on:* integrity referrals.
 
-The report also gives trends in the measures under §9.1 (*Processes It Watches*), what the office investigated and what it corrected.
+The report also gives trends in the measures under §12.1 (*Processes It Watches*), what the office investigated and what it corrected.
 
-<a id="83-challenge-and-sharing"></a>
-#### 8.3 Challenge and Sharing
+<a id="113-challenge-and-sharing"></a>
+#### 11.3 Challenge and Sharing
 
 *In plain terms: those affected can contest a decision, and small adopters can share one ledger.*
 
@@ -914,8 +972,8 @@ These rules add to the ones that apply in full:
 - **Other disputes:** challenges to ratings, termination for poor performance and withheld payment follow the default venue rules. Subcontractors may file directly.
 - **Scaling:** a small adopter may also share the contractor performance ledger with other adopters, keeping each adopter's budgets and local participation intact.
 
-<a id="9-statistical-process-control"></a>
-### 9. Statistical Process Control
+<a id="12-statistical-process-control"></a>
+### 12. Statistical Process Control
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -930,8 +988,8 @@ These rules add to the ones that apply in full:
 
 The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](../subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](../subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
 
-<a id="91-processes-it-watches"></a>
-#### 9.1 Processes It Watches
+<a id="121-processes-it-watches"></a>
+#### 12.1 Processes It Watches
 
 The office watches at least these processes:
 
@@ -948,24 +1006,24 @@ The office also compares:
 
 These measures guide investigation. None establishes misconduct on its own.
 
-<a id="92-capacity"></a>
-#### 9.2 Capacity
+<a id="122-capacity"></a>
+#### 12.2 Capacity
 
 The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-<a id="93-security-incidents"></a>
-#### 9.3 Security Incidents
+<a id="123-security-incidents"></a>
+#### 12.3 Security Incidents
 
 The office also watches these incidents, counting near misses beside incidents:
 
 - **Bids:** bids or scores seen before bids open, scoring weights changed after publication, and bids altered after submission, under §4 (*Open Fair Bidding and Materiality Tiers*);
-- **Protected bid material:** access to proprietary technical methods protected as Type F outside an assigned task, under §8 (*Records, Audit, and Challenge*); and
-- **Ledger and payments:** changes to ledger or ownership entries outside the recorded process under §5 (*Past-Performance Ledger and New-Entrant Fairness*) and payments to unauthorized recipients. This excludes payments properly due to verified subcontractors or protected accounts under §6.3 (*Paying Contractors and Subcontractors*).
+- **Protected bid material:** access to proprietary technical methods protected as Type F outside an assigned task, under §11 (*Records, Audit, and Challenge*); and
+- **Ledger and payments:** changes to ledger or ownership entries outside the recorded process under §5 (*Past-Performance Ledger and New-Entrant Fairness*) and payments to unauthorized recipients. This excludes payments properly due to verified subcontractors or protected accounts under §8 (*Paying Contractors and Subcontractors*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](../core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
 
-<a id="94-learning-from-patterns"></a>
-#### 9.4 Learning from Patterns
+<a id="124-learning-from-patterns"></a>
+#### 12.4 Learning from Patterns
 
 A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](../subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](../subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some kinds of contract overrun, and which contract terms lead to work that lasts.
 

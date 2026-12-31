@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3187
+# Archived doc_architecture move history: moves 3136–3188
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -117,3 +117,5 @@ One detail changes: the random start is read one digit at a time instead of two,
 **Three thousand one hundred and eighty-sixth move (Say that filled seats stay filled when more random numbers are drawn, custodian, asked in session, 2026-12-30; clarification).** Subcore 19-D §15.7 said that "no selection is repeated" when the random numbers run out. It now says that seats already filled stay filled, and that the new numbers are used only for what is still undecided.
 
 **Three thousand one hundred and eighty-seventh move (Define the unconditional two-civil-week paid-time-off floor in Subcore 4-I §6.2, antigravity, asked in session, 2026-12-30; changes meaning).** Updated `subcore_04.090_civil_calendar.md` §6.2 (renamed *Paid Time Off Floor, Floating Observance Days, and Worship Accommodations*) to define an unconditional minimum **paid-time-off floor** of **two civil weeks** per civil year (`14` working days: `12` full workdays + `2` Halfdays, or `116` hours at the default regular working hours ceiling), with floating personal observance days drawn from that bank under protected-priority scheduling (no blackouts, penalty, retaliation, or forced disclosure of belief) and remaining days freely usable for ordinary rest. Updated §4.3 and the Downstream placement line to match, registered `paid-time-off floor` in `tools/time_reference_registry.json`, and refreshed AI indexes (`validate_ai_manifests.py --refresh`).
+
+**Three thousand one hundred and eighty-eighth move (Say what the lock for tampering with a draw closes, custodian, asked in session, 2026-12-30; clarification).** Subcore 19-D §16.3 said that the lock closes "every part in a public draw and every seat filled by one", among other things. It now says what a part in a draw is, which seats are meant, what else the lock closes, and what it leaves open. All of it restates Subcore 12-A §3.5, which still sets the rule.
