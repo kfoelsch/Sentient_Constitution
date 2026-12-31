@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-31T17:26:11+00:00",
+  "generated_at": "2026-12-31T17:40:00+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3344,26 +3344,26 @@
       ]
     },
     "z_subcore_offices/subcore_07.finance_contracting.md": {
-      "total_lines": 343,
+      "total_lines": 349,
       "sections": [
-        {"header":"Public Contracting Office","level":1,"line_start":2,"line_end":343,"anchor":"#public-contracting-office"},
+        {"header":"Public Contracting Office","level":1,"line_start":2,"line_end":349,"anchor":"#public-contracting-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":23,"line_end":76,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Contracting Office Exists","level":3,"line_start":77,"line_end":106,"anchor":"#2-why-the-public-contracting-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":107,"line_end":129,"anchor":"#3-independence-and-placement"},
-        {"header":"4. Open Fair Bidding and Materiality Tiers","level":3,"line_start":130,"line_end":182,"anchor":"#4-open-fair-bidding-and-materiality-tiers"},
-        {"header":"4.1 Standing Contracts","level":4,"line_start":151,"line_end":169,"anchor":"#41-standing-contracts"},
-        {"header":"4.2 Materiality Tiers","level":4,"line_start":170,"line_end":182,"anchor":"#42-materiality-tiers"},
-        {"header":"5. Past-Performance Ledger and New-Entrant Fairness","level":3,"line_start":183,"line_end":204,"anchor":"#5-past-performance-ledger-and-new-entrant-fairness"},
-        {"header":"6. Performance Incentives and Change-Order Discipline","level":3,"line_start":205,"line_end":225,"anchor":"#6-performance-incentives-and-change-order-discipline"},
-        {"header":"7. Working with Other Institutions","level":3,"line_start":226,"line_end":262,"anchor":"#7-working-with-other-institutions"},
-        {"header":"7.1 Purchasing and Supply","level":4,"line_start":243,"line_end":252,"anchor":"#71-purchasing-and-supply"},
-        {"header":"7.2 Disclosure, Audit, Incentives, and Standards","level":4,"line_start":253,"line_end":262,"anchor":"#72-disclosure-audit-incentives-and-standards"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":263,"line_end":293,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":294,"line_end":343,"anchor":"#9-statistical-process-control"},
-        {"header":"9.1 Processes It Watches","level":4,"line_start":310,"line_end":318,"anchor":"#91-processes-it-watches"},
-        {"header":"9.2 Capacity","level":4,"line_start":319,"line_end":323,"anchor":"#92-capacity"},
-        {"header":"9.3 Security Incidents","level":4,"line_start":324,"line_end":334,"anchor":"#93-security-incidents"},
-        {"header":"9.4 Learning from Patterns","level":4,"line_start":335,"line_end":343,"anchor":"#94-learning-from-patterns"}
+        {"header":"4. Open Fair Bidding and Materiality Tiers","level":3,"line_start":130,"line_end":188,"anchor":"#4-open-fair-bidding-and-materiality-tiers"},
+        {"header":"4.1 Standing Contracts","level":4,"line_start":157,"line_end":175,"anchor":"#41-standing-contracts"},
+        {"header":"4.2 Materiality Tiers","level":4,"line_start":176,"line_end":188,"anchor":"#42-materiality-tiers"},
+        {"header":"5. Past-Performance Ledger and New-Entrant Fairness","level":3,"line_start":189,"line_end":210,"anchor":"#5-past-performance-ledger-and-new-entrant-fairness"},
+        {"header":"6. Performance Incentives and Change-Order Discipline","level":3,"line_start":211,"line_end":231,"anchor":"#6-performance-incentives-and-change-order-discipline"},
+        {"header":"7. Working with Other Institutions","level":3,"line_start":232,"line_end":268,"anchor":"#7-working-with-other-institutions"},
+        {"header":"7.1 Purchasing and Supply","level":4,"line_start":249,"line_end":258,"anchor":"#71-purchasing-and-supply"},
+        {"header":"7.2 Disclosure, Audit, Incentives, and Standards","level":4,"line_start":259,"line_end":268,"anchor":"#72-disclosure-audit-incentives-and-standards"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":269,"line_end":299,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":300,"line_end":349,"anchor":"#9-statistical-process-control"},
+        {"header":"9.1 Processes It Watches","level":4,"line_start":316,"line_end":324,"anchor":"#91-processes-it-watches"},
+        {"header":"9.2 Capacity","level":4,"line_start":325,"line_end":329,"anchor":"#92-capacity"},
+        {"header":"9.3 Security Incidents","level":4,"line_start":330,"line_end":340,"anchor":"#93-security-incidents"},
+        {"header":"9.4 Learning from Patterns","level":4,"line_start":341,"line_end":349,"anchor":"#94-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.finance_financial_supervision.md": {

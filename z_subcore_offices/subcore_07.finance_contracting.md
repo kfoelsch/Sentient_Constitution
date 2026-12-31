@@ -144,7 +144,13 @@ The Public Contracting Office is an Independent Office and meets [Chapter Seven 
 The office runs one open public bidding platform serving all public institutions, scaled by the tiers of [§4.2 Materiality Tiers](#42-materiality-tiers) so oversight never paralyzes routine or emergency operations:
 
 - **Anti-tailoring and open notice:** bid specifications must state functional and performance needs rather than brand names or tailored clauses designed to favor one vendor. Every material solicitation is published openly with equal access to questions and answers.
-- **Pre-published mechanical scoring:** before bids open, the office publishes the exact scoring weights combining bid price, lifecycle cost, verified past cost-and-quality performance, and technical compliance. Technical proposals are evaluated blind where feasible so evaluators cannot see who submitted them.
+- **Pre-published mechanical scoring:**
+  - **Weights published first:** before bids open, the office publishes the exact scoring weights combining:
+    - bid price;
+    - lifecycle cost;
+    - verified past cost-and-quality performance; and
+    - technical compliance.
+  - **Blind review:** technical proposals are evaluated blind where feasible so evaluators cannot see who submitted them.
 - **Vendor-concentration caps:** the office monitors market share across public contracts and enforces per-contractor concentration limits consistent with [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) so no single supplier captures essential public supply.
 
 <a id="41-standing-contracts"></a>
