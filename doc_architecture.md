@@ -1777,9 +1777,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3185:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3185_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3185_ARCHIVED_2026-12-31.md) (base commit `fa13d2099a`). Entries retain their original wording.
-
-**Three thousand one hundred and eighty-sixth move (Say that filled seats stay filled when more random numbers are drawn, custodian, asked in session, 2026-12-30; clarification).** Subcore 19-D §15.7 said that "no selection is repeated" when the random numbers run out. It now says that seats already filled stay filled, and that the new numbers are used only for what is still undecided.
+**Historical moves 3136–3186:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3186_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3186_ARCHIVED_2026-12-31.md) (base commit `c38b313ac4`). Entries retain their original wording.
 
 **Three thousand one hundred and eighty-seventh move (Define the unconditional two-civil-week paid-time-off floor in Subcore 4-I §6.2, antigravity, asked in session, 2026-12-30; changes meaning).** Updated `subcore_04.090_civil_calendar.md` §6.2 (renamed *Paid Time Off Floor, Floating Observance Days, and Worship Accommodations*) to define an unconditional minimum **paid-time-off floor** of **two civil weeks** per civil year (`14` working days: `12` full workdays + `2` Halfdays, or `116` hours at the default regular working hours ceiling), with floating personal observance days drawn from that bank under protected-priority scheduling (no blackouts, penalty, retaliation, or forced disclosure of belief) and remaining days freely usable for ordinary rest. Updated §4.3 and the Downstream placement line to match, registered `paid-time-off floor` in `tools/time_reference_registry.json`, and refreshed AI indexes (`validate_ai_manifests.py --refresh`).
 
@@ -1937,5 +1935,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and thirty-fourth move (Explain whole-life costs and divide planning before bidding, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 now separates plans and estimates, the calculation, its public explanation and time to bid. Four plain-language bullets explain what the buyer publishes. The scoring and supplier transfer references point to §4.3.2. No duty or deadline changes.
 
 **Three thousand two hundred and thirty-fifth move (Explain how bids are checked, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.5 separates low prices, independent bid counts, a single independent bid and signs of an arranged result. The default threshold, opportunity to explain and referral rules stay the same.
+
+**Three thousand two hundred and thirty-sixth move (Explain the signing pause and how ratings affect bids, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.6 separates notice, counting the pause and the effect of a challenge. Section 5.5.1 illustrates the published scoring weight and distinguishes it from the independent review of capacity for one job. No deadline, scoring weight or power changes.
 
 **Next file:** [README.md](README.md)

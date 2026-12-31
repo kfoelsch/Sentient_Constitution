@@ -404,17 +404,30 @@ The office refers any pattern it cannot explain to the [Public Market Integrity 
 <a id="46-award-and-the-pause-before-signing"></a>
 #### 4.6 Award and the Pause before Signing
 
-*In plain terms: everyone who bid learns why they won or lost, and has time to object before the contract is signed.*
+*In plain terms: every bidder learns why the winning bid was chosen. In most cases, bidders then have time to challenge the decision before anyone signs the contract.*
 
-After a winner is chosen for a material contract, these steps come before signing:
+<a id="461-what-each-bidder-receives"></a>
+##### 4.6.1 What Each Bidder Receives
 
-- **Reasons to every bidder:** each bidder receives its own scores, the winner's scores, and the reasons for them. Material protected as Type F under §8 (*Records, Audit, and Challenge*) stays protected.
-- **The pause:** the contract may not be signed until a **signing pause** of 12 workdays has passed, counted from the day after those reasons are sent and the award is published.
-  - **Workdays:** these are the workdays of the civil week in [Subcore 4-I §3.1 The Ten-Day Week](../subcore_04.090_civil_calendar.md#31-the-ten-day-week). Rest days, civil weekends, pad days, and holidays do not count.
-  - **Last day stated:** the award notice gives the last day of the pause as a civil date and a Gregorian date.
-- **A challenge holds the signing:** a challenge filed during the pause stops the signing until the [Public Contracting Chamber](../core_16.000_forum_families_escalation_timeliness_support.md#public-contracting-chamber) decides it. The chamber may lift the hold earlier where waiting would do more harm than the challenge could prevent, and it publishes its reasons.
+Once a winner is chosen for a material contract, each bidder receives its own scores, the winning bid's scores and the reasons for both. Information protected as Type F under §8 (*Records, Audit, and Challenge*) stays confidential.
 
-The chamber may set aside a contract signed before the pause ends or while a challenge holds it. The pause does not apply to a declared emergency or to an order under a standing contract.
+<a id="462-how-to-count-the-pause"></a>
+##### 4.6.2 How to Count the Pause
+
+The parties must wait until the **signing pause** of 12 workdays has ended before signing a material contract. The pause does not apply in a declared emergency or to an order under a standing contract.
+
+- **When to start:** count from the day after both steps are complete. The reasons must have been sent to every bidder and the award must have been published. If these happen on different days, start counting the day after the later date.
+- **Which days count:** the signing pause counts only workdays under [Subcore 4-I §3.1 The Ten-Day Week](../subcore_04.090_civil_calendar.md#31-the-ten-day-week). Skip rest days, civil weekends, pad days and holidays.
+- **When the pause ends:** the award notice gives the last day of the pause in both the civil and Gregorian calendars.
+
+<a id="463-what-happens-if-someone-challenges-the-award"></a>
+##### 4.6.3 What Happens If Someone Challenges the Award
+
+A challenge filed during the pause automatically puts signing on hold. Even after the pause ends, the parties must wait until the [Public Contracting Chamber](../core_16.000_forum_families_escalation_timeliness_support.md#public-contracting-chamber) decides the challenge or lifts the hold.
+
+The chamber may lift the hold early only if waiting would cause more harm than the challenge could prevent. It publishes its reasons. Lifting the hold does not shorten the signing pause.
+
+If the parties sign before the pause ends or while a hold is in effect, the chamber may set the contract aside.
 
 <a id="5-past-performance-ledger-and-new-entrant-fairness"></a>
 ### 5. Past-Performance Ledger and New-Entrant Fairness
@@ -491,12 +504,12 @@ A low rating is meant to cost a contractor work, but it must not become an exclu
 <a id="551-what-a-rating-does"></a>
 ##### 5.5.1 What a Rating Does
 
-*In plain terms: past work counts in the score, and can prompt a closer look.*
+*In plain terms: a low rating can cost a bidder points. By itself, it cannot show that the bidder is unable to do the work.*
 
-A rating has two effects:
+A rating matters in two ways:
 
-- **Counts in the score:** a rating affects a bid only through the published weight for past performance.
-- **Prompts a closer look:** the independent check before an award may find that a contractor cannot do that contract. The finding applies to that contract alone.
+- **How it affects the score:** the office uses the rating only for the part of the bid score assigned to past performance. For example, if the published rules give past performance 20 out of 100 points, the rating can affect only those 20 points.
+- **When it prompts a closer look:** a rating may give the independent reviewer a reason to look more closely at whether the contractor has the staff, funds and skills to finish this job. If the evidence shows the contractor cannot do the work, that finding applies only to this contract. It does not bar the contractor from bidding on others.
 
 <a id="552-what-a-rating-never-does"></a>
 ##### 5.5.2 What a Rating Never Does

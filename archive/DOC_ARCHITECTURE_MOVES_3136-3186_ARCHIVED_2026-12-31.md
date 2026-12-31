@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3185
+# Archived doc_architecture move history: moves 3136–3186
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -113,3 +113,5 @@ One detail changes: the random start is read one digit at a time instead of two,
 **Three thousand one hundred and eighty-fourth move (Give regional and national assembly seats their own section in Subcore 19-D, custodian, asked in session, 2026-12-30; reorganization, changes no rule).** Section 14.5 had grown too long for one subsection. At the custodian's request, it is now §15 Regional and National Assembly Seats, with eight numbered subsections in place of its bold headings. The First Sitting after Adoption is now §14.5, and After the Draw is now §16. Links to the renumbered sections are repointed.
 
 **Three thousand one hundred and eighty-fifth move (Spell out who comes first when an assembly seat is filled, custodian, asked in session, 2026-12-30; clarification).** Subcore 19-D §15.6 said that only candidates "in the highest group that applies" are considered, without naming the groups. It now lists the priority groups that §7.3.1 sets for a regional and for the national assembly, says what a further stratum is, and works through an example. The priorities are the same.
+
+**Three thousand one hundred and eighty-sixth move (Say that filled seats stay filled when more random numbers are drawn, custodian, asked in session, 2026-12-30; clarification).** Subcore 19-D §15.7 said that "no selection is repeated" when the random numbers run out. It now says that seats already filled stay filled, and that the new numbers are used only for what is still undecided.
