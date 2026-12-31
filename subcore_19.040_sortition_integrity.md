@@ -1503,7 +1503,7 @@ The seat goes to 417. Entry 212 is higher in the order, but C still has a candid
 
 #### 15.7 If the Random Numbers Run Out
 
-The Electoral Office publishes before the draw how many random numbers make up a batch. The picking group stays apart from the opening and the count until enough numbers have been drawn. If they run out, the group seals another batch of the same size, and the Public Archives Office opens it in public. The count goes on from where it stopped, and no selection is repeated.
+The Electoral Office publishes before the draw how many random numbers make up a batch. The picking group stays apart from the opening and the count until enough numbers have been drawn. If they run out, the group seals another batch of the same size, and the Public Archives Office opens it in public. The count goes on from where it stopped. Seats already filled stay filled: the new numbers are used only for what is still undecided, never to draw a filled seat again.
 
 <a id="158-checking-the-result"></a>
 
