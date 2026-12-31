@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3166
+# Archived doc_architecture move history: moves 3136–3167
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -67,3 +67,7 @@ Standby groups and the crews for the pool draws are now §§10.6.4 and 10.6.5. T
 The pool draw, held before each month's sitting, now also picks each facility's standby group, and the first members at the last facility used are the location crew. At the custodian's request, the Electoral Office holds the pool draw. So that no office controls both halves of it, the Public Backup Office is the picking group, and members of the last standby group watch. Sections 9.1.1, 10.3, 10.5, 10.6, 11.4, 12, and 13.2 follow, and the later parts of §12 are renumbered.
 
 The four-round blind draw is now the five-round blind draw in this file, in Chapter Seven §4, and in the Electoral Office file. Those two files only name what Subcore 19-D sets, so both keep their sign-off. The Public Draw definition and the Public Backup Office file follow.
+
+**Three thousand one hundred and sixty-seventh move (Split the pool draw into three specific pool draws, custodian, asked in session, 2026-12-30; changes meaning).** One pool draw had filled the pool, picked one standby group for all purposes, and named the location crew. The custodian asked for three separate pool draws, each specific. In Subcore 19-D §10.3, the location pool draw now picks the location crew, the randomizer pool draw picks the standby randomizer group, and the selection pool draw picks the standby selection group. Filling the open places in a pool is now the membership draw, held every month. The pool draws are held only before a sitting.
+
+Sections 9.1.1, 10.6, 11.4, 12, and 13.2 follow. The number of draws is no longer part of the name of the blind draw, in this file, in Chapter Seven §4, or in the Electoral Office file, so it cannot go out of date. Those two files only name what Subcore 19-D sets, so both keep their sign-off. The Public Draw definition and the files of the Public Archives Office and the Public Backup Office follow.

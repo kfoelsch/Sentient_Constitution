@@ -1777,11 +1777,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3166:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3166_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3166_ARCHIVED_2026-12-31.md) (base commit `f3c211df1`). Entries retain their original wording.
-
-**Three thousand one hundred and sixty-seventh move (Split the pool draw into three specific pool draws, custodian, asked in session, 2026-12-30; changes meaning).** One pool draw had filled the pool, picked one standby group for all purposes, and named the location crew. The custodian asked for three separate pool draws, each specific. In Subcore 19-D §10.3, the location pool draw now picks the location crew, the randomizer pool draw picks the standby randomizer group, and the selection pool draw picks the standby selection group. Filling the open places in a pool is now the membership draw, held every month. The pool draws are held only before a sitting.
-
-Sections 9.1.1, 10.6, 11.4, 12, and 13.2 follow. The number of draws is no longer part of the name of the blind draw, in this file, in Chapter Seven §4, or in the Electoral Office file, so it cannot go out of date. Those two files only name what Subcore 19-D sets, so both keep their sign-off. The Public Draw definition and the files of the Public Archives Office and the Public Backup Office follow.
+**Historical moves 3136–3167:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3167_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3167_ARCHIVED_2026-12-31.md) (base commit `644f8b3c8`). Entries retain their original wording.
 
 **Three thousand one hundred and sixty-eighth move (Give crews and pool draws their own section in Subcore 19-D, custodian, asked in session, 2026-12-30; reorganization, changes no rule).** Section 10 had become the longest in the file and covered two subjects. It is now Pools of Drawers and Observers: the pools, how they are filled, the membership draw, the oath and conflicts, and pay and protection. The new §11 Crews and Pool Draws opens with the draws in order, then sets out the crews, the three pool draws, the standby groups, how a crew is picked, and when the names are opened. Public Draws, The Draws at Each Sitting, and After the Draw are now §§12, 13, and 14.
 
@@ -1923,5 +1919,13 @@ The defaults of 10%, 30 days, and three measures were set in drafting and are op
 - **Safety never costs the score:** confirmed safety stops and unforeseeable safety changes do not count as delay or overrun, and §6.1.3 now says so.
 
 The ledger's safety entry in §5.1 now also shows serious incidents, dangers removed, and how quickly they were fixed.
+
+**Three thousand two hundred and seventeenth move (Make negligence and gaming cost a contractor its safety score, custodian, asked in session, 2026-12-31; changes meaning).** The custodian kept the rule that acting for safety never costs a contractor its score, and asked that negligence and gaming clearly do. [Public Contracting Office §6.1.2](z_subcore_offices/subcore_07.finance_contracting.md#612-safety-and-risk-elimination) now says:
+
+- **Negligence:** a danger the contractor's own negligence caused or made worse counts as its delay and its overrun.
+- **Gaming:** the same follows for inventing, exaggerating, hiding, or saving up a danger. The contractor also repays any safety bonus gained that way, and the matter goes to an Integrity Forum.
+- **Honest mistakes:** a good-faith stop is neither (added in drafting, so that the rule does not discourage stopping work).
+
+The ledger's safety entry in §5.1 shows verified negligence and gaming, and §6.1.3 follows the same line.
 
 **Next file:** [README.md](README.md)

@@ -318,7 +318,7 @@ For every completed or active material public contract, the ledger publishes:
 - **Cost:** the original bid price versus the final cost;
 - **Schedule:** how well the work kept to its schedule;
 - **Quality:** independent durability and defect inspection results, and warranty claims; and
-- **Safety:** the contractor's record of compliance, verified serious incidents, dangers it found and removed, and how quickly it fixed them.
+- **Safety:** the contractor's record of compliance, verified serious incidents, dangers it found and removed, how quickly it fixed them, and any verified negligence or gaming under [§6.1.2 Safety and Risk Elimination](#612-safety-and-risk-elimination).
 
 <a id="52-real-owners-and-renamed-firms"></a>
 #### 5.2 Real Owners and Renamed Firms
@@ -383,7 +383,7 @@ Bonuses and holdbacks follow verified results:
 <a id="612-safety-and-risk-elimination"></a>
 ##### 6.1.2 Safety and Risk Elimination
 
-*In plain terms: the best way to handle a danger is to remove it. No contractor earns a bonus over a serious safety failure, and none is punished for stopping work to keep someone safe.*
+*In plain terms: the best way to handle a danger is to remove it. No contractor earns a bonus over a serious safety failure, and none is punished for stopping work to keep someone safe. A contractor that was careless, or that uses safety as an excuse, does pay for it.*
 
 These rules protect everyone the work can harm, including workers, users, and neighbors, from design through upkeep:
 
@@ -394,16 +394,20 @@ These rules protect everyone the work can harm, including workers, users, and ne
   4. protective gear.
 - **No bonus over a serious safety failure:** a contractor forfeits its performance bonus, whatever its cost and schedule results, where independent review verifies that it caused serious harm by failing in its safety duties, or knowingly left a serious danger in place. It may respond and challenge the finding as [§5.4 Right to Respond and Challenge](#54-right-to-respond-and-challenge) provides for a rating.
 - **Paid for removing danger, not for low counts:** safety bonuses reward dangers found, reported, and removed. They never depend on a low number of reported injuries or incidents, because that would pay for silence.
-- **Safety never costs the contractor its score:** once a qualified reviewer independent of the contractor and the buying body confirms that the danger was real:
-  - time lost by stopping work for it does not count as delay; and
-  - a change that removes a danger the contractor could not have foreseen does not count as its cost overrun.
+- **Safety and the score:** independent review decides each point below, and the contractor may respond and challenge a finding in the same way.
+  - **Acting for safety never costs it:** once a qualified reviewer independent of the contractor and the buying body confirms that the danger was real:
+    - time lost by stopping work for it does not count as delay; and
+    - a change that removes a danger the contractor could not have foreseen does not count as its cost overrun.
+  - **Negligence does cost it:** where the contractor's own [negligence](../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s115-negligence) caused the danger or made it worse, the time lost counts as delay and the cost of the remedy counts as its overrun, even though the danger was real.
+  - **Gaming does cost it:** the same applies where the contractor invents, exaggerates, hides, or saves up a danger to gain time, money, or a better score. It also repays any safety bonus gained that way, and the office refers the matter to an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+  - **Honest mistakes:** stopping work in [good faith](../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) for a danger that turns out not to be real is neither negligence nor gaming.
 
 <a id="613-change-orders"></a>
 ##### 6.1.3 Change Orders
 
 *In plain terms: a contractor cannot bid low and then make its money on changes.*
 
-Any post-award price increase above a published threshold must be published with its cause and audited. Cost overruns reduce or forfeit performance bonuses and count directly against the contractor's cost-performance score in the ledger, unless they were caused by a documented scope change ordered by the buying body or by a safety change confirmed under [§6.1.2 Safety and Risk Elimination](#612-safety-and-risk-elimination).
+Any post-award price increase above a published threshold must be published with its cause and audited. Cost overruns reduce or forfeit performance bonuses and count directly against the contractor's cost-performance score in the ledger, unless they were caused by a documented scope change ordered by the buying body or by a safety change that does not count as its overrun under [§6.1.2 Safety and Risk Elimination](#612-safety-and-risk-elimination).
 
 <a id="62-managing-the-contract"></a>
 #### 6.2 Managing the Contract
