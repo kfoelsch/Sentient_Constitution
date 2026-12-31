@@ -195,7 +195,7 @@ The office runs one open public bidding platform serving all public institutions
 - **Two stages:** before inviting bids, the office publishes the requirements, scoring formula and exact weights. It applies them in order:
   - **Qualification:** a bid must meet the Rights Floor and all mandatory safety and legal requirements. It must also meet the minimum technical capability, reliability and other protections the work requires. Require only what is necessary and proportionate. Accept equivalent methods and proof. No score can excuse failure.
   - **Comparison:** score qualifying bids on the published terms for:
-    - price and lifecycle cost under §4.3 (*Planning before Bidding*);
+    - price and lifecycle cost under [§4.3.2 Calculating Whole-Life Cost](#432-calculating-whole-life-cost);
     - verified past cost and quality, applying §5.3 (*New-Entrant Fairness*) to bidders without public scores;
     - technical merit above the minimum; and
     - durability, resilience and other relevant benefits.
@@ -288,6 +288,9 @@ A standby contract is reviewed at its own size tier when it is first bid, not wh
 
 *In plain terms: buyers say early what they plan to buy, ask what is possible, and work out what it should cost before anyone bids.*
 
+<a id="431-purchase-plans-and-estimates"></a>
+##### 4.3.1 Purchase Plans and Estimates
+
 Before a material contract goes to bidding, the buying body completes these steps, and the office publishes the result:
 
 - **Published plans:** each buying body publishes the material purchases it expects to make, far enough ahead for new and small firms to prepare.
@@ -295,7 +298,10 @@ Before a material contract goes to bidding, the buying body completes these step
 - **Its own estimate:** it works out what the purchase should cost over its whole life, and publishes that estimate when the bids are opened.
 - **Compared with past projects:** for Large and Huge contracts, the cost and schedule are set against how similar finished projects turned out. Any more hopeful figure is explained in public.
 
-**Whole-life cost:** the buying body publishes the calculation method with the invitation. It calculates the total as follows:
+<a id="432-calculating-whole-life-cost"></a>
+##### 4.3.2 Calculating Whole-Life Cost
+
+The buying body calculates what the purchase will cost over its whole life as follows:
 
 - **Add the costs** of:
   - purchase, installation, training and compatibility;
@@ -304,9 +310,22 @@ Before a material contract goes to bidding, the buying body completes these step
   - decommissioning and disposal.
 - **Subtract what the public gets back:** the value of items it can reuse or resell, plus the money it expects from selling recovered materials.
 
-Publish the time horizon, assumptions, discounting method and how uncertainty affects the comparison. Count each cost and benefit once. If the price is scored separately, remove it from the remaining costs. Justify any extra emphasis on initial affordability.
+Count each cost and benefit once. If the price is scored separately, remove it from the remaining costs. Justify any extra emphasis on initial affordability.
 
-**Time to bid:** the office sets and publishes minimum response periods by tier and complexity in civil workdays, using evidence of the time suppliers need to prepare. It reviews the periods against actual experience, including that of new entrants. Time runs from access to the complete invitation.
+<a id="433-explaining-the-calculation"></a>
+##### 4.3.3 Explaining the Calculation
+
+With the invitation to bid, the buying body publishes how it calculates whole-life cost. It explains:
+
+- how far into the future the calculation looks;
+- what it assumes, for example, how long equipment will last and how much energy it will use;
+- how it converts future costs and benefits into today's money; and
+- how different outcomes, such as higher energy costs or earlier repairs, could change which bid offers the best value.
+
+<a id="434-time-to-bid"></a>
+##### 4.3.4 Time to Bid
+
+The office sets and publishes minimum response periods by tier and complexity in civil workdays, using evidence of the time suppliers need to prepare. It reviews the periods against actual experience, including that of new entrants. Time runs from access to the complete invitation.
 
 The office gives all potential bidders the same notices, answers and revised deadlines. Extend the period enough to restore lost time and allow a fair response to:
 
@@ -639,7 +658,7 @@ Where a contract supplies something that must not stop, such as care, water, or 
 - successors can obtain operating documentation and the rights needed to maintain or replace essential components, subject to existing data protections; and
 - the buying body publishes exit costs and tests transfer procedures before acceptance and at each continuity test. An independent reviewer verifies from the test that another qualified supplier could take over.
 
-Include the cost of transfer in §4.3 (*Planning before Bidding*).
+Include the cost of transfer in [§4.3.2 Calculating Whole-Life Cost](#432-calculating-whole-life-cost).
 
 <a id="7-working-with-other-institutions"></a>
 ### 7. Working with Other Institutions

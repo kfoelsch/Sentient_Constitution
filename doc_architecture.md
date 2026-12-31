@@ -1777,9 +1777,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3183:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3183_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3183_ARCHIVED_2026-12-31.md) (base commit `d329e57d56`). Entries retain their original wording.
-
-**Three thousand one hundred and eighty-fourth move (Give regional and national assembly seats their own section in Subcore 19-D, custodian, asked in session, 2026-12-30; reorganization, changes no rule).** Section 14.5 had grown too long for one subsection. At the custodian's request, it is now §15 Regional and National Assembly Seats, with eight numbered subsections in place of its bold headings. The First Sitting after Adoption is now §14.5, and After the Draw is now §16. Links to the renumbered sections are repointed.
+**Historical moves 3136–3184:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3184_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3184_ARCHIVED_2026-12-31.md) (base commit `9e4b332557`). Entries retain their original wording.
 
 **Three thousand one hundred and eighty-fifth move (Spell out who comes first when an assembly seat is filled, custodian, asked in session, 2026-12-30; clarification).** Subcore 19-D §15.6 said that only candidates "in the highest group that applies" are considered, without naming the groups. It now lists the priority groups that §7.3.1 sets for a regional and for the national assembly, says what a further stratum is, and works through an example. The priorities are the same.
 
@@ -1937,5 +1935,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and thirty-second move (Clarify how sales, leases and concessions are valued, custodian, asked in session, 2026-12-31; wording only).** Public Contracting Office §4 identifies the property or rights valued for each transaction and links the cost calculation to §4.2.1. The higher of the cost and risk tiers still governs.
 
 **Three thousand two hundred and thirty-third move (Explain what to subtract from whole-life cost, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 gives remaining value and money from recovered materials their own deduction bullet, separate from disposal costs. The calculation is unchanged.
+
+**Three thousand two hundred and thirty-fourth move (Explain whole-life costs and divide planning before bidding, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 now separates plans and estimates, the calculation, its public explanation and time to bid. Four plain-language bullets explain what the buyer publishes. The scoring and supplier transfer references point to §4.3.2. No duty or deadline changes.
 
 **Next file:** [README.md](README.md)
