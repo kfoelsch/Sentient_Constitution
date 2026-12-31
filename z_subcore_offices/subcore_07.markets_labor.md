@@ -135,7 +135,7 @@ The Public Labor Office is an Independent Office and meets [Chapter Seven §3 Wh
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*); [Article III-E](../core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*).
-- Read with: [Article XVIII-E](../core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*).
+- Read with: [Article XVIII-E](../core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*); [Subcore 4-I §9.1 Responsible Offices](../subcore_04.090_civil_calendar.md#91-responsible-offices), for the civil calendar duties this office checks.
 
 </details>
 

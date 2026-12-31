@@ -125,7 +125,7 @@ The Public Compensation Office is an Independent Office and meets [Chapter Seven
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
-- Read with: [Chapter Seventeen §10 Members' Pay](../core_17.000_assemblies.md#10-members-pay) (17.000 §10).
+- Read with: [Chapter Seventeen §10 Members' Pay](../core_17.000_assemblies.md#10-members-pay) (17.000 §10); [Subcore 4-I §9.1 Responsible Offices](../subcore_04.090_civil_calendar.md#91-responsible-offices), for holiday pay and compensatory rest in public pay schedules.
 
 </details>
 

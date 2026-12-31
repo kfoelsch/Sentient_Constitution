@@ -161,6 +161,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles),
   - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and
   - [Chapter Two §17.2 Institutional Secularism and Worldview Neutrality](core_02.050_governance_incentive_application.md#172-institutional-secularism-and-worldview-neutrality) (2.050 §17.2).
+- Read with: [Subcore 4-I §6.2 Paid Time Off Floor, Floating Observance Days, and Worship Accommodations](subcore_04.090_civil_calendar.md#62-paid-time-off-floor-floating-observance-days-and-worship-accommodations), for observance days and weekly worship swaps.
 </details>
 
 <details>
