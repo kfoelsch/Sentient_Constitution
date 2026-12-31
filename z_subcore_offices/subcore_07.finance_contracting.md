@@ -762,13 +762,13 @@ Any subcontractor may challenge withholding directly under §11.3 (*Challenge an
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
-- Read with: [§4.1 Standing Contracts](#41-standing-contracts).
+- Read with: [§4.1 Standing Contracts](#41-standing-contracts), [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies) (17.000 §8) and [Chapter Eighteen §4 Who Carries Out Binding Orders](../core_18.000_enforcement.md#4-who-carries-out-binding-orders) (18.000 §4).
 
 </details>
 
 <br>
 
-*In plain terms: if a company collapses, the service it provides keeps going.*
+*In plain terms: if a contractor fails or blocks a handover, essential services must keep running. When there is no adequate alternative, an independent forum can allow temporary use of the equipment needed to keep a service going. The buyer cannot seize it on its own. The contract must spell out these protections whenever the service cannot stop or switching suppliers could materially disrupt a public function.*
 
 <a id="91-keeping-services-running"></a>
 #### 9.1 Keeping Services Running
@@ -790,6 +790,99 @@ Wherever switching could materially disrupt a public function, the buying body i
 - the buying body publishes exit costs and tests transfer procedures before acceptance and at each continuity test. An independent reviewer verifies from the test that another qualified supplier could take over.
 
 Include the cost of transfer in [§4.3.2 Calculating Whole-Life Cost](#432-calculating-whole-life-cost).
+
+<a id="93-when-someone-blocks-a-handover"></a>
+#### 9.3 When Someone Blocks a Handover
+
+The contractor must cooperate with a lawful handover, whether or not an emergency has been declared. It must not obstruct the transfer, directly or through someone else. Examples include:
+
+- withholding operating instructions or records the successor is entitled to receive;
+- disabling access the successor is entitled to use; or
+- hiding or damaging equipment to prevent the handover.
+
+An inability to perform does not by itself show obstruction. Neither a good-faith challenge nor a refusal to carry out an unlawful or unsafe instruction is obstruction. A challenge does not by itself suspend a binding order.
+
+The buying body activates the applicable continuity plan, preserves evidence and takes the obstruction to the forum with jurisdiction. It may seek [Interim Protection](../core_16.000_forum_families_escalation_timeliness_support.md#interim-protection) to preserve evidence or prevent imminent irreversible harm. Refusal or delay in carrying out a binding order falls under [Chapter Eighteen §6 Refusal, Stalling, and Evasion](../core_18.000_enforcement.md#6-refusal-stalling-and-evasion).
+
+<a id="94-temporary-use-without-a-declared-emergency"></a>
+#### 9.4 Temporary Use Without a Declared Emergency
+
+Outside a declared emergency, the buying body may ask an independent forum with jurisdiction to authorize temporary use of specific contractor assets. For example, a water supplier may have stopped operating while its pumps are still the only way to keep water flowing.
+
+<a id="941-what-the-buyer-must-show"></a>
+##### 9.4.1 What the Buyer Must Show
+
+Only the forum may authorize use under this section, and only in advance. The buying body must show with evidence that:
+
+- the contractor's failure or a blocked handover threatens to interrupt an essential public service or has already stopped it;
+- each asset requested is essential to keep that service running or restore it; and
+- no less intrusive alternative, including the handover plan, a standby supplier or voluntary access, can adequately protect the service in time.
+
+Insolvency, a payment dispute or the prospect of saving money alone cannot justify the order. The forum may protect the service without finding the contractor at fault.
+
+<a id="942-limits-on-the-order"></a>
+##### 9.4.2 Limits on the Order
+
+The forum gives the contractor and affected third parties notice and a chance to be heard. If it grants the request, its written order states:
+
+- why each asset is needed and why alternatives fall short;
+- who may use it, where and for what work, and who carries out the order;
+- the date the order expires, set as early as practicable, and how those affected can challenge the order; and
+- how the buying body will pay for use and make good any damage under [§9.7 Compensation for Use or Seizure](#97-compensation-for-use-or-seizure).
+
+The order transfers no ownership and compels no one to work. The authorized operator lists what it receives, records its condition and accounts for its use. It stops using the assets and returns them as soon as the need ends or the order expires, whichever comes first. Continued use requires a fresh showing and a new order before expiry.
+
+<a id="95-emergencies-and-seizure"></a>
+#### 9.5 Emergencies and Seizure
+
+Neither contract failure nor obstruction gives the buying body or the Public Contracting Office power to take property by force. Different rules apply to different situations:
+
+- **Declared emergencies:** only the designated authority may use the powers listed for that emergency under [Chapter Seventeen §8.1 Emergency Types and Their Powers](../core_17.000_assemblies.md#81-emergency-types-and-their-powers). Temporary stewardship of failed critical infrastructure does not give a general power to requisition property. Where requisition is authorized, compensation is required.
+- **Immediate danger:** if a sentient faces death or serious injury before a forum can act, only what is needed to end that danger may be seized under this exception. Independent review begins within the Tier A [prompt-review window](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) of 24 hours. Fear of losing evidence alone does not qualify.
+- **Enforcing an order:** only the authorized enforcement body may compel compliance under [Chapter Eighteen §4 Who Carries Out Binding Orders](../core_18.000_enforcement.md#4-who-carries-out-binding-orders). A temporary use order alone does not authorize forced entry, search or seizure.
+
+Any search or seizure must satisfy [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) and [Article VII-G](../core_04.010_rights_part_b.md#article-vii-g-warrants-and-how-searches-are-carried-out) (*Warrants and How Searches Are Carried Out*). Unrelated private information stays protected.
+
+Freezing or seizing assets to secure a remedy also follows [Subcore 18-A §4 Money, Assets, and Seizure](../subcore_18.010_special_enforcement.md#4-money-assets-and-seizure) and [Subcore 18-B §3 Money, Assets, and Seizure](../subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure), including the protections for third parties and dependents.
+
+<a id="96-required-contract-terms"></a>
+#### 9.6 Required Contract Terms
+
+The buying body must include the terms below in the invitation to bid and in the contract whenever either of these conditions applies:
+
+- the contract supplies a service that must not stop, as in [§9.1 Keeping Services Running](#91-keeping-services-running); or
+- changing suppliers could materially disrupt a public function, as in [§9.2 Changing Suppliers](#92-changing-suppliers).
+
+These terms are required even when the contract is awarded without open bidding. The contract must state:
+
+- **Handover:** what the contractor must transfer, to whom and how, including the operating records, instructions and access needed to keep the service running. It must prohibit obstruction under [§9.3 When Someone Blocks a Handover](#93-when-someone-blocks-a-handover).
+- **Temporary use:** when the buying body may ask an independent forum for temporary use of essential assets under [§9.4 Temporary Use Without a Declared Emergency](#94-temporary-use-without-a-declared-emergency). Explain how the owner can challenge the order, how compensation works and when the assets must be returned.
+- **Emergency powers and seizure:** who may act and what limits apply under [§9.5 Emergencies and Seizure](#95-emergencies-and-seizure). Signing the contract does not authorize a search, seizure or requisition.
+- **Compensation:** who pays, how to document a loss and how to challenge the amount under [§9.7 Compensation for Use or Seizure](#97-compensation-for-use-or-seizure). Include the rights of owners who are not parties to the contract.
+
+Including these terms does not by itself establish that any asset is essential or that the conditions for intervention have been met.
+
+<a id="97-compensation-for-use-or-seizure"></a>
+#### 9.7 Compensation for Use or Seizure
+
+These protections apply when a contractor fails or a handover is blocked, even if the contract omits the required terms. An owner need not have signed the public contract to claim compensation.
+
+<a id="971-when-compensation-is-owed"></a>
+##### 9.7.1 When Compensation Is Owed
+
+The reason for taking or using the asset determines what the owner is owed:
+
+- **Keeping a public service running:** the buying body pays fair compensation for the full time an asset is used or taken for the service, even for a short time. It repairs damage or pays for it and makes good any loss of the asset. For an emergency requisition, the executive pays under [Chapter Seventeen §8.8 Ending, Challenge, and Afterward](../core_17.000_assemblies.md#88-ending-challenge-and-afterward).
+- **Enforcement:** the public authority responsible for the seizure must compensate an owner who took no part in the conduct that led to it for any material loss the seizure causes. This applies even if the public never uses the asset or returns it undamaged. For example, the owner may have had to rent a replacement while the equipment was held.
+
+Returning property does not settle a claim for other losses. Existing rights to return, compensation and redress remain in force. Count each loss only once.
+
+<a id="972-how-the-amount-is-decided"></a>
+##### 9.7.2 How the Amount Is Decided
+
+The authority that owes compensation gives the owner a written account of what was taken, its condition, how long it was held and how it calculated payment. The owner may submit evidence of other losses.
+
+Where the seizure or the loss is [material](../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s12-material), a qualified valuer independent of the parties assesses the loss. The assessment covers loss of use, reasonable replacement costs, damage and any other loss caused by the seizure. The owner may challenge a refusal, delay or amount before an independent forum.
 
 <a id="10-working-with-other-institutions"></a>
 ### 10. Working with Other Institutions
