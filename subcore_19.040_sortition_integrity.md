@@ -1563,7 +1563,9 @@ Knowingly tampering with a public draw, or trying to, is anti-constitutional mis
 
 - **Sent to a forum:** the Electoral Office, an observer, or anyone on the on-site team who finds signs of tampering reports them at once to an Integrity Forum, or to an independent backup forum where the draw was for an Integrity Forum's own seat. The tools, seals, and recordings are kept as evidence;
 - **The lock that follows:** a verified violation finding of knowing tampering brings the mandatory [Subcore 12-A §3.5 Anti-Constitutional Trust Lock](subcore_12.010_special_locks.md#35-anti-constitutional-trust-lock), however small the seat:
-  - **What it closes:** among other things, every part in a public draw and every seat filled by one; and
+  - **What it closes for draws:** the sentient may not help to run, hold, watch, or certify any public draw. They also may not hold any seat that is filled by one, such as a seat in a regional or national assembly or a decision seat in an Independent Office or Forum;
+  - **What else it closes:** any influence over the most critical systems, over forums, and over the audits, investigations, and enforcement that keep public power honest. The lock's own section has the full list;
+  - **What it leaves open:** the sentient can still challenge the finding, appeal, and seek review or remedy; and
   - **How it ends:** never on time alone. Restoration is exceptional, and needs a published finding of independent review;
 - **For the most severe cases:** [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) also decides whether a final anti-constitutional misconduct designation attaches, with its further consequences; and
 - **Honest mistakes:** a dropped token, a misread code, or another honest mistake may void the draw, but it is not tampering.

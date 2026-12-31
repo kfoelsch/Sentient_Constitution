@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-31T00:03:32+00:00",
+  "generated_at": "2026-12-31T00:06:21+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3116,9 +3116,9 @@
       ]
     },
     "subcore_19.040_sortition_integrity.md": {
-      "total_lines": 1575,
+      "total_lines": 1577,
       "sections": [
-        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":1575,"anchor":"#subcore-19-d-sortition-integrity"},
+        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":1577,"anchor":"#subcore-19-d-sortition-integrity"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":29,"line_end":47,"anchor":null},
         {"header":"2. Why Sortition Rules Are the Same for Every Adopter","level":3,"line_start":48,"line_end":77,"anchor":null},
         {"header":"3. Anti-Capture Uses","level":3,"line_start":78,"line_end":137,"anchor":"#3-anti-capture-uses"},
@@ -3231,10 +3231,10 @@
         {"header":"15.6 Which Member Gets the Seat","level":4,"line_start":1481,"line_end":1503,"anchor":"#156-which-member-gets-the-seat"},
         {"header":"15.7 If the Random Numbers Run Out","level":4,"line_start":1504,"line_end":1509,"anchor":"#157-if-the-random-numbers-run-out"},
         {"header":"15.8 Checking the Result","level":4,"line_start":1510,"line_end":1515,"anchor":"#158-checking-the-result"},
-        {"header":"16. After the Draw","level":3,"line_start":1516,"line_end":1575,"anchor":"#16-after-the-draw"},
+        {"header":"16. After the Draw","level":3,"line_start":1516,"line_end":1577,"anchor":"#16-after-the-draw"},
         {"header":"16.1 What Is Published","level":4,"line_start":1534,"line_end":1547,"anchor":"#161-what-is-published"},
         {"header":"16.2 Void Draws","level":4,"line_start":1548,"line_end":1557,"anchor":"#162-void-draws"},
-        {"header":"16.3 Tampering with a Draw","level":4,"line_start":1558,"line_end":1575,"anchor":"#163-tampering-with-a-draw"}
+        {"header":"16.3 Tampering with a Draw","level":4,"line_start":1558,"line_end":1577,"anchor":"#163-tampering-with-a-draw"}
       ]
     },
     "subcore_19.050_role_holders_interpretive_bodies.md": {
