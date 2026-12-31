@@ -185,9 +185,14 @@ These rules limit how the table's default leads interact. They do not replace [C
 
 <br>
 
-*In plain terms: a few kinds of case have their own lead forum: misconduct designations, forum-bias disputes, technical questions, danger stops, unsafe homes, and system-alignment sign-off.*
+*In plain terms: a few kinds of case have their own lead forum: misconduct designations, forum-bias disputes, technical questions, danger stops, unsafe homes, public contract awards, and system-alignment sign-off.*
 
 These rules apply on top of the default venue table in **section 5**. **Section 6** limits how the table's default leads interact.
+
+<a id="71-cases-that-go-to-integrity-forums"></a>
+#### 7.1 Cases That Go to Integrity Forums
+
+Four kinds of case go to **Integrity** forums by default:
 
 - **Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation:** Where a **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) ACMD is the **primary** stake, **Integrity** is the default lead. Keep:
   - the Chapter Ten (*Standing Assessment*) numeric impact slot;
@@ -197,14 +202,19 @@ These rules apply on top of the default venue table in **section 5**. **Section 
 - **Forum-bias disputes:** This covers fights mainly about a panelist who should have stepped aside, biased panel participation, or a comparable forum-integrity violation. Including on a **Constitutional** forum panel under **[Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*)**, route it to **Integrity** forums first:
   - Under **Chapter Fifteen section 6**, a forum cannot be the sole final judge of its own bias: a **Constitutional** forum cannot be the only final forum deciding whether its own panelist should have recused.
   - **[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks):** standing-lock discipline. **[Subcore 14-A §6.3 Forum Recusal Failure and Biased Panel Participation](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation):** named misconduct pattern.
-- **Technical how-to questions and danger stops:** Specifications, methods, measurement, testing, and expert-evidence questions go to **Technical Forum Domains** when they are the primary stake or a component question for ruling.
-
-  So do review of a danger stop under [Public Inspection Office §7.3 Which Forum Reviews It](z_subcore_offices/subcore_07.oversight_inspection.md#73-which-forum-reviews-it), review of a condemned home, and the science behind a viability ruling under [Public Housing Office §7 Homes That Cannot Stay in Use](z_subcore_offices/subcore_07.living_housing.md#7-homes-that-cannot-stay-in-use).
+- **Public contract awards:** A challenge to how a public contract was awarded goes to the [Public Contracting Chamber](core_16.000_forum_families_escalation_timeliness_support.md#public-contracting-chamber) of the **Integrity** forums, even though the buying body is an institution.
 - **System-alignment sign-off:**
   - Official **constitutional alignment certification** for new materially impactful systems, and **ongoing alignment validation** for existing ones, default to **Integrity** as lead. So does institutional alignment certification of an Institution, which keeps **Institutional** forums as holders of the institutional mandate and duty-compliance components.
   - Integrity uses technical-forum inputs plus constitutional, institutional, ecological, rights, and anti-capture requirements.
   - The **Environment** forum family's environmental-alignment review (sign-off or objection) comes first wherever [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) requires it.
   - Keep referrals or sending for ruling to **Technical Forum Domains**, **Institutional**, **Environment**, **Sentient**, and **Constitutional** for component questions those families own.
+
+<a id="72-cases-that-go-to-technical-forum-domains"></a>
+#### 7.2 Cases That Go to Technical Forum Domains
+
+Specifications, methods, measurement, testing, and expert-evidence questions go to **Technical Forum Domains** when they are the primary stake or a component question for ruling.
+
+The same is true for review of a danger stop under [Public Inspection Office §7.3 Which Forum Reviews It](z_subcore_offices/subcore_07.oversight_inspection.md#73-which-forum-reviews-it), review of a condemned home, and the science behind a viability ruling under [Public Housing Office §7 Homes That Cannot Stay in Use](z_subcore_offices/subcore_07.living_housing.md#7-homes-that-cannot-stay-in-use).
 
 <a id="8-limits-on-cross-institution-coordination"></a>
 

@@ -287,9 +287,9 @@ After a winner is chosen for a material contract, these steps come before signin
 - **The pause:** the contract may not be signed until a **signing pause** of 12 workdays has passed, counted from the day after those reasons are sent and the award is published.
   - **Workdays:** these are the workdays of the civil week in [Subcore 4-I §3.1 The Ten-Day Week](../subcore_04.090_civil_calendar.md#31-the-ten-day-week). Rest days, civil weekends, pad days, and holidays do not count.
   - **Last day stated:** the award notice gives the last day of the pause as a civil date and a Gregorian date.
-- **A challenge holds the signing:** a challenge filed during the pause stops the signing until the forum decides it. The forum may lift the hold earlier where waiting would do more harm than the challenge could prevent.
+- **A challenge holds the signing:** a challenge filed during the pause stops the signing until the [Public Contracting Chamber](../core_16.000_forum_families_escalation_timeliness_support.md#public-contracting-chamber) decides it. The chamber may lift the hold earlier where waiting would do more harm than the challenge could prevent, and it publishes its reasons.
 
-The forum may set aside a contract signed before the pause ends or while a challenge holds it. The pause does not apply to a declared emergency or to an order under a standing contract.
+The chamber may set aside a contract signed before the pause ends or while a challenge holds it. The pause does not apply to a declared emergency or to an order under a standing contract.
 
 <a id="5-past-performance-ledger-and-new-entrant-fairness"></a>
 ### 5. Past-Performance Ledger and New-Entrant Fairness
@@ -497,7 +497,7 @@ For this office:
   - **Protected:** narrow verified proprietary technical methods submitted in a bid are **Type F** (*Confidential Business and Functional Information*), without ever hiding price, ownership, hazards, or performance outcomes; and
   - **Personal:** any personal data of individual sentients stays **Type I** (*Personal Data*).
 - **Yearly report:** total public contracting volume by materiality tier, the findings of the independent reviews, awards made without open bidding and the reasons, contracts with one bidder, late payments, average bidder competition and new-entrant win rates, cost-overrun and change-order rates, post-delivery quality and durability outcomes, vendor-concentration metrics, emergency standby activations, and integrity referrals.
-- **Challenge:** a bidder, buying body, or affected sentient may challenge a tailored specification, bid score, award decision, award made without open bidding, or past-performance rating.
+- **Challenge:** a bidder, buying body, or affected sentient may challenge a tailored specification, bid score, award decision, award made without open bidding, or past-performance rating. The [Public Contracting Chamber](../core_16.000_forum_families_escalation_timeliness_support.md#public-contracting-chamber) hears all of these except a challenge to a rating, which follows the default venue rules.
 - **Scaling:** a small adopter may also share the contractor performance ledger with other adopters, keeping each adopter's budgets and local participation intact.
 
 <a id="9-statistical-process-control"></a>
