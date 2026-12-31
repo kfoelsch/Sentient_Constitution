@@ -249,6 +249,12 @@ Moves 1827–1831 separated linked dependencies, trace references, measure lists
 
 The general wording and layout pass is complete. Custodian confirmation remains pending for the checked files. Specialized 3-K3 entries remain for custodian review. Earlier sign-offs in the table apply to their recorded moves.
 
+### Sentience and Personhood definitions (checked 2026-12-31; fixes applied in move 3205)
+
+[File](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md); [report](https://claude.ai/artifact/8yfKG7sDT1qcCGu475CLCe). The custodian approved all eight changes of meaning and the cleanup on 2026-12-31. The file is not yet signed.
+
+**Decision for the custodian.** Def.P1.7 says subclasses such as *Developing Sentient* do not narrow who counts as a sentient "unless they expressly say so". The Def.P1 introduction says they must not narrow it at all.
+
 ### Chapter Seven offices Public Standards Office to Public Archives Office (checked 2026-12-27)
 
 Checked all 19 previously unchecked Chapter Seven office subcores (`Public Standards Office` through `External Intelligence Office` and `Public Housing Office` through `Public Archives Office`) against `core_07.000_independent_bodies.md` §7.3, sibling offices, implementation-corpus citations (`CF-15.440`), house style, and layout audits:

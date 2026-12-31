@@ -39,7 +39,8 @@ REQUIRED = (
     "independent_representative",
     "intake_decline_log",
 )
-OPTIONAL = ("recorded_at", "case_id", "subject_count")
+OPTIONAL = ("recorded_at", "case_id", "subject_count", "change_or_inspection")
+CHANGE_KEYS = ("kind", "basis", "need_or_question", "scope", "end_date")
 SUBJECT_COUNT_KEYS = ("count", "basis", "branches_treated_as_part_of_a_subject")
 STATUS_VALUES = (
     "affirmed",
@@ -399,6 +400,35 @@ def validate_record(record: object) -> list[str]:
                     require_nonempty_string(
                         count_obj.get("branches_treated_as_part_of_a_subject"),
                         "subject_count.branches_treated_as_part_of_a_subject",
+                    )
+                )
+
+    if "change_or_inspection" in obj:
+        entries = obj.get("change_or_inspection")
+        if not isinstance(entries, list):
+            errors.append("change_or_inspection: must be a list (SSAR-01)")
+            entries = []
+        for n, entry in enumerate(entries):
+            where = f"change_or_inspection[{n}]"
+            item, item_errors = require_object(entry, where)
+            errors.extend(item_errors)
+            if item is None:
+                continue
+            for key in sorted(set(item) - set(CHANGE_KEYS) - {"prior_state_custody"}):
+                errors.append(f"{where}: unknown field {key!r} (SSAR-01)")
+            for key in CHANGE_KEYS:
+                errors.extend(require_nonempty_string(item.get(key), f"{where}.{key}"))
+            if item.get("kind") not in ("change", "inspection"):
+                errors.append(f"{where}.kind: must be change or inspection (SSAR-01)")
+            if item.get("basis") not in ("forum order", "informed consent"):
+                errors.append(
+                    f"{where}.basis: must be forum order or informed consent (SSAR-01)"
+                )
+            ordered_change = (item.get("kind"), item.get("basis")) == ("change", "forum order")
+            if ordered_change or "prior_state_custody" in item:
+                errors.extend(
+                    require_nonempty_string(
+                        item.get("prior_state_custody"), f"{where}.prior_state_custody"
                     )
                 )
 

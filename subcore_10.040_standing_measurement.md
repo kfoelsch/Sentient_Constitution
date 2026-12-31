@@ -168,7 +168,7 @@ The following limits apply whenever LEQU is used.
   - **Classification and monitoring, not coercion:** a process's yearly LEQU at risk may set a class floor under the [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line) and monitoring duties under [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
 
     Those are duties of care, review, and disclosure on the Operating Party. They restrain no sentient and are not a coercive use.
-- **Not a trade, with two exceptions:**
+- **Not a trade, with three exceptions:**
   - **Not a license to trade rights:** Claims framed as efficiency, productive capacity, innovation, burden reduction, security, retaliation, emergency response, or institutional necessity must be discounted or rejected where they depend on:
     - **Coercion and burden:**
       - coercion;
@@ -184,7 +184,11 @@ The following limits apply whenever LEQU is used.
     - **Lost review:**
       - loss of contestability; or
       - unreviewable aggregation.
-  - **One pricing use, for contribution credit only:** LEQU may price what a use of contribution credit takes from others, under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit), and nothing else. That price trades no right, sets no slot, and stays subject to every other limit in this section.
+  - **Two pricing uses only:** LEQU may be used to set a price for these two things, and nothing else:
+    - what a use of contribution credit takes from others, under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit); and
+    - the open-licensing fee for a functional work, in proportion to its verified benefit, under [**Article XXIII-G**](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
+
+    Neither price trades a right or sets a slot, and both stay subject to every other limit in this section.
   - **One coercive use, for public health only:** The one coercive use of LEQU this Constitution permits is the harm balance for a public-health requirement under [**Article VII-A**](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*).
 
     There LEQU compares the harm a requirement is expected to prevent for other sentients with the harm it is expected to cause those who must comply. The same comparison sizes any exposure limits placed on sentients who decline.

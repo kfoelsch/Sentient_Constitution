@@ -82,6 +82,9 @@
     }
   },
   "terms": {
+    "Natural Systems Standing": {
+      "ch00_measurement": ["3.3 Continuity", "3.4 Participation"]
+    },
     "Misalignment Detection": {
       "ch00_measurement": ["3.5 Oversight"]
     },

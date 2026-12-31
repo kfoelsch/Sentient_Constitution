@@ -2,7 +2,7 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-31T16:09:31+00:00
+Generated: 2026-12-31T16:32:42+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
 Approved progress: **361/361** terms pass tier audit.
@@ -101,6 +101,7 @@ Approved progress: **361/361** terms pass tier audit.
 | Level of Trust | approved | primary_only | cluster_member | `z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md` | yes | pass |
 | Materiality Tier | approved | primary_only | independent | `z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md` | yes | pass |
 | National Economic Gauge | approved | primary_only | independent | `z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md` | yes | pass |
+| Natural Systems Standing | approved | primary_only | independent | `z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md` | yes | pass |
 | New Material Authority | approved | primary_only | independent | `z_subcore_definitions/subcore_03.continuity_reopening_and_review.md` | yes | pass |
 | Notification Urgency | approved | primary_only | independent | `z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md` | yes | pass |
 | One-System Evaluation | approved | primary_only | independent | `z_subcore_definitions/subcore_03.continuity_system_certification.md` | yes | pass |
@@ -184,7 +185,6 @@ Approved progress: **361/361** terms pass tier audit.
 | Lifespan Equivalent Unit (LEQU) | approved | primary_only | independent | `z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md` | yes | pass |
 | Minority | approved | primary_only | independent | `z_subcore_definitions/subcore_03.participation_community_and_fairness.md` | yes | pass |
 | Movement and Relocation | approved | primary_only | cluster_member | `z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md` | yes | pass |
-| Natural Systems Standing | approved | primary_only | independent | `z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md` | yes | pass |
 | Non-Imposition (Cooperative Interaction) | approved | primary_only | independent | `z_subcore_definitions/subcore_03.participation_agency_consent_expression.md` | yes | pass |
 | Non-Separation | approved | primary_only | cluster_member | `z_subcore_definitions/subcore_03.participation_development_family_care.md` | yes | pass |
 | Non-Statelessness | approved | primary_only | cluster_member | `z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md` | yes | pass |
