@@ -149,7 +149,7 @@ The Public Labor Office is an Independent Office and meets [Chapter Seven §3 Wh
 The office audits employer compliance through two channels:
 
 - **Risk-weighted and random-draw payroll audits:** using a published yearly program, the office audits high-violation industries and a random draw of employers for unpaid wages, off-the-clock work, unlawful deductions, denied rest breaks, and excessive hours.
-- **Worker-status verification:** the office investigates whether workers labeled as independent contractors, interns, or algorithmic platform partners are in substance subject to employer control and therefore owed full labor-floor protections.
+- **Worker-status verification:** the office investigates whether workers labeled as independent contractors, interns, or algorithmic platform partners are employees under the *Worker status* rule of [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) and therefore owed full labor-floor protections. The party receiving the work carries the burden of proving that they are not.
 
 <a id="42-forum-referral-for-back-pay"></a>
 #### 4.2 Forum Referral for Back Pay

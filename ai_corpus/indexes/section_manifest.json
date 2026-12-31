@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-31T00:47:06+00:00",
+  "generated_at": "2026-12-31T02:13:48+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -296,9 +296,9 @@
       ]
     },
     "core_04.000_rights_part_a.md": {
-      "total_lines": 1776,
+      "total_lines": 1782,
       "sections": [
-        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1776,"anchor":null},
+        {"header":"CHAPTER FOUR: FOUNDATIONAL RIGHTS","level":1,"line_start":1,"line_end":1782,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":33,"line_end":76,"anchor":null},
         {"header":"2. Why the Rights Floor Exists","level":3,"line_start":77,"line_end":281,"anchor":"#2-why-the-rights-floor-exists"},
         {"header":"2.1 Practical Enforcement","level":4,"line_start":175,"line_end":235,"anchor":"#interpretive-boundaries"},
@@ -320,22 +320,22 @@
         {"header":"Article II-D: Post-Sale Access and Subscription Integrity","level":4,"line_start":719,"line_end":750,"anchor":null},
         {"header":"Article II-E: Data Handling and Network Dependency","level":4,"line_start":751,"line_end":823,"anchor":"#article-ii-e-info-sphere-dependency-continuity-and-operator-non-viability"},
         {"header":"Article II-F: Continuity and Operator Shutdown","level":4,"line_start":824,"line_end":881,"anchor":null},
-        {"header":"Article III: Survival and Essential Access","level":3,"line_start":882,"line_end":1420,"anchor":null},
+        {"header":"Article III: Survival and Essential Access","level":3,"line_start":882,"line_end":1426,"anchor":null},
         {"header":"Article III-A: Survival","level":4,"line_start":940,"line_end":989,"anchor":null},
         {"header":"Article III-B: Bodily-Maintenance and Healthcare Access","level":4,"line_start":990,"line_end":1047,"anchor":null},
-        {"header":"Article III-C: Labor and Economic Floor","level":4,"line_start":1048,"line_end":1158,"anchor":null},
-        {"header":"Article III-D: Safe Working Conditions","level":4,"line_start":1159,"line_end":1206,"anchor":null},
-        {"header":"Article III-E: Rest and Recuperation","level":4,"line_start":1207,"line_end":1238,"anchor":null},
-        {"header":"Article III-F: Safe Products and Health Information","level":4,"line_start":1239,"line_end":1299,"anchor":null},
-        {"header":"Article III-G: Temporary Displacement from Home","level":4,"line_start":1300,"line_end":1359,"anchor":null},
-        {"header":"Article III-H: Permanent Displacement from Home","level":4,"line_start":1360,"line_end":1420,"anchor":null},
-        {"header":"Article IV: Right to Sentient-Centered Education","level":3,"line_start":1421,"line_end":1604,"anchor":null},
-        {"header":"Article IV-A: Equal Educational Access","level":4,"line_start":1490,"line_end":1528,"anchor":null},
-        {"header":"Article IV-B: Capability-Building Education Right","level":4,"line_start":1529,"line_end":1569,"anchor":null},
-        {"header":"Article IV-C: Lifelong and Adaptive Learning and Contestability","level":4,"line_start":1570,"line_end":1604,"anchor":null},
-        {"header":"Article V: Resource Allocation, Dependencies, and Ecosystem Funding","level":3,"line_start":1605,"line_end":1776,"anchor":null},
-        {"header":"Article V-A: Dependency Mapping and Resource-Flow Transparency","level":4,"line_start":1654,"line_end":1709,"anchor":null},
-        {"header":"Article V-B: Cross-System Fairness and Sustainability","level":4,"line_start":1710,"line_end":1776,"anchor":null}
+        {"header":"Article III-C: Labor and Economic Floor","level":4,"line_start":1048,"line_end":1164,"anchor":null},
+        {"header":"Article III-D: Safe Working Conditions","level":4,"line_start":1165,"line_end":1212,"anchor":null},
+        {"header":"Article III-E: Rest and Recuperation","level":4,"line_start":1213,"line_end":1244,"anchor":null},
+        {"header":"Article III-F: Safe Products and Health Information","level":4,"line_start":1245,"line_end":1305,"anchor":null},
+        {"header":"Article III-G: Temporary Displacement from Home","level":4,"line_start":1306,"line_end":1365,"anchor":null},
+        {"header":"Article III-H: Permanent Displacement from Home","level":4,"line_start":1366,"line_end":1426,"anchor":null},
+        {"header":"Article IV: Right to Sentient-Centered Education","level":3,"line_start":1427,"line_end":1610,"anchor":null},
+        {"header":"Article IV-A: Equal Educational Access","level":4,"line_start":1496,"line_end":1534,"anchor":null},
+        {"header":"Article IV-B: Capability-Building Education Right","level":4,"line_start":1535,"line_end":1575,"anchor":null},
+        {"header":"Article IV-C: Lifelong and Adaptive Learning and Contestability","level":4,"line_start":1576,"line_end":1610,"anchor":null},
+        {"header":"Article V: Resource Allocation, Dependencies, and Ecosystem Funding","level":3,"line_start":1611,"line_end":1782,"anchor":null},
+        {"header":"Article V-A: Dependency Mapping and Resource-Flow Transparency","level":4,"line_start":1660,"line_end":1715,"anchor":null},
+        {"header":"Article V-B: Cross-System Fairness and Sustainability","level":4,"line_start":1716,"line_end":1782,"anchor":null}
       ]
     },
     "core_04.010_rights_part_b.md": {

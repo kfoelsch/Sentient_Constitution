@@ -1124,6 +1124,12 @@ This Article sets out the labor and economic floor — fair compensation, collec
   - Founding a new enterprise or other institution, rather than organizing within an existing one, is covered by [**Article XIII-B** (*Institutional Formation and Business Creation*)](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation).
 - **Labor mobility:** Non-compete and no-poach agreements are prohibited in any form, scope, or duration. They may not be imposed in employment, operator, steward, platform, or comparable productive-activity arrangements. Wage-fixing, excessive non-solicitation, and other mobility-restricting terms that suppress fair bargaining or productive mobility remain non-compliant where they materially degrade this floor.
 
+**Who is an employee:**
+
+- **Worker status:** A sentient who works for another is an employee, with every right this Constitution gives employees, from the first day of work. A contract label or waiver does not change this status. The only exception is where the party receiving the work proves both of these:
+  - **Real control:** the sentient controls how, when, and at what price they work, and is free to refuse work without penalty. Control through software counts as control by the party using it; and
+  - **A trade of their own:** the sentient carries on that work as their own trade and is free to serve others.
+
 **Worker unions:**
 
 A [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) is a special type of Institution. Workers who organize without forming one keep every right under *Collective organization* above. These rules apply to worker unions in addition to that right:
