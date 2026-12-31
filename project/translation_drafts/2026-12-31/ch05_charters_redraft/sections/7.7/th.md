@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: e35f5465c7895be76f5684a39c4d699a9edc3d07ae0a34be9ffbc4e6fff27a66 -->
 <!-- source-title: 7.7 The Formation Check Statement -->
 <!-- source-anchor: #77-the-formation-check-statement -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 7.7 คำแถลงการตรวจสอบการจัดตั้ง
 
@@ -24,6 +24,6 @@
   - ในกรณีที่ฝ่ายที่มีกฎบัตรมีขนาดเล็กและยังไม่มีที่นั่งที่เป็นอิสระ คำแถลงเป็นคำประกาศรับรองพร้อมหลักฐานประกอบ และจะได้รับการยืนยันในการรับรองครั้งแรกของฝ่ายนั้น
   - การยังไม่ได้รับการยืนยันในช่วงนั้นไม่เป็นเหตุห้ามการจัดตั้งหรือดำเนินงานไม่ว่ากรณีใด
 - **คำแถลงเท็จ:**
-  - คำแถลงที่เป็นเท็จ หรือที่ปกปิดว่าใครควบคุมตำแหน่งที่อยู่ในขอบข่าย เป็นการปกปิดและหลักฐานฉ้อฉลสำหรับบันทึกการรับรองสถาบันและสำหรับสะพานเชื่อมไปสู่สถานะ ([บทย่อย 9-F §6 ความสัมพันธ์กับสถานะ](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing); [บทย่อย 8-F §6 ความสัมพันธ์กับสถานะ](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing))
+  - คำแถลงที่เป็นเท็จ หรือที่ปกปิดว่าใครควบคุมตำแหน่งที่อยู่ในขอบข่าย เป็นการปกปิดและหลักฐานฉ้อฉลสำหรับบันทึกการรับรองสถาบันและสำหรับกลไกเชื่อมโยงไปสู่สถานะ ([บทย่อย 9-F §6 ความสัมพันธ์กับสถานะ](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing); [บทย่อย 8-F §6 ความสัมพันธ์กับสถานะ](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing))
   - ในกรณีที่ผู้มีความรู้สึกได้ทำคำแถลงนั้น ลงนามในคำแถลง หรือทำให้มีการทำคำแถลงขึ้น โดยรู้ว่าเป็นเท็จ และความเท็จนั้นมีนัยสำคัญและยืนยันแล้ว ย่อมเป็นเหตุสำหรับการล็อกสถานะด้านอำนาจสถาบันต่อผู้มีความรู้สึกรายนั้นด้วย ([บทที่ 12 §4.5 การล็อกพิเศษ](core_12.000_violation_consequences.md#45-special-locks)) ไม่ว่าคำแถลงจะปกปิดการควบคุมหรือไม่ก็ตาม การล็อกนี้ผูกกับผู้มีความรู้สึกที่ทำหรือทำให้เกิดคำแถลง ไม่ใช่กับฝ่ายที่มีกฎบัตรหรือผู้ดำรงตำแหน่งที่ไม่ได้ทำเช่นนั้น
   - คำแถลงที่ผิดโดยผู้มีความรู้สึกไม่รู้ ไม่สนับสนุนเหตุเรื่องการแถลงเท็จโดยรู้ตัว แต่เป็นข้อบกพร่องที่ต้องแก้ไขตาม [§8 เมื่อผู้ดำรงตำแหน่งไม่ผ่านการตรวจสอบการจัดตั้ง](#8-when-a-holder-fails-the-formation-check)

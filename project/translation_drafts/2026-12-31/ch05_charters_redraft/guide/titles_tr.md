@@ -175,3 +175,24 @@ Adoption Framing and Scope of Authority | Benimseme Çerçevesi ve Yetki Kapsam�
 Binding Stakeholder Choice | Bağlayıcı Paydaş Tercihi
 Conflict integrity, anti-capture, and anti-corruption | Çıkar çatışmasında dürüstlük, ele geçirmeyi önleme ve yolsuzlukla mücadele
 System and Institutional Charter Contents, Review, and Formation Template | Sistem ve Kurum Tüzüğü İçerikleri, Gözden Geçirme ve Kuruluş Şablonu
+Assembly, Collective Organization, and Institutional Formation | Toplanma, Kolektif Örgütlenme ve Kurumsal Oluşum
+Audit, Transparency, and Independent Verification | Denetim, Şeffaflık ve Bağımsız Doğrulama
+Blockers to Clearing New Material Authority | Yeni Esaslı Yetkinin Onaylanmasını Engelleyen Durumlar
+Constitutional Tetrad | Anayasal Dörtlü
+Continuity | Süreklilik
+Extra Checks for Institutional Charters and Formation Checks | Kurum Tüzükleri ve Kuruluş Denetimleri İçin Ek Denetimler
+Flourishing | Gelişim
+Governance as Authorized Structure | Yetkilendirilmiş Yapı Olarak Yönetim
+Materiality | Esaslılık
+Non-Imposition and Consent in Association | Birliktelikte Dayatmama ve Rıza
+Participation | Katılım
+Proportional Comprehensibility Right | Orantılı Anlaşılabilirlik Hakkı
+Review cadence | Gözden geçirme sıklığı
+System and Institutional Charters | Sistem ve Kurum Tüzükleri
+The Standing Network | Statü Ağı
+Two Constitutional Aims | İki Anayasal Amaç
+Values and Principles | Değerler ve İlkeler
+What Counts as New Material Authority | Neler Yeni Esaslı Yetki Sayılır
+What Every Review Checks | Her Gözden Geçirme Neleri Denetler
+When a Review Runs | Gözden Geçirme Ne Zaman Yapılır
+Why Charters Exist | Tüzükler Neden Vardır

@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 73cc0037af30adac3923b405c64cd152eee0e4d11606f40f2bd949c5b99e4b9e -->
 <!-- source-title: 8.1 What a Failed Formation Check Does -->
 <!-- source-anchor: #81-what-a-failed-formation-check-does -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 8.1 ผลของการไม่ผ่านการตรวจสอบการจัดตั้ง
 

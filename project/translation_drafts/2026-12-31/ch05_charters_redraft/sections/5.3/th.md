@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 9288b208bacb67b9ec65c7b4472c6316b54fb231201463a4287e35cf69c9dcfd -->
 <!-- source-title: 5.3 What an Institutional Charter Adds -->
 <!-- source-anchor: #53-what-an-institutional-charter-adds -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 5.3 สิ่งที่กฎบัตรสถาบันเพิ่มเติม
 

@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 69cc1833b6abcee3a61e51ebd7f03de5f087b85186c816fb8f5accdb5c396ae6 -->
 <!-- source-title: 3.6 If a System Charter or Institutional Charter Is Missing -->
 <!-- source-anchor: #36-if-a-system-charter-or-institutional-charter-is-missing -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 3.6 หากไม่มีกฎบัตรระบบหรือกฎบัตรสถาบัน
 

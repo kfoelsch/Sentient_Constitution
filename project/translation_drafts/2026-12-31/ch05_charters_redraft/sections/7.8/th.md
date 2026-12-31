@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: b2d6fd21f1585f632048f68d00805ada4cc8460f040a92f6089c77c053a587f5 -->
 <!-- source-title: 7.8 Timing and Formation Re-Check -->
 <!-- source-anchor: #78-timing-and-formation-re-check -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 7.8 กำหนดเวลาและการตรวจสอบการจัดตั้งซ้ำ
 

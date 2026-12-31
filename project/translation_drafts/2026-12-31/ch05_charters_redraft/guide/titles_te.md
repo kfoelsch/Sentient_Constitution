@@ -175,3 +175,24 @@ Adoption Framing and Scope of Authority | స్వీకరణ విధాన�
 Binding Stakeholder Choice | హితధారుల కట్టుబడే ఎంపిక
 Conflict integrity, anti-capture, and anti-corruption | ప్రయోజన సంఘర్షణ సమగ్రత, స్వాధీన నిరోధం, అవినీతి నిరోధం
 System and Institutional Charter Contents, Review, and Formation Template | వ్యవస్థ, సంస్థాగత చార్టర్ల విషయాలు, సమీక్ష, ఏర్పాటు నమూనా
+Assembly, Collective Organization, and Institutional Formation | సమావేశం, సామూహిక సంఘటితం, సంస్థల ఏర్పాటు
+Audit, Transparency, and Independent Verification | తనిఖీ (ఆడిట్), పారదర్శకత, స్వతంత్ర ధృవీకరణ
+Blockers to Clearing New Material Authority | కొత్త గణనీయమైన అధికారానికి అనుమతిని అడ్డుకునే అంశాలు
+Constitutional Tetrad | రాజ్యాంగ చతుష్టయం
+Continuity | కొనసాగింపు
+Extra Checks for Institutional Charters and Formation Checks | సంస్థాగత చార్టర్లు, ఏర్పాటు తనిఖీలకు అదనపు తనిఖీలు
+Flourishing | సమున్నతి
+Governance as Authorized Structure | అధికారం పొందిన నిర్మాణంగా పాలన
+Materiality | గణనీయత
+Non-Imposition and Consent in Association | సహవాసంలో బలవంతం లేకపోవడం, సమ్మతి
+Participation | భాగస్వామ్యం
+Proportional Comprehensibility Right | అనుపాత గ్రాహ్యత హక్కు
+Review cadence | సమీక్ష కాలక్రమం
+System and Institutional Charters | వ్యవస్థ, సంస్థాగత చార్టర్లు
+The Standing Network | హోదా రికార్డుల నెట్‌వర్క్
+Two Constitutional Aims | రెండు రాజ్యాంగ లక్ష్యాలు
+Values and Principles | విలువలు, సూత్రాలు
+What Counts as New Material Authority | కొత్త గణనీయమైన అధికారంగా ఏది లెక్కించబడుతుంది
+What Every Review Checks | ప్రతి సమీక్ష ఏం తనిఖీ చేస్తుంది
+When a Review Runs | సమీక్ష ఎప్పుడు జరుగుతుంది
+Why Charters Exist | చార్టర్లు ఎందుకు ఉన్నాయి

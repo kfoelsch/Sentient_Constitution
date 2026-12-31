@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 482294d082f1318a26079418a7e35a10bde0e27c1f4ba3e8efb1cb4a0fd85efd -->
 <!-- source-title: 3.2 Which Classes Are Covered -->
 <!-- source-anchor: #32-which-classes-are-covered -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 3.2 ชั้นใดบ้างที่ครอบคลุม
 

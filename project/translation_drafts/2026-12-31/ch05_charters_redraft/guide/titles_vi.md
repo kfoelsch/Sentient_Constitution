@@ -175,3 +175,24 @@ Adoption Framing and Scope of Authority | Khuôn khổ Áp dụng và Phạm vi 
 Binding Stakeholder Choice | Lựa chọn Ràng buộc của Các bên Liên quan
 Conflict integrity, anti-capture, and anti-corruption | Liêm chính về xung đột lợi ích, chống thâu tóm và chống tham nhũng
 System and Institutional Charter Contents, Review, and Formation Template | Nội dung, Rà soát và Mẫu Thành lập của Hiến chương Hệ thống và Hiến chương Tổ chức
+Assembly, Collective Organization, and Institutional Formation | Hội họp, Tổ chức Tập thể và Hình thành Tổ chức
+Audit, Transparency, and Independent Verification | Kiểm toán, Minh bạch và Xác minh Độc lập
+Blockers to Clearing New Material Authority | Những Yếu tố Ngăn việc Thông qua Thẩm quyền Trọng yếu Mới
+Constitutional Tetrad | Bộ Tứ Hiến pháp
+Continuity | Liên tục
+Extra Checks for Institutional Charters and Formation Checks | Kiểm tra Bổ sung đối với Hiến chương Tổ chức và Kiểm tra Thành lập
+Flourishing | Hưng thịnh
+Governance as Authorized Structure | Quản trị với tư cách Cấu trúc được Trao quyền
+Materiality | Tính Trọng yếu
+Non-Imposition and Consent in Association | Không Áp đặt và Đồng thuận trong Liên kết
+Participation | Sự Tham gia
+Proportional Comprehensibility Right | Quyền được Hiểu theo Tỷ lệ Tương xứng
+Review cadence | Nhịp độ Rà soát
+System and Institutional Charters | Hiến chương Hệ thống và Hiến chương Tổ chức
+The Standing Network | Mạng lưới Địa vị
+Two Constitutional Aims | Hai Mục tiêu Hiến pháp
+Values and Principles | Giá trị và Nguyên tắc
+What Counts as New Material Authority | Điều gì được Tính là Thẩm quyền Trọng yếu Mới
+What Every Review Checks | Mọi Đợt Rà soát Kiểm tra những gì
+When a Review Runs | Khi nào Rà soát Diễn ra
+Why Charters Exist | Vì sao Có Hiến chương

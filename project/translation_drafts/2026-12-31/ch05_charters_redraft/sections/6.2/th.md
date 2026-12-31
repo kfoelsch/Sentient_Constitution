@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 40c2465df1ff05d17d19e1efbeeacf821e25ec784ddf74c6ad9fb5fbd08ab2fc -->
 <!-- source-title: 6.2 What Makes a Seat Placement Valid -->
 <!-- source-anchor: #62-what-makes-a-seat-placement-valid -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 6.2 อะไรทำให้การจัดวางที่นั่งใช้ได้
 

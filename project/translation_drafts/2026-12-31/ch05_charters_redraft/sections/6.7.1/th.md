@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 6258a0ca6dcd3788fe66b5b8dc1c7229cc80146e102a9f4cb0f013ecdb03ece6 -->
 <!-- source-title: 6.7.1 When a Gap Exists and How It Is Logged -->
 <!-- source-anchor: #671-when-a-gap-exists-and-how-it-is-logged -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 ##### 6.7.1 ช่องว่างเกิดขึ้นเมื่อใดและบันทึกอย่างไร
 

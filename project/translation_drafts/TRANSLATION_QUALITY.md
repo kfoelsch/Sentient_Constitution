@@ -6,7 +6,7 @@
 
 - **No language has one tool.** All 19 were done together, batch by batch. Quality follows the batch more than the language.
 - **The Google Translate text is out of the drafts.** Six languages had it in the charters chapter: Russian, Telugu, Thai, Turkish, Urdu, and Vietnamese. On 2026-12-31 all 59 affected sections were [redrafted](2026-12-31/ch05_charters_redraft/README.md). The published pages still show the old text, because publishing is paused.
-- **The charters chapter has new drafts in all 19 languages.** On 2026-12-31 Claude redrafted it with one key-term list. The grades below still describe the other December drafts, which are older and use mixed terms.
+- **The charters chapter is fully redrafted in all 19 languages.** On 2026-12-31 Claude redrafted all 68 sections with one key-term list. The grades below still describe the other December drafts, which are older and use mixed terms.
 - **The biggest problem in almost every language is key terms.** The word for "sentient" changes from section to section. In Hindi, Telugu, Thai, and Chinese it sometimes becomes "living thing" or "life", which would leave out AI.
 - **Nothing has been reviewed by a fluent reader.** Of the 855 published entries in the review manifest, none are reviewed and none match the current English.
 
@@ -52,7 +52,7 @@ Hindi §3 and Bengali §1 of the published charters chapter were also filled in 
 | November 26: Chapters 0–1 drafts | GPT-6 Codex | Recorded in the files | Not sampled |
 | December 15–27: current drafts of most chapters | Codex, probably | Inferred from the Codex working folders. The model version is not recorded | See the scorecard above |
 | December 31: all 68 sections of the charters chapter in the other 13 languages | Claude Sonnet | Recorded in the files. The exact model version was not reported | Good, by Claude's own reading |
-| December 31: 59 sections of the charters chapter in `ru`, `te`, `th`, `tr`, `ur`, `vi` | Claude Sonnet; Claude Haiku for `vi` | Recorded in the files. The exact model version was not reported | Good, by Claude's own reading |
+| December 31: all 68 sections of the charters chapter in `ru`, `te`, `th`, `tr`, `ur`, `vi` | Claude Sonnet; Claude Haiku for 59 of the `vi` sections | Recorded in the files. The exact model version was not reported | Good, by Claude's own reading |
 
 ### Share of the published text by batch
 
@@ -131,7 +131,7 @@ The rule is to use the lowest-cost model whose translations are good enough. Hai
 | Telugu | Sonnet | 0 | 9 | Haiku translated "offense" as "guilt" in the test |
 | Turkish | Sonnet | 1 | 9 | Haiku garbled two sentences in the test |
 | Urdu | Sonnet | 0 | 11 | Haiku got one rule wrong and made grammar errors in the test |
-| Thai | Sonnet | 11 with Haiku | 33 with Haiku | Haiku passed the test but failed on the full chapter, so Sonnet redrafted it. No separate pass has checked the Sonnet draft |
+| Thai | Sonnet | 11 with Haiku | 33 with Haiku | Haiku passed the test but failed on the full chapter, so Sonnet redrafted it. A later check of the Sonnet draft found 0 serious and 29 minor errors |
 | Vietnamese | Haiku, with a full Sonnet check | 5 | 32 | Reads well once the errors are fixed |
 
 All errors found were fixed. A full check costs about as much as a Sonnet draft, so Haiku saves little when every section must be checked.
@@ -196,3 +196,5 @@ Add a row for each change. Keep old rows.
 | 2026-12-31 | The other 13 | Tested Haiku and Sonnet on four charter sections and chose a model for each language. No draft in these languages changed | [Model test](2026-12-31/model_test/README.md) | — | No change | Claude Sonnet, names hidden; Claude Opus 5.6, serious errors |
 | 2026-12-31 | Telugu, Vietnamese | Corrected "holder" in charters §4.5, which said office-holder where the English means license-holder | Claude Opus 5.6 | Good | Good | Claude Opus 5.6 |
 | 2026-12-31 | The other 13 | Redrafted all 68 charter sections with one key-term list, replacing the December 25 drafts | Claude Sonnet | Fair to good | Good (first estimate) | Claude Sonnet, separate pass on every section; Claude Opus 5.6, passages with serious errors |
+| 2026-12-31 | Russian, Telugu, Thai, Turkish, Urdu, Vietnamese | Drafted the 9 charter sections still missing or in older wording, which completes the chapter in all 19 languages | Claude Sonnet | Fair or missing | Good (first estimate) | Claude Sonnet, separate pass: 0 serious, 4 minor outside Thai |
+| 2026-12-31 | Thai | Checked the whole charters chapter, which no separate pass had read | Claude Sonnet | Good | Good | Claude Sonnet: 0 serious, 29 minor, all fixed |

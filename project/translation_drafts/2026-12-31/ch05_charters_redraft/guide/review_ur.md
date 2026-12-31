@@ -9,3 +9,5 @@
 8.4 | minor | heading could be read as "not evidence, hold or lock"
 8.5 | minor | "shell" rendered differently from the rest of the chapter (two places)
 8.7 | minor | "receivership" rendered as government custody, adding a condition
+6.6 | minor | link label "حیثیت کا ریکارڈ" was not in the oblique case before "کی"; now "حیثیت کے ریکارڈ"
+6.7 | minor | "the same clock" was rendered literally as a timepiece (گھڑی); now "the same time periods"

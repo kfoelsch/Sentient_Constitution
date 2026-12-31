@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: db45116b7ccff7739f948f2a22e90f75003730b81b8a3be9bc24761fcf070c37 -->
 <!-- source-title: 6.3 How a System Charter or Institutional Charter Must Provide the Map -->
 <!-- source-anchor: #63-how-a-system-charter-or-institutional-charter-must-provide-the-map -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 6.3 กฎบัตรระบบหรือกฎบัตรสถาบันต้องจัดให้มีแผนผังอย่างไร
 

@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 4f110fc9804758d9ae0b8b1d3db2b3864d3332b061723d26dc2dcaea0ba43622 -->
 <!-- source-title: 8.4 When the Authenticity Check Fails -->
 <!-- source-anchor: #84-when-the-authenticity-check-fails -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 8.4 เมื่อการตรวจสอบความแท้จริงไม่ผ่าน
 
@@ -15,5 +15,5 @@
 - **แก้ไขอย่างไร:** ฝ่ายที่มีกฎบัตรแก้ไขข้อบกพร่องโดย:
   - ยุติการควบคุมที่ไม่ได้เปิดเผย;
   - เปลี่ยนรางวัล; หรือ
-  - เปิดเผยผลประโยชน์และให้ได้รับการเคลียร์
+  - เปิดเผยผลประโยชน์และให้ได้รับการพิจารณาให้ผ่าน
 - **การเปลี่ยนผู้ดำรงตำแหน่ง:** การเปลี่ยนผู้ดำรงตำแหน่งเป็นทางเลือกหนึ่งที่ฝ่ายที่มีกฎบัตรอาจเลือก และไม่มีกรณีใดที่ข้อวินิจฉัยว่ามีการละเมิดบังคับให้ต้องทำ: สิ่งใดที่มุ่งต่อผู้มีความรู้สึกที่ระบุชื่อต้องผ่านการระงับชั่วคราว หรือการล็อกบนข้อวินิจฉัยที่ยืนยันแล้ว

@@ -175,3 +175,24 @@ Adoption Framing and Scope of Authority | กรอบการรับรอ�
 Binding Stakeholder Choice | ทางเลือกที่มีผลผูกพันของผู้มีส่วนได้ส่วนเสีย
 Conflict integrity, anti-capture, and anti-corruption | ความสุจริตเรื่องผลประโยชน์ขัดกัน การป้องกันการยึดกุม และการต่อต้านการทุจริต
 System and Institutional Charter Contents, Review, and Formation Template | เนื้อหา การทบทวน และแม่แบบการจัดตั้งของกฎบัตรระบบและกฎบัตรสถาบัน
+Assembly, Collective Organization, and Institutional Formation | การชุมนุม การรวมกลุ่ม และการจัดตั้งสถาบัน
+Audit, Transparency, and Independent Verification | การตรวจสอบ ความโปร่งใส และการยืนยันโดยอิสระ
+Blockers to Clearing New Material Authority | เหตุขัดขวางการรับรองให้ใช้อำนาจใหม่ที่มีนัยสำคัญ
+Constitutional Tetrad | จตุรภาคทางรัฐธรรมนูญ
+Continuity | ความต่อเนื่อง
+Extra Checks for Institutional Charters and Formation Checks | การตรวจสอบเพิ่มเติมสำหรับกฎบัตรสถาบันและการตรวจสอบการจัดตั้ง
+Flourishing | ความเจริญงอกงาม
+Governance as Authorized Structure | การปกครองในฐานะโครงสร้างที่ได้รับการให้อำนาจ
+Materiality | ความมีนัยสำคัญ
+Non-Imposition and Consent in Association | การไม่บังคับยัดเยียดและความยินยอมในการรวมกลุ่ม
+Participation | การมีส่วนร่วม
+Proportional Comprehensibility Right | สิทธิในการทำความเข้าใจตามสัดส่วน
+Review cadence | รอบการทบทวน
+System and Institutional Charters | กฎบัตรระบบและกฎบัตรสถาบัน
+The Standing Network | เครือข่ายบันทึกสถานะ
+Two Constitutional Aims | สองเป้าประสงค์ทางรัฐธรรมนูญ
+Values and Principles | ค่านิยมและหลักการ
+What Counts as New Material Authority | อะไรนับเป็นอำนาจใหม่ที่มีนัยสำคัญ
+What Every Review Checks | สิ่งที่การทบทวนทุกครั้งตรวจสอบ
+When a Review Runs | การทบทวนเกิดขึ้นเมื่อใด
+Why Charters Exist | เหตุใดจึงมีกฎบัตร

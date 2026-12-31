@@ -175,3 +175,24 @@ Adoption Framing and Scope of Authority | Порядок принятия и п�
 Binding Stakeholder Choice | Обязывающий выбор заинтересованных сторон
 Conflict integrity, anti-capture, and anti-corruption | Защита от конфликта интересов, захвата и коррупции
 System and Institutional Charter Contents, Review, and Formation Template | Содержание, пересмотр и шаблон создания уставов систем и учреждений
+Assembly, Collective Organization, and Institutional Formation | Собрания, коллективная организация и формирование учреждений
+Audit, Transparency, and Independent Verification | Аудит, прозрачность и независимая проверка
+Blockers to Clearing New Material Authority | Препятствия для одобрения новых существенных полномочий
+Constitutional Tetrad | Конституционная тетрада
+Continuity | Непрерывность
+Extra Checks for Institutional Charters and Formation Checks | Дополнительные проверки для уставов учреждений и проверки при создании
+Flourishing | Процветание
+Governance as Authorized Structure | Управление как структура, наделенная полномочиями
+Materiality | Существенность
+Non-Imposition and Consent in Association | Ненавязывание и согласие в объединениях
+Participation | Участие
+Proportional Comprehensibility Right | Право на соразмерную понятность
+Review cadence | Периодичность пересмотра
+System and Institutional Charters | Уставы систем и учреждений
+The Standing Network | Сеть записей о статусе
+Two Constitutional Aims | Две конституционные цели
+Values and Principles | Ценности и принципы
+What Counts as New Material Authority | Что считается новыми существенными полномочиями
+What Every Review Checks | Что проверяет каждый пересмотр
+When a Review Runs | Когда проводится пересмотр
+Why Charters Exist | Зачем нужны уставы

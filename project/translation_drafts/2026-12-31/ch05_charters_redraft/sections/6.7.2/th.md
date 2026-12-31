@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: f4c6140f47a1598b6a478ad2d0a4fa61a1464901d0569dc8812cff2ae2bdb499 -->
 <!-- source-title: 6.7.2 While a Gap Is Open -->
 <!-- source-anchor: #672-while-a-gap-is-open -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 ##### 6.7.2 ระหว่างที่ช่องว่างยังไม่ได้แก้
 

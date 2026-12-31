@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: bb9fe050a94eab9c5f260f01b5041bc8b3fbf89799853b1bc779b19868b30de3 -->
 <!-- source-title: 3.5 When a System Charter or Institutional Charter Is Due -->
 <!-- source-anchor: #35-when-a-system-charter-or-institutional-charter-is-due -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 3.5 กฎบัตรระบบหรือกฎบัตรสถาบันถึงกำหนดเมื่อใด
 

@@ -1,6 +1,6 @@
 <!-- locale: id -->
 <!-- source-file-sha256: 47e37bcba9b846239888f7457311d86ae850169f089ab54968e71675b0a4c4dd -->
-<!-- canonical-section-sha256: 0f09c1347f2bfd6611afc83ebbaca850821cc2cdd1031a6e158f35097be75380 -->
+<!-- canonical-section-sha256: 61d3aee0ac6a4bb7b929cbbc4d06de003ced1364aa685f216761e93ec7cbc958 -->
 <!-- source-title: 7. Formation Check: Office-Holder Standing and Authenticity -->
 <!-- source-anchor: #7-formation-check-office-holder-standing-and-authenticity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 
 *Dengan bahasa sederhana: sebelum Pihak Berpiagam menjalankan kewenangan atas pihak lain, makhluk sadar yang memegang jabatan-jabatan kuncinya diperiksa dua kali. Apakah mereka memenuhi standar yang dipublikasikan untuk peran tersebut, tanpa kunci status yang menghalangi? Dan apakah mereka memegang jabatan itu atas nama mereka sendiri dan untuk tujuan yang dinyatakan Pihak Berpiagam, bukan sebagai kedok atau orang yang dipinjam namanya? Jawabannya diperoleh dari siapa yang mengarahkan mereka, untuk apa mereka dibayar, dan apa yang secara terverifikasi telah mereka katakan dan lakukan, tidak pernah dari apa yang mereka yakini. Ini adalah pemeriksaan pembentukan, bukan lisensi.*
 
-Bagian ini adalah **pemeriksaan pembentukan**. Bagian ini menerapkan tiga syarat penghalang yang dinyatakan dalam [§4 Hak untuk Membentuk, dan Lima Batasan Sempit](#4-the-right-to-form-and-five-narrow-limits): dua syarat yang melekat pada makhluk sadar yang disebut namanya berlaku untuk jabatan yang dicakup, dan yang ketiga berlaku bagi Pihak Berpiagam yang sendiri berada di bawah kunci. [Pasal XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Pembentukan Institusi dan Pendirian Usaha*) tidak dipersempit olehnya. Bagian ini berlaku bagi Pihak Berpiagam Kelas L atau lebih tinggi ([§3 Kapan Piagam Sistem dan Piagam Institusi Diwajibkan](#3-when-system-and-institutional-charters-are-required)).
+Bagian ini adalah **pemeriksaan pembentukan**. Bagian ini menerapkan tiga syarat penghalang yang dinyatakan dalam [§4 Hak untuk Membentuk, dan Lima Batasan Sempit](#4-the-right-to-form-and-five-narrow-limits): dua syarat yang melekat pada makhluk sadar yang disebut namanya berlaku untuk jabatan yang dicakup, dan yang ketiga berlaku bagi Pihak Berpiagam yang sendiri berada di bawah kunci. [Pasal XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Pembentukan Institusi dan Pendirian Usaha*) tidak dipersempit olehnya. Pemeriksaan pembentukan berlaku bagi Pihak Berpiagam Kelas L atau lebih tinggi ([§3 Kapan Piagam Sistem dan Piagam Institusi Diwajibkan](#3-when-system-and-institutional-charters-are-required)).

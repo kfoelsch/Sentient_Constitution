@@ -8,3 +8,4 @@
 7.7 | minor | "declaration" rendered "bildirim" (= notice/report); now "bildirge" as in 3.6
 8.1 | minor | "authority gate" rendered "yetki koşulu", dropping the gate term
 8.7 | minor | defined term "Irreversible Harm" inconsistent with 4.4 ("Geri Döndürülemez Zarar")
+6.6 | minor | "enter a Standing Record" used the ungrammatical "kayda girmesine"; now "kayda geçirmesine"

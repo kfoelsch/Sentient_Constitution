@@ -1,6 +1,6 @@
 <!-- locale: ja -->
 <!-- source-file-sha256: 47e37bcba9b846239888f7457311d86ae850169f089ab54968e71675b0a4c4dd -->
-<!-- canonical-section-sha256: 0f09c1347f2bfd6611afc83ebbaca850821cc2cdd1031a6e158f35097be75380 -->
+<!-- canonical-section-sha256: 61d3aee0ac6a4bb7b929cbbc4d06de003ced1364aa685f216761e93ec7cbc958 -->
 <!-- source-title: 7. Formation Check: Office-Holder Standing and Authenticity -->
 <!-- source-anchor: #7-formation-check-office-holder-standing-and-authenticity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 
 *平たく言えば、憲章を持つ当事者が他者に対して権限を行使する前に、その主要な役職を保持する感覚を有する存在は、二つの点で審査される。地位ロックに阻まれることなく、その役割について公表された基準を満たしているか。そして、他人の隠れ蓑や身代わりの名義人としてではなく、自分自身のものとして、かつ憲章を持つ当事者が掲げる目的のためにその役職を保持しているか。答えは、誰がその者に指示するか、何に対して報酬を受けるか、検証できる形で何を言い、何をしてきたかから導かれ、その者が何を信じているかからは決して導かれない。これは成立審査であって、免許ではない。*
 
-この節が**成立審査**である。[§4 設立する権利と五つの限定的な制約](#4-the-right-to-form-and-five-narrow-limits)に定める3つの関門を適用する。指名された感覚を有する存在に付く2つの関門は対象役職に適用され、3つ目は、それ自体がロックの下にある憲章を持つ当事者に適用される。[第XIII-B条](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)（*機関の設立と事業の創設*）は、この節によって狭められることはない。この節は、クラスL以上の憲章を持つ当事者に適用される（[§3 システム憲章と機関憲章が必要となる場合](#3-when-system-and-institutional-charters-are-required)）。
+この節が**成立審査**である。[§4 設立する権利と五つの限定的な制約](#4-the-right-to-form-and-five-narrow-limits)に定める3つの関門を適用する。指名された感覚を有する存在に付く2つの関門は対象役職に適用され、3つ目は、それ自体がロックの下にある憲章を持つ当事者に適用される。[第XIII-B条](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)（*機関の設立と事業の創設*）は、この節によって狭められることはない。成立審査は、クラスL以上の憲章を持つ当事者に適用される（[§3 システム憲章と機関憲章が必要となる場合](#3-when-system-and-institutional-charters-are-required)）。

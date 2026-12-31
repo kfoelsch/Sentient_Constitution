@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 6d11bb6fa8a4fa21bdab02ee9a042dc0bcd4da9bb786793488bb6249c8660abb -->
 <!-- source-title: 3. When System and Institutional Charters Are Required -->
 <!-- source-anchor: #3-when-system-and-institutional-charters-are-required -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 ### 3. เมื่อใดต้องมีกฎบัตรระบบและกฎบัตรสถาบัน
 

@@ -4,9 +4,9 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 99 · Complete 0 · Partial 62 · Recheck 15 · No tracked draft 22
-- Current complete draft units: 9103/53713 (16.9%; heading × language); partial 228, stale 13774, invalid 0, missing 30608, other/duplicate 0
-- Files with source or draft reconciliation flags: 70
+- Source files: 99 · Complete 1 · Partial 61 · Recheck 15 · No tracked draft 22
+- Current complete draft units: 9139/53713 (17.0%; heading × language); partial 228, stale 13756, invalid 0, missing 30590, other/duplicate 0
+- Files with source or draft reconciliation flags: 69
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
 
@@ -25,7 +25,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 2 | 0 | 6 | 133/4674 | 2 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 2 | 0 | 2 | 190/1520 | 0 |
 | 04 · Chapter Four: Foundational Rights | 16 | 0 | 12 | 2 | 2 | 1577/9709 | 10 |
-| 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 1256/1292 | 1 |
+| 05 · Chapter Five: System And Institutional Charters | 1 | 1 | 0 | 0 | 0 | 1292/1292 | 0 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 285/1444 | 2 |
 | 07 · Chapter Seven: Independent Offices And Forums | 2 | 0 | 0 | 1 | 1 | 0/1406 | 1 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 646/5206 | 2 |
@@ -60,13 +60,13 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | Korean (ko) | 481 | 12 | 724 | 1610 | 0 |
 | Marathi (mr) | 481 | 12 | 724 | 1610 | 0 |
 | Portuguese (pt) | 481 | 12 | 724 | 1610 | 0 |
-| Russian (ru) | 475 | 12 | 727 | 1613 | 0 |
+| Russian (ru) | 481 | 12 | 724 | 1610 | 0 |
 | Tamil (ta) | 481 | 12 | 724 | 1610 | 0 |
-| Telugu (te) | 475 | 12 | 727 | 1613 | 0 |
-| Thai (th) | 475 | 12 | 727 | 1613 | 0 |
-| Turkish (tr) | 475 | 12 | 727 | 1613 | 0 |
-| Urdu (ur) | 475 | 12 | 727 | 1613 | 0 |
-| Vietnamese (vi) | 475 | 12 | 727 | 1613 | 0 |
+| Telugu (te) | 481 | 12 | 724 | 1610 | 0 |
+| Thai (th) | 481 | 12 | 724 | 1610 | 0 |
+| Turkish (tr) | 481 | 12 | 724 | 1610 | 0 |
+| Urdu (ur) | 481 | 12 | 724 | 1610 | 0 |
+| Vietnamese (vi) | 481 | 12 | 724 | 1610 | 0 |
 | Chinese (zh) | 481 | 12 | 724 | 1610 | 0 |
 
 ## Published translations and review
@@ -150,7 +150,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](../../core_05.000_charters.md) | partial · pin changed | 1256/1292 | [coverage](2026-12-25/ch05_charters/coverage.json), [coverage](2026-12-31/ch05_charters_redraft/coverage.json) |
+| [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](../../core_05.000_charters.md) | complete | 1292/1292 | [coverage](2026-12-31/ch05_charters_redraft/coverage.json) |
 
 </details>
 

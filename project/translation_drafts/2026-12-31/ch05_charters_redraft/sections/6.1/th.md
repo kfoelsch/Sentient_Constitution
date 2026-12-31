@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: a9453d4a8f4cb693ba86907e78fad2b6087d4c9417232c47914f20141c53ec8c -->
 <!-- source-title: 6.1 What the Seats Are, and Why They Exist -->
 <!-- source-anchor: #61-what-the-seats-are-and-why-they-exist -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 6.1 ที่นั่งเหล่านี้คืออะไร และมีไว้ทำไม
 

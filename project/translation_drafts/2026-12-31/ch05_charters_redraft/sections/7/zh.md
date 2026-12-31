@@ -1,6 +1,6 @@
 <!-- locale: zh -->
 <!-- source-file-sha256: 47e37bcba9b846239888f7457311d86ae850169f089ab54968e71675b0a4c4dd -->
-<!-- canonical-section-sha256: 0f09c1347f2bfd6611afc83ebbaca850821cc2cdd1031a6e158f35097be75380 -->
+<!-- canonical-section-sha256: 61d3aee0ac6a4bb7b929cbbc4d06de003ced1364aa685f216761e93ec7cbc958 -->
 <!-- source-title: 7. Formation Check: Office-Holder Standing and Authenticity -->
 <!-- source-anchor: #7-formation-check-office-holder-standing-and-authenticity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 
 *通俗地说：在持章程方对他人行使权限之前，担任其关键职位的有感知者要接受两项核查。他们是否达到该角色已公布的标准，且没有任何地位锁定挡路？他们是否凭自身资格、为持章程方所述的宗旨担任该职位，而不是充当他人的掩护或代持人？答案取决于谁在指挥他们、他们因什么获得报酬，以及经核实他们说过和做过什么，绝不取决于他们相信什么。这是一项成立审查，而不是许可证。*
 
-本节即**成立审查**。它适用[§4 组建权及五项有限限定](#4-the-right-to-form-and-five-narrow-limits)所述的三道关卡：其中附着于具名有感知者的两道适用于所涵盖的职位，第三道适用于本身处于锁定之下的持章程方。它并不限缩[第XIII-B条](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)（*机构组建与企业创设*）。它适用于L类或更高类别的持章程方（[§3 何时需要系统章程与机构章程](#3-when-system-and-institutional-charters-are-required)）。
+本节即**成立审查**。它适用[§4 组建权及五项有限限定](#4-the-right-to-form-and-five-narrow-limits)所述的三道关卡：其中附着于具名有感知者的两道适用于所涵盖的职位，第三道适用于本身处于锁定之下的持章程方。它并不限缩[第XIII-B条](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)（*机构组建与企业创设*）。成立审查适用于L类或更高类别的持章程方（[§3 何时需要系统章程与机构章程](#3-when-system-and-institutional-charters-are-required)）。

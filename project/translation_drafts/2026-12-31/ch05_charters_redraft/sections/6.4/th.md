@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 9eb3f90cf22f718ed04642e17d8b7ddd812e271584c549e9f0b0bbbb8b4b3fd2 -->
 <!-- source-title: 6.4 Which System Charter or Institutional Charter Holds Which Map -->
 <!-- source-anchor: #64-which-system-charter-or-institutional-charter-holds-which-map -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 6.4 กฎบัตรระบบหรือกฎบัตรสถาบันฉบับใดเก็บแผนผังใด
 

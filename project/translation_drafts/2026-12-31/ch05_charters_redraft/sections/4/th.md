@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 4bd17925cb9b6bb9889b56ac4c9ff46f7356b1f06e69eea1c824cf8154b8871c -->
 <!-- source-title: 4. The Right to Form, and Five Narrow Limits -->
 <!-- source-anchor: #4-the-right-to-form-and-five-narrow-limits -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 ### 4. สิทธิในการจัดตั้ง และข้อจำกัดแคบ ๆ ห้าข้อ
 

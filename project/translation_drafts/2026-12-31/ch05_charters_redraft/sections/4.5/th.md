@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 1a734863363c118d4d4b6537d53e163f106254569009e0d08b3e95c6aa840b3a -->
 <!-- source-title: 4.5 Fourth Limit: A Practice License or Clearance -->
 <!-- source-anchor: #45-fourth-limit-a-practice-license-or-clearance -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 4.5 ข้อจำกัดที่สี่: ใบอนุญาตประกอบการหรือการอนุญาต
 

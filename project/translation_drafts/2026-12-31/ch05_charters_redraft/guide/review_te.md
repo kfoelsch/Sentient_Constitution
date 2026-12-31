@@ -7,3 +7,4 @@
 6.1 | minor | ungrammatical సవాలును ... తీర్పు చెప్పకుండా for "judge the challenge"
 9.5 | minor | "remediation" rendered as పరిహారం (compensation); now దిద్దుబాటు
 9.4 | minor | "portfolio rationale" inconsistent with 5.3; now uses the same wording
+6.7 | minor | "the same clock" was rendered literally as a timepiece (గడియారం); now "the same time limits"

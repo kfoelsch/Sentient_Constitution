@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
-<!-- canonical-section-sha256: 0f09c1347f2bfd6611afc83ebbaca850821cc2cdd1031a6e158f35097be75380 -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
+<!-- canonical-section-sha256: 61d3aee0ac6a4bb7b929cbbc4d06de003ced1364aa685f216761e93ec7cbc958 -->
 <!-- source-title: 7. Formation Check: Office-Holder Standing and Authenticity -->
 <!-- source-anchor: #7-formation-check-office-holder-standing-and-authenticity -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 ### 7. การตรวจสอบการจัดตั้ง: สถานะและความแท้จริงของผู้ดำรงตำแหน่ง
 
@@ -58,4 +58,4 @@
 
 *พูดง่าย ๆ: ก่อนที่ฝ่ายที่มีกฎบัตรจะใช้อำนาจเหนือผู้อื่น ผู้มีความรู้สึกซึ่งดำรงตำแหน่งสำคัญของฝ่ายนั้นจะถูกตรวจสอบสองเรื่อง พวกเขาได้มาตรฐานที่เผยแพร่ไว้สำหรับบทบาทนั้น โดยไม่มีการล็อกสถานะขวางอยู่หรือไม่ และพวกเขาดำรงตำแหน่งในสิทธิของตนเองและเพื่อวัตถุประสงค์ที่ฝ่ายที่มีกฎบัตรระบุไว้ โดยไม่เป็นฉากบังหน้าหรือตัวแทนอำพรางหรือไม่ คำตอบมาจากว่าใครสั่งการพวกเขา พวกเขาได้รับค่าตอบแทนให้ทำสิ่งใด และพวกเขาได้พูดและทำอะไรที่ยืนยันได้ ไม่ใช่มาจากสิ่งที่พวกเขาเชื่อ นี่คือการตรวจสอบการจัดตั้ง ไม่ใช่ใบอนุญาต*
 
-หัวข้อนี้คือ **การตรวจสอบการจัดตั้ง** ซึ่งนำด่านสามด่านที่ระบุใน [§4 สิทธิในการจัดตั้ง และข้อจำกัดแคบ ๆ ห้าข้อ](#4-the-right-to-form-and-five-narrow-limits) มาใช้: สองด่านที่ผูกกับผู้มีความรู้สึกที่ระบุชื่อใช้กับตำแหน่งที่อยู่ในขอบข่าย และด่านที่สามใช้กับฝ่ายที่มีกฎบัตรซึ่งถูกล็อกเสียเอง การตรวจสอบนี้ไม่ได้จำกัด [มาตรา XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*การจัดตั้งสถาบันและการก่อตั้งธุรกิจ*) ให้แคบลง และใช้กับฝ่ายที่มีกฎบัตรชั้น L ขึ้นไป ([§3 เมื่อใดต้องมีกฎบัตรระบบและกฎบัตรสถาบัน](#3-when-system-and-institutional-charters-are-required))
+หัวข้อนี้คือ **การตรวจสอบการจัดตั้ง** ซึ่งนำด่านสามด่านที่ระบุใน [§4 สิทธิในการจัดตั้ง และข้อจำกัดแคบ ๆ ห้าข้อ](#4-the-right-to-form-and-five-narrow-limits) มาใช้: สองด่านที่ผูกกับผู้มีความรู้สึกที่ระบุชื่อใช้กับตำแหน่งที่อยู่ในขอบข่าย และด่านที่สามใช้กับฝ่ายที่มีกฎบัตรซึ่งถูกล็อกเสียเอง การตรวจสอบนี้ไม่ได้จำกัด [มาตรา XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*การจัดตั้งสถาบันและการก่อตั้งธุรกิจ*) ให้แคบลง การตรวจสอบการจัดตั้งใช้กับฝ่ายที่มีกฎบัตรชั้น L ขึ้นไป ([§3 เมื่อใดต้องมีกฎบัตรระบบและกฎบัตรสถาบัน](#3-when-system-and-institutional-charters-are-required))

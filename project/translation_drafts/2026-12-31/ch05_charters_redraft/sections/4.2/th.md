@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 04dc55be31739fa269b2c564b3452b9e63d0341d7b4a36e3169a4c38fd9a4061 -->
 <!-- source-title: 4.2 First Limit: An Outstanding Lock on a Sentient -->
 <!-- source-anchor: #42-first-limit-an-outstanding-lock-on-a-sentient -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 4.2 ข้อจำกัดแรก: การล็อกที่ยังค้างอยู่ต่อผู้มีความรู้สึก
 

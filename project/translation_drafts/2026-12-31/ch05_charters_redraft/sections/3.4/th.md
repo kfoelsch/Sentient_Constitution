@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 28e7cf97b6533e3b70f0abe640179d1d8b404bdf0fa309ae2265cd32f9dbc375 -->
 <!-- source-title: 3.4 Class P: Optional Charters, and When They Become Required -->
 <!-- source-anchor: #34-class-p-optional-charters-and-when-they-become-required -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 3.4 ชั้น P: กฎบัตรที่เลือกมีได้ และเมื่อใดจึงกลายเป็นข้อบังคับ
 

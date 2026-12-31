@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
-<!-- canonical-section-sha256: 0f09c1347f2bfd6611afc83ebbaca850821cc2cdd1031a6e158f35097be75380 -->
+<!-- canonical-section-sha256: 61d3aee0ac6a4bb7b929cbbc4d06de003ced1364aa685f216761e93ec7cbc958 -->
 <!-- source-title: 7. Formation Check: Office-Holder Standing and Authenticity -->
 <!-- source-anchor: #7-formation-check-office-holder-standing-and-authenticity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 
 *Yalın dille: bir Tüzüklü Taraf başkaları üzerinde yetki kullanmadan önce, onun kilit görevlerinde bulunan duyarlı varlıklar iki kez denetlenir. Araya giren bir statü kilidi olmaksızın rol için yayımlanmış standardı karşılıyorlar mı? Ve görevi bir paravan veya paravan kişi olarak değil, kendi adlarına ve Tüzüklü Tarafın beyan ettiği amaç için mi yürütüyorlar? Yanıt, onları kimin yönlendirdiğinden, ne için ödeme aldıklarından ve doğrulanabilir biçimde ne söyleyip ne yaptıklarından çıkar; neye inandıklarından asla çıkmaz. Bu bir kuruluş denetimidir, bir lisans değildir.*
 
-Bu kısım **kuruluş denetimidir**. [§4 Kurulma Hakkı ve Beş Dar Sınır](#4-the-right-to-form-and-five-narrow-limits) içinde belirtilen üç engelleyici koşulu uygular: adı belirtilen bir duyarlı varlığa bağlanan ikisi kapsamdaki görevlere, üçüncüsü ise kendisi bir kilit altında olan bir Tüzüklü Tarafa uygulanır. [Madde XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Kurum Oluşturma ve İşletme Kurma*) bununla daraltılmaz. Bu kısım, L Sınıfı veya daha yüksek sınıftaki bir Tüzüklü Tarafa uygulanır ([§3 Sistem ve Kurum Tüzükleri Ne Zaman Gereklidir](#3-when-system-and-institutional-charters-are-required)).
+Bu kısım **kuruluş denetimidir**. [§4 Kurulma Hakkı ve Beş Dar Sınır](#4-the-right-to-form-and-five-narrow-limits) içinde belirtilen üç engelleyici koşulu uygular: adı belirtilen bir duyarlı varlığa bağlanan ikisi kapsamdaki görevlere, üçüncüsü ise kendisi bir kilit altında olan bir Tüzüklü Tarafa uygulanır. [Madde XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Kurum Oluşturma ve İşletme Kurma*) bununla daraltılmaz. Kuruluş denetimi, L Sınıfı veya daha yüksek sınıftaki bir Tüzüklü Tarafa uygulanır ([§3 Sistem ve Kurum Tüzükleri Ne Zaman Gereklidir](#3-when-system-and-institutional-charters-are-required)).

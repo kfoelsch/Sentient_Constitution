@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 43b48678a28c0d6e1643514f71043302230115ab050f88ba926167b5f9810a9b -->
 <!-- source-title: 9.2 No Quiet Widening of Scope -->
 <!-- source-anchor: #92-no-quiet-widening-of-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 9.2 ห้ามขยายขอบเขตอย่างเงียบ ๆ
 

@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: 47e37bcba9b846239888f7457311d86ae850169f089ab54968e71675b0a4c4dd -->
-<!-- canonical-section-sha256: 0f09c1347f2bfd6611afc83ebbaca850821cc2cdd1031a6e158f35097be75380 -->
+<!-- canonical-section-sha256: 61d3aee0ac6a4bb7b929cbbc4d06de003ced1364aa685f216761e93ec7cbc958 -->
 <!-- source-title: 7. Formation Check: Office-Holder Standing and Authenticity -->
 <!-- source-anchor: #7-formation-check-office-holder-standing-and-authenticity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 
 *쉽게 말해, 헌장 보유 당사자가 다른 이들에게 권한을 행사하기 전에 그 핵심 직책을 보유하는 지각 있는 존재들은 두 가지 확인을 거친다. 지위 잠금에 걸림 없이, 그 역할의 공표된 기준을 충족하는가? 그리고 누군가를 대신하는 방패막이나 차명인이 아니라, 자기 자신의 권리로, 헌장 보유 당사자가 명시한 목적을 위해 직책을 보유하는가? 답은 누가 그들에게 지시하는지, 무엇의 대가로 보수를 받는지, 검증 가능한 방식으로 무엇을 말하고 행했는지에서 나오며, 그들이 무엇을 믿는지에서는 결코 나오지 않는다. 이는 성립 심사이지 면허가 아니다.*
 
-이 절은 **성립 심사**를 정한다. 이 심사는 [§4 설립할 권리와 다섯 가지 좁은 제한](#4-the-right-to-form-and-five-narrow-limits)에 명시된 세 가지 관문을 적용한다. 지명된 지각 있는 존재에게 붙는 두 가지 관문은 적용 대상 직책에 적용되고, 세 번째 관문은 그 자체가 잠금 상태에 있는 헌장 보유 당사자에게 적용된다. [제XIII-B조](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*기관 설립과 사업 창설*)는 이 절에 의해 좁아지지 않는다. 이 절은 L등급 이상의 헌장 보유 당사자에게 적용된다([§3 시스템 헌장과 기관 헌장이 필요한 때](#3-when-system-and-institutional-charters-are-required)).
+이 절은 **성립 심사**를 정한다. 이 심사는 [§4 설립할 권리와 다섯 가지 좁은 제한](#4-the-right-to-form-and-five-narrow-limits)에 명시된 세 가지 관문을 적용한다. 지명된 지각 있는 존재에게 붙는 두 가지 관문은 적용 대상 직책에 적용되고, 세 번째 관문은 그 자체가 잠금 상태에 있는 헌장 보유 당사자에게 적용된다. [제XIII-B조](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*기관 설립과 사업 창설*)는 이 절에 의해 좁아지지 않는다. 성립 심사는 L등급 이상의 헌장 보유 당사자에게 적용된다([§3 시스템 헌장과 기관 헌장이 필요한 때](#3-when-system-and-institutional-charters-are-required)).

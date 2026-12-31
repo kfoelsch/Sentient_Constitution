@@ -175,3 +175,24 @@ Adoption Framing and Scope of Authority | اپنانے کا ڈھانچہ اور 
 Binding Stakeholder Choice | متعلقہ فریقوں کا لازمی انتخاب
 Conflict integrity, anti-capture, and anti-corruption | مفادات کے ٹکراؤ میں دیانت داری، قبضے کی روک تھام اور بدعنوانی کی روک تھام
 System and Institutional Charter Contents, Review, and Formation Template | نظام اور ادارہ جاتی چارٹر کا مواد، جائزہ اور تشکیل کا سانچہ
+Assembly, Collective Organization, and Institutional Formation | اجتماع، اجتماعی تنظیم اور اداروں کی تشکیل
+Audit, Transparency, and Independent Verification | آڈٹ، شفافیت اور آزاد توثیق
+Blockers to Clearing New Material Authority | نئے اہم اختیار کی منظوری میں حائل موانع
+Constitutional Tetrad | آئینی چہارگانہ
+Continuity | تسلسل
+Extra Checks for Institutional Charters and Formation Checks | ادارہ جاتی چارٹروں اور تشکیل کی جانچوں کے لیے اضافی جانچیں
+Flourishing | شگفتگی
+Governance as Authorized Structure | مجاز ڈھانچے کے طور پر حکمرانی
+Materiality | اہمیت
+Non-Imposition and Consent in Association | وابستگی میں عدمِ مسلط کاری اور رضامندی
+Participation | شرکت
+Proportional Comprehensibility Right | متناسب قابلِ فہمی کا حق
+Review cadence | جائزے کا وقفہ
+System and Institutional Charters | نظام اور ادارہ جاتی چارٹر
+The Standing Network | حیثیت کے ریکارڈ کا نیٹ ورک
+Two Constitutional Aims | دو آئینی مقاصد
+Values and Principles | اقدار اور اصول
+What Counts as New Material Authority | نیا اہم اختیار کسے شمار کیا جاتا ہے
+What Every Review Checks | ہر جائزہ کیا جانچتا ہے
+When a Review Runs | جائزہ کب ہوتا ہے
+Why Charters Exist | چارٹر کیوں ہوتے ہیں

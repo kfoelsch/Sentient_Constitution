@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: b13f4603d164200239969ed9f5b68c75158a9307117615136030e7a16fd3f713 -->
 <!-- source-title: 8.3 When the Facts May Support an Interim Hold -->
 <!-- source-anchor: #83-when-the-facts-may-support-an-interim-hold -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 8.3 เมื่อข้อเท็จจริงอาจสนับสนุนการระงับชั่วคราว
 

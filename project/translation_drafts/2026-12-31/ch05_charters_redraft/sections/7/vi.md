@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
-<!-- canonical-section-sha256: 0f09c1347f2bfd6611afc83ebbaca850821cc2cdd1031a6e158f35097be75380 -->
+<!-- canonical-section-sha256: 61d3aee0ac6a4bb7b929cbbc4d06de003ced1364aa685f216761e93ec7cbc958 -->
 <!-- source-title: 7. Formation Check: Office-Holder Standing and Authenticity -->
 <!-- source-anchor: #7-formation-check-office-holder-standing-and-authenticity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 
 *Nói đơn giản: trước khi một Bên có Hiến chương thực thi quyền lực đối với người khác, các thực thể có tri giác giữ những chức vụ chủ chốt của bên đó được kiểm tra hai lần. Họ có đáp ứng tiêu chuẩn đã công bố cho vai trò đó, không có khóa địa vị nào cản trở không? Và họ có giữ chức vụ bằng quyền của chính mình, vì mục đích đã nêu của Bên có Hiến chương, chứ không phải làm bình phong hay người đứng tên hộ không? Câu trả lời đến từ việc ai chỉ đạo họ, họ được trả công cho điều gì, và họ đã nói và làm gì mà có thể xác minh được, chứ không bao giờ đến từ việc họ tin gì. Đây là kiểm tra thành lập chứ không phải giấy phép.*
 
-Mục này là **kiểm tra thành lập**. Nó áp dụng ba điều kiện chặn nêu trong [§4 Quyền Thành lập, và Năm Giới hạn Hẹp](#4-the-right-to-form-and-five-narrow-limits): hai điều kiện gắn với một thực thể có tri giác được nêu tên áp dụng cho các chức vụ thuộc phạm vi, và điều kiện thứ ba áp dụng cho một Bên có Hiến chương đang tự bị khóa. [Điều XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Hình thành Tổ chức và Thành lập Doanh nghiệp*) không bị thu hẹp bởi mục này. Điều này áp dụng cho một Bên có Hiến chương hạng L trở lên ([§3 Khi nào Bắt buộc có Hiến chương Hệ thống và Hiến chương Tổ chức](#3-when-system-and-institutional-charters-are-required)).
+Mục này là **kiểm tra thành lập**. Nó áp dụng ba điều kiện chặn nêu trong [§4 Quyền Thành lập, và Năm Giới hạn Hẹp](#4-the-right-to-form-and-five-narrow-limits): hai điều kiện gắn với một thực thể có tri giác được nêu tên áp dụng cho các chức vụ thuộc phạm vi, và điều kiện thứ ba áp dụng cho một Bên có Hiến chương đang tự bị khóa. [Điều XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Hình thành Tổ chức và Thành lập Doanh nghiệp*) không bị thu hẹp bởi mục này. Kiểm tra thành lập áp dụng cho một Bên có Hiến chương hạng L trở lên ([§3 Khi nào Bắt buộc có Hiến chương Hệ thống và Hiến chương Tổ chức](#3-when-system-and-institutional-charters-are-required)).

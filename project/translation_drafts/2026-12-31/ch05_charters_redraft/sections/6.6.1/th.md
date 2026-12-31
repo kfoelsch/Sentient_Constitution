@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 3a3af24696920420e7b7efc302997d629d1d67311c649cc51cfac07c22e3ad3d -->
 <!-- source-title: 6.6.1 Operator Standing Records -->
 <!-- source-anchor: #661-operator-standing-records -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 ##### 6.6.1 บันทึกสถานะของผู้ดำเนินการ
 

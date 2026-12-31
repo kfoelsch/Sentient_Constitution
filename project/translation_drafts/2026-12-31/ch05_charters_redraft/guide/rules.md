@@ -22,7 +22,7 @@ Two traps found in later testing:
 
 1. Each link target was replaced by a token before translating and put back by a script afterward.
 2. A script compared line counts, tokens, codes, bold marks, and key terms with the English.
-3. A separate pass compared each section with the English and fixed errors. The `review_<lang>.md` files list the fixes. Thai was drafted a second time instead, and that draft was reread by the same tool.
+3. A separate pass compared each section with the English and fixed errors. The `review_<lang>.md` files list the fixes. Thai was drafted a second time, and that second draft was checked in the same way.
 4. In the 13 languages drafted last, Claude Opus 5.6 also compared the passages where any checker had found a serious error across all 13.
 
 No fluent person has reviewed any of it.

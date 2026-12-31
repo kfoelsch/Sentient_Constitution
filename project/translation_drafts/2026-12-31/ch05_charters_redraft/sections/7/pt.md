@@ -1,6 +1,6 @@
 <!-- locale: pt -->
 <!-- source-file-sha256: 47e37bcba9b846239888f7457311d86ae850169f089ab54968e71675b0a4c4dd -->
-<!-- canonical-section-sha256: 0f09c1347f2bfd6611afc83ebbaca850821cc2cdd1031a6e158f35097be75380 -->
+<!-- canonical-section-sha256: 61d3aee0ac6a4bb7b929cbbc4d06de003ced1364aa685f216761e93ec7cbc958 -->
 <!-- source-title: 7. Formation Check: Office-Holder Standing and Authenticity -->
 <!-- source-anchor: #7-formation-check-office-holder-standing-and-authenticity -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -58,4 +58,4 @@
 
 *Em termos simples: antes que uma Parte com Carta exerça autoridade sobre outros, os seres sencientes que ocupam seus cargos principais são verificados duas vezes. Eles atendem ao padrão publicado para a função, sem nenhuma trava de status no caminho? E ocupam o cargo em nome próprio e para a finalidade declarada da Parte com Carta, e não como fachada ou testa de ferro? A resposta vem de quem lhes dá ordens, daquilo pelo qual são pagos e do que comprovadamente disseram e fizeram, nunca daquilo em que acreditam. Esta é uma verificação de criação, e não uma licença.*
 
-Esta seção é a **verificação de criação**. Ela aplica as três barreiras enunciadas em [§4 O direito de se constituir e cinco limites restritos](#4-the-right-to-form-and-five-narrow-limits): as duas que recaem sobre um ser senciente identificado aplicam-se aos cargos abrangidos, e a terceira aplica-se a uma Parte com Carta que esteja, ela própria, sob uma trava. O [Artigo XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Formação de instituições e criação de empresas*) não é restringido por ela. Ela se aplica a uma Parte com Carta de Classe L ou superior ([§3 Quando as Cartas de Sistema e Institucionais são exigidas](#3-when-system-and-institutional-charters-are-required)).
+Esta seção é a **verificação de criação**. Ela aplica as três barreiras enunciadas em [§4 O direito de se constituir e cinco limites restritos](#4-the-right-to-form-and-five-narrow-limits): as duas que recaem sobre um ser senciente identificado aplicam-se aos cargos abrangidos, e a terceira aplica-se a uma Parte com Carta que esteja, ela própria, sob uma trava. O [Artigo XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Formação de instituições e criação de empresas*) não é restringido por ela. A verificação de criação se aplica a uma Parte com Carta de Classe L ou superior ([§3 Quando as Cartas de Sistema e Institucionais são exigidas](#3-when-system-and-institutional-charters-are-required)).

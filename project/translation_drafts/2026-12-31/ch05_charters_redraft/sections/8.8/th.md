@@ -1,10 +1,10 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
+<!-- source-file-sha256: 9ff9100f31efb88f70bd180d70fd308643a44f922e39b3554b2a0025d77aa34b -->
 <!-- canonical-section-sha256: 538191e3d2069c59169042dc64c346e45c51afa94bada1f13a8ee7af00e6be07 -->
 <!-- source-title: 8.8 Fairness to the Holder -->
 <!-- source-anchor: #88-fairness-to-the-holder -->
 <!-- translation-status: AI-assisted, unreviewed -->
-<!-- translation-tool: Claude Sonnet, 2026-12-31; reread against the English by the same tool -->
+<!-- translation-tool: Claude Sonnet, 2026-12-31; checked against the English by a separate Claude Sonnet pass -->
 
 #### 8.8 ความเป็นธรรมต่อผู้ดำรงตำแหน่ง
 
