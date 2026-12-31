@@ -508,12 +508,20 @@ The office coordinates purchases and shares performance records with other insti
 <a id="71-purchasing-and-supply"></a>
 #### 7.1 Purchasing and Supply
 
-The office runs bidding and supplies records for public purchases.
+*In plain terms: the office does the same few jobs for every public buyer. Some offices rely on it most.*
 
-- **The Public Infrastructure Office and Public Ecology Office:** runs open bidding, tracks contractor cost-and-quality history, and supplies standard incentive templates for projects funded by the [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office) and the [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office).
-- **The Public Housing Office:** runs the bidding for homes and home-hazard treatment arranged by the [Public Housing Office](subcore_07.living_housing.md#public-housing-office), sets up its standing contracts, and records how well each contractor performed.
-- **The Public Essentials Supply Office:** runs the bidding, standing contracts, and advance purchase commitments with which [Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office) secures food, utilities, treatment places, and school places.
-- **The Defense Readiness Office:** gives the [Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office) the bidding and contractor records it needs to check major defense purchases.
+The office does the same work for each public buyer, and these offices use it most:
+
+- **What the office does:**
+  - **Bidding:** runs open bidding, including for advance purchase commitments.
+  - **Standing contracts:** sets them up under [§4.1 Standing Contracts](#41-standing-contracts).
+  - **Contractor history:** tracks each contractor's cost, quality, and performance, and shares it.
+  - **Incentive templates:** supplies the standard templates of [§6.1 Incentives, Safety, and Change Orders](#61-incentives-safety-and-change-orders).
+- **The offices it serves:**
+  - **[Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office) and [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office):** for the projects they fund.
+  - **[Public Housing Office](subcore_07.living_housing.md#public-housing-office):** for homes and home-hazard treatment.
+  - **[Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office):** for food, utilities, treatment places, and school places.
+  - **[Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office):** only for the bidding and contractor records it needs to check major defense purchases.
 
 <a id="72-disclosure-audit-incentives-and-standards"></a>
 #### 7.2 Disclosure, Audit, Incentives, and Standards
