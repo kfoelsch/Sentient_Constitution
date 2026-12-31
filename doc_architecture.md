@@ -1777,11 +1777,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3167:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3167_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3167_ARCHIVED_2026-12-31.md) (base commit `644f8b3c8`). Entries retain their original wording.
-
-**Three thousand one hundred and sixty-eighth move (Give crews and pool draws their own section in Subcore 19-D, custodian, asked in session, 2026-12-30; reorganization, changes no rule).** Section 10 had become the longest in the file and covered two subjects. It is now Pools of Drawers and Observers: the pools, how they are filled, the membership draw, the oath and conflicts, and pay and protection. The new §11 Crews and Pool Draws opens with the draws in order, then sets out the crews, the three pool draws, the standby groups, how a crew is picked, and when the names are opened. Public Draws, The Draws at Each Sitting, and After the Draw are now §§12, 13, and 14.
-
-Links in this file and in the other files that point to the renumbered sections are repointed. Signed files change only in those links, so they keep their sign-off.
+**Historical moves 3136–3168:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3168_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3168_ARCHIVED_2026-12-31.md) (base commit `bcf1382d`). Entries retain their original wording.
 
 **Three thousand one hundred and sixty-ninth move (Show every kind of seat in the candidate draw example, custodian, asked in session, 2026-12-30; clarification).** The example in Subcore 19-D §11.1 filled one unnamed seat. At the custodian's request, one sitting now fills a regional assembly seat, two national assembly seats, and an office seat, and the example says where the candidates for each come from. Sections 9.1.1 and 13.4 and the table in §11.1 name the same kinds of seat. No rule changes.
 
@@ -1927,5 +1923,7 @@ The ledger's safety entry in §5.1 now also shows serious incidents, dangers rem
 - **Honest mistakes:** a good-faith stop is neither (added in drafting, so that the rule does not discourage stopping work).
 
 The ledger's safety entry in §5.1 shows verified negligence and gaming, and §6.1.3 follows the same line.
+
+**Three thousand two hundred and eighteenth move (Replace the Google Translate drafts in the charters chapter, custodian, asked in session, 2026-12-31; process record only).** 59 sections of Chapter Five are [redrafted](project/translation_drafts/2026-12-31/ch05_charters_redraft/README.md) in Russian, Telugu, Thai, Turkish, Urdu, and Vietnamese, using the key-term list, and the drafts they replace are removed from the December 25 batch. Claude Sonnet did the drafting, with Claude Haiku for Vietnamese, after a test of both. **Custodian decision:** delegate translation work to lower-cost models wherever their translations are good enough. The rule is in [AGENTS.md](AGENTS.md) and [MEMLOG.md](project/MEMLOG.md), and the [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) records which model passed for each language. The drafts are unreviewed and unpublished. No published translation or constitutional text changed.
 
 **Next file:** [README.md](README.md)

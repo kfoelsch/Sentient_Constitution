@@ -45,7 +45,7 @@ All commands and lookup patterns: [ai_corpus/AI_NAVIGATION_GUIDE.md](ai_corpus/A
 
 ## Always
 
-- **Translations:** do not edit, sync, or commit `translations/` or `project/translation_drafts/` as part of English edits. Status and rules: the *Translation* entries under Standing Decisions in [project/MEMLOG.md](project/MEMLOG.md).
+- **Translations:** do not edit, sync, or commit `translations/` or `project/translation_drafts/` as part of English edits. When translation work is authorized, delegate it to lower-cost models wherever their translations are good enough. Status and rules: the *Translation* entries under Standing Decisions in [project/MEMLOG.md](project/MEMLOG.md).
 - **Spelling:** American, in new and rewritten text (**SPELLING-US-01**).
 - **Lanes:** the [CONTRIBUTING.md](CONTRIBUTING.md) lane gates do not block merging before the announcement (Standing Decisions).
 - **Pull request bodies:** say what changed and which files; correct an auto-generated body that does not.

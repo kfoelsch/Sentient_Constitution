@@ -29,44 +29,44 @@ Generated from [key_terms.json](key_terms.json) and the current drafts. Edit the
 | Korean | 61% | 71 of 1072 | 3 |
 | Marathi | 48% | 161 of 1072 | 2 |
 | Portuguese | 66% | 124 of 1072 | 0 |
-| Russian | 66% | 112 of 1072 | 1 |
+| Russian | 76% | 77 of 1186 | 1 |
 | Tamil | 55% | 158 of 1072 | 2 |
-| Telugu | 35% | 222 of 1072 | 6 |
-| Thai | 59% | 106 of 1072 | 3 |
-| Turkish | 60% | 62 of 1072 | 0 |
-| Urdu | 49% | 139 of 1072 | 3 |
-| Vietnamese | 50% | 138 of 1072 | 3 |
+| Telugu | 52% | 166 of 1186 | 6 |
+| Thai | 70% | 82 of 1186 | 3 |
+| Turkish | 72% | 36 of 1186 | 0 |
+| Urdu | 63% | 97 of 1186 | 3 |
+| Vietnamese | 65% | 106 of 1186 | 3 |
 | Chinese | 49% | 183 of 1072 | 0 |
 
 ## Results by term
 
 | Term | Share using the chosen words | Sections with a wrong word |
 | --- | ---: | ---: |
-| sentient (noun) | 30% | 936 of 3002 |
-| Rights Floor | 42% | 13 of 342 |
-| forum | 81% | 154 of 2356 |
-| standing | 44% | 211 of 2109 |
-| lock | 45% | 253 of 1273 |
-| Interim Hold | 53% | 73 of 266 |
-| contest seat | 38% | 22 of 171 |
-| holder (of a seat or role) | 41% | 52 of 893 |
+| sentient (noun) | 34% | 932 of 3080 |
+| Rights Floor | 46% | 13 of 366 |
+| forum | 83% | 127 of 2410 |
+| standing | 50% | 210 of 2163 |
+| lock | 48% | 250 of 1309 |
+| Interim Hold | 70% | 43 of 290 |
+| contest seat | 55% | 7 of 195 |
+| holder (of a seat or role) | 54% | 9 of 965 |
 | stay (of an action) | — | 0 of 0 |
-| reporter (of wrongdoing) | 36% | 21 of 152 |
-| formation check | 55% | 108 of 285 |
-| System Charter | 65% | 0 of 551 |
-| Institutional Charter | 66% | 0 of 684 |
-| adopter | 58% | 35 of 1064 |
-| stewardship | 5% | 37 of 646 |
-| oversight | 84% | 30 of 741 |
-| accountability | 69% | 75 of 836 |
+| reporter (of wrongdoing) | 47% | 4 of 152 |
+| formation check | 82% | 42 of 333 |
+| System Charter | 84% | 0 of 641 |
+| Institutional Charter | 78% | 0 of 780 |
+| adopter | 59% | 35 of 1070 |
+| stewardship | 7% | 37 of 658 |
+| oversight | 84% | 30 of 759 |
+| accountability | 70% | 75 of 854 |
 | timeliness | 51% | 22 of 247 |
 | Flourishing | 48% | 52 of 380 |
 | Continuity | 88% | 26 of 1045 |
-| material stake | 15% | 48 of 228 |
+| material stake | 27% | 45 of 240 |
 | Due Process | 47% | 3 of 57 |
 | Contribution Axis | 65% | 24 of 133 |
 | Violation Axis | 87% | 7 of 228 |
-| Article (of this Constitution) | 86% | 313 of 2679 |
+| Article (of this Constitution) | 88% | 307 of 2697 |
 
 Each count is one term in one section in one language.
 
@@ -89,13 +89,13 @@ A being that can feel or experience, of any kind, AI included. Never "living thi
 | Korean | 지각 있는 존재 | 감지자, 감각 존재, 감각 있는 존재, sentient | Changed from 감지자. **Ask first** | 1% | 35 |
 | Marathi | चेतन अस्तित्व | सजीव, संवेदनशील, संवेदनक्षम, संज्ञ, sentient | Changed from संज्ञ. **Ask first** | 0% | 99 |
 | Portuguese | ser senciente | sentient | Kept | 87% | 5 |
-| Russian | чувствующее существо | сентент, живое существо, живые существа, sentient | Changed from сентент | 65% | 9 |
+| Russian | чувствующее существо | сентент, живое существо, живые существа, sentient | Changed from сентент | 74% | 9 |
 | Tamil | உணர்வுள்ளோர் | உணர்வுள்ள உயிர, sentient | Kept | 19% | 73 |
-| Telugu | చేతన అస్తిత్వం | సజీవ, సంజ్ఞ, చైతన్య జీవ | Changed from సంజ్ఞ. **Ask first** | 0% | 29 |
-| Thai | ผู้มีความรู้สึก | สิ่งมีชีวิต, สิ่งมีความรู้สึก, ผู้มีสำนึกรู้ | Kept | 42% | 31 |
-| Turkish | duyarlı varlık | algılayan | Changed from algılayan | 50% | 9 |
-| Urdu | باشعور ہستی | حساس وجود, ذی شعور, شعوری وجود | Changed from شعوری وجود. **Ask first** | 8% | 25 |
-| Vietnamese | thực thể có tri giác | hữu tri, có cảm giác, có cảm nhận | Changed from hữu tri. **Ask first** | 9% | 76 |
+| Telugu | చేతన అస్తిత్వం | సజీవ, సంజ్ఞ, చైతన్య జీవ | Changed from సంజ్ఞ. **Ask first** | 15% | 29 |
+| Thai | ผู้มีความรู้สึก | สิ่งมีชีวิต, สิ่งมีความรู้สึก, ผู้มีสำนึกรู้ | Kept | 51% | 29 |
+| Turkish | duyarlı varlık | algılayan | Changed from algılayan | 60% | 9 |
+| Urdu | باشعور ہستی | حساس وجود, ذی شعور, شعوری وجود | Changed from شعوری وجود. **Ask first** | 22% | 24 |
+| Vietnamese | thực thể có tri giác | hữu tri, có cảm giác, có cảm nhận | Changed from hữu tri. **Ask first** | 19% | 75 |
 | Chinese | 有感知者 | 生命主体, 感知主体 | Changed from 感知者 | 11% | 47 |
 
 ### Rights Floor
@@ -115,13 +115,13 @@ The minimum of rights that nothing may go below. "Floor" is a figure of speech.
 | Korean | 권리 최저선 | 권리 바닥 | Changed from 권리 바닥. **Ask first** | 17% | 1 |
 | Marathi | अधिकार-तळ | — | Kept | 11% | 0 |
 | Portuguese | Piso de Direitos | — | Kept | 100% | 0 |
-| Russian | минимальный уровень прав | пол прав | Changed from Пол прав | 28% | 0 |
+| Russian | минимальный уровень прав | пол прав | Changed from Пол прав | 41% | 0 |
 | Tamil | உரிமைத் தளம் | — | Kept | 17% | 0 |
-| Telugu | హక్కుల కనీస స్థాయి | హక్కుల నేల | Changed from హక్కుల నేల. **Ask first** | 33% | 1 |
-| Thai | ฐานสิทธิ | พื้นสิทธิ | Changed from พื้นสิทธิ. **Ask first** | 33% | 2 |
-| Turkish | Hak Tabanı | — | Kept | 89% | 0 |
-| Urdu | حقوق کی کم از کم حد | حقوق کی تہہ | Changed from حقوق کی تہہ | 50% | 1 |
-| Vietnamese | Sàn Quyền | — | Kept | 67% | 0 |
+| Telugu | హక్కుల కనీస స్థాయి | హక్కుల నేల | Changed from హక్కుల నేల. **Ask first** | 45% | 1 |
+| Thai | ฐานสิทธิ | พื้นสิทธิ | Changed from พื้นสิทธิ. **Ask first** | 45% | 2 |
+| Turkish | Hak Tabanı | — | Kept | 91% | 0 |
+| Urdu | حقوق کی کم از کم حد | حقوق کی تہہ | Changed from حقوق کی تہہ | 59% | 1 |
+| Vietnamese | Sàn Quyền | — | Kept | 73% | 0 |
 | Chinese | 权利底线 | — | Kept | 100% | 0 |
 
 ### forum
@@ -141,13 +141,13 @@ A body that hears and decides cases. Never a discussion board, and never "court"
 | Korean | 포럼 | 법원 | Kept | 69% | 0 |
 | Marathi | मंच | न्यायालय | Kept | 98% | 0 |
 | Portuguese | fórum | foro, tribunal | Kept | 65% | 34 |
-| Russian | форум | трибунал | Kept | 99% | 0 |
+| Russian | форум | трибунал | Kept | 100% | 0 |
 | Tamil | மன்றம் | நீதிமன்ற | Kept | 97% | 0 |
-| Telugu | వేదిక | ఫోరమ్, ఫోరం, న్యాయస్థాన | Kept | 85% | 18 |
-| Thai | เวที | ฟอรัม, ศาล | Kept | 85% | 13 |
-| Turkish | forum | mahkeme | Kept | 64% | 0 |
-| Urdu | فورم | عدالت | Kept | 99% | 1 |
-| Vietnamese | diễn đàn | tòa án | Kept | 95% | 0 |
+| Telugu | వేదిక | ఫోరమ్, ఫోరం, న్యాయస్థాన | Kept | 96% | 4 |
+| Thai | เวที | ฟอรัม, ศาล | Kept | 98% | 0 |
+| Turkish | forum | mahkeme | Kept | 68% | 0 |
+| Urdu | فورم | عدالت | Kept | 100% | 1 |
+| Vietnamese | diễn đàn | tòa án | Kept | 96% | 0 |
 | Chinese | 评议所 | 论坛, 法院 | Kept | 3% | 62 |
 
 ### standing
@@ -167,13 +167,13 @@ A sentient's or institution's recorded status. Not the right to sue.
 | Korean | 지위 | 궤적 | Changed from 궤적 기록 / 측정 / 효과 / 잠금 | 64% | 12 |
 | Marathi | दर्जा | प्रस्थिति | Changed from प्रस्थिति अभिलेख / मापन / परिणाम / कुलूप | 5% | 24 |
 | Portuguese | status | trajetória, legitimação | Changed from registros / medição / efeitos / trava de trajetória | 21% | 1 |
-| Russian | статус | траектор | Changed from записи / измерение / эффекты / замок траектории | 64% | 0 |
+| Russian | статус | траектор | Changed from записи / измерение / эффекты / замок траектории | 82% | 0 |
 | Tamil | நிலை | standing, நிலைத்தட | Changed from நிலைத்தடப் பதிவுகள் / அளவீடு / விளைவுகள் / பூட்டு. **Ask first** | 89% | 28 |
-| Telugu | హోదా | ప్రస్థితి, standing | Changed from ప్రస్థితి రికార్డులు / కొలత / ప్రభావాలు / తాళం. **Ask first** | 5% | 13 |
-| Thai | สถานะ | ร่องรอย, standing | Changed from บันทึกร่องรอย / การวัดร่องรอย / ผลของร่องรอย / กุญแจร่องรอย | 67% | 17 |
-| Turkish | statü | güzergâh, standing | Changed from güzergâh kayıtları / ölçümü / etkileri / kilidi | 53% | 1 |
-| Urdu | حیثیت | standing | Changed from کیفیت کے ریکارڈ / پیمائش / اثرات / تالا | 50% | 4 |
-| Vietnamese | địa vị | quỹ đạo, standing | Changed from hồ sơ / đo lường / hiệu ứng / khóa quỹ đạo. **Ask first** | 18% | 0 |
+| Telugu | హోదా | ప్రస్థితి, standing | Changed from ప్రస్థితి రికార్డులు / కొలత / ప్రభావాలు / తాళం. **Ask first** | 28% | 13 |
+| Thai | สถานะ | ร่องรอย, standing | Changed from บันทึกร่องรอย / การวัดร่องรอย / ผลของร่องรอย / กุญแจร่องรอย | 80% | 16 |
+| Turkish | statü | güzergâh, standing | Changed from güzergâh kayıtları / ölçümü / etkileri / kilidi | 72% | 1 |
+| Urdu | حیثیت | standing | Changed from کیفیت کے ریکارڈ / پیمائش / اثرات / تالا | 69% | 4 |
+| Vietnamese | địa vị | quỹ đạo, standing | Changed from hồ sơ / đo lường / hiệu ứng / khóa quỹ đạo. **Ask first** | 40% | 0 |
 | Chinese | 地位 | 轨迹, standing | Changed from 轨迹记录 / 测量 / 效果 / 锁定 | 67% | 10 |
 
 ### lock
@@ -193,13 +193,13 @@ A formal bar on a pathway or role until conditions are met. Stronger than "restr
 | Korean | 잠금 | lock | Kept | 30% | 7 |
 | Marathi | कुलूप | — | Kept | 79% | 0 |
 | Portuguese | trava | bloqueio | Kept | 15% | 27 |
-| Russian | блокировка | замок, ограничение | Changed from Антиконституционный замок доверия | 40% | 18 |
+| Russian | блокировка | замок, ограничение | Changed from Антиконституционный замок доверия | 47% | 13 |
 | Tamil | பூட்டு | தடை | Kept | 43% | 23 |
-| Telugu | తాళం | నిరోధం | Kept | 9% | 16 |
-| Thai | การล็อก | กุญแจ, ข้อจำกัด | Changed from กุญแจความไว้วางใจที่ต่อต้านรัฐธรรมนูญ | 18% | 21 |
-| Turkish | kilit | kısıtlama | Kept | 54% | 17 |
-| Urdu | تالا | پابندی | Kept | 27% | 22 |
-| Vietnamese | khóa | hạn chế | Kept | 51% | 16 |
+| Telugu | తాళం | నిరోధం | Kept | 23% | 18 |
+| Thai | การล็อก | กุญแจ, ข้อจำกัด | Changed from กุญแจความไว้วางใจที่ต่อต้านรัฐธรรมนูญ | 32% | 21 |
+| Turkish | kilit | kısıtlama | Kept | 58% | 17 |
+| Urdu | تالا | پابندی | Kept | 34% | 22 |
+| Vietnamese | khóa | hạn chế | Kept | 55% | 16 |
 | Chinese | 锁定 | 限制 | Kept | 27% | 23 |
 
 ### Interim Hold
@@ -219,13 +219,13 @@ A short pause while a case is decided. Never "detention".
 | Korean | 임시 보류 | — | Kept | 100% | 0 |
 | Marathi | अंतरिम स्थगिती | — | Kept | 86% | 0 |
 | Portuguese | Suspensão Provisória | — | Kept | 71% | 0 |
-| Russian | временная приостановка | временное удержание, временного удержания | New | 0% | 8 |
+| Russian | временная приостановка | временное удержание, временного удержания | New | 67% | 1 |
 | Tamil | இடைக்கால இடைநிறுத்தம் | — | Kept | 57% | 0 |
-| Telugu | మధ్యంతర నిలుపుదల | మధ్యంతర హోల్డ్ | New | 29% | 8 |
-| Thai | การระงับชั่วคราว | — | New | 86% | 0 |
-| Turkish | Geçici Durdurma | geçici bekletme | New | 21% | 5 |
-| Urdu | عبوری روک | عبوری ہولڈ | New | 14% | 8 |
-| Vietnamese | Tạm đình chỉ | giữ tạm thời | New | 0% | 9 |
+| Telugu | మధ్యంతర నిలుపుదల | మధ్యంతర హోల్డ్ | New | 83% | 1 |
+| Thai | การระงับชั่วคราว | — | New | 100% | 0 |
+| Turkish | Geçici Durdurma | geçici bekletme | New | 67% | 2 |
+| Urdu | عبوری روک | عبوری ہولڈ | New | 78% | 1 |
+| Vietnamese | Tạm đình chỉ | giữ tạm thời | New | 67% | 3 |
 | Chinese | 临时中止 | 临时限制 | Changed from 临时限制 | 0% | 7 |
 
 ### contest seat
@@ -245,13 +245,13 @@ The role that hears objections. "Contest" means object, not compete.
 | Korean | 이의 제기석 | 경연, 이의 의석 | New. **Ask first** | 0% | 3 |
 | Marathi | आव्हान आसन | स्पर्धा | New | 33% | 0 |
 | Portuguese | assento de contestação | — | New | 78% | 0 |
-| Russian | место оспаривания | конкурс | New. **Ask first** | 44% | 2 |
+| Russian | место оспаривания | конкурс | New. **Ask first** | 85% | 0 |
 | Tamil | எதிர்ப்பு இருக்கை | போட்டி | New. **Ask first** | 0% | 0 |
-| Telugu | సవాలు స్థానం | పోటీ సీటు | New. **Ask first** | 56% | 3 |
-| Thai | ที่นั่งโต้แย้ง | แข่งขัน | New. **Ask first** | 0% | 3 |
-| Turkish | itiraz makamı | yarışma | New | 0% | 3 |
-| Urdu | اعتراض کی نشست | مقابلہ | New | 56% | 3 |
-| Vietnamese | vị trí khiếu nại | ghế tranh cử, ghế tranh | New. **Ask first** | 11% | 5 |
+| Telugu | సవాలు స్థానం | పోటీ సీటు | New. **Ask first** | 92% | 0 |
+| Thai | ที่นั่งโต้แย้ง | แข่งขัน | New. **Ask first** | 54% | 0 |
+| Turkish | itiraz makamı | yarışma | New | 54% | 0 |
+| Urdu | اعتراض کی نشست | مقابلہ | New | 92% | 0 |
+| Vietnamese | vị trí khiếu nại | ghế tranh cử, ghế tranh | New. **Ask first** | 62% | 4 |
 | Chinese | 异议席 | — | New | 33% | 0 |
 
 ### holder (of a seat or role)
@@ -271,13 +271,13 @@ Whoever occupies a role. Not an owner.
 | Korean | 보유자 | 소유자 | New | 87% | 0 |
 | Marathi | पदधारक | होल्डर | New | 11% | 0 |
 | Portuguese | titular | — | New | 94% | 0 |
-| Russian | держатель | владел | New | 68% | 8 |
+| Russian | держатель | владел | New | 85% | 1 |
 | Tamil | வகிப்பவர் | உரிமையாளர் | New | 40% | 3 |
-| Telugu | పదవిదారు | హోల్డర్ | New. **Ask first** | 0% | 14 |
-| Thai | ผู้ดำรงตำแหน่ง | เจ้าของ | New | 21% | 1 |
-| Turkish | makam sahibi | tutucu, hak sahibi | New | 4% | 5 |
-| Urdu | عہدہ دار | ہولڈر | New | 2% | 13 |
-| Vietnamese | người giữ vị trí | chủ sở hữu | New | 6% | 8 |
+| Telugu | పదవిదారు | హోల్డర్ | New. **Ask first** | 51% | 2 |
+| Thai | ผู้ดำรงตำแหน่ง | เจ้าของ | New | 64% | 0 |
+| Turkish | makam sahibi | tutucu, hak sahibi | New | 42% | 2 |
+| Urdu | عہدہ دار | ہولڈر | New | 51% | 1 |
+| Vietnamese | người giữ vị trí | chủ sở hữu | New | 49% | 0 |
 | Chinese | 任职者 | 所有者 | New | 6% | 0 |
 
 ### stay (of an action)
@@ -323,13 +323,13 @@ Someone who reports wrongdoing. Not a journalist.
 | Korean | 신고자 | 기자 | New | 100% | 0 |
 | Marathi | माहिती देणारा | पत्रकार, अहवालदार | New. **Ask first** | 0% | 2 |
 | Portuguese | denunciante | jornalista, repórter | New | 62% | 0 |
-| Russian | заявитель о нарушении | репортер, журналист | New | 38% | 3 |
+| Russian | заявитель о нарушении | репортер, журналист | New | 75% | 0 |
 | Tamil | புகாரளிப்பவர் | செய்தியாளர், பத்திரிகையாளர் | New | 12% | 0 |
-| Telugu | ఫిర్యాదుదారు | విలేకరి, రిపోర్టర్ | New | 0% | 3 |
-| Thai | ผู้แจ้งเบาะแส | นักข่าว | New | 0% | 2 |
-| Turkish | bildirimde bulunan | muhabir | New | 25% | 3 |
-| Urdu | اطلاع دہندہ | رپورٹر, صحافی | New. **Ask first** | 12% | 3 |
-| Vietnamese | người tố giác | phóng viên | New | 0% | 3 |
+| Telugu | ఫిర్యాదుదారు | విలేకరి, రిపోర్టర్ | New | 38% | 0 |
+| Thai | ผู้แจ้งเบาะแส | นักข่าว | New | 38% | 0 |
+| Turkish | bildirimde bulunan | muhabir | New | 50% | 0 |
+| Urdu | اطلاع دہندہ | رپورٹر, صحافی | New. **Ask first** | 50% | 0 |
+| Vietnamese | người tố giác | phóng viên | New | 38% | 0 |
 | Chinese | 举报者 | 记者 | New | 50% | 0 |
 
 ### formation check
@@ -349,13 +349,13 @@ The check made when a party is set up. Not training, and not a team line-up.
 | Korean | 성립 심사 | — | Kept | 87% | 0 |
 | Marathi | गठन-तपासणी | — | Kept | 93% | 0 |
 | Portuguese | verificação de criação | verificação de formação | Changed from verificação de formação | 0% | 14 |
-| Russian | проверка при создании | проверка формирования | New | 0% | 11 |
+| Russian | проверка при создании | проверка формирования | New | 96% | 0 |
 | Tamil | உருவாக்கச் சோதனை | — | Kept | 93% | 0 |
-| Telugu | ఏర్పాటు తనిఖీ | ఫార్మేషన్ | New | 40% | 13 |
-| Thai | การตรวจสอบการจัดตั้ง | การจัดขบวน | New | 20% | 2 |
-| Turkish | kuruluş denetimi | formasyon | New | 0% | 14 |
-| Urdu | تشکیل کی جانچ | فارمیشن | New | 47% | 13 |
-| Vietnamese | kiểm tra thành lập | đội hình | New | 13% | 13 |
+| Telugu | ఏర్పాటు తనిఖీ | ఫార్మేషన్ | New | 100% | 0 |
+| Thai | การตรวจสอบการจัดตั้ง | การจัดขบวน | New | 100% | 0 |
+| Turkish | kuruluş denetimi | formasyon | New | 96% | 0 |
+| Urdu | تشکیل کی جانچ | فارمیشن | New | 100% | 0 |
+| Vietnamese | kiểm tra thành lập | đội hình | New | 100% | 0 |
 | Chinese | 成立审查 | — | Kept | 100% | 0 |
 
 ### System Charter
@@ -375,13 +375,13 @@ The published document that sets what a system is for and who runs it.
 | Korean | 시스템 헌장 | — | Kept | 97% | 0 |
 | Marathi | प्रणाली सनद | — | Kept | 83% | 0 |
 | Portuguese | Carta do Sistema | — | Kept | 90% | 0 |
-| Russian | Устав системы | — | New | 72% | 0 |
+| Russian | Устав системы | — | New | 95% | 0 |
 | Tamil | அமைப்பு சாசனம் | — | Kept | 31% | 0 |
-| Telugu | వ్యవస్థ చార్టర్ | — | New | 10% | 0 |
-| Thai | กฎบัตรระบบ | — | New | 97% | 0 |
-| Turkish | Sistem Tüzüğü | — | New | 24% | 0 |
-| Urdu | نظام کا چارٹر | — | New | 7% | 0 |
-| Vietnamese | Hiến chương Hệ thống | — | New | 21% | 0 |
+| Telugu | వ్యవస్థ చార్టర్ | — | New | 93% | 0 |
+| Thai | กฎบัตรระบบ | — | New | 100% | 0 |
+| Turkish | Sistem Tüzüğü | — | New | 86% | 0 |
+| Urdu | نظام کا چارٹر | — | New | 89% | 0 |
+| Vietnamese | Hiến chương Hệ thống | — | New | 100% | 0 |
 | Chinese | 系统章程 | — | Kept | 93% | 0 |
 
 ### Institutional Charter
@@ -401,13 +401,13 @@ The same kind of document for an institution.
 | Korean | 기관 헌장 | — | Kept | 94% | 0 |
 | Marathi | संस्थात्मक सनद | — | Kept | 92% | 0 |
 | Portuguese | Carta Institucional | — | Kept | 75% | 0 |
-| Russian | Устав учреждения | — | New | 44% | 0 |
+| Russian | Устав учреждения | — | New | 75% | 0 |
 | Tamil | நிறுவன சாசனம் | — | Kept | 89% | 0 |
-| Telugu | సంస్థాగత చార్టర్ | — | New | 58% | 0 |
-| Thai | กฎบัตรสถาบัน | — | New | 78% | 0 |
-| Turkish | Kurum Tüzüğü | — | New | 39% | 0 |
-| Urdu | ادارہ جاتی چارٹر | — | New | 67% | 0 |
-| Vietnamese | Hiến chương Tổ chức | — | New | 11% | 0 |
+| Telugu | సంస్థాగత చార్టర్ | — | New | 87% | 0 |
+| Thai | กฎบัตรสถาบัน | — | New | 88% | 0 |
+| Turkish | Kurum Tüzüğü | — | New | 85% | 0 |
+| Urdu | ادارہ جاتی چارٹر | — | New | 83% | 0 |
+| Vietnamese | Hiến chương Tổ chức | — | New | 87% | 0 |
 | Chinese | 机构章程 | — | Kept | 89% | 0 |
 
 ### adopter
@@ -427,13 +427,13 @@ A community or body that adopts this Constitution.
 | Korean | 채택자 | — | New | 75% | 0 |
 | Marathi | स्वीकारणारा पक्ष | — | New | 7% | 0 |
 | Portuguese | adotante | — | New | 100% | 0 |
-| Russian | принявшая сторона | принимающ | New | 14% | 31 |
+| Russian | принявшая сторона | принимающ | New | 18% | 31 |
 | Tamil | ஏற்கும் தரப்பு | ஏற்றுக்கொள்ளும் தரப்பு | New | 0% | 0 |
-| Telugu | స్వీకర్త | స్వీకరించే సంస్థ | New | 86% | 0 |
-| Thai | ผู้รับรอง | — | New | 61% | 0 |
+| Telugu | స్వీకర్త | స్వీకరించే సంస్థ | New | 88% | 0 |
+| Thai | ผู้รับรอง | — | New | 63% | 0 |
 | Turkish | benimseyen | — | New | 88% | 0 |
-| Urdu | اپنانے والا فریق | — | New | 29% | 0 |
-| Vietnamese | bên áp dụng | bên tiếp nhận | New | 36% | 4 |
+| Urdu | اپنانے والا فریق | — | New | 32% | 0 |
+| Vietnamese | bên áp dụng | bên tiếp nhận | New | 39% | 4 |
 | Chinese | 采纳方 | — | New | 30% | 0 |
 
 ### stewardship
@@ -453,13 +453,13 @@ Looking after something on behalf of others, with duties attached.
 | Korean | 책임 있는 관리 | — | Kept | 3% | 0 |
 | Marathi | उत्तरदायी व्यवस्थापन | विश्वस्तपालन | Kept | 3% | 0 |
 | Portuguese | administração responsável | — | Kept | 3% | 0 |
-| Russian | ответственное управление | попечительств | Kept | 18% | 3 |
+| Russian | ответственное управление | попечительств | Kept | 22% | 3 |
 | Tamil | பொறுப்பான நிர்வாகம் | — | Kept | 3% | 0 |
-| Telugu | బాధ్యతాయుత నిర్వహణ | — | Kept | 6% | 0 |
-| Thai | การบริหารอย่างรับผิดชอบ | — | Kept | 3% | 0 |
-| Turkish | sorumlu yönetim | — | Kept | 15% | 0 |
-| Urdu | ذمہ دارانہ انتظام | نگہبانی | Kept | 3% | 2 |
-| Vietnamese | quản trị có trách nhiệm | — | Kept | 0% | 0 |
+| Telugu | బాధ్యతాయుత నిర్వహణ | — | Kept | 11% | 0 |
+| Thai | การบริหารอย่างรับผิดชอบ | — | Kept | 8% | 0 |
+| Turkish | sorumlu yönetim | — | Kept | 19% | 0 |
+| Urdu | ذمہ دارانہ انتظام | نگہبانی | Kept | 8% | 2 |
+| Vietnamese | quản trị có trách nhiệm | — | Kept | 6% | 0 |
 | Chinese | 尽责管理 | — | Kept | 6% | 0 |
 
 ### oversight
@@ -481,11 +481,11 @@ Watching and checking power. Not a court.
 | Portuguese | supervisão | — | Kept | 95% | 0 |
 | Russian | надзор | — | Kept | 95% | 0 |
 | Tamil | மேற்பார்வை | — | Kept | 79% | 0 |
-| Telugu | పర్యవేక్షణ | — | Kept | 74% | 0 |
-| Thai | การกำกับดูแล | — | Kept | 77% | 0 |
+| Telugu | పర్యవేక్షణ | — | Kept | 76% | 0 |
+| Thai | การกำกับดูแล | — | Kept | 79% | 0 |
 | Turkish | gözetim | — | Kept | 95% | 0 |
-| Urdu | نگرانی | — | Kept | 87% | 0 |
-| Vietnamese | giám sát | — | Kept | 97% | 0 |
+| Urdu | نگرانی | — | Kept | 88% | 0 |
+| Vietnamese | giám sát | — | Kept | 98% | 0 |
 | Chinese | 监督 | — | Kept | 97% | 0 |
 
 ### accountability
@@ -505,13 +505,13 @@ Having to answer for the use of power.
 | Korean | 책임성 | 책무 | Changed from 책무 | 48% | 4 |
 | Marathi | उत्तरदायित्व | — | Kept | 80% | 0 |
 | Portuguese | prestação de contas | responsabilização | Kept | 5% | 35 |
-| Russian | подотчетность | — | Kept | 77% | 0 |
+| Russian | подотчетность | — | Kept | 81% | 0 |
 | Tamil | பொறுப்புக்கூறல் | — | Kept | 52% | 0 |
-| Telugu | జవాబుదారీతనం | — | Kept | 82% | 0 |
-| Thai | ความรับผิดรับชอบ | — | Changed from ความรับผิดชอบ | 20% | 0 |
-| Turkish | hesap verebilirlik | — | Kept | 86% | 0 |
-| Urdu | جوابدہی | احتساب | Kept | 84% | 0 |
-| Vietnamese | trách nhiệm giải trình | — | Kept | 82% | 0 |
+| Telugu | జవాబుదారీతనం | — | Kept | 85% | 0 |
+| Thai | ความรับผิดรับชอบ | — | Changed from ความรับผิดชอบ | 28% | 0 |
+| Turkish | hesap verebilirlik | — | Kept | 89% | 0 |
+| Urdu | جوابدہی | احتساب | Kept | 87% | 0 |
+| Vietnamese | trách nhiệm giải trình | — | Kept | 85% | 0 |
 | Chinese | 问责 | — | Kept | 86% | 0 |
 
 ### timeliness
@@ -609,13 +609,13 @@ A real interest: how much someone is affected, depends, or is at risk. Not a bet
 | Korean | 실질 이해관계 | — | Kept | 8% | 0 |
 | Marathi | महत्त्वाचे हितसंबंध | भौतिक दाव | Changed from भौतिक दाव | 8% | 4 |
 | Portuguese | interesse substancial | aposta | Changed from aposta material | 0% | 0 |
-| Russian | существенный интерес | ставка | Changed from материальная ставка | 17% | 0 |
+| Russian | существенный интерес | ставка | Changed from материальная ставка | 50% | 0 |
 | Tamil | முக்கிய நலன் | பொருள் பங்கு | Changed from பொருள் பங்கு | 0% | 0 |
-| Telugu | గణనీయ ప్రయోజనం | పందెం | Changed from భౌతిక పందెం | 33% | 0 |
-| Thai | ส่วนได้เสียที่เป็นสาระ | เดิมพัน | Kept | 58% | 2 |
-| Turkish | esaslı menfaat | maddi pay | Changed from maddi pay | 0% | 3 |
-| Urdu | اہم مفاد | داؤ | Changed from مادی داؤ | 17% | 7 |
-| Vietnamese | lợi ích trọng yếu | lợi hại vật chất | Changed from lợi hại vật chất | 50% | 0 |
+| Telugu | గణనీయ ప్రయోజనం | పందెం | Changed from భౌతిక పందెం | 64% | 0 |
+| Thai | ส่วนได้เสียที่เป็นสาระ | เดิมพัน | Kept | 86% | 2 |
+| Turkish | esaslı menfaat | maddi pay | Changed from maddi pay | 36% | 3 |
+| Urdu | اہم مفاد | داؤ | Changed from مادی داؤ | 50% | 4 |
+| Vietnamese | lợi ích trọng yếu | lợi hại vật chất | Changed from lợi hại vật chất | 79% | 0 |
 | Chinese | 实质利害 | — | Kept | 25% | 0 |
 
 ### Due Process
@@ -713,11 +713,11 @@ A numbered part of the rights chapter. Not an essay or a news article.
 | Korean | 제…조 | Article | New | 92% | 9 |
 | Marathi | अनुच्छेद | Article | New | 78% | 20 |
 | Portuguese | Artigo | Article | New | 95% | 4 |
-| Russian | Статья | Article | New | 95% | 5 |
+| Russian | Статья | Article | New | 97% | 5 |
 | Tamil | உறுப்பு | கட்டுரை, சரத்து, Article | New | 66% | 29 |
-| Telugu | అధికరణం | ఆర్టికల్, Article | New | 31% | 97 |
-| Thai | มาตรา | บทบัญญัติ, Article | New | 87% | 10 |
-| Turkish | Madde | Article | New | 96% | 2 |
-| Urdu | آرٹیکل | دفعہ, Article | New | 82% | 33 |
-| Vietnamese | Điều | Article | New | 98% | 2 |
+| Telugu | అధికరణం | ఆర్టికల్, Article | New | 39% | 91 |
+| Thai | มาตรา | บทบัญญัติ, Article | New | 93% | 10 |
+| Turkish | Madde | Article | New | 98% | 2 |
+| Urdu | آرٹیکل | دفعہ, Article | New | 84% | 33 |
+| Vietnamese | Điều | Article | New | 99% | 2 |
 | Chinese | 第…条 | Article | New | 94% | 5 |

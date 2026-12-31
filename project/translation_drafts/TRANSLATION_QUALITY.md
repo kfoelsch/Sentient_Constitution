@@ -5,7 +5,7 @@
 ## In short
 
 - **No language has one tool.** All 19 were done together, batch by batch. Quality follows the batch more than the language.
-- **The worst text is from Google Translate.** Six languages have it in the charters chapter: Russian, Telugu, Thai, Turkish, Urdu, and Vietnamese. It was carried into the December drafts, where it is labeled only "AI-assisted".
+- **The Google Translate text is out of the drafts.** Six languages had it in the charters chapter: Russian, Telugu, Thai, Turkish, Urdu, and Vietnamese. On 2026-12-31 all 59 affected sections were [redrafted](2026-12-31/ch05_charters_redraft/README.md). The published pages still show the old text, because publishing is paused.
 - **The biggest problem in almost every language is key terms.** The word for "sentient" changes from section to section. In Hindi, Telugu, Thai, and Chinese it sometimes becomes "living thing" or "life", which would leave out AI.
 - **Nothing has been reviewed by a fluent reader.** Of the 855 published entries in the review manifest, none are reviewed and none match the current English.
 
@@ -24,16 +24,16 @@ Grades are for the newest drafts (December 2026). **Good** means the meaning hel
 | Persian (`fa`) | Good | — | 37% | Repeated a title twice in one sample; four terms for "sentient" | None |
 | Marathi (`mr`) | Good | — | 51% | Three main terms for "sentient" | None |
 | Bengali (`bn`) | Good | — | 30% | Uses *forum* as a loanword; the glossary says *mancha* | None |
-| Vietnamese (`vi`) | Good | Poor | 48% | "Contest seat" became "election seat"; "stay the action" became "remain" | None |
-| Turkish (`tr`) | Fair | Poor | 39% | "Reporters" (of wrongdoing) became "journalists"; "contest seat" became "competition seat" | None |
-| Urdu (`ur`) | Fair | Poor | 38% | "The route that lock states" became "locks the states"; four terms for "sentient" | None |
+| Vietnamese (`vi`) | Good | Replaced in drafts | 48% | "Contest seat" became "election seat"; "stay the action" became "remain" | None |
+| Turkish (`tr`) | Fair | Replaced in drafts | 39% | "Reporters" (of wrongdoing) became "journalists"; "contest seat" became "competition seat" | None |
+| Urdu (`ur`) | Fair | Replaced in drafts | 38% | "The route that lock states" became "locks the states"; four terms for "sentient" | None |
 | Japanese (`ja`) | Fair | — | 43% | "Sentient" often becomes plain "subject" (*shutai*), which loses the meaning | None |
 | Korean (`ko`) | Fair | — | 39% | "Sentient" sometimes becomes plain "being"; the English word "lock" left in | None |
-| Russian (`ru`) | Fair | Poor | 41% | "Sentient" often becomes plain "being"; "contest seat" became "venue of the competition" | None |
+| Russian (`ru`) | Fair | Replaced in drafts | 41% | "Sentient" often becomes plain "being"; "contest seat" became "venue of the competition" | None |
 | Chinese (Simplified) (`zh`) | Fair | — | 30% | "Forum" is usually *luntan* (as in internet forum); the glossary says *pingyisuo*. "Sentient" sometimes becomes "living subject" | None |
 | Hindi (`hi`) | Fair | See note | 49% | "Sentient" often becomes *sajiv*, "living thing", which would leave out AI | None |
-| Telugu (`te`) | Fair | Poor | 46% | "Sentient" often becomes *sajivi*, "living thing"; Google passage has broken sentences | None |
-| Thai (`th`) | Fair | Poor | 54% | "Sentient" often becomes "life"; "reporters" became "journalists" | None |
+| Telugu (`te`) | Fair | Replaced in drafts | 46% | "Sentient" often becomes *sajivi*, "living thing" | None |
+| Thai (`th`) | Fair | Replaced in drafts | 54% | "Sentient" often becomes "life"; "reporters" became "journalists" | None |
 
 Hindi §3 and Bengali §1 of the published charters chapter were also filled in with a script that calls Google Translate. Those passages were not graded separately.
 
@@ -50,6 +50,7 @@ Hindi §3 and Bengali §1 of the published charters chapter were also filled in 
 | November 11: Chapters 8–12 | Not recorded | Unknown | Good to fair. English "Contribution Axis" or "Violation Axis" is left in often in `bn`, `mr`, `ru`, `ta`, `zh`, and less in `ja` and `ur` |
 | November 26: Chapters 0–1 drafts | GPT-6 Codex | Recorded in the files | Not sampled |
 | December 15–27: current drafts of most chapters | Codex, probably | Inferred from the Codex working folders. The model version is not recorded | See the scorecard above |
+| December 31: 59 sections of the charters chapter in `ru`, `te`, `th`, `tr`, `ur`, `vi` | Claude Sonnet; Claude Haiku for `vi` | Recorded in the files. The exact model version was not reported | Good, by Claude's own reading |
 
 ### Share of the published text by batch
 
@@ -84,7 +85,7 @@ Percent of each language's published text, by the batch that first wrote each li
 
 ## What to do next, in order
 
-1. **Replace the Google Translate text.** In the six languages, about 48% of the Chapter Five charters draft is unchanged from the October Google file, spread over 59 or 60 of 65 sections. Redraft those passages and stop using that script.
+1. **Replace the Google Translate text.** Done in the drafts on 2026-12-31. Do not use that script again.
 2. **Settle the key terms, then enforce them.** The [key-term list](KEY_TERMS.md) now gives one working word per language for 25 terms, and `make translation-terms` counts how often the drafts use it. Next, fluent readers confirm the words, starting with "sentient" and those marked **Ask first**. Then new drafts must use the list.
 3. **Record the tool on every batch.** Each batch's `coverage.json` should name the tool, model version, and date. Without this, tools cannot be compared or swapped.
 4. **Run a blind tool test before more drafting.** Translate the same 10 passages with Codex, Gemini, and Claude. Hide which is which, and have a model that did not translate them and, where possible, a fluent reader pick the best. Choose per language.
@@ -118,6 +119,21 @@ The best public evidence is the [WMT26 study](https://aclanthology.org/2026.wmt-
 | Telugu | No human-scored result found | Gemini and Claude |
 | Thai | Gemini 86.2, GPT 82.0 | Gemini |
 
+## Which lower-cost model to use
+
+The rule is to use the lowest-cost model whose translations are good enough. Haiku and Sonnet each translated the same three charter sections into six languages. The chosen model then drafted all 59 sections, and a separate Sonnet pass compared every section with the English. A **serious** error is one that would give a reader the wrong rule.
+
+| Language | Use | Serious errors in 59 sections | Minor errors | Why |
+| --- | --- | ---: | ---: | --- |
+| Russian | Sonnet | 1 | 16 | Haiku misread one rule in the test |
+| Telugu | Sonnet | 0 | 9 | Haiku translated "offense" as "guilt" in the test |
+| Turkish | Sonnet | 1 | 9 | Haiku garbled two sentences in the test |
+| Urdu | Sonnet | 0 | 11 | Haiku got one rule wrong and made grammar errors in the test |
+| Thai | Sonnet | 11 with Haiku | 33 with Haiku | Haiku passed the test but failed on the full chapter, so Sonnet redrafted it. No separate pass has checked the Sonnet draft |
+| Vietnamese | Haiku, with a full Sonnet check | 5 | 32 | Reads well once the errors are fixed |
+
+All errors found were fixed. The other 13 languages have not been tested. A full check costs about as much as a Sonnet draft, so Haiku saves little when every section must be checked.
+
 ## How this was checked
 
 - **Tool history:** each line of published text was traced to the commit that first added it, ignoring link and number changes.
@@ -134,3 +150,4 @@ Add a row for each change. Keep old rows.
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-31 | All 19 | Baseline | See above | — | See scorecard | Claude Opus 5.6, samples only |
 | 2026-12-31 | All 19 | Chose one working word for each of 25 key terms and added a check. No draft text changed | [Key-term list](KEY_TERMS.md), Claude Opus 5.6 | — | No change | Not yet checked by a fluent reader |
+| 2026-12-31 | Russian, Telugu, Thai, Turkish, Urdu, Vietnamese | Replaced the Google Translate text in 59 charter sections | Claude Sonnet; Claude Haiku for Vietnamese | Poor | Good (first estimate) | Claude Sonnet, separate pass on every section except in Thai; Claude Opus 5.6, samples |
