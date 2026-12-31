@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Market Integrity Office**, which follows Public Financial Supervision Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Market Integrity Office**, which follows Public Financial Supervision Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Market Integrity Office*); [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11).
 > **Read with:** [Article II](../core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*), [Article XXII-A](../core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*), and [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
@@ -92,7 +92,7 @@ Market concentration and lock-in erode freedom of choice and inflate waste. Plac
 **Grounded in:**
 
 - Preamble:
-  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight) and [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability), because concentrated market power answers to independent scrutiny; and
+  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight) and [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability), because concentrated market power answers to independent scrutiny; and
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../core_00.000_preamble.md#flourishing) and [Continuity](../core_00.000_preamble.md#continuity), because durable goods, open exit, and plural markets keep economic life fair and resilient.
 - Principles:
   - [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](../core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable);
@@ -306,7 +306,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

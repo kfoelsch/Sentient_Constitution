@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 6-A**. Until 2026-11-20 its text was the term *Constitutional lane and functional separation* in CJS-3.125 §11 (*Accountability: Distributed and Proportional Authority Terms*). On 2026-12-22 the separate "constitutional lane" and "lane map" layer was retired in favor of direct seat placement on the Charter Role Map.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 6-A**. Until 2026-11-20 its text was the term *Constitutional lane and functional separation* in CJS-3.125 §11 (*Accountability: Distributed and Proportional Authority Terms*). On 2026-12-22 the separate "constitutional lane" and "lane map" layer was retired in favor of direct seat placement on the Charter Role Map.
 >
 > **Upstream:** [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), the chapter this file is attached to.
 > **Downstream:** [CI-6.205 §2](z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*), each institution's published seat placement and Charter Role Map.
@@ -83,8 +83,8 @@ Subcore 6-A is the constitutional owner of **institutional seat placement and fu
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): each seat holder answers for its own job;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): separate seats let each office see when another goes wrong;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): each seat holder answers for its own job;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): separate seats let each office see when another goes wrong;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): failures are caught before they harm sentients;
     - [Continuity](core_00.000_preamble.md#continuity): separated seats with real staffing make capture of a whole institution harder;
@@ -133,16 +133,16 @@ The operational boundaries of each seat type are fixed in [§7 Seat Catalog — 
 
 #### 3.2 Standing-Record Seat Placement and Validity
 
-**Separation of duties** applies to every single [materially binding act](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act) or record. [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) states it, and this Subcore cannot narrow it. For every Standing Record under [Subcore 10-B §7.1 Separation of Duties](subcore_10.020_standing_assessment.md#71-separation-of-duties), the four core seats are held apart:
+**Separation of duties** applies to every single [materially binding act](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) or record. [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) states it, and this Subcore cannot narrow it. For every Standing Record under [Subcore 10-B §7.1 Separation of Duties](subcore_10.020_standing_assessment.md#71-separation-of-duties), the four core seats are held apart:
 
 - **Initiating seat:** the office that runs the system, or the requesting party;
 - **Verify-or-Authorize seat:** the named record-opening authority;
 - **Record seat:** the named record custodian; and
 - **Contest seat:** the office or forum that receives and reviews challenges.
 
-The office that runs a system holds the Initiating seat for it and never verifies records about it. For each system, the Charter Role Map also names a **substitute Record-seat holder** outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of the office that runs the system, so a record custodian excluded from a single Standing Record under [Subcore 10-B §7.6](subcore_10.020_standing_assessment.md#76-conflicted-custodian-on-a-single-standing-record) has someone to pass it to.
+The office that runs a system holds the Initiating seat for it and never verifies records about it. For each system, the Charter Role Map also names a **substitute Record-seat holder** outside the [Material Control Line](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) of the office that runs the system, so a record custodian excluded from a single Standing Record under [Subcore 10-B §7.6](subcore_10.020_standing_assessment.md#76-conflicted-custodian-on-a-single-standing-record) has someone to pass it to.
 
-**Validity of a System or Institutional Charter.** A [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter) that does not name who holds each Standing-Record seat is not valid. Until the gap is fixed, the Standing Records go to the Backup Record Authority or a forum under [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records). For an unplaced certification seat, the institution's published seat placement stands in only for the time [Chapter Five §6.7.4 Certification Seats](core_05.000_charters.md#674-certification-seats) allows.
+**Validity of a System or Institutional Charter.** A [System Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) that does not name who holds each Standing-Record seat is not valid. Until the gap is fixed, the Standing Records go to the Backup Record Authority or a forum under [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records). For an unplaced certification seat, the institution's published seat placement stands in only for the time [Chapter Five §6.7.4 Certification Seats](core_05.000_charters.md#674-certification-seats) allows.
 
 #### 3.3 Assessing a Charter Role Map
 
@@ -153,7 +153,7 @@ Reviewers assess each seat's published host office, binding duties, independence
 A seat placement fails if a required seat is undefined, merged, or staffed in a way that defeats required separation, auditability, challenge, succession, or binding role accountability. A Charter Role Map fails if it:
 
 - **leaves a seat out:** does not place all four Standing-Record seats (Initiating, Verify-or-Authorize, Record, and Contest) or the Direction seat, or leaves every Record-seat holder for a system inside the reporting line of the office that runs it;
-- **leaves out backups or puts them in the same control line:** does not name a qualified substitute (or, when no qualified substitute is available, an independent route) as [Chapter Six §6.1 What the Map Must Say](core_06.000_functional_independence_separation_of_duties.md#61-what-the-map-must-say) requires, or places the substitute inside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of the party the seat checks; or
+- **leaves out backups or puts them in the same control line:** does not name a qualified substitute (or, when no qualified substitute is available, an independent route) as [Chapter Six §6.1 What the Map Must Say](core_06.000_functional_independence_separation_of_duties.md#61-what-the-map-must-say) requires, or places the substitute inside the [Material Control Line](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) of the party the seat checks; or
 - **joins a banned pair:** lets one holder take any pairing that [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) bans, even under a published safeguard for shared hosting:
   - **checking its own act:** the initiating seat verifies or authorizes its own act;
   - **checking and recording:** the verify-or-authorize seat also holds the record seat;
@@ -176,7 +176,7 @@ Staffing must be real, not just numerical: responsibility may not be spread so t
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8).
-- Read with: [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*); [Materially Binding Act](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act).
+- Read with: [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*); [Materially Binding Act](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act).
 
 </details>
 
@@ -193,16 +193,16 @@ Staffing must be real, not just numerical: responsibility may not be spread so t
 
 #### 4.1 Who This Covers and How It Relates to Materially Binding Acts
 
-This section covers bodies that take [materially binding acts](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act) under delegated or forum authority:
+This section covers bodies that take [materially binding acts](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) under delegated or forum authority:
 
 - **delegated binding bodies:** committees, divisions, and similar bodies below a parent institution that take materially binding acts, within the applicability set by **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*); and
 - **forum chambers and panels:** chambers, divisions, and designated panels of a forum, under the institutional design minimum in **CF-15.405 §8** (*Chamber Authority Composition and Service Mechanics*).
 
 **Boundary between delegated binding bodies and materially binding acts:**
 
-- **What triggers coverage:** An organized body below a parent institution is a delegated binding body because it takes [materially binding acts](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act) — including outputs labeled advisory, provisional, or automated that take effect without a separate adopting act.
+- **What triggers coverage:** An organized body below a parent institution is a delegated binding body because it takes [materially binding acts](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) — including outputs labeled advisory, provisional, or automated that take effect without a separate adopting act.
 - **What stays outside:** Purely advisory committees, drafting groups, and working groups whose outputs bind no one until another binding body adopts them are not delegated binding bodies; the binding body that adopts or gives effect to the output takes the materially binding act. Likewise, deliberation, drafts, evidence gathering, and clerical steps inside a covered body are not separate materially binding acts.
-- **Hybrid composition does not replace the four seats:** This section governs how a covered body is composed for the seat it holds (such as the Verify-or-Authorize seat or the Contest seat). It never lets that covered body hold the other seats on the same materially binding act or skip an [Act Record](z_subcore_definitions/governance_architecture.md#defa-s34-materially-binding-act-record) under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and [§9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs).
+- **Hybrid composition does not replace the four seats:** This section governs how a covered body is composed for the seat it holds (such as the Verify-or-Authorize seat or the Contest seat). It never lets that covered body hold the other seats on the same materially binding act or skip an [Act Record](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and [§9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs).
 - **Four seats do not replace hybrid composition:** Keeping the four seats separate on each materially binding act never lets a covered body operate with an entirely home-based or entirely rotating membership.
 
 #### 4.2 The Hybrid Mix
@@ -215,12 +215,12 @@ Every covered body must use a **hybrid design** that includes both:
 - **When a group decides together:** home-based members must be a **minority** of the deciding group, unless the rules use an equivalent published alternative across stages, such as staged roles, mandatory review, or a second review step before the act binds.
 - **Alternative designs:** a different balance or staged design must keep both home-based and rotating authority across the ordinary workflow for materially binding acts. It never authorizes ordinary materially binding acts by an entirely home-based or entirely rotating workflow.
 - **When one member may decide alone:** if the rules lawfully allow a single member or sole officer to take a materially binding act, the workflow leading to that act must still include both continuity and rotation.
-- **Youth Seat:** including at least one [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat) is **recommended** for every covered body — and is the default representation pathway under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) whenever the covered body's acts materially affect [developing sentients](z_subcore_definitions/development_family_care.md#defp32-developing-sentient) or bind future generations under [Intergenerational Responsibility](z_subcore_definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), unless the decision record shows another pathway gives them an equal voice. Reserved Youth Seats make up less than half of the covered body's seats, and never close any other seat to young or developing sentients.
+- **Youth Seat:** including at least one [Youth Seat](z_subcore_definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat) is **recommended** for every covered body — and is the default representation pathway under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) whenever the covered body's acts materially affect [developing sentients](z_subcore_definitions/subcore_03.participation_development_family_care.md#defp32-developing-sentient) or bind future generations under [Intergenerational Responsibility](z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), unless the decision record shows another pathway gives them an equal voice. Reserved Youth Seats make up less than half of the covered body's seats, and never close any other seat to young or developing sentients.
 - **Publication:** the rules must publish a bounded formula for rotating service that members can understand before they serve, with no undefined discretion over its length, and the term, renewal, or stagger rules for home-based members. Those lengths are never changed in secret.
 
 #### 4.3 When Institution, Public-Institution, and Forum Rules Overlap
 
-Where institution rules, public-institution rules (including [Chapter Seven Independent Offices and Forums](core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums) and its attached subcores), and forum rules speak to the same binding body, the clearly adopted rule with the [Fullest Protective Effect](z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governs.
+Where institution rules, public-institution rules (including [Chapter Seven Independent Offices and Forums](core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums) and its attached subcores), and forum rules speak to the same binding body, the clearly adopted rule with the [Fullest Protective Effect](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governs.
 
 
 <a id="44-bounds-every-adopter-keeps"></a>
@@ -234,7 +234,7 @@ These bounds apply to every covered body, whatever the adopter publishes.
 
 The rotating-service bounds below distinguish deciding authority from support work:
 
-- **Covered:** members who hold voting, deciding, verifying, or authorizing authority over the covered body's [materially binding acts](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act), including panel or chamber members and any sole officer authorized to decide under [§4.2 The Hybrid Mix](#42-the-hybrid-mix).
+- **Covered:** members who hold voting, deciding, verifying, or authorizing authority over the covered body's [materially binding acts](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act), including panel or chamber members and any sole officer authorized to decide under [§4.2 The Hybrid Mix](#42-the-hybrid-mix).
 - **Not covered** ([Chapter Six §6.4 Delegation](core_06.000_functional_independence_separation_of_duties.md#64-delegation)): support, clerical, administrative, technical, research, or advisory staff who assist the covered body without deciding.
 - **No label evasion:** a role labeled support or advisory is still covered if it exercises practical deciding, gatekeeping, or veto power over those acts.
 
@@ -243,7 +243,7 @@ The rotating-service bounds below distinguish deciding authority from support wo
 Forum chambers and public institutions carry a Class C floor regardless of how other governed systems are classified:
 
 - **Forum chambers:** every [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forum family, forum, adjudicative body, internal chamber, division, or designated panel carries at least the **Class C** (*wide-impact, non-critical*) institutional design floor, stated in its chamber-creation document under **CF-15.405 §8** (*Chamber Authority Composition and Service Mechanics*).
-- **Public institutions:** every public institution — including the Independent Offices and Forums under [Chapter Seven Independent Offices and Forums](core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums) and its attached subcores — carries at least the **Class C** (*wide-impact, non-critical*) floor and follows its own founding subcore's term, rotation, and independence rules alongside this section, with the [Fullest Protective Effect](z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governing where both speak.
+- **Public institutions:** every public institution — including the Independent Offices and Forums under [Chapter Seven Independent Offices and Forums](core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums) and its attached subcores — carries at least the **Class C** (*wide-impact, non-critical*) floor and follows its own founding subcore's term, rotation, and independence rules alongside this section, with the [Fullest Protective Effect](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governing where both speak.
 
 ##### 4.4.3 Rotating-Spell Limits
 
@@ -272,7 +272,7 @@ Each covered body publishes bounded rotating attachment spells under these limit
 
 An entirely home-based or entirely rotating workflow fails [§4 Composition of Delegated Binding Bodies](#4-composition-of-delegated-binding-bodies) for ordinary materially binding acts. A temporary departure is permitted only when authorized by the owner's continuity rules and consistent with:
 
-- [Emergency and Contingency](z_subcore_definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency);
+- [Emergency and Contingency](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s52-emergency-and-contingency);
 - [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); and
 - [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action).
 
@@ -304,9 +304,9 @@ Every temporary departure must meet these limits:
   - [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies) (17.000 §8);
   - [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*), [Article XXX-A](core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure) (*Retrospective Review and Disclosure*), and [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 - Read with:
-  - [Temporary Continuity Authority](z_subcore_definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
-  - [System Capture](z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture);
-  - [Emergency and Contingency](z_subcore_definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency); and
+  - [Temporary Continuity Authority](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [System Capture](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture);
+  - [Emergency and Contingency](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s52-emergency-and-contingency); and
   - [§5 Emergencies](#5-emergencies) (*temporary hybrid-workflow departures when the covered body itself is uncompromised*).
 
 </details>
@@ -317,7 +317,7 @@ Every temporary departure must meet these limits:
 
 #### 6.1 No Lasting Power and Temporary Continuity Authority
 
-Any use of [Temporary Continuity Authority](z_subcore_definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) under this section is strictly bounded to containment, continuity, and restoration of ordinary governance:
+Any use of [Temporary Continuity Authority](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) under this section is strictly bounded to containment, continuity, and restoration of ordinary governance:
 
 - **No lasting power:** using temporary continuity authority to concentrate power for the long term or permanently redesign this Constitution or any institution is non-compliant.
 - **Assemblies and elections protected:** under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies), temporary continuity authority may never suspend an uncompromised assembly, extend any assembly or executive term, change the draw for sitting members, or postpone an election without Electoral Office certification under [Electoral Office §6 Emergencies](z_subcore_offices/subcore_07.services_electoral.md#6-emergencies).
@@ -349,7 +349,7 @@ If the regular governance bodies are partly compromised or unavailable, a tempor
   - **Seats stay separate:** seat ownership and class-scaled separation stay in force under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action), including the ban on merging the four seats for Class A, verifying its own continuation, holding a conflicted record, or hearing a challenge to its own act; and
 - **Review and challenge:**
   - **Prompt independent review:** independent secondary review must begin inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), conducted by:
-    - **Default reviewer:** an uncompromised **Integrity Forum** ([Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)) outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of both the compromised governance body and the steward of last resort; or
+    - **Default reviewer:** an uncompromised **Integrity Forum** ([Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)) outside the [Material Control Line](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) of both the compromised governance body and the steward of last resort; or
     - **Backup forum:** where the local Integrity Forum is itself compromised, conflicted, or unavailable, the next uncompromised step under [Chapter Fifteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_15.000_forum.md#63-cross-forum-anti-self-judging-rule) and [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (an Integrity Forum serving another or wider area, or the designated backup forum family); or
     - **Emergency panel:** where no ordinary forum step is uncompromised and has capacity, an emergency panel formed under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies);
   - **Assembly confirmation and revocation:** where a polity has assemblies under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies):
@@ -390,11 +390,11 @@ The response ends on a set date unless its continuation is proved, and ordinary 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Chapter Three (*Foundational Definitions*) definitions of
-  - [Initiating Seat](z_subcore_definitions/governance_architecture.md#defa-s32-initiating-seat),
-  - [Verify-or-Authorize Seat](z_subcore_definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat),
-  - [Record Seat](z_subcore_definitions/governance_architecture.md#defa-s37-record-seat),
-  - [Contest Seat](z_subcore_definitions/governance_architecture.md#defa-s31-contest-seat), and
-  - [Materially Binding Act Record](z_subcore_definitions/governance_architecture.md#defa-s34-materially-binding-act-record) (*canonical meanings*);
+  - [Initiating Seat](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat),
+  - [Verify-or-Authorize Seat](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat),
+  - [Record Seat](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat),
+  - [Contest Seat](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat), and
+  - [Materially Binding Act Record](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) (*canonical meanings*);
   - [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and
   - [§9 *Act Records and Attributable Handoffs*](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (*the four seats and universal Act Record minimum on any materially binding act — principle-layer requirement, not narrowable here*);
   - [Chapter Two §16.1](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard) (2.040 §16.1) (*shared stewardship standard*);
@@ -748,7 +748,7 @@ That mechanism must provide transfer, co-assignment, or external participation s
 
 The no-self-investigation rule also governs Standing Records under [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority):
 
-- **When independent verification triggers:** where the ordinary record-opening authority is the Standing Record's subject, a party claiming the contribution or alleging the violation, or an office in their [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line), the Standing Record routes to independent verification under that section.
+- **When independent verification triggers:** where the ordinary record-opening authority is the Standing Record's subject, a party claiming the contribution or alleging the violation, or an office in their [Material Control Line](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line), the Standing Record routes to independent verification under that section.
 - **Named route first:** the forum, independent investigative service, or pre-designated backup body acts according to the first route named by the System Charter, Institutional Charter, or backup designation.
 - **Default fallback:** where no route is named, the **Backup Record Authority** under [Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority) is the default record-opening authority.
 

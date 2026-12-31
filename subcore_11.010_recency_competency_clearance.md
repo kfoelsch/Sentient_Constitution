@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 11-A**. Until 2026-11-20 its text was in the former Chapter Seventeen (*Contribution Consequences*), now Chapter Eleven (*Contribution Consequences*): §3 was the second half of §3.1 (*Recency and Currentness*), and §§4.1–4.4 were §§3.2.1 to 3.2.4. Chapter Eleven (*Contribution Consequences*) keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 11-A**. Until 2026-11-20 its text was in the former Chapter Seventeen (*Contribution Consequences*), now Chapter Eleven (*Contribution Consequences*): §3 was the second half of §3.1 (*Recency and Currentness*), and §§4.1–4.4 were §§3.2.1 to 3.2.4. Chapter Eleven (*Contribution Consequences*) keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences), which keeps the decision order, independence from remedy, lock precedence, the definitions of competency bar and competency clearance, and one line for each guarantee in this file.
 > **Downstream:** [CI-19.205](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-1-shared-staffing-and-competency-requirement) (*appointment, competency, rotation, and removal*); [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (*retesting standards*).
@@ -56,9 +56,9 @@ How fast contribution fades and how a bar is set decide who can reach a role. An
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): informal and unpaid work meets bars on the same standard as formal credentials;
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every weight and clearance result shows what it rests on and who may contest it;
-    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): weights are calculated automatically, with no wait for manual approval;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): informal and unpaid work meets bars on the same standard as formal credentials;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): every weight and clearance result shows what it rests on and who may contest it;
+    - [Timeliness](z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness): weights are calculated automatically, with no wait for manual approval;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients reach roles they are ready for without needless barriers;
     - [Continuity](core_00.000_preamble.md#continuity): roles that others rely on are held by sentients who are ready for them;
@@ -174,7 +174,7 @@ How hard the bar is must match:
 <a id="roles-that-could-cause-severe-irreversible-harm"></a>
 **Roles that could cause severe, irreversible harm.** Where a role would let its holder cause severe harm that cannot be undone, the bar must require strong, independently verified evidence of reliability, gathered under conditions like those of the role. The bar is the same for every sentient, whatever its substrate.
 - **Inspection is a choice:** a sentient may offer an inspection of its own internal states as part of its evidence. No one may require it, press for it, or make it the only way to meet the bar.
-- **Terms of an offered inspection:** it needs the sentient's [Consent](z_subcore_definitions/agency_consent_expression.md#defp-s12-consent), with an independent representative available to it, and it goes no further than the stated question. The results are **Type N** data under [Subcore 4-D §7 Type N: Neurocognitive and Internal Data](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data), used only for that clearance and then sealed.
+- **Terms of an offered inspection:** it needs the sentient's [Consent](z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent), with an independent representative available to it, and it goes no further than the stated question. The results are **Type N** data under [Subcore 4-D §7 Type N: Neurocognitive and Internal Data](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data), used only for that clearance and then sealed.
 - **Declining costs nothing else:** declining is not a violation or evidence of unreliability, and it opens no Standing Record. It does not affect the sentient's rights, its continued running, or any other work or clearance.
 
 <a id="42-guarding-against-gatekeeping"></a>
@@ -283,7 +283,7 @@ A practice license or practice clearance may be required only where both the Pub
 A license or clearance requirement must pass the Avoidable Burden test and be adopted openly:
 
 - **Avoidable Burden test (nothing lighter protects them):**
-  - A license or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
+  - A license or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
   - The institution that adopts the requirement shows, on the Public Risk Office's finding, that it is necessary and proportionate to the harm in the finding. It must show that disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
   - The test is applied to each listed act and each practice level.
   - The lesser the harm in the finding, the more likely a lighter measure is enough.
@@ -342,7 +342,7 @@ Sub-licenses address emergencies and shortages, and ongoing verification keeps a
     - A learner may act under a supervisor who holds the license or clearance.
     - An emergency act, or one where no sentient who holds the license or clearance can be reached in time, is not barred.
   - **Timing and renewal:**
-    - A decision runs on the [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+    - A decision runs on the [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
     - At each review the requirement continues only where the office renews its finding and the Avoidable Burden showing is made again on it. A missed review is escalated and does not end it ([§4.5.3 Regular Review and Reopening](#453-regular-review-and-reopening)), and the review results are published.
 
 <a id="456-safeguards"></a>
@@ -371,7 +371,7 @@ How the issuers, equivalent routes, fees, and review of a practice license or pr
   - [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2) technical forum findings;
   - **CF-15.440** (*technical specialist forums*);
   - [Chapter Six §7](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7) *Seats held in common*.
-- Read with: [Chapter Five §3.1 Who Must Publish](core_05.000_charters.md#31-who-must-publish) (5.000 §3.1) (*Businesses and comparable forms*); [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Subcore 9-B §3.2 Scaling by Class](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) (S9-B §3.2).
+- Read with: [Chapter Five §3.1 Who Must Publish](core_05.000_charters.md#31-who-must-publish) (5.000 §3.1) (*Businesses and comparable forms*); [Domain-Specific Materiality](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Subcore 9-B §3.2 Scaling by Class](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) (S9-B §3.2).
 </details>
 
 <br>
@@ -390,7 +390,7 @@ The rules in **Article XIII-D** (*Practice Licenses and Practice Clearances*) an
 
 - **Practice levels and routes:**
   - **Two practice levels:**
-    - A license is for serious or irreversible harm, and an Operating Party that performs a licensed act for others is at least Class L. A clearance is for real but lesser harm and does not by itself give a class ([Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)).
+    - A license is for serious or irreversible harm, and an Operating Party that performs a licensed act for others is at least Class L. A clearance is for real but lesser harm and does not by itself give a class ([Domain-Specific Materiality](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)).
     - Either attaches to the sentient who performs the act, whatever the class of the Operating Party. A forum may move an act from one practice level to the other on a new finding, with published reasons.
   - **Equal routes:** An exam, a portfolio, an apprenticeship, practice verified by peers, and a license or clearance from another jurisdiction or forum count equally when they meet the same published standard.
 - **Supervision, hiring checks, and refusals:**
@@ -411,7 +411,7 @@ The rules in **Article XIII-D** (*Practice Licenses and Practice Clearances*) an
   - **Examination for market tightness:** for every other listed act, the Institutional Forum family examines on published evidence whether the options are limited. It does so when the act is listed, at each review of the requirement, and whenever a credible request shows that the options may have become limited.
     - **What counts:**
       - How many independent issuers can be reached, who controls them, their waits and fees, their refusals, and whether they accept every equal route.
-      - Options are limited where these keep sentients who have the competence, or could readily gain it, from the license or clearance, or where fewer than two independent issuers can be reached. They are also limited where the issuers for the act are past the [Market Concentration Threshold](z_subcore_definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) of [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable).
+      - Options are limited where these keep sentients who have the competence, or could readily gain it, from the license or clearance, or where fewer than two independent issuers can be reached. They are also limited where the issuers for the act are past the [Market Concentration Threshold](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) of [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable).
     - **Who may ask:** an applicant, a sentient who needs the service, an auditor, or a forum.
     - **What follows:** where the options are limited, the adopting document designates an issuer of last resort for the act. Until it does, the forum names an interim issuer. The issuer stands until a later examination finds that the options are no longer limited.
 - **What it must do:**
@@ -419,9 +419,9 @@ The rules in **Article XIII-D** (*Practice Licenses and Practice Clearances*) an
     - **When it acts:** no other issuer exists or can be reached, the others do not decide inside the tier window, or they refuse to take the application. It does not rehear a refusal on the merits, which goes to the route to contest it.
     - **It must decide:** it may not turn an application away for lack of capacity, to protect incumbents or other issuers, or on criteria of its own. It accepts every equal route.
   - **Timing, independence, and backstop:**
-    - **In time and at cost:** it decides inside the tier window that matches the risk of the act. Its fees are at cost and waived for any sentient who cannot pay, as for every issuer ([§4.5.6 Safeguards](#456-safeguards)), and it lowers them further where they would be an [Avoidable Burden](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
+    - **In time and at cost:** it decides inside the tier window that matches the risk of the act. Its fees are at cost and waived for any sentient who cannot pay, as for every issuer ([§4.5.6 Safeguards](#456-safeguards)), and it lowers them further where they would be an [Avoidable Burden](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
       - Silence grants nothing: where the window is missed, the Institutional Forum family has another issuer decide the application.
-    - **Independent:** it is an Institution of Class L or higher with its own Institutional Charter, takes the four seats, and is outside the control of practitioners, of other issuers, and of hosts. It is never also the host of last resort, and neither is in the other's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line).
+    - **Independent:** it is an Institution of Class L or higher with its own Institutional Charter, takes the four seats, and is outside the control of practitioners, of other issuers, and of hosts. It is never also the host of last resort, and neither is in the other's [Material Control Line](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
     - **A backstop:** it does not close or favor any other route, and the other issuers go on.
 
 <a id="463-sub-licenses"></a>
@@ -436,14 +436,14 @@ A sub-license lets a sentient perform specific acts listed for a practice licens
   - **What it covers:** only the acts it names, for only the place and need it names. It ends when the emergency or the shortage does, or earlier if the issuer withdraws it with reasons. Those served are told, wherever feasible, that the sentient acts under a sub-license.
 - **Credit, limits, and emergencies:**
   - **Credit:** acts performed under it, and their outcomes, are recorded and independently verified. They count toward the full license or clearance on the same published standard as any other route, and the sentient may apply at any time.
-  - **Never a way around:** it opens no gated pathway that a lock or an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) closes. It is not renewed in place of filling a lasting shortage, which the adopting document plans to end.
+  - **Never a way around:** it opens no gated pathway that a lock or an [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) closes. It is not renewed in place of filling a lasting shortage, which the adopting document plans to end.
   - **Emergency acts do not wait:** an act that [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances) does not bar in an emergency needs no sub-license. Verified acts of that kind count as credit too.
 
 <a id="464-joint-professional-practice"></a>
 
 ##### 4.6.4 Joint Professional Practice
 
-A joint professional practice lets a sentient or small practice of Class L or higher meet the duties of that class for its acts by adopting a host's published documents by reference. Specifically, it adopts the [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter) and [Charter Role Map](z_subcore_definitions/systems_institutions_charters.md#defc-s92-charter-role-map) of a host that carries the seats for those acts, whether or not they are listed for a practice license or practice clearance. A host may be a professional association, a cooperative, an employer, or a public registry. A hospital that employs surgeons is a host for them: its Institutional Charter and Charter Role Map are theirs.
+A joint professional practice lets a sentient or small practice of Class L or higher meet the duties of that class for its acts by adopting a host's published documents by reference. Specifically, it adopts the [Institutional Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) and [Charter Role Map](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) of a host that carries the seats for those acts, whether or not they are listed for a practice license or practice clearance. A host may be a professional association, a cooperative, an employer, or a public registry. A hospital that employs surgeons is a host for them: its Institutional Charter and Charter Role Map are theirs.
 
 - **Adopting a host:**
   - **Any work, with more for listed acts:** A practitioner may adopt a host for any acts its documents cover, so a practice with both listed and unlisted work can use one host for all of it.
@@ -456,7 +456,7 @@ A joint professional practice lets a sentient or small practice of Class L or hi
     - For those acts it satisfies [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) when the adopted documents state the minimum in [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state).
 - **What the host and the forums do:**
   - **Host duties and limits:**
-    - **What the host carries:** The host holds the verify-or-authorize, record, and contest seats for the practice's acts, outside the practitioner's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line), while the practitioner keeps the initiating seat.
+    - **What the host carries:** The host holds the verify-or-authorize, record, and contest seats for the practice's acts, outside the practitioner's [Material Control Line](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line), while the practitioner keeps the initiating seat.
       - When a member leaves, the host gives the member its Act Records and hands off the record seat, as [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats held in common*, *Leaving*) sets out.
     - **The host is itself covered:** A host is an Institution of Class L or higher that publishes its own Institutional Charter, and its key office-holders pass the formation check.
       - It takes the four seats, with an independent route outside itself, when it admits, disciplines, or removes a member ([Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), *The group's own acts*).
@@ -486,7 +486,7 @@ A host's terms and conduct are checked against open-route guarantees, anti-fixin
     - **Admission, refusal, and dues:**
       - **Admission:** The host must admit any sentient who holds the license or clearance for the act, by any accepted route or issuer, on published terms.
       - **Refusal:** The host may refuse only where one of the narrow gates in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to that sentient. It may not refuse for lack of capacity, to protect other hosts, or on a view of its own about competence beyond the clearance.
-      - **Dues:** The host sets dues at cost and waives or lowers them where they would be an [Avoidable Burden](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
+      - **Dues:** The host sets dues at cost and waives or lowers them where they would be an [Avoidable Burden](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
     - **Seats, discipline, and gaps:**
       - **Seats and class:** The host:
         - carries the same seats under the same rules as any host;
@@ -495,8 +495,8 @@ A host's terms and conduct are checked against open-route guarantees, anti-fixin
       - **Discipline and removal:** The host may discipline or remove a member only for cause and on published process, with contest to the Institutional Forum family.
       - **If none is designated:** Where no host of last resort is designated, the direct route stays open, and the gap is a defect to log and correct, never a basis for barring a practitioner from the work.
 - **Limits, failure, and sampling:**
-  - **No fixing:** A host may not set prices, fees for services, territories, or the number of practitioners. Its dues are published, tied to the cost of the seats it carries, and may not be used to keep sentients out ([Avoidable Burden](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
-  - **Not one operation:** Members who adopt the same host's published documents are not one operation under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) for that reason alone.
+  - **No fixing:** A host may not set prices, fees for services, territories, or the number of practitioners. Its dues are published, tied to the cost of the seats it carries, and may not be used to keep sentients out ([Avoidable Burden](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+  - **Not one operation:** Members who adopt the same host's published documents are not one operation under [Domain-Specific Materiality](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) for that reason alone.
   - **If a host fails:** When a host is dissolved, loses its certification, or is placed under a contraction order, its members have a **host replacement window** of ninety days by default. During that window, they may adopt another host or take the direct route without a gap in standing; the adopting document may publish another period with reasons.
   - **Sampling:** The host's certification under [Subcore 9-B §3.2 Scaling by Class](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) samples members' acts against the seats the host carries.
 

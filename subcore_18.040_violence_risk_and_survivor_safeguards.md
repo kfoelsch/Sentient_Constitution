@@ -30,9 +30,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Harm](z_subcore_definitions/harm_and_proportionality.md#defa15-harm) · [O](z_subcore_definitions/harm_and_proportionality.md#defa15-harm) · [M](z_subcore_definitions/harm_and_proportionality.md#harm-a) · [A](z_subcore_definitions/harm_and_proportionality.md#harm-a) · [C](z_subcore_definitions/harm_and_proportionality.md#harm-c)
-- [Redress and Remediation](z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [Procedural Fairness](z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Harm](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [O](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [M](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [A](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [C](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#harm-c)
+- [Redress and Remediation](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Procedural Fairness](z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](z_subcore_definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](z_subcore_definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](z_subcore_definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 
@@ -171,8 +171,8 @@ The rules below apply in every case about abuse, in any setting, whether or not 
 
 The two terms mean:
 
-- **Pattern of abuse:** [harassment or bullying](z_subcore_definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), stalking, threats, coercion, or violence that repeats or combines, including online or through others.
-- **Targeted attack:** harm done to a sentient because of who they are or are believed to be, such as for a [protected characteristic](z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics). One act is enough. It protects every sentient alike, whatever group they or the attacker belong to.
+- **Pattern of abuse:** [harassment or bullying](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa14-harassment-and-bullying), stalking, threats, coercion, or violence that repeats or combines, including online or through others.
+- **Targeted attack:** harm done to a sentient because of who they are or are believed to be, such as for a [protected characteristic](z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics). One act is enough. It protects every sentient alike, whatever group they or the attacker belong to.
 
 <a id="522-what-a-forum-must-do"></a>
 ##### 5.2.2 What a Forum Must Do
@@ -192,7 +192,7 @@ These limits protect everyone involved:
 - **The past is not proof:** each new act must be proven on its own evidence. An earlier violation may help show a link, a purpose, or a risk, but never by itself that the new act happened.
 - **Only final violation findings:** accusations, dropped cases, and overturned violation findings do not count as earlier violations. Older ones weigh less where the sentient has since repaired the harm.
 - **Reasons must be shown:** targeting is proven by evidence of why the sentient was chosen. It is not assumed because the two differ, and an opinion, belief, or disagreement alone is not abuse.
-- **Institutions that repeat it:** where a public body or institution defends a repeated pattern of its own acts as legitimate, a forum reviews that defense under [high scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). A proven pattern also lowers the bar for dissolving it, under [Subcore 12-C §9.2 A Lower Bar Where Abuse Is Proven](subcore_12.030_consequence_orders_dissolution.md#92-a-lower-bar-where-abuse-is-proven).
+- **Institutions that repeat it:** where a public body or institution defends a repeated pattern of its own acts as legitimate, a forum reviews that defense under [high scrutiny](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny). A proven pattern also lowers the bar for dissolving it, under [Subcore 12-C §9.2 A Lower Bar Where Abuse Is Proven](subcore_12.030_consequence_orders_dissolution.md#92-a-lower-bar-where-abuse-is-proven).
 
 <a id="6-statistical-process-control-in-protection-services"></a>
 ### 6. Statistical Process Control in Protection Services

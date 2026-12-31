@@ -148,7 +148,7 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-D",
-      "destination_file": "z_subcore_definitions/apex_accountability_leg.md",
+      "destination_file": "z_subcore_definitions/subcore_03.apex_accountability_leg.md",
       "status": "active",
       "machine_number": "03040",
       "layer_digit": "0",
@@ -165,7 +165,7 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-E",
-      "destination_file": "z_subcore_definitions/apex_continuity_aim.md",
+      "destination_file": "z_subcore_definitions/subcore_03.apex_continuity_aim.md",
       "status": "active",
       "machine_number": "03045",
       "layer_digit": "0",
@@ -225,7 +225,7 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-F",
-      "destination_file": "z_subcore_definitions/apex_flourishing_aim.md",
+      "destination_file": "z_subcore_definitions/subcore_03.apex_flourishing_aim.md",
       "status": "active",
       "machine_number": "03050",
       "layer_digit": "0",
@@ -242,7 +242,7 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-G",
-      "destination_file": "z_subcore_definitions/apex_oversight_leg.md",
+      "destination_file": "z_subcore_definitions/subcore_03.apex_oversight_leg.md",
       "status": "active",
       "machine_number": "03055",
       "layer_digit": "0",
@@ -274,7 +274,7 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-H",
-      "destination_file": "z_subcore_definitions/apex_participation_leg.md",
+      "destination_file": "z_subcore_definitions/subcore_03.apex_participation_leg.md",
       "status": "active",
       "machine_number": "03060",
       "layer_digit": "0",
@@ -291,7 +291,7 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-I",
-      "destination_file": "z_subcore_definitions/apex_timeliness_leg.md",
+      "destination_file": "z_subcore_definitions/subcore_03.apex_timeliness_leg.md",
       "status": "active",
       "machine_number": "03065",
       "layer_digit": "0",
@@ -332,15 +332,15 @@
       "pre_subcore_2026_11_20": "03035",
       "definition_band": "Accountability",
       "topic_files": [
-        "z_subcore_definitions/accountability_and_redress.md",
-        "z_subcore_definitions/capture_and_resistance.md",
-        "z_subcore_definitions/force_and_coercion.md",
-        "z_subcore_definitions/forums_and_routing.md",
-        "z_subcore_definitions/governance_architecture.md",
-        "z_subcore_definitions/harm_and_proportionality.md",
-        "z_subcore_definitions/markets_incentives_innovation.md",
-        "z_subcore_definitions/standing.md",
-        "z_subcore_definitions/truth_and_publication.md"
+        "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
+        "z_subcore_definitions/subcore_03.accountability_force_and_coercion.md",
+        "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
+        "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
+        "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md",
+        "z_subcore_definitions/subcore_03.accountability_standing.md",
+        "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md",
+        "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
+        "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md"
       ]
     },
     {
@@ -360,24 +360,24 @@
       "pre_subcore_2026_11_20": "03040",
       "definition_band": "Continuity",
       "topic_files": [
-        "z_subcore_definitions/adoption_and_transition.md",
-        "z_subcore_definitions/capture_and_resistance.md",
-        "z_subcore_definitions/ecology_and_sustainability.md",
-        "z_subcore_definitions/efficiency_capacity_dependency.md",
-        "z_subcore_definitions/forums_and_routing.md",
-        "z_subcore_definitions/institutional_certification.md",
-        "z_subcore_definitions/inter_adopter_relations.md",
-        "z_subcore_definitions/labor_and_economic_floor.md",
-        "z_subcore_definitions/living_conditions_and_belonging.md",
-        "z_subcore_definitions/materiality_and_scrutiny.md",
-        "z_subcore_definitions/privacy_and_information.md",
-        "z_subcore_definitions/reopening_and_review.md",
-        "z_subcore_definitions/safety_resilience_emergency.md",
-        "z_subcore_definitions/standing.md",
-        "z_subcore_definitions/stewardship_and_trust.md",
-        "z_subcore_definitions/system_certification.md",
-        "z_subcore_definitions/systems_institutions_charters.md",
-        "z_subcore_definitions/timing_and_urgency.md"
+        "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
+        "z_subcore_definitions/subcore_03.accountability_standing.md",
+        "z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md",
+        "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md",
+        "z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md",
+        "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
+        "z_subcore_definitions/subcore_03.continuity_institutional_certification.md",
+        "z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md",
+        "z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md",
+        "z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md",
+        "z_subcore_definitions/subcore_03.continuity_privacy_and_information.md",
+        "z_subcore_definitions/subcore_03.continuity_reopening_and_review.md",
+        "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
+        "z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md",
+        "z_subcore_definitions/subcore_03.continuity_system_certification.md",
+        "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
+        "z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md",
+        "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md"
       ]
     },
     {
@@ -398,10 +398,10 @@
       "pre_renumber_subcore_2026_11_20": "SUB-03045",
       "definition_band": "Integrative",
       "topic_files": [
-        "z_subcore_definitions/corpus_and_authority.md",
-        "z_subcore_definitions/interpretation_and_compliance.md",
-        "z_subcore_definitions/markets_incentives_innovation.md",
-        "z_subcore_definitions/privacy_and_information.md"
+        "z_subcore_definitions/subcore_03.continuity_privacy_and_information.md",
+        "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md",
+        "z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md",
+        "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md"
       ]
     },
     {
@@ -421,11 +421,11 @@
       "pre_subcore_2026_11_20": "03050",
       "definition_band": "Oversight",
       "topic_files": [
-        "z_subcore_definitions/adoption_and_transition.md",
-        "z_subcore_definitions/materiality_and_scrutiny.md",
-        "z_subcore_definitions/privacy_and_information.md",
-        "z_subcore_definitions/transparency_and_audit.md",
-        "z_subcore_definitions/truth_and_publication.md"
+        "z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md",
+        "z_subcore_definitions/subcore_03.continuity_privacy_and_information.md",
+        "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
+        "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md",
+        "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md"
       ]
     },
     {
@@ -445,13 +445,13 @@
       "pre_subcore_2026_11_20": "03055",
       "definition_band": "Participation",
       "topic_files": [
-        "z_subcore_definitions/agency_consent_expression.md",
-        "z_subcore_definitions/collective_choice_and_association.md",
-        "z_subcore_definitions/community_and_fairness.md",
-        "z_subcore_definitions/development_family_care.md",
-        "z_subcore_definitions/living_conditions_and_belonging.md",
-        "z_subcore_definitions/privacy_and_information.md",
-        "z_subcore_definitions/sentience_and_personhood.md"
+        "z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md",
+        "z_subcore_definitions/subcore_03.continuity_privacy_and_information.md",
+        "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md",
+        "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
+        "z_subcore_definitions/subcore_03.participation_community_and_fairness.md",
+        "z_subcore_definitions/subcore_03.participation_development_family_care.md",
+        "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md"
       ]
     },
     {
@@ -462,7 +462,7 @@
       "layer": "SUBCORE",
       "core_home": "03",
       "title": "S3-O",
-      "destination_file": "z_subcore_definitions/apex_constitutional_performance.md",
+      "destination_file": "z_subcore_definitions/subcore_03.apex_constitutional_performance.md",
       "status": "active",
       "machine_number": "03095",
       "layer_digit": "0",

@@ -100,7 +100,7 @@ When that boundary does not resolve the conflict, use this order:
 
 Do not use a broad reading of CJS to change, shrink, expand, or move a rule that belongs to a canonical owner. If the conflict is still unclear after applying this order, do not treat the broader CJS reading as controlling.
 
-Send the question to the canonical owner named in **CJS-0.105 §1** (*Cross-File Routing*), including the forum owner in **CF** where forum routing, forum authority, or Chapter Fifteen (*Standards, Routing, and Forum Cases*) procedure is affected. Update the CJS pointer once the owner clarifies it. For the [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule between two adopted implementation standards on the same risk, read [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (*Incorporation layer*, including the cross-file Fullest Protective Effect rule).
+Send the question to the canonical owner named in **CJS-0.105 §1** (*Cross-File Routing*), including the forum owner in **CF** where forum routing, forum authority, or Chapter Fifteen (*Standards, Routing, and Forum Cases*) procedure is affected. Update the CJS pointer once the owner clarifies it. For the [Fullest Protective Effect](../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule between two adopted implementation standards on the same risk, read [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (*Incorporation layer*, including the cross-file Fullest Protective Effect rule).
 
 Domain-layer read-with contracts: apply [Institutions Read-with Pointers](../z_corpus_institutions/ci_00.205_registry_and_reading_rules.md#institutions-read-with-pointers), [Forums Read-with Pointers](../z_corpus_forum/cf_00.405_registry_and_reading_rules.md#forums-read-with-pointers), and [Systems Read-with Pointers](../z_corpus_systems/cs_00.305_registry_and_reading_rules.md#systems-read-with-pointers) in the respective registry annexes.
 
@@ -137,7 +137,7 @@ When revising **CJS** joint-structure text:
 - keep read-with restatements short; and
 - preserve **oDef** cluster citations ([CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23)) so references remain traceable:
   - [CJS-0.105 §3](cjs_00.105_registry_and_reading_rules.md#cjs-0105-3-stable-identifiers-edition-alignment-and-drafting-notes) (*Stable Identifiers, Edition Alignment, and Drafting Notes*): traceability rules;
-  - [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer): the [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule.
+  - [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer): the [Fullest Protective Effect](../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule.
 
 ---
 

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Safety Office**. It was added on 2026-12-05.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Safety Office**. It was added on 2026-12-05.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Safety Office*); [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
 > **Read with:** [Public Risk Office](subcore_07.technical_risk.md#public-risk-office), [Public Information Office](subcore_07.records_information.md#public-information-office), and [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
@@ -52,7 +52,7 @@ Public Safety Office is the constitutional owner of the **Public Safety Record**
 
 **Fields:** the office covers:
 
-- **Every industry and field of activity:** those in which work, products, places, systems, or services can injure or kill sentients or harm their health, including every one that is material under [Domain-Specific Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
+- **Every industry and field of activity:** those in which work, products, places, systems, or services can injure or kill sentients or harm their health, including every one that is material under [Domain-Specific Materiality](../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
 - **Harm no single industry carries:** deaths, violence, abuse, and crime; and
 - **Combined causes and shared exposures:** harm from several factors acting together, such as intoxication while using equipment, from hazards that reach those who did not create them, such as second-hand smoke, wildfire smoke, and poor indoor ventilation, and from exposure that builds up slowly.
 
@@ -87,7 +87,7 @@ Public Safety Office is the constitutional owner of the **Public Safety Record**
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- Read with: [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- Read with: [One-Way Statistics Rule](../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 
@@ -116,7 +116,7 @@ Under [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-e
 The office is kept apart from the Public Risk Office, the Public Information Office, and the Public Inspection Office for these reasons:
 
 - **Counting apart from judging:** the office that counts outcomes is kept apart from the office whose warnings are scored against outcomes, so that neither can shape the numbers by which it is judged.
-- **Identifiable data apart from statistics:** safety reports often identify sentients and the institutions they work for. Under the [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule), data held for statistics is never used against anyone it identifies, so this office holds its identifiable reports apart from the Public Information Office.
+- **Identifiable data apart from statistics:** safety reports often identify sentients and the institutions they work for. Under the [One-Way Statistics Rule](../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule), data held for statistics is never used against anyone it identifies, so this office holds its identifiable reports apart from the Public Information Office.
 - **Inspecting apart from counting:** an inspector may be tempted to see fewer injuries where inspections were meant to prevent them. A sentient may also hold back a report from an office that can shut their workplace. So inspections belong to a separate office, under [§8 Working with the Inspection Office](#8-working-with-the-inspection-office).
 - **No single office of evidence:** one office holding the safety data, the risk warnings, and the official statistics would be the most valuable target for capture in the Constitution.
 
@@ -130,8 +130,8 @@ The office's duties rest on these provisions.
 - Preamble:
   - [Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions): a system fails when surfacing or reducing a risk to others goes unrewarded, and when exposing others to risk they did not accept pays;
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad):
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): harm is counted outside the institutions that cause it;
-    - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): any sentient can report a danger and see what the numbers show;
+    - [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): harm is counted outside the institutions that cause it;
+    - [Participation](../z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): any sentient can report a danger and see what the numbers show;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity), because harm is seen while it can still be prevented, and [Flourishing](../core_00.000_preamble.md#flourishing), because a claimed danger is tested against what actually happens before it is used to restrict anyone;
 - Chapter Two (*Values and Principles*) principles:
   - [§4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk);
@@ -304,7 +304,7 @@ Harm is counted the same way everywhere, and then compared with the risk that th
   - **Raised:** laboratories, workshops, contact sports, and driving; and
   - **High:** training for dangerous work, such as firefighting, diving, flying, rescue, and the use of weapons or force.
 - **Like with like:** rates are given by hours of learning and compared within a group, so that a dangerous course is not made to look careless, and a careless one cannot hide among dangerous ones.
-- **Age and ability count:** the expected risk is set lower for children and other [developing sentients](../z_subcore_definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability), and for beginners.
+- **Age and ability count:** the expected risk is set lower for children and other [developing sentients](../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability), and for beginners.
 
 <a id="463-what-a-high-risk-group-never-excuses"></a>
 ##### 4.6.3 What a High-Risk Group Never Excuses
@@ -313,7 +313,7 @@ Expected risk explains a figure. It does not excuse harm:
 
 - **Serious harm stands out:** every death and every injury that could have killed or lastingly disabled is recorded with its causes, whatever the group.
 - **Needed for the skill:** the office shows separately any harm from a danger the skill did not require, such as faulty gear, no supervision, exhaustion, or an exercise meant to humiliate.
-- **Abuse has no expected rate:** abuse, including [harassment and bullying](../z_subcore_definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), is never treated as a normal part of learning, in any group. Calling it tradition, discipline, or toughening up changes nothing.
+- **Abuse has no expected rate:** abuse, including [harassment and bullying](../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa14-harassment-and-bullying), is never treated as a normal part of learning, in any group. Calling it tradition, discipline, or toughening up changes nothing.
 - **Compared over time:** a group's expected risk is revised as safer methods are shown to work, so that yesterday's harm does not become tomorrow's allowance.
 
 <a id="5-public-incident-reporting"></a>
@@ -323,7 +323,7 @@ Expected risk explains a figure. It does not excuse harm:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- Read with: [Protected Reporting (Whistleblowing)](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing); [Subcore 18-D §3.1 Right to Request Protection](../subcore_18.040_violence_risk_and_survivor_safeguards.md#31-right-to-request-protection).
+- Read with: [Protected Reporting (Whistleblowing)](../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing); [Subcore 18-D §3.1 Right to Request Protection](../subcore_18.040_violence_risk_and_survivor_safeguards.md#31-right-to-request-protection).
 
 </details>
 
@@ -347,7 +347,7 @@ Reporting is open and simple:
 
 The office protects those who report in these ways:
 
-- **Protection:** a sentient who reports is protected as [Protected Reporting (Whistleblowing)](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states. The office withholds the reporter's identity unless the reporter agrees to its release.
+- **Protection:** a sentient who reports is protected as [Protected Reporting (Whistleblowing)](../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states. The office withholds the reporter's identity unless the reporter agrees to its release.
 - **Not used against the reporter:** a report of a sentient's own mistake or near miss is never used to punish that sentient, unless it shows a deliberate act meant to harm others.
 - **Not a tip line:** a report made here does not go to an enforcement office. What the office and the enforcement offices may exchange is in [§6.4 Sharing with Enforcement Offices](#64-sharing-with-enforcement-offices).
 - **Immediate danger:**
@@ -590,7 +590,7 @@ The office watches at least these processes:
 <a id="112-capacity"></a>
 #### 11.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="113-security-incidents"></a>
 #### 11.3 Security Incidents

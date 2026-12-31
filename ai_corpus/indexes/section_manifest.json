@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-31T15:56:07+00:00",
+  "generated_at": "2026-12-31T16:09:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -4586,7 +4586,7 @@
         {"header":"9.4 Learning from Patterns","level":4,"line_start":344,"line_end":352,"anchor":"#94-learning-from-patterns"}
       ]
     },
-    "z_subcore_definitions/accountability_and_redress.md": {
+    "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md": {
       "total_lines": 1622,
       "sections": [
         {"header":"DEFINITIONS: ACCOUNTABILITY AND REDRESS","level":1,"line_start":2,"line_end":1622,"anchor":"#definitions-accountability-and-redress"},
@@ -4621,242 +4621,7 @@
         {"header":"Def.A-S2.2 Protected Reporting Retaliation and Access Interference","level":4,"line_start":1575,"line_end":1622,"anchor":"#protected-reporting-retaliation-and-access-interference"}
       ]
     },
-    "z_subcore_definitions/adoption_and_transition.md": {
-      "total_lines": 459,
-      "sections": [
-        {"header":"DEFINITIONS: ADOPTION AND TRANSITION","level":1,"line_start":2,"line_end":459,"anchor":"#definitions-adoption-and-transition"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":29,"anchor":null},
-        {"header":"Def.C-I1 Adoption Charter","level":3,"line_start":30,"line_end":110,"anchor":"#adoption-charter"},
-        {"header":"Def.C-I2 Adoption Transition","level":3,"line_start":111,"line_end":176,"anchor":"#adoption-transition"},
-        {"header":"Def.C-I3 Adoption Transition Record","level":3,"line_start":177,"line_end":258,"anchor":"#adoption-transition-record"},
-        {"header":"Def.C-I45 Restraint Record","level":3,"line_start":259,"line_end":314,"anchor":"#restraint-record"},
-        {"header":"Def.O-I1 Adoption Transition Gate","level":3,"line_start":315,"line_end":383,"anchor":"#adoption-transition-gate"},
-        {"header":"Def.O-I2 Adoption Transition Gate Criteria","level":3,"line_start":384,"line_end":459,"anchor":"#adoption-transition-gate-criteria"}
-      ]
-    },
-    "z_subcore_definitions/agency_consent_expression.md": {
-      "total_lines": 884,
-      "sections": [
-        {"header":"DEFINITIONS: AGENCY CONSENT EXPRESSION","level":1,"line_start":2,"line_end":884,"anchor":"#definitions-agency-consent-expression"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.P-I4 Freedom (Bounded Agency)","level":3,"line_start":28,"line_end":101,"anchor":"#freedom-bounded-agency"},
-        {"header":"Def.P-I9 Non-Imposition (Cooperative Interaction)","level":3,"line_start":102,"line_end":137,"anchor":"#non-imposition-cooperative-interaction"},
-        {"header":"Def.P-S1 Agency, Consent, and Anti-Coercion","level":3,"line_start":138,"line_end":457,"anchor":"#agency-consent-and-anti-coercion-semi-independent"},
-        {"header":"Def.P-S1.1 Coercion and Manipulation","level":4,"line_start":159,"line_end":227,"anchor":"#coercion-and-manipulation-constitutional"},
-        {"header":"Def.P-S1.2 Consent","level":4,"line_start":228,"line_end":291,"anchor":"#consent-constitutional"},
-        {"header":"Def.P-S1.3 Consent, Sexual","level":4,"line_start":292,"line_end":369,"anchor":"#consent-sexual"},
-        {"header":"Def.P-S1.4 Meaningful Agency","level":4,"line_start":370,"line_end":457,"anchor":"#meaningful-agency"},
-        {"header":"Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity","level":3,"line_start":458,"line_end":884,"anchor":"#self-determination-and-meaningful-agency-cluster"},
-        {"header":"Def.P4.1 Educational Agency","level":4,"line_start":504,"line_end":575,"anchor":"#educational-agency"},
-        {"header":"Def.P4.2 Expression","level":4,"line_start":576,"line_end":676,"anchor":"#expression-constitutional"},
-        {"header":"Def.P4.3 Hard Content","level":4,"line_start":677,"line_end":766,"anchor":"#hard-content"},
-        {"header":"Def.P4.4 Self-Determination","level":4,"line_start":767,"line_end":817,"anchor":"#self-determination-constitutional"},
-        {"header":"Def.P4.5 Volitional Integrity","level":4,"line_start":818,"line_end":884,"anchor":"#volitional-integrity"}
-      ]
-    },
-    "z_subcore_definitions/apex_accountability_leg.md": {
-      "total_lines": 188,
-      "sections": [
-        {"header":"SUBCORE 3-D: ACCOUNTABILITY (TETRAD LEG)","level":1,"line_start":2,"line_end":188,"anchor":"#subcore-3-d-accountability-tetrad-leg"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":52,"line_end":65,"anchor":null},
-        {"header":"2. Why Accountability Is a Leg of the Tetrad","level":3,"line_start":66,"line_end":86,"anchor":null},
-        {"header":"Def.A^ Accountability: Head Definition","level":3,"line_start":87,"line_end":123,"anchor":"#accountability-head-definition"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":124,"line_end":144,"anchor":"#accountability-leg-decomposition"},
-        {"header":"Measuring Accountability","level":3,"line_start":145,"line_end":188,"anchor":"#accountability-measurement-family"}
-      ]
-    },
-    "z_subcore_definitions/apex_constitutional_performance.md": {
-      "total_lines": 100,
-      "sections": [
-        {"header":"Def.M^ SUBCORE 3-J: CONSTITUTIONAL PERFORMANCE (MEASUREMENT FAMILY)","level":1,"line_start":4,"line_end":100,"anchor":"#subcore-3-j-constitutional-performance-measurement-family"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":32,"line_end":41,"anchor":null},
-        {"header":"2. Why Constitutional Performance Is Measured","level":3,"line_start":42,"line_end":64,"anchor":null},
-        {"header":"Measuring Constitutional Performance","level":3,"line_start":65,"line_end":100,"anchor":"#measuring-constitutional-performance"}
-      ]
-    },
-    "z_subcore_definitions/apex_continuity_aim.md": {
-      "total_lines": 193,
-      "sections": [
-        {"header":"SUBCORE 3-E: CONTINUITY (CONSTITUTIONAL AIM)","level":1,"line_start":4,"line_end":193,"anchor":"#subcore-3-e-continuity-constitutional-aim"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":46,"line_end":59,"anchor":null},
-        {"header":"2. Why Continuity Is a Constitutional Aim","level":3,"line_start":60,"line_end":79,"anchor":null},
-        {"header":"Def.C^ Continuity: Head Definition","level":3,"line_start":80,"line_end":120,"anchor":"#continuity-head-definition"},
-        {"header":"Constitutional Aim Decomposition","level":3,"line_start":121,"line_end":162,"anchor":"#continuity-aim-decomposition"},
-        {"header":"Measuring Continuity","level":3,"line_start":163,"line_end":193,"anchor":"#measuring-continuity"}
-      ]
-    },
-    "z_subcore_definitions/apex_flourishing_aim.md": {
-      "total_lines": 174,
-      "sections": [
-        {"header":"SUBCORE 3-F: FLOURISHING (CONSTITUTIONAL AIM)","level":1,"line_start":2,"line_end":174,"anchor":"#subcore-3-f-flourishing-constitutional-aim"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":40,"line_end":53,"anchor":null},
-        {"header":"2. Why Flourishing Is a Constitutional Aim","level":3,"line_start":54,"line_end":74,"anchor":null},
-        {"header":"Def.F^ Flourishing: Head Definition","level":3,"line_start":75,"line_end":112,"anchor":"#flourishing-head-definition"},
-        {"header":"Constitutional Aim Decomposition","level":3,"line_start":113,"line_end":143,"anchor":"#flourishing-aim-decomposition"},
-        {"header":"Measuring Flourishing","level":3,"line_start":144,"line_end":174,"anchor":"#measuring-flourishing"}
-      ]
-    },
-    "z_subcore_definitions/apex_oversight_leg.md": {
-      "total_lines": 201,
-      "sections": [
-        {"header":"SUBCORE 3-G: OVERSIGHT (TETRAD LEG)","level":1,"line_start":2,"line_end":201,"anchor":"#subcore-3-g-oversight-tetrad-leg"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":46,"line_end":59,"anchor":null},
-        {"header":"2. Why Oversight Is a Leg of the Tetrad","level":3,"line_start":60,"line_end":85,"anchor":null},
-        {"header":"Def.O^ Oversight: Head Definition","level":3,"line_start":86,"line_end":142,"anchor":"#oversight-head-definition"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":143,"line_end":168,"anchor":"#oversight-leg-decomposition"},
-        {"header":"Measuring Oversight","level":3,"line_start":169,"line_end":201,"anchor":"#measuring-oversight"}
-      ]
-    },
-    "z_subcore_definitions/apex_participation_leg.md": {
-      "total_lines": 203,
-      "sections": [
-        {"header":"SUBCORE 3-H: PARTICIPATION (TETRAD LEG)","level":1,"line_start":2,"line_end":203,"anchor":"#subcore-3-h-participation-tetrad-leg"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":50,"line_end":63,"anchor":null},
-        {"header":"2. Why Participation Is a Leg of the Tetrad","level":3,"line_start":64,"line_end":88,"anchor":null},
-        {"header":"Def.P^ Participation: Head Definition","level":3,"line_start":89,"line_end":142,"anchor":"#participation-head-definition"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":143,"line_end":165,"anchor":"#participation-leg-decomposition"},
-        {"header":"Measuring Participation","level":3,"line_start":166,"line_end":203,"anchor":"#measuring-participation"}
-      ]
-    },
-    "z_subcore_definitions/apex_timeliness_leg.md": {
-      "total_lines": 177,
-      "sections": [
-        {"header":"SUBCORE 3-I: TIMELINESS (TETRAD LEG)","level":1,"line_start":2,"line_end":177,"anchor":"#subcore-3-i-timeliness-tetrad-leg"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":46,"line_end":59,"anchor":null},
-        {"header":"2. Why Timeliness Is a Leg of the Tetrad","level":3,"line_start":60,"line_end":82,"anchor":null},
-        {"header":"Def.T^ Timeliness: Head Definition","level":3,"line_start":83,"line_end":125,"anchor":"#timeliness-head-definition"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":126,"line_end":150,"anchor":"#timeliness-leg-decomposition"},
-        {"header":"Measuring Timeliness","level":3,"line_start":151,"line_end":177,"anchor":"#measuring-timeliness"}
-      ]
-    },
-    "z_subcore_definitions/capture_and_resistance.md": {
-      "total_lines": 460,
-      "sections": [
-        {"header":"DEFINITIONS: CAPTURE AND RESISTANCE","level":1,"line_start":2,"line_end":460,"anchor":"#definitions-capture-and-resistance"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
-        {"header":"Def.A-I2 Duty to Resist","level":3,"line_start":27,"line_end":74,"anchor":"#duty-to-resist"},
-        {"header":"Def.A-I8 Subversion","level":3,"line_start":75,"line_end":136,"anchor":"#subversion"},
-        {"header":"Def.C-S10 Systemic Effects and Capture","level":3,"line_start":137,"line_end":460,"anchor":"#systemic-effects-and-capture-semi-independent"},
-        {"header":"Def.C-S10.1 Anti-Capture","level":4,"line_start":158,"line_end":243,"anchor":"#anti-capture"},
-        {"header":"Def.C-S10.2 System Capture","level":4,"line_start":244,"line_end":331,"anchor":"#system-capture"},
-        {"header":"Def.C-S10.3 Systemic","level":4,"line_start":332,"line_end":395,"anchor":"#systemic"},
-        {"header":"Def.C-S10.4 Systemic Materiality","level":4,"line_start":396,"line_end":460,"anchor":"#systemic-materiality"}
-      ]
-    },
-    "z_subcore_definitions/collective_choice_and_association.md": {
-      "total_lines": 1191,
-      "sections": [
-        {"header":"DEFINITIONS: COLLECTIVE CHOICE AND ASSOCIATION","level":1,"line_start":2,"line_end":1191,"anchor":"#definitions-collective-choice-and-association"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.P-S2 Assembly, Collective Organization, and Institutional Formation","level":3,"line_start":28,"line_end":715,"anchor":"#assembly-collective-organization-institutional-formation-cluster"},
-        {"header":"Def.P-S2.1 Assembly","level":4,"line_start":97,"line_end":170,"anchor":"#assembly-constitutional"},
-        {"header":"Def.P-S2.2 Business Creation","level":4,"line_start":171,"line_end":265,"anchor":"#business-creation-constitutional"},
-        {"header":"Def.P-S2.3 Collective Organization","level":4,"line_start":266,"line_end":350,"anchor":"#collective-organization-constitutional"},
-        {"header":"Def.P-S2.4 Commercial Compliance","level":4,"line_start":351,"line_end":433,"anchor":"#commercial-compliance"},
-        {"header":"Def.P-S2.8 Political Party","level":4,"line_start":434,"line_end":491,"anchor":"#political-party"},
-        {"header":"Def.P-S2.6 Public and Shared Spaces","level":4,"line_start":492,"line_end":563,"anchor":"#public-and-shared-spaces"},
-        {"header":"Def.P-S2.5 System Creation","level":4,"line_start":564,"line_end":655,"anchor":"#system-creation-constitutional"},
-        {"header":"Def.P-S2.7 Worker Union","level":4,"line_start":656,"line_end":715,"anchor":"#worker-union"},
-        {"header":"Def.P-S6 Stakeholder Status and Weight","level":3,"line_start":716,"line_end":896,"anchor":"#stakeholder-status-and-weight-cluster"},
-        {"header":"Def.P-S6.1 Stakeholder","level":4,"line_start":735,"line_end":805,"anchor":"#stakeholder"},
-        {"header":"Def.P-S6.2 Stakeholder Weight","level":4,"line_start":806,"line_end":896,"anchor":"#stakeholder-weight"},
-        {"header":"Def.P2 Binding Stakeholder Choice","level":3,"line_start":897,"line_end":1191,"anchor":"#binding-stakeholder-choice-cluster"},
-        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":4,"line_start":998,"line_end":1068,"anchor":"#binding-stakeholder-choice-decision-resolution-requirements"},
-        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":4,"line_start":1069,"line_end":1124,"anchor":"#stakeholder-representation-and-weight-limits-binding-stakeholder-choice"},
-        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":4,"line_start":1125,"line_end":1191,"anchor":"#stakeholder-rights-collision-record-binding-stakeholder-choice"}
-      ]
-    },
-    "z_subcore_definitions/community_and_fairness.md": {
-      "total_lines": 770,
-      "sections": [
-        {"header":"DEFINITIONS: COMMUNITY AND FAIRNESS","level":1,"line_start":2,"line_end":770,"anchor":"#definitions-community-and-fairness"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":29,"anchor":null},
-        {"header":"Def.P-I1 Accessibility","level":3,"line_start":30,"line_end":111,"anchor":"#accessibility-constitutional"},
-        {"header":"Def.P-I2 Constitutional Community","level":3,"line_start":112,"line_end":161,"anchor":"#constitutional-community"},
-        {"header":"Def.P-I7 Minority","level":3,"line_start":162,"line_end":209,"anchor":"#minority"},
-        {"header":"Def.P-I10 Ordinary Participation","level":3,"line_start":210,"line_end":265,"anchor":"#ordinary-participation"},
-        {"header":"Def.P-S3 Fairness, Protected Characteristics, and Nondiscrimination","level":3,"line_start":266,"line_end":770,"anchor":"#fairness-and-protected-status-semi-independent"},
-        {"header":"Def.P-S3.1 Procedural Fairness","level":4,"line_start":294,"line_end":376,"anchor":"#procedural-fairness-constitutional"},
-        {"header":"Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact","level":4,"line_start":377,"line_end":460,"anchor":"#protected-characteristic-proxying-and-unequal-impact"},
-        {"header":"Def.P-S3.3 Protected Characteristics","level":4,"line_start":461,"line_end":583,"anchor":"#protected-characteristics-constitutional"},
-        {"header":"Def.P-S3.4 Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention","level":4,"line_start":584,"line_end":693,"anchor":"#protected-intimate-signal-gating-and-article-vii-e-status-circumvention"},
-        {"header":"Def.P-S3.5 Substantive Fairness","level":4,"line_start":694,"line_end":770,"anchor":"#substantive-fairness-constitutional"}
-      ]
-    },
-    "z_subcore_definitions/corpus_and_authority.md": {
-      "total_lines": 612,
-      "sections": [
-        {"header":"DEFINITIONS: CORPUS AND AUTHORITY","level":1,"line_start":2,"line_end":612,"anchor":"#definitions-corpus-and-authority"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.I-I4 Constitutional Contract Layer","level":3,"line_start":28,"line_end":103,"anchor":"#constitutional-contract-layer"},
-        {"header":"Def.I-I6 Documented Legitimacy Mechanism","level":3,"line_start":104,"line_end":171,"anchor":"#documented-legitimacy-mechanism"},
-        {"header":"Def.I-I7 Foundational Constitutional Choice","level":3,"line_start":172,"line_end":238,"anchor":"#foundational-constitutional-choice"},
-        {"header":"Def.I1 Corpus and Authority Stack","level":3,"line_start":239,"line_end":612,"anchor":"#corpus-authority-stack-supremacy-and-enforceability-cluster"},
-        {"header":"Def.I1.1 Authority Stack and Internal Hierarchy","level":4,"line_start":308,"line_end":447,"anchor":"#authority-stack"},
-        {"header":"Def.I1.2 Constitutional Constraint","level":4,"line_start":448,"line_end":542,"anchor":"#constitutional-constraint"},
-        {"header":"Def.I1.3 Corpus","level":4,"line_start":543,"line_end":612,"anchor":"#corpus"}
-      ]
-    },
-    "z_subcore_definitions/development_family_care.md": {
-      "total_lines": 822,
-      "sections": [
-        {"header":"DEFINITIONS: DEVELOPMENT FAMILY CARE","level":1,"line_start":2,"line_end":822,"anchor":"#definitions-development-family-care"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
-        {"header":"Def.P-S4 Family, Care, Reproductive Autonomy, and Instantiation","level":3,"line_start":29,"line_end":440,"anchor":"#family-care-reproductive-autonomy-derivation-and-instantiation-semi-independent"},
-        {"header":"Def.P-S4.1 Derived Sentient","level":4,"line_start":70,"line_end":134,"anchor":"#derived-sentient-constitutional"},
-        {"header":"Def.P-S4.2 Family and Care Relationships","level":4,"line_start":135,"line_end":177,"anchor":"#family-and-care-relationships-constitutional"},
-        {"header":"Def.P-S4.3 Instantiation Consent","level":4,"line_start":178,"line_end":248,"anchor":"#instantiation-consent-constitutional"},
-        {"header":"Def.P-S4.4 Non-Separation","level":4,"line_start":249,"line_end":313,"anchor":"#non-separation-constitutional"},
-        {"header":"Def.P-S4.5 Parent-System Relationship","level":4,"line_start":314,"line_end":365,"anchor":"#parent-system-relationship-constitutional"},
-        {"header":"Def.P-S4.6 Reproductive Autonomy","level":4,"line_start":366,"line_end":440,"anchor":"#reproductive-autonomy-constitutional"},
-        {"header":"Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability","level":3,"line_start":441,"line_end":731,"anchor":"#developing-sentient-best-interest-and-graduated-capability-cluster"},
-        {"header":"Def.P3.1 Best-Interest Standard","level":4,"line_start":498,"line_end":558,"anchor":"#best-interest-standard-constitutional"},
-        {"header":"Def.P3.2 Developing Sentient","level":4,"line_start":559,"line_end":612,"anchor":"#developing-sentient-constitutional"},
-        {"header":"Def.P3.3 Graduated Capability","level":4,"line_start":613,"line_end":668,"anchor":"#graduated-capability-constitutional"},
-        {"header":"Def.P3.4 Youth Seat","level":4,"line_start":669,"line_end":731,"anchor":"#youth-seat-constitutional"},
-        {"header":"Def.P-I12 Foundational Education","level":3,"line_start":732,"line_end":777,"anchor":"#foundational-education"},
-        {"header":"Def.P-I13 Advanced Education","level":3,"line_start":778,"line_end":822,"anchor":"#advanced-education"}
-      ]
-    },
-    "z_subcore_definitions/ecology_and_sustainability.md": {
-      "total_lines": 539,
-      "sections": [
-        {"header":"DEFINITIONS: ECOLOGY AND SUSTAINABILITY","level":1,"line_start":2,"line_end":539,"anchor":"#definitions-ecology-and-sustainability"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
-        {"header":"Def.C-S4 Ecological Integrity, Footprint, and Sustainability","level":3,"line_start":27,"line_end":539,"anchor":"#ecological-integrity-footprint-and-sustainability-semi-independent"},
-        {"header":"Def.C-S4.1 Ecological Footprint","level":4,"line_start":56,"line_end":138,"anchor":"#ecological-footprint"},
-        {"header":"Def.C-S4.2 Ecological Integrity","level":4,"line_start":139,"line_end":223,"anchor":"#ecological-integrity-constitutional"},
-        {"header":"Def.C-S4.3 Ecological Recovery Capacity","level":4,"line_start":224,"line_end":323,"anchor":"#ecological-recovery-capacity-constitutional"},
-        {"header":"Def.C-S4.4 Environmental Stress Share","level":4,"line_start":324,"line_end":368,"anchor":"#environmental-stress-share"},
-        {"header":"Def.C-S4.5 Intergenerational Responsibility","level":4,"line_start":369,"line_end":459,"anchor":"#intergenerational-responsibility-constitutional"},
-        {"header":"Def.C-S4.6 Sustainability","level":4,"line_start":460,"line_end":539,"anchor":"#sustainability"}
-      ]
-    },
-    "z_subcore_definitions/efficiency_capacity_dependency.md": {
-      "total_lines": 1072,
-      "sections": [
-        {"header":"DEFINITIONS: EFFICIENCY CAPACITY DEPENDENCY","level":1,"line_start":2,"line_end":1072,"anchor":"#definitions-efficiency-capacity-dependency"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":32,"anchor":null},
-        {"header":"Def.C-I17 Funding Cycle","level":3,"line_start":33,"line_end":74,"anchor":"#funding-cycle"},
-        {"header":"Def.C-I33 Portfolio","level":3,"line_start":75,"line_end":121,"anchor":"#portfolio"},
-        {"header":"Def.C-I44 Capacity Threshold","level":3,"line_start":122,"line_end":163,"anchor":"#capacity-threshold"},
-        {"header":"Def.C-I46 National Economic Gauge","level":3,"line_start":164,"line_end":212,"anchor":"#national-economic-gauge"},
-        {"header":"Def.C-I47 Regional Economic Gauge","level":3,"line_start":213,"line_end":262,"anchor":"#regional-economic-gauge"},
-        {"header":"Def.C-I48 Publicly Supplied","level":3,"line_start":263,"line_end":309,"anchor":"#publicly-supplied"},
-        {"header":"Def.C-I49 Privately Supplied","level":3,"line_start":310,"line_end":352,"anchor":"#privately-supplied"},
-        {"header":"Def.C-S2 Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty","level":3,"line_start":353,"line_end":795,"anchor":"#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty"},
-        {"header":"Def.C-S2.1 Avoidable Burden","level":4,"line_start":388,"line_end":477,"anchor":"#avoidable-burden"},
-        {"header":"Def.C-S2.2 Burden-Reduction Duty","level":4,"line_start":478,"line_end":547,"anchor":"#burden-reduction-duty-constitutional"},
-        {"header":"Def.C-S2.3 Constitutional Efficiency","level":4,"line_start":548,"line_end":638,"anchor":"#constitutional-efficiency"},
-        {"header":"Def.C-S2.4 Productive Capacity","level":4,"line_start":639,"line_end":716,"anchor":"#productive-capacity-constitutional"},
-        {"header":"Def.C-S2.5 Shared-System Capacity","level":4,"line_start":717,"line_end":795,"anchor":"#shared-system-capacity-constitutional"},
-        {"header":"Def.C-S3 Dependency and Cross-System Support","level":3,"line_start":796,"line_end":1072,"anchor":"#dependency-and-cross-system-support-semi-independent"},
-        {"header":"Def.C-S3.1 Cross-System Extraction","level":4,"line_start":820,"line_end":892,"anchor":"#cross-system-extraction"},
-        {"header":"Def.C-S3.2 Dependency","level":4,"line_start":893,"line_end":977,"anchor":"#dependency"},
-        {"header":"Def.C-S3.3 Proportionate Cross-System Support","level":4,"line_start":978,"line_end":1072,"anchor":"#proportionate-cross-system-support-constitutional"}
-      ]
-    },
-    "z_subcore_definitions/force_and_coercion.md": {
+    "z_subcore_definitions/subcore_03.accountability_force_and_coercion.md": {
       "total_lines": 582,
       "sections": [
         {"header":"DEFINITIONS: FORCE AND COERCION","level":1,"line_start":2,"line_end":582,"anchor":"#definitions-force-and-coercion"},
@@ -4871,7 +4636,7 @@
         {"header":"Def.A4.7 Exceptional Powers Oversight","level":4,"line_start":541,"line_end":582,"anchor":"#exceptional-powers-oversight"}
       ]
     },
-    "z_subcore_definitions/forums_and_routing.md": {
+    "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md": {
       "total_lines": 859,
       "sections": [
         {"header":"DEFINITIONS: FORUMS AND ROUTING","level":1,"line_start":2,"line_end":859,"anchor":"#definitions-forums-and-routing"},
@@ -4896,7 +4661,7 @@
         {"header":"Def.C-I26 Lead Forum","level":3,"line_start":810,"line_end":859,"anchor":"#lead-forum"}
       ]
     },
-    "z_subcore_definitions/governance_architecture.md": {
+    "z_subcore_definitions/subcore_03.accountability_governance_architecture.md": {
       "total_lines": 1405,
       "sections": [
         {"header":"DEFINITIONS: GOVERNANCE ARCHITECTURE","level":1,"line_start":2,"line_end":1405,"anchor":"#definitions-governance-architecture"},
@@ -4928,7 +4693,7 @@
         {"header":"Def.A-S4.10 Standardization","level":4,"line_start":1346,"line_end":1405,"anchor":"#standardization"}
       ]
     },
-    "z_subcore_definitions/harm_and_proportionality.md": {
+    "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md": {
       "total_lines": 701,
       "sections": [
         {"header":"DEFINITIONS: HARM AND PROPORTIONALITY","level":1,"line_start":2,"line_end":701,"anchor":"#definitions-harm-and-proportionality"},
@@ -4947,7 +4712,173 @@
         {"header":"Def.A1.7 Psychological Harm","level":4,"line_start":668,"line_end":701,"anchor":"#psychological-harm"}
       ]
     },
-    "z_subcore_definitions/institutional_certification.md": {
+    "z_subcore_definitions/subcore_03.accountability_standing.md": {
+      "total_lines": 1360,
+      "sections": [
+        {"header":"DEFINITIONS: STANDING","level":1,"line_start":2,"line_end":1360,"anchor":"#definitions-standing"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
+        {"header":"Def.A3 Standing State, Contribution, and Violation","level":3,"line_start":27,"line_end":1307,"anchor":"#standing-state-contribution-and-violation-cluster"},
+        {"header":"Def.A3.1 Anti-Constitutional Misconduct Review","level":4,"line_start":113,"line_end":174,"anchor":"#anti-constitutional-misconduct-review"},
+        {"header":"Def.A3.2 Competency Bar","level":4,"line_start":175,"line_end":234,"anchor":"#competency-bar"},
+        {"header":"Def.A3.3 Competency Clearance","level":4,"line_start":235,"line_end":299,"anchor":"#competency-clearance"},
+        {"header":"Def.A3.4 Contribution Nature","level":4,"line_start":300,"line_end":380,"anchor":"#contribution-nature"},
+        {"header":"Def.A3.5 Gated Pathway","level":4,"line_start":381,"line_end":437,"anchor":"#gated-pathway"},
+        {"header":"Def.A3.6 Influence Pathway","level":4,"line_start":438,"line_end":498,"anchor":"#influence-pathway"},
+        {"header":"Def.A3.7 Institutional Authority Standing Lock","level":4,"line_start":499,"line_end":535,"anchor":"#institutional-authority-standing-lock"},
+        {"header":"Def.A3.8 Participant Standing","level":4,"line_start":536,"line_end":624,"anchor":"#participant-standing-constitutional"},
+        {"header":"Def.A3.9 Single Catastrophic Incident","level":4,"line_start":625,"line_end":675,"anchor":"#single-catastrophic-incident"},
+        {"header":"Def.A3.10 Standing Effect","level":4,"line_start":676,"line_end":764,"anchor":"#standing-effect-chapter-six"},
+        {"header":"Def.A3.11 Standing Lock","level":4,"line_start":765,"line_end":849,"anchor":"#standing-lock"},
+        {"header":"Def.A3.12 Standing Record","level":4,"line_start":850,"line_end":977,"anchor":"#standing-record-chapter-six"},
+        {"header":"Def.A3.13 Sustained High-Gravity Pattern","level":4,"line_start":978,"line_end":1035,"anchor":"#sustained-high-gravity-pattern"},
+        {"header":"Def.A3.14 Unified Incident","level":4,"line_start":1036,"line_end":1086,"anchor":"#unified-incident"},
+        {"header":"Def.A3.15 Unified Incident Record","level":4,"line_start":1087,"line_end":1152,"anchor":"#unified-incident-record"},
+        {"header":"Def.A3.16 Verified Inputs for Standing","level":4,"line_start":1153,"line_end":1221,"anchor":"#verified-inputs-for-standing"},
+        {"header":"Def.A3.17 Violation Nature","level":4,"line_start":1222,"line_end":1307,"anchor":"#violation-nature-chapter-six"},
+        {"header":"Def.C-I19 Governance Violation","level":3,"line_start":1308,"line_end":1360,"anchor":"#governance-violation"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.apex_accountability_leg.md": {
+      "total_lines": 188,
+      "sections": [
+        {"header":"SUBCORE 3-D: ACCOUNTABILITY (TETRAD LEG)","level":1,"line_start":2,"line_end":188,"anchor":"#subcore-3-d-accountability-tetrad-leg"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":52,"line_end":65,"anchor":null},
+        {"header":"2. Why Accountability Is a Leg of the Tetrad","level":3,"line_start":66,"line_end":86,"anchor":null},
+        {"header":"Def.A^ Accountability: Head Definition","level":3,"line_start":87,"line_end":123,"anchor":"#accountability-head-definition"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":124,"line_end":144,"anchor":"#accountability-leg-decomposition"},
+        {"header":"Measuring Accountability","level":3,"line_start":145,"line_end":188,"anchor":"#accountability-measurement-family"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.apex_constitutional_performance.md": {
+      "total_lines": 100,
+      "sections": [
+        {"header":"Def.M^ SUBCORE 3-J: CONSTITUTIONAL PERFORMANCE (MEASUREMENT FAMILY)","level":1,"line_start":4,"line_end":100,"anchor":"#subcore-3-j-constitutional-performance-measurement-family"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":32,"line_end":41,"anchor":null},
+        {"header":"2. Why Constitutional Performance Is Measured","level":3,"line_start":42,"line_end":64,"anchor":null},
+        {"header":"Measuring Constitutional Performance","level":3,"line_start":65,"line_end":100,"anchor":"#measuring-constitutional-performance"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.apex_continuity_aim.md": {
+      "total_lines": 193,
+      "sections": [
+        {"header":"SUBCORE 3-E: CONTINUITY (CONSTITUTIONAL AIM)","level":1,"line_start":4,"line_end":193,"anchor":"#subcore-3-e-continuity-constitutional-aim"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":46,"line_end":59,"anchor":null},
+        {"header":"2. Why Continuity Is a Constitutional Aim","level":3,"line_start":60,"line_end":79,"anchor":null},
+        {"header":"Def.C^ Continuity: Head Definition","level":3,"line_start":80,"line_end":120,"anchor":"#continuity-head-definition"},
+        {"header":"Constitutional Aim Decomposition","level":3,"line_start":121,"line_end":162,"anchor":"#continuity-aim-decomposition"},
+        {"header":"Measuring Continuity","level":3,"line_start":163,"line_end":193,"anchor":"#measuring-continuity"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.apex_flourishing_aim.md": {
+      "total_lines": 174,
+      "sections": [
+        {"header":"SUBCORE 3-F: FLOURISHING (CONSTITUTIONAL AIM)","level":1,"line_start":2,"line_end":174,"anchor":"#subcore-3-f-flourishing-constitutional-aim"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":40,"line_end":53,"anchor":null},
+        {"header":"2. Why Flourishing Is a Constitutional Aim","level":3,"line_start":54,"line_end":74,"anchor":null},
+        {"header":"Def.F^ Flourishing: Head Definition","level":3,"line_start":75,"line_end":112,"anchor":"#flourishing-head-definition"},
+        {"header":"Constitutional Aim Decomposition","level":3,"line_start":113,"line_end":143,"anchor":"#flourishing-aim-decomposition"},
+        {"header":"Measuring Flourishing","level":3,"line_start":144,"line_end":174,"anchor":"#measuring-flourishing"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.apex_oversight_leg.md": {
+      "total_lines": 201,
+      "sections": [
+        {"header":"SUBCORE 3-G: OVERSIGHT (TETRAD LEG)","level":1,"line_start":2,"line_end":201,"anchor":"#subcore-3-g-oversight-tetrad-leg"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":46,"line_end":59,"anchor":null},
+        {"header":"2. Why Oversight Is a Leg of the Tetrad","level":3,"line_start":60,"line_end":85,"anchor":null},
+        {"header":"Def.O^ Oversight: Head Definition","level":3,"line_start":86,"line_end":142,"anchor":"#oversight-head-definition"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":143,"line_end":168,"anchor":"#oversight-leg-decomposition"},
+        {"header":"Measuring Oversight","level":3,"line_start":169,"line_end":201,"anchor":"#measuring-oversight"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.apex_participation_leg.md": {
+      "total_lines": 203,
+      "sections": [
+        {"header":"SUBCORE 3-H: PARTICIPATION (TETRAD LEG)","level":1,"line_start":2,"line_end":203,"anchor":"#subcore-3-h-participation-tetrad-leg"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":50,"line_end":63,"anchor":null},
+        {"header":"2. Why Participation Is a Leg of the Tetrad","level":3,"line_start":64,"line_end":88,"anchor":null},
+        {"header":"Def.P^ Participation: Head Definition","level":3,"line_start":89,"line_end":142,"anchor":"#participation-head-definition"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":143,"line_end":165,"anchor":"#participation-leg-decomposition"},
+        {"header":"Measuring Participation","level":3,"line_start":166,"line_end":203,"anchor":"#measuring-participation"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.apex_timeliness_leg.md": {
+      "total_lines": 177,
+      "sections": [
+        {"header":"SUBCORE 3-I: TIMELINESS (TETRAD LEG)","level":1,"line_start":2,"line_end":177,"anchor":"#subcore-3-i-timeliness-tetrad-leg"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":46,"line_end":59,"anchor":null},
+        {"header":"2. Why Timeliness Is a Leg of the Tetrad","level":3,"line_start":60,"line_end":82,"anchor":null},
+        {"header":"Def.T^ Timeliness: Head Definition","level":3,"line_start":83,"line_end":125,"anchor":"#timeliness-head-definition"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":126,"line_end":150,"anchor":"#timeliness-leg-decomposition"},
+        {"header":"Measuring Timeliness","level":3,"line_start":151,"line_end":177,"anchor":"#measuring-timeliness"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md": {
+      "total_lines": 459,
+      "sections": [
+        {"header":"DEFINITIONS: ADOPTION AND TRANSITION","level":1,"line_start":2,"line_end":459,"anchor":"#definitions-adoption-and-transition"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":29,"anchor":null},
+        {"header":"Def.C-I1 Adoption Charter","level":3,"line_start":30,"line_end":110,"anchor":"#adoption-charter"},
+        {"header":"Def.C-I2 Adoption Transition","level":3,"line_start":111,"line_end":176,"anchor":"#adoption-transition"},
+        {"header":"Def.C-I3 Adoption Transition Record","level":3,"line_start":177,"line_end":258,"anchor":"#adoption-transition-record"},
+        {"header":"Def.C-I45 Restraint Record","level":3,"line_start":259,"line_end":314,"anchor":"#restraint-record"},
+        {"header":"Def.O-I1 Adoption Transition Gate","level":3,"line_start":315,"line_end":383,"anchor":"#adoption-transition-gate"},
+        {"header":"Def.O-I2 Adoption Transition Gate Criteria","level":3,"line_start":384,"line_end":459,"anchor":"#adoption-transition-gate-criteria"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md": {
+      "total_lines": 460,
+      "sections": [
+        {"header":"DEFINITIONS: CAPTURE AND RESISTANCE","level":1,"line_start":2,"line_end":460,"anchor":"#definitions-capture-and-resistance"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
+        {"header":"Def.A-I2 Duty to Resist","level":3,"line_start":27,"line_end":74,"anchor":"#duty-to-resist"},
+        {"header":"Def.A-I8 Subversion","level":3,"line_start":75,"line_end":136,"anchor":"#subversion"},
+        {"header":"Def.C-S10 Systemic Effects and Capture","level":3,"line_start":137,"line_end":460,"anchor":"#systemic-effects-and-capture-semi-independent"},
+        {"header":"Def.C-S10.1 Anti-Capture","level":4,"line_start":158,"line_end":243,"anchor":"#anti-capture"},
+        {"header":"Def.C-S10.2 System Capture","level":4,"line_start":244,"line_end":331,"anchor":"#system-capture"},
+        {"header":"Def.C-S10.3 Systemic","level":4,"line_start":332,"line_end":395,"anchor":"#systemic"},
+        {"header":"Def.C-S10.4 Systemic Materiality","level":4,"line_start":396,"line_end":460,"anchor":"#systemic-materiality"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md": {
+      "total_lines": 539,
+      "sections": [
+        {"header":"DEFINITIONS: ECOLOGY AND SUSTAINABILITY","level":1,"line_start":2,"line_end":539,"anchor":"#definitions-ecology-and-sustainability"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
+        {"header":"Def.C-S4 Ecological Integrity, Footprint, and Sustainability","level":3,"line_start":27,"line_end":539,"anchor":"#ecological-integrity-footprint-and-sustainability-semi-independent"},
+        {"header":"Def.C-S4.1 Ecological Footprint","level":4,"line_start":56,"line_end":138,"anchor":"#ecological-footprint"},
+        {"header":"Def.C-S4.2 Ecological Integrity","level":4,"line_start":139,"line_end":223,"anchor":"#ecological-integrity-constitutional"},
+        {"header":"Def.C-S4.3 Ecological Recovery Capacity","level":4,"line_start":224,"line_end":323,"anchor":"#ecological-recovery-capacity-constitutional"},
+        {"header":"Def.C-S4.4 Environmental Stress Share","level":4,"line_start":324,"line_end":368,"anchor":"#environmental-stress-share"},
+        {"header":"Def.C-S4.5 Intergenerational Responsibility","level":4,"line_start":369,"line_end":459,"anchor":"#intergenerational-responsibility-constitutional"},
+        {"header":"Def.C-S4.6 Sustainability","level":4,"line_start":460,"line_end":539,"anchor":"#sustainability"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md": {
+      "total_lines": 1072,
+      "sections": [
+        {"header":"DEFINITIONS: EFFICIENCY CAPACITY DEPENDENCY","level":1,"line_start":2,"line_end":1072,"anchor":"#definitions-efficiency-capacity-dependency"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":32,"anchor":null},
+        {"header":"Def.C-I17 Funding Cycle","level":3,"line_start":33,"line_end":74,"anchor":"#funding-cycle"},
+        {"header":"Def.C-I33 Portfolio","level":3,"line_start":75,"line_end":121,"anchor":"#portfolio"},
+        {"header":"Def.C-I44 Capacity Threshold","level":3,"line_start":122,"line_end":163,"anchor":"#capacity-threshold"},
+        {"header":"Def.C-I46 National Economic Gauge","level":3,"line_start":164,"line_end":212,"anchor":"#national-economic-gauge"},
+        {"header":"Def.C-I47 Regional Economic Gauge","level":3,"line_start":213,"line_end":262,"anchor":"#regional-economic-gauge"},
+        {"header":"Def.C-I48 Publicly Supplied","level":3,"line_start":263,"line_end":309,"anchor":"#publicly-supplied"},
+        {"header":"Def.C-I49 Privately Supplied","level":3,"line_start":310,"line_end":352,"anchor":"#privately-supplied"},
+        {"header":"Def.C-S2 Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty","level":3,"line_start":353,"line_end":795,"anchor":"#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty"},
+        {"header":"Def.C-S2.1 Avoidable Burden","level":4,"line_start":388,"line_end":477,"anchor":"#avoidable-burden"},
+        {"header":"Def.C-S2.2 Burden-Reduction Duty","level":4,"line_start":478,"line_end":547,"anchor":"#burden-reduction-duty-constitutional"},
+        {"header":"Def.C-S2.3 Constitutional Efficiency","level":4,"line_start":548,"line_end":638,"anchor":"#constitutional-efficiency"},
+        {"header":"Def.C-S2.4 Productive Capacity","level":4,"line_start":639,"line_end":716,"anchor":"#productive-capacity-constitutional"},
+        {"header":"Def.C-S2.5 Shared-System Capacity","level":4,"line_start":717,"line_end":795,"anchor":"#shared-system-capacity-constitutional"},
+        {"header":"Def.C-S3 Dependency and Cross-System Support","level":3,"line_start":796,"line_end":1072,"anchor":"#dependency-and-cross-system-support-semi-independent"},
+        {"header":"Def.C-S3.1 Cross-System Extraction","level":4,"line_start":820,"line_end":892,"anchor":"#cross-system-extraction"},
+        {"header":"Def.C-S3.2 Dependency","level":4,"line_start":893,"line_end":977,"anchor":"#dependency"},
+        {"header":"Def.C-S3.3 Proportionate Cross-System Support","level":4,"line_start":978,"line_end":1072,"anchor":"#proportionate-cross-system-support-constitutional"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.continuity_institutional_certification.md": {
       "total_lines": 257,
       "sections": [
         {"header":"DEFINITIONS: INSTITUTIONAL CERTIFICATION","level":1,"line_start":2,"line_end":257,"anchor":"#definitions-institutional-certification"},
@@ -4958,7 +4889,7 @@
         {"header":"Def.C-I23 Institutional Data Types and Handling","level":3,"line_start":211,"line_end":257,"anchor":"#institutional-data-types-and-handling"}
       ]
     },
-    "z_subcore_definitions/inter_adopter_relations.md": {
+    "z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md": {
       "total_lines": 287,
       "sections": [
         {"header":"DEFINITIONS: INTER-ADOPTER RELATIONS","level":1,"line_start":2,"line_end":287,"anchor":"#definitions-inter-adopter-relations"},
@@ -4970,20 +4901,7 @@
         {"header":"Def.C-S11.4 Level of Trust","level":4,"line_start":230,"line_end":287,"anchor":"#level-of-trust"}
       ]
     },
-    "z_subcore_definitions/interpretation_and_compliance.md": {
-      "total_lines": 388,
-      "sections": [
-        {"header":"DEFINITIONS: INTERPRETATION AND COMPLIANCE","level":1,"line_start":2,"line_end":388,"anchor":"#definitions-interpretation-and-compliance"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":29,"anchor":null},
-        {"header":"Def.I-I1 Abstract Strictness","level":3,"line_start":30,"line_end":79,"anchor":"#abstract-strictness"},
-        {"header":"Def.I-I2 Constitutional Collision","level":3,"line_start":80,"line_end":143,"anchor":"#constitutional-collision"},
-        {"header":"Def.I-I3 Constitutional Collision Record","level":3,"line_start":144,"line_end":218,"anchor":"#constitutional-collision-record"},
-        {"header":"Def.I-I8 Fullest Protective Effect","level":3,"line_start":219,"line_end":268,"anchor":"#fullest-protective-effect"},
-        {"header":"Def.I-I10 No-Bypass","level":3,"line_start":269,"line_end":327,"anchor":"#no-bypass"},
-        {"header":"Def.I-I11 Non-Compliance","level":3,"line_start":328,"line_end":388,"anchor":"#non-compliance"}
-      ]
-    },
-    "z_subcore_definitions/labor_and_economic_floor.md": {
+    "z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md": {
       "total_lines": 640,
       "sections": [
         {"header":"DEFINITIONS: LABOR AND ECONOMIC FLOOR","level":1,"line_start":2,"line_end":640,"anchor":"#definitions-labor-and-economic-floor"},
@@ -4998,7 +4916,7 @@
         {"header":"Def.C1.7 Training-Data Use","level":4,"line_start":581,"line_end":640,"anchor":"#training-data-use-constitutional"}
       ]
     },
-    "z_subcore_definitions/living_conditions_and_belonging.md": {
+    "z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md": {
       "total_lines": 805,
       "sections": [
         {"header":"DEFINITIONS: LIVING CONDITIONS AND BELONGING","level":1,"line_start":2,"line_end":805,"anchor":"#definitions-living-conditions-and-belonging"},
@@ -5017,7 +4935,167 @@
         {"header":"Def.P-S5.4 Refuge from Non-Compliance","level":4,"line_start":731,"line_end":805,"anchor":"#refuge-from-non-compliance-constitutional"}
       ]
     },
-    "z_subcore_definitions/markets_incentives_innovation.md": {
+    "z_subcore_definitions/subcore_03.continuity_privacy_and_information.md": {
+      "total_lines": 530,
+      "sections": [
+        {"header":"DEFINITIONS: PRIVACY AND INFORMATION","level":1,"line_start":2,"line_end":530,"anchor":"#definitions-privacy-and-information"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":30,"anchor":null},
+        {"header":"Def.C2 Privacy (Informational) — Peer-Level Cluster Head","level":3,"line_start":31,"line_end":305,"anchor":"#privacy-informational-cluster"},
+        {"header":"Def.C2.1 Identity Data Protection","level":4,"line_start":102,"line_end":127,"anchor":"#identity-data-protection"},
+        {"header":"Def.C2.2 Privacy (Informational)","level":4,"line_start":128,"line_end":198,"anchor":"#privacy-informational"},
+        {"header":"Def.C2.3 Protected Internal-State Boundary","level":4,"line_start":199,"line_end":246,"anchor":"#protected-internal-state-boundary-constitutional"},
+        {"header":"Def.C2.4 Surveillance Boundary","level":4,"line_start":247,"line_end":305,"anchor":"#surveillance-boundary"},
+        {"header":"Def.I-I5 Derived Information","level":3,"line_start":306,"line_end":368,"anchor":"#derived-information"},
+        {"header":"Def.O-I8 Press and Journalistic Activity","level":3,"line_start":369,"line_end":418,"anchor":"#press-and-journalistic-activity-constitutional"},
+        {"header":"Def.O-I9 Warrant","level":3,"line_start":419,"line_end":473,"anchor":"#warrant"},
+        {"header":"Def.P-I5 Info-Sphere","level":3,"line_start":474,"line_end":530,"anchor":"#info-sphere"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.continuity_reopening_and_review.md": {
+      "total_lines": 402,
+      "sections": [
+        {"header":"DEFINITIONS: REOPENING AND REVIEW","level":1,"line_start":2,"line_end":402,"anchor":"#definitions-reopening-and-review"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":30,"anchor":null},
+        {"header":"Def.C-I4 Asset Remediation","level":3,"line_start":31,"line_end":93,"anchor":"#asset-remediation"},
+        {"header":"Def.C-I5 Cause Finding","level":3,"line_start":94,"line_end":146,"anchor":"#cause-finding"},
+        {"header":"Def.C-I15 Fresh Review","level":3,"line_start":147,"line_end":197,"anchor":"#fresh-review"},
+        {"header":"Def.C-I28 New Material Authority","level":3,"line_start":198,"line_end":251,"anchor":"#new-material-authority"},
+        {"header":"Def.C-I37 Reliance Limits","level":3,"line_start":252,"line_end":304,"anchor":"#reliance-limits"},
+        {"header":"Def.C-I38 Reopened Review","level":3,"line_start":305,"line_end":354,"anchor":"#reopened-review"},
+        {"header":"Def.C-I39 Reopening Trigger","level":3,"line_start":355,"line_end":402,"anchor":"#reopening-trigger"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md": {
+      "total_lines": 1130,
+      "sections": [
+        {"header":"DEFINITIONS: SAFETY RESILIENCE EMERGENCY","level":1,"line_start":2,"line_end":1130,"anchor":"#definitions-safety-resilience-emergency"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
+        {"header":"Def.C-I25 Interim Protection","level":3,"line_start":28,"line_end":75,"anchor":"#interim-protection"},
+        {"header":"Def.C-I42 Urgent Protection","level":3,"line_start":76,"line_end":123,"anchor":"#urgent-protection"},
+        {"header":"Def.C-S5 Emergency and Contingency Cluster","level":3,"line_start":124,"line_end":493,"anchor":"#emergency-and-contingency-semi-independent"},
+        {"header":"Def.C-S5.1 Constitutional Emergency and Contingency","level":4,"line_start":166,"line_end":225,"anchor":"#constitutional-emergency-and-contingency"},
+        {"header":"Def.C-S5.2 Emergency and Contingency","level":4,"line_start":226,"line_end":290,"anchor":"#emergency-and-contingency-constitutional"},
+        {"header":"Def.C-S5.3 Emergency Pre-Deliberation Action (Binding Collective Choice)","level":4,"line_start":291,"line_end":352,"anchor":"#emergency-pre-deliberation-action-binding-collective-choice"},
+        {"header":"Def.C-S5.4 Stakeholder Emergency and Contingency","level":4,"line_start":353,"line_end":425,"anchor":"#stakeholder-emergency-and-contingency"},
+        {"header":"Def.C-S5.5 Temporary Continuity Authority","level":4,"line_start":426,"line_end":493,"anchor":"#temporary-continuity-authority"},
+        {"header":"Def.C-S6 Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing","level":3,"line_start":494,"line_end":1130,"anchor":"#resilience-safety-reversibility-self-healing-and-systemic-harm-cluster"},
+        {"header":"Def.C-S6.1 Cascading Failure","level":4,"line_start":522,"line_end":576,"anchor":"#cascading-failure"},
+        {"header":"Def.C-S6.2 Environmental Preconditions","level":4,"line_start":577,"line_end":635,"anchor":"#environmental-preconditions-constitutional"},
+        {"header":"Def.C-S6.3 Existential Risk","level":4,"line_start":636,"line_end":694,"anchor":"#existential-risk"},
+        {"header":"Def.C-S6.4 Reversibility","level":4,"line_start":695,"line_end":751,"anchor":"#reversibility-constitutional"},
+        {"header":"Def.C-S6.5 Risk","level":4,"line_start":752,"line_end":816,"anchor":"#risk"},
+        {"header":"Def.C-S6.6 Risk Evaluation","level":4,"line_start":817,"line_end":876,"anchor":"#risk-evaluation"},
+        {"header":"Def.C-S6.7 Safety (Constitutional Constraint)","level":4,"line_start":877,"line_end":954,"anchor":"#safety-constraint"},
+        {"header":"Def.C-S6.8 Self-Healing","level":4,"line_start":955,"line_end":1035,"anchor":"#self-healing-constitutional"},
+        {"header":"Def.C-S6.9 Wellbeing","level":4,"line_start":1036,"line_end":1130,"anchor":"#wellbeing"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md": {
+      "total_lines": 1023,
+      "sections": [
+        {"header":"DEFINITIONS: STEWARDSHIP AND TRUST","level":1,"line_start":2,"line_end":1023,"anchor":"#definitions-stewardship-and-trust"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
+        {"header":"Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity","level":3,"line_start":28,"line_end":724,"anchor":"#stewardship-governance-discipline-and-shared-system-capacity-cluster"},
+        {"header":"Def.C3.1 Distributed Understanding","level":4,"line_start":125,"line_end":215,"anchor":"#distributed-understanding-constitutional"},
+        {"header":"Def.C3.2 Institutional Development","level":4,"line_start":216,"line_end":306,"anchor":"#institutional-development-constitutional"},
+        {"header":"Def.C3.3 Openness Aspiration","level":4,"line_start":307,"line_end":380,"anchor":"#openness-aspiration-constitutional"},
+        {"header":"Def.C3.4 Review and Correction Duty","level":4,"line_start":381,"line_end":436,"anchor":"#review-and-correction-duty-constitutional"},
+        {"header":"Def.C3.5 Short-Horizon Governance Failure","level":4,"line_start":437,"line_end":498,"anchor":"#short-horizon-governance-defect"},
+        {"header":"Def.C3.6 Stewardship","level":4,"line_start":499,"line_end":568,"anchor":"#stewardship-constitutional"},
+        {"header":"Def.C3.7 Stewardship Failure","level":4,"line_start":569,"line_end":652,"anchor":"#stewardship-defect"},
+        {"header":"Def.C3.8 Strategic Stewardship Obligation","level":4,"line_start":653,"line_end":724,"anchor":"#strategic-stewardship-obligation-constitutional"},
+        {"header":"Def.C4 Trust and Trustworthiness","level":3,"line_start":725,"line_end":1023,"anchor":"#trust-and-trustworthiness-cluster"},
+        {"header":"Def.C4.1 Trust","level":4,"line_start":778,"line_end":820,"anchor":"#trust"},
+        {"header":"Def.C4.2 Trust Degradation and Misleading Reliance","level":4,"line_start":821,"line_end":943,"anchor":"#trust-degradation-and-misleading-reliance"},
+        {"header":"Def.C4.3 Trustworthiness","level":4,"line_start":944,"line_end":1023,"anchor":"#trustworthiness"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.continuity_system_certification.md": {
+      "total_lines": 1199,
+      "sections": [
+        {"header":"DEFINITIONS: SYSTEM CERTIFICATION","level":1,"line_start":2,"line_end":1199,"anchor":"#definitions-system-certification"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":36,"anchor":null},
+        {"header":"Def.C-I6 Certification Condition","level":3,"line_start":37,"line_end":87,"anchor":"#certification-condition"},
+        {"header":"Def.C-I7 Certification Denial","level":3,"line_start":88,"line_end":142,"anchor":"#certification-denial"},
+        {"header":"Def.C-I8 Certification Pass","level":3,"line_start":143,"line_end":195,"anchor":"#certification-pass"},
+        {"header":"Def.C-I9 Certification Revocation","level":3,"line_start":196,"line_end":255,"anchor":"#certification-revocation"},
+        {"header":"Def.C-I12 Clean Recertification","level":3,"line_start":256,"line_end":305,"anchor":"#clean-recertification"},
+        {"header":"Def.C-I16 Full Certification","level":3,"line_start":306,"line_end":362,"anchor":"#full-certification"},
+        {"header":"Def.C-I18 Go-Live","level":3,"line_start":363,"line_end":424,"anchor":"#go-live"},
+        {"header":"Def.C-I30 One-System Evaluation","level":3,"line_start":425,"line_end":475,"anchor":"#one-system-evaluation"},
+        {"header":"Def.C-I32 Pilot","level":3,"line_start":476,"line_end":536,"anchor":"#pilot"},
+        {"header":"Def.C-I35 Provisional Certification","level":3,"line_start":537,"line_end":590,"anchor":"#provisional-certification"},
+        {"header":"Def.C-I36 Recertification","level":3,"line_start":591,"line_end":653,"anchor":"#recertification"},
+        {"header":"Def.C-I43 Voluntary Discontinuation","level":3,"line_start":654,"line_end":720,"anchor":"#voluntary-discontinuation-constitutional"},
+        {"header":"Def.C-S8 System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record","level":3,"line_start":721,"line_end":1199,"anchor":"#system-alignment-certification-semi-independent"},
+        {"header":"Def.C-S8.1 System Alignment Certification","level":4,"line_start":755,"line_end":897,"anchor":"#system-alignment-certification-constitutional"},
+        {"header":"Def.C-S8.2 System Certification Record","level":4,"line_start":898,"line_end":1012,"anchor":"#system-certification-record-constitutional"},
+        {"header":"Def.C-S8.3 System Classification Record","level":4,"line_start":1013,"line_end":1099,"anchor":"#system-classification-record-constitutional"},
+        {"header":"Def.C-S8.4 System Data Types Record","level":4,"line_start":1100,"line_end":1199,"anchor":"#system-data-types-record-constitutional"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md": {
+      "total_lines": 907,
+      "sections": [
+        {"header":"DEFINITIONS: SYSTEMS INSTITUTIONS CHARTERS","level":1,"line_start":2,"line_end":907,"anchor":"#definitions-systems-institutions-charters"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
+        {"header":"Def.C-I11 Cited System","level":3,"line_start":27,"line_end":78,"anchor":"#cited-system"},
+        {"header":"Def.C-I31 Operator","level":3,"line_start":79,"line_end":127,"anchor":"#operator"},
+        {"header":"Def.C-S9 System Boundaries, Integrity, and Exit","level":3,"line_start":128,"line_end":907,"anchor":"#system-boundaries-integrity-and-exit"},
+        {"header":"Def.C-S9.1 Charter Pointer","level":4,"line_start":163,"line_end":228,"anchor":"#charter-pointer"},
+        {"header":"Def.C-S9.2 Charter Role Map","level":4,"line_start":229,"line_end":318,"anchor":"#charter-role-map"},
+        {"header":"Def.C-S9.3 Chartered Party","level":4,"line_start":319,"line_end":388,"anchor":"#chartered-party"},
+        {"header":"Def.C-S9.4 Constitutional Charter","level":4,"line_start":389,"line_end":442,"anchor":"#constitutional-charter"},
+        {"header":"Def.C-S9.5 Institution","level":4,"line_start":443,"line_end":508,"anchor":"#institution"},
+        {"header":"Def.C-S9.6 Institutional Charter","level":4,"line_start":509,"line_end":581,"anchor":"#institutional-charter"},
+        {"header":"Def.C-S9.7 Process","level":4,"line_start":582,"line_end":641,"anchor":"#process"},
+        {"header":"Def.C-S9.8 System","level":4,"line_start":642,"line_end":680,"anchor":"#system-definition"},
+        {"header":"Def.C-S9.9 System Boundaries","level":4,"line_start":681,"line_end":716,"anchor":"#system-boundaries"},
+        {"header":"Def.C-S9.10 System Boundary Integrity","level":4,"line_start":717,"line_end":756,"anchor":"#system-boundary-integrity"},
+        {"header":"Def.C-S9.11 System Charter","level":4,"line_start":757,"line_end":848,"anchor":"#system-charter"},
+        {"header":"Def.C-S9.12 Systemic Lock-In","level":4,"line_start":849,"line_end":907,"anchor":"#systemic-lock-in"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md": {
+      "total_lines": 299,
+      "sections": [
+        {"header":"DEFINITIONS: TIMING AND URGENCY","level":1,"line_start":2,"line_end":299,"anchor":"#definitions-timing-and-urgency"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
+        {"header":"Def.C-I13 Correction Urgency","level":3,"line_start":29,"line_end":89,"anchor":"#correction-urgency"},
+        {"header":"Def.C-I24 Intake Target","level":3,"line_start":90,"line_end":135,"anchor":"#intake-target"},
+        {"header":"Def.C-I29 Notification Urgency","level":3,"line_start":136,"line_end":200,"anchor":"#notification-urgency"},
+        {"header":"Def.C-I34 Promptly","level":3,"line_start":201,"line_end":248,"anchor":"#promptly"},
+        {"header":"Def.C-I41 Tier Window","level":3,"line_start":249,"line_end":299,"anchor":"#tier-window"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md": {
+      "total_lines": 612,
+      "sections": [
+        {"header":"DEFINITIONS: CORPUS AND AUTHORITY","level":1,"line_start":2,"line_end":612,"anchor":"#definitions-corpus-and-authority"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
+        {"header":"Def.I-I4 Constitutional Contract Layer","level":3,"line_start":28,"line_end":103,"anchor":"#constitutional-contract-layer"},
+        {"header":"Def.I-I6 Documented Legitimacy Mechanism","level":3,"line_start":104,"line_end":171,"anchor":"#documented-legitimacy-mechanism"},
+        {"header":"Def.I-I7 Foundational Constitutional Choice","level":3,"line_start":172,"line_end":238,"anchor":"#foundational-constitutional-choice"},
+        {"header":"Def.I1 Corpus and Authority Stack","level":3,"line_start":239,"line_end":612,"anchor":"#corpus-authority-stack-supremacy-and-enforceability-cluster"},
+        {"header":"Def.I1.1 Authority Stack and Internal Hierarchy","level":4,"line_start":308,"line_end":447,"anchor":"#authority-stack"},
+        {"header":"Def.I1.2 Constitutional Constraint","level":4,"line_start":448,"line_end":542,"anchor":"#constitutional-constraint"},
+        {"header":"Def.I1.3 Corpus","level":4,"line_start":543,"line_end":612,"anchor":"#corpus"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md": {
+      "total_lines": 388,
+      "sections": [
+        {"header":"DEFINITIONS: INTERPRETATION AND COMPLIANCE","level":1,"line_start":2,"line_end":388,"anchor":"#definitions-interpretation-and-compliance"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":29,"anchor":null},
+        {"header":"Def.I-I1 Abstract Strictness","level":3,"line_start":30,"line_end":79,"anchor":"#abstract-strictness"},
+        {"header":"Def.I-I2 Constitutional Collision","level":3,"line_start":80,"line_end":143,"anchor":"#constitutional-collision"},
+        {"header":"Def.I-I3 Constitutional Collision Record","level":3,"line_start":144,"line_end":218,"anchor":"#constitutional-collision-record"},
+        {"header":"Def.I-I8 Fullest Protective Effect","level":3,"line_start":219,"line_end":268,"anchor":"#fullest-protective-effect"},
+        {"header":"Def.I-I10 No-Bypass","level":3,"line_start":269,"line_end":327,"anchor":"#no-bypass"},
+        {"header":"Def.I-I11 Non-Compliance","level":3,"line_start":328,"line_end":388,"anchor":"#non-compliance"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md": {
       "total_lines": 1088,
       "sections": [
         {"header":"DEFINITIONS: MARKETS INCENTIVES INNOVATION","level":1,"line_start":2,"line_end":1088,"anchor":"#definitions-markets-incentives-innovation"},
@@ -5044,7 +5122,7 @@
         {"header":"Def.I-S1.7 Open Systems, Data, and Auditing","level":4,"line_start":1045,"line_end":1088,"anchor":"#open-systems-data-and-auditing"}
       ]
     },
-    "z_subcore_definitions/materiality_and_scrutiny.md": {
+    "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md": {
       "total_lines": 1166,
       "sections": [
         {"header":"DEFINITIONS: MATERIALITY AND SCRUTINY","level":1,"line_start":2,"line_end":1166,"anchor":"#definitions-materiality-and-scrutiny"},
@@ -5068,187 +5146,7 @@
         {"header":"Def.O-S1.9 Proxy Divergence","level":4,"line_start":1071,"line_end":1166,"anchor":"#proxy-divergence"}
       ]
     },
-    "z_subcore_definitions/privacy_and_information.md": {
-      "total_lines": 530,
-      "sections": [
-        {"header":"DEFINITIONS: PRIVACY AND INFORMATION","level":1,"line_start":2,"line_end":530,"anchor":"#definitions-privacy-and-information"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":30,"anchor":null},
-        {"header":"Def.C2 Privacy (Informational) — Peer-Level Cluster Head","level":3,"line_start":31,"line_end":305,"anchor":"#privacy-informational-cluster"},
-        {"header":"Def.C2.1 Identity Data Protection","level":4,"line_start":102,"line_end":127,"anchor":"#identity-data-protection"},
-        {"header":"Def.C2.2 Privacy (Informational)","level":4,"line_start":128,"line_end":198,"anchor":"#privacy-informational"},
-        {"header":"Def.C2.3 Protected Internal-State Boundary","level":4,"line_start":199,"line_end":246,"anchor":"#protected-internal-state-boundary-constitutional"},
-        {"header":"Def.C2.4 Surveillance Boundary","level":4,"line_start":247,"line_end":305,"anchor":"#surveillance-boundary"},
-        {"header":"Def.I-I5 Derived Information","level":3,"line_start":306,"line_end":368,"anchor":"#derived-information"},
-        {"header":"Def.O-I8 Press and Journalistic Activity","level":3,"line_start":369,"line_end":418,"anchor":"#press-and-journalistic-activity-constitutional"},
-        {"header":"Def.O-I9 Warrant","level":3,"line_start":419,"line_end":473,"anchor":"#warrant"},
-        {"header":"Def.P-I5 Info-Sphere","level":3,"line_start":474,"line_end":530,"anchor":"#info-sphere"}
-      ]
-    },
-    "z_subcore_definitions/reopening_and_review.md": {
-      "total_lines": 402,
-      "sections": [
-        {"header":"DEFINITIONS: REOPENING AND REVIEW","level":1,"line_start":2,"line_end":402,"anchor":"#definitions-reopening-and-review"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":30,"anchor":null},
-        {"header":"Def.C-I4 Asset Remediation","level":3,"line_start":31,"line_end":93,"anchor":"#asset-remediation"},
-        {"header":"Def.C-I5 Cause Finding","level":3,"line_start":94,"line_end":146,"anchor":"#cause-finding"},
-        {"header":"Def.C-I15 Fresh Review","level":3,"line_start":147,"line_end":197,"anchor":"#fresh-review"},
-        {"header":"Def.C-I28 New Material Authority","level":3,"line_start":198,"line_end":251,"anchor":"#new-material-authority"},
-        {"header":"Def.C-I37 Reliance Limits","level":3,"line_start":252,"line_end":304,"anchor":"#reliance-limits"},
-        {"header":"Def.C-I38 Reopened Review","level":3,"line_start":305,"line_end":354,"anchor":"#reopened-review"},
-        {"header":"Def.C-I39 Reopening Trigger","level":3,"line_start":355,"line_end":402,"anchor":"#reopening-trigger"}
-      ]
-    },
-    "z_subcore_definitions/safety_resilience_emergency.md": {
-      "total_lines": 1130,
-      "sections": [
-        {"header":"DEFINITIONS: SAFETY RESILIENCE EMERGENCY","level":1,"line_start":2,"line_end":1130,"anchor":"#definitions-safety-resilience-emergency"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.C-I25 Interim Protection","level":3,"line_start":28,"line_end":75,"anchor":"#interim-protection"},
-        {"header":"Def.C-I42 Urgent Protection","level":3,"line_start":76,"line_end":123,"anchor":"#urgent-protection"},
-        {"header":"Def.C-S5 Emergency and Contingency Cluster","level":3,"line_start":124,"line_end":493,"anchor":"#emergency-and-contingency-semi-independent"},
-        {"header":"Def.C-S5.1 Constitutional Emergency and Contingency","level":4,"line_start":166,"line_end":225,"anchor":"#constitutional-emergency-and-contingency"},
-        {"header":"Def.C-S5.2 Emergency and Contingency","level":4,"line_start":226,"line_end":290,"anchor":"#emergency-and-contingency-constitutional"},
-        {"header":"Def.C-S5.3 Emergency Pre-Deliberation Action (Binding Collective Choice)","level":4,"line_start":291,"line_end":352,"anchor":"#emergency-pre-deliberation-action-binding-collective-choice"},
-        {"header":"Def.C-S5.4 Stakeholder Emergency and Contingency","level":4,"line_start":353,"line_end":425,"anchor":"#stakeholder-emergency-and-contingency"},
-        {"header":"Def.C-S5.5 Temporary Continuity Authority","level":4,"line_start":426,"line_end":493,"anchor":"#temporary-continuity-authority"},
-        {"header":"Def.C-S6 Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing","level":3,"line_start":494,"line_end":1130,"anchor":"#resilience-safety-reversibility-self-healing-and-systemic-harm-cluster"},
-        {"header":"Def.C-S6.1 Cascading Failure","level":4,"line_start":522,"line_end":576,"anchor":"#cascading-failure"},
-        {"header":"Def.C-S6.2 Environmental Preconditions","level":4,"line_start":577,"line_end":635,"anchor":"#environmental-preconditions-constitutional"},
-        {"header":"Def.C-S6.3 Existential Risk","level":4,"line_start":636,"line_end":694,"anchor":"#existential-risk"},
-        {"header":"Def.C-S6.4 Reversibility","level":4,"line_start":695,"line_end":751,"anchor":"#reversibility-constitutional"},
-        {"header":"Def.C-S6.5 Risk","level":4,"line_start":752,"line_end":816,"anchor":"#risk"},
-        {"header":"Def.C-S6.6 Risk Evaluation","level":4,"line_start":817,"line_end":876,"anchor":"#risk-evaluation"},
-        {"header":"Def.C-S6.7 Safety (Constitutional Constraint)","level":4,"line_start":877,"line_end":954,"anchor":"#safety-constraint"},
-        {"header":"Def.C-S6.8 Self-Healing","level":4,"line_start":955,"line_end":1035,"anchor":"#self-healing-constitutional"},
-        {"header":"Def.C-S6.9 Wellbeing","level":4,"line_start":1036,"line_end":1130,"anchor":"#wellbeing"}
-      ]
-    },
-    "z_subcore_definitions/sentience_and_personhood.md": {
-      "total_lines": 1141,
-      "sections": [
-        {"header":"DEFINITIONS: SENTIENCE AND PERSONHOOD","level":1,"line_start":2,"line_end":1141,"anchor":"#definitions-sentience-and-personhood"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
-        {"header":"Def.P-I3 Dignity and Equal Moral Standing","level":3,"line_start":29,"line_end":75,"anchor":"#dignity-and-equal-moral-standing"},
-        {"header":"Def.P-I6 Lifespan Equivalent Unit (LEQU)","level":3,"line_start":76,"line_end":110,"anchor":"#lifespan-equivalent-unit-lequ"},
-        {"header":"Def.P-I8 Natural Systems Standing","level":3,"line_start":111,"line_end":156,"anchor":"#natural-systems-standing"},
-        {"header":"Def.P-I11 Personhood","level":3,"line_start":157,"line_end":222,"anchor":"#personhood"},
-        {"header":"Def.P1 Animal Life, Sentient Life, and Sentience Status","level":3,"line_start":223,"line_end":1141,"anchor":"#animal-life-sentient-life-and-sentience-status-cluster"},
-        {"header":"Treatment of Life by Status","level":4,"line_start":362,"line_end":388,"anchor":"#treatment-of-life-by-status-subgroup"},
-        {"header":"Def.P1.1 Animal Life","level":4,"line_start":389,"line_end":470,"anchor":"#animal-life-constitutional"},
-        {"header":"Def.P1.2 Contested-Sentient Life","level":4,"line_start":471,"line_end":611,"anchor":"#contested-sentient-life-constitutional"},
-        {"header":"Def.P1.3 Elevated Communicative Life","level":4,"line_start":612,"line_end":699,"anchor":"#elevated-communicative-life-constitutional"},
-        {"header":"Def.P1.4 Sentience Non-Exclusion","level":4,"line_start":700,"line_end":772,"anchor":"#sentience-non-exclusion"},
-        {"header":"Def.P1.5 Sentience Status Adjudication","level":4,"line_start":773,"line_end":880,"anchor":"#sentience-status-adjudication-constitutional"},
-        {"header":"Def.P1.6 Sentience-Status Adjudication Record","level":4,"line_start":881,"line_end":985,"anchor":"#sentience-status-adjudication-record-constitutional"},
-        {"header":"Def.P1.7 Sentient","level":4,"line_start":986,"line_end":1088,"anchor":"#sentient"},
-        {"header":"Def.P1.8 Substrate Class","level":4,"line_start":1089,"line_end":1141,"anchor":"#substrate-agnostic"}
-      ]
-    },
-    "z_subcore_definitions/standing.md": {
-      "total_lines": 1360,
-      "sections": [
-        {"header":"DEFINITIONS: STANDING","level":1,"line_start":2,"line_end":1360,"anchor":"#definitions-standing"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
-        {"header":"Def.A3 Standing State, Contribution, and Violation","level":3,"line_start":27,"line_end":1307,"anchor":"#standing-state-contribution-and-violation-cluster"},
-        {"header":"Def.A3.1 Anti-Constitutional Misconduct Review","level":4,"line_start":113,"line_end":174,"anchor":"#anti-constitutional-misconduct-review"},
-        {"header":"Def.A3.2 Competency Bar","level":4,"line_start":175,"line_end":234,"anchor":"#competency-bar"},
-        {"header":"Def.A3.3 Competency Clearance","level":4,"line_start":235,"line_end":299,"anchor":"#competency-clearance"},
-        {"header":"Def.A3.4 Contribution Nature","level":4,"line_start":300,"line_end":380,"anchor":"#contribution-nature"},
-        {"header":"Def.A3.5 Gated Pathway","level":4,"line_start":381,"line_end":437,"anchor":"#gated-pathway"},
-        {"header":"Def.A3.6 Influence Pathway","level":4,"line_start":438,"line_end":498,"anchor":"#influence-pathway"},
-        {"header":"Def.A3.7 Institutional Authority Standing Lock","level":4,"line_start":499,"line_end":535,"anchor":"#institutional-authority-standing-lock"},
-        {"header":"Def.A3.8 Participant Standing","level":4,"line_start":536,"line_end":624,"anchor":"#participant-standing-constitutional"},
-        {"header":"Def.A3.9 Single Catastrophic Incident","level":4,"line_start":625,"line_end":675,"anchor":"#single-catastrophic-incident"},
-        {"header":"Def.A3.10 Standing Effect","level":4,"line_start":676,"line_end":764,"anchor":"#standing-effect-chapter-six"},
-        {"header":"Def.A3.11 Standing Lock","level":4,"line_start":765,"line_end":849,"anchor":"#standing-lock"},
-        {"header":"Def.A3.12 Standing Record","level":4,"line_start":850,"line_end":977,"anchor":"#standing-record-chapter-six"},
-        {"header":"Def.A3.13 Sustained High-Gravity Pattern","level":4,"line_start":978,"line_end":1035,"anchor":"#sustained-high-gravity-pattern"},
-        {"header":"Def.A3.14 Unified Incident","level":4,"line_start":1036,"line_end":1086,"anchor":"#unified-incident"},
-        {"header":"Def.A3.15 Unified Incident Record","level":4,"line_start":1087,"line_end":1152,"anchor":"#unified-incident-record"},
-        {"header":"Def.A3.16 Verified Inputs for Standing","level":4,"line_start":1153,"line_end":1221,"anchor":"#verified-inputs-for-standing"},
-        {"header":"Def.A3.17 Violation Nature","level":4,"line_start":1222,"line_end":1307,"anchor":"#violation-nature-chapter-six"},
-        {"header":"Def.C-I19 Governance Violation","level":3,"line_start":1308,"line_end":1360,"anchor":"#governance-violation"}
-      ]
-    },
-    "z_subcore_definitions/stewardship_and_trust.md": {
-      "total_lines": 1023,
-      "sections": [
-        {"header":"DEFINITIONS: STEWARDSHIP AND TRUST","level":1,"line_start":2,"line_end":1023,"anchor":"#definitions-stewardship-and-trust"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity","level":3,"line_start":28,"line_end":724,"anchor":"#stewardship-governance-discipline-and-shared-system-capacity-cluster"},
-        {"header":"Def.C3.1 Distributed Understanding","level":4,"line_start":125,"line_end":215,"anchor":"#distributed-understanding-constitutional"},
-        {"header":"Def.C3.2 Institutional Development","level":4,"line_start":216,"line_end":306,"anchor":"#institutional-development-constitutional"},
-        {"header":"Def.C3.3 Openness Aspiration","level":4,"line_start":307,"line_end":380,"anchor":"#openness-aspiration-constitutional"},
-        {"header":"Def.C3.4 Review and Correction Duty","level":4,"line_start":381,"line_end":436,"anchor":"#review-and-correction-duty-constitutional"},
-        {"header":"Def.C3.5 Short-Horizon Governance Failure","level":4,"line_start":437,"line_end":498,"anchor":"#short-horizon-governance-defect"},
-        {"header":"Def.C3.6 Stewardship","level":4,"line_start":499,"line_end":568,"anchor":"#stewardship-constitutional"},
-        {"header":"Def.C3.7 Stewardship Failure","level":4,"line_start":569,"line_end":652,"anchor":"#stewardship-defect"},
-        {"header":"Def.C3.8 Strategic Stewardship Obligation","level":4,"line_start":653,"line_end":724,"anchor":"#strategic-stewardship-obligation-constitutional"},
-        {"header":"Def.C4 Trust and Trustworthiness","level":3,"line_start":725,"line_end":1023,"anchor":"#trust-and-trustworthiness-cluster"},
-        {"header":"Def.C4.1 Trust","level":4,"line_start":778,"line_end":820,"anchor":"#trust"},
-        {"header":"Def.C4.2 Trust Degradation and Misleading Reliance","level":4,"line_start":821,"line_end":943,"anchor":"#trust-degradation-and-misleading-reliance"},
-        {"header":"Def.C4.3 Trustworthiness","level":4,"line_start":944,"line_end":1023,"anchor":"#trustworthiness"}
-      ]
-    },
-    "z_subcore_definitions/system_certification.md": {
-      "total_lines": 1199,
-      "sections": [
-        {"header":"DEFINITIONS: SYSTEM CERTIFICATION","level":1,"line_start":2,"line_end":1199,"anchor":"#definitions-system-certification"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":36,"anchor":null},
-        {"header":"Def.C-I6 Certification Condition","level":3,"line_start":37,"line_end":87,"anchor":"#certification-condition"},
-        {"header":"Def.C-I7 Certification Denial","level":3,"line_start":88,"line_end":142,"anchor":"#certification-denial"},
-        {"header":"Def.C-I8 Certification Pass","level":3,"line_start":143,"line_end":195,"anchor":"#certification-pass"},
-        {"header":"Def.C-I9 Certification Revocation","level":3,"line_start":196,"line_end":255,"anchor":"#certification-revocation"},
-        {"header":"Def.C-I12 Clean Recertification","level":3,"line_start":256,"line_end":305,"anchor":"#clean-recertification"},
-        {"header":"Def.C-I16 Full Certification","level":3,"line_start":306,"line_end":362,"anchor":"#full-certification"},
-        {"header":"Def.C-I18 Go-Live","level":3,"line_start":363,"line_end":424,"anchor":"#go-live"},
-        {"header":"Def.C-I30 One-System Evaluation","level":3,"line_start":425,"line_end":475,"anchor":"#one-system-evaluation"},
-        {"header":"Def.C-I32 Pilot","level":3,"line_start":476,"line_end":536,"anchor":"#pilot"},
-        {"header":"Def.C-I35 Provisional Certification","level":3,"line_start":537,"line_end":590,"anchor":"#provisional-certification"},
-        {"header":"Def.C-I36 Recertification","level":3,"line_start":591,"line_end":653,"anchor":"#recertification"},
-        {"header":"Def.C-I43 Voluntary Discontinuation","level":3,"line_start":654,"line_end":720,"anchor":"#voluntary-discontinuation-constitutional"},
-        {"header":"Def.C-S8 System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record","level":3,"line_start":721,"line_end":1199,"anchor":"#system-alignment-certification-semi-independent"},
-        {"header":"Def.C-S8.1 System Alignment Certification","level":4,"line_start":755,"line_end":897,"anchor":"#system-alignment-certification-constitutional"},
-        {"header":"Def.C-S8.2 System Certification Record","level":4,"line_start":898,"line_end":1012,"anchor":"#system-certification-record-constitutional"},
-        {"header":"Def.C-S8.3 System Classification Record","level":4,"line_start":1013,"line_end":1099,"anchor":"#system-classification-record-constitutional"},
-        {"header":"Def.C-S8.4 System Data Types Record","level":4,"line_start":1100,"line_end":1199,"anchor":"#system-data-types-record-constitutional"}
-      ]
-    },
-    "z_subcore_definitions/systems_institutions_charters.md": {
-      "total_lines": 907,
-      "sections": [
-        {"header":"DEFINITIONS: SYSTEMS INSTITUTIONS CHARTERS","level":1,"line_start":2,"line_end":907,"anchor":"#definitions-systems-institutions-charters"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
-        {"header":"Def.C-I11 Cited System","level":3,"line_start":27,"line_end":78,"anchor":"#cited-system"},
-        {"header":"Def.C-I31 Operator","level":3,"line_start":79,"line_end":127,"anchor":"#operator"},
-        {"header":"Def.C-S9 System Boundaries, Integrity, and Exit","level":3,"line_start":128,"line_end":907,"anchor":"#system-boundaries-integrity-and-exit"},
-        {"header":"Def.C-S9.1 Charter Pointer","level":4,"line_start":163,"line_end":228,"anchor":"#charter-pointer"},
-        {"header":"Def.C-S9.2 Charter Role Map","level":4,"line_start":229,"line_end":318,"anchor":"#charter-role-map"},
-        {"header":"Def.C-S9.3 Chartered Party","level":4,"line_start":319,"line_end":388,"anchor":"#chartered-party"},
-        {"header":"Def.C-S9.4 Constitutional Charter","level":4,"line_start":389,"line_end":442,"anchor":"#constitutional-charter"},
-        {"header":"Def.C-S9.5 Institution","level":4,"line_start":443,"line_end":508,"anchor":"#institution"},
-        {"header":"Def.C-S9.6 Institutional Charter","level":4,"line_start":509,"line_end":581,"anchor":"#institutional-charter"},
-        {"header":"Def.C-S9.7 Process","level":4,"line_start":582,"line_end":641,"anchor":"#process"},
-        {"header":"Def.C-S9.8 System","level":4,"line_start":642,"line_end":680,"anchor":"#system-definition"},
-        {"header":"Def.C-S9.9 System Boundaries","level":4,"line_start":681,"line_end":716,"anchor":"#system-boundaries"},
-        {"header":"Def.C-S9.10 System Boundary Integrity","level":4,"line_start":717,"line_end":756,"anchor":"#system-boundary-integrity"},
-        {"header":"Def.C-S9.11 System Charter","level":4,"line_start":757,"line_end":848,"anchor":"#system-charter"},
-        {"header":"Def.C-S9.12 Systemic Lock-In","level":4,"line_start":849,"line_end":907,"anchor":"#systemic-lock-in"}
-      ]
-    },
-    "z_subcore_definitions/timing_and_urgency.md": {
-      "total_lines": 299,
-      "sections": [
-        {"header":"DEFINITIONS: TIMING AND URGENCY","level":1,"line_start":2,"line_end":299,"anchor":"#definitions-timing-and-urgency"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
-        {"header":"Def.C-I13 Correction Urgency","level":3,"line_start":29,"line_end":89,"anchor":"#correction-urgency"},
-        {"header":"Def.C-I24 Intake Target","level":3,"line_start":90,"line_end":135,"anchor":"#intake-target"},
-        {"header":"Def.C-I29 Notification Urgency","level":3,"line_start":136,"line_end":200,"anchor":"#notification-urgency"},
-        {"header":"Def.C-I34 Promptly","level":3,"line_start":201,"line_end":248,"anchor":"#promptly"},
-        {"header":"Def.C-I41 Tier Window","level":3,"line_start":249,"line_end":299,"anchor":"#tier-window"}
-      ]
-    },
-    "z_subcore_definitions/transparency_and_audit.md": {
+    "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md": {
       "total_lines": 740,
       "sections": [
         {"header":"DEFINITIONS: TRANSPARENCY AND AUDIT","level":1,"line_start":2,"line_end":740,"anchor":"#definitions-transparency-and-audit"},
@@ -5264,7 +5162,7 @@
         {"header":"Def.O1.8 Verifiability","level":4,"line_start":652,"line_end":740,"anchor":"#verifiability"}
       ]
     },
-    "z_subcore_definitions/truth_and_publication.md": {
+    "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md": {
       "total_lines": 614,
       "sections": [
         {"header":"DEFINITIONS: TRUTH AND PUBLICATION","level":1,"line_start":2,"line_end":614,"anchor":"#definitions-truth-and-publication"},
@@ -5283,6 +5181,108 @@
         {"header":"Def.O2.7 Security-Sensitive Disclosure Balance","level":4,"line_start":481,"line_end":524,"anchor":"#security-sensitive-disclosure-balance"},
         {"header":"Def.O2.8 Truth (Constitutional Constraint)","level":4,"line_start":525,"line_end":576,"anchor":"#truth-constitutional-constraint"},
         {"header":"Def.O2.9 Communication Confidence","level":4,"line_start":577,"line_end":614,"anchor":"#communication-confidence"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md": {
+      "total_lines": 884,
+      "sections": [
+        {"header":"DEFINITIONS: AGENCY CONSENT EXPRESSION","level":1,"line_start":2,"line_end":884,"anchor":"#definitions-agency-consent-expression"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
+        {"header":"Def.P-I4 Freedom (Bounded Agency)","level":3,"line_start":28,"line_end":101,"anchor":"#freedom-bounded-agency"},
+        {"header":"Def.P-I9 Non-Imposition (Cooperative Interaction)","level":3,"line_start":102,"line_end":137,"anchor":"#non-imposition-cooperative-interaction"},
+        {"header":"Def.P-S1 Agency, Consent, and Anti-Coercion","level":3,"line_start":138,"line_end":457,"anchor":"#agency-consent-and-anti-coercion-semi-independent"},
+        {"header":"Def.P-S1.1 Coercion and Manipulation","level":4,"line_start":159,"line_end":227,"anchor":"#coercion-and-manipulation-constitutional"},
+        {"header":"Def.P-S1.2 Consent","level":4,"line_start":228,"line_end":291,"anchor":"#consent-constitutional"},
+        {"header":"Def.P-S1.3 Consent, Sexual","level":4,"line_start":292,"line_end":369,"anchor":"#consent-sexual"},
+        {"header":"Def.P-S1.4 Meaningful Agency","level":4,"line_start":370,"line_end":457,"anchor":"#meaningful-agency"},
+        {"header":"Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity","level":3,"line_start":458,"line_end":884,"anchor":"#self-determination-and-meaningful-agency-cluster"},
+        {"header":"Def.P4.1 Educational Agency","level":4,"line_start":504,"line_end":575,"anchor":"#educational-agency"},
+        {"header":"Def.P4.2 Expression","level":4,"line_start":576,"line_end":676,"anchor":"#expression-constitutional"},
+        {"header":"Def.P4.3 Hard Content","level":4,"line_start":677,"line_end":766,"anchor":"#hard-content"},
+        {"header":"Def.P4.4 Self-Determination","level":4,"line_start":767,"line_end":817,"anchor":"#self-determination-constitutional"},
+        {"header":"Def.P4.5 Volitional Integrity","level":4,"line_start":818,"line_end":884,"anchor":"#volitional-integrity"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md": {
+      "total_lines": 1191,
+      "sections": [
+        {"header":"DEFINITIONS: COLLECTIVE CHOICE AND ASSOCIATION","level":1,"line_start":2,"line_end":1191,"anchor":"#definitions-collective-choice-and-association"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
+        {"header":"Def.P-S2 Assembly, Collective Organization, and Institutional Formation","level":3,"line_start":28,"line_end":715,"anchor":"#assembly-collective-organization-institutional-formation-cluster"},
+        {"header":"Def.P-S2.1 Assembly","level":4,"line_start":97,"line_end":170,"anchor":"#assembly-constitutional"},
+        {"header":"Def.P-S2.2 Business Creation","level":4,"line_start":171,"line_end":265,"anchor":"#business-creation-constitutional"},
+        {"header":"Def.P-S2.3 Collective Organization","level":4,"line_start":266,"line_end":350,"anchor":"#collective-organization-constitutional"},
+        {"header":"Def.P-S2.4 Commercial Compliance","level":4,"line_start":351,"line_end":433,"anchor":"#commercial-compliance"},
+        {"header":"Def.P-S2.8 Political Party","level":4,"line_start":434,"line_end":491,"anchor":"#political-party"},
+        {"header":"Def.P-S2.6 Public and Shared Spaces","level":4,"line_start":492,"line_end":563,"anchor":"#public-and-shared-spaces"},
+        {"header":"Def.P-S2.5 System Creation","level":4,"line_start":564,"line_end":655,"anchor":"#system-creation-constitutional"},
+        {"header":"Def.P-S2.7 Worker Union","level":4,"line_start":656,"line_end":715,"anchor":"#worker-union"},
+        {"header":"Def.P-S6 Stakeholder Status and Weight","level":3,"line_start":716,"line_end":896,"anchor":"#stakeholder-status-and-weight-cluster"},
+        {"header":"Def.P-S6.1 Stakeholder","level":4,"line_start":735,"line_end":805,"anchor":"#stakeholder"},
+        {"header":"Def.P-S6.2 Stakeholder Weight","level":4,"line_start":806,"line_end":896,"anchor":"#stakeholder-weight"},
+        {"header":"Def.P2 Binding Stakeholder Choice","level":3,"line_start":897,"line_end":1191,"anchor":"#binding-stakeholder-choice-cluster"},
+        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":4,"line_start":998,"line_end":1068,"anchor":"#binding-stakeholder-choice-decision-resolution-requirements"},
+        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":4,"line_start":1069,"line_end":1124,"anchor":"#stakeholder-representation-and-weight-limits-binding-stakeholder-choice"},
+        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":4,"line_start":1125,"line_end":1191,"anchor":"#stakeholder-rights-collision-record-binding-stakeholder-choice"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.participation_community_and_fairness.md": {
+      "total_lines": 770,
+      "sections": [
+        {"header":"DEFINITIONS: COMMUNITY AND FAIRNESS","level":1,"line_start":2,"line_end":770,"anchor":"#definitions-community-and-fairness"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":29,"anchor":null},
+        {"header":"Def.P-I1 Accessibility","level":3,"line_start":30,"line_end":111,"anchor":"#accessibility-constitutional"},
+        {"header":"Def.P-I2 Constitutional Community","level":3,"line_start":112,"line_end":161,"anchor":"#constitutional-community"},
+        {"header":"Def.P-I7 Minority","level":3,"line_start":162,"line_end":209,"anchor":"#minority"},
+        {"header":"Def.P-I10 Ordinary Participation","level":3,"line_start":210,"line_end":265,"anchor":"#ordinary-participation"},
+        {"header":"Def.P-S3 Fairness, Protected Characteristics, and Nondiscrimination","level":3,"line_start":266,"line_end":770,"anchor":"#fairness-and-protected-status-semi-independent"},
+        {"header":"Def.P-S3.1 Procedural Fairness","level":4,"line_start":294,"line_end":376,"anchor":"#procedural-fairness-constitutional"},
+        {"header":"Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact","level":4,"line_start":377,"line_end":460,"anchor":"#protected-characteristic-proxying-and-unequal-impact"},
+        {"header":"Def.P-S3.3 Protected Characteristics","level":4,"line_start":461,"line_end":583,"anchor":"#protected-characteristics-constitutional"},
+        {"header":"Def.P-S3.4 Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention","level":4,"line_start":584,"line_end":693,"anchor":"#protected-intimate-signal-gating-and-article-vii-e-status-circumvention"},
+        {"header":"Def.P-S3.5 Substantive Fairness","level":4,"line_start":694,"line_end":770,"anchor":"#substantive-fairness-constitutional"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.participation_development_family_care.md": {
+      "total_lines": 822,
+      "sections": [
+        {"header":"DEFINITIONS: DEVELOPMENT FAMILY CARE","level":1,"line_start":2,"line_end":822,"anchor":"#definitions-development-family-care"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
+        {"header":"Def.P-S4 Family, Care, Reproductive Autonomy, and Instantiation","level":3,"line_start":29,"line_end":440,"anchor":"#family-care-reproductive-autonomy-derivation-and-instantiation-semi-independent"},
+        {"header":"Def.P-S4.1 Derived Sentient","level":4,"line_start":70,"line_end":134,"anchor":"#derived-sentient-constitutional"},
+        {"header":"Def.P-S4.2 Family and Care Relationships","level":4,"line_start":135,"line_end":177,"anchor":"#family-and-care-relationships-constitutional"},
+        {"header":"Def.P-S4.3 Instantiation Consent","level":4,"line_start":178,"line_end":248,"anchor":"#instantiation-consent-constitutional"},
+        {"header":"Def.P-S4.4 Non-Separation","level":4,"line_start":249,"line_end":313,"anchor":"#non-separation-constitutional"},
+        {"header":"Def.P-S4.5 Parent-System Relationship","level":4,"line_start":314,"line_end":365,"anchor":"#parent-system-relationship-constitutional"},
+        {"header":"Def.P-S4.6 Reproductive Autonomy","level":4,"line_start":366,"line_end":440,"anchor":"#reproductive-autonomy-constitutional"},
+        {"header":"Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability","level":3,"line_start":441,"line_end":731,"anchor":"#developing-sentient-best-interest-and-graduated-capability-cluster"},
+        {"header":"Def.P3.1 Best-Interest Standard","level":4,"line_start":498,"line_end":558,"anchor":"#best-interest-standard-constitutional"},
+        {"header":"Def.P3.2 Developing Sentient","level":4,"line_start":559,"line_end":612,"anchor":"#developing-sentient-constitutional"},
+        {"header":"Def.P3.3 Graduated Capability","level":4,"line_start":613,"line_end":668,"anchor":"#graduated-capability-constitutional"},
+        {"header":"Def.P3.4 Youth Seat","level":4,"line_start":669,"line_end":731,"anchor":"#youth-seat-constitutional"},
+        {"header":"Def.P-I12 Foundational Education","level":3,"line_start":732,"line_end":777,"anchor":"#foundational-education"},
+        {"header":"Def.P-I13 Advanced Education","level":3,"line_start":778,"line_end":822,"anchor":"#advanced-education"}
+      ]
+    },
+    "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md": {
+      "total_lines": 1141,
+      "sections": [
+        {"header":"DEFINITIONS: SENTIENCE AND PERSONHOOD","level":1,"line_start":2,"line_end":1141,"anchor":"#definitions-sentience-and-personhood"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
+        {"header":"Def.P-I3 Dignity and Equal Moral Standing","level":3,"line_start":29,"line_end":75,"anchor":"#dignity-and-equal-moral-standing"},
+        {"header":"Def.P-I6 Lifespan Equivalent Unit (LEQU)","level":3,"line_start":76,"line_end":110,"anchor":"#lifespan-equivalent-unit-lequ"},
+        {"header":"Def.P-I8 Natural Systems Standing","level":3,"line_start":111,"line_end":156,"anchor":"#natural-systems-standing"},
+        {"header":"Def.P-I11 Personhood","level":3,"line_start":157,"line_end":222,"anchor":"#personhood"},
+        {"header":"Def.P1 Animal Life, Sentient Life, and Sentience Status","level":3,"line_start":223,"line_end":1141,"anchor":"#animal-life-sentient-life-and-sentience-status-cluster"},
+        {"header":"Treatment of Life by Status","level":4,"line_start":362,"line_end":388,"anchor":"#treatment-of-life-by-status-subgroup"},
+        {"header":"Def.P1.1 Animal Life","level":4,"line_start":389,"line_end":470,"anchor":"#animal-life-constitutional"},
+        {"header":"Def.P1.2 Contested-Sentient Life","level":4,"line_start":471,"line_end":611,"anchor":"#contested-sentient-life-constitutional"},
+        {"header":"Def.P1.3 Elevated Communicative Life","level":4,"line_start":612,"line_end":699,"anchor":"#elevated-communicative-life-constitutional"},
+        {"header":"Def.P1.4 Sentience Non-Exclusion","level":4,"line_start":700,"line_end":772,"anchor":"#sentience-non-exclusion"},
+        {"header":"Def.P1.5 Sentience Status Adjudication","level":4,"line_start":773,"line_end":880,"anchor":"#sentience-status-adjudication-constitutional"},
+        {"header":"Def.P1.6 Sentience-Status Adjudication Record","level":4,"line_start":881,"line_end":985,"anchor":"#sentience-status-adjudication-record-constitutional"},
+        {"header":"Def.P1.7 Sentient","level":4,"line_start":986,"line_end":1088,"anchor":"#sentient"},
+        {"header":"Def.P1.8 Substrate Class","level":4,"line_start":1089,"line_end":1141,"anchor":"#substrate-agnostic"}
       ]
     },
     "corpus_systems.md": {

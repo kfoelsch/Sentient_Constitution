@@ -16,382 +16,382 @@ Names someone would actually type. Each row points; it does not replace the defi
 |---|---|---|
 | material stake | four duties — participation, oversight, accountability, and timeliness — scale with how much impact, dependence, and risk are on the line, and they serve two aims together: Flourishing and Continuity, inside a Rights Floor that does not move. | [1. The Model](../../core_00.000_preamble.md#1-the-model) |
 | Constitutional Tetrad | four duties — participation, oversight, accountability, and timeliness — scale with how much impact, dependence, and risk are on the line, and they serve two aims together: Flourishing and Continuity, inside a Rights Floor that does not move. | [1. The Model](../../core_00.000_preamble.md#1-the-model) |
-| Flourishing | *(open the source; no heading gloss)* | [Flourishing](../../z_subcore_definitions/apex_flourishing_aim.md#flourishing-constitutional) |
-| Continuity | *(open the source; no heading gloss)* | [Continuity](../../z_subcore_definitions/apex_continuity_aim.md#continuity-aim-constitutional) |
-| Participation | *(open the source; no heading gloss)* | [Participation](../../z_subcore_definitions/apex_participation_leg.md#participation-constitutional) |
-| Oversight | *(open the source; no heading gloss)* | [Oversight](../../z_subcore_definitions/apex_oversight_leg.md#oversight-constitutional) |
-| Accountability | *(open the source; no heading gloss)* | [Accountability](../../z_subcore_definitions/apex_accountability_leg.md#accountability) |
-| Timeliness | *(open the source; no heading gloss)* | [Timeliness](../../z_subcore_definitions/apex_timeliness_leg.md#timeliness-constitutional) |
-| standing | *(open the source; no heading gloss)* | [standing](../../z_subcore_definitions/standing.md#defa312-standing-record) |
-| sentience | *(open the source; no heading gloss)* | [sentience](../../z_subcore_definitions/sentience_and_personhood.md#defp17-sentient) |
-| certification | *(open the source; no heading gloss)* | [certification](../../z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification) |
-| Contestability | *(open the source; no heading gloss)* | [Contestability](../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) |
-| Auditability | *(open the source; no heading gloss)* | [Auditability](../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) |
+| Flourishing | *(open the source; no heading gloss)* | [Flourishing](../../z_subcore_definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) |
+| Continuity | *(open the source; no heading gloss)* | [Continuity](../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional) |
+| Participation | *(open the source; no heading gloss)* | [Participation](../../z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional) |
+| Oversight | *(open the source; no heading gloss)* | [Oversight](../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) |
+| Accountability | *(open the source; no heading gloss)* | [Accountability](../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) |
+| Timeliness | *(open the source; no heading gloss)* | [Timeliness](../../z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional) |
+| standing | *(open the source; no heading gloss)* | [standing](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa312-standing-record) |
+| sentience | *(open the source; no heading gloss)* | [sentience](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient) |
+| certification | *(open the source; no heading gloss)* | [certification](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) |
+| Contestability | *(open the source; no heading gloss)* | [Contestability](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) |
+| Auditability | *(open the source; no heading gloss)* | [Auditability](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) |
 | independent review | *(open the source; no heading gloss)* | [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](../../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) |
 
 ## All Chapter Three terms
 
 | Term | In plain terms | Source |
 |---|---|---|
-| Abstract Strictness | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness) |
-| Accessibility | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/community_and_fairness.md#defp-i1-accessibility) |
-| Adjudication and Dispute Resolution | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) |
-| Adoption Charter | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter) |
-| Adoption Transition | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition) |
-| Adoption Transition Gate | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate) |
-| Adoption Transition Gate Criteria | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) |
-| Adoption Transition Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) |
-| Advanced Education | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp-i13-advanced-education) |
-| Adversarial, Scaled, and Exploited Conditions | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions) |
-| Animal Cruelty | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/harm_and_proportionality.md#defa11-animal-cruelty) |
-| Animal Life | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/sentience_and_personhood.md#defp11-animal-life) |
-| Anti-Capture | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/capture_and_resistance.md#defc-s101-anti-capture) |
-| Anti-Constitutional Misconduct Review | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa31-anti-constitutional-misconduct-review) |
-| Anti-Displacement Floor | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/labor_and_economic_floor.md#defc11-anti-displacement-floor) |
-| Assembly | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp-s21-assembly) |
-| Asset Remediation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation) |
-| Attributable Action | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s12-attributable-action) |
-| Attribution Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s13-attribution-integrity) |
-| Auditability | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) |
-| Authority Stack and Internal Hierarchy | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) |
-| Autonomous Coercion Tool | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/force_and_coercion.md#defa41-autonomous-coercion-tool) |
-| Autonomous Lethal System | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/force_and_coercion.md#defa42-autonomous-lethal-system) |
-| Avoidable Burden | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) |
-| Best-Interest Standard | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp31-best-interest-standard) |
-| Binding Order | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) |
-| Binding Stakeholder Choice — Decision-Resolution Requirements | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp21-binding-stakeholder-choice--decision-resolution-requirements) |
-| Bodily-Maintenance Access | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/living_conditions_and_belonging.md#defc-s71-bodily-maintenance-access) |
-| Burden-Reduction Duty | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty) |
-| Business Creation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp-s22-business-creation) |
-| Capability Requirement | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i4-capability-requirement) |
-| Capacity Threshold | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) |
-| Cascading Failure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) |
-| Cause Finding | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/reopening_and_review.md#defc-i5-cause-finding) |
-| Certification Condition | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-i6-certification-condition) |
-| Certification Denial | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-i7-certification-denial) |
-| Certification Pass | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-i8-certification-pass) |
-| Certification Revocation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-i9-certification-revocation) |
-| Challenge Path | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defc-i10-challenge-path) |
-| Charter Pointer | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-s91-charter-pointer) |
-| Charter Role Map | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-s92-charter-role-map) |
-| Chartered Party | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-s93-chartered-party) |
-| Cited System | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-i11-cited-system) |
-| Class Repair Window | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s15-class-repair-window) |
-| Classification-Scaled Governance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) |
-| Clean Recertification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-i12-clean-recertification) |
-| Coercion and Manipulation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) |
-| Collective Accountability Failure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) |
-| Collective Harm Boundary | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/harm_and_proportionality.md#defa12-collective-harm-boundary) |
-| Collective Organization | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp-s23-collective-organization) |
-| Combatant / Non-Combatant Distinction | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/force_and_coercion.md#defa43-combatant--non-combatant-distinction) |
-| Commercial Compliance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) |
-| Communication Confidence | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defo29-communication-confidence) |
-| Compelled Testimony | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defa-i1-compelled-testimony) |
-| Competency Bar | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa32-competency-bar) |
-| Competency Clearance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa33-competency-clearance) |
-| Competency Gate | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s310-competency-gate) |
-| Consent | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent) |
-| Consent, Sexual | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual) |
-| Consolidation Ceiling | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling) |
-| Constitutional Archive | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa21-constitutional-archive) |
-| Constitutional Charter | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-s94-constitutional-charter) |
-| Constitutional Collision | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/interpretation_and_compliance.md#defi-i2-constitutional-collision) |
-| Constitutional Collision Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record) |
-| Constitutional Community | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/community_and_fairness.md#defp-i2-constitutional-community) |
-| Constitutional Constraint | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/corpus_and_authority.md#defi12-constitutional-constraint) |
-| Constitutional Contract Layer | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) |
-| Constitutional Efficiency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) |
-| Constitutional Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) |
-| Constitutional Library | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa22-constitutional-library) |
+| Abstract Strictness | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i1-abstract-strictness) |
+| Accessibility | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-i1-accessibility) |
+| Adjudication and Dispute Resolution | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) |
+| Adoption Charter | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) |
+| Adoption Transition | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) |
+| Adoption Transition Gate | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate) |
+| Adoption Transition Gate Criteria | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) |
+| Adoption Transition Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) |
+| Advanced Education | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-i13-advanced-education) |
+| Adversarial, Scaled, and Exploited Conditions | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions) |
+| Animal Cruelty | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa11-animal-cruelty) |
+| Animal Life | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp11-animal-life) |
+| Anti-Capture | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) |
+| Anti-Constitutional Misconduct Review | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa31-anti-constitutional-misconduct-review) |
+| Anti-Displacement Floor | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc11-anti-displacement-floor) |
+| Assembly | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) |
+| Asset Remediation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) |
+| Attributable Action | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action) |
+| Attribution Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity) |
+| Auditability | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) |
+| Authority Stack and Internal Hierarchy | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) |
+| Autonomous Coercion Tool | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa41-autonomous-coercion-tool) |
+| Autonomous Lethal System | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa42-autonomous-lethal-system) |
+| Avoidable Burden | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) |
+| Best-Interest Standard | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) |
+| Binding Order | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) |
+| Binding Stakeholder Choice — Decision-Resolution Requirements | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp21-binding-stakeholder-choice--decision-resolution-requirements) |
+| Bodily-Maintenance Access | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-s71-bodily-maintenance-access) |
+| Burden-Reduction Duty | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty) |
+| Business Creation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) |
+| Capability Requirement | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i4-capability-requirement) |
+| Capacity Threshold | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) |
+| Cascading Failure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) |
+| Cause Finding | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i5-cause-finding) |
+| Certification Condition | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i6-certification-condition) |
+| Certification Denial | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i7-certification-denial) |
+| Certification Pass | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i8-certification-pass) |
+| Certification Revocation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i9-certification-revocation) |
+| Challenge Path | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defc-i10-challenge-path) |
+| Charter Pointer | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) |
+| Charter Role Map | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) |
+| Chartered Party | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party) |
+| Cited System | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-i11-cited-system) |
+| Class Repair Window | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s15-class-repair-window) |
+| Classification-Scaled Governance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) |
+| Clean Recertification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i12-clean-recertification) |
+| Coercion and Manipulation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) |
+| Collective Accountability Failure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) |
+| Collective Harm Boundary | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa12-collective-harm-boundary) |
+| Collective Organization | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization) |
+| Combatant / Non-Combatant Distinction | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa43-combatant--non-combatant-distinction) |
+| Commercial Compliance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) |
+| Communication Confidence | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo29-communication-confidence) |
+| Compelled Testimony | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) |
+| Competency Bar | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa32-competency-bar) |
+| Competency Clearance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa33-competency-clearance) |
+| Competency Gate | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s310-competency-gate) |
+| Consent | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) |
+| Consent, Sexual | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s13-consent-sexual) |
+| Consolidation Ceiling | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s51-consolidation-ceiling) |
+| Constitutional Archive | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive) |
+| Constitutional Charter | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s94-constitutional-charter) |
+| Constitutional Collision | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i2-constitutional-collision) |
+| Constitutional Collision Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i3-constitutional-collision-record) |
+| Constitutional Community | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) |
+| Constitutional Constraint | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) |
+| Constitutional Contract Layer | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) |
+| Constitutional Efficiency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) |
+| Constitutional Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) |
+| Constitutional Library | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library) |
 | Constitutional Tetrad | *(no plain-terms gloss in source)* | [Source](../../core_00.000_preamble.md#constitutional-tetrad) |
-| Contest Seat | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s31-contest-seat) |
-| Contestability | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) |
-| Contested-Sentient Life | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/sentience_and_personhood.md#defp12-contested-sentient-life) |
-| Contingent Claim | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defa-s61-contingent-claim) |
+| Contest Seat | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat) |
+| Contestability | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) |
+| Contested-Sentient Life | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life) |
+| Contingent Claim | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s61-contingent-claim) |
 | Continuity | *(no plain-terms gloss in source)* | [Source](../../core_02.000_values_principles.md#continuity) |
-| Contribution Nature | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa34-contribution-nature) |
-| Corpus | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/corpus_and_authority.md#defi13-corpus) |
-| Correction Urgency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/timing_and_urgency.md#defc-i13-correction-urgency) |
-| Covered Body | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s41-covered-body) |
-| Creative Work Attribution | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/labor_and_economic_floor.md#defc12-creative-work-attribution) |
-| Cross-System Extraction | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s31-cross-system-extraction) |
-| Cruelty | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/harm_and_proportionality.md#defa13-cruelty) |
-| Decentralization | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s42-decentralization) |
-| Dependency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency) |
-| Derived Information | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/privacy_and_information.md#defi-i5-derived-information) |
-| Derived Sentient | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp-s41-derived-sentient) |
-| Developing Sentient | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp32-developing-sentient) |
-| Dignity and Equal Moral Standing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) |
-| Direct Case | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa23-direct-case) |
-| Distributed Understanding | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/stewardship_and_trust.md#defc31-distributed-understanding) |
-| Documented Legitimacy Mechanism | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) |
-| Domain-Specific Materiality | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) |
-| Due Process | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process) |
-| Duty to Resist | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/capture_and_resistance.md#defa-i2-duty-to-resist) |
-| Ecological Footprint | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) |
-| Ecological Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/ecology_and_sustainability.md#defc-s42-ecological-integrity) |
-| Ecological Recovery Capacity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) |
-| Educational Agency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp41-educational-agency) |
-| Elevated Communicative Life | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/sentience_and_personhood.md#defp13-elevated-communicative-life) |
-| Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency) |
-| Emergency Pre-Deliberation Action (Binding Collective Choice) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) |
-| Enforcement Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s19-enforcement-record) |
-| Environmental Preconditions | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) |
-| Environmental Stress Share | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) |
-| Epistemic Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defo21-epistemic-integrity) |
-| Essential Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa24-essential-record) |
-| Essential-Environment Non-Commodification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification) |
-| Evaluation Completeness Constraint | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/transparency_and_audit.md#defo12-evaluation-completeness-constraint) |
-| Event-Contract Market | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defa-s62-event-contract-market) |
-| Evidence Preservation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation) |
-| Exceptional Powers Oversight | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/force_and_coercion.md#defa47-exceptional-powers-oversight) |
-| Existential Risk | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk) |
-| Expression | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp42-expression) |
-| Fair Compensation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/labor_and_economic_floor.md#defc13-fair-compensation) |
-| Family and Care Relationships | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp-s42-family-and-care-relationships) |
-| Feasibility | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/harm_and_proportionality.md#defa-i3-feasibility) |
+| Contribution Nature | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa34-contribution-nature) |
+| Corpus | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) |
+| Correction Urgency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i13-correction-urgency) |
+| Covered Body | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body) |
+| Creative Work Attribution | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc12-creative-work-attribution) |
+| Cross-System Extraction | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s31-cross-system-extraction) |
+| Cruelty | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) |
+| Decentralization | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s42-decentralization) |
+| Dependency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) |
+| Derived Information | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defi-i5-derived-information) |
+| Derived Sentient | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-s41-derived-sentient) |
+| Developing Sentient | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp32-developing-sentient) |
+| Dignity and Equal Moral Standing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) |
+| Direct Case | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa23-direct-case) |
+| Distributed Understanding | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc31-distributed-understanding) |
+| Documented Legitimacy Mechanism | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) |
+| Domain-Specific Materiality | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) |
+| Due Process | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s18-due-process) |
+| Duty to Resist | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist) |
+| Ecological Footprint | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) |
+| Ecological Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s42-ecological-integrity) |
+| Ecological Recovery Capacity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) |
+| Educational Agency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp41-educational-agency) |
+| Elevated Communicative Life | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp13-elevated-communicative-life) |
+| Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s52-emergency-and-contingency) |
+| Emergency Pre-Deliberation Action (Binding Collective Choice) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) |
+| Enforcement Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s19-enforcement-record) |
+| Environmental Preconditions | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) |
+| Environmental Stress Share | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share) |
+| Epistemic Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) |
+| Essential Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) |
+| Essential-Environment Non-Commodification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification) |
+| Evaluation Completeness Constraint | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo12-evaluation-completeness-constraint) |
+| Event-Contract Market | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s62-event-contract-market) |
+| Evidence Preservation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) |
+| Exceptional Powers Oversight | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa47-exceptional-powers-oversight) |
+| Existential Risk | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) |
+| Expression | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp42-expression) |
+| Fair Compensation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) |
+| Family and Care Relationships | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-s42-family-and-care-relationships) |
+| Feasibility | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i3-feasibility) |
 | Flourishing (principle layer) | *(no plain-terms gloss in source)* | [Source](../../core_02.000_values_principles.md#flourishing) |
-| Force Majeure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s110-force-majeure) |
-| Foreseeability | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defo22-foreseeability) |
-| Formation Check | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s111-formation-check) |
-| Forum Authority Assignment | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment) |
-| Forum Case Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa25-forum-case-record) |
-| Forum Family, Constitutional | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa26-forum-family-constitutional) |
-| Forum Family, Environment | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa27-forum-family-environment) |
-| Forum Family, Institutional | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa28-forum-family-institutional) |
-| Forum Family, Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa29-forum-family-integrity) |
-| Forum Family, Sentient | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa210-forum-family-sentient) |
-| Forum Family, Technical | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa211-forum-family-technical) |
-| Foundational Constitutional Choice | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) |
-| Foundational Education | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education) |
-| Freedom (Bounded Agency) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp-i4-freedom-bounded-agency) |
-| Freeze | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s112-freeze) |
-| Fresh Review | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/reopening_and_review.md#defc-i15-fresh-review) |
-| Full Certification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-i16-full-certification) |
-| Fullest Protective Effect | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) |
-| Funding Cycle | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) |
-| Game of Chance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defa-s63-game-of-chance) |
-| Gated Pathway | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa35-gated-pathway) |
-| Gatekeeper Check | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) |
-| Go-Live | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-i18-go-live) |
-| Good Faith | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defa-i4-good-faith) |
-| Governance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s43-governance) |
-| Governance Violation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defc-i19-governance-violation) |
-| Graduated Capability | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp33-graduated-capability) |
-| Harassment and Bullying | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/harm_and_proportionality.md#defa14-harassment-and-bullying) |
-| Hard Content | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp43-hard-content) |
-| Harm | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/harm_and_proportionality.md#defa15-harm) |
-| Harm Minimization (Tradeoff Selection) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection) |
-| High Scrutiny | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) |
-| High-Impact and Systemic Harm Publication Constraint | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defo23-high-impact-and-systemic-harm-publication-constraint) |
-| Identity Data Protection | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/privacy_and_information.md#defc21-identity-data-protection) |
-| Incentive Alignment | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) |
-| Incentive Alignment — Baseline Constitutional Alignment | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defi-s12-incentive-alignment--baseline-constitutional-alignment) |
-| Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defi-s13-incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets) |
-| Incentive Alignment — Strategic, Scaled, and Adversarial Evaluation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defi-s14-incentive-alignment--strategic-scaled-and-adversarial-evaluation) |
-| Incentive Alignment, Proxy Integrity, and Contingent Settlement | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defi-s1-incentive-alignment-proxy-integrity-and-contingent-settlement) |
-| Independence | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s44-independence) |
-| Indigenous Continuity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/living_conditions_and_belonging.md#defc-s11-indigenous-continuity) |
-| Influence Pathway | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa36-influence-pathway) |
-| Info-Sphere | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/privacy_and_information.md#defp-i5-info-sphere) |
-| Initiating Seat | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s32-initiating-seat) |
-| Innovation Reward and Anti-Enclosure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) |
-| Insider Advantage | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defa-s64-insider-advantage) |
-| Instantiation Consent | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp-s43-instantiation-consent) |
-| Institution | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution) |
-| Institution Class | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/institutional_certification.md#defc-i20-institution-class) |
-| Institutional Alignment Certification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) |
-| Institutional Authority Standing Lock | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa37-institutional-authority-standing-lock) |
-| Institutional Certification Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/institutional_certification.md#defc-i22-institutional-certification-record) |
-| Institutional Charter | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter) |
-| Institutional Data Types and Handling | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/institutional_certification.md#defc-i23-institutional-data-types-and-handling) |
-| Institutional Development | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/stewardship_and_trust.md#defc32-institutional-development) |
-| Intake Target | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/timing_and_urgency.md#defc-i24-intake-target) |
-| Integrity Trigger | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s45-integrity-trigger) |
-| Inter-Adopter Standard | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard) |
-| Interested Party | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party) |
-| Intergenerational Responsibility | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) |
-| Interim Hold | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) |
-| Interim Protection | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-i25-interim-protection) |
-| Irreversible Deprivation Measure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure) |
-| Irreversible Harm | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/harm_and_proportionality.md#defa16-irreversible-harm) |
-| Jurisdiction | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa212-jurisdiction) |
-| Language, Culture, and Heritage | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage) |
-| Lead Forum | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defc-i26-lead-forum) |
-| Leisure and Rest | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/labor_and_economic_floor.md#defc14-leisure-and-rest) |
-| Level of Trust | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/inter_adopter_relations.md#defc-s114-level-of-trust) |
-| Lifespan Equivalent Unit (LEQU) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) |
-| Likeness and Documentary Depiction Interface | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) |
-| Major Influencer | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s47-major-influencer) |
-| Market Concentration Threshold | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) |
-| Market Structure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defa-s53-market-structure) |
-| Material | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s12-material) |
-| Material Control Line | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) |
-| Material Degradation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s13-material-degradation) |
-| Material Impact | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) |
-| Material Risk | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s15-material-risk) |
+| Force Majeure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s110-force-majeure) |
+| Foreseeability | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo22-foreseeability) |
+| Formation Check | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s111-formation-check) |
+| Forum Authority Assignment | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s111-forum-authority-assignment) |
+| Forum Case Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) |
+| Forum Family, Constitutional | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional) |
+| Forum Family, Environment | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa27-forum-family-environment) |
+| Forum Family, Institutional | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa28-forum-family-institutional) |
+| Forum Family, Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa29-forum-family-integrity) |
+| Forum Family, Sentient | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa210-forum-family-sentient) |
+| Forum Family, Technical | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa211-forum-family-technical) |
+| Foundational Constitutional Choice | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) |
+| Foundational Education | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-i12-foundational-education) |
+| Freedom (Bounded Agency) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-i4-freedom-bounded-agency) |
+| Freeze | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) |
+| Fresh Review | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i15-fresh-review) |
+| Full Certification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i16-full-certification) |
+| Fullest Protective Effect | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) |
+| Funding Cycle | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) |
+| Game of Chance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s63-game-of-chance) |
+| Gated Pathway | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa35-gated-pathway) |
+| Gatekeeper Check | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s112-gatekeeper-check) |
+| Go-Live | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live) |
+| Good Faith | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) |
+| Governance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) |
+| Governance Violation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defc-i19-governance-violation) |
+| Graduated Capability | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) |
+| Harassment and Bullying | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa14-harassment-and-bullying) |
+| Hard Content | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp43-hard-content) |
+| Harm | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) |
+| Harm Minimization (Tradeoff Selection) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection) |
+| High Scrutiny | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny) |
+| High-Impact and Systemic Harm Publication Constraint | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo23-high-impact-and-systemic-harm-publication-constraint) |
+| Identity Data Protection | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) |
+| Incentive Alignment | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) |
+| Incentive Alignment — Baseline Constitutional Alignment | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s12-incentive-alignment--baseline-constitutional-alignment) |
+| Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s13-incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets) |
+| Incentive Alignment — Strategic, Scaled, and Adversarial Evaluation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s14-incentive-alignment--strategic-scaled-and-adversarial-evaluation) |
+| Incentive Alignment, Proxy Integrity, and Contingent Settlement | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s1-incentive-alignment-proxy-integrity-and-contingent-settlement) |
+| Independence | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s44-independence) |
+| Indigenous Continuity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-s11-indigenous-continuity) |
+| Influence Pathway | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa36-influence-pathway) |
+| Info-Sphere | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) |
+| Initiating Seat | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat) |
+| Innovation Reward and Anti-Enclosure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) |
+| Insider Advantage | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s64-insider-advantage) |
+| Instantiation Consent | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) |
+| Institution | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution) |
+| Institution Class | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i20-institution-class) |
+| Institutional Alignment Certification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i21-institutional-alignment-certification) |
+| Institutional Authority Standing Lock | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa37-institutional-authority-standing-lock) |
+| Institutional Certification Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i22-institutional-certification-record) |
+| Institutional Charter | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) |
+| Institutional Data Types and Handling | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i23-institutional-data-types-and-handling) |
+| Institutional Development | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc32-institutional-development) |
+| Intake Target | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i24-intake-target) |
+| Integrity Trigger | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s45-integrity-trigger) |
+| Inter-Adopter Standard | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s113-inter-adopter-standard) |
+| Interested Party | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party) |
+| Intergenerational Responsibility | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) |
+| Interim Hold | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) |
+| Interim Protection | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-i25-interim-protection) |
+| Irreversible Deprivation Measure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa44-irreversible-deprivation-measure) |
+| Irreversible Harm | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) |
+| Jurisdiction | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa212-jurisdiction) |
+| Language, Culture, and Heritage | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage) |
+| Lead Forum | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defc-i26-lead-forum) |
+| Leisure and Rest | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc14-leisure-and-rest) |
+| Level of Trust | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s114-level-of-trust) |
+| Lifespan Equivalent Unit (LEQU) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) |
+| Likeness and Documentary Depiction Interface | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) |
+| Major Influencer | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s47-major-influencer) |
+| Market Concentration Threshold | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) |
+| Market Structure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s53-market-structure) |
+| Material | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s12-material) |
+| Material Control Line | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) |
+| Material Degradation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s13-material-degradation) |
+| Material Impact | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) |
+| Material Risk | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s15-material-risk) |
 | material stake | *(no plain-terms gloss in source)* | [Source](../../core_00.000_preamble.md#material-stake) |
-| Materiality | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality) |
-| Materiality Integrity Constraint | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) |
-| Materiality Tier | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier) |
-| Materiality under Uncertainty | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty) |
-| Materially Binding Act | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act) |
-| Materially Binding Act Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s34-materially-binding-act-record) |
-| Meaningful Agency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp-s14-meaningful-agency) |
-| Merits Determination | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s114-merits-determination) |
-| Minority | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/community_and_fairness.md#defp-i7-minority) |
-| Misaligned Reward Correction | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defi-s15-misaligned-reward-correction) |
-| Misalignment Detection | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defi-s16-misalignment-detection) |
-| Movement and Relocation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s51-movement-and-relocation) |
-| National Economic Gauge | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) |
-| Natural Systems Standing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) |
-| Necessity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) |
-| Negligence | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s115-negligence) |
-| New Material Authority | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/reopening_and_review.md#defc-i28-new-material-authority) |
-| No-Bypass | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/interpretation_and_compliance.md#defi-i10-no-bypass) |
-| Non-Compliance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/interpretation_and_compliance.md#defi-i11-non-compliance) |
-| Non-Compliance Finding Profile | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) |
-| Non-Imposition (Cooperative Interaction) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) |
-| Non-Separation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp-s44-non-separation) |
-| Non-Statelessness | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) |
-| Notification Urgency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/timing_and_urgency.md#defc-i29-notification-urgency) |
-| Obstruction | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s116-obstruction) |
-| Occupancy Continuity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/living_conditions_and_belonging.md#defc-s72-occupancy-continuity) |
-| One-System Evaluation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-i30-one-system-evaluation) |
-| One-Way Statistics Rule | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) |
-| Open Systems, Data, and Auditing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defi-s17-open-systems-data-and-auditing) |
-| Openness Aspiration | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/stewardship_and_trust.md#defc33-openness-aspiration) |
-| Operating Party | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i7-operating-party) |
-| Operator | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-i31-operator) |
-| Ordinary Participation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/community_and_fairness.md#defp-i10-ordinary-participation) |
-| Parent-System Relationship | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp-s45-parent-system-relationship) |
-| Participant Standing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa38-participant-standing) |
-| Personhood | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/sentience_and_personhood.md#defp-i11-personhood) |
-| Pilot | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-i32-pilot) |
-| Political Party | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) |
-| Portfolio | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i33-portfolio) |
-| Press and Journalistic Activity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) |
-| Primary Role | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role) |
-| Primary-Stakes Routing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa214-primary-stakes-routing) |
-| Prior Art | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defi-i12-prior-art) |
-| Privacy (Informational) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/privacy_and_information.md#defc22-privacy-informational) |
-| Privately Supplied | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i49-privately-supplied) |
-| Procedural Fairness | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness) |
-| Process | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-s97-process) |
-| Productive Capacity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) |
-| Promptly | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/timing_and_urgency.md#defc-i34-promptly) |
-| Proportionality | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) |
-| Proportionate Cross-System Support | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support) |
-| Proposal Publication Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity) |
-| Protected Characteristic Proxying and Unequal Impact | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) |
-| Protected Characteristics | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics) |
-| Protected Data and Internal-State Publication Constraint | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defo24-protected-data-and-internal-state-publication-constraint) |
-| Protected Internal-State Boundary | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/privacy_and_information.md#defc23-protected-internal-state-boundary) |
-| Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention) |
-| Protected Reporting (Whistleblowing) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) |
-| Protected Reporting Retaliation and Access Interference | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) |
-| Provisional Certification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-i35-provisional-certification) |
-| Proxy Divergence | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) |
-| Psychological Harm | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/harm_and_proportionality.md#defa17-psychological-harm) |
-| Public and Shared Spaces | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) |
-| Public Draw | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s311-public-draw) |
-| Public Figure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s49-public-figure) |
-| Public Oversight Baseline Disclosure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) |
-| Publication Truthfulness and Recklessness Floor | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor) |
-| Publicly Supplied | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i48-publicly-supplied) |
-| Reasonably Foreseeable | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defo26-reasonably-foreseeable) |
-| Recertification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-i36-recertification) |
-| Recognized Sentient | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) |
-| Record Custodian | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s36-record-custodian) |
-| Record Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s118-record-integrity) |
-| Record Seat | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s37-record-seat) |
-| Record-Opening Authority | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s38-record-opening-authority) |
-| Redress and Remediation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) |
-| Refuge from Non-Compliance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) |
-| Regional Economic Gauge | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) |
-| Reliance Limits | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/reopening_and_review.md#defc-i37-reliance-limits) |
-| Remediation Readiness | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s120-remediation-readiness) |
-| Remedy System | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s121-remedy-system) |
-| Reopened Review | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/reopening_and_review.md#defc-i38-reopened-review) |
-| Reopening Trigger | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/reopening_and_review.md#defc-i39-reopening-trigger) |
-| Reproductive Autonomy | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp-s46-reproductive-autonomy) |
-| Residual Risk / Misalignment | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defc-i40-residual-risk--misalignment) |
-| Restorative Justice | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s122-restorative-justice) |
-| Restraint Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/adoption_and_transition.md#defc-i45-restraint-record) |
-| Reversibility | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility) |
-| Review and Correction Duty | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/stewardship_and_trust.md#defc34-review-and-correction-duty) |
-| Review Case | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa215-review-case) |
-| Risk | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk) |
-| Risk Disclosure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/transparency_and_audit.md#defo16-risk-disclosure) |
-| Risk Evaluation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s66-risk-evaluation) |
-| Safe Conditions | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/labor_and_economic_floor.md#defc16-safe-conditions) |
-| Safety (Constitutional Constraint) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) |
-| Security-Sensitive Disclosure Balance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defo27-security-sensitive-disclosure-balance) |
-| Self-Determination | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp44-self-determination) |
-| Self-Healing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s68-self-healing) |
-| Sentience Non-Exclusion | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) |
-| Sentience Status Adjudication | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication) |
-| Sentience-Status Adjudication Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/sentience_and_personhood.md#defp16-sentience-status-adjudication-record) |
-| Sentient | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/sentience_and_personhood.md#defp17-sentient) |
-| Settlement Source | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defa-s65-settlement-source) |
-| Shared-System Capacity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s25-shared-system-capacity) |
-| Short-Horizon Governance Failure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/stewardship_and_trust.md#defc35-short-horizon-governance-failure) |
-| Single Catastrophic Incident | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa39-single-catastrophic-incident) |
-| Sortition | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s312-sortition) |
-| Stakeholder | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp-s61-stakeholder) |
-| Stakeholder Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency) |
-| Stakeholder Representation and Weight Limits (Binding Stakeholder Choice) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) |
-| Stakeholder Rights-Collision Record (Binding Stakeholder Choice) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice) |
-| Stakeholder Weight | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) |
-| Standardization | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s410-standardization) |
-| Standing Effect | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa310-standing-effect) |
-| Standing Lock | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa311-standing-lock) |
-| Standing Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa312-standing-record) |
-| Stewardship | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/stewardship_and_trust.md#defc36-stewardship) |
-| Stewardship Failure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/stewardship_and_trust.md#defc37-stewardship-failure) |
-| Strategic Stewardship Obligation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation) |
-| Substantive Fairness | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness) |
-| Substrate Class | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/sentience_and_personhood.md#defp18-substrate-class) |
-| Subversion | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/capture_and_resistance.md#defa-i8-subversion) |
-| Surveillance Boundary | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/privacy_and_information.md#defc24-surveillance-boundary) |
-| Sustainability | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/ecology_and_sustainability.md#defc-s46-sustainability) |
-| Sustained High-Gravity Pattern | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa313-sustained-high-gravity-pattern) |
-| System | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-s98-system) |
-| System Alignment Certification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification) |
-| System Boundaries | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-s99-system-boundaries) |
-| System Boundary Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) |
-| System Capture | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture) |
-| System Certification Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-s82-system-certification-record) |
-| System Charter | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) |
-| System Classification Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-s83-system-classification-record) |
-| System Creation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp-s25-system-creation) |
-| System Data Types Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record) |
-| Systemic | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/capture_and_resistance.md#defc-s103-systemic) |
-| Systemic Lock-In | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) |
-| Systemic Materiality | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality) |
-| Temporary Continuity Authority | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) |
-| Tier Window | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/timing_and_urgency.md#defc-i41-tier-window) |
-| Timely Resolution | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s123-timely-resolution) |
-| Training-Data Use | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/labor_and_economic_floor.md#defc17-training-data-use) |
-| Transparency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency) |
-| Trust | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/stewardship_and_trust.md#defc41-trust) |
-| Trust Degradation and Misleading Reliance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance) |
-| Trustworthiness | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/stewardship_and_trust.md#defc43-trustworthiness) |
-| Truth (Constitutional Constraint) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) |
+| Materiality | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) |
+| Materiality Integrity Constraint | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) |
+| Materiality Tier | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defc-i27-materiality-tier) |
+| Materiality under Uncertainty | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty) |
+| Materially Binding Act | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) |
+| Materially Binding Act Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) |
+| Meaningful Agency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) |
+| Merits Determination | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s114-merits-determination) |
+| Minority | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-i7-minority) |
+| Misaligned Reward Correction | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s15-misaligned-reward-correction) |
+| Misalignment Detection | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s16-misalignment-detection) |
+| Movement and Relocation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s51-movement-and-relocation) |
+| National Economic Gauge | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) |
+| Natural Systems Standing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i8-natural-systems-standing) |
+| Necessity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) |
+| Negligence | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s115-negligence) |
+| New Material Authority | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i28-new-material-authority) |
+| No-Bypass | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i10-no-bypass) |
+| Non-Compliance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i11-non-compliance) |
+| Non-Compliance Finding Profile | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa213-non-compliance-finding-profile) |
+| Non-Imposition (Cooperative Interaction) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) |
+| Non-Separation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-s44-non-separation) |
+| Non-Statelessness | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) |
+| Notification Urgency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i29-notification-urgency) |
+| Obstruction | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) |
+| Occupancy Continuity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-s72-occupancy-continuity) |
+| One-System Evaluation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i30-one-system-evaluation) |
+| One-Way Statistics Rule | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule) |
+| Open Systems, Data, and Auditing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s17-open-systems-data-and-auditing) |
+| Openness Aspiration | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc33-openness-aspiration) |
+| Operating Party | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) |
+| Operator | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-i31-operator) |
+| Ordinary Participation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-i10-ordinary-participation) |
+| Parent-System Relationship | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-s45-parent-system-relationship) |
+| Participant Standing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa38-participant-standing) |
+| Personhood | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i11-personhood) |
+| Pilot | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i32-pilot) |
+| Political Party | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s28-political-party) |
+| Portfolio | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i33-portfolio) |
+| Press and Journalistic Activity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity) |
+| Primary Role | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) |
+| Primary-Stakes Routing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa214-primary-stakes-routing) |
+| Prior Art | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art) |
+| Privacy (Informational) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) |
+| Privately Supplied | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i49-privately-supplied) |
+| Procedural Fairness | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) |
+| Process | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s97-process) |
+| Productive Capacity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity) |
+| Promptly | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i34-promptly) |
+| Proportionality | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) |
+| Proportionate Cross-System Support | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support) |
+| Proposal Publication Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity) |
+| Protected Characteristic Proxying and Unequal Impact | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) |
+| Protected Characteristics | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics) |
+| Protected Data and Internal-State Publication Constraint | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo24-protected-data-and-internal-state-publication-constraint) |
+| Protected Internal-State Boundary | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc23-protected-internal-state-boundary) |
+| Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention) |
+| Protected Reporting (Whistleblowing) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) |
+| Protected Reporting Retaliation and Access Interference | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) |
+| Provisional Certification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i35-provisional-certification) |
+| Proxy Divergence | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence) |
+| Psychological Harm | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa17-psychological-harm) |
+| Public and Shared Spaces | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) |
+| Public Draw | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s311-public-draw) |
+| Public Figure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s49-public-figure) |
+| Public Oversight Baseline Disclosure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) |
+| Publication Truthfulness and Recklessness Floor | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor) |
+| Publicly Supplied | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i48-publicly-supplied) |
+| Reasonably Foreseeable | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo26-reasonably-foreseeable) |
+| Recertification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i36-recertification) |
+| Recognized Sentient | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) |
+| Record Custodian | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s36-record-custodian) |
+| Record Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) |
+| Record Seat | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat) |
+| Record-Opening Authority | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s38-record-opening-authority) |
+| Redress and Remediation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) |
+| Refuge from Non-Compliance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) |
+| Regional Economic Gauge | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) |
+| Reliance Limits | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i37-reliance-limits) |
+| Remediation Readiness | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s120-remediation-readiness) |
+| Remedy System | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s121-remedy-system) |
+| Reopened Review | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i38-reopened-review) |
+| Reopening Trigger | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i39-reopening-trigger) |
+| Reproductive Autonomy | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-s46-reproductive-autonomy) |
+| Residual Risk / Misalignment | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defc-i40-residual-risk--misalignment) |
+| Restorative Justice | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice) |
+| Restraint Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record) |
+| Reversibility | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) |
+| Review and Correction Duty | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty) |
+| Review Case | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case) |
+| Risk | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) |
+| Risk Disclosure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo16-risk-disclosure) |
+| Risk Evaluation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s66-risk-evaluation) |
+| Safe Conditions | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc16-safe-conditions) |
+| Safety (Constitutional Constraint) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) |
+| Security-Sensitive Disclosure Balance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo27-security-sensitive-disclosure-balance) |
+| Self-Determination | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) |
+| Self-Healing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s68-self-healing) |
+| Sentience Non-Exclusion | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) |
+| Sentience Status Adjudication | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication) |
+| Sentience-Status Adjudication Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp16-sentience-status-adjudication-record) |
+| Sentient | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient) |
+| Settlement Source | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s65-settlement-source) |
+| Shared-System Capacity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s25-shared-system-capacity) |
+| Short-Horizon Governance Failure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc35-short-horizon-governance-failure) |
+| Single Catastrophic Incident | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa39-single-catastrophic-incident) |
+| Sortition | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s312-sortition) |
+| Stakeholder | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) |
+| Stakeholder Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency) |
+| Stakeholder Representation and Weight Limits (Binding Stakeholder Choice) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) |
+| Stakeholder Rights-Collision Record (Binding Stakeholder Choice) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice) |
+| Stakeholder Weight | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) |
+| Standardization | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s410-standardization) |
+| Standing Effect | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa310-standing-effect) |
+| Standing Lock | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa311-standing-lock) |
+| Standing Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa312-standing-record) |
+| Stewardship | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship) |
+| Stewardship Failure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure) |
+| Strategic Stewardship Obligation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation) |
+| Substantive Fairness | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) |
+| Substrate Class | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp18-substrate-class) |
+| Subversion | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defa-i8-subversion) |
+| Surveillance Boundary | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) |
+| Sustainability | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s46-sustainability) |
+| Sustained High-Gravity Pattern | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa313-sustained-high-gravity-pattern) |
+| System | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s98-system) |
+| System Alignment Certification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) |
+| System Boundaries | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s99-system-boundaries) |
+| System Boundary Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s910-system-boundary-integrity) |
+| System Capture | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) |
+| System Certification Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s82-system-certification-record) |
+| System Charter | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) |
+| System Classification Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) |
+| System Creation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) |
+| System Data Types Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record) |
+| Systemic | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic) |
+| Systemic Lock-In | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) |
+| Systemic Materiality | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality) |
+| Temporary Continuity Authority | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) |
+| Tier Window | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i41-tier-window) |
+| Timely Resolution | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) |
+| Training-Data Use | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc17-training-data-use) |
+| Transparency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) |
+| Trust | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) |
+| Trust Degradation and Misleading Reliance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance) |
+| Trustworthiness | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) |
+| Truth (Constitutional Constraint) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) |
 | Two Constitutional Aims | *(no plain-terms gloss in source)* | [Source](../../core_02.000_values_principles.md#two-constitutional-aims) |
-| Under Challenge | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s124-under-challenge) |
-| Unified Incident | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa314-unified-incident) |
-| Unified Incident Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa315-unified-incident-record) |
-| Urgent Protection | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-i42-urgent-protection) |
-| Use of Force | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/force_and_coercion.md#defa45-use-of-force) |
-| Verifiability | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/transparency_and_audit.md#defo18-verifiability) |
-| Verified Inputs for Standing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa316-verified-inputs-for-standing) |
-| Verify-or-Authorize Seat | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat) |
-| Violation Nature | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa317-violation-nature) |
-| Volitional Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp45-volitional-integrity) |
-| Voluntary Discontinuation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-i43-voluntary-discontinuation) |
-| Warrant | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/privacy_and_information.md#defo-i9-warrant) |
-| Weapons of Mass Harm | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/force_and_coercion.md#defa46-weapons-of-mass-harm) |
-| Wellbeing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s69-wellbeing) |
-| Worker Union | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) |
-| Youth Seat | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp34-youth-seat) |
+| Under Challenge | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s124-under-challenge) |
+| Unified Incident | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa314-unified-incident) |
+| Unified Incident Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa315-unified-incident-record) |
+| Urgent Protection | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-i42-urgent-protection) |
+| Use of Force | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) |
+| Verifiability | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo18-verifiability) |
+| Verified Inputs for Standing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa316-verified-inputs-for-standing) |
+| Verify-or-Authorize Seat | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat) |
+| Violation Nature | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_standing.md#defa317-violation-nature) |
+| Volitional Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp45-volitional-integrity) |
+| Voluntary Discontinuation | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i43-voluntary-discontinuation) |
+| Warrant | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defo-i9-warrant) |
+| Weapons of Mass Harm | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa46-weapons-of-mass-harm) |
+| Wellbeing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) |
+| Worker Union | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s27-worker-union) |
+| Youth Seat | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat) |

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-B**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§7–11. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-B**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§7–11. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
 >
 > **Upstream:** [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 > **Downstream:** [CS-4.305](z_corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
@@ -59,9 +59,9 @@ A type says what data is; governance says what a system may do with it. Without 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): sentients see, export, and delete data about themselves;
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every use of data is attributable to a named actor;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): high-impact systems publish a **Type O** baseline that anyone can check;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): sentients see, export, and delete data about themselves;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): every use of data is attributable to a named actor;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): high-impact systems publish a **Type O** baseline that anyone can check;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients keep control of their own identity and data;
     - [Continuity](core_00.000_preamble.md#continuity): continuity-critical data survives the end or change of a service;
@@ -100,13 +100,13 @@ Higher-impact systems and actions require:
 <a id="32-timeliness-fidelity-and-external-effects"></a>
 #### 3.2 Timeliness, Fidelity, and External Effects
 
-Where access is **required or permitted** under the applicable type, it must be **timely enough for the lawful purpose**. That duty scales with [Material Impact](z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality). It does **not** create a duty of public availability for types that are restricted or non-accessible by default.
+Where access is **required or permitted** under the applicable type, it must be **timely enough for the lawful purpose**. That duty scales with [Material Impact](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality). It does **not** create a duty of public availability for types that are restricted or non-accessible by default.
 
 Where a type requires accessibility, disclosure, or audit access, systems must also:
 - **preserve sufficient fidelity** for audit, lawful response, and long-term stewardship, proportionate to impact and dependency
 - **not** aggregate, downsample, or reduce resolution in ways that **materially obscure** trends, risks, or localized impacts that affected stakeholders are entitled to see under that type
 
-**No** system may claim reduced requirements while exerting **material external** effects under [Material Impact](z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality).
+**No** system may claim reduced requirements while exerting **material external** effects under [Material Impact](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality).
 
 
 ### 4. Cross-Domain Governance Principles
@@ -131,7 +131,7 @@ Classification is **not** static. **Material** changes in any of the following m
 All data must be:
 - **re-evaluated** for appropriate classification (**CJS-3.130 §18** (*data-retention and lifecycle-integrity terms*)) on the certification schedule its system class sets:
   - verified on each materially impactful system alignment certification or recertification cycle under **[Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)** (*Data Types and Handling Evaluation*)
-  - recorded in the [System Data Types Record](z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record) under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)** and [§8 System Data Types Record Governance](z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)
+  - recorded in the [System Data Types Record](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record) under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)** and [§8 System Data Types Record Governance](z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)
 - **reclassified** whenever necessary to maintain alignment with constitutional requirements
 - **stored** in alignment with its classification, including **duration limits** proportional to purpose, risk, and stakeholder impact
 
@@ -152,19 +152,19 @@ This subsection owns **retype mechanics**. [§8 System Data Types Record Governa
 
 *In plain terms: sentients need enough visibility to understand risk; auditors need deeper access when needed; and hiding system behavior behind access controls is not allowed.*
 
-Data access must satisfy **CJS-3.110 §4** (*transparency levels and audit-access terms*) for balancing transparency, auditability, and protected-boundary constraints. Public-baseline transparency duties also run through [Transparency](z_subcore_definitions/transparency_and_audit.md#defo17-transparency) and **Article XVIII** (*Audit, Transparency, and Independent Verification*).
+Data access must satisfy **CJS-3.110 §4** (*transparency levels and audit-access terms*) for balancing transparency, auditability, and protected-boundary constraints. Public-baseline transparency duties also run through [Transparency](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) and **Article XVIII** (*Audit, Transparency, and Independent Verification*).
 
-It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Types **H**, **I**, **N**, and **S** in this section). That protection includes cross-implementation trust integrity under **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*) where incorporated via [Chapter Twenty-Three](core_23.000_incorporation.md). Where applicable based on [Material Impact](z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality), systems must support:
+It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Types **H**, **I**, **N**, and **S** in this section). That protection includes cross-implementation trust integrity under **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*) where incorporated via [Chapter Twenty-Three](core_23.000_incorporation.md). Where applicable based on [Material Impact](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality), systems must support:
 
 - **Identity and baseline visibility:**
-  - **Identity Data Protection:** [Identity Data Protection](z_subcore_definitions/privacy_and_information.md#defc21-identity-data-protection) governs the restricted-linkages ban (Type H/I → Type N) in this subsection. See [§5.1 Separation of data domains](#51-separation-of-data-domains) for the domain-separation mechanics.
+  - **Identity Data Protection:** [Identity Data Protection](z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) governs the restricted-linkages ban (Type H/I → Type N) in this subsection. See [§5.1 Separation of data domains](#51-separation-of-data-domains) for the domain-separation mechanics.
   - **baseline accessibility** — sufficient visibility into behavior and effects for informed participation and risk evaluation
 - **Audit and access controls:**
   - **qualified audit access** — structured audit-access pathways for independent auditors to deeper data where verification requires it
-  - **forensic access** — full reconstruction in cases of harm, dispute, or credible risk, consistent with [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality), [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
+  - **forensic access** — full reconstruction in cases of harm, dispute, or credible risk, consistent with [Proportionality](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality), [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
   - **access-control integrity** — access controls must **not** conceal systemic behavior, prevent accountability, or obstruct legitimate audit and verification
 
-For **Class A**, **Class B**, and **Class C** systems and institutions, [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) defined in **[Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)** is **public by default**, subject to the substitute and holding-back rules in [§6 Type O Baseline for Class A/B/C Systems and Institutions](#6-type-o-baseline-for-class-abc-systems-and-institutions).
+For **Class A**, **Class B**, and **Class C** systems and institutions, [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) defined in **[Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)** is **public by default**, subject to the substitute and holding-back rules in [§6 Type O Baseline for Class A/B/C Systems and Institutions](#6-type-o-baseline-for-class-abc-systems-and-institutions).
 
 **Audit-process outputs.** Findings, reports, eligibility rules for deeper access, and related artifacts from material audit, verification, or independent review follow the **[CJS-3.115 §3 audit process home](z_corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** and the disclosure preference in **[CJS-3.110 §4](z_corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure)** (*transparency levels and audit-access terms*): **Type O** where feasible, then qualified **Type G** (or other non-public source) access, then forensic or more-restricted levels only as justified.
 
@@ -179,7 +179,7 @@ Any limit on who may see or use data must be:
 Where the limit withholds information that would otherwise be accessible or disclosable under the applicable type, it must also be:
 - **time-bound**
 - **documented**, and subject to **delayed disclosure and audit** where delayed release is used
-- shown to **reduce net harm** relative to fuller disclosure under [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality)
+- shown to **reduce net harm** relative to fuller disclosure under [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and [Proportionality](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)
 - shaped to preserve **maximum feasible** visibility into the **existence and character** of the risk, where public or baseline visibility applies
 
 Where data mixes **Type E** coordination-relevant elements with **Type S** exploit-sensitive elements, systems must **disclose** the coordination-relevant components and **restrict only** exploit-enabling components unless separation is **not technically feasible**. If separation is not feasible, restriction must be **explicitly justified**, **minimized** in scope and duration, and **subject to post-release disclosure and audit**. Type-specific interaction rules are in [Subcore 4-D §8.1 Type S · Interaction with Type E](subcore_04.040_data_types_restricted_and_non_accessible.md#type-s-interaction-with-type-e).
@@ -238,7 +238,7 @@ Systems must ensure:
 
 Attribution requirements do **not** imply universal or persistent logging of all actions.
 
-Systems must provide attribution capability **proportional to system impact** sufficient to support [Attributable Action](z_subcore_definitions/accountability_and_redress.md#defa-s12-attributable-action) and [Attribution Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s13-attribution-integrity), scaled to [Material Impact](z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality).
+Systems must provide attribution capability **proportional to system impact** sufficient to support [Attributable Action](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action) and [Attribution Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity), scaled to [Material Impact](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality).
 
 That capability may include:
 - **Attribution and logging:**
@@ -280,7 +280,7 @@ General anti-circumvention and retyping rules for reconstruction, aggregation, a
 - [Subcore 4-A §6 Anti-Circumvention and Integrity of Classification](subcore_04.010_data_types.md#6-anti-circumvention-and-integrity-of-classification)
 - [§4.3 Integrity of data handling and transformation](#43-integrity-of-data-handling-and-transformation)
 
-**Restricted linkages** are governed by [Identity Data Protection](z_subcore_definitions/privacy_and_information.md#defc21-identity-data-protection); this subsection applies the domain-separation mechanics above.
+**Restricted linkages** are governed by [Identity Data Protection](z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection); this subsection applies the domain-separation mechanics above.
 
 <a id="52-constraint-on-cross-domain-linkage"></a>
 
@@ -308,17 +308,17 @@ All linkage mechanisms must remain:
 
 *In plain terms: actions that affect sentients or shared systems must be traceable to someone or something responsible. If impact grows — or value, identity, or resources start moving outside the system — reduced attribution must end and full attribution must take over.*
 
-This subsection applies [Attribution Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s13-attribution-integrity) and [Attributable Action](z_subcore_definitions/accountability_and_redress.md#defa-s12-attributable-action) to system actions that affect the outside world:
+This subsection applies [Attribution Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity) and [Attributable Action](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action) to system actions that affect the outside world:
 
-- **No** system may **obscure responsibility** through indirection, delegation, or system complexity ([Attribution Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s13-attribution-integrity))
-- **No** system may **create conditions** where actions cannot be reliably attributed ([Attribution Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s13-attribution-integrity))
+- **No** system may **obscure responsibility** through indirection, delegation, or system complexity ([Attribution Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity))
+- **No** system may **create conditions** where actions cannot be reliably attributed ([Attribution Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity))
 - Delegation of action does **not** eliminate accountability
 - Responsibility must remain traceable through transparent, auditable attribution chains
 
 **Attributable action scope and audit-resistance:**
 
-- All actions affecting **sentients**, **shared infrastructure**, **resource systems**, or the **info-sphere** must satisfy [Attributable Action](z_subcore_definitions/accountability_and_redress.md#defa-s12-attributable-action) through identifiable systems, agents, or sentients
-- Attribution must satisfy [Attribution Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s13-attribution-integrity), including **auditability (CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3 (*Audit Process Home (oDef.3)*))** and resistance to tampering, repudiation, or ambiguity
+- All actions affecting **sentients**, **shared infrastructure**, **resource systems**, or the **info-sphere** must satisfy [Attributable Action](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action) through identifiable systems, agents, or sentients
+- Attribution must satisfy [Attribution Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity), including **auditability (CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3 (*Audit Process Home (oDef.3)*))** and resistance to tampering, repudiation, or ambiguity
 
 For personnel/agents exercising **Critical System Stewardship** or **material** operational authority, the inspectable attributable-action surface of **[CS-19.305 §10 inspectable attributable action](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action)** applies as the default logging contract for mixed crews. This subsection remains the system-action attribution home.
 
@@ -334,7 +334,7 @@ For personnel/agents exercising **Critical System Stewardship** or **material** 
 
 *In plain terms: low-risk creative spaces may hide who you are from other users — but only while audit-level accountability stays intact and impact stays low.*
 
-Systems that do **not** exert **material external impact** under [Material Impact](z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) may permit **pseudonymous or abstracted** identity at the user-interaction level. That includes:
+Systems that do **not** exert **material external impact** under [Material Impact](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) may permit **pseudonymous or abstracted** identity at the user-interaction level. That includes:
 - reduced or intentionally obscured visibility of attribution to other participants
 - **hidden roles**
 - **deception mechanics**
@@ -350,16 +350,16 @@ It is permitted **only if** all of the following are true:
 - **Accountability and participant protection:**
   - **system-level accountability** is preserved and all actions within the system remain attributable at an audit level consistent with:
     - **Attribution and impact:**
-      - [Attributable Action](z_subcore_definitions/accountability_and_redress.md#defa-s12-attributable-action)
-      - [Attribution Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s13-attribution-integrity)
+      - [Attributable Action](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action)
+      - [Attribution Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity)
       - system impact
     - **Disclosure and audit:** Apply these disclosure, audit, and verification terms.
       - **CJS-3.120 §10** (*disclosure sufficiency and observability terms*)
       - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*)
       - **CJS-3.110 §5** (*independent verification and claim-integrity terms*)
     - **Proportionality and impact:**
-      - [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality)
-      - [Material Impact](z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact)
+      - [Proportionality](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)
+      - [Material Impact](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)
   - participants are **not** exposed to **non-consensual** harm, coercion, or manipulation
 
 <a id="55-sharing-between-public-institutions"></a>
@@ -376,35 +376,35 @@ This is the default for every public institution, including every Independent Of
   - **A published rule:** this Constitution, or a law made under it, names the kind of data, who may receive it, and the purpose. A general power to cooperate or share is not enough.
   - **A forum's order:** it covers one named matter, and no rule in this Constitution forbids the release.
 - **When data does pass:** only what the purpose needs is sent, and the receiver uses it for nothing else. Each transfer is logged, and the number and kinds are published. The sentient is told, unless a forum delays the notice for a stated time.
-- **Data held for statistics:** it never passes in a form that identifies anyone, except with that sentient's consent, under the [One-Way Statistics Rule](z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- **Data held for statistics:** it never passes in a form that identifies anyone, except with that sentient's consent, under the [One-Way Statistics Rule](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 A rule for one institution may be stricter than this default.
 
 ### 6. Type O Baseline for Class A/B/C Systems and Institutions
 
-*In plain terms: high-impact systems and institutions must publish [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) as Type O by default — scoped to what the System Charter or Institutional Charter claims, what class the system or institution is, and what it actually does; checked each certification cycle. Where Type G, Type E, or other raw protected or non-baseline data cannot be released as that disclosure, publish the strongest feasible public substitute; and holding data back must be narrow and challengeable.*
+*In plain terms: high-impact systems and institutions must publish [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) as Type O by default — scoped to what the System Charter or Institutional Charter claims, what class the system or institution is, and what it actually does; checked each certification cycle. Where Type G, Type E, or other raw protected or non-baseline data cannot be released as that disclosure, publish the strongest feasible public substitute; and holding data back must be narrow and challengeable.*
 
-For **Class A**, **Class B**, and **Class C** systems and institutions, [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) — the **Type O** public-baseline content defined in **[Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)** — is **public by default** and must be released as **Type O**, subject to the substitute and holding-back rules below.
+For **Class A**, **Class B**, and **Class C** systems and institutions, [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) — the **Type O** public-baseline content defined in **[Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)** — is **public by default** and must be released as **Type O**, subject to the substitute and holding-back rules below.
 
 <a id="61-certification-data-across-all-classes"></a>
 #### 6.1 Certification Data Across All Classes
 
-The published content of every [System Certification Record](z_subcore_definitions/system_certification.md#defc-s82-system-certification-record) and [Institutional Certification Record](z_subcore_definitions/institutional_certification.md#defc-i22-institutional-certification-record) is **Type O**, whatever the system class or institution class, as [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) defines it. The substitute and holding-back rules below apply to it as they do to the baseline. This does not extend the full Public Oversight Baseline Disclosure to Class L or Class P systems or institutions.
+The published content of every [System Certification Record](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s82-system-certification-record) and [Institutional Certification Record](z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i22-institutional-certification-record) is **Type O**, whatever the system class or institution class, as [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) defines it. The substitute and holding-back rules below apply to it as they do to the baseline. This does not extend the full Public Oversight Baseline Disclosure to Class L or Class P systems or institutions.
 
 <a id="62-scope-of-the-baseline"></a>
 #### 6.2 Scope of the Baseline
 
 What Public Oversight Baseline Disclosure must cover is **mapped from**:
 
-- **For systems:** the governing [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter), the assigned system class under **CS-8.305** (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), and observed [System Boundaries](z_subcore_definitions/systems_institutions_charters.md#defc-s99-system-boundaries);
-- **For institutions:** the governing [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter), the assigned institution class under [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class), and observed institutional scope.
+- **For systems:** the governing [System Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter), the assigned system class under **CS-8.305** (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), and observed [System Boundaries](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s99-system-boundaries);
+- **For institutions:** the governing [Institutional Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), the assigned institution class under [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class), and observed institutional scope.
 
 System Charter and Institutional Charter fields — purpose, in-scope and out-of-scope limits, affected communities and dependencies, and classification assumptions — are inputs to that coverage map; they are **not** the sole source of Type O content. Understated System Charter or Institutional Charter text, paper-only scope, or a missing System Charter or Institutional Charter where one is required must **not** shrink Type O publication duties. Sufficiency of Public Oversight Baseline Disclosure is:
 
 - verified on each materially impactful system alignment certification or recertification cycle under **[Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)** (*Data Types and Handling Evaluation*) and on each materially impactful institutional alignment certification or recertification cycle under [Subcore 9-B — Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation); and
 - recorded:
-  - for systems, in the [System Data Types Record](z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record) under **[Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record)** and [§8 CS-4.305 §8 System Data Types Record Governance](z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance); and
-  - for institutions, in the [Institutional Certification Record](z_subcore_definitions/institutional_certification.md#defc-i22-institutional-certification-record) under [Subcore 9-F §3.1 Minimum Record Contents](subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents).
+  - for systems, in the [System Data Types Record](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record) under **[Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record)** and [§8 CS-4.305 §8 System Data Types Record Governance](z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance); and
+  - for institutions, in the [Institutional Certification Record](z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i22-institutional-certification-record) under [Subcore 9-F §3.1 Minimum Record Contents](subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents).
 
 <a id="63-substitutes-for-non-public-or-restricted-source-data"></a>
 #### 6.3 Substitutes for Non-Public or Restricted Source Data
@@ -414,9 +414,9 @@ If raw disclosure of **Type G**, **Type E**, or other protected source would har
 - de-identification
 - summary or delayed disclosure
 
-A de-identified, aggregate, or pooled substitute counts only where re-identification or reconstruction is not reasonably possible under [Derived Information](z_subcore_definitions/privacy_and_information.md#defi-i5-derived-information). The party relying on that label carries the showing. A substitute choice can trade privacy against [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure). Where it materially limits either one to serve the other, it is a Constitutional Collision. Resolve it on a [Constitutional Collision Record](z_subcore_definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record) under [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination). Privacy is not automatically subordinate to transparency, and baseline disclosure is not dropped for convenience.
+A de-identified, aggregate, or pooled substitute counts only where re-identification or reconstruction is not reasonably possible under [Derived Information](z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defi-i5-derived-information). The party relying on that label carries the showing. A substitute choice can trade privacy against [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure). Where it materially limits either one to serve the other, it is a Constitutional Collision. Resolve it on a [Constitutional Collision Record](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i3-constitutional-collision-record) under [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination). Privacy is not automatically subordinate to transparency, and baseline disclosure is not dropped for convenience.
 
-Keep the underlying official records under their original type unless lawfully reclassified. Where full public release is inappropriate, **structured or qualified audit access** to **Type G** or other non-public source must remain available in parallel under **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*) and **CJS-3.110 §4** (*transparency levels and audit-access terms*), and must **not** replace [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+Keep the underlying official records under their original type unless lawfully reclassified. Where full public release is inappropriate, **structured or qualified audit access** to **Type G** or other non-public source must remain available in parallel under **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*) and **CJS-3.110 §4** (*transparency levels and audit-access terms*), and must **not** replace [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 <a id="64-holding-back"></a>
 #### 6.4 Holding Back

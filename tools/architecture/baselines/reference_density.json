@@ -15,8 +15,8 @@
       "snippet": "This builds on [§3.1.1 Access and Opportunity](#311-access-and-opportunity) and [§3.1.3 Fair Treatment](#313-fair-treatment), and it applies [§15 Pillar 2 — Pro"
     },
     {
-      "key": "core_02.000_values_principles.md::3d9368c2c417",
-      "snippet": "[**Flourishing**](z_subcore_definitions/apex_flourishing_aim.md#flourishing-constitutional) is **sentient wellbeing sustained through truth, safety, trustworthi"
+      "key": "core_02.000_values_principles.md::374e0d145dc3",
+      "snippet": "[**Flourishing**](z_subcore_definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) is **sentient wellbeing sustained through truth, safety, "
     },
     {
       "key": "core_02.000_values_principles.md::41f77c262bd7",
@@ -51,20 +51,16 @@
       "snippet": "- Where the same arrangement also falls short of [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dep"
     },
     {
-      "key": "core_02.020_interaction_interpretation.md::7032122798ec",
-      "snippet": "Where multiple options satisfy Safety, Truth, the Rights Floor in **Chapter Four**, [§12.1 Core Tradeoff Principles](#121-core-tradeoff-principles), [§12.2 Epis"
+      "key": "core_02.020_interaction_interpretation.md::68380d044e14",
+      "snippet": "Where multiple constitutionally adequate options satisfy [Safety (§4)](core_02.000_values_principles.md#4-safety-harm-constraint), [Truth (§5)](core_02.000_valu"
     },
     {
-      "key": "core_02.020_interaction_interpretation.md::e8ab001c6371",
-      "snippet": "Where multiple constitutionally adequate options satisfy [Safety (§4)](core_02.000_values_principles.md#4-safety-harm-constraint), [Truth (§5)](core_02.000_valu"
+      "key": "core_02.020_interaction_interpretation.md::badaa34ef52e",
+      "snippet": "Where multiple options satisfy Safety, Truth, the Rights Floor in **Chapter Four**, [§12.1 Core Tradeoff Principles](#121-core-tradeoff-principles), [§12.2 Epis"
     },
     {
       "key": "core_02.040_stewardship_capacity_principles.md::2701738ad300",
       "snippet": "- Shared systems should **aspire** — consistent with [§15.1 Distributed Understanding](#151-distributed-understanding) and [§15.2 Institutional Development](#15"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::411a838d7d7d",
-      "snippet": "- Records and review pathways others can verify and challenge — [**Auditability**](z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [**Cont"
     },
     {
       "key": "core_02.040_stewardship_capacity_principles.md::6cd7cb4679de",
@@ -75,7 +71,11 @@
       "snippet": "This section is that role's rulebook: who it binds ([§16.1 Shared Stewardship Standard](#161-shared-stewardship-standard)), what it demands of every steward und"
     },
     {
-      "key": "core_02.040_stewardship_capacity_principles.md::db67a4a4d951",
+      "key": "core_02.040_stewardship_capacity_principles.md::a930fe9fafbe",
+      "snippet": "- Records and review pathways others can verify and challenge — [**Auditability**](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-a"
+    },
+    {
+      "key": "core_02.040_stewardship_capacity_principles.md::dbbd4ac157f3",
       "snippet": "- Routine, determinate stewardship steps done by the system, and independent steps run side by side where no one is unduly burdened — [**Constitutional Efficien"
     },
     {
@@ -83,12 +83,12 @@
       "snippet": "- It stays subject to [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) and **[Subcore 4-"
     },
     {
-      "key": "core_02.050_governance_incentive_application.md::d0e5a1d814a5",
-      "snippet": "Governance must give way to **Stewardship** ([§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth)) when any of the"
+      "key": "core_02.050_governance_incentive_application.md::8ba7597d9e60",
+      "snippet": "Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence"
     },
     {
-      "key": "core_02.050_governance_incentive_application.md::f8f0ecfac98a",
-      "snippet": "Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence"
+      "key": "core_02.050_governance_incentive_application.md::d0e5a1d814a5",
+      "snippet": "Governance must give way to **Stewardship** ([§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth)) when any of the"
     },
     {
       "key": "core_05.000_charters.md::016281500e5c",
@@ -107,8 +107,8 @@
       "snippet": "- **How a substitute takes the seat:** The Chartered Party may name a substitute, but the substitute takes the seat only after the Backup Record Authority ([Sub"
     },
     {
-      "key": "core_05.000_charters.md::ab119fef000c",
-      "snippet": "**Classification assumptions:** the class or stewardship level relied on, with a [Charter Pointer](z_subcore_definitions/systems_institutions_charters.md#defc-s"
+      "key": "core_05.000_charters.md::b7a1b38193d1",
+      "snippet": "**Classification assumptions:** the class or stewardship level relied on, with a [Charter Pointer](z_subcore_definitions/subcore_03.continuity_systems_instituti"
     },
     {
       "key": "core_11.000_contribution_consequences.md::95a671f33b21",
@@ -151,11 +151,11 @@
       "snippet": "- Where an influence-pathway lock or a reach or scale lock ([§4.4.6 Influence-Pathway Locks](#446-influence-pathway-locks); [§4.4.7 Capacity Locks](#447-capacit"
     },
     {
-      "key": "core_13.000_final_effect_restoration_enforcement.md::f8f680db7c35",
-      "snippet": "Remedy commencement, correction milestones, lock review, and reassessment must satisfy [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness-cons"
+      "key": "core_13.000_final_effect_restoration_enforcement.md::2ef63650fdc5",
+      "snippet": "Remedy commencement, correction milestones, lock review, and reassessment must satisfy [Timeliness](z_subcore_definitions/subcore_03.apex_timeliness_leg.md#time"
     },
     {
-      "key": "core_14.000_misconduct_designation.md::2cae63760ce7",
+      "key": "core_14.000_misconduct_designation.md::7ad59dfbefec",
       "snippet": "Dissent, advocacy for amendment or replacement of authority by lawful means, peaceful protest, and [protected nonviolent civil disobedience](core_04.020_rights_"
     },
     {
@@ -175,8 +175,8 @@
       "snippet": "*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vign"
     },
     {
-      "key": "core_16.000_forum_families_escalation_timeliness_support.md::32a844781ddf",
-      "snippet": "- **Materiality tiers:** Adopters must classify each material dispute into one of five tiers (A/B/C/L/P) under [Materiality](z_subcore_definitions/materiality_a"
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::2b50a9ee4d08",
+      "snippet": "- **Materiality tiers:** Adopters must classify each material dispute into one of five tiers (A/B/C/L/P) under [Materiality](z_subcore_definitions/subcore_03.ov"
     },
     {
       "key": "core_16.000_forum_families_escalation_timeliness_support.md::9d2cb7207e92",
@@ -195,20 +195,20 @@
       "snippet": "- **What they combine:** the system class under **[CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machine"
     },
     {
-      "key": "core_19.000_governance.md::451d1a7d4110",
-      "snippet": "Auditability must be proportionate to the classification under [CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classific"
-    },
-    {
-      "key": "core_19.000_governance.md::4c9436fc19be",
+      "key": "core_19.000_governance.md::4def00112646",
       "snippet": "- **Stepped requirements:** designated implementation text may set requirements that step down as the term goes on, if they meet [**Substantive Fairness**](z_su"
     },
     {
-      "key": "core_19.000_governance.md::80240c42e7a6",
+      "key": "core_19.000_governance.md::72597ca2bda7",
+      "snippet": "- Those standards must be **demonstrated** under **Subcores 3-A to 3-C**, subject to [**Substantive Fairness**](z_subcore_definitions/subcore_03.participation_c"
+    },
+    {
+      "key": "core_19.000_governance.md::c7d19c82acf2",
       "snippet": "It does not rank with Safety, Truth, or the Rights Floor in **Chapter Four**, and it is not satisfied by raw throughput, utilization, headcount, revenue, or oth"
     },
     {
-      "key": "core_19.000_governance.md::ed72bdb06a25",
-      "snippet": "- Those standards must be **demonstrated** under **Subcores 3-A to 3-C**, subject to [**Substantive Fairness**](z_subcore_definitions/community_and_fairness.md#"
+      "key": "core_19.000_governance.md::eb26dfe3ff3b",
+      "snippet": "Auditability must be proportionate to the classification under [CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classific"
     },
     {
       "key": "core_22.000_expansion_supremacy.md::5fb968f2c84b",
@@ -219,7 +219,7 @@
       "snippet": "Cross-jurisdiction coordination and anti-evasion execution follow **[CS-4.320](z_corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-43"
     },
     {
-      "key": "subcore_03.020_definition_integrity.md::38ea8a5488f0",
+      "key": "subcore_03.020_definition_integrity.md::4a5c4e1a03d6",
       "snippet": "- The definitions it tests against are summarized in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) and held in full in"
     },
     {
@@ -227,15 +227,15 @@
       "snippet": "The rights end with the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*"
     },
     {
-      "key": "subcore_04.010_data_types.md::6b4f800fd10b",
-      "snippet": "The restricted and non-accessible bands carry out the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](z_subcore_definitions/privacy_and_infor"
+      "key": "subcore_04.010_data_types.md::560f384881f8",
+      "snippet": "The restricted and non-accessible bands carry out the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](z_subcore_definitions/subcore_03.contin"
     },
     {
       "key": "subcore_04.020_data_governance_and_control.md::4e46d42dd675",
       "snippet": "**Role:** [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) says how data is typed and which band each type sits in; [Subcore 4-C Op"
     },
     {
-      "key": "subcore_04.020_data_governance_and_control.md::5c61bd9647bf",
+      "key": "subcore_04.020_data_governance_and_control.md::5d72d5eb4cdd",
       "snippet": "Where full public release is inappropriate, **structured or qualified audit access** to **Type G** or other non-public source must remain available in parallel "
     },
     {
@@ -275,15 +275,15 @@
       "snippet": "The freeze-first rule in [§3.1 Freezes](#31-freezes), prior notice to third parties, and the protected minimum in [§3.2 The Protected Minimum](#32-the-protected"
     },
     {
-      "key": "z_subcore_definitions/agency_consent_expression.md::5cdda84d8ffe",
-      "snippet": "- **sexual or intimate:** [Consent, Sexual](agency_consent_expression.md#defp-s13-consent-sexual), **Article VII-E** (*Adult consensual commercial sexual servic"
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::3e2f585d21bc",
+      "snippet": "- **sexual or intimate:** [Consent, Sexual](subcore_03.participation_agency_consent_expression.md#defp-s13-consent-sexual), **Article VII-E** (*Adult consensual"
     },
     {
-      "key": "z_subcore_definitions/agency_consent_expression.md::b356e13419a5",
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::b356e13419a5",
       "snippet": "- **Limitation tests:** labeling, routing, or access controls must satisfy, under **Article XI-B** (*Ordinary Expression*) / **Chapter Two §7.1** (*Limitation D"
     },
     {
-      "key": "z_subcore_definitions/community_and_fairness.md::74c7bc012c1a",
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::74c7bc012c1a",
       "snippet": "- **Data types:** Intimate media, sexual-history signals, and intimate-status inferences are [Subcore 4-D **Type I**](../subcore_04.040_data_types_restricted_an"
     }
   ]

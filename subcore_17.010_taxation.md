@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seventeen Assemblies](core_17.000_assemblies.md#chapter-seventeen-assemblies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-A**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seventeen Assemblies](core_17.000_assemblies.md#chapter-seventeen-assemblies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-A**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) (*Sets tax policy*); Public Stewardship Office (*Public Stewardship Office*) for the strategic-development list that bounds tax incentives.
 > **Downstream:** [CI-4.210](z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*) for user fees and charges; adopted implementation text that names an adopter's taxes, rates, and revenue office.
@@ -60,9 +60,9 @@ Each of these is a choice an assembly could make under pressure. Fixed tests, pr
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): taxes are set in the open by assemblies the community chooses, and every taxpayer can understand and contest what is asked of them;
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every tax and every tax break is enacted, recorded, costed, and answered for;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): collection is audited, enforcement is reviewable, and outcomes are measured and published;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): taxes are set in the open by assemblies the community chooses, and every taxpayer can understand and contest what is asked of them;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): every tax and every tax break is enacted, recorded, costed, and answered for;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): collection is audited, enforcement is reviewable, and outcomes are measured and published;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): taxes never reach what sentients need to survive, and the cost of complying is kept low;
     - [Continuity](core_00.000_preamble.md#continuity): stable, adequate, broadly shared revenue keeps public institutions running;
@@ -90,7 +90,7 @@ Each of these is a choice an assembly could make under pressure. Fixed tests, pr
 
 *In plain terms: before an assembly enacts or keeps a tax, it must be able to say yes to each of these questions, in writing.*
 
-Every tax, and every change to a tax, must pass the tests in the subsections below. The assembly states in its [Act Record](z_subcore_definitions/governance_architecture.md#act-record) how the tax passes each one.
+Every tax, and every change to a tax, must pass the tests in the subsections below. The assembly states in its [Act Record](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#act-record) how the tax passes each one.
 
 <a id="31-fair-and-open"></a>
 
@@ -167,7 +167,7 @@ First and second in priority are taxes on harm to the living world and other cos
   - **Risk to shared systems:** activity that puts shared systems at risk, such as excess borrowing by large financial institutions.
   - **Harmful products:** the share of a product's harm that falls on sentients other than the buyer.
   - **Discouraged activities:** activities that adults may lawfully choose but that the assembly decides to discourage, taxed under the discouragement rule of [§4.3 Taxes on Harm](#43-taxes-on-harm):
-    - **Gambling:** [games of chance](z_subcore_definitions/markets_incentives_innovation.md#defa-s63-game-of-chance), betting, and [event-contract markets](z_subcore_definitions/markets_incentives_innovation.md#defa-s62-event-contract-market) under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), taxed on what operators keep: the stakes they take minus the winnings they pay out.
+    - **Gambling:** [games of chance](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s63-game-of-chance), betting, and [event-contract markets](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s62-event-contract-market) under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), taxed on what operators keep: the stakes they take minus the winnings they pay out.
     - **Intoxicants:** alcohol, tobacco and nicotine, cannabis, and other intoxicating substances that are lawful to sell, taxed by the quantity of the active substance, such as the alcohol or nicotine content, rather than by price.
 
 <a id="412-shared-gains-and-income"></a>
@@ -427,7 +427,7 @@ Permits shrink over time, expire without creating property claims, and never exc
 - **Fewer every year:** the number of permits never exceeds the limit, and falls every year until the total is within what living systems can recover from. After that it stays within it.
 - **Permits, not property:** a permit expires at the end of its stated period. The assembly may cut the number faster when the evidence calls for it, and owes holders no compensation for the cut.
 - **No loopholes:** paying for a reduction somewhere else (an offset) never takes the place of a permit, and no permit is borrowed from a later year.
-- **What it does not do:** A permit never makes lawful a harm that this Constitution or the assembly's rules forbid. It also does not reduce the holder's [Environmental Stress Share](z_subcore_definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), or the system class that follows from it.
+- **What it does not do:** A permit never makes lawful a harm that this Constitution or the assembly's rules forbid. It also does not reduce the holder's [Environmental Stress Share](z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share) under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), or the system class that follows from it.
 
 <a id="473-fair-sale-and-use"></a>
 
@@ -546,7 +546,7 @@ Taxation may never undermine survival, protected rights, nondiscrimination, or p
 
 - **Tax away survival:** levy or collect tax in a way that leaves a sentient below the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor.
 - **Tax a right:** tax voting, standing for office, petitioning, worship, speech, peaceful assembly, or bringing a case to a forum, or make any of them depend on having paid tax.
-- **Tax by identity:** set a tax, rate, or tax break by a characteristic protected under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), including [Substrate Class](z_subcore_definitions/sentience_and_personhood.md#substrate-class), or by viewpoint or political affiliation.
+- **Tax by identity:** set a tax, rate, or tax break by a characteristic protected under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), including [Substrate Class](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class), or by viewpoint or political affiliation.
 - **Create a cliff past one hundred percent:** design taxes and benefit withdrawals so that earning one more unit leaves a sentient worse off than before.
 
 <a id="513-hiding-or-bending-the-system"></a>

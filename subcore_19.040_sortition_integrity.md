@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-D**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §3.1.2 (*Sortition Integrity and Anti-Capture Use*).
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-D**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §3.1.2 (*Sortition Integrity and Anti-Capture Use*).
 >
 > **Upstream:** [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use).
 > **Downstream:** **[CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*); [Chapter Seven §4 Appointment by Sortition](core_07.000_independent_bodies.md#4-appointment-by-sortition).
@@ -64,9 +64,9 @@ Sortition protects against capture only while the draw is verifiable and the mem
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): selection failure, manipulation, and capture can be contested;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): the draw and its rules are auditable;
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): any eligible sentient may be drawn, with support to serve;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): selection failure, manipulation, and capture can be contested;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): the draw and its rules are auditable;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): any eligible sentient may be drawn, with support to serve;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): bodies chosen by lot serve the community rather than patrons;
     - [Continuity](core_00.000_preamble.md#continuity): rotation and replacement rules keep bodies from entrenching;
@@ -88,7 +88,7 @@ Sortition protects against capture only while the draw is verifiable and the mem
 
 *In plain terms: the point of drawing names by lot is to keep those with money or power from choosing who governs, who checks their work, or who hears a case against them.*
 
-The purpose of [sortition](z_subcore_definitions/governance_architecture.md#defa-s312-sortition) is to prevent corruption and capture by limiting the influence of campaign money, incumbents, and patrons over who holds public power. A fair draw keeps factions from handpicking winners and candidates from buying seats in advance.
+The purpose of [sortition](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s312-sortition) is to prevent corruption and capture by limiting the influence of campaign money, incumbents, and patrons over who holds public power. A fair draw keeps factions from handpicking winners and candidates from buying seats in advance.
 
 This Constitution therefore requires sortition for decision seats in every public office listed in [Chapter Seven §8.3 The Offices](core_07.000_independent_bodies.md#83-the-offices) and for [promotions to regional and national assemblies](#32-from-local-elections-to-regional-and-national-assemblies). Draws for national service prioritize eligible representatives with prior regional service.
 
@@ -304,7 +304,7 @@ Published contact bars and challenge routes protect drawn members and let anyone
 
 #### 5.5 Youth Seat in Constitutional Deliberation
 
-An assembly or panel drawn by lot to deliberate on a proposed amendment to this Constitution, or on a [Foundational Constitutional Choice](z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), keeps at least one [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat), because a constitutional change binds the young longest. The seat is filled by its own draw from the sentients eligible for it, under the same published rules as the rest of the draw.
+An assembly or panel drawn by lot to deliberate on a proposed amendment to this Constitution, or on a [Foundational Constitutional Choice](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice), keeps at least one [Youth Seat](z_subcore_definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat), because a constitutional change binds the young longest. The seat is filled by its own draw from the sentients eligible for it, under the same published rules as the rest of the draw.
 
 <a id="6-operational-safeguards"></a>
 
@@ -440,7 +440,7 @@ For this section, a **bloc** is a group of candidates or serving members whose v
 
 **Membership is not control**
 
-- **What members may do:** A candidate or serving member may belong to a [political party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party), support its program, meet and plan with its other members, and choose to vote with them.
+- **What members may do:** A candidate or serving member may belong to a [political party](z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s28-political-party), support its program, meet and plan with its other members, and choose to vote with them.
 - **What proves nothing alone:** Party membership, shared residence, profession, beliefs, or similar votes alone do not show that a bloc exists. Neither does one party's members holding a majority of seats.
 - **Expulsion from a party:** A party may expel a member for how they vote, under [Article XII-B](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*). The member keeps the public seat, its pay, and its protections. Expulsion, or the prospect of it, is not by itself a sign of control.
 - **No sorting by party:** The Electoral Office must not classify candidates by political allegiance to administer the draw.
@@ -475,11 +475,11 @@ The Electoral Office runs every draw from an elected pool as a blind draw under 
 Recorded votes, end-of-term review, removal for cause, affected-group representation, and contact limits keep drawn members answerable:
 
 - **Answering for the term:** Members do not stand for re-election to the seats they fill by lot. The following safeguards apply to their service in those seats:
-  - each member's vote on every [materially binding act](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act) is recorded in its Act Record;
+  - each member's vote on every [materially binding act](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) is recorded in its Act Record;
   - each member's conduct is reviewed at the end of the term, and the review is published. The review seat must be independent of the assembly or other institution the member joined by lot; and
   - removal for cause is available under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Affected classes:** Where the draw leaves a materially affected class without the representation pathway that [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires for a high-impact decision, the mechanism adds one, by a further stratum, reserved seats, or another published route.
-- **Contact in a standing assembly:** Where the draw fills seats in a standing assembly, the private-contact bar of [§5 Published Integrity Rules](#5-published-integrity-rules) applies to contact by an [**interested party**](z_subcore_definitions/governance_architecture.md#defa-s46-interested-party). A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record. Every other floor of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) applies at its strictest.
+- **Contact in a standing assembly:** Where the draw fills seats in a standing assembly, the private-contact bar of [§5 Published Integrity Rules](#5-published-integrity-rules) applies to contact by an [**interested party**](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party). A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record. Every other floor of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) applies at its strictest.
 
 <a id="73-tiered-assemblies"></a>
 
@@ -580,7 +580,7 @@ The decision seats of every [Independent Office or Forum](core_07.000_independen
 <a id="81-entering-the-pool"></a>
 #### 8.1 Entering the Pool
 
-Every candidate enters the sortition pool through an open, published [competency gate](z_subcore_definitions/governance_architecture.md#defa-s310-competency-gate), an oath, and a conflict screen, as the four subsections below set out.
+Every candidate enters the sortition pool through an open, published [competency gate](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s310-competency-gate), an oath, and a conflict screen, as the four subsections below set out.
 
 <a id="811-competency-gate"></a>
 ##### 8.1.1 Competency Gate
@@ -611,8 +611,8 @@ Before the draw, a candidate is set aside for a published reason if they:
   - **Barred seat:** hold a seat that *No dual roles* in [Subcore 7-A §3.5 Removal, Seats, and Dual Roles](subcore_07.010_independent_body_requirements.md#35-removal-seats-and-dual-roles) bars; or
   - **Cooling-off period:** are inside a cooling-off period under [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); or
 - **Locks and holds:** are kept out of the seat for now, because they:
-  - **Standing lock:** are under a [standing lock](z_subcore_definitions/standing.md#defa311-standing-lock), general or special, that closes the gated pathway to that seat, under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks); or
-  - **Interim Hold:** are under an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway to that seat, for as long as the hold lasts, under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+  - **Standing lock:** are under a [standing lock](z_subcore_definitions/subcore_03.accountability_standing.md#defa311-standing-lock), general or special, that closes the gated pathway to that seat, under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks); or
+  - **Interim Hold:** are under an [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway to that seat, for as long as the hold lasts, under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
 
 The conflict screen is open to challenge.
 
@@ -846,7 +846,7 @@ Every drawing facility has an on-site team that certifies its rooms, tools, and 
   - **Auditors:** the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) sends them, apart from the seat kept for the Public Backup Office. They watch each step and repeat some of the tests themselves; and
   - **When an office's own seat is filled:** where the seat is in the Electoral Office, the Public Audit Office assigns the technical staff in its place. Where the Public Audit Office takes part in the draw, or the seat is its own, the auditors come from an independent auditor outside it;
 - **Who is in each group:** each facility has at least three technical staff and at least three auditors at a time. In each of the two groups:
-  - **A youth seat:** at least one member, and always fewer than half, holds a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat), because what the sentients seated by a draw decide falls longest on the young; and
+  - **A youth seat:** at least one member, and always fewer than half, holds a [Youth Seat](z_subcore_definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat), because what the sentients seated by a draw decide falls longest on the young; and
   - **From the Public Backup Office:** at least one other is a trained member of the reserve corps of the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), which gives them no direction on what they find. Where a seat in that office is filled, someone else from the group's main office takes their place; and
 - **Keeping the team independent:**
   - **Two signatures:** the technical staff and the auditors sign separately, and neither may sign for the other;
@@ -895,7 +895,7 @@ Each facility has its own pool of drawers and observers:
 - **Who is in it:**
   - **Residents of the region:** the drawers and observers for a facility come from its own pool of sentients who live in its region. Those who asked to serve come first, and other residents fill any places left, under [§10.2 Filling the Pools](#102-filling-the-pools);
   - **From many institutions:** they come from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool); and
-  - **Youth places:** each pool keeps a published number of places for sentients who qualify for a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat) (by default, one tenth of the pool), filled under [§10.2.2 Youth Places](#1022-youth-places);
+  - **Youth places:** each pool keeps a published number of places for sentients who qualify for a [Youth Seat](z_subcore_definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat) (by default, one tenth of the pool), filled under [§10.2.2 Youth Places](#1022-youth-places);
 - **No trans-regional travel:** drawers and observers serve only at the facility of their own region, so none of them has to travel to another region to serve;
 - **Size:** each pool has a published minimum size (by default, one thousand sentients), large enough that no one could realistically reach its members in advance; and
 - **Who is left out:** whoever is a candidate in the candidate draw, or has a [material stake](core_00.000_preamble.md#material-stake) in a seat to be filled, is left out.
@@ -915,7 +915,7 @@ The [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electo
 Serving starts with a request, on these terms:
 
 - **Who may ask:** any sentient on the electorate roll who lives in the region may ask to serve, including one who has just moved there. One request is enough, because it stays on the list each month until they are given a place or withdraw it. No one has to ask;
-- **Screened first:** the office gives a place only to a sentient who swears the oath of [§10.4 Oath and Conflicts](#104-oath-and-conflicts), and who is under no [standing lock](z_subcore_definitions/standing.md#defa311-standing-lock) or [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway to taking part in a public draw. It also keeps to the published limit on sentients from any one institution;
+- **Screened first:** the office gives a place only to a sentient who swears the oath of [§10.4 Oath and Conflicts](#104-oath-and-conflicts), and who is under no [standing lock](z_subcore_definitions/subcore_03.accountability_standing.md#defa311-standing-lock) or [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway to taking part in a public draw. It also keeps to the published limit on sentients from any one institution;
 - **Half by contribution:** where more ask than there are open places left after the youth places are filled, half of the places go to those with the most contribution credit, as set out below; and
 - **Half by lot:** the other half are drawn by lot, in the membership draw, from everyone else who asked, so that no one can work out in advance who will be in the pool.
 
@@ -925,7 +925,7 @@ Serving starts with a request, on these terms:
 
 The open youth places of a pool are filled first each month, on these terms:
 
-- **Who qualifies:** a sentient who could hold a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat). A [developing sentient](z_subcore_definitions/development_family_care.md#defp32-developing-sentient) who lives in the region may ask for one even if they are not on the electorate roll, and gets support under [Graduated Capability](z_subcore_definitions/development_family_care.md#defp33-graduated-capability);
+- **Who qualifies:** a sentient who could hold a [Youth Seat](z_subcore_definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat). A [developing sentient](z_subcore_definitions/subcore_03.participation_development_family_care.md#defp32-developing-sentient) who lives in the region may ask for one even if they are not on the electorate roll, and gets support under [Graduated Capability](z_subcore_definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability);
 - **By lot alone:** contribution credit gives no priority for these places, because the young have had less time to earn it. Anyone not drawn for one stays among those who asked for the other places, if they are on the roll; and
 - **When too few ask:** the places left open are filled by lot from other residents who qualify and may be called under [§10.2.4 When Too Few Ask](#1024-when-too-few-ask). A youth seat that still cannot be filled goes to another member of the pool for that draw.
 
@@ -947,7 +947,7 @@ If too few sentients ask to serve, others are called, on these terms:
 
 - **Called by lot:** the office first repeats the call for volunteers. If places are still open, the membership draw fills them by lot from the other eligible sentients on the region's electorate roll, screened in the same way;
 - **Who is excused:**
-  - **Developing sentients:** a [developing sentient](z_subcore_definitions/development_family_care.md#defp32-developing-sentient) who has not asked to serve is never called. One who asks may serve in a youth place under [§10.2.2 Youth Places](#1022-youth-places);
+  - **Developing sentients:** a [developing sentient](z_subcore_definitions/subcore_03.participation_development_family_care.md#defp32-developing-sentient) who has not asked to serve is never called. One who asks may serve in a youth place under [§10.2.2 Youth Places](#1022-youth-places);
   - **Recent service:** anyone who served in the year before is not called; and
   - **Conscience or hardship:** the office excuses anyone who objects on grounds of conscience, which includes declining the oath, or for whom serving would harm their health, their care for others, or their livelihood; and
 - **Refusing without a reason:** a sentient who is called, is not excused, and does not serve may be fined, but never more than the daily rate paid to a drawer who reports. Refusing has no other effect on their standing, vote, or rights. A refused excuse or a fine may be challenged under [Electoral Office §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.services_electoral.md#9-records-audit-and-challenge).
@@ -1021,7 +1021,7 @@ These rules cover everyone who takes part in a draw:
 - **Oath first:** everyone who takes part in a draw first swears or affirms the oath of office under [Article XV-D](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*). No one who has not sworn may take part, and a sentient who declines is left out with no other penalty:
   - **Who swears:** the drawers, the observers, the on-site team of [§9.6 The On-Site Team](#96-the-on-site-team), and the staff of the Electoral Office, the Public Backup Office, the Public Archives Office, or any institution that takes their part;
   - **When:** drawers and observers swear when they join the pool, and everyone else before their first work on a draw;
-  - **What it makes them:** taking part is a public office for the purpose of that oath. It is not a [Primary Role](z_subcore_definitions/governance_architecture.md#defa-s35-primary-role), so it does not bar anyone from the job they already hold; and
+  - **What it makes them:** taking part is a public office for the purpose of that oath. It is not a [Primary Role](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role), so it does not bar anyone from the job they already hold; and
   - **Candidates:** they swear before they enter the pool, under [§8.1 Entering the Pool](#81-entering-the-pool). The same holds for every pool from which a public seat is filled, except that an elected member already sworn for the seat they hold need not swear again to enter; and
 - **No one runs its own draw:** where a seat to be filled is in the Electoral Office, the Public Archives Office, or the Public Backup Office, the Public Audit Office takes that office's part in the draws. No office takes more than one part in a draw, and an independent auditor takes any part left over.
 
@@ -1035,7 +1035,7 @@ These rules pay and protect drawers and observers:
 
 - **Paid for showing up:** every drawer and observer who reports is paid a daily rate, even if they are released without serving. Those who serve are paid twice that rate, whatever the result of the draw. The [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office) pays them, at the rate set in the published pay schedule of the [Public Compensation Office](z_subcore_offices/subcore_07.finance_compensation.md#public-compensation-office);
 - **Job protected:** an employer gives a member of the pool the time off to report and serve, and may not penalize them for it. The [Public Labor Office](z_subcore_offices/subcore_07.markets_labor.md#public-labor-office) investigates violations and refers them to a forum;
-- **Protected reporting:** a drawer or observer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
+- **Protected reporting:** a drawer or observer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
 - **No reward:** for the **no-reward period** after the draw (by default, five years), no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new institution.
 
 <a id="11-pool-draws"></a>
@@ -1184,7 +1184,7 @@ A crew has four groups, two that draw and two that watch:
   - **Observers of the picking group:** watch only the picking group;
 - **How the groups are filled:**
   - **Size:** each group has a published size of at least three, so a crew has at least twelve members, not counting alternates;
-  - **Youth seats first:** at least one member of each of the four groups, and always fewer than half, holds a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat). These seats are drawn first, with their own set of codes, from the members who hold the pool's youth places. They have their own alternates;
+  - **Youth seats first:** at least one member of each of the four groups, and always fewer than half, holds a [Youth Seat](z_subcore_definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat). These seats are drawn first, with their own set of codes, from the members who hold the pool's youth places. They have their own alternates;
   - **Then the other seats:** the codes drawn next fill the other seats one group at a time, in the order listed above; and
   - **Example:** in groups of three with one youth seat each, the first two codes drawn complete the coding group, and the next two complete the picking group;
 - **Observing instead of drawing:** a sentient who cannot follow the dress code of [§9.4.3 During and after the Draw](#943-during-and-after-the-draw) for reasons of faith or conscience says so when they join the pool. If drawn as a drawer, they trade places with the first observer drawn in the same kind of seat who can. No one chooses who trades, and their pay and standing are the same; and
@@ -1236,7 +1236,7 @@ Until the two halves are opened together, no one knows who was picked, including
 
 *In plain terms: when a public seat is filled by lottery, one group gives every candidate a secret code and another group, which cannot talk to the first, draws the winning code. The place, the groups, and those who watch them are themselves picked by lot beforehand, so no one knows where to go or whom to bribe.*
 
-The Electoral Office runs every [public draw](z_subcore_definitions/governance_architecture.md#defa-s311-public-draw) that fills a seat, and the membership and pool draws that come before them. This section says which draws these are, how each one works, how its two groups are kept apart, and when vacant seats are filled. These sections are also part of the rules for every public draw:
+The Electoral Office runs every [public draw](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s311-public-draw) that fills a seat, and the membership and pool draws that come before them. This section says which draws these are, how each one works, how its two groups are kept apart, and when vacant seats are filled. These sections are also part of the rules for every public draw:
 
 - [§9 Drawing Facilities](#9-drawing-facilities);
 - [§10 Pools of Drawers and Observers](#10-pools-of-drawers-and-observers) and [§11 Pool Draws](#11-pool-draws);
@@ -1305,7 +1305,7 @@ The Electoral Office holds a vacancy draw every month. It fills the vacant seats
 - **No one eligible:** A seat that cannot be filled goes into the next month's draw, and the office publishes the reason. The shortfall rules of [§7.3.1 Choosing Members](#731-choosing-members) and [§8.3 When Candidates Are Scarce](#83-when-candidates-are-scarce) apply.
 - **Until then:** The published substitute covers an office or forum seat under [Chapter Six §6.3 A Seat the Map Leaves Unplaced, or a Holder Who Cannot Serve](core_06.000_functional_independence_separation_of_duties.md#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve). An assembly seat stays empty.
 
-The monthly schedule sets the time for filling these seats, in place of the resolution part of the [Class Repair Window](z_subcore_definitions/accountability_and_redress.md#defa-s15-class-repair-window). The response part still applies: the vacancy is logged and the stand-in is named on time.
+The monthly schedule sets the time for filling these seats, in place of the resolution part of the [Class Repair Window](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s15-class-repair-window). The response part still applies: the vacancy is logged and the stand-in is named on time.
 
 <a id="14-the-draws-at-each-sitting"></a>
 

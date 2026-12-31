@@ -42,7 +42,7 @@ Expand **Joint structure index** below or open [CJS-0.105 §1 Cross-File Routing
 **Implements from the core files:**
 
 - [Chapter Two Values and Principles](core_02.000_values_principles.md) / [Preamble](core_00.000_preamble.md) — [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) provide the compass for **oDef** and the shared operational clusters.
-- [Chapter Three Foundational Definitions](core_03.000_definitions_home.md) definition stack and [Corpus](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) designation — joint interfaces and **oDef** clusters that must track constitutional **Def.*** meaning without redefining it
+- [Chapter Three Foundational Definitions](core_03.000_definitions_home.md) definition stack and [Corpus](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) designation — joint interfaces and **oDef** clusters that must track constitutional **Def.*** meaning without redefining it
 - Cross-layer support for [Chapter Four Foundational Rights](core_04.000_rights_part_a.md) through [Chapter Nineteen Governance and Legitimacy](core_19.000_governance.md) where systems, institutions, and forums must satisfy shared integrity terms together
 - [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) incorporation discipline for how implementation text binds when adopted
 

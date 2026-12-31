@@ -73,7 +73,7 @@ Chapter Sixteen (*Forum Families, Escalation, and Timeliness*) is the constituti
 **Role:** Where this chapter sits:
 - It works with [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), which supervises forums, sets the default venue, opens forum cases, and moves matters between forums. The two chapters are read together.
 - Its clocks in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) are the single clock table that other chapters point to.
-- How [binding orders](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) are carried out is in [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement).
+- How [binding orders](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) are carried out is in [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement).
 
 **Chapter scope:** The chapter covers:
 
@@ -97,10 +97,10 @@ Different disputes need different expertise, and some questions are too large fo
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): a sentient can reach a forum with the right expertise;
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): hard questions are passed to a forum that must answer them;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): support and escalation keep forums honest and capable;
-    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): clocks make sure decisions come in time;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): a sentient can reach a forum with the right expertise;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): hard questions are passed to a forum that must answer them;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): support and escalation keep forums honest and capable;
+    - [Timeliness](z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness): clocks make sure decisions come in time;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients get decisions they can rely on;
     - [Continuity](core_00.000_preamble.md#continuity): forums stay capable as caseloads and questions change;
@@ -128,7 +128,7 @@ Different disputes need different expertise, and some questions are too large fo
   - **[CF-15.405](z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*);
   - **[CF-15.425](z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support*) alignment rulings;
   - [CI-6.205](z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) for institution duties and supervised-scope language mirrored in the institutional family;
-  - [Chapter Three — Corpus](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) (*implementation-file designation and custody terms for incorporated institution rules*).
+  - [Chapter Three — Corpus](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*implementation-file designation and custody terms for incorporated institution rules*).
 - Within §3:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);
@@ -243,7 +243,7 @@ The **subsections** **below** **follow** **section** **4**’s **default** **ven
 **Illustrative matters.** This family includes contests over:
 - institutional mandate, permitted action, or charged function;
 - supervised-scope boundaries and classification under adopted documents;
-- [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter) scope, Institutional Charter amendment authority, Institutional Charter–behavior mismatch, or operation outside chartered scope;
+- [Institutional Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) scope, Institutional Charter amendment authority, Institutional Charter–behavior mismatch, or operation outside chartered scope;
 - institutional-duty compliance and performance under **[CI-6.205](z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*Institutional design, separation of powers, and authority custody*), **[CI-8.210](z_corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*Classification-linked institutional obligations*), and cognate layers;
 - local enforcement of shared cross-jurisdiction or cross-institution standards;
 - [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust): the level of trust an adopter extends to another adopter, as challenged by a sentient under that adopter's authority and not by the other adopter;
@@ -280,7 +280,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 
 **Who can be a party.** Anyone can be a party to an ecological case, not only systems, and an Environment Forum must also take part in reviewing any system whose alignment materially affects the environment, as [§3.5 Integrity Forums](#35-integrity-forums) requires.
 
-**Representative filing.** A case whose primary stake is [Natural Systems Standing](z_subcore_definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) or ecological integrity may be opened by a published representative — an affected community, indigenous-continuity holder, or designated guardian — in the life-supporting system's own interest. This does not make the system a sentient. The implementation text listed for this subsection covers the appointment, recusal, and publication of representatives.
+**Representative filing.** A case whose primary stake is [Natural Systems Standing](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i8-natural-systems-standing) or ecological integrity may be opened by a published representative — an affected community, indigenous-continuity holder, or designated guardian — in the life-supporting system's own interest. This does not make the system a sentient. The implementation text listed for this subsection covers the appointment, recusal, and publication of representatives.
 
 **Illustrative matters.** This family includes contests over:
 - ecological integrity or environmental-precondition baselines and violations;
@@ -349,7 +349,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 - The **Integrity** forum remains the official lead forum for the System or Institutional Certification Record unless primary-stakes routing, anti-self-judging protection, or certification assigns a component question elsewhere.
 - Where the system has material ecological exposure, environmental-precondition dependency, lifecycle burden, restoration duty, or reasonably foreseeable ecological risk, the **Environment** forum family's environmental-alignment component determination (sign-off or objection) is required before final certification, validation, recertification, or material release from environmental conditions. Lead **Integrity** coordination must not finalize certification, validation, recertification, or material release from environmental conditions while a timely Environment Forum objection, remediation condition, or environmental question for ruling remains unresolved.
 - Certification and validation must be evidence-based, contestable, and traceable under **Subcores 3-A to 3-C**, **Chapter Ten** (*Standing Assessment*), **Chapter Four** (*Foundational Rights*), and **[CS-8.315](z_corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*System alignment certification run sheet*).
-- Outcomes and [binding orders](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) may include:
+- Outcomes and [binding orders](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) may include:
   - certification;
   - conditional certification;
   - remediation;
@@ -435,7 +435,7 @@ Where **necessary** to resolve a matter within jurisdiction, the forum may issue
 - Within §4: [Ways a Matter Moves Between Forums](#ways-a-matter-moves-between-forums) (*the five moves between forums*); [Interim Protection](#interim-protection) (*status-quo pending merits and multi-forum interim-order conflict coordination*); [Interim Hold on a Named Sentient's Pathway](#interim-hold-on-a-named-sentients-pathway) (*specific verified facts, narrow, time-bound, no standing effect*).
 - Read with:
   - [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [Chapter Three — Sentience Status Adjudication](z_subcore_definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [Chapter Three — Sentience Status Adjudication](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*questions for ruling — alignment rulings and general doctrine*); and
   - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Justice Objective and Scope*) through [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen (Anti-Constitutional Misconduct Designation) designations*).
 </details>
@@ -538,7 +538,7 @@ This subsection sets out interim protection while a matter is pending:
 
 - Any family with jurisdiction over the matter may issue interim relief necessary to:
   - prevent imminent irreversible harm;
-  - preserve evidence under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - preserve evidence under [Evidence Preservation](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - maintain **Ecological Recovery Capacity**;
   - stop material escalation while routing, certification, or technical review **is** completed; or
   - preserve **status quo** pending **merits**.
@@ -548,7 +548,7 @@ This subsection sets out interim protection while a matter is pending:
 
 #### Interim Hold on a Named Sentient's Pathway
 
-This subsection sets out the [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold), a measure between an allegation and a verified violation finding. It is interim protection directed at one named sentient's exercise of one named role, authority, gated pathway, or matter. It is not a violation finding, a lock, or a penalty.
+This subsection sets out the [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold), a measure between an allegation and a verified violation finding. It is interim protection directed at one named sentient's exercise of one named role, authority, gated pathway, or matter. It is not a violation finding, a lock, or a penalty.
 
 **When and how a hold issues:**
 
@@ -564,7 +564,7 @@ This subsection sets out the [Interim Hold](z_subcore_definitions/accountability
   - protected reporting; or
   - dissent that does not itself call for harm or discriminatory treatment of others.
 - **Issuer:** The forum with jurisdiction under this chapter issues the hold. The subject's own institution, appointing authority, family, or control line may not issue it, and an institution never holds its own member out on its own view. An institution that holds the facts refers them to the forum. Where the only forum is the subject's own, the cross-forum anti-self-judging rule in [Chapter Fifteen section 6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and backup routing apply.
-  - **Worker unions:** The same rule covers a [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) and its members, as [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) states.
+  - **Worker unions:** The same rule covers a [Worker Union](z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s27-worker-union) and its members, as [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) states.
 - **Record:** Each hold states, in operative form:
   - the named sentient;
   - the named role, authority, gated pathway, or matter, and nothing wider;
@@ -587,13 +587,13 @@ This subsection sets out the [Interim Hold](z_subcore_definitions/accountability
 
 **What a hold does not do:**
 
-- **No violation finding, no standing effect:** A hold is not evidence that the allegation is true and supports no adverse inference. It is not a [Standing Record](z_subcore_definitions/standing.md#defa312-standing-record), a Chapter Ten (*Standing Assessment*) input, or a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation, and only the merits process verifies the facts ([Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)).
+- **No violation finding, no standing effect:** A hold is not evidence that the allegation is true and supports no adverse inference. It is not a [Standing Record](z_subcore_definitions/subcore_03.accountability_standing.md#defa312-standing-record), a Chapter Ten (*Standing Assessment*) input, or a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation, and only the merits process verifies the facts ([Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **No re-issue:** After a hold lapses or ends, no new hold issues on the same or substantially the same facts without new verified facts.
 - **Lock and time:** A hold is never converted into a standing lock. If the merits process verifies a violation finding, the lock rules apply from the finding, and time spent under a hold on the same gated pathway counts toward the lock's time bound as [Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks) provides.
 
 **Mistakes and publication:**
 
-- **If the hold was wrong:** A hold that lapses without a violation finding, or is set aside, is recorded as such. No adverse inference follows. The sentient is entitled to [Redress and Remediation](z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) for loss during the hold, and a pattern of wrongful holds opens **Integrity** review.
+- **If the hold was wrong:** A hold that lapses without a violation finding, or is set aside, is recorded as such. No adverse inference follows. The sentient is entitled to [Redress and Remediation](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) for loss during the hold, and a pattern of wrongful holds opens **Integrity** review.
 - **Publication:** For each application and each period, the adopter publishes the holds issued, the merits matters opened, the holds that lapsed without a violation finding, the holds set aside, and the median duration, on the schedule of **CF-15.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*). A pattern of holds that lapse unused or are set aside, or of repeat holds on the same sentient and matter, is evidence for **Integrity** review.
 
 **Where a hold may be used:**
@@ -603,7 +603,7 @@ This subsection sets out the [Interim Hold](z_subcore_definitions/accountability
   - governance voting or **Foundational Constitutional Choice**, which only a lock after a verified violation finding may touch;
   - speech, assembly, dissent, petition, protected reporting, or defense;
   - the Rights Floor or survival-critical access;
-  - [Stakeholder](z_subcore_definitions/collective_choice_and_association.md#defp-s61-stakeholder) status itself;
+  - [Stakeholder](z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) status itself;
   - the existence or operation of a whole Chartered Party, where an interim steward is named instead if the Chartered Party would be left without a lawful holder and others depend on it;
   - the operation of an Operating Party by a sentient who is its only holder, which only the lighter rungs of the ladder (disclosure and monitoring, or an independent co-holder) may touch, unless harm to others is shown on the ground above; or
   - general property, as distinct from the specific weight, funds, or keys in contest.
@@ -665,7 +665,7 @@ This subsection sets out how sentience-status claims are routed:
   - Every filing declined at intake must be logged with the indicator cited and the reason for decline.
   - The **Integrity** family samples that log on a published cadence.
   - A pattern of declines concentrated on any of the following is itself a credible indicator that the filing-integrity gate is being used as a withholding device, and opens Integrity review without a further filing:
-    - one [Substrate Class](z_subcore_definitions/sentience_and_personhood.md#substrate-class);
+    - one [Substrate Class](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class);
     - one parent system; or
     - one operator.
   - Adopters must publish a minimum set of indicators that no intake desk may treat as insufficient on its own.
@@ -697,12 +697,12 @@ This subsection sets out how sentience-status claims are routed:
   - **lead family** — Technical Forum Domains by default, with the special routes above;
   - **specialist-chamber allowance** — expert panels or chambers may assist indicator evaluation but must not displace merits-floor rules or default inclusion;
   - **filing trigger** — materially disputed, contested, unsettled, narrowed, revoked, or restored status before granting, withdrawing, or narrowing status-dependent protections;
-  - **interim Contested treatment** — [Contested-Sentient Life](z_subcore_definitions/sentience_and_personhood.md#defp12-contested-sentient-life) plus **Article VI-B** (*Sentience-Status Adjudication Floor*) default inclusion while status remains live;
+  - **interim Contested treatment** — [Contested-Sentient Life](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life) plus **Article VI-B** (*Sentience-Status Adjudication Floor*) default inclusion while status remains live;
   - **review trigger** — a declared end-date or mandatory review for this posture (time-bound review, not a species list);
   - **reopening evidence standard** — new verified evidence, not calendar-only reopening;
   - **independent representative** — the appointment path, conflict screen, and access terms for the entity's representative under this hook; and
   - **intake-decline log** — where declined filings are recorded, on what cadence **Integrity** samples them, and the published floor set of indicators.
-- Detailed institutional design, appointment mechanics, filing forms, and sequencing route to adopted implementation text under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) incorporation discipline and **must not** narrow the **Article VI-B** (*Sentience-Status Adjudication Floor*) floor. As of this edition, the dedicated [Sentience-Status Adjudication Record](z_subcore_definitions/sentience_and_personhood.md#defp16-sentience-status-adjudication-record) format is enumerated under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) as [`z_corpus_forum/cf_15.475_sentience_status_record.md`](z_corpus_forum/cf_15.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json); those files implement, and do **not** narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*) or this hook. The minimum fields above still apply. This hook is **not** a full appointments or filing statute.
+- Detailed institutional design, appointment mechanics, filing forms, and sequencing route to adopted implementation text under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) incorporation discipline and **must not** narrow the **Article VI-B** (*Sentience-Status Adjudication Floor*) floor. As of this edition, the dedicated [Sentience-Status Adjudication Record](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp16-sentience-status-adjudication-record) format is enumerated under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) as [`z_corpus_forum/cf_15.475_sentience_status_record.md`](z_corpus_forum/cf_15.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json); those files implement, and do **not** narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*) or this hook. The minimum fields above still apply. This hook is **not** a full appointments or filing statute.
 
 #### Referral Distinguished from Expansion
 
@@ -741,20 +741,20 @@ This subsection sets out how Chapter Ten (*Standing Assessment*) designation rel
   - [§7 Escalation Chain, Capacity, and Emergency Succession](#7-escalation-chain-capacity-and-emergency-succession) (*the chain a missed window follows until a ruling*).
 - Tetrad leg(s): **timeliness** (cross-cutting enforcement); **participation** and **oversight** (accessible intake and published milestones). Primary aim(s): **Flourishing** and **Continuity**.
 - Read with: Timeliness measurement family (*Timely Resolution and anti-delay and resolution-pathway discipline*);
-  - [Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-  - [Timely Resolution](z_subcore_definitions/accountability_and_redress.md#defa-s123-timely-resolution);
-  - [Capture of Resolution Pathways](z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways);
-  - [Constitutional Efficiency](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
+  - [Materiality](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality);
+  - [Timely Resolution](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution);
+  - [Capture of Resolution Pathways](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways);
+  - [Constitutional Efficiency](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 - Steward door (non-operative): Next-step card: [Delay](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Timely Resolution](z_subcore_definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](z_subcore_definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](z_subcore_definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](z_subcore_definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](z_subcore_definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [Capture of Resolution Pathways](z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [Constitutional Efficiency](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](z_subcore_definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](z_subcore_definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](z_subcore_definitions/efficiency_capacity_dependency.md#constitutional-efficiency-c)
+- [Timely Resolution](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Materiality](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [Capture of Resolution Pathways](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [Constitutional Efficiency](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-c)
 
 </details>
 
@@ -769,7 +769,7 @@ This section implements **Article XXX-C** (*Timely Resolution and Anti-Delay Flo
 
 Each dispute gets an urgency tier and a time scale before its clocks start:
 
-- **Materiality tiers:** Adopters must classify each material dispute into one of five tiers (A/B/C/L/P) under [Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality), mirroring the system classification alphabet in **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), and apply the default windows below unless a narrower window is required by **Rights-Floor** urgency or a documented extension is authorized under [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden) (*Continuation discipline*):
+- **Materiality tiers:** Adopters must classify each material dispute into one of five tiers (A/B/C/L/P) under [Materiality](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality), mirroring the system classification alphabet in **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), and apply the default windows below unless a narrower window is required by **Rights-Floor** urgency or a documented extension is authorized under [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden) (*Continuation discipline*):
   - **Tier A — imminent or dependency-vulnerable ongoing harm, or final high-impact review**
     - Scope of harm:
       - acute or ongoing injury where delay itself compounds damage;
@@ -781,7 +781,7 @@ Each dispute gets an urgency tier and a time scale before its clocks start:
       - participation-barrier injury in dependency-asymmetric settings;
       - a final Chapter Ten **Violation Axis slot 7, 8, or 9** impact-slot review; or
       - the corresponding **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) designation where applicable.
-    - Expectation: lawful **interim protection** must be available without waiting for full merits; intake, acknowledgment, and evidence preservation must begin **within days**, not weeks, unless [Force Majeure](z_subcore_definitions/accountability_and_redress.md#defa-s110-force-majeure) or a documented safety constraint prevents it.
+    - Expectation: lawful **interim protection** must be available without waiting for full merits; intake, acknowledgment, and evidence preservation must begin **within days**, not weeks, unless [Force Majeure](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s110-force-majeure) or a documented safety constraint prevents it.
   - **Tier B — material rights impact, non-imminent**
     - Scope of harm: material rights, standing, or institutional injury that matters now, but is not yet acute ongoing harm of Tier A urgency.
     - Examples:
@@ -816,7 +816,7 @@ Each dispute gets an urgency tier and a time scale before its clocks start:
 - **Urgency classification and time-scale:** The A/B/C/L/P label is the dispute’s urgency and materiality finding.
   - [§4 Escalation and Questions for Ruling](#4-escalation-and-questions-for-ruling) forum-family escalation, added parties, cross-border coordination, or a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) docket does **not** by itself move the matter into a different urgency tier. Those facts may lengthen later-stage windows (**Question 1** through integrated resolution) on a longer published time scale, so long as intake, evidence preservation, and any required **interim protection** remain at the classified tier’s floor.
   - Using a slower tier’s clocks as a substitute for that urgency and materiality finding is non-compliant.
-  - A new [Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality) determination is required before the urgency label itself changes — typically **up** to **Tier A** when harm becomes imminent or when a final Chapter Ten **Violation Axis slot 7, 8, or 9** review or corresponding **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) designation is the stake.
+  - A new [Materiality](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) determination is required before the urgency label itself changes — typically **up** to **Tier A** when harm becomes imminent or when a final Chapter Ten **Violation Axis slot 7, 8, or 9** review or corresponding **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) designation is the stake.
 <a id="time-scale-settings"></a>
 - **Time-scale settings:** A matter's time scale is set once, at routing, by the routing body and not by the panel that will hear the matter, and published with its windows. A party may ask for review of it at routing. It is the tier's own column unless one of the settings below applies. The setting never changes the urgency label, the tier's certification class, or any time given to a party to respond. A challenge to a tier, a setting, or a class never pauses a clock, and the more urgent reading governs until it is decided.
   - **Slower for complexity (Tier A and Tier B only):** a matter that needs multi-party, cross-border, or consolidated fact development may take the next slower column for its later stages. A matter that needs two or more of those, or specialist forensics, may take the column two steps slower. Each step needs the **Continuation discipline** showing in [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden), and the second step needs it renewed. Complexity made by the party seeking more time, or by the forum's own delay, earns no extension. The setting goes back down when the need ends.
@@ -861,7 +861,7 @@ Some steps carry their own windows, and a step without one takes a default:
   - At the **Emergency setting** (see **Time-scale settings** above) the window is **3 days**, not 7.
   - Continuation past the bound is the **Continuation discipline** showing in [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden), not a new window.
 <a id="prompt-review"></a>
-- **Prompt review:** Where this Constitution requires a measure, [binding order](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order), interim hold, freeze, or interim decision to be reviewed promptly, or a request to freeze or limit reliance to be acted on promptly, a reviewer or deciding authority outside the control line of the institution whose measure, binding order, or record is in question must **begin** the review, or act, no later than the **intake target** of the matching tier in [Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds): 24 hours for Tier A, and 2, 4, 8, and 12 calendar days for Tiers B, C, L, and P. That span is the **prompt-review window**. It runs from the day the measure takes effect.
+- **Prompt review:** Where this Constitution requires a measure, [binding order](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order), interim hold, freeze, or interim decision to be reviewed promptly, or a request to freeze or limit reliance to be acted on promptly, a reviewer or deciding authority outside the control line of the institution whose measure, binding order, or record is in question must **begin** the review, or act, no later than the **intake target** of the matching tier in [Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds): 24 hours for Tier A, and 2, 4, 8, and 12 calendar days for Tiers B, C, L, and P. That span is the **prompt-review window**. It runs from the day the measure takes effect.
   - Unlike a stage target, it is a compliance line, because the measure is already in force against someone.
   - The review must also be decided before the measure lapses.
   - To **begin** the review means that a reviewer is assigned, the reasons for the measure are delivered to the sentient it affects, and a decision date is published.
@@ -873,7 +873,7 @@ Some steps carry their own windows, and a step without one takes a default:
 - <a id="class-repair-window"></a>**Class repair window:** When a constitutional process breaks down for a System, Institution, or adopter, so that a required seat falls vacant or cannot act, a required Charter Role Map, System Charter or Institutional Charter, disclosure, or other published document is missing or out of date, or a required step stalls, the party responsible must fix it within its **class repair window**: the timeliness duty applied to the repair of constitutional processes. It has two parts, each taken from the tier with the same letter as the responsible party's class in [Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), and each counted from the logged notice of the breakdown:
   - **Response:** inside the intake target, the party logs the breakdown, names the stand-in that acts meanwhile, and gives the date of the fix (24 hours for Class A, and 2, 4, 8, and 12 calendar days for Classes B, C, L, and P).
   - **Resolution:** inside the integrated resolution outer bound, the fix is made and published (7, 14, 30, 60, and 90 calendar days for Classes A, B, C, L, and P).
-  - **Meanwhile:** the published substitute, the independent route, or the backup authority the governing rule names acts in the gap, so no one's matter waits on the repair. The function never passes to the party responsible for the breakdown or to its [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line).
+  - **Meanwhile:** the published substitute, the independent route, or the backup authority the governing rule names acts in the gap, so no one's matter waits on the repair. The function never passes to the party responsible for the breakdown or to its [Material Control Line](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
   - **Which class:** a party with no class on record is counted at Tier C, and a party whose class is disputed is counted at the more critical class, as in [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing).
   - **More specific rules:** a rule elsewhere in this Constitution that sets its own window for a particular breakdown governs that breakdown, and a shorter window required by Rights-Floor urgency governs over this one. Otherwise this window applies.
   - **If it is missed:** a breakdown not fixed inside the resolution part is a defect that anyone may take to the forum with jurisdiction, and it is reviewed as delay under this section.
@@ -902,7 +902,7 @@ These rules set how often review recurs and what counts as delay:
   - self-created delay, procedural layering, forum shopping, or record fragmentation used to prolong resolution without milestone justification;
   - [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate): treating allegations as verified standing inputs to buy time;
   - treating restricted-evidence status, or a dispute about access to restricted information, as a reason for a slower column, a longer window, or a continuation (restricted evidence does not slow the clock);
-  - [Capture of Resolution Pathways](z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) through delay, opacity, or resolver bias;
+  - [Capture of Resolution Pathways](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) through delay, opacity, or resolver bias;
   - treating a met throughput, closure, or docket target as timely resolution while the harm the matter concerns continues;
   - efficiency claims contrary to Chapter Two (*Values and Principles*) [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) that:
     - skip fact-checking;
@@ -933,7 +933,7 @@ A case about any of these may be opened at any time:
 
 - **Judged by the harm done:**
   - **Killing:** unlawfully causing a sentient's death.
-  - **Lasting harm:** permanent physical harm or permanent [psychological harm](z_subcore_definitions/harm_and_proportionality.md#defa17-psychological-harm), caused by aggravated assault or by any other violation. A crime against property counts when it has that result, such as arson, or a fraud that takes a home.
+  - **Lasting harm:** permanent physical harm or permanent [psychological harm](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa17-psychological-harm), caused by aggravated assault or by any other violation. A crime against property counts when it has that result, such as arson, or a fraud that takes a home.
 - **Judged by the act:**
   - **Grave acts against a sentient:** sexual violence, trafficking, enslavement, and torture.
   - **Grave abuse of public power:** using public power to unlawfully take a sentient's life, liberty, or survival essentials, or to hide that this was done.
@@ -950,7 +950,7 @@ The period starts and pauses as follows:
   - **Discovery:** it starts when the harm was discovered, or when a sentient in the same position reasonably could have discovered it.
   - **Linked or continuing acts:** for a pattern of abuse under [Subcore 18-D §5.2 Patterns of Abuse and Targeted Attacks](subcore_18.040_violence_risk_and_survivor_safeguards.md#52-patterns-of-abuse-and-targeted-attacks) it starts at the last linked act, and for harm that continues it starts when the harm stops.
 - **Pause:**
-  - **The one harmed cannot act:** it does not run while the harmed sentient is a [developing sentient](z_subcore_definitions/development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability), or is under the control of the accused.
+  - **The one harmed cannot act:** it does not run while the harmed sentient is a [developing sentient](z_subcore_definitions/subcore_03.participation_development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability), or is under the control of the accused.
   - **The accused prevents it:** it does not run while the accused hides the act or their part in it, or flees to avoid a case. Staying silent or denying the accusation is not hiding.
 
 <a id="554-what-the-limit-does-and-does-not-do"></a>
@@ -1001,7 +1001,7 @@ This section sets the requirements and the operating rules for emergency measure
 
 This section reuses the tier outer bounds and the **Restore-challenge after emergency containment** rule of §5 (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*). It adds no second table of windows beyond the Emergency setting's 3-day protective-step bound in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#time-scale-settings) (*Time-scale settings*).
 
-Where coordinated compromise reaches multiple systems or the governance bodies themselves, [Subcore 6-A §6 Governance Continuity When Governance Bodies Are Compromised](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised) governs landscape-scale response and [Temporary Continuity Authority](z_subcore_definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) under these same clocks, continuation burdens, and review floors.
+Where coordinated compromise reaches multiple systems or the governance bodies themselves, [Subcore 6-A §6 Governance Continuity When Governance Bodies Are Compromised](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised) governs landscape-scale response and [Temporary Continuity Authority](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) under these same clocks, continuation burdens, and review floors.
 
 <a id="61-what-every-measure-must-carry"></a>
 #### 6.1 What Every Measure Must Carry

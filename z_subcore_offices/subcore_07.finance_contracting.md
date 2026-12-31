@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Contracting Office**. It was added on 2026-12-14.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Contracting Office**. It was added on 2026-12-14.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Contracting Office*); [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
 > **Read with:** [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure), [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories), [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office), [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office), [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office), and [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office).
@@ -94,7 +94,7 @@ When each spending body runs its own procurement rules, specifications are easil
 
 - Preamble:
   - [Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions): public money must reward honest delivery and never pay for overruns or defects;
-  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability) and [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight), because every bid score, change order, and quality outcome stays public;
+  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) and [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight), because every bid score, change order, and quality outcome stays public;
 - Chapter Two (*Values and Principles*) principles:
   - [§11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [§19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);
@@ -163,7 +163,7 @@ A **standing contract** agrees in advance the prices, quality, and response time
 - **How it is used and ends:**
   - **Fast orders:** an institution orders under it without a new bid. Each order is published with its price, contractor, and result.
   - **Only what was bid:** an order outside the agreed kind of work, price, or total amount goes to open bidding.
-  - **Bid again:** it ends within one [funding cycle](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) and is then bid again. No contract renews itself.
+  - **Bid again:** it ends within one [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) and is then bid again. No contract renews itself.
   - **Ended early:** poor, late, or unsafe work ends it early, and the result goes into the performance ledger.
 
 Emergency standby contracts under *Three materiality tiers* above are one kind of standing contract.
@@ -307,7 +307,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

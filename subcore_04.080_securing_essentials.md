@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-H**, which follows Subcore 4-G. It was added on 2026-12-27.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-H**, which follows Subcore 4-G. It was added on 2026-12-27.
 >
 > **Upstream:** [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*); [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*); [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
 > **Read with:** [Chapter Eleven §4 What Contribution Brings](core_11.000_contribution_consequences.md#4-what-contribution-brings), for what the work listed here brings to those who do it; [Public Tax Office §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.finance_tax.md#6-protected-commitments-paid-first), for the order in which money is paid.
@@ -24,7 +24,7 @@ Subcore 4-H is the constitutional owner of **how the supply of essentials is sec
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*); [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
-- Read with: [Essential-Environment Non-Commodification](z_subcore_definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification).
+- Read with: [Essential-Environment Non-Commodification](z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification).
 
 </details>
 
@@ -162,7 +162,7 @@ The measures are taken on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11).
-- Read with: [Essential-Environment Non-Commodification](z_subcore_definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification); [Public Tax Office §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.finance_tax.md#6-protected-commitments-paid-first).
+- Read with: [Essential-Environment Non-Commodification](z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification); [Public Tax Office §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.finance_tax.md#6-protected-commitments-paid-first).
 
 </details>
 
@@ -193,14 +193,14 @@ The responsible office chooses the step on these terms:
 - **Cause first:** it publishes the cause of the shortage, the step it chose, and why a lower step would not be enough.
 - **Lowest step that works:** it takes the lowest step that fixes the cause in time. It may combine steps, and may start higher where sentients would otherwise be harmed.
 - **Everyone may supply:** firms, cooperatives, public bodies, community groups, and new entrants compete on the same terms, and none is favored for its form.
-- **Reviewed every cycle:** each step above the first is reviewed at least once in every [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle). It ends once the five answers would stay yes without it, with notice long enough that no sentient is left short.
+- **Reviewed every cycle:** each step above the first is reviewed at least once in every [funding cycle](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle). It ends once the five answers would stay yes without it, with notice long enough that no sentient is left short.
 
 <a id="53-money-and-decisions"></a>
 #### 5.3 Money and Decisions
 
 Money and power stay in different hands:
 
-- **The assembly funds:** each responsible office proposes a supply plan with its cost once in every [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and at once when a new shortage needs money the plan does not hold. The assembly at the tier set under [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers) adopts, changes, or refuses it by a published vote with reasons.
+- **The assembly funds:** each responsible office proposes a supply plan with its cost once in every [funding cycle](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle), and at once when a new shortage needs money the plan does not hold. The assembly at the tier set under [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers) adopts, changes, or refuses it by a published vote with reasons.
 - **An answer in time:** the assembly answers a proposal about a shortage within the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). No answer is a missed window under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
 - **Refusal does not lower the floor:** If a plan is refused or cut, what each sentient is owed under [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*) and [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*) stays the same. Any sentient left short may bring the matter to a forum.
 
@@ -262,7 +262,7 @@ The list is kept honest on these terms:
 
 - **From shortages, not favors:** an entry rests on the five measures or an early warning. Anyone may propose an entry, and the office answers in public.
 - **Separate hands:** the office that lists the work does not verify the result. [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office), or an independent institution it accepts, does. Standard measures under [Subcore 10-D §9 Standard Contribution Measures](subcore_10.040_standing_measurement.md#9-standard-contribution-measures) are set and verified by separate institutions in the same way.
-- **Measures retired:** a measure that stops tracking real supply is changed or dropped, as [Proxy Divergence](z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) requires.
+- **Measures retired:** a measure that stops tracking real supply is changed or dropped, as [Proxy Divergence](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence) requires.
 - **Taken down when done:** an entry comes off the list when the need is met. Contracts and awards already made are honored.
 
 <a id="73-an-invitation-never-a-duty"></a>

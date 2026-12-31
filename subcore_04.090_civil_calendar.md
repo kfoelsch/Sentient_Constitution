@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-I**, which follows Subcore 4-H. It was added on 2026-12-30.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-I**, which follows Subcore 4-H. It was added on 2026-12-30.
 >
 > **Upstream:** [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*); [Article III-E](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*); [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*); [Article XI-A](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) (*Freedom of Conscience, Religion, and Comparable Worldview*); [Chapter Two §17.2 Institutional Secularism and Worldview Neutrality](core_02.050_governance_incentive_application.md#172-institutional-secularism-and-worldview-neutrality).
 > **Read with:** [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office); [Public Labor Office](z_subcore_offices/subcore_07.markets_labor.md#public-labor-office); [Public Compensation Office](z_subcore_offices/subcore_07.finance_compensation.md#public-compensation-office); [Subcore 4-G Adoption Transition Architecture](subcore_04.070_adoption_transition_architecture.md#subcore-4-g-adoption-transition-architecture-and-operational-pushes).
@@ -28,7 +28,7 @@ Subcore 4-I is the constitutional owner of **the civil calendar**: the ten-day c
   - [Article III-E](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*);
   - [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*); and
   - [Article XI-A](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) (*Freedom of Conscience, Religion, and Comparable Worldview*).
-- Read with: [Chapter Two §17.2 Institutional Secularism and Worldview Neutrality](core_02.050_governance_incentive_application.md#172-institutional-secularism-and-worldview-neutrality) (2.050 §17.2); [Leisure and Rest](z_subcore_definitions/labor_and_economic_floor.md#defc14-leisure-and-rest).
+- Read with: [Chapter Two §17.2 Institutional Secularism and Worldview Neutrality](core_02.050_governance_incentive_application.md#172-institutional-secularism-and-worldview-neutrality) (2.050 §17.2); [Leisure and Rest](z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc14-leisure-and-rest).
 
 </details>
 
@@ -100,7 +100,7 @@ This exact pattern is untested, so [§4.6 Productivity, Fatigue, and Empirical R
 
 - Preamble:
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Flourishing](core_00.000_preamble.md#flourishing), because predictable rest and seasonal breaks give sentients room to live and participate, and [Continuity](core_00.000_preamble.md#continuity), because a perennial calendar keeps civic, economic, and electoral schedules stable across generations;
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Participation](z_subcore_definitions/apex_participation_leg.md#participation), because day-off elections remove work-schedule barriers to voting;
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation), because day-off elections remove work-schedule barriers to voting;
 - Chapter Two (*Values and Principles*) principles:
   - [Chapter Two §3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); and
   - [Chapter Two §17.2 Institutional Secularism and Worldview Neutrality](core_02.050_governance_incentive_application.md#172-institutional-secularism-and-worldview-neutrality);
@@ -117,7 +117,7 @@ This exact pattern is untested, so [§4.6 Productivity, Fatigue, and Empirical R
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III-E](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*); [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*).
-- Read with: [Sentience Non-Exclusion](z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- Read with: [Sentience Non-Exclusion](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 </details>
 
@@ -149,7 +149,7 @@ Regular full-time work follows the default regular working hours ceiling set in 
 <a id="33-substrate-parity"></a>
 #### 3.3 Substrate Parity
 
-The rest cadence of this section applies to every sentient regardless of substrate under [Sentience Non-Exclusion](z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion). Employers and operators may not treat the midweek rest day, civil weekend, or seasonal holiday breaks as optional for synthetic or non-circadian sentients; equivalent non-productive, maintenance, and self-directed time must be preserved.
+The rest cadence of this section applies to every sentient regardless of substrate under [Sentience Non-Exclusion](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion). Employers and operators may not treat the midweek rest day, civil weekend, or seasonal holiday breaks as optional for synthetic or non-circadian sentients; equivalent non-productive, maintenance, and self-directed time must be preserved.
 
 <a id="4-seven-day-alignment-and-annual-day-off-totals"></a>
 ### 4. Seven-Day Alignment and Annual Day-Off Totals
@@ -291,7 +291,7 @@ Reducing annual working hours while structuring predictable recovery is not only
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XI-A](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) (*Freedom of Conscience, Religion, and Comparable Worldview*); [Chapter Two §17.2 Institutional Secularism and Worldview Neutrality](core_02.050_governance_incentive_application.md#172-institutional-secularism-and-worldview-neutrality) (2.050 §17.2).
-- Read with: [Standardization](z_subcore_definitions/governance_architecture.md#defa-s410-standardization).
+- Read with: [Standardization](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s410-standardization).
 
 </details>
 
@@ -366,7 +366,7 @@ The civil calendar organizes work, rest, holidays, and elections. It does not ch
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XI-A](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) (*Freedom of Conscience, Religion, and Comparable Worldview*); [Chapter Two §17.2 Institutional Secularism and Worldview Neutrality](core_02.050_governance_incentive_application.md#172-institutional-secularism-and-worldview-neutrality) (2.050 §17.2).
-- Read with: [Language, Culture, and Heritage](z_subcore_definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage); [Indigenous Continuity](z_subcore_definitions/living_conditions_and_belonging.md#defc-s11-indigenous-continuity).
+- Read with: [Language, Culture, and Heritage](z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage); [Indigenous Continuity](z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-s11-indigenous-continuity).
 
 </details>
 
@@ -467,7 +467,7 @@ Regular elections and scheduled referendums may not be placed inside the four ei
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*); [Article III-E](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*).
-- Read with: [Fair Compensation](z_subcore_definitions/labor_and_economic_floor.md#defc13-fair-compensation); [Sentience Non-Exclusion](z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- Read with: [Fair Compensation](z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation); [Sentience Non-Exclusion](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 </details>
 
@@ -481,7 +481,7 @@ Regular elections and scheduled referendums may not be placed inside the four ei
 Any sentient who performs paid work during **civil holiday time**—covering the four eight-day seasonal holiday breaks, any Leap Week, the twelve Monday pad days (including Election Days), and any additional minor civic holiday—receives the following pay and anti-substitution protections:
 
 - **Double pay in exchangeable currency:** work during civil holiday time must be paid at **at least double the regular rate of pay** (`2x`) in exchangeable currency under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*); and
-- **Substrate parity and anti-substitution:** double pay and compensatory time off under [§8.2 Mandatory Compensatory Time Off](#82-mandatory-compensatory-time-off) apply equally to every sentient regardless of substrate under [Sentience Non-Exclusion](z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion). Employers and public operators may not shift holiday workloads disproportionately onto synthetic sentients to evade holiday pay or compensatory-rest duties.
+- **Substrate parity and anti-substitution:** double pay and compensatory time off under [§8.2 Mandatory Compensatory Time Off](#82-mandatory-compensatory-time-off) apply equally to every sentient regardless of substrate under [Sentience Non-Exclusion](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion). Employers and public operators may not shift holiday workloads disproportionately onto synthetic sentients to evade holiday pay or compensatory-rest duties.
 
 <a id="82-mandatory-compensatory-time-off"></a>
 #### 8.2 Mandatory Compensatory Time Off

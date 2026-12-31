@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Subcore 18-A Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 18-B**. Until 2026-11-20 its text was in Chapter Twenty-Six: §3 was §4 (*Money, Assets, and Seizure*), §4 was §5 (*Potential Violence and Force*), and §5 was §6 (*Root-Cause Evaluation*). Subcore 18-A, which replaced Chapter Twenty-Six, keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Subcore 18-A Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 18-B**. Until 2026-11-20 its text was in Chapter Twenty-Six: §3 was §4 (*Money, Assets, and Seizure*), §4 was §5 (*Potential Violence and Force*), and §5 was §6 (*Root-Cause Evaluation*). Subcore 18-A, which replaced Chapter Twenty-Six, keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Subcore 18-A Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement), which keeps the shared floors, the Enforcement Record, and one line for each guarantee in this file.
 > **Downstream:** [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution).
@@ -59,9 +59,9 @@ The guarantees in Subcore 18-A hold only if the steps that carry them out hold t
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every freeze, seizure, and use of force is recorded and answers to a named enforcement body;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): every use of force and every death goes to independent review;
-    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): freezes end, standoffs are reviewed at every prompt-review interval, and evaluation plans carry deadlines;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): every freeze, seizure, and use of force is recorded and answers to a named enforcement body;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): every use of force and every death goes to independent review;
+    - [Timeliness](z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness): freezes end, standoffs are reviewed at every prompt-review interval, and evaluation plans carry deadlines;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): what a household needs to live is protected, and no step reaches anyone but its target;
     - [Continuity](core_00.000_preamble.md#continuity): root-cause evaluation removes the causes of failure so they do not repeat;
@@ -88,7 +88,7 @@ The guarantees in Subcore 18-A hold only if the steps that carry them out hold t
 
 *In plain terms: money and property are frozen or taken so that harm can be repaired. Before taking anything, freeze it. A freeze has an end date. What a sentient needs to live is not taken, unless they threaten violence and refuse to surrender. Anyone else with a claim gets heard. Anything taken goes to fixing the harm, never to the enforcement body that took it, and anything taken in excess is given back.*
 
-This section governs freezing, seizing, taking, and recovering money, funds, and other assets to carry out a [binding order](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order). Its purpose is [remediation](z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm, so that the harm can be repaired.
+This section governs freezing, seizing, taking, and recovering money, funds, and other assets to carry out a [binding order](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order). Its purpose is [remediation](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm, so that the harm can be repaired.
 
 <a id="31-freezes"></a>
 #### 3.1 Freezes
@@ -169,7 +169,7 @@ How this Constitution relates to external law is set out in [Chapter Twenty-Two 
 
 Force comes last; the risk is checked and talking is tried first.
 
-- **Risk check first:** before carrying out a [binding order](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) where violence is reasonably foreseeable, the enforcement body assesses the risk to everyone present and plans how to lower it.
+- **Risk check first:** before carrying out a [binding order](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) where violence is reasonably foreseeable, the enforcement body assesses the risk to everyone present and plans how to lower it.
 - **De-escalation first:** the enforcement body tries communication, time, distance, and other non-forceful steps first, and keeps trying them while it is safe to do so.
 - <a id="trusted-voices"></a>**Trusted voices:** the enforcement body offers the sentient contact with family, friends, a faith or community leader, or anyone else the sentient trusts, who may help persuade them to stop or to surrender. This happens on these terms:
   - **Consent and screening:**
@@ -197,7 +197,7 @@ Some uses of force are never allowed:
 Non-lethal force is preferred to force that risks injury, and indirect force is preferred to force applied directly to the sentient's physical body. There is one ladder for every situation; what changes is how fast it is climbed ([§4.5 Pace: Active Attack and Standoff](#45-pace-active-attack-and-standoff)). Force moves up a force level only when the force level below has failed or plainly cannot work:
 
 1. **Presence and containment:** a visible, trained presence, a perimeter, time, and distance, so the sentient cannot leave or harm others while talking continues. In a standoff, this force level also includes:
-   - **Info-Sphere access:** the sentient's [Info-Sphere](z_subcore_definitions/privacy_and_information.md#defp-i5-info-sphere) access is limited to emergency services and the enforcement contact for the matter, so that they cannot use it to plan or coordinate violence.
+   - **Info-Sphere access:** the sentient's [Info-Sphere](z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) access is limited to emergency services and the enforcement contact for the matter, so that they cannot use it to plan or coordinate violence.
    - **Limits on travel:** no restriction may prevent the sentient from reaching the surrender point or receiving emergency care.
      - **Travel access:** to prevent flight, travel documents, transport passes, and bookings are suspended, as is the sentient's access to motor vehicles and other transport they control. Transport and border offices are notified.
      - **Private transportation** ([§4.6 Protecting Life and Others](#46-protecting-life-and-others)): during a standoff authorized under [§4.5 Pace: Active Attack and Standoff](#standoff), the enforcement body may disable private transportation under the sentient's control at force level 1 only when it can do so safely and without affecting anyone else.

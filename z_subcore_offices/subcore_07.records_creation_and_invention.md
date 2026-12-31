@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Creation and Invention Office**. It was added on 2026-12-08.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Creation and Invention Office**. It was added on 2026-12-08.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Creation and Invention Office*); [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*); [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*); [Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
 > **Read with:** [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office), [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office), and [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
@@ -30,7 +30,7 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
 
 *In plain terms: rewarding creators and inventors only works without lasting lock-up if one independent public office keeps an open register of what is claimed and checks whether an invention is genuinely new and properly explained. That office rejects claims over prior art or algorithms, tracks when every term ends, and publishes fair open-licensing fees. It does so without ever charging fees that reward rubber-stamping, without blocking anyone from creating or publishing, and without deciding infringement disputes.*
 
-**Purpose:** The Public Creation and Invention Office administers the public registries for creative and expressive works and for functional works, and enforces the expressive-or-functional boundary. It examines functional claims for disclosure sufficiency and real novelty against [Prior Art](../z_subcore_definitions/markets_incentives_innovation.md#defi-i12-prior-art), publishes expiry calendars, and publishes LEQU-based open-licensing fee schedules.
+**Purpose:** The Public Creation and Invention Office administers the public registries for creative and expressive works and for functional works, and enforces the expressive-or-functional boundary. It examines functional claims for disclosure sufficiency and real novelty against [Prior Art](../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art), publishes expiry calendars, and publishes LEQU-based open-licensing fee schedules.
 
 **Role:** Where it sits:
 
@@ -49,7 +49,7 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
 
 - **Its work:**
   - keeps a voluntary, open Expressive Works Registry for provenance, timestamps, and expiry tracking (§4 *Expressive Works Registry*);
-  - examines functional claims for disclosure sufficiency, [Prior Art](../z_subcore_definitions/markets_incentives_innovation.md#defi-i12-prior-art), non-obviousness, and the expressive-or-functional boundary, and runs an open prior-art submission and re-examination channel (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*);
+  - examines functional claims for disclosure sufficiency, [Prior Art](../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art), non-obviousness, and the expressive-or-functional boundary, and runs an open prior-art submission and re-examination channel (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*);
   - publishes and maintains LEQU-based open-licensing fee schedules and honors voluntary inventor reductions or waivers (§6 *Open-Licensing Fee Schedules*);
 - **Its limits and checks:**
   - stays within the limits listed below;
@@ -65,7 +65,7 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
   - suspected intentional withholding of known prior art;
   - fraudulent filings; and
   - refusals to honor open-licensing duties;
-- **Enclose the unprotectable:** grant exclusion over raw algorithms, mathematical methods, abstract ideas, game rules and mechanics, undisclosed secrets, or verified [Prior Art](../z_subcore_definitions/markets_incentives_innovation.md#defi-i12-prior-art); or
+- **Enclose the unprotectable:** grant exclusion over raw algorithms, mathematical methods, abstract ideas, game rules and mechanics, undisclosed secrets, or verified [Prior Art](../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art); or
 - **Fund:** fund inventions or operate public buyouts.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
@@ -104,9 +104,9 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
 
 - Preamble:
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad):
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): functional claims are examined for disclosure and novelty outside the control of claimants and commercial incumbents;
-    - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): disclosures, expiry calendars, fee schedules, and reclassifications stay on the public record, and the office tracks its own reversal rate on challenge;
-    - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): any sentient or community may submit prior art, inspect disclosures, or challenge a classification or fee schedule;
+    - [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): functional claims are examined for disclosure and novelty outside the control of claimants and commercial incumbents;
+    - [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): disclosures, expiry calendars, fee schedules, and reclassifications stay on the public record, and the office tracks its own reversal rate on challenge;
+    - [Participation](../z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): any sentient or community may submit prior art, inspect disclosures, or challenge a classification or fee schedule;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../core_00.000_preamble.md#flourishing) and [Continuity](../core_00.000_preamble.md#continuity), because fair reward sustains creation while anti-enclosure keeps shared knowledge, repair, and interoperability alive across generations;
 - Chapter Two (*Values and Principles*) principles:
   - [§5 Truth](../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
@@ -142,8 +142,8 @@ These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** its published competency gate is set under [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 11-A §4.2 Guarding against Gatekeeping](../subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping). It covers:
   - engineering and technical disclosure, and creative and expressive works;
-  - [Prior Art](../z_subcore_definitions/markets_incentives_innovation.md#defi-i12-prior-art) research, including community and traditional knowledge; and
-  - LEQU and [Fair Compensation](../z_subcore_definitions/labor_and_economic_floor.md#defc13-fair-compensation) valuation, and anti-enclosure rules.
+  - [Prior Art](../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art) research, including community and traditional knowledge; and
+  - LEQU and [Fair Compensation](../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) valuation, and anti-enclosure rules.
 - **Named parties:** every filer, right-holder, and licensee whose claim or fee schedule the office handles.
 - **No stake:** no decision-maker, examiner, or external reviewer with an authorship, ownership, employment, licensing, funding, or competitor [material stake](../core_00.000_preamble.md#material-stake) in a claim or its field may take part in examining, classifying, or setting a fee schedule for it.
 
@@ -191,7 +191,7 @@ To support [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-cre
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*).
-- Read with: [Prior Art](../z_subcore_definitions/markets_incentives_innovation.md#defi-i12-prior-art).
+- Read with: [Prior Art](../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art).
 
 </details>
 
@@ -207,7 +207,7 @@ To administer [Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-
 Each functional claim is examined on these terms:
 
 - **Disclosure-sufficiency check:** no functional exclusion right is granted unless the public disclosure is clear and complete enough for an independent qualified practitioner to understand, audit, and reproduce the work. Undisclosed secrets earn no exclusion right.
-- **Prior-art search and novelty examination:** before granting any functional claim, the office examines material novelty and non-obviousness against [Prior Art](../z_subcore_definitions/markets_incentives_innovation.md#defi-i12-prior-art):
+- **Prior-art search and novelty examination:** before granting any functional claim, the office examines material novelty and non-obviousness against [Prior Art](../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art):
   - **Where it searches:** technical literature, public repositories, open standards, and traditional, Indigenous, and community-held knowledge records.
   - **The claimant's duty:** the office requires each claimant to disclose all known relevant prior art. Intentional withholding voids the exclusion claim. A suspected case is referred to a forum, as §1 (*Purpose, Role, and Scope*) states.
 - **Categorical exclusions enforced upfront:** the office rejects any claim that seeks exclusion over raw algorithms, mathematical methods, abstract ideas, game rules and mechanics, or foundational scientific knowledge.
@@ -244,7 +244,7 @@ To administer [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-
 
 - **Published LEQU-based schedules:** before a functional work enters its open-licensing phase, the office publishes its fee schedule, showing:
   - the verified Contribution Axis benefit under [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes);
-  - the sentient time saved or added, and the [Fair Compensation](../z_subcore_definitions/labor_and_economic_floor.md#defc13-fair-compensation) wage rate applied; and
+  - the sentient time saved or added, and the [Fair Compensation](../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) wage rate applied; and
   - the beneficiary count, and the resulting share of the verified gain.
 - **Constitutional bounds enforced:** every published schedule must:
   - **Size of the fee:**
@@ -349,7 +349,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

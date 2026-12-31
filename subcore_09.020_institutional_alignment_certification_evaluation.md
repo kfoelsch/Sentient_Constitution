@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Subcore 9-B** — **institutional alignment certification**, covering how an [Institution](z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution), as distinct from any System it runs, is classified, evaluated, reviewed, decided, recorded, kept current, and reopened. That spans this file (**§1–§6**), [Subcore 9-D Institutional Alignment Certification — Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) (**§3–§4**), and [Subcore 9-F Institutional Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) (**§3–§6**). Subcore 9-B is the institutional counterpart of [Subcore 8-B System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), and **its sections carry the same numbers**: §N of Subcores 9-B, 9-D, and 9-F answers §N of Subcores 8-B, 8-D, and 8-F, as the table below shows. [CS-8.320](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) (*System alignment certification illustrations*) holds the worked illustrations for Systems and, in its [§12 Illustrative Institution Walkthroughs](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs), three Institution walkthroughs. This file does not repeat them.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Subcore 9-B** — **institutional alignment certification**, covering how an [Institution](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution), as distinct from any System it runs, is classified, evaluated, reviewed, decided, recorded, kept current, and reopened. That spans this file (**§1–§6**), [Subcore 9-D Institutional Alignment Certification — Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) (**§3–§4**), and [Subcore 9-F Institutional Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) (**§3–§6**). Subcore 9-B is the institutional counterpart of [Subcore 8-B System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), and **its sections carry the same numbers**: §N of Subcores 9-B, 9-D, and 9-F answers §N of Subcores 8-B, 8-D, and 8-F, as the table below shows. [CS-8.320](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) (*System alignment certification illustrations*) holds the worked illustrations for Systems and, in its [§12 Illustrative Institution Walkthroughs](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs), three Institution walkthroughs. This file does not repeat them.
 >
 > | File (Institution) | § | Answers (System) | What the Institution section covers |
 > |---|---|---|---|
@@ -47,8 +47,8 @@
   - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - Read with:
-  - [Institutional Alignment Certification](z_subcore_definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) and
-  - [Institutional Certification Record](z_subcore_definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*Chapter Three (Foundational Definitions) meanings*);
+  - [Institutional Alignment Certification](z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i21-institutional-alignment-certification) and
+  - [Institutional Certification Record](z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i22-institutional-certification-record) (*Chapter Three (Foundational Definitions) meanings*);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
   - **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 - Worked examples (they add no rule): [CS-8.320 §12 Illustrative Institution Walkthroughs](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*three invented Institutions walked through this file*).
@@ -83,10 +83,10 @@ Subcore 9-B is the constitutional owner of **the evaluation of institutional ali
   - [Subcore 9-D §4](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes);
   - [Subcore 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening).
 - Read with:
-  - [Institution](z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution);
-  - [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
-  - [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter);
-  - [Business Creation](z_subcore_definitions/collective_choice_and_association.md#defp-s22-business-creation).
+  - [Institution](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution);
+  - [Institutional Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter);
+  - [System Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter);
+  - [Business Creation](z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation).
 
 </details>
 
@@ -176,9 +176,9 @@ On the System's side:
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): those affected by an institution can raise concerns in its evaluation;
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): an institution is judged by what it actually decides and holds;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): the higher the class, the more independent the review;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): those affected by an institution can raise concerns in its evaluation;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): an institution is judged by what it actually decides and holds;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): the higher the class, the more independent the review;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): certification goes only to institutions whose decisions serve the sentients they affect;
     - [Continuity](core_00.000_preamble.md#continuity): evaluation finds weaknesses before they threaten shared systems;
@@ -197,7 +197,7 @@ On the System's side:
 
 #### 2.1 Who Is Certified
 
-An Institution of Class L or higher is within this file, with the class decided under [§3.1 Institution Class](#31-institution-class). That includes an Institution that runs no System at all: it has no System Certification Record to cite, and its class comes from its own impact. An Institution's **portfolio** is the set of Systems it operates, stewards, or materially controls ([Portfolio](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i33-portfolio)).
+An Institution of Class L or higher is within this file, with the class decided under [§3.1 Institution Class](#31-institution-class). That includes an Institution that runs no System at all: it has no System Certification Record to cite, and its class comes from its own impact. An Institution's **portfolio** is the set of Systems it operates, stewards, or materially controls ([Portfolio](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i33-portfolio)).
 
 - **By class:**
   - **Class A, B, C, and L:** the process applies, scaled by class under [§3.2 Scaling by Class](#32-scaling-by-class).
@@ -260,8 +260,8 @@ Authority gates are strictly narrow, and waiting applies only to new material au
 Certification rules may never be turned into a formation barrier or incumbent protection:
 
 - **No back door:** Nothing in this file may be used, by a forum, an adopter, or an incumbent, as an authorization threshold that shuts out founders or protects incumbents. That would defeat [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
-  - [Avoidable Burden](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) applies to the cost of the process.
-  - [Classification-Scaled Governance](z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) applies to its depth.
+  - [Avoidable Burden](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) applies to the cost of the process.
+  - [Classification-Scaled Governance](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) applies to its depth.
   - The wait for new material authority applies on the same terms to every Institution of its class, and only to authority that is already material to others.
 
 The go-live gate for Systems is separate and stays with them. Under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate), a new System, or a material expansion of one, goes live only through its own certification, whatever the Institution's status.
@@ -272,7 +272,7 @@ The go-live gate for Systems is separate and stays with them. Under [Subcore 8-D
 
 A first Institutional Certification Record is due within a window the adopting document sets for the Institution's class.
 
-- **A new Institution:** The window runs from the day it first has a material impact on others, as [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) judges it, and its first certification is provisional.
+- **A new Institution:** The window runs from the day it first has a material impact on others, as [Domain-Specific Materiality](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) judges it, and its first certification is provisional.
 - **A Class P Institution reclassified on notice:** The window runs from the day it gives notice under [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority). It runs as for a new Institution, never from an Adoption Transition window that has already ended.
 - **One already operating:** The window is the Adoption Transition window under [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*), consistent with the default in [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due).
 - **A missed window:** An Institution that lets the window run out without a first pass, and is not excused below, has a defect to log and correct, and the missed window opens that pass:
@@ -334,7 +334,7 @@ The factors in full are in [Subcore 9-A — §3 Institution Class Factors](subco
 The institution class scales the depth of evidence, the independence of the review, the default certification interval, and the disclosure on the Institutional Certification Record, in the way [Subcore 8-B §3.2 How system class scales every evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation) does. The certification intervals are in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*); the adopting document may set shorter intervals and sets the number of clean provisional recertifications.
 
 - **Class A, B, and C:** all eight items in [§4 Whole-Institution Certification Evaluation](#4-whole-institution-certification-evaluation), with evidence and independence in proportion to the class.
-- **Class L:** the same eight items, simplified, with simpler records and a longer default certification interval where [Classification-Scaled Governance](z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) allows.
+- **Class L:** the same eight items, simplified, with simpler records and a longer default certification interval where [Classification-Scaled Governance](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) allows.
 
   The core of a Class L pass is the Institutional Charter against practice, the Role Map, the formation check statement, and the currency of the cited System certifications. No item may be omitted, and an item with nothing to find is stated in a line.
 - **Class P:** voluntary, as [§2.1 Who Is Certified](#21-who-is-certified) states.

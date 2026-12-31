@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seventeen Assemblies](core_17.000_assemblies.md#chapter-seventeen-assemblies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-B**, which follows Subcore 17-A. It was added on 2026-12-27.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seventeen Assemblies](core_17.000_assemblies.md#chapter-seventeen-assemblies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-B**, which follows Subcore 17-A. It was added on 2026-12-27.
 >
 > **Upstream:** [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) (*Adopts the budget*); [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
 > **Read with:** [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office), for the figures, the debt ceiling, and the order in which money is paid; [Public Stewardship Office §6.3 Recession Test](z_subcore_offices/subcore_07.planning_stewardship.md#63-recession-test), for the tests that set the marks on the economic gauges.
@@ -182,7 +182,7 @@ The groups are assigned in the open:
 
 - **Shown in the budget:** each budget shows the group of every line, with the reason for each line called an essential or steady work. A line with no reason given is adjustable.
 - **Judged by what it does:** a line is sorted by what would happen if it waited, never by its name or by who receives it.
-- **Checked:** [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) checks the sorting once in every [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and publishes each line it finds in the wrong group. The assembly moves the line or answers in public.
+- **Checked:** [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) checks the sorting once in every [funding cycle](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle), and publishes each line it finds in the wrong group. The assembly moves the line or answers in public.
 
 <a id="5-the-economic-gauges"></a>
 ### 5. The Economic Gauges
@@ -204,8 +204,8 @@ The groups are assigned in the open:
 
 Each gauge is one continuous measure of how far an economy is from its normal state:
 
-- **National:** the [National Economic Gauge](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) covers the whole adopter, whether or not the adopter calls itself a nation.
-- **Regional:** a [Regional Economic Gauge](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) covers one region, compared with that region's own normal state. Every adopter with regions keeps one for each.
+- **National:** the [National Economic Gauge](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) covers the whole adopter, whether or not the adopter calls itself a nation.
+- **Regional:** a [Regional Economic Gauge](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) covers one region, compared with that region's own normal state. Every adopter with regions keeps one for each.
 
 The same three marks give every gauge its scale:
 
@@ -265,7 +265,7 @@ A Regional Economic Gauge shows whether a region is above or below its own norma
 
 Adjustable spending follows the gauges unless the assembly decides otherwise for a named line:
 
-- **By open vote:** the assembly decides by a published vote that gives its reasons, the cost, and an end date no later than the close of the [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle).
+- **By open vote:** the assembly decides by a published vote that gives its reasons, the cost, and an end date no later than the close of the [funding cycle](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle).
 - **Never the essentials:** no vote under this subsection moves an essential into another group.
 
 <a id="6-how-spending-moves"></a>
@@ -396,7 +396,7 @@ The formula is applied on these terms:
 
 - **Smooth change:**
   - **No sudden loss:** the weight fades by degrees as a gap closes or an ecosystem recovers, so that a region is not punished for doing well.
-  - **Judged over time:** amounts are compared over each [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), not each year. Extra work sent to a region in a slump under section 6 is shown separately.
+  - **Judged over time:** amounts are compared over each [funding cycle](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle), not each year. Extra work sent to a region in a slump under section 6 is shown separately.
 - **Where it goes:**
   - **To the reason it was given:** money given because of an economic gap is spent on closing it, and reaches the lower-earning half. Money given for the environment is spent on protection and repair. The region shows the results of both.
   - **Added, not swapped:** a region does not cut its own spending on the same purpose because this money arrives.

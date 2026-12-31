@@ -22,91 +22,91 @@
     },
     {
       "query": "Flourishing",
-      "file": "z_subcore_definitions/apex_flourishing_aim.md",
+      "file": "z_subcore_definitions/subcore_03.apex_flourishing_aim.md",
       "anchor": "#flourishing-constitutional",
       "title": "Flourishing",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/apex_flourishing_aim.md#flourishing-constitutional"
+      "href": "../../z_subcore_definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional"
     },
     {
       "query": "Continuity",
-      "file": "z_subcore_definitions/apex_continuity_aim.md",
+      "file": "z_subcore_definitions/subcore_03.apex_continuity_aim.md",
       "anchor": "#continuity-aim-constitutional",
       "title": "Continuity",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/apex_continuity_aim.md#continuity-aim-constitutional"
+      "href": "../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional"
     },
     {
       "query": "Participation",
-      "file": "z_subcore_definitions/apex_participation_leg.md",
+      "file": "z_subcore_definitions/subcore_03.apex_participation_leg.md",
       "anchor": "#participation-constitutional",
       "title": "Participation",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/apex_participation_leg.md#participation-constitutional"
+      "href": "../../z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional"
     },
     {
       "query": "Oversight",
-      "file": "z_subcore_definitions/apex_oversight_leg.md",
+      "file": "z_subcore_definitions/subcore_03.apex_oversight_leg.md",
       "anchor": "#oversight-constitutional",
       "title": "Oversight",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/apex_oversight_leg.md#oversight-constitutional"
+      "href": "../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional"
     },
     {
       "query": "Accountability",
-      "file": "z_subcore_definitions/apex_accountability_leg.md",
+      "file": "z_subcore_definitions/subcore_03.apex_accountability_leg.md",
       "anchor": "#accountability",
       "title": "Accountability",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/apex_accountability_leg.md#accountability"
+      "href": "../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability"
     },
     {
       "query": "Timeliness",
-      "file": "z_subcore_definitions/apex_timeliness_leg.md",
+      "file": "z_subcore_definitions/subcore_03.apex_timeliness_leg.md",
       "anchor": "#timeliness-constitutional",
       "title": "Timeliness",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/apex_timeliness_leg.md#timeliness-constitutional"
+      "href": "../../z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional"
     },
     {
       "query": "standing",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#defa312-standing-record",
       "title": "standing",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa312-standing-record"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa312-standing-record"
     },
     {
       "query": "sentience",
-      "file": "z_subcore_definitions/sentience_and_personhood.md",
+      "file": "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
       "anchor": "#defp17-sentient",
       "title": "sentience",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/sentience_and_personhood.md#defp17-sentient"
+      "href": "../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient"
     },
     {
       "query": "certification",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#defc-s81-system-alignment-certification",
       "title": "certification",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification"
     },
     {
       "query": "Contestability",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#defa-s17-contestability",
       "title": "Contestability",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability"
     },
     {
       "query": "Auditability",
-      "file": "z_subcore_definitions/transparency_and_audit.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md",
       "anchor": "#defo11-auditability",
       "title": "Auditability",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability"
     },
     {
       "query": "independent review",
@@ -121,493 +121,493 @@
   "terms": [
     {
       "term": "Abstract Strictness",
-      "file": "z_subcore_definitions/interpretation_and_compliance.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md",
       "anchor": "#abstract-strictness",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i1-abstract-strictness"
     },
     {
       "term": "Accessibility",
-      "file": "z_subcore_definitions/community_and_fairness.md",
+      "file": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md",
       "anchor": "#accessibility-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/community_and_fairness.md#defp-i1-accessibility"
+      "href": "../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-i1-accessibility"
     },
     {
       "term": "Adjudication and Dispute Resolution",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#adjudication-and-dispute-resolution-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution"
     },
     {
       "term": "Adoption Charter",
-      "file": "z_subcore_definitions/adoption_and_transition.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md",
       "anchor": "#adoption-charter",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter"
     },
     {
       "term": "Adoption Transition",
-      "file": "z_subcore_definitions/adoption_and_transition.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md",
       "anchor": "#adoption-transition",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition"
     },
     {
       "term": "Adoption Transition Gate",
-      "file": "z_subcore_definitions/adoption_and_transition.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md",
       "anchor": "#adoption-transition-gate",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate"
     },
     {
       "term": "Adoption Transition Gate Criteria",
-      "file": "z_subcore_definitions/adoption_and_transition.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md",
       "anchor": "#adoption-transition-gate-criteria",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria"
     },
     {
       "term": "Adoption Transition Record",
-      "file": "z_subcore_definitions/adoption_and_transition.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md",
       "anchor": "#adoption-transition-record",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record"
     },
     {
       "term": "Advanced Education",
-      "file": "z_subcore_definitions/development_family_care.md",
+      "file": "z_subcore_definitions/subcore_03.participation_development_family_care.md",
       "anchor": "#advanced-education",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/development_family_care.md#defp-i13-advanced-education"
+      "href": "../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-i13-advanced-education"
     },
     {
       "term": "Adversarial, Scaled, and Exploited Conditions",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#adversarial-scaled-and-exploited-conditions",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions"
     },
     {
       "term": "Animal Cruelty",
-      "file": "z_subcore_definitions/harm_and_proportionality.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md",
       "anchor": "#animal-cruelty",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/harm_and_proportionality.md#defa11-animal-cruelty"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa11-animal-cruelty"
     },
     {
       "term": "Animal Life",
-      "file": "z_subcore_definitions/sentience_and_personhood.md",
+      "file": "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
       "anchor": "#animal-life-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/sentience_and_personhood.md#defp11-animal-life"
+      "href": "../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp11-animal-life"
     },
     {
       "term": "Anti-Capture",
-      "file": "z_subcore_definitions/capture_and_resistance.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md",
       "anchor": "#anti-capture",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/capture_and_resistance.md#defc-s101-anti-capture"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture"
     },
     {
       "term": "Anti-Constitutional Misconduct Review",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#anti-constitutional-misconduct-review",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa31-anti-constitutional-misconduct-review"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa31-anti-constitutional-misconduct-review"
     },
     {
       "term": "Anti-Displacement Floor",
-      "file": "z_subcore_definitions/labor_and_economic_floor.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md",
       "anchor": "#anti-displacement-floor-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/labor_and_economic_floor.md#defc11-anti-displacement-floor"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc11-anti-displacement-floor"
     },
     {
       "term": "Assembly",
-      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "file": "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
       "anchor": "#assembly-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp-s21-assembly"
+      "href": "../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly"
     },
     {
       "term": "Asset Remediation",
-      "file": "z_subcore_definitions/reopening_and_review.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_reopening_and_review.md",
       "anchor": "#asset-remediation",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation"
     },
     {
       "term": "Attributable Action",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#attributable-action-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s12-attributable-action"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action"
     },
     {
       "term": "Attribution Integrity",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#attribution-integrity-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s13-attribution-integrity"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity"
     },
     {
       "term": "Auditability",
-      "file": "z_subcore_definitions/transparency_and_audit.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md",
       "anchor": "#auditability",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability"
     },
     {
       "term": "Authority Stack and Internal Hierarchy",
-      "file": "z_subcore_definitions/corpus_and_authority.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md",
       "anchor": "#authority-stack",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy"
     },
     {
       "term": "Autonomous Coercion Tool",
-      "file": "z_subcore_definitions/force_and_coercion.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_force_and_coercion.md",
       "anchor": "#autonomous-coercion-tool-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/force_and_coercion.md#defa41-autonomous-coercion-tool"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa41-autonomous-coercion-tool"
     },
     {
       "term": "Autonomous Lethal System",
-      "file": "z_subcore_definitions/force_and_coercion.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_force_and_coercion.md",
       "anchor": "#autonomous-lethal-system-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/force_and_coercion.md#defa42-autonomous-lethal-system"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa42-autonomous-lethal-system"
     },
     {
       "term": "Avoidable Burden",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#avoidable-burden",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden"
     },
     {
       "term": "Best-Interest Standard",
-      "file": "z_subcore_definitions/development_family_care.md",
+      "file": "z_subcore_definitions/subcore_03.participation_development_family_care.md",
       "anchor": "#best-interest-standard-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/development_family_care.md#defp31-best-interest-standard"
+      "href": "../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard"
     },
     {
       "term": "Binding Order",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#binding-order",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order"
     },
     {
       "term": "Binding Stakeholder Choice — Decision-Resolution Requirements",
-      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "file": "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
       "anchor": "#binding-stakeholder-choice-decision-resolution-requirements",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp21-binding-stakeholder-choice--decision-resolution-requirements"
+      "href": "../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp21-binding-stakeholder-choice--decision-resolution-requirements"
     },
     {
       "term": "Bodily-Maintenance Access",
-      "file": "z_subcore_definitions/living_conditions_and_belonging.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md",
       "anchor": "#bodily-maintenance-access-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/living_conditions_and_belonging.md#defc-s71-bodily-maintenance-access"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-s71-bodily-maintenance-access"
     },
     {
       "term": "Burden-Reduction Duty",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#burden-reduction-duty-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty"
     },
     {
       "term": "Business Creation",
-      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "file": "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
       "anchor": "#business-creation-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp-s22-business-creation"
+      "href": "../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation"
     },
     {
       "term": "Capability Requirement",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#capability-requirement",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i4-capability-requirement"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i4-capability-requirement"
     },
     {
       "term": "Capacity Threshold",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#capacity-threshold",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold"
     },
     {
       "term": "Cascading Failure",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#cascading-failure",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure"
     },
     {
       "term": "Cause Finding",
-      "file": "z_subcore_definitions/reopening_and_review.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_reopening_and_review.md",
       "anchor": "#cause-finding",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/reopening_and_review.md#defc-i5-cause-finding"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i5-cause-finding"
     },
     {
       "term": "Certification Condition",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#certification-condition",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-i6-certification-condition"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i6-certification-condition"
     },
     {
       "term": "Certification Denial",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#certification-denial",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-i7-certification-denial"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i7-certification-denial"
     },
     {
       "term": "Certification Pass",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#certification-pass",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-i8-certification-pass"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i8-certification-pass"
     },
     {
       "term": "Certification Revocation",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#certification-revocation",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-i9-certification-revocation"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i9-certification-revocation"
     },
     {
       "term": "Challenge Path",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#challenge-path",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defc-i10-challenge-path"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defc-i10-challenge-path"
     },
     {
       "term": "Charter Pointer",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#charter-pointer",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-s91-charter-pointer"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer"
     },
     {
       "term": "Charter Role Map",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#charter-role-map",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-s92-charter-role-map"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map"
     },
     {
       "term": "Chartered Party",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#chartered-party",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-s93-chartered-party"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s93-chartered-party"
     },
     {
       "term": "Cited System",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#cited-system",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-i11-cited-system"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-i11-cited-system"
     },
     {
       "term": "Class Repair Window",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#class-repair-window",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s15-class-repair-window"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s15-class-repair-window"
     },
     {
       "term": "Classification-Scaled Governance",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#classification-scaled-governance",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance"
     },
     {
       "term": "Clean Recertification",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#clean-recertification",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-i12-clean-recertification"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i12-clean-recertification"
     },
     {
       "term": "Coercion and Manipulation",
-      "file": "z_subcore_definitions/agency_consent_expression.md",
+      "file": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md",
       "anchor": "#coercion-and-manipulation-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation"
+      "href": "../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation"
     },
     {
       "term": "Collective Accountability Failure",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#collective-accountability-failure",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure"
     },
     {
       "term": "Collective Harm Boundary",
-      "file": "z_subcore_definitions/harm_and_proportionality.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md",
       "anchor": "#collective-harm-boundary",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/harm_and_proportionality.md#defa12-collective-harm-boundary"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa12-collective-harm-boundary"
     },
     {
       "term": "Collective Organization",
-      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "file": "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
       "anchor": "#collective-organization-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp-s23-collective-organization"
+      "href": "../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization"
     },
     {
       "term": "Combatant / Non-Combatant Distinction",
-      "file": "z_subcore_definitions/force_and_coercion.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_force_and_coercion.md",
       "anchor": "#combatant-non-combatant-distinction-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/force_and_coercion.md#defa43-combatant--non-combatant-distinction"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa43-combatant--non-combatant-distinction"
     },
     {
       "term": "Commercial Compliance",
-      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "file": "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
       "anchor": "#commercial-compliance",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance"
+      "href": "../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance"
     },
     {
       "term": "Communication Confidence",
-      "file": "z_subcore_definitions/truth_and_publication.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md",
       "anchor": "#communication-confidence",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/truth_and_publication.md#defo29-communication-confidence"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo29-communication-confidence"
     },
     {
       "term": "Compelled Testimony",
-      "file": "z_subcore_definitions/truth_and_publication.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md",
       "anchor": "#compelled-testimony",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/truth_and_publication.md#defa-i1-compelled-testimony"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony"
     },
     {
       "term": "Competency Bar",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#competency-bar",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa32-competency-bar"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa32-competency-bar"
     },
     {
       "term": "Competency Clearance",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#competency-clearance",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa33-competency-clearance"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa33-competency-clearance"
     },
     {
       "term": "Competency Gate",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#competency-gate",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s310-competency-gate"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s310-competency-gate"
     },
     {
       "term": "Consent",
-      "file": "z_subcore_definitions/agency_consent_expression.md",
+      "file": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md",
       "anchor": "#consent-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent"
+      "href": "../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent"
     },
     {
       "term": "Consent, Sexual",
-      "file": "z_subcore_definitions/agency_consent_expression.md",
+      "file": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md",
       "anchor": "#consent-sexual",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual"
+      "href": "../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s13-consent-sexual"
     },
     {
       "term": "Consolidation Ceiling",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#consolidation-ceiling",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s51-consolidation-ceiling"
     },
     {
       "term": "Constitutional Archive",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#constitutional-archive",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa21-constitutional-archive"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive"
     },
     {
       "term": "Constitutional Charter",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#constitutional-charter",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-s94-constitutional-charter"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s94-constitutional-charter"
     },
     {
       "term": "Constitutional Collision",
-      "file": "z_subcore_definitions/interpretation_and_compliance.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md",
       "anchor": "#constitutional-collision",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/interpretation_and_compliance.md#defi-i2-constitutional-collision"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i2-constitutional-collision"
     },
     {
       "term": "Constitutional Collision Record",
-      "file": "z_subcore_definitions/interpretation_and_compliance.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md",
       "anchor": "#constitutional-collision-record",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i3-constitutional-collision-record"
     },
     {
       "term": "Constitutional Community",
-      "file": "z_subcore_definitions/community_and_fairness.md",
+      "file": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md",
       "anchor": "#constitutional-community",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/community_and_fairness.md#defp-i2-constitutional-community"
+      "href": "../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community"
     },
     {
       "term": "Constitutional Constraint",
-      "file": "z_subcore_definitions/corpus_and_authority.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md",
       "anchor": "#constitutional-constraint",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/corpus_and_authority.md#defi12-constitutional-constraint"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint"
     },
     {
       "term": "Constitutional Contract Layer",
-      "file": "z_subcore_definitions/corpus_and_authority.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md",
       "anchor": "#constitutional-contract-layer",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer"
     },
     {
       "term": "Constitutional Efficiency",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#constitutional-efficiency",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency"
     },
     {
       "term": "Constitutional Emergency and Contingency",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#constitutional-emergency-and-contingency",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency"
     },
     {
       "term": "Constitutional Library",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#constitutional-library",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa22-constitutional-library"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library"
     },
     {
       "term": "Constitutional Tetrad",
@@ -618,31 +618,31 @@
     },
     {
       "term": "Contest Seat",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#contest-seat",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s31-contest-seat"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat"
     },
     {
       "term": "Contestability",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#contestability",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability"
     },
     {
       "term": "Contested-Sentient Life",
-      "file": "z_subcore_definitions/sentience_and_personhood.md",
+      "file": "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
       "anchor": "#contested-sentient-life-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/sentience_and_personhood.md#defp12-contested-sentient-life"
+      "href": "../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life"
     },
     {
       "term": "Contingent Claim",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#contingent-claim",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defa-s61-contingent-claim"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s61-contingent-claim"
     },
     {
       "term": "Continuity",
@@ -653,290 +653,290 @@
     },
     {
       "term": "Contribution Nature",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#contribution-nature",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa34-contribution-nature"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa34-contribution-nature"
     },
     {
       "term": "Corpus",
-      "file": "z_subcore_definitions/corpus_and_authority.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md",
       "anchor": "#corpus",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/corpus_and_authority.md#defi13-corpus"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus"
     },
     {
       "term": "Correction Urgency",
-      "file": "z_subcore_definitions/timing_and_urgency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md",
       "anchor": "#correction-urgency",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/timing_and_urgency.md#defc-i13-correction-urgency"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i13-correction-urgency"
     },
     {
       "term": "Covered Body",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#covered-body",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s41-covered-body"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body"
     },
     {
       "term": "Creative Work Attribution",
-      "file": "z_subcore_definitions/labor_and_economic_floor.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md",
       "anchor": "#creative-work-attribution-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/labor_and_economic_floor.md#defc12-creative-work-attribution"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc12-creative-work-attribution"
     },
     {
       "term": "Cross-System Extraction",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#cross-system-extraction",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s31-cross-system-extraction"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s31-cross-system-extraction"
     },
     {
       "term": "Cruelty",
-      "file": "z_subcore_definitions/harm_and_proportionality.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md",
       "anchor": "#cruelty",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/harm_and_proportionality.md#defa13-cruelty"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty"
     },
     {
       "term": "Decentralization",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#decentralization",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s42-decentralization"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s42-decentralization"
     },
     {
       "term": "Dependency",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#dependency",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency"
     },
     {
       "term": "Derived Information",
-      "file": "z_subcore_definitions/privacy_and_information.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_privacy_and_information.md",
       "anchor": "#derived-information",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/privacy_and_information.md#defi-i5-derived-information"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defi-i5-derived-information"
     },
     {
       "term": "Derived Sentient",
-      "file": "z_subcore_definitions/development_family_care.md",
+      "file": "z_subcore_definitions/subcore_03.participation_development_family_care.md",
       "anchor": "#derived-sentient-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/development_family_care.md#defp-s41-derived-sentient"
+      "href": "../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-s41-derived-sentient"
     },
     {
       "term": "Developing Sentient",
-      "file": "z_subcore_definitions/development_family_care.md",
+      "file": "z_subcore_definitions/subcore_03.participation_development_family_care.md",
       "anchor": "#developing-sentient-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/development_family_care.md#defp32-developing-sentient"
+      "href": "../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp32-developing-sentient"
     },
     {
       "term": "Dignity and Equal Moral Standing",
-      "file": "z_subcore_definitions/sentience_and_personhood.md",
+      "file": "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
       "anchor": "#dignity-and-equal-moral-standing",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing"
+      "href": "../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing"
     },
     {
       "term": "Direct Case",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#direct-case",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa23-direct-case"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa23-direct-case"
     },
     {
       "term": "Distributed Understanding",
-      "file": "z_subcore_definitions/stewardship_and_trust.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md",
       "anchor": "#distributed-understanding-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/stewardship_and_trust.md#defc31-distributed-understanding"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc31-distributed-understanding"
     },
     {
       "term": "Documented Legitimacy Mechanism",
-      "file": "z_subcore_definitions/corpus_and_authority.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md",
       "anchor": "#documented-legitimacy-mechanism",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism"
     },
     {
       "term": "Domain-Specific Materiality",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#domain-specific-materiality",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality"
     },
     {
       "term": "Due Process",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#due-process-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s18-due-process"
     },
     {
       "term": "Duty to Resist",
-      "file": "z_subcore_definitions/capture_and_resistance.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md",
       "anchor": "#duty-to-resist",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/capture_and_resistance.md#defa-i2-duty-to-resist"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist"
     },
     {
       "term": "Ecological Footprint",
-      "file": "z_subcore_definitions/ecology_and_sustainability.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md",
       "anchor": "#ecological-footprint",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint"
     },
     {
       "term": "Ecological Integrity",
-      "file": "z_subcore_definitions/ecology_and_sustainability.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md",
       "anchor": "#ecological-integrity-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/ecology_and_sustainability.md#defc-s42-ecological-integrity"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s42-ecological-integrity"
     },
     {
       "term": "Ecological Recovery Capacity",
-      "file": "z_subcore_definitions/ecology_and_sustainability.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md",
       "anchor": "#ecological-recovery-capacity-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity"
     },
     {
       "term": "Educational Agency",
-      "file": "z_subcore_definitions/agency_consent_expression.md",
+      "file": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md",
       "anchor": "#educational-agency",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/agency_consent_expression.md#defp41-educational-agency"
+      "href": "../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp41-educational-agency"
     },
     {
       "term": "Elevated Communicative Life",
-      "file": "z_subcore_definitions/sentience_and_personhood.md",
+      "file": "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
       "anchor": "#elevated-communicative-life-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/sentience_and_personhood.md#defp13-elevated-communicative-life"
+      "href": "../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp13-elevated-communicative-life"
     },
     {
       "term": "Emergency and Contingency",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#emergency-and-contingency-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s52-emergency-and-contingency"
     },
     {
       "term": "Emergency Pre-Deliberation Action (Binding Collective Choice)",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#emergency-pre-deliberation-action-binding-collective-choice",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice"
     },
     {
       "term": "Enforcement Record",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#enforcement-record",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s19-enforcement-record"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s19-enforcement-record"
     },
     {
       "term": "Environmental Preconditions",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#environmental-preconditions-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions"
     },
     {
       "term": "Environmental Stress Share",
-      "file": "z_subcore_definitions/ecology_and_sustainability.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md",
       "anchor": "#environmental-stress-share",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share"
     },
     {
       "term": "Epistemic Integrity",
-      "file": "z_subcore_definitions/truth_and_publication.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md",
       "anchor": "#epistemic-integrity",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/truth_and_publication.md#defo21-epistemic-integrity"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity"
     },
     {
       "term": "Essential Record",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#essential-record",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa24-essential-record"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record"
     },
     {
       "term": "Essential-Environment Non-Commodification",
-      "file": "z_subcore_definitions/living_conditions_and_belonging.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md",
       "anchor": "#essential-environment-non-commodification-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification"
     },
     {
       "term": "Evaluation Completeness Constraint",
-      "file": "z_subcore_definitions/transparency_and_audit.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md",
       "anchor": "#evaluation-completeness-constraint",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/transparency_and_audit.md#defo12-evaluation-completeness-constraint"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo12-evaluation-completeness-constraint"
     },
     {
       "term": "Event-Contract Market",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#event-contract-market",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defa-s62-event-contract-market"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s62-event-contract-market"
     },
     {
       "term": "Evidence Preservation",
-      "file": "z_subcore_definitions/transparency_and_audit.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md",
       "anchor": "#evidence-preservation",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation"
     },
     {
       "term": "Exceptional Powers Oversight",
-      "file": "z_subcore_definitions/force_and_coercion.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_force_and_coercion.md",
       "anchor": "#exceptional-powers-oversight",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/force_and_coercion.md#defa47-exceptional-powers-oversight"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa47-exceptional-powers-oversight"
     },
     {
       "term": "Existential Risk",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#existential-risk",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk"
     },
     {
       "term": "Expression",
-      "file": "z_subcore_definitions/agency_consent_expression.md",
+      "file": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md",
       "anchor": "#expression-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/agency_consent_expression.md#defp42-expression"
+      "href": "../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp42-expression"
     },
     {
       "term": "Fair Compensation",
-      "file": "z_subcore_definitions/labor_and_economic_floor.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md",
       "anchor": "#fair-compensation-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/labor_and_economic_floor.md#defc13-fair-compensation"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation"
     },
     {
       "term": "Family and Care Relationships",
-      "file": "z_subcore_definitions/development_family_care.md",
+      "file": "z_subcore_definitions/subcore_03.participation_development_family_care.md",
       "anchor": "#family-and-care-relationships-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/development_family_care.md#defp-s42-family-and-care-relationships"
+      "href": "../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-s42-family-and-care-relationships"
     },
     {
       "term": "Feasibility",
-      "file": "z_subcore_definitions/harm_and_proportionality.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md",
       "anchor": "#feasibility",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/harm_and_proportionality.md#defa-i3-feasibility"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i3-feasibility"
     },
     {
       "term": "Flourishing (principle layer)",
@@ -947,556 +947,556 @@
     },
     {
       "term": "Force Majeure",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#force-majeure-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s110-force-majeure"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s110-force-majeure"
     },
     {
       "term": "Foreseeability",
-      "file": "z_subcore_definitions/truth_and_publication.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md",
       "anchor": "#foreseeability-diligence",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/truth_and_publication.md#defo22-foreseeability"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo22-foreseeability"
     },
     {
       "term": "Formation Check",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#formation-check",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s111-formation-check"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s111-formation-check"
     },
     {
       "term": "Forum Authority Assignment",
-      "file": "z_subcore_definitions/inter_adopter_relations.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md",
       "anchor": "#forum-authority-assignment",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s111-forum-authority-assignment"
     },
     {
       "term": "Forum Case Record",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#forum-case-record",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa25-forum-case-record"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record"
     },
     {
       "term": "Forum Family, Constitutional",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#forum-family-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa26-forum-family-constitutional"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa26-forum-family-constitutional"
     },
     {
       "term": "Forum Family, Environment",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#forum-family-environment",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa27-forum-family-environment"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa27-forum-family-environment"
     },
     {
       "term": "Forum Family, Institutional",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#forum-family-institutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa28-forum-family-institutional"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa28-forum-family-institutional"
     },
     {
       "term": "Forum Family, Integrity",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#forum-family-integrity",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa29-forum-family-integrity"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa29-forum-family-integrity"
     },
     {
       "term": "Forum Family, Sentient",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#forum-family-sentient",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa210-forum-family-sentient"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa210-forum-family-sentient"
     },
     {
       "term": "Forum Family, Technical",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#forum-family-technical",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa211-forum-family-technical"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa211-forum-family-technical"
     },
     {
       "term": "Foundational Constitutional Choice",
-      "file": "z_subcore_definitions/corpus_and_authority.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md",
       "anchor": "#foundational-constitutional-choice",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice"
     },
     {
       "term": "Foundational Education",
-      "file": "z_subcore_definitions/development_family_care.md",
+      "file": "z_subcore_definitions/subcore_03.participation_development_family_care.md",
       "anchor": "#foundational-education",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education"
+      "href": "../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-i12-foundational-education"
     },
     {
       "term": "Freedom (Bounded Agency)",
-      "file": "z_subcore_definitions/agency_consent_expression.md",
+      "file": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md",
       "anchor": "#freedom-bounded-agency",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/agency_consent_expression.md#defp-i4-freedom-bounded-agency"
+      "href": "../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-i4-freedom-bounded-agency"
     },
     {
       "term": "Freeze",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#freeze",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s112-freeze"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze"
     },
     {
       "term": "Fresh Review",
-      "file": "z_subcore_definitions/reopening_and_review.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_reopening_and_review.md",
       "anchor": "#fresh-review",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/reopening_and_review.md#defc-i15-fresh-review"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i15-fresh-review"
     },
     {
       "term": "Full Certification",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#full-certification",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-i16-full-certification"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i16-full-certification"
     },
     {
       "term": "Fullest Protective Effect",
-      "file": "z_subcore_definitions/interpretation_and_compliance.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md",
       "anchor": "#fullest-protective-effect",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect"
     },
     {
       "term": "Funding Cycle",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#funding-cycle",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle"
     },
     {
       "term": "Game of Chance",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#game-of-chance",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defa-s63-game-of-chance"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s63-game-of-chance"
     },
     {
       "term": "Gated Pathway",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#gated-pathway",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa35-gated-pathway"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa35-gated-pathway"
     },
     {
       "term": "Gatekeeper Check",
-      "file": "z_subcore_definitions/inter_adopter_relations.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md",
       "anchor": "#gatekeeper-check",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s112-gatekeeper-check"
     },
     {
       "term": "Go-Live",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#go-live",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-i18-go-live"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live"
     },
     {
       "term": "Good Faith",
-      "file": "z_subcore_definitions/truth_and_publication.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md",
       "anchor": "#good-faith",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/truth_and_publication.md#defa-i4-good-faith"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith"
     },
     {
       "term": "Governance",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#governance",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s43-governance"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance"
     },
     {
       "term": "Governance Violation",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#governance-violation",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defc-i19-governance-violation"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defc-i19-governance-violation"
     },
     {
       "term": "Graduated Capability",
-      "file": "z_subcore_definitions/development_family_care.md",
+      "file": "z_subcore_definitions/subcore_03.participation_development_family_care.md",
       "anchor": "#graduated-capability-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/development_family_care.md#defp33-graduated-capability"
+      "href": "../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability"
     },
     {
       "term": "Harassment and Bullying",
-      "file": "z_subcore_definitions/harm_and_proportionality.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md",
       "anchor": "#harassment-and-bullying",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/harm_and_proportionality.md#defa14-harassment-and-bullying"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa14-harassment-and-bullying"
     },
     {
       "term": "Hard Content",
-      "file": "z_subcore_definitions/agency_consent_expression.md",
+      "file": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md",
       "anchor": "#hard-content",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/agency_consent_expression.md#defp43-hard-content"
+      "href": "../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp43-hard-content"
     },
     {
       "term": "Harm",
-      "file": "z_subcore_definitions/harm_and_proportionality.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md",
       "anchor": "#harm",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/harm_and_proportionality.md#defa15-harm"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm"
     },
     {
       "term": "Harm Minimization (Tradeoff Selection)",
-      "file": "z_subcore_definitions/harm_and_proportionality.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md",
       "anchor": "#harm-minimization-tradeoff-selection",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection"
     },
     {
       "term": "High Scrutiny",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#high-scrutiny",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny"
     },
     {
       "term": "High-Impact and Systemic Harm Publication Constraint",
-      "file": "z_subcore_definitions/truth_and_publication.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md",
       "anchor": "#high-impact-and-systemic-harm-publication-constraint",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/truth_and_publication.md#defo23-high-impact-and-systemic-harm-publication-constraint"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo23-high-impact-and-systemic-harm-publication-constraint"
     },
     {
       "term": "Identity Data Protection",
-      "file": "z_subcore_definitions/privacy_and_information.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_privacy_and_information.md",
       "anchor": "#identity-data-protection",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/privacy_and_information.md#defc21-identity-data-protection"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection"
     },
     {
       "term": "Incentive Alignment",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#incentive-alignment",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment"
     },
     {
       "term": "Incentive Alignment — Baseline Constitutional Alignment",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#incentive-alignment-baseline-constitutional-alignment",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defi-s12-incentive-alignment--baseline-constitutional-alignment"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s12-incentive-alignment--baseline-constitutional-alignment"
     },
     {
       "term": "Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defi-s13-incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s13-incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets"
     },
     {
       "term": "Incentive Alignment — Strategic, Scaled, and Adversarial Evaluation",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#incentive-alignment-strategic-scaled-and-adversarial-evaluation",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defi-s14-incentive-alignment--strategic-scaled-and-adversarial-evaluation"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s14-incentive-alignment--strategic-scaled-and-adversarial-evaluation"
     },
     {
       "term": "Incentive Alignment, Proxy Integrity, and Contingent Settlement",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#incentive-alignment-proxy-integrity-and-contingent-settlement",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defi-s1-incentive-alignment-proxy-integrity-and-contingent-settlement"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s1-incentive-alignment-proxy-integrity-and-contingent-settlement"
     },
     {
       "term": "Independence",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#independent",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s44-independence"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s44-independence"
     },
     {
       "term": "Indigenous Continuity",
-      "file": "z_subcore_definitions/living_conditions_and_belonging.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md",
       "anchor": "#indigenous-continuity-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/living_conditions_and_belonging.md#defc-s11-indigenous-continuity"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-s11-indigenous-continuity"
     },
     {
       "term": "Influence Pathway",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#influence-pathway",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa36-influence-pathway"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa36-influence-pathway"
     },
     {
       "term": "Info-Sphere",
-      "file": "z_subcore_definitions/privacy_and_information.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_privacy_and_information.md",
       "anchor": "#info-sphere",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/privacy_and_information.md#defp-i5-info-sphere"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere"
     },
     {
       "term": "Initiating Seat",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#initiating-seat",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s32-initiating-seat"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat"
     },
     {
       "term": "Innovation Reward and Anti-Enclosure",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#innovation-reward-and-anti-enclosure",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure"
     },
     {
       "term": "Insider Advantage",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#insider-advantage",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defa-s64-insider-advantage"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s64-insider-advantage"
     },
     {
       "term": "Instantiation Consent",
-      "file": "z_subcore_definitions/development_family_care.md",
+      "file": "z_subcore_definitions/subcore_03.participation_development_family_care.md",
       "anchor": "#instantiation-consent-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/development_family_care.md#defp-s43-instantiation-consent"
+      "href": "../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent"
     },
     {
       "term": "Institution",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#institution",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution"
     },
     {
       "term": "Institution Class",
-      "file": "z_subcore_definitions/institutional_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_institutional_certification.md",
       "anchor": "#institution-class",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/institutional_certification.md#defc-i20-institution-class"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i20-institution-class"
     },
     {
       "term": "Institutional Alignment Certification",
-      "file": "z_subcore_definitions/institutional_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_institutional_certification.md",
       "anchor": "#institutional-alignment-certification",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/institutional_certification.md#defc-i21-institutional-alignment-certification"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i21-institutional-alignment-certification"
     },
     {
       "term": "Institutional Authority Standing Lock",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#institutional-authority-standing-lock",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa37-institutional-authority-standing-lock"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa37-institutional-authority-standing-lock"
     },
     {
       "term": "Institutional Certification Record",
-      "file": "z_subcore_definitions/institutional_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_institutional_certification.md",
       "anchor": "#institutional-certification-record",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/institutional_certification.md#defc-i22-institutional-certification-record"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i22-institutional-certification-record"
     },
     {
       "term": "Institutional Charter",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#institutional-charter",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter"
     },
     {
       "term": "Institutional Data Types and Handling",
-      "file": "z_subcore_definitions/institutional_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_institutional_certification.md",
       "anchor": "#institutional-data-types-and-handling",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/institutional_certification.md#defc-i23-institutional-data-types-and-handling"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i23-institutional-data-types-and-handling"
     },
     {
       "term": "Institutional Development",
-      "file": "z_subcore_definitions/stewardship_and_trust.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md",
       "anchor": "#institutional-development-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/stewardship_and_trust.md#defc32-institutional-development"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc32-institutional-development"
     },
     {
       "term": "Intake Target",
-      "file": "z_subcore_definitions/timing_and_urgency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md",
       "anchor": "#intake-target",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/timing_and_urgency.md#defc-i24-intake-target"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i24-intake-target"
     },
     {
       "term": "Integrity Trigger",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#integrity-trigger",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s45-integrity-trigger"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s45-integrity-trigger"
     },
     {
       "term": "Inter-Adopter Standard",
-      "file": "z_subcore_definitions/inter_adopter_relations.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md",
       "anchor": "#inter-adopter-standard",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s113-inter-adopter-standard"
     },
     {
       "term": "Interested Party",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#interested-party",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party"
     },
     {
       "term": "Intergenerational Responsibility",
-      "file": "z_subcore_definitions/ecology_and_sustainability.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md",
       "anchor": "#intergenerational-responsibility-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s45-intergenerational-responsibility"
     },
     {
       "term": "Interim Hold",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#interim-hold",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold"
     },
     {
       "term": "Interim Protection",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#interim-protection",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-i25-interim-protection"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-i25-interim-protection"
     },
     {
       "term": "Irreversible Deprivation Measure",
-      "file": "z_subcore_definitions/force_and_coercion.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_force_and_coercion.md",
       "anchor": "#irreversible-deprivation-measure-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa44-irreversible-deprivation-measure"
     },
     {
       "term": "Irreversible Harm",
-      "file": "z_subcore_definitions/harm_and_proportionality.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md",
       "anchor": "#irreversible-harm",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/harm_and_proportionality.md#defa16-irreversible-harm"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm"
     },
     {
       "term": "Jurisdiction",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#jurisdiction",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa212-jurisdiction"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa212-jurisdiction"
     },
     {
       "term": "Language, Culture, and Heritage",
-      "file": "z_subcore_definitions/living_conditions_and_belonging.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md",
       "anchor": "#language-culture-and-heritage-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage"
     },
     {
       "term": "Lead Forum",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#lead-forum",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defc-i26-lead-forum"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defc-i26-lead-forum"
     },
     {
       "term": "Leisure and Rest",
-      "file": "z_subcore_definitions/labor_and_economic_floor.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md",
       "anchor": "#leisure-and-rest-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/labor_and_economic_floor.md#defc14-leisure-and-rest"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc14-leisure-and-rest"
     },
     {
       "term": "Level of Trust",
-      "file": "z_subcore_definitions/inter_adopter_relations.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md",
       "anchor": "#level-of-trust",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/inter_adopter_relations.md#defc-s114-level-of-trust"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s114-level-of-trust"
     },
     {
       "term": "Lifespan Equivalent Unit (LEQU)",
-      "file": "z_subcore_definitions/sentience_and_personhood.md",
+      "file": "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
       "anchor": "#lifespan-equivalent-unit-lequ",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ"
+      "href": "../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ"
     },
     {
       "term": "Likeness and Documentary Depiction Interface",
-      "file": "z_subcore_definitions/labor_and_economic_floor.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md",
       "anchor": "#likeness-and-documentary-depiction-interface-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface"
     },
     {
       "term": "Major Influencer",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#major-influencer",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s47-major-influencer"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s47-major-influencer"
     },
     {
       "term": "Market Concentration Threshold",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#market-concentration-threshold-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold"
     },
     {
       "term": "Market Structure",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#market-structure-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defa-s53-market-structure"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s53-market-structure"
     },
     {
       "term": "Material",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#material",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s12-material"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s12-material"
     },
     {
       "term": "Material Control Line",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#material-control-line",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line"
     },
     {
       "term": "Material Degradation",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#material-degradation",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s13-material-degradation"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s13-material-degradation"
     },
     {
       "term": "Material Impact",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#material-impact",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact"
     },
     {
       "term": "Material Risk",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#material-risk",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s15-material-risk"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s15-material-risk"
     },
     {
       "term": "material stake",
@@ -1507,1032 +1507,1032 @@
     },
     {
       "term": "Materiality",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#materiality-determination",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality"
     },
     {
       "term": "Materiality Integrity Constraint",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#materiality-integrity-constraint",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint"
     },
     {
       "term": "Materiality Tier",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#materiality-tier",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defc-i27-materiality-tier"
     },
     {
       "term": "Materiality under Uncertainty",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#materiality-under-uncertainty",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty"
     },
     {
       "term": "Materially Binding Act",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#materially-binding-act",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act"
     },
     {
       "term": "Materially Binding Act Record",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#materially-binding-act-record",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s34-materially-binding-act-record"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record"
     },
     {
       "term": "Meaningful Agency",
-      "file": "z_subcore_definitions/agency_consent_expression.md",
+      "file": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md",
       "anchor": "#meaningful-agency",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/agency_consent_expression.md#defp-s14-meaningful-agency"
+      "href": "../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency"
     },
     {
       "term": "Merits Determination",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#merits-determination",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s114-merits-determination"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s114-merits-determination"
     },
     {
       "term": "Minority",
-      "file": "z_subcore_definitions/community_and_fairness.md",
+      "file": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md",
       "anchor": "#minority",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/community_and_fairness.md#defp-i7-minority"
+      "href": "../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-i7-minority"
     },
     {
       "term": "Misaligned Reward Correction",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#misaligned-reward-correction",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defi-s15-misaligned-reward-correction"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s15-misaligned-reward-correction"
     },
     {
       "term": "Misalignment Detection",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#misalignment-detection",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defi-s16-misalignment-detection"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s16-misalignment-detection"
     },
     {
       "term": "Movement and Relocation",
-      "file": "z_subcore_definitions/living_conditions_and_belonging.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md",
       "anchor": "#movement-and-relocation-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s51-movement-and-relocation"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s51-movement-and-relocation"
     },
     {
       "term": "National Economic Gauge",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#national-economic-gauge",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge"
     },
     {
       "term": "Natural Systems Standing",
-      "file": "z_subcore_definitions/sentience_and_personhood.md",
+      "file": "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
       "anchor": "#natural-systems-standing",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing"
+      "href": "../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i8-natural-systems-standing"
     },
     {
       "term": "Necessity",
-      "file": "z_subcore_definitions/harm_and_proportionality.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md",
       "anchor": "#necessity",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity"
     },
     {
       "term": "Negligence",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#negligence",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s115-negligence"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s115-negligence"
     },
     {
       "term": "New Material Authority",
-      "file": "z_subcore_definitions/reopening_and_review.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_reopening_and_review.md",
       "anchor": "#new-material-authority",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/reopening_and_review.md#defc-i28-new-material-authority"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i28-new-material-authority"
     },
     {
       "term": "No-Bypass",
-      "file": "z_subcore_definitions/interpretation_and_compliance.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md",
       "anchor": "#no-bypass",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/interpretation_and_compliance.md#defi-i10-no-bypass"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i10-no-bypass"
     },
     {
       "term": "Non-Compliance",
-      "file": "z_subcore_definitions/interpretation_and_compliance.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md",
       "anchor": "#non-compliance",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/interpretation_and_compliance.md#defi-i11-non-compliance"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i11-non-compliance"
     },
     {
       "term": "Non-Compliance Finding Profile",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#non-compliance-finding-profile",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa213-non-compliance-finding-profile"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa213-non-compliance-finding-profile"
     },
     {
       "term": "Non-Imposition (Cooperative Interaction)",
-      "file": "z_subcore_definitions/agency_consent_expression.md",
+      "file": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md",
       "anchor": "#non-imposition-cooperative-interaction",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction"
+      "href": "../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction"
     },
     {
       "term": "Non-Separation",
-      "file": "z_subcore_definitions/development_family_care.md",
+      "file": "z_subcore_definitions/subcore_03.participation_development_family_care.md",
       "anchor": "#non-separation-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/development_family_care.md#defp-s44-non-separation"
+      "href": "../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-s44-non-separation"
     },
     {
       "term": "Non-Statelessness",
-      "file": "z_subcore_definitions/living_conditions_and_belonging.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md",
       "anchor": "#non-statelessness-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness"
     },
     {
       "term": "Notification Urgency",
-      "file": "z_subcore_definitions/timing_and_urgency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md",
       "anchor": "#notification-urgency",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/timing_and_urgency.md#defc-i29-notification-urgency"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i29-notification-urgency"
     },
     {
       "term": "Obstruction",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#obstruction",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s116-obstruction"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction"
     },
     {
       "term": "Occupancy Continuity",
-      "file": "z_subcore_definitions/living_conditions_and_belonging.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md",
       "anchor": "#occupancy-continuity-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/living_conditions_and_belonging.md#defc-s72-occupancy-continuity"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-s72-occupancy-continuity"
     },
     {
       "term": "One-System Evaluation",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#one-system-evaluation",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-i30-one-system-evaluation"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i30-one-system-evaluation"
     },
     {
       "term": "One-Way Statistics Rule",
-      "file": "z_subcore_definitions/transparency_and_audit.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md",
       "anchor": "#one-way-statistics-rule",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule"
     },
     {
       "term": "Open Systems, Data, and Auditing",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#open-systems-data-and-auditing",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defi-s17-open-systems-data-and-auditing"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s17-open-systems-data-and-auditing"
     },
     {
       "term": "Openness Aspiration",
-      "file": "z_subcore_definitions/stewardship_and_trust.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md",
       "anchor": "#openness-aspiration-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/stewardship_and_trust.md#defc33-openness-aspiration"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc33-openness-aspiration"
     },
     {
       "term": "Operating Party",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#operating-party",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i7-operating-party"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party"
     },
     {
       "term": "Operator",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#operator",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-i31-operator"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-i31-operator"
     },
     {
       "term": "Ordinary Participation",
-      "file": "z_subcore_definitions/community_and_fairness.md",
+      "file": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md",
       "anchor": "#ordinary-participation",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/community_and_fairness.md#defp-i10-ordinary-participation"
+      "href": "../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-i10-ordinary-participation"
     },
     {
       "term": "Parent-System Relationship",
-      "file": "z_subcore_definitions/development_family_care.md",
+      "file": "z_subcore_definitions/subcore_03.participation_development_family_care.md",
       "anchor": "#parent-system-relationship-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/development_family_care.md#defp-s45-parent-system-relationship"
+      "href": "../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-s45-parent-system-relationship"
     },
     {
       "term": "Participant Standing",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#participant-standing-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa38-participant-standing"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa38-participant-standing"
     },
     {
       "term": "Personhood",
-      "file": "z_subcore_definitions/sentience_and_personhood.md",
+      "file": "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
       "anchor": "#personhood",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/sentience_and_personhood.md#defp-i11-personhood"
+      "href": "../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i11-personhood"
     },
     {
       "term": "Pilot",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#pilot",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-i32-pilot"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i32-pilot"
     },
     {
       "term": "Political Party",
-      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "file": "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
       "anchor": "#political-party",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party"
+      "href": "../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s28-political-party"
     },
     {
       "term": "Portfolio",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#portfolio",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i33-portfolio"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i33-portfolio"
     },
     {
       "term": "Press and Journalistic Activity",
-      "file": "z_subcore_definitions/privacy_and_information.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_privacy_and_information.md",
       "anchor": "#press-and-journalistic-activity-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity"
     },
     {
       "term": "Primary Role",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#primary-role",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role"
     },
     {
       "term": "Primary-Stakes Routing",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#primary-stakes-routing",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa214-primary-stakes-routing"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa214-primary-stakes-routing"
     },
     {
       "term": "Prior Art",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#prior-art",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defi-i12-prior-art"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i12-prior-art"
     },
     {
       "term": "Privacy (Informational)",
-      "file": "z_subcore_definitions/privacy_and_information.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_privacy_and_information.md",
       "anchor": "#privacy-informational",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/privacy_and_information.md#defc22-privacy-informational"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational"
     },
     {
       "term": "Privately Supplied",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#privately-supplied",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i49-privately-supplied"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i49-privately-supplied"
     },
     {
       "term": "Procedural Fairness",
-      "file": "z_subcore_definitions/community_and_fairness.md",
+      "file": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md",
       "anchor": "#procedural-fairness-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness"
+      "href": "../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness"
     },
     {
       "term": "Process",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#process",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-s97-process"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s97-process"
     },
     {
       "term": "Productive Capacity",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#productive-capacity-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity"
     },
     {
       "term": "Promptly",
-      "file": "z_subcore_definitions/timing_and_urgency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md",
       "anchor": "#promptly",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/timing_and_urgency.md#defc-i34-promptly"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i34-promptly"
     },
     {
       "term": "Proportionality",
-      "file": "z_subcore_definitions/harm_and_proportionality.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md",
       "anchor": "#proportionality",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality"
     },
     {
       "term": "Proportionate Cross-System Support",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#proportionate-cross-system-support-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support"
     },
     {
       "term": "Proposal Publication Integrity",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#proposal-publication-integrity-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity"
     },
     {
       "term": "Protected Characteristic Proxying and Unequal Impact",
-      "file": "z_subcore_definitions/community_and_fairness.md",
+      "file": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md",
       "anchor": "#protected-characteristic-proxying-and-unequal-impact",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact"
+      "href": "../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact"
     },
     {
       "term": "Protected Characteristics",
-      "file": "z_subcore_definitions/community_and_fairness.md",
+      "file": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md",
       "anchor": "#protected-characteristics-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics"
+      "href": "../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics"
     },
     {
       "term": "Protected Data and Internal-State Publication Constraint",
-      "file": "z_subcore_definitions/truth_and_publication.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md",
       "anchor": "#protected-data-and-internal-state-publication-constraint",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/truth_and_publication.md#defo24-protected-data-and-internal-state-publication-constraint"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo24-protected-data-and-internal-state-publication-constraint"
     },
     {
       "term": "Protected Internal-State Boundary",
-      "file": "z_subcore_definitions/privacy_and_information.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_privacy_and_information.md",
       "anchor": "#protected-internal-state-boundary-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/privacy_and_information.md#defc23-protected-internal-state-boundary"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc23-protected-internal-state-boundary"
     },
     {
       "term": "Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention",
-      "file": "z_subcore_definitions/community_and_fairness.md",
+      "file": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md",
       "anchor": "#protected-intimate-signal-gating-and-article-vii-e-status-circumvention",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention"
+      "href": "../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention"
     },
     {
       "term": "Protected Reporting (Whistleblowing)",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#protected-reporting-whistleblowing",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing"
     },
     {
       "term": "Protected Reporting Retaliation and Access Interference",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#protected-reporting-retaliation-and-access-interference",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference"
     },
     {
       "term": "Provisional Certification",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#provisional-certification",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-i35-provisional-certification"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i35-provisional-certification"
     },
     {
       "term": "Proxy Divergence",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#proxy-divergence",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence"
     },
     {
       "term": "Psychological Harm",
-      "file": "z_subcore_definitions/harm_and_proportionality.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md",
       "anchor": "#psychological-harm",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/harm_and_proportionality.md#defa17-psychological-harm"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa17-psychological-harm"
     },
     {
       "term": "Public and Shared Spaces",
-      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "file": "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
       "anchor": "#public-and-shared-spaces",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces"
+      "href": "../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces"
     },
     {
       "term": "Public Draw",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#public-draw",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s311-public-draw"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s311-public-draw"
     },
     {
       "term": "Public Figure",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#public-figure",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s49-public-figure"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s49-public-figure"
     },
     {
       "term": "Public Oversight Baseline Disclosure",
-      "file": "z_subcore_definitions/transparency_and_audit.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md",
       "anchor": "#public-oversight-baseline-disclosure",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure"
     },
     {
       "term": "Publication Truthfulness and Recklessness Floor",
-      "file": "z_subcore_definitions/truth_and_publication.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md",
       "anchor": "#publication-truthfulness-and-recklessness-floor",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor"
     },
     {
       "term": "Publicly Supplied",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#publicly-supplied",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i48-publicly-supplied"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i48-publicly-supplied"
     },
     {
       "term": "Reasonably Foreseeable",
-      "file": "z_subcore_definitions/truth_and_publication.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md",
       "anchor": "#reasonably-foreseeable",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/truth_and_publication.md#defo26-reasonably-foreseeable"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo26-reasonably-foreseeable"
     },
     {
       "term": "Recertification",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#recertification",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-i36-recertification"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i36-recertification"
     },
     {
       "term": "Recognized Sentient",
-      "file": "z_subcore_definitions/living_conditions_and_belonging.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md",
       "anchor": "#recognized-sentient",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient"
     },
     {
       "term": "Record Custodian",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#record-custodian",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s36-record-custodian"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s36-record-custodian"
     },
     {
       "term": "Record Integrity",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#record-integrity-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s118-record-integrity"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity"
     },
     {
       "term": "Record Seat",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#record-seat",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s37-record-seat"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat"
     },
     {
       "term": "Record-Opening Authority",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#record-opening-authority",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s38-record-opening-authority"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s38-record-opening-authority"
     },
     {
       "term": "Redress and Remediation",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#redress-and-remediation-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation"
     },
     {
       "term": "Refuge from Non-Compliance",
-      "file": "z_subcore_definitions/living_conditions_and_belonging.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md",
       "anchor": "#refuge-from-non-compliance-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance"
     },
     {
       "term": "Regional Economic Gauge",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#regional-economic-gauge",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge"
     },
     {
       "term": "Reliance Limits",
-      "file": "z_subcore_definitions/reopening_and_review.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_reopening_and_review.md",
       "anchor": "#reliance-limits",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/reopening_and_review.md#defc-i37-reliance-limits"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i37-reliance-limits"
     },
     {
       "term": "Remediation Readiness",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#remediation-readiness",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s120-remediation-readiness"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s120-remediation-readiness"
     },
     {
       "term": "Remedy System",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#remedy-system-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s121-remedy-system"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s121-remedy-system"
     },
     {
       "term": "Reopened Review",
-      "file": "z_subcore_definitions/reopening_and_review.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_reopening_and_review.md",
       "anchor": "#reopened-review",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/reopening_and_review.md#defc-i38-reopened-review"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i38-reopened-review"
     },
     {
       "term": "Reopening Trigger",
-      "file": "z_subcore_definitions/reopening_and_review.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_reopening_and_review.md",
       "anchor": "#reopening-trigger",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/reopening_and_review.md#defc-i39-reopening-trigger"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i39-reopening-trigger"
     },
     {
       "term": "Reproductive Autonomy",
-      "file": "z_subcore_definitions/development_family_care.md",
+      "file": "z_subcore_definitions/subcore_03.participation_development_family_care.md",
       "anchor": "#reproductive-autonomy-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/development_family_care.md#defp-s46-reproductive-autonomy"
+      "href": "../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-s46-reproductive-autonomy"
     },
     {
       "term": "Residual Risk / Misalignment",
-      "file": "z_subcore_definitions/materiality_and_scrutiny.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md",
       "anchor": "#residual-risk--misalignment",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/materiality_and_scrutiny.md#defc-i40-residual-risk--misalignment"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defc-i40-residual-risk--misalignment"
     },
     {
       "term": "Restorative Justice",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#restorative-justice",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s122-restorative-justice"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice"
     },
     {
       "term": "Restraint Record",
-      "file": "z_subcore_definitions/adoption_and_transition.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md",
       "anchor": "#restraint-record",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/adoption_and_transition.md#defc-i45-restraint-record"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record"
     },
     {
       "term": "Reversibility",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#reversibility-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility"
     },
     {
       "term": "Review and Correction Duty",
-      "file": "z_subcore_definitions/stewardship_and_trust.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md",
       "anchor": "#review-and-correction-duty-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/stewardship_and_trust.md#defc34-review-and-correction-duty"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty"
     },
     {
       "term": "Review Case",
-      "file": "z_subcore_definitions/forums_and_routing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_forums_and_routing.md",
       "anchor": "#review-case",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/forums_and_routing.md#defa215-review-case"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case"
     },
     {
       "term": "Risk",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#risk",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk"
     },
     {
       "term": "Risk Disclosure",
-      "file": "z_subcore_definitions/transparency_and_audit.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md",
       "anchor": "#risk-disclosure",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/transparency_and_audit.md#defo16-risk-disclosure"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo16-risk-disclosure"
     },
     {
       "term": "Risk Evaluation",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#risk-evaluation",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s66-risk-evaluation"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s66-risk-evaluation"
     },
     {
       "term": "Safe Conditions",
-      "file": "z_subcore_definitions/labor_and_economic_floor.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md",
       "anchor": "#safe-conditions-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/labor_and_economic_floor.md#defc16-safe-conditions"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc16-safe-conditions"
     },
     {
       "term": "Safety (Constitutional Constraint)",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#safety-constraint",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint"
     },
     {
       "term": "Security-Sensitive Disclosure Balance",
-      "file": "z_subcore_definitions/truth_and_publication.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md",
       "anchor": "#security-sensitive-disclosure-balance",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/truth_and_publication.md#defo27-security-sensitive-disclosure-balance"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo27-security-sensitive-disclosure-balance"
     },
     {
       "term": "Self-Determination",
-      "file": "z_subcore_definitions/agency_consent_expression.md",
+      "file": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md",
       "anchor": "#self-determination-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/agency_consent_expression.md#defp44-self-determination"
+      "href": "../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination"
     },
     {
       "term": "Self-Healing",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#self-healing-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s68-self-healing"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s68-self-healing"
     },
     {
       "term": "Sentience Non-Exclusion",
-      "file": "z_subcore_definitions/sentience_and_personhood.md",
+      "file": "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
       "anchor": "#sentience-non-exclusion",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion"
+      "href": "../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion"
     },
     {
       "term": "Sentience Status Adjudication",
-      "file": "z_subcore_definitions/sentience_and_personhood.md",
+      "file": "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
       "anchor": "#sentience-status-adjudication-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication"
+      "href": "../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication"
     },
     {
       "term": "Sentience-Status Adjudication Record",
-      "file": "z_subcore_definitions/sentience_and_personhood.md",
+      "file": "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
       "anchor": "#sentience-status-adjudication-record-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/sentience_and_personhood.md#defp16-sentience-status-adjudication-record"
+      "href": "../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp16-sentience-status-adjudication-record"
     },
     {
       "term": "Sentient",
-      "file": "z_subcore_definitions/sentience_and_personhood.md",
+      "file": "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
       "anchor": "#sentient",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/sentience_and_personhood.md#defp17-sentient"
+      "href": "../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient"
     },
     {
       "term": "Settlement Source",
-      "file": "z_subcore_definitions/markets_incentives_innovation.md",
+      "file": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md",
       "anchor": "#settlement-source",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/markets_incentives_innovation.md#defa-s65-settlement-source"
+      "href": "../../z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s65-settlement-source"
     },
     {
       "term": "Shared-System Capacity",
-      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md",
       "anchor": "#shared-system-capacity-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s25-shared-system-capacity"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s25-shared-system-capacity"
     },
     {
       "term": "Short-Horizon Governance Failure",
-      "file": "z_subcore_definitions/stewardship_and_trust.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md",
       "anchor": "#short-horizon-governance-defect",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/stewardship_and_trust.md#defc35-short-horizon-governance-failure"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc35-short-horizon-governance-failure"
     },
     {
       "term": "Single Catastrophic Incident",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#single-catastrophic-incident",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa39-single-catastrophic-incident"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa39-single-catastrophic-incident"
     },
     {
       "term": "Sortition",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#sortition",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s312-sortition"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s312-sortition"
     },
     {
       "term": "Stakeholder",
-      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "file": "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
       "anchor": "#stakeholder",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp-s61-stakeholder"
+      "href": "../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder"
     },
     {
       "term": "Stakeholder Emergency and Contingency",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#stakeholder-emergency-and-contingency",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency"
     },
     {
       "term": "Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)",
-      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "file": "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
       "anchor": "#stakeholder-representation-and-weight-limits-binding-stakeholder-choice",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice"
+      "href": "../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice"
     },
     {
       "term": "Stakeholder Rights-Collision Record (Binding Stakeholder Choice)",
-      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "file": "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
       "anchor": "#stakeholder-rights-collision-record-binding-stakeholder-choice",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice"
+      "href": "../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice"
     },
     {
       "term": "Stakeholder Weight",
-      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "file": "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
       "anchor": "#stakeholder-weight",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight"
+      "href": "../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight"
     },
     {
       "term": "Standardization",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#standardization",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s410-standardization"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s410-standardization"
     },
     {
       "term": "Standing Effect",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#standing-effect-chapter-six",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa310-standing-effect"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa310-standing-effect"
     },
     {
       "term": "Standing Lock",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#standing-lock",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa311-standing-lock"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa311-standing-lock"
     },
     {
       "term": "Standing Record",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#standing-record-chapter-six",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa312-standing-record"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa312-standing-record"
     },
     {
       "term": "Stewardship",
-      "file": "z_subcore_definitions/stewardship_and_trust.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md",
       "anchor": "#stewardship-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/stewardship_and_trust.md#defc36-stewardship"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship"
     },
     {
       "term": "Stewardship Failure",
-      "file": "z_subcore_definitions/stewardship_and_trust.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md",
       "anchor": "#stewardship-defect",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/stewardship_and_trust.md#defc37-stewardship-failure"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure"
     },
     {
       "term": "Strategic Stewardship Obligation",
-      "file": "z_subcore_definitions/stewardship_and_trust.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md",
       "anchor": "#strategic-stewardship-obligation-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation"
     },
     {
       "term": "Substantive Fairness",
-      "file": "z_subcore_definitions/community_and_fairness.md",
+      "file": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md",
       "anchor": "#substantive-fairness-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness"
+      "href": "../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness"
     },
     {
       "term": "Substrate Class",
-      "file": "z_subcore_definitions/sentience_and_personhood.md",
+      "file": "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
       "anchor": "#substrate-agnostic",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/sentience_and_personhood.md#defp18-substrate-class"
+      "href": "../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp18-substrate-class"
     },
     {
       "term": "Subversion",
-      "file": "z_subcore_definitions/capture_and_resistance.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md",
       "anchor": "#subversion",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/capture_and_resistance.md#defa-i8-subversion"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defa-i8-subversion"
     },
     {
       "term": "Surveillance Boundary",
-      "file": "z_subcore_definitions/privacy_and_information.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_privacy_and_information.md",
       "anchor": "#surveillance-boundary",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/privacy_and_information.md#defc24-surveillance-boundary"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary"
     },
     {
       "term": "Sustainability",
-      "file": "z_subcore_definitions/ecology_and_sustainability.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md",
       "anchor": "#sustainability",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/ecology_and_sustainability.md#defc-s46-sustainability"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s46-sustainability"
     },
     {
       "term": "Sustained High-Gravity Pattern",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#sustained-high-gravity-pattern",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa313-sustained-high-gravity-pattern"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa313-sustained-high-gravity-pattern"
     },
     {
       "term": "System",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#system-definition",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-s98-system"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s98-system"
     },
     {
       "term": "System Alignment Certification",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#system-alignment-certification-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification"
     },
     {
       "term": "System Boundaries",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#system-boundaries",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-s99-system-boundaries"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s99-system-boundaries"
     },
     {
       "term": "System Boundary Integrity",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#system-boundary-integrity",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s910-system-boundary-integrity"
     },
     {
       "term": "System Capture",
-      "file": "z_subcore_definitions/capture_and_resistance.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md",
       "anchor": "#system-capture",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture"
     },
     {
       "term": "System Certification Record",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#system-certification-record-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-s82-system-certification-record"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s82-system-certification-record"
     },
     {
       "term": "System Charter",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#system-charter",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter"
     },
     {
       "term": "System Classification Record",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#system-classification-record-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-s83-system-classification-record"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record"
     },
     {
       "term": "System Creation",
-      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "file": "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
       "anchor": "#system-creation-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp-s25-system-creation"
+      "href": "../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation"
     },
     {
       "term": "System Data Types Record",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#system-data-types-record-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record"
     },
     {
       "term": "Systemic",
-      "file": "z_subcore_definitions/capture_and_resistance.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md",
       "anchor": "#systemic",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/capture_and_resistance.md#defc-s103-systemic"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic"
     },
     {
       "term": "Systemic Lock-In",
-      "file": "z_subcore_definitions/systems_institutions_charters.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md",
       "anchor": "#systemic-lock-in",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in"
     },
     {
       "term": "Systemic Materiality",
-      "file": "z_subcore_definitions/capture_and_resistance.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md",
       "anchor": "#systemic-materiality",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality"
     },
     {
       "term": "Temporary Continuity Authority",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#temporary-continuity-authority",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority"
     },
     {
       "term": "Tier Window",
-      "file": "z_subcore_definitions/timing_and_urgency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md",
       "anchor": "#tier-window",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/timing_and_urgency.md#defc-i41-tier-window"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i41-tier-window"
     },
     {
       "term": "Timely Resolution",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#timely-resolution-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s123-timely-resolution"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution"
     },
     {
       "term": "Training-Data Use",
-      "file": "z_subcore_definitions/labor_and_economic_floor.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md",
       "anchor": "#training-data-use-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/labor_and_economic_floor.md#defc17-training-data-use"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc17-training-data-use"
     },
     {
       "term": "Transparency",
-      "file": "z_subcore_definitions/transparency_and_audit.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md",
       "anchor": "#transparency",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency"
     },
     {
       "term": "Trust",
-      "file": "z_subcore_definitions/stewardship_and_trust.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md",
       "anchor": "#trust",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/stewardship_and_trust.md#defc41-trust"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust"
     },
     {
       "term": "Trust Degradation and Misleading Reliance",
-      "file": "z_subcore_definitions/stewardship_and_trust.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md",
       "anchor": "#trust-degradation-and-misleading-reliance",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance"
     },
     {
       "term": "Trustworthiness",
-      "file": "z_subcore_definitions/stewardship_and_trust.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md",
       "anchor": "#trustworthiness",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/stewardship_and_trust.md#defc43-trustworthiness"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness"
     },
     {
       "term": "Truth (Constitutional Constraint)",
-      "file": "z_subcore_definitions/truth_and_publication.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_truth_and_publication.md",
       "anchor": "#truth-constitutional-constraint",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/truth_and_publication.md#defo28-truth-constitutional-constraint"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint"
     },
     {
       "term": "Two Constitutional Aims",
@@ -2543,115 +2543,115 @@
     },
     {
       "term": "Under Challenge",
-      "file": "z_subcore_definitions/accountability_and_redress.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#under-challenge",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/accountability_and_redress.md#defa-s124-under-challenge"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s124-under-challenge"
     },
     {
       "term": "Unified Incident",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#unified-incident",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa314-unified-incident"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa314-unified-incident"
     },
     {
       "term": "Unified Incident Record",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#unified-incident-record",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa315-unified-incident-record"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa315-unified-incident-record"
     },
     {
       "term": "Urgent Protection",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#urgent-protection",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-i42-urgent-protection"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-i42-urgent-protection"
     },
     {
       "term": "Use of Force",
-      "file": "z_subcore_definitions/force_and_coercion.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_force_and_coercion.md",
       "anchor": "#use-of-force-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/force_and_coercion.md#defa45-use-of-force"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force"
     },
     {
       "term": "Verifiability",
-      "file": "z_subcore_definitions/transparency_and_audit.md",
+      "file": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md",
       "anchor": "#verifiability",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/transparency_and_audit.md#defo18-verifiability"
+      "href": "../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo18-verifiability"
     },
     {
       "term": "Verified Inputs for Standing",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#verified-inputs-for-standing",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa316-verified-inputs-for-standing"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa316-verified-inputs-for-standing"
     },
     {
       "term": "Verify-or-Authorize Seat",
-      "file": "z_subcore_definitions/governance_architecture.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_governance_architecture.md",
       "anchor": "#verify-or-authorize-seat",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat"
     },
     {
       "term": "Violation Nature",
-      "file": "z_subcore_definitions/standing.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_standing.md",
       "anchor": "#violation-nature-chapter-six",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/standing.md#defa317-violation-nature"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_standing.md#defa317-violation-nature"
     },
     {
       "term": "Volitional Integrity",
-      "file": "z_subcore_definitions/agency_consent_expression.md",
+      "file": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md",
       "anchor": "#volitional-integrity",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/agency_consent_expression.md#defp45-volitional-integrity"
+      "href": "../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp45-volitional-integrity"
     },
     {
       "term": "Voluntary Discontinuation",
-      "file": "z_subcore_definitions/system_certification.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_system_certification.md",
       "anchor": "#voluntary-discontinuation-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/system_certification.md#defc-i43-voluntary-discontinuation"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i43-voluntary-discontinuation"
     },
     {
       "term": "Warrant",
-      "file": "z_subcore_definitions/privacy_and_information.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_privacy_and_information.md",
       "anchor": "#warrant",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/privacy_and_information.md#defo-i9-warrant"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defo-i9-warrant"
     },
     {
       "term": "Weapons of Mass Harm",
-      "file": "z_subcore_definitions/force_and_coercion.md",
+      "file": "z_subcore_definitions/subcore_03.accountability_force_and_coercion.md",
       "anchor": "#weapons-of-mass-harm-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/force_and_coercion.md#defa46-weapons-of-mass-harm"
+      "href": "../../z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa46-weapons-of-mass-harm"
     },
     {
       "term": "Wellbeing",
-      "file": "z_subcore_definitions/safety_resilience_emergency.md",
+      "file": "z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md",
       "anchor": "#wellbeing",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s69-wellbeing"
+      "href": "../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing"
     },
     {
       "term": "Worker Union",
-      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "file": "z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md",
       "anchor": "#worker-union",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union"
+      "href": "../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s27-worker-union"
     },
     {
       "term": "Youth Seat",
-      "file": "z_subcore_definitions/development_family_care.md",
+      "file": "z_subcore_definitions/subcore_03.participation_development_family_care.md",
       "anchor": "#youth-seat-constitutional",
       "plain_terms": null,
-      "href": "../../z_subcore_definitions/development_family_care.md#defp34-youth-seat"
+      "href": "../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat"
     }
   ]
 }

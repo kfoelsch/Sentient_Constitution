@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-G**. It was added on 2026-12-12.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-G**. It was added on 2026-12-12.
 >
 > **Upstream:** [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover); [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
 > **Read with:** [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (*Scaling*).
@@ -58,7 +58,7 @@ Subcore 19-G is the constitutional owner of the **handover line**, the **standin
 - whether an institution is dissolved or a consequence is ordered against it, which belongs to the forum that hears that matter; and
 - the powers of an emergency panel, which [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) sets.
 
-**Funding cycle:** every clock in this file counted in funding cycles uses the one-year [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) of [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover).
+**Funding cycle:** every clock in this file counted in funding cycles uses the one-year [funding cycle](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) of [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover).
 
 <a id="2-why-public-function-handover-exists"></a>
 ### 2. Why Public Function Handover Exists
@@ -80,9 +80,9 @@ This Constitution gives many institutions windows to act and says that a missed 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): a function keeps running when the institution that holds it cannot;
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
+    - [Timeliness](z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness): a function keeps running when the institution that holds it cannot;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because public functions survive the failure of the institutions that hold them;
 - Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
@@ -159,7 +159,7 @@ Every public institution this subcore covers publishes its capacity figures, cap
 A handover starts automatically, by rule, where the institution:
 
 - **Misses a window:** a window under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) passes without the work done;
-- **Is over capacity:** it passes its published [capacity threshold](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and neither its own reserve nor staff lent under [§4.2 Backup Office Help First](#42-backup-office-help-first) can restore its capacity in time;
+- **Is over capacity:** it passes its published [capacity threshold](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and neither its own reserve nor staff lent under [§4.2 Backup Office Help First](#42-backup-office-help-first) can restore its capacity in time;
 - **Cannot act fairly:** recusal, conflict, or credibly alleged capture leaves no one in the institution who may act on the matter; or
 - **Stops:** it is dissolved, suspended, or loses its adopter, through withdrawal or exit from a federation, before its work is done.
 

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Tax Office**. It was added on 2026-12-06.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Tax Office**. It was added on 2026-12-06.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Tax Office*); [Chapter Seventeen §3 What Assemblies Decide](../core_17.000_assemblies.md#3-what-assemblies-decide) (*Sets tax policy*, *Adopts the budget*).
 > **Read with:** [Subcore 17-A Taxation](../subcore_17.010_taxation.md#subcore-17-a-taxation), [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office), [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), and [Chapter Two §15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
@@ -62,7 +62,7 @@ Public Tax Office is the constitutional owner of **revenue administration**, **f
 
 - *Tax authority and payment priority:*
   - only an assembly sets a tax, and the office applies the rules the same way for everyone, with no pay by results; and
-  - payments that keep sentients at the survival floor, essential treatment, [foundational education](../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education), the protected funding floors, and the emergency capacity reserves are paid before other spending;
+  - payments that keep sentients at the survival floor, essential treatment, [foundational education](../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-i12-foundational-education), the protected funding floors, and the emergency capacity reserves are paid before other spending;
 - *Debt ceiling, standby brake, and audit:*
   - public debt stays below a ceiling of twenty-five percent of trend output, or a lower one the adopter sets, so that room to borrow is kept for a crisis;
   - the office warns well before debt reaches the ceiling. The moment debt passes it, taxes the assembly enacted in advance switch on step by step until the assembly replaces them with measures of its own. Those taxes fall only on those most able to pay and never below the survival floor; and
@@ -110,9 +110,9 @@ The ceiling is not set where debt becomes dangerous. It is set far below that po
 
 - Preamble:
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad):
-    - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): an assembly that lets debt pass the ceiling sees taxes it chose in advance switch on, in public;
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): revenue and debt are forecast and certified by an office with no stake in the result;
-    - [Timeliness](../z_subcore_definitions/apex_timeliness_leg.md#timeliness): the brake switches on as soon as debt passes the ceiling, after a warning well before that, not after a crisis has begun;
+    - [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): an assembly that lets debt pass the ceiling sees taxes it chose in advance switch on, in public;
+    - [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): revenue and debt are forecast and certified by an office with no stake in the result;
+    - [Timeliness](../z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness): the brake switches on as soon as debt passes the ceiling, after a warning well before that, not after a crisis has begun;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity), because the polity keeps room to borrow in a crisis, and [Flourishing](../core_00.000_preamble.md#flourishing), because protected commitments are paid and no one below the survival floor pays more;
 - Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
@@ -211,7 +211,7 @@ The office certifies these:
 
 - **Debt and output:** at the close of each fiscal year, the certified figures of §7.2 (*How debt is measured*): public debt, trend output, and the cyclically adjusted balance.
 - **Spending against the range:** at the close of each fiscal year, total public spending against trend output, counted as [Subcore 17-B §3 The Spending Range](../subcore_17.020_public_spending.md#3-the-spending-range) says.
-- **The economic gauges:** each quarter, the reading and the setting of the [National Economic Gauge](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) and of each [Regional Economic Gauge](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge), under [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges).
+- **The economic gauges:** each quarter, the reading and the setting of the [National Economic Gauge](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) and of each [Regional Economic Gauge](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge), under [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges).
 
 **Verification:** every certified figure that carries a consequence under this file is verified by the Public Audit Office under [Public Audit Office §4 What It Verifies](subcore_07.oversight_audit.md#4-what-it-verifies) before the consequence follows. For the economic gauges, [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges) says what happens when a figure cannot be verified. Any other figure the Public Audit Office cannot verify is read as [Public Audit Office §6 Figures It Cannot Verify](subcore_07.oversight_audit.md#6-figures-it-cannot-verify) provides: debt that cannot be verified is not treated as below the ceiling.
 
@@ -233,7 +233,7 @@ The office certifies these:
 The office pays revenue into the governing authority's accounts under the enacted budget. Where revenue falls short of what the budget commits, it pays in this order:
 
 1. **Survival and essential treatment:** payments that keep sentients at the [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor, and payments for the essential treatment that [Article III-B](../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*) guarantees. <!-- structure-density: keep -->
-2. **Protected floors and foundational education:** payments that keep [foundational education](../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education) under [Article IV-B](../core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) open and free to every learner. This line also covers the protected funding floors of Independent Offices and Forums, the scheduled contributions and refills of their reserves under [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding), and the funding of forums.
+2. **Protected floors and foundational education:** payments that keep [foundational education](../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-i12-foundational-education) under [Article IV-B](../core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) open and free to every learner. This line also covers the protected funding floors of Independent Offices and Forums, the scheduled contributions and refills of their reserves under [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding), and the funding of forums.
 3. **Emergency capacity:** these three commitments:
    - the surge funding that [Subcore 7-A §6 Emergency Capacity and Surge](../subcore_07.010_independent_body_requirements.md#6-emergency-capacity-and-surge) calls for once an Independent Office's or Forum's reserve is at its minimum;
    - the reserves of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*); and
@@ -386,7 +386,7 @@ The fiscal brake of §7 (*The Debt Ceiling and the Fiscal Brake*) pauses in a de
 <a id="81-brake-strength"></a>
 #### 8.1 Brake Strength
 
-The **brake strength** is the part of each switched-on step that is collected. It follows the setting of the [National Economic Gauge](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) under [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges), and never a regional one:
+The **brake strength** is the part of each switched-on step that is collected. It follows the setting of the [National Economic Gauge](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) under [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges), and never a regional one:
 
 - **Off in a recession:** at or below the recession mark, the brake is paused. No step switches on and nothing is collected under one. The recession mark comes from the **recession test** of [Public Stewardship Office §6.3 Recession Test](subcore_07.planning_stewardship.md#63-recession-test), which looks at how the median sentient is faring, not at output alone.
 - **Full at normal:** at or above the normal mark, every step that is needed is collected in full.
@@ -502,7 +502,7 @@ The office watches at least these processes:
 <a id="112-capacity"></a>
 #### 11.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="113-security-incidents"></a>
 #### 11.3 Security Incidents

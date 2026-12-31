@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification). It has the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-G**. Until 2026-12-24 its text was in Subcore 8-A as §7
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification). It has the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-G**. Until 2026-12-24 its text was in Subcore 8-A as §7
 >
 > **Upstream:** [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), which decides the system class.
 > **Downstream:** [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class), which tests these duties; [CS-8.305 §8 Duties at a Glance for Each System Class](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class).
@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 8-G is the constitutional owner of **the duties each system class carries**. It states what an [Operating Party](z_subcore_definitions/materiality_and_scrutiny.md#defo-i7-operating-party) must do for a system of **Class A**, **Class B**, **Class C**, **Class L**, or **Class P**, and how strict each duty is.
+Subcore 8-G is the constitutional owner of **the duties each system class carries**. It states what an [Operating Party](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) must do for a system of **Class A**, **Class B**, **Class C**, **Class L**, or **Class P**, and how strict each duty is.
 
 ---
 
@@ -111,7 +111,7 @@ Each duty has its own section below. The sections govern, and this summary is on
 
 These rules apply to every section:
 
-- **How strictness is set:** duties scale under [Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+- **How strictness is set:** duties scale under [Materiality](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 - **Operating terms:** the terms in **CJS-3.105** (*Operational cluster library (oDef)*) through **CJS-3.135** (*Integrative cross-leg operations (oDef.22–oDef.23)*) apply as strictly as the core duty of the system's class.
 - **Class P:** a Class P system follows these duties mainly as internal guidance, for as long as it stays Class P.
 - **One system class at a time:** [CS-8.305 §8 Duties at a Glance for Each System Class](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class) lists the same duties, one system class at a time.
@@ -147,7 +147,7 @@ These rules apply to every section:
 
 - Upstream: [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 - Read with:
-  - [Market Concentration Threshold](z_subcore_definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold);
+  - [Market Concentration Threshold](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold);
   - [Chapter Two §11.4 Resource and Dependency Concentration (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (2.010 §11.4);
   - **CJS-3.125 §11.1** (*Market concentration threshold-setting discipline (adopter-tunable)*); and
   - [CS-19.305](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
@@ -199,7 +199,7 @@ These rules apply to every section:
 
 *In plain terms: watch how much power gathers in one system, and act before no one can do without it.*
 
-**Concentration monitoring** is the ongoing tracking of how much control, dependency, interface gatekeeping, or allocation influence a system concentrates over time, measured against published trigger thresholds so mitigation and reclassification happen before single-point dependency or domination locks in. It applies [Market Concentration Threshold](z_subcore_definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) and [Chapter Two §11.4 Resource and Dependency Concentration (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) inside system classification. Operators must maintain concentration monitoring tied to system-class-scaled obligations:
+**Concentration monitoring** is the ongoing tracking of how much control, dependency, interface gatekeeping, or allocation influence a system concentrates over time, measured against published trigger thresholds so mitigation and reclassification happen before single-point dependency or domination locks in. It applies [Market Concentration Threshold](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) and [Chapter Two §11.4 Resource and Dependency Concentration (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) inside system classification. Operators must maintain concentration monitoring tied to system-class-scaled obligations:
 
 | System class | What it requires |
 |--------------|------------------|
@@ -276,7 +276,7 @@ As a general floor (not a system-class eligibility test), participants must be a
 - Read with:
   - [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires);
   - [Public Audit Office §4.2 Automatic Audit Information](z_subcore_offices/subcore_07.oversight_audit.md#42-automatic-audit-information); and
-  - [System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification).
+  - [System Alignment Certification](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification).
 
 </details>
 
@@ -369,7 +369,7 @@ Continuous monitoring has these limits:
 
 *In plain terms: a forum-supervised process verifies the whole system, again and again.*
 
-[System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC) is the forum-supervised process that verifies whether a system is truly aligned with this Constitution. Its evaluation under [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) tests whether each duty is met in practice. Each interval below is the longest allowed between full certifications, and a first certification is provisional and runs on a shorter one.
+[System Alignment Certification](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) (SAC) is the forum-supervised process that verifies whether a system is truly aligned with this Constitution. Its evaluation under [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) tests whether each duty is met in practice. Each interval below is the longest allowed between full certifications, and a first certification is provisional and runs on a shorter one.
 
 | System class | What it requires |
 |--------------|------------------|
@@ -437,7 +437,7 @@ Two other texts complete this duty:
 
 - Upstream: [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 - Read with:
-  - [Cascading Failure](z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [Cascading Failure](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
   - [Subcore 8-A §3.3 Survival Timeframes](subcore_08.010_system_classification.md#33-survival-timeframes); and
   - [CS-19.305](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
 
@@ -454,7 +454,7 @@ Two other texts complete this duty:
 
 | System class | What it requires |
 |--------------|------------------|
-| **Class A** | The ways it can fail are explicitly modeled, minimized, and continuously tested. By default it fails safe or preserves survival. Uncontrolled or unbounded [Cascading Failure](z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is unacceptable. |
+| **Class A** | The ways it can fail are explicitly modeled, minimized, and continuously tested. By default it fails safe or preserves survival. Uncontrolled or unbounded [Cascading Failure](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) is unacceptable. |
 | **Class B** | The ways it can fail are explicitly modeled and disclosed. It fails safe or stays contained where possible, and it is designed to prevent uncontrolled or unbounded cascading failure and systemic disruption. |
 | **Class C** | Failures are visible, controlled, and never hidden or misrepresented. They **must not** silently spread or grow beyond those who depend on the system. |
 | **Class L** | Failures are visible and contained, and they are **prevented** from growing into broader systemic harm. |

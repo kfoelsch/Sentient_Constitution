@@ -99,8 +99,8 @@ Every process is measured this way:
 
 Dangers too severe for an average alone are handled this way:
 
-- **Irreversible or catastrophic outcomes:** where a realistic outcome of the process, and not one that is merely conceivable, is [Irreversible Harm](z_subcore_definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, the yearly LEQU at risk is not less than the LEQU that would be lost in the worst such outcome.
-- **Shared existential causal pathways:** a causal pathway to [Existential Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that meets every condition of the existential-risk route in [Subcore 8-A §5.2 Class B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) is handled apart:
+- **Irreversible or catastrophic outcomes:** where a realistic outcome of the process, and not one that is merely conceivable, is [Irreversible Harm](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, the yearly LEQU at risk is not less than the LEQU that would be lost in the worst such outcome.
+- **Shared existential causal pathways:** a causal pathway to [Existential Risk](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) that meets every condition of the existential-risk route in [Subcore 8-A §5.2 Class B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) is handled apart:
   - **Published beside the figure:** it is assessed and published beside the yearly LEQU at risk, not added into it, and it makes the system at least Class B by that route
   - **Everything else counts:** all other harm the process can do counts in full, and so does a causal pathway that fails any of those conditions
 
@@ -108,7 +108,7 @@ Dangers too severe for an average alone are handled this way:
 
 *In plain terms: many small loads on nature add up to a large one. Each process counts the part it adds, so a small source stays small and a large source cannot hide in the crowd.*
 
-[Environmental stress](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) is the combined load that many sources put on living systems, as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) describes. Greenhouse gases are one part of it. Each process counts its [Environmental Stress Share](z_subcore_definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share).
+[Environmental stress](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) is the combined load that many sources put on living systems, as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) describes. Greenhouse gases are one part of it. Each process counts its [Environmental Stress Share](z_subcore_definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share).
 
 <a id="331-finding-the-environmental-stress-share"></a>
 ##### 3.3.1 Finding the Environmental Stress Share
@@ -242,7 +242,7 @@ Control charts cannot see events that are too rare to chart. Where §3 (*Measuri
 
 A public institution's capacity figures under [Subcore 7-A §6.1 Capacity Figures and Thresholds](subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds) decide when lent staff, surge funding, and a handover start. So, whatever the monitoring class of its other processes, every public institution:
 
-- **At least Class B methods:** keeps control charts of its capacity figures under the Class B duties, with its [capacity threshold](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) and lower alert threshold marked on them;
+- **At least Class B methods:** keeps control charts of its capacity figures under the Class B duties, with its [capacity threshold](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) and lower alert threshold marked on them;
 - **Trend toward the threshold:** treats a sustained trend toward its capacity threshold as a special-cause signal, investigates it under §6 (*Reading the Measures*) before the threshold is reached, and reports it at once to the Public Backup Office; and
 - **Steadily near the threshold:** treats figures that are in control but stay near or past the threshold as in control but out of tolerance under §6 (*Reading the Measures*), so that the fix goes to staffing or funding, not to the staff who do the work.
 
@@ -307,7 +307,7 @@ The forum finds where the problem lies, whether in staffing, funding, methods, c
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2) (*Must not*).
-- Read with: [Truth (Constitutional Constraint)](z_subcore_definitions/truth_and_publication.md#defo28-truth-constitutional-constraint); [Epistemic Integrity](z_subcore_definitions/truth_and_publication.md#defo21-epistemic-integrity).
+- Read with: [Truth (Constitutional Constraint)](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint); [Epistemic Integrity](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity).
 
 </details>
 

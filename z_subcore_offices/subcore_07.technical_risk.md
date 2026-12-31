@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Risk Office**. It was added on 2026-12-04.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Risk Office**. It was added on 2026-12-04.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Risk Office*); [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk).
 > **Read with:** [Public Information Office](subcore_07.records_information.md#public-information-office), [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office), [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), [Public Policy Office](subcore_07.planning_policy.md#public-policy-office), [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office), [Public Standards Office](subcore_07.technical_standards.md#public-standards-office), [Public Root-Cause Evaluation Office](subcore_07.technical_root_cause_evaluation.md#public-root-cause-evaluation-office), [Public Health Office](subcore_07.living_health.md#public-health-office), and [Subcore 11-A §4.5 Practice Licenses and Practice Clearances](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
@@ -90,7 +90,7 @@ Without an independent watcher, the main sources of that information are those w
 Keeping risk assessment separate from official statistics protects both functions from pressure and capture:
 
 - **Different work:** the Public Information Office measures what has happened and must be trusted by everyone, whatever its numbers show. Risk work looks ahead, names the institutions that carry a risk, and leads to warnings that others may act on. Pressure on a warning would become pressure on the official statistics if one office held both.
-- **Statistics are never turned on those they describe:** under the [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of [Subcore 7-A §7.1.3 One-Way Statistics](../subcore_07.010_independent_body_requirements.md#713-one-way-statistics), data held for statistics is never used against anyone it identifies. An office that watches named institutions for risk must not hold that data. Keeping the two offices apart keeps that line firm.
+- **Statistics are never turned on those they describe:** under the [One-Way Statistics Rule](../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule) of [Subcore 7-A §7.1.3 One-Way Statistics](../subcore_07.010_independent_body_requirements.md#713-one-way-statistics), data held for statistics is never used against anyone it identifies. An office that watches named institutions for risk must not hold that data. Keeping the two offices apart keeps that line firm.
 - **Each tests the other:** the Public Information Office publishes the outcome data against which this office's past warnings are scored, and this office may question whether a statistic captures a risk. Neither can do that to itself.
 - **No single office of official truth:** one office holding both the official numbers and the official warnings would be the most valuable target for capture in the Constitution.
 
@@ -102,10 +102,10 @@ Keeping risk assessment separate from official statistics protects both function
 - Preamble:
   - [Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions): a system fails when surfacing or reducing a risk to others goes unrewarded or is penalized, and when exposing others to risk they did not accept pays;
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad):
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): risks are assessed outside the institutions that carry them;
-    - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): those named in a warning answer for the risk in public;
-    - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): sentients can see the risks they are exposed to and report risks they see;
-    - [Timeliness](../z_subcore_definitions/apex_timeliness_leg.md#timeliness): risks are seen and brought before those who can act early enough to matter;
+    - [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): risks are assessed outside the institutions that carry them;
+    - [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): those named in a warning answer for the risk in public;
+    - [Participation](../z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): sentients can see the risks they are exposed to and report risks they see;
+    - [Timeliness](../z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness): risks are seen and brought before those who can act early enough to matter;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity), because irreversible and catastrophic harm is seen early, and [Flourishing](../core_00.000_preamble.md#flourishing), because a claim of risk is tested in public before it is used to restrict anyone;
 - Chapter Two (*Values and Principles*) principles:
   - [§4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk);
@@ -146,7 +146,7 @@ The competency gate, youth seat, and terms are set for risk assessment:
   - **Fields assessed:** the fields the office watches — such as health, ecology, finance, labor, economics, food and agriculture, industry, infrastructure, and digital technology — so no single field sets the office's view of risk.
 
   The members cover these fields together, and the office adds a field to its published competency gate when it begins keeping risks in that field on the Public Risk Register.
-- **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/development_family_care.md#defp34-youth-seat), because the risks the office watches fall longest on the young. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
+- **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat), because the risks the office watches fall longest on the young. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
 - **Named parties:** operators of high-risk systems and institutions, regulated industries whose hazards appear on the Public Risk Register, and trade associations or sponsors with a material stake in a risk rating.
 - **Seats and terms:** members serve the standard term of every Independent Office or Forum, under [Subcore 19-D §8.5 Terms and Limits](../subcore_19.040_sortition_integrity.md#85-terms-and-limits). Members see most of their own forecasts resolve while they serve, and since no one can be reappointed to the same office, no one has reason to seek favor for it.
 
@@ -211,7 +211,7 @@ This section has five parts:
 
 The office watches these risks:
 
-- **Material risks to others:** risks that are material under [Domain-Specific Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and fall on sentients who did not accept them, in any field.
+- **Material risks to others:** risks that are material under [Domain-Specific Materiality](../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and fall on sentients who did not accept them, in any field.
 - **Risks across institutions:** risks that build across many institutions at once, such as [environmental stress](#45-environmental-stress), shared dependencies, concentration, and harms that spread from one system to another, which no single body's own assessment would show.
 - **Where it looks first:** public bodies, and systems and Institutions of Class C or higher, are watched as a matter of course. Others are assessed only on a credible signal, such as a protected report, a published incident, or a referral.
   - **Certification plans for risk:** risk planning is already part of certification:
@@ -219,7 +219,7 @@ The office watches these risks:
     - **Institutions:** certification checks that an Institution is ready for the risks of its authority, under [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) and [Subcore 9-E §3.4.1 Readiness for the Risks](../subcore_09.050_new_material_authority_system_reopening.md#341-readiness-for-the-risks).
   - **The office adds an outside view:** it watches alongside that planning and does not replace it, and sends what it finds to the certifier under [§6 Referral](#6-referral).
 - **Not watched:**
-  - risk that a sentient knowingly accepts for themselves alone, under [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) (*Risk a sentient accepts for themselves*). As that section provides, this does not cover risk accepted by a [Developing Sentient](../z_subcore_definitions/development_family_care.md#defp32-developing-sentient) or by a sentient who lacks present capacity to accept it, which the office does watch; and
+  - risk that a sentient knowingly accepts for themselves alone, under [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) (*Risk a sentient accepts for themselves*). As that section provides, this does not cover risk accepted by a [Developing Sentient](../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp32-developing-sentient) or by a sentient who lacks present capacity to accept it, which the office does watch; and
   - risk to an authority's convenience, reputation, or control, which is not a risk to sentients.
 
 <a id="42-how-it-assesses-risk"></a>
@@ -230,7 +230,7 @@ The office watches these risks:
 Each assessment follows these rules:
 
 - **Measurement and standards:**
-  - **One measure of risk** ([Subcore 10-D LEQU at risk](../subcore_10.040_standing_measurement.md#lequ-at-risk)): the office assesses each risk as [Risk](../z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk) defines it, names who would bear it and whether they accepted it, and — wherever shared standards allow — states its size in Lifespan Equivalent Units.
+  - **One measure of risk** ([Subcore 10-D LEQU at risk](../subcore_10.040_standing_measurement.md#lequ-at-risk)): the office assesses each risk as [Risk](../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) defines it, names who would bear it and whether they accepted it, and — wherever shared standards allow — states its size in Lifespan Equivalent Units.
   - **Figures for environmental stress:** for each pressure on living systems, such as greenhouse gases, water use, habitat loss, or lasting pollutants, it publishes how many Lifespan Equivalent Units each unit added can be expected to cost others:
     - **What the figure covers:** every material kind of harm, how the pressures worsen one another, how stressed the affected ecosystem already is, and the chance of crossing a tipping point, with its uncertainty stated and updated as the evidence changes
     - **Who uses it:** Operating Parties, under [Subcore 2-A §3.3 Environmental Stress](../subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)
@@ -272,7 +272,7 @@ The office makes the risk finding on which a practice license or practice cleara
 The office's information comes from three sources:
 
 - **Its own access:** it may obtain the information its duties need under [Subcore 7-A §7.2 Access to Information](../subcore_07.010_independent_body_requirements.md#72-access-to-information), from public bodies and from any institution whose risk to others it is assessing.
-- **Protected reports:** any sentient may report a risk to the office. A sentient who does is protected as [Protected Reporting (Whistleblowing)](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states, and the office withholds the reporter's identity unless the reporter agrees to its release.
+- **Protected reports:** any sentient may report a risk to the office. A sentient who does is protected as [Protected Reporting (Whistleblowing)](../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states, and the office withholds the reporter's identity unless the reporter agrees to its release.
 - **Public statistics:** it uses the Public Information Office's published statistics and may question in public whether a statistic captures a risk.
 
 <a id="45-environmental-stress"></a>
@@ -339,7 +339,7 @@ The office keeps a public **Public Risk Register** of the material risks to othe
 
 #### 5.2 Warnings and Naming
 
-The office publishes a **warning** where it finds a credible, material risk to others that is not being met. It publishes an **urgent warning** where the risk is credibly one of [Irreversible Harm](../z_subcore_definitions/harm_and_proportionality.md#defa16-irreversible-harm) or [Existential Risk](../z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk) and may arrive before ordinary review could act. Each warning:
+The office publishes a **warning** where it finds a credible, material risk to others that is not being met. It publishes an **urgent warning** where the risk is credibly one of [Irreversible Harm](../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) or [Existential Risk](../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) and may arrive before ordinary review could act. Each warning:
 
 - **States the finding:**
   - **Risk and factors:** the risk, its root causes and interdependent factors, and which examined factors the office found material versus non-material (with reasons);
@@ -552,7 +552,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

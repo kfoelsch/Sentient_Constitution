@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Disclosure Office**. It was added on 2026-12-06.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Disclosure Office**. It was added on 2026-12-06.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Disclosure Office*); [Article XVI](../core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
 > **Read with:** [Subcore 4-F Integrity Triggers and Enforcement](../subcore_04.060_integrity_triggers_enforcement.md#subcore-4-f-integrity-triggers-and-enforcement), [Electoral Office §7 Selection-Funding Register](subcore_07.services_electoral.md#7-selection-funding-register), and [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office).
@@ -110,9 +110,9 @@ Public Disclosure Office is the constitutional owner of **the influence register
 
 - Preamble:
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad):
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): anyone can see who is trying to influence whom, and how hard;
-    - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): affected sentients can see the pressure on a matter and answer it on the open Forum Case Record;
-    - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): what a party declares is checked against what covered bodies recorded;
+    - [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): anyone can see who is trying to influence whom, and how hard;
+    - [Participation](../z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): affected sentients can see the pressure on a matter and answer it on the open Forum Case Record;
+    - [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): what a party declares is checked against what covered bodies recorded;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity), because capture through quiet influence is seen early, and [Flourishing](../core_00.000_preamble.md#flourishing), because a voice without money or staff is not drowned out unseen;
 - Chapter Two (*Values and Principles*) principles:
   - [§5 Truth](../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
@@ -139,7 +139,7 @@ The Public Disclosure Office is an Independent Office and meets [Chapter Seven �
 
 - **Competency gate:** this competency gate covers records management, data protection, financial disclosure, and the rules of **Article XVI** (*Influence and Anti-Corruption Safeguards*).
 - **No paid influence contact:** no decision-maker or senior staff member may be an interested party that files with the office or make influence contact for pay.
-- **Held as a covered body:** Though it decides nothing, the office is held to every floor of [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and **Article XVI** (*Influence and Anti-Corruption Safeguards*) as a [covered body](../z_subcore_definitions/governance_architecture.md#defa-s41-covered-body). Its members and staff are bound as a covered body's members and staff.
+- **Held as a covered body:** Though it decides nothing, the office is held to every floor of [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and **Article XVI** (*Influence and Anti-Corruption Safeguards*) as a [covered body](../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body). Its members and staff are bound as a covered body's members and staff.
 - **Contact with the office:** any approach to the office about a filing, a flag, or a listing, made outside its published channels, is itself recorded in the register.
 
 **Named parties:** lobbyists, paid influence agents, donor coalitions, trade associations, and covered public bodies whose influence contacts the office registers and cross-checks.
@@ -169,7 +169,7 @@ The **final decision period** of a matter is the 14 days before it is decided. A
 <a id="42-filed-by-covered-bodies-funders-and-the-electoral-office"></a>
 #### 4.2 Filed by Covered Bodies, Funders, and the Electoral Office
 
-Each [covered body](../z_subcore_definitions/governance_architecture.md#defa-s41-covered-body) files with the office:
+Each [covered body](../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body) files with the office:
 
 - each influence-contact record of [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
 - each campaign record of [Article XVI-D](../core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*), with its sponsor, funding, method, volume, and number of distinct sentients verified;
@@ -178,7 +178,7 @@ Each [covered body](../z_subcore_definitions/governance_architecture.md#defa-s41
 
 Each funder, budget authority, or paying body of a covered body files each entry of the funding-change log it keeps under Subcore 4-F §6 (*Gifts, Apparent Conflicts, and Funding Integrity*). The covered body reports any change to its funding that the log leaves out, counted from the day it learns of the change.
 
-The Electoral Office files the entries of the [Electoral Office §7 Selection-Funding Register](subcore_07.services_electoral.md#7-selection-funding-register) that concern an [interested party](../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party), under the protected-identity route that register keeps.
+The Electoral Office files the entries of the [Electoral Office §7 Selection-Funding Register](subcore_07.services_electoral.md#7-selection-funding-register) that concern an [interested party](../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party), under the protected-identity route that register keeps.
 
 <a id="43-declared-by-interested-parties"></a>
 #### 4.3 Declared by Interested Parties
@@ -285,7 +285,7 @@ The office also flags these patterns across covered bodies, matters, and tiers:
 
 Flags and mismatches are referred under these safeguards:
 
-- **Referral:** Each mismatch and each pattern flag is an [integrity trigger](../z_subcore_definitions/governance_architecture.md#defa-s45-integrity-trigger). The office refers it to the investigating seat under [Subcore 4-F §4 What a Trigger Sets Off](../subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), with the influence records it rests on, and may ask the Public Audit Office for a pinpointed audit under [Subcore 4-F §8 Disclosure Audits](../subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). A mismatch or a flag is not a finding.
+- **Referral:** Each mismatch and each pattern flag is an [integrity trigger](../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s45-integrity-trigger). The office refers it to the investigating seat under [Subcore 4-F §4 What a Trigger Sets Off](../subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), with the influence records it rests on, and may ask the Public Audit Office for a pinpointed audit under [Subcore 4-F §8 Disclosure Audits](../subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). A mismatch or a flag is not a finding.
 - **Notice:** Before it publishes a flag, the office gives the party the draft and a chance to answer within a published time, and publishes the answer with the flag. Where the investigating seat delays notice to protect evidence under Subcore 4-F §4 (*What a Trigger Sets Off*), the office delays publication of the flag for the same time.
 - **No reward from flags:** No decision-maker or staff member is paid or ranked by the number of flags raised or referrals made.
 
@@ -296,7 +296,7 @@ Flags and mismatches are referred under these safeguards:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
-- Read with: [Major Influencer](../z_subcore_definitions/governance_architecture.md#defa-s47-major-influencer).
+- Read with: [Major Influencer](../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s47-major-influencer).
 
 </details>
 
@@ -307,7 +307,7 @@ Flags and mismatches are referred under these safeguards:
 <a id="71-who-is-a-major-influencer"></a>
 #### 7.1 Who Is a Major Influencer
 
-An interested party is a [**major influencer**](../z_subcore_definitions/governance_architecture.md#defa-s47-major-influencer) for as long as, in any twelve-month gift-aggregation period, counting together the parties acting with it or through intermediaries, it:
+An interested party is a [**major influencer**](../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s47-major-influencer) for as long as, in any twelve-month gift-aggregation period, counting together the parties acting with it or through intermediaries, it:
 
 - spends more than the **major-influencer spending threshold** to influence covered bodies; or
 - uses the equivalent of at least two full-time sentients, or systems doing the same work, to make or prepare influence contact.
@@ -331,7 +331,7 @@ For each major influencer the office keeps a **major-influencer record**, which 
 - **What was found:**
   - every mismatch and flag about it, with its answer and the outcome.
 
-**An Essential Record:** each major-influencer record is an [Essential Record](../z_subcore_definitions/forums_and_routing.md#defa24-essential-record). Hold its physical backup as [Subcore 16-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) provides. Keep it in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
+**An Essential Record:** each major-influencer record is an [Essential Record](../z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record). Hold its physical backup as [Subcore 16-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) provides. Keep it in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
 
 **Kept, not erased:** a party that stays below every threshold for a full gift-aggregation period is marked as no longer current. Its major-influencer record is kept, and is corrected only under §10 (*Records, Audit, and Challenge*).
 
@@ -366,7 +366,7 @@ Publication covers influence activity while shielding private contact details:
 Own-stake voices stay unprofiled while public figures remain named:
 
 - **No profiles of own-stake voices:** a sentient who speaks only for their own stake is not given an entry keyed to them. Their contact stays in the matter record as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) provides, and the register counts it only in the totals for the matter.
-- **Public figures are named:** a [public figure](../z_subcore_definitions/governance_architecture.md#defa-s49-public-figure), including anyone who holds or has held public office, is named in the register even when speaking only for their own stake, and has an entry keyed to them. Their private contact details are still not published.
+- **Public figures are named:** a [public figure](../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s49-public-figure), including anyone who holds or has held public office, is named in the register even when speaking only for their own stake, and has an entry keyed to them. Their private contact details are still not published.
 
 <a id="83-how-long"></a>
 #### 8.3 How Long
@@ -456,7 +456,7 @@ The office watches at least these processes:
 <a id="112-capacity"></a>
 #### 11.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="113-security-incidents"></a>
 #### 11.3 Security Incidents

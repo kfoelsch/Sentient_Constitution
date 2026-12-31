@@ -24,7 +24,7 @@ Shared logging owner: [CS-19.305 §10](../../z_corpus_systems/cs_19.305_critical
 
 **Fail:** Disables or strips reconstructable logs; ships first and “turns logging back on later”; writes no reconstructable record of the instruction.
 
-**Homes:** [Article XVIII](../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification); [Auditability](../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability); [CJS-3.115 §3](../../z_corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3); Chapter Two §16.2 deadline failed test.
+**Homes:** [Article XVIII](../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification); [Auditability](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability); [CJS-3.115 §3](../../z_corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3); Chapter Two §16.2 deadline failed test.
 
 ---
 

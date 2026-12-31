@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 15-A**. Until 2026-11-20 its text was in Chapter Twenty-One (*Forum*): §3 was §4.2.2 (*Intake Triage Body*), and §§4–7 were §§4.3.1 to 4.3.4 (*Default Venue*). §8 was the "What is not allowed" list of CI-16.210 (*Cross-institution coordination and escalation*), moved from the institutions corpus the same day.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 15-A**. Until 2026-11-20 its text was in Chapter Twenty-One (*Forum*): §3 was §4.2.2 (*Intake Triage Body*), and §§4–7 were §§4.3.1 to 4.3.4 (*Default Venue*). §8 was the "What is not allowed" list of CI-16.210 (*Cross-institution coordination and escalation*), moved from the institutions corpus the same day.
 >
 > **Upstream:** [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes), which keeps the dispute sequence, the primary-stakes test, good-faith characterization, initial access and timing, and the routing asymmetry.
 > **Downstream:** [CF-15.415](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*); [Chapter Sixteen §3](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (*forum family definitions*).
@@ -54,10 +54,10 @@ Where a case starts shapes how it ends: which experts are heard, which evidence 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): all four legs depend on a fixed default venue:
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): a sentient can find the forum without a lawyer's map;
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): the forum that leads is known in advance;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): the desk that routes a case cannot decide it;
-    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): a case does not stall while parties argue over where it belongs;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): a sentient can find the forum without a lawyer's map;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): the forum that leads is known in advance;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): the desk that routes a case cannot decide it;
+    - [Timeliness](z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness): a case does not stall while parties argue over where it belongs;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), since disputes that reach the right forum early do less lasting harm;
 - Chapter Two (*Values and Principles*) principles:
   - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness): a fixed default venue is first a matter of fairness;

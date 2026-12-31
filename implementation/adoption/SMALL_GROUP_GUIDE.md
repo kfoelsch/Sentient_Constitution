@@ -51,7 +51,7 @@ The [sizing page](MINIMUM_VIABLE_ADOPTER.md#61-profile-1--operations-guide-crew)
 
 | Section | Words | Why |
 |---|---|---|
-| [Domain-Specific Materiality](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) | 2,250 | The nine questions, with what counts and what does not |
+| [Domain-Specific Materiality](../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) | 2,250 | The nine questions, with what counts and what does not |
 | [Chapter Five §§3.3–3.4](../../core_05.000_charters.md#33-what-class-p-is) | 540 | What the smallest class ("Class P") is, and what ends it |
 | [Chapter Twenty-Three §5](../../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) | 470 | What adopting means, and what not adopting means |
 
@@ -199,7 +199,7 @@ Whoever takes the fitness screen in step 3 also reads its [instructions](../../e
 
 Leave this guide when either of these happens:
 
-- **One of the nine answers becomes "yes."** Your group is then at least [Class L](../../subcore_08.010_system_classification.md#4-finding-the-system-class), whatever its size. The Constitution calls for a published charter: a plain statement of what you do, what you do not do, who is affected, and who holds each job. Its full name is a [System Charter](../../z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) or an [Institutional Charter](../../z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter), depending on what you run.
+- **One of the nine answers becomes "yes."** Your group is then at least [Class L](../../subcore_08.010_system_classification.md#4-finding-the-system-class), whatever its size. The Constitution calls for a published charter: a plain statement of what you do, what you do not do, who is affected, and who holds each job. Its full name is a [System Charter](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) or an [Institutional Charter](../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), depending on what you run.
 - **You want to say you comply with the Constitution.** That claim also calls for a charter, even if every answer is "no" ([Chapter Five §3.4](../../core_05.000_charters.md#34-class-p-optional-charters-and-when-they-become-required)).
 
 **What to do next:**

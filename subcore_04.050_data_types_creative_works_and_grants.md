@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-E**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.10–12.15. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-E**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.10–12.15. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
 >
 > **Upstream:** [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 > **Downstream:** [CS-4.305](z_corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
@@ -59,9 +59,9 @@ Works are easy to copy and hard to take back. Without clear types, a system can 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): creators decide whether, how, and to whom a work is released;
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every commercial grant is recorded and its terms are enforceable;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): grant records can be checked;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): creators decide whether, how, and to whom a work is released;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): every commercial grant is recorded and its terms are enforceable;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): grant records can be checked;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients create freely and share in what their works earn;
     - [Continuity](core_00.000_preamble.md#continuity): works stay available and do not vanish when their holder fails;
@@ -81,7 +81,7 @@ Works are easy to copy and hard to take back. Without clear types, a system can 
 **Accessibility posture:** Restricted by default, with **creator-directed release** ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications)).
 
 **Privacy homes:**
-- [Privacy (Informational)](z_subcore_definitions/privacy_and_information.md#defc22-privacy-informational) — private and shared works, as personal information kept under the creator's control
+- [Privacy (Informational)](z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — private and shared works, as personal information kept under the creator's control
 - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) — attribution, training-data use, and compensation for a creator's work
 
 **Definition:** Content that a sentient creates, authors, or provides as its own expressive, intellectual, or practical work, where a system holds, processes, or transmits it. Examples include:
@@ -103,7 +103,7 @@ Works are easy to copy and hard to take back. Without clear types, a system can 
   - Other sentients' data or likeness **inside** a work keeps its own type and protections.
 - **Multiple types and publication:**
   - Where more than one type applies, the **most-restrictive** applicable protections govern ([Subcore 4-A §3.2 When It Is Unclear](subcore_04.010_data_types.md#32-when-it-is-unclear)).
-  - Publishing a work makes it **Type W**, not **Type O**. **Type O** is reserved for [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+  - Publishing a work makes it **Type W**, not **Type O**. **Type O** is reserved for [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 **Disclosure posture:** **Restricted by default** under the **restricted by default** band ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands)), with release set by the creator:
 - **Release and licensing:**
@@ -198,7 +198,7 @@ Systems managing **Type Y** data must **not:**
 **Definition:** A **Type Y** work that its creator has released publicly. **Type W** keeps every **Type Y** protection except the restriction on who may view the work.
 
 **Relationship to other types:**
-- **Type W** is **not** **Type O**. Public availability by creator choice does not make a work [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), and **Type O** publication duties do not attach to it.
+- **Type W** is **not** **Type O**. Public availability by creator choice does not make a work [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), and **Type O** publication duties do not attach to it.
 - The **Relationship to other types** rules for **Type Y** in [§3](#3-type-y-yours) (*Type Y: Yours*) apply unchanged, including **Type N** and **Type I** overlap, other sentients' data inside a work, and the most-restrictive rule.
 - A **Type W** work that the creator licenses to one party for commercial use becomes **Type U**, and one whose commercial rights the creator assigns becomes **Type T** ([§6](#6-type-u-use-licensed) (*Type U: Use-Licensed*); [§7](#7-type-t-transferred) (*Type T: Transferred*)). A work made public by a licensee or rights-holder under a grant stays **Type U** or **Type T** while the grant lasts.
 - Other sentients' independent works that quote, cite, review, or report on a **Type W** work are **their** works, governed by their own types and by **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*).
@@ -576,7 +576,7 @@ A grant is valid only where it meets the shared consent-integrity standard in [S
 - **Consent, access, and payment:**
   - it is **not** a default setting, and is not bundled with other terms or obtained under pressure, deadline tactics, or dependency;
   - it is **not** a condition of access to any service, platform, market, or benefit, beyond the commercial arrangement the grant itself is for; and
-  - where compensation is owed, its terms meet [Fair Compensation](z_subcore_definitions/labor_and_economic_floor.md#defc13-fair-compensation) under **Article III-C** (*Labor and Economic Floor*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*). A creator may choose to grant without payment. A system may not obtain an unpaid grant through pressure, bundling, or dependency.
+  - where compensation is owed, its terms meet [Fair Compensation](z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) under **Article III-C** (*Labor and Economic Floor*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*). A creator may choose to grant without payment. A system may not obtain an unpaid grant through pressure, bundling, or dependency.
 
 **Work agreements.** An employer or commissioning party may obtain a grant over works made in the course of a work or commission agreement only where that agreement meets the conditions above, names the kinds of works covered, and is limited to works made within the agreed duties. No grant arises by default, and works a sentient makes outside those duties stay theirs.
 

@@ -152,7 +152,7 @@
         },
         {
           "label": "Auditability",
-          "href": "z_subcore_definitions/transparency_and_audit.md#auditability"
+          "href": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#auditability"
         },
         {
           "label": "CJS-3.115",
@@ -276,11 +276,11 @@
         },
         {
           "label": "Authority Stack",
-          "href": "z_subcore_definitions/corpus_and_authority.md#authority-stack"
+          "href": "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#authority-stack"
         },
         {
           "label": "Constitutional Constraint",
-          "href": "z_subcore_definitions/corpus_and_authority.md#constitutional-constraint"
+          "href": "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#constitutional-constraint"
         }
       ],
       "conflict_rule": "Companions, internal codes, and local policy must satisfy, not narrow, core meaning. Specificity does not beat the Rights Floor.",
@@ -314,7 +314,7 @@
         },
         {
           "label": "Incentive Alignment",
-          "href": "z_subcore_definitions/markets_incentives_innovation.md#incentive-alignment"
+          "href": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment"
         }
       ],
       "conflict_rule": "Proxy reward that depends on concealment or on hollowing Safety, Truth, auditability, or contest pathways is a failed test for both kinds of steward.",
@@ -386,11 +386,11 @@
         },
         {
           "label": "Authority Stack",
-          "href": "z_subcore_definitions/corpus_and_authority.md#authority-stack"
+          "href": "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#authority-stack"
         },
         {
           "label": "Constitutional Constraint",
-          "href": "z_subcore_definitions/corpus_and_authority.md#constitutional-constraint"
+          "href": "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#constitutional-constraint"
         }
       ],
       "conflict_rule": "Companions may add logging, attribution, and capability limits. They may not swap in a softer internal code or create a substrate-specific duty stack.",
@@ -566,7 +566,7 @@
         },
         {
           "label": "Market Structure",
-          "href": "z_subcore_definitions/markets_incentives_innovation.md#market-structure-constitutional"
+          "href": "z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#market-structure-constitutional"
         }
       ],
       "conflict_rule": "Adopter-tunable does not mean adopter-optional. Thresholds that foreseeably never bind, unused enforcement, or no actual review nullify the requirements.",
@@ -594,7 +594,7 @@
         },
         {
           "label": "Proportionate Cross-System Support",
-          "href": "z_subcore_definitions/efficiency_capacity_dependency.md#proportionate-cross-system-support-constitutional"
+          "href": "z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#proportionate-cross-system-support-constitutional"
         },
         {
           "label": "CS-4.335 §4 dependent-systems map",
@@ -634,7 +634,7 @@
         },
         {
           "label": "Timely Resolution",
-          "href": "z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional"
+          "href": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional"
         }
       ],
       "conflict_rule": "Published tier windows bind. Adding process that eats the window is delay-as-denial. Throughput is not timely when harm persists.",

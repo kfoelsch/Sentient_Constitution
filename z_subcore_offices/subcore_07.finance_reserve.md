@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Reserve Office**. It was added on 2026-12-20.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Reserve Office**. It was added on 2026-12-20.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Reserve Office*); [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding).
 > **Read with:** [Public Tax Office §6 Protected Commitments Paid First](subcore_07.finance_tax.md#6-protected-commitments-paid-first) and [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office).
@@ -177,7 +177,7 @@ The reserves stay beyond the reach of whoever pays the Independent Offices and F
 
 The pool is invested for safety, not for gain:
 
-- **Published policy:** the pool is invested under a published investment policy chosen for safety first, ready access second, and kept purchasing power third. The policy is changed only by a published change that takes effect no earlier than the next [funding cycle](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle);
+- **Published policy:** the pool is invested under a published investment policy chosen for safety first, ready access second, and kept purchasing power third. The policy is changed only by a published change that takes effect no earlier than the next [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle);
 - **Ready money:** the office keeps enough of each account in ready form to pay every draw that account may face within the release window of §6 (*Releasing Funds*); and
 - **No say over others:** the pool holds no asset that gives the office a vote or other say in any enterprise.
 
@@ -215,7 +215,7 @@ The office watches whether each tier could pay for an emergency today, on these 
 
 - **Years covered:** it publishes, and keeps current, how long each emergency response reserve would last at the tier's expected response costs, beside the emergency reserve minimum of [Chapter Seventeen §8.6 Unlocking Reserve Funding](../core_17.000_assemblies.md#86-unlocking-reserve-funding);
 - **Early warning:** when a reserve is below its minimum, or is on course to fall below it, the office publishes a warning at once. It also notifies the tier's assembly, the Public Tax Office, the Public Audit Office, and the Public Risk Office;
-- **Payment tested:** it tests in each [funding cycle](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) that it can pay a draw on the day it is asked, publishes the result, and fixes what fails; and
+- **Payment tested:** it tests in each [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) that it can pay a draw on the day it is asked, publishes the result, and fixes what fails; and
 - **Money only:** it does not judge a tier's plans, stocks, or staff, so that the office holding the money never gains a lever over how the money is used.
 
 <a id="6-releasing-funds"></a>
@@ -341,7 +341,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents
