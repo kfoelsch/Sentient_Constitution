@@ -196,10 +196,13 @@ No civil month splits a civil week.
 
 **Rent, pay, and charges:**
 
-- **Rent by the workday:** rent for a home is a daily rate charged only for the standard workdays in each civil month, so it rises and falls with an hourly worker's pay:
-  - **Daily rate:** the rate is the yearly rent divided by the `192` workdays of the civil year. Rest days, holidays, and any Leap Week add no rent;
+- **Rent and home utilities by the workday:** rent for a home and its utilities (water, power, heat, connectivity, and hosting) are daily rates charged only for the standard workdays in each civil month, so they rise and fall with an hourly worker's pay:
+  - **Daily rate:** the rate is the yearly rent, or the yearly utility cost, divided by the `192` workdays of the civil year. Rest days, holidays, and any Leap Week add no charge;
   - **Same for every resident:** the count follows this calendar, not the resident's own shifts; and
-  - **Short stays:** a stay agreed for less than one civil quarter may be charged by the calendar day instead; and
+  - **Short stays:** a stay agreed for less than one civil quarter may be charged by the calendar day instead;
+- **Metered utilities:** where a utility charges for the amount used, the daily rate starts from the home's expected yearly use:
+  - **Settled each civil quarter:** the provider compares the rate with actual use. It credits any overpayment at once and spreads any shortfall, with no interest or fee, over the workdays of the next civil quarter; and
+  - **Resident's choice:** a resident may choose to pay for actual use as it is metered instead; and
 - **Other monthly pay and charges:** a wage or other charge fixed by the civil month is the same in every civil month, whatever its length or number of workdays.
 
 <a id="43-friday-saturday-and-sunday-totals"></a>
