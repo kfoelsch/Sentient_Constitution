@@ -1,6 +1,6 @@
 <!-- locale: ru -->
 <!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
-<!-- canonical-section-sha256: c9bc64633db2684ba9c60bcd78c668ce5e51971d40182ec27ea94dab1b8da4ac -->
+<!-- canonical-section-sha256: 3cff84f0776303aec70b4913636a89797ec7315cc4e6673a759fc31785aafc05 -->
 <!-- source-title: 7.5 What a Holder Has Said -->
 <!-- source-anchor: #75-what-a-holder-has-said -->
 <!-- translation-status: AI-assisted, unreviewed -->

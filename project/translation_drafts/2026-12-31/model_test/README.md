@@ -1,6 +1,6 @@
 # Lower-cost model test, 13 languages
 
-On 2026-12-31, Claude Haiku and Claude Sonnet each translated four sections of [Chapter Five](../../../../core_05.000_charters.md) (§§4.5, 5.4, 7.4, and 7.7) into the 13 languages not tested before. These sections were chosen because Haiku made serious errors in them in earlier work. A separate Sonnet pass scored both, and the [current December draft](../../2026-12-25/ch05_charters/README.md), without being told who made which. The scorecard shows [which model to use](../../TRANSLATION_QUALITY.md#which-lower-cost-model-to-use).
+On 2026-12-31, Claude Haiku and Claude Sonnet each translated four sections of [Chapter Five](../../../../core_05.000_charters.md) (§§4.5, 5.4, 7.4, and 7.7) into the 13 languages not tested before. These sections were chosen because Haiku made serious errors in them in earlier work. A separate Sonnet pass scored both, and the December 25 draft that was current then, without being told who made which. The scorecard shows [which model to use](../../TRANSLATION_QUALITY.md#which-lower-cost-model-to-use).
 
 ## Results
 
@@ -28,7 +28,7 @@ A score of 90 or more means ready for a fluent reviewer, 75 to 89 needs light re
 - **The current drafts do not follow the word list:** they were made before it existed, so some of their lower scores come from older word choices.
 - **The judge may favor its own style:** Sonnet judged a test that included Sonnet's work. The names were hidden, but that does not remove all bias.
 - **The sample is small:** four sections. Haiku passed a small test in Thai and then failed on the full chapter, so its work always needs a full check.
-- **One English sentence misled several translators:** in §7.4, "others deserve harm, or discriminatory treatment forbidden under Article VI-C" can be read two ways. Sonnet misread it in Marathi and Tamil.
+- **One English sentence misled several translators:** in §7.4, "others deserve harm, or discriminatory treatment forbidden under Article VI-C" can be read two ways. Sonnet misread it in Marathi and Tamil. The English was corrected the same day.
 
 ## Word lists
 

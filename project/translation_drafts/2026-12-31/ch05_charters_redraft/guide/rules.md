@@ -13,10 +13,16 @@ You are translating a constitution. It must say exactly what the English says, i
 6. **Translate everything else**, including headings, link labels, titles in italics and chart text. Keep `**bold**` and `*italic*` around the matching words. Use ordinary digits 0-9.
 7. **No notes** or comments in the output files.
 
+Two traps found in later testing:
+
+- **Holder:** the office-holder word is only for a seat, office, or role. A "holder" of a practice license or clearance is a license-holder.
+- **"Holding is not enough" in §7.4** means holding a belief, not holding an office. "Others deserve harm, or deserve discriminatory treatment" is one idea: both are things the statement says others deserve.
+
 ## How these drafts were made
 
 1. Each link target was replaced by a token before translating and put back by a script afterward.
 2. A script compared line counts, tokens, codes, bold marks, and key terms with the English.
 3. A separate pass compared each section with the English and fixed errors. The `review_<lang>.md` files list the fixes. Thai was drafted a second time instead, and that draft was reread by the same tool.
+4. In the 13 languages drafted last, Claude Opus 5.6 also compared the passages where any checker had found a serious error across all 13.
 
 No fluent person has reviewed any of it.

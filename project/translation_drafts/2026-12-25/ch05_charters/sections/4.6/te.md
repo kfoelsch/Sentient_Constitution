@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
-<!-- canonical-section-sha256: 9f9f064630dc4503a427d81a6435cfa7dfa4825748ae2582d03ae818e5e21b8e -->
+<!-- canonical-section-sha256: dcae8ed2cbbbb1bea64b3f86639aaed8314194ad9f96f539ad2c87375abbeeda -->
 <!-- source-title: 4.6 Fifth Limit: A Wait for New Material Authority -->
 <!-- source-anchor: #46-fifth-limit-a-wait-for-new-material-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->

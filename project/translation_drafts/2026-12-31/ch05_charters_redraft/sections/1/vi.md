@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
-<!-- canonical-section-sha256: 6978da762b89c4b70f4fd7d4db16d6691d6866d19642c41ea921e76efc0f82ee -->
+<!-- canonical-section-sha256: c7b663c03d438b335a291c9a3260bdaf5c8b025b1076b797f989fd5da6e47097 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,8 +22,8 @@
 - Chương này áp dụng các thuật ngữ Hiến chương Hệ thống, Hiến chương Tổ chức, Bản đồ Vai trò Hiến chương, Bên có Hiến chương và Bên vận hành, mà [Chương 3 Các Định nghĩa Nền tảng](core_03.000_definitions_home.md#chapter-three-foundational-definitions) định nghĩa. Chương này không định nghĩa lại chúng.
 - **Mục 6 của Chương 6** (*Việc Bố trí được Công bố, Vị trí Trống và Thay thế*) yêu cầu Bản đồ Vai trò Hiến chương mà chương này mô tả.
 - [Tiểu chương 8-B Chứng nhận Phù hợp của Hệ thống — Đánh giá](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) đọc Hiến chương Hệ thống để tìm kết luận về phạm vi và ranh giới, còn [Tiểu chương 9-B Chứng nhận Phù hợp của Tổ chức — Đánh giá](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) kiểm tra bản tuyên bố kiểm tra thành lập đối với một Tổ chức.
-- **Mục 7 của Tiểu chương 10-B** áp dụng Bản đồ Vai trò Hiến chương cho Hồ sơ Địa vị, và **Chương 21, mục 3.3** xét các tranh chấp về Hiến chương Tổ chức.
-- CI-6.205 (*Thiết kế Thể chế, Phân tách Quyền lực và Lưu giữ Thẩm quyền*) **mục 7** giữ toàn bộ mẫu trường thông tin, danh mục rà soát và thủ tục thành lập. Văn bản đó có thể nghiêm ngặt hơn nhưng không được thu hẹp chương này.
+- **Mục 7 của Tiểu chương 10-B** áp dụng Bản đồ Vai trò Hiến chương cho Hồ sơ Địa vị, và **Chương 16, mục 3.3** xét các tranh chấp về Hiến chương Tổ chức.
+- CI-6.205 (*Thiết kế Thể chế, Phân tách Quyền lực và Lưu giữ Thẩm quyền*) **mục 6** giữ toàn bộ mẫu trường thông tin, danh mục rà soát và thủ tục thành lập. Văn bản đó có thể nghiêm ngặt hơn nhưng không được thu hẹp chương này.
 
 Ba chương này tạo thành một chuỗi:
 
@@ -47,4 +47,4 @@ Chương này để lại:
 
 - các vị trí và việc phân tách nhiệm vụ cho Chương 6 (*Độc lập Chức năng và Phân tách Nhiệm vụ*);
 - các định nghĩa cho Chương 3 (*Các Định nghĩa Nền tảng*); và
-- tranh chấp về Hiến chương Tổ chức cho **Chương 21, mục 3.3**.
+- tranh chấp về Hiến chương Tổ chức cho **Chương 16, mục 3.3**.

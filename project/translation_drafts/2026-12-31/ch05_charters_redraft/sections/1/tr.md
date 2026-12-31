@@ -1,6 +1,6 @@
 <!-- locale: tr -->
 <!-- source-file-sha256: 933a76109b8a6e3f6b316017c2942cd00ff97da69ea7546470e20e4e5cac633f -->
-<!-- canonical-section-sha256: 6978da762b89c4b70f4fd7d4db16d6691d6866d19642c41ea921e76efc0f82ee -->
+<!-- canonical-section-sha256: c7b663c03d438b335a291c9a3260bdaf5c8b025b1076b797f989fd5da6e47097 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,8 +22,8 @@
 - [Bölüm 3 Temel Tanımlar](core_03.000_definitions_home.md#chapter-three-foundational-definitions) bölümünün tanımladığı Sistem Tüzüğü, Kurum Tüzüğü, Tüzük Rol Haritası, Tüzüklü Taraf ve İşleten Taraf terimlerini uygular. Onları yeniden tanımlamaz.
 - **Bölüm 6 kısım 6** (*Yayımlanmış Yerleştirme, Boşalma ve Yedekleme*), bu bölümün açıkladığı Tüzük Rol Haritası'nı gerektirir.
 - [Alt bölüm 8-B Sistem Uyum Sertifikasyonu — Değerlendirme](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) kapsam ve sınır bulguları için Sistem Tüzüğü'nü okur, [Alt bölüm 9-B Kurumsal Uyum Sertifikasyonu — Değerlendirme](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) ise bir Kurum için kuruluş denetimi beyanını sınar.
-- **Alt bölüm 10-B kısım 7** Tüzük Rol Haritası'nı Statü Kayıtlarına uygular, **Bölüm 21 kısım 3.3** ise Kurum Tüzüğü ile ilgili uyuşmazlıklara bakar.
-- CI-6.205 (*Kurumsal Tasarım, Güçler Ayrılığı ve Yetki Muhafazası*) **kısım 7** tam alan şablonunu, gözden geçirme kontrol listesini ve kuruluş usulünü içerir. Daha sıkı olabilir, ama bu bölümü daraltamaz.
+- **Alt bölüm 10-B kısım 7** Tüzük Rol Haritası'nı Statü Kayıtlarına uygular, **Bölüm 16 kısım 3.3** ise Kurum Tüzüğü ile ilgili uyuşmazlıklara bakar.
+- CI-6.205 (*Kurumsal Tasarım, Güçler Ayrılığı ve Yetki Muhafazası*) **kısım 6** tam alan şablonunu, gözden geçirme kontrol listesini ve kuruluş usulünü içerir. Daha sıkı olabilir, ama bu bölümü daraltamaz.
 
 Üç bölüm tek bir zincir olarak işler:
 
@@ -47,4 +47,4 @@ Bölüm şunları bırakır:
 
 - makamları ve görevlerin ayrılığını Bölüm 6'ya (*İşlevsel Bağımsızlık ve Görevlerin Ayrılığı*);
 - tanımları Bölüm 3'e (*Temel Tanımlar*); ve
-- bir Kurum Tüzüğü ile ilgili uyuşmazlıkları **Bölüm 21 kısım 3.3'e**.
+- bir Kurum Tüzüğü ile ilgili uyuşmazlıkları **Bölüm 16 kısım 3.3'e**.
