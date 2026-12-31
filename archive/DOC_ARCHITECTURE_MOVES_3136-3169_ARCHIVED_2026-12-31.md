@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3168
+# Archived doc_architecture move history: moves 3136–3169
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -75,3 +75,5 @@ Sections 9.1.1, 10.6, 11.4, 12, and 13.2 follow. The number of draws is no longe
 **Three thousand one hundred and sixty-eighth move (Give crews and pool draws their own section in Subcore 19-D, custodian, asked in session, 2026-12-30; reorganization, changes no rule).** Section 10 had become the longest in the file and covered two subjects. It is now Pools of Drawers and Observers: the pools, how they are filled, the membership draw, the oath and conflicts, and pay and protection. The new §11 Crews and Pool Draws opens with the draws in order, then sets out the crews, the three pool draws, the standby groups, how a crew is picked, and when the names are opened. Public Draws, The Draws at Each Sitting, and After the Draw are now §§12, 13, and 14.
 
 Links in this file and in the other files that point to the renumbered sections are repointed. Signed files change only in those links, so they keep their sign-off.
+
+**Three thousand one hundred and sixty-ninth move (Show every kind of seat in the candidate draw example, custodian, asked in session, 2026-12-30; clarification).** The example in Subcore 19-D §11.1 filled one unnamed seat. At the custodian's request, one sitting now fills a regional assembly seat, two national assembly seats, and an office seat, and the example says where the candidates for each come from. Sections 9.1.1 and 13.4 and the table in §11.1 name the same kinds of seat. No rule changes.

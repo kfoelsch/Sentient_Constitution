@@ -884,8 +884,9 @@ Incentives must favor measurable constitutional outcomes, each consistent with t
 - Reward surfacing and reducing risks to others, under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk).
 - Reward long-term outcomes, wherever they can be measured:
   - pay and other rewards follow long-term outcomes and performance, not activity, volume, or short-term targets;
-  - rewards are deferred until the outcomes are known, and may be reduced if the outcomes turn out worse; and
-  - outcomes are scored so that stating the truth always pays best.
+  - rewards are deferred until the outcomes are known and may fall if outcomes worsen. If a public pay outcome becomes impossible to establish, the settlement rule published in advance under [Public Compensation Office §6 Deferred Rewards](z_subcore_offices/subcore_07.finance_compensation.md#6-deferred-rewards) applies;
+  - scoring must favor truthful reporting. For probabilistic forecasts, reporting the forecaster's honest distribution must uniquely maximize the expected score; and
+  - for public roles, measurement alone is insufficient. Tie pay to results only where evidence shows that the individual or team can materially influence them and that the expected public benefit of the reward justifies its costs without sacrificing other duties, under [Public Compensation Office §5 Outcome Rewards](z_subcore_offices/subcore_07.finance_compensation.md#5-outcome-rewards).
 
 <a id="1912-what-incentives-must-not-do"></a>
 ##### 19.1.2 What Incentives Must Not Do

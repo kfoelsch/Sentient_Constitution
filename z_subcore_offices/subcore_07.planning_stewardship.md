@@ -160,7 +160,7 @@ These rules govern who may hold a seat on the office, for how long, and what its
 
 Under [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*Reward long-term outcomes*), members and staff may be rewarded for the accuracy of the first-outlook-horizon projections they sign, on the rules of [Public Risk Office §3.3 Limits on Power and Accuracy Incentives](subcore_07.technical_risk.md#33-limits-on-power-and-accuracy-incentives) (*Rewarded for accuracy, not volume*):
 
-- **How it is scored:** by a proper scoring rule against what happened, paid as the projections resolve. The Public Compensation Office scores the rewards and holds them until then, under [Public Compensation Office §6 Deferred Rewards](subcore_07.finance_compensation.md#6-deferred-rewards);
+- **How it is scored:** under [Public Compensation Office §5.1 Designing Outcome Rewards](subcore_07.finance_compensation.md#51-designing-outcome-rewards) against what happened, with payment once enough projections resolve under the published rule. The Public Compensation Office scores the rewards and holds them until then, under [Public Compensation Office §6 Deferred Rewards](subcore_07.finance_compensation.md#6-deferred-rewards);
 - **What it never rewards:** whether advice is welcome; and
 - **No penalty:** a low score is never a cause for removal.
 
