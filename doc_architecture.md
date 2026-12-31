@@ -1777,9 +1777,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3177:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3177_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3177_ARCHIVED_2026-12-31.md) (base commit `fa975dd19`). Entries retain their original wording.
-
-**Three thousand one hundred and seventy-eighth move (Use P for population in the seat formula, custodian, asked in session, 2026-12-30; wording only).** The steps for setting seat targets in Subcore 19-D §14.5 called the total resident population *T*. At the custodian's request, they now call it *P*. The formula is the same.
+**Historical moves 3136–3178:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3178_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3178_ARCHIVED_2026-12-31.md) (base commit `c522fe478`). Entries retain their original wording.
 
 **Three thousand one hundred and seventy-ninth move (Migrate quarterly and Leap Year breakdown bullets from Subcore 4-I §4.2 into §5.2 and §5.3, antigravity, asked in session, 2026-12-30; readability and reorganization).** Replaced the three dense breakdown bullets under the §4.2 table in `subcore_04.090_civil_calendar.md` with one plain-language sentence pointing to §5.2 and §5.3. Moved the quarterly and complete-trio explanation into §5.2 (*Permanent Alignment with Seven-Day Liturgical Cycles*) right after the §5.1 block table, and moved the `371`-day Leap Year weekly totals (`21 / 53`) into §5.3 (*Solar Alignment and the Seven-Day Leap Week*); refreshed AI indexes (`validate_ai_manifests.py --refresh`).
 
@@ -1939,5 +1937,7 @@ Section 4 says how sales, leases, and concessions are scored and sized. Section 
 - **Ratings (new §5.5):** a rating counts only through the published weight, never as a cutoff, and old results fade. A firm that loses every bid because of its rating may ask for a review.
 
 The grounds, the ban on cutoffs, and the fading of old results were set in drafting and are open to the custodian's change.
+
+**Three thousand two hundred and twenty-eighth move (List the contents of the contracting office's yearly report, custodian, asked in session, 2026-12-31; reorganization, changes no rule).** The yearly report in [Public Contracting Office §8](z_subcore_offices/subcore_07.finance_contracting.md#8-records-audit-and-challenge) was one long sentence. It is now a grouped list with the same items, in its own §8.2. Section 8 is split to hold it: §8.1 Public Trail, §8.2 Yearly Report, and §8.3 Challenge and Sharing.
 
 **Next file:** [README.md](README.md)

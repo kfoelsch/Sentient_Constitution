@@ -689,13 +689,49 @@ These apply in full:
 - *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
-For this office:
+The three parts below add what is particular to this office.
 
-- **Public trail:** under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications):
-  - **Open:** solicitations, pre-published scoring weights, anonymized bid tallies, winning contract prices, change orders, beneficial-ownership disclosures, unit-cost benchmarks, and contractor cost-and-quality ratings are **Type O** (*Open Public Oversight Baseline Disclosure Data*);
-  - **Protected:** narrow verified proprietary technical methods submitted in a bid are **Type F** (*Confidential Business and Functional Information*), without ever hiding price, ownership, hazards, or performance outcomes; and
-  - **Personal:** any personal data of individual sentients stays **Type I** (*Personal Data*).
-- **Yearly report:** total public contracting volume by materiality tier, the findings of the independent reviews, awards made without open bidding and the reasons, contracts with one bidder, contracts ended for poor performance and the reasons, late payments, average bidder competition and new-entrant win rates, cost-overrun and change-order rates, post-delivery quality and durability outcomes, vendor-concentration metrics, emergency standby activations, and integrity referrals.
+<a id="81-public-trail"></a>
+#### 8.1 Public Trail
+
+*In plain terms: almost everything about a public contract is open. Only real trade secrets and personal data are protected.*
+
+Records are typed under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications):
+
+- **Open:** solicitations, pre-published scoring weights, anonymized bid tallies, winning contract prices, change orders, beneficial-ownership disclosures, unit-cost benchmarks, and contractor cost-and-quality ratings are **Type O** (*Open Public Oversight Baseline Disclosure Data*);
+- **Protected:** narrow verified proprietary technical methods submitted in a bid are **Type F** (*Confidential Business and Functional Information*), without ever hiding price, ownership, hazards, or performance outcomes; and
+- **Personal:** any personal data of individual sentients stays **Type I** (*Personal Data*).
+
+<a id="82-yearly-report"></a>
+#### 8.2 Yearly Report
+
+*In plain terms: the yearly report shows anyone how public contracts were awarded, how open the bidding was, and how the work turned out.*
+
+The office reports on:
+
+- *How contracts were awarded:*
+  - total public contracting volume by materiality tier;
+  - the findings of the independent reviews;
+  - awards made without open bidding, and the reasons; and
+  - emergency standby activations.
+- *How open the competition was:*
+  - average bidder competition, and contracts with one bidder;
+  - new-entrant win rates; and
+  - vendor-concentration metrics.
+- *How contracts turned out:*
+  - cost-overrun and change-order rates;
+  - late payments;
+  - post-delivery quality and durability outcomes; and
+  - contracts ended for poor performance, and the reasons.
+- *What was passed on:* integrity referrals.
+
+<a id="83-challenge-and-sharing"></a>
+#### 8.3 Challenge and Sharing
+
+*In plain terms: those affected can contest a decision, and small adopters can share one ledger.*
+
+These rules add to the ones that apply in full:
+
 - **Challenge:** a bidder, buying body, or affected sentient may challenge a tailored specification, bid score, award decision, award made without open bidding, past-performance rating, or decision to end a contract for poor performance. The [Public Contracting Chamber](../core_16.000_forum_families_escalation_timeliness_support.md#public-contracting-chamber) hears all of these except a challenge to a rating or to the ending of a contract, which follow the default venue rules.
 - **Scaling:** a small adopter may also share the contractor performance ledger with other adopters, keeping each adopter's budgets and local participation intact.
 
