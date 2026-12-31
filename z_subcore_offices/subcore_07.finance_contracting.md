@@ -213,7 +213,7 @@ Each tier from Material up keeps the requirements of the tier below it and adds 
   - **Paid in stages:** money is released stage by stage, each only after independent checks confirm the work so far.
 - **Huge contracts:** every step for Large contracts applies, and past performance carries the most weight of any tier.
 
-How much past performance counts in each tier is published with the scoring weights. A bidder with no public contract score is treated as §5 (*Past-Performance Ledger and New-Entrant Fairness*) provides.
+How much past performance counts in each tier is published with the scoring weights. A bidder with no public contract score is treated as [§5.3 New-Entrant Fairness](#53-new-entrant-fairness) provides.
 
 <a id="423-declared-emergencies"></a>
 ##### 4.2.3 Declared Emergencies
@@ -240,15 +240,47 @@ A standby contract is reviewed at its own size tier when it is first bid, not wh
 
 *In plain terms: every contractor's real track record on cost overruns, deadlines, and build quality is public and follows its real owners so bad firms cannot rebrand under a shell company. At the same time, new firms are never locked out for lacking past public contracts.*
 
-The office maintains one cross-agency **Contractor Performance and Ownership Ledger**:
+The office maintains one cross-agency **Contractor Performance and Ownership Ledger**, on the terms of the four subsections below.
 
-- **Measured cost and quality history:** for every completed or active material public contract, the ledger publishes original bid price versus final cost, schedule adherence, independent durability and defect inspection results, warranty claims, and safety compliance.
-- **Beneficial ownership and anti-phoenixing:** drawing on the beneficial-ownership and controlling-entity disclosure required in every Institutional Charter under [Chapter Five §5.3 What an Institutional Charter Adds](../core_05.000_charters.md#53-what-an-institutional-charter-adds), every material bidder must keep its beneficial owners, controlling entities, and key project principals current in the ledger. Past cost and quality scores follow those beneficial owners and principals across legal entities so a poor performer cannot erase its history by dissolving and re-incorporating under a new shell name.
-- **New-entrant fairness:**
-  - **No penalty:** a new or small contractor with no prior public contract score is **never penalized** for lacking a score and competes on price, technical merit, and verified references.
-  - **Large and Huge tiers:** where past performance counts for more, verified private work or a partnership with an experienced contractor counts in place of a public score.
-  - **Smaller lots:** where feasible, large programs are split into modular smaller lots so new firms can earn a verified public track record, mirroring [Public Stewardship Office §10 Basic Research](subcore_07.planning_stewardship.md#10-basic-research) (*New teams and institutions*). The lots still count together when the program is sized under [§4.2.1 How a Purchase Is Sized](#421-how-a-purchase-is-sized).
-- **Right to respond and challenge:** before a negative performance rating enters the ledger, the contractor receives the underlying evidence and may attach a published response or challenge the rating under §8 (*Records, Audit, and Challenge*).
+<a id="51-cost-and-quality-history"></a>
+#### 5.1 Cost and Quality History
+
+*In plain terms: anyone can look up how a contractor's past public work turned out.*
+
+For every completed or active material public contract, the ledger publishes:
+
+- **Cost:** the original bid price versus the final cost;
+- **Schedule:** how well the work kept to its schedule;
+- **Quality:** independent durability and defect inspection results, and warranty claims; and
+- **Safety:** the contractor's record of compliance.
+
+<a id="52-real-owners-and-renamed-firms"></a>
+#### 5.2 Real Owners and Renamed Firms
+
+*In plain terms: a firm with a bad record cannot wipe it clean by closing and reopening under a new name.*
+
+The ledger draws on the beneficial-ownership and controlling-entity disclosure required in every Institutional Charter under [Chapter Five §5.3 What an Institutional Charter Adds](../core_05.000_charters.md#53-what-an-institutional-charter-adds):
+
+- **Kept current:** every material bidder must keep its beneficial owners, controlling entities, and key project principals current in the ledger.
+- **Scores follow the owners:** past cost and quality scores follow those beneficial owners and principals across legal entities, so a poor performer cannot erase its history by dissolving and re-incorporating under a new shell name.
+
+<a id="53-new-entrant-fairness"></a>
+#### 5.3 New-Entrant Fairness
+
+*In plain terms: a new firm can win public work without having done public work before.*
+
+New and small contractors compete on these terms:
+
+- **No penalty:** a new or small contractor with no prior public contract score is **never penalized** for lacking a score and competes on price, technical merit, and verified references.
+- **Large and Huge tiers:** where past performance counts for more, verified private work or a partnership with an experienced contractor counts in place of a public score.
+- **Smaller lots:** where feasible, large programs are split into modular smaller lots so new firms can earn a verified public track record, mirroring [Public Stewardship Office §10 Basic Research](subcore_07.planning_stewardship.md#10-basic-research) (*New teams and institutions*). The lots still count together when the program is sized under [§4.2.1 How a Purchase Is Sized](#421-how-a-purchase-is-sized).
+
+<a id="54-right-to-respond-and-challenge"></a>
+#### 5.4 Right to Respond and Challenge
+
+*In plain terms: a contractor sees the evidence before a bad rating is published, and can answer or contest it.*
+
+Before a negative performance rating enters the ledger, the contractor receives the underlying evidence and may attach a published response or challenge the rating under §8 (*Records, Audit, and Challenge*).
 
 <a id="6-performance-incentives-and-change-order-discipline"></a>
 ### 6. Performance Incentives and Change-Order Discipline
