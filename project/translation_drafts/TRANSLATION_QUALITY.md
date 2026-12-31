@@ -1,0 +1,134 @@
+# Translation quality scorecard
+
+**Baseline: 2026-12-31.** This page records which tool made each translation, how good it is, and what to do next. Update it whenever a batch is drafted, a tool changes, or a reader reviews something. For how much is translated, see the [status report](TRANSLATION_STATUS.md).
+
+## In short
+
+- **No language has one tool.** All 19 were done together, batch by batch. Quality follows the batch more than the language.
+- **The worst text is from Google Translate.** Six languages have it in the charters chapter: Russian, Telugu, Thai, Turkish, Urdu, and Vietnamese. It was carried into the December drafts, where it is labeled only "AI-assisted".
+- **The biggest problem in every language is key terms.** The word for "sentient" changes from section to section. In Hindi, Telugu, Thai, and Chinese it sometimes becomes "living thing" or "life", which would leave out AI.
+- **Nothing has been reviewed by a fluent reader.** Of the 855 published entries in the review manifest, none are reviewed and none match the current English.
+
+## Scorecard by language
+
+Grades are for the newest drafts (December 2026). **Good** means the meaning held in the samples and it read naturally. **Fair** means understandable, with errors that matter. **Poor** means parts are wrong or unreadable. **Term match** is the rough share of places where the draft used the word its own glossary calls for.
+
+| Language | December drafts | Google Translate passages | Term match | Main problem found | Fluent review |
+| --- | --- | --- | ---: | --- | --- |
+| Spanish (`es`) | Good | — | 55% | Mostly uses *sintiente*; the glossary says *senciente* | None |
+| French (`fr`) | Good | — | 62% | Alternates *être sensible* and *sentient* | None |
+| Portuguese (Brazil) (`pt`) | Good | — | 71% | Best term match. Mixes *foro* and *fórum* | None |
+| Arabic (`ar`) | Good | — | 49% | Several forms for "sentient"; reads clearly | None |
+| Tamil (`ta`) | Good | — | 69% | Uses other words for "sentient" and "Rights Floor" than the glossary | None |
+| Indonesian (`id`) | Good | — | 48% | Four different terms for "sentient" | None |
+| Persian (`fa`) | Good | — | 37% | Repeated a title twice in one sample; four terms for "sentient" | None |
+| Marathi (`mr`) | Good | — | 51% | Three main terms for "sentient" | None |
+| Bengali (`bn`) | Good | — | 30% | Uses *forum* as a loanword; the glossary says *mancha* | None |
+| Vietnamese (`vi`) | Good | Poor | 48% | "Contest seat" became "election seat"; "stay the action" became "remain" | None |
+| Turkish (`tr`) | Fair | Poor | 39% | "Reporters" (of wrongdoing) became "journalists"; "contest seat" became "competition seat" | None |
+| Urdu (`ur`) | Fair | Poor | 38% | "The route that lock states" became "locks the states"; four terms for "sentient" | None |
+| Japanese (`ja`) | Fair | — | 43% | "Sentient" often becomes plain "subject" (*shutai*), which loses the meaning | None |
+| Korean (`ko`) | Fair | — | 39% | "Sentient" sometimes becomes plain "being"; the English word "lock" left in | None |
+| Russian (`ru`) | Fair | Poor | 41% | "Sentient" often becomes plain "being"; "contest seat" became "venue of the competition" | None |
+| Chinese (Simplified) (`zh`) | Fair | — | 30% | "Forum" is usually *luntan* (as in internet forum); the glossary says *pingyisuo*. "Sentient" sometimes becomes "living subject" | None |
+| Hindi (`hi`) | Fair | See note | 49% | "Sentient" often becomes *sajiv*, "living thing", which would leave out AI | None |
+| Telugu (`te`) | Fair | Poor | 46% | "Sentient" often becomes *sajivi*, "living thing"; Google passage has broken sentences | None |
+| Thai (`th`) | Fair | Poor | 54% | "Sentient" often becomes "life"; "reporters" became "journalists" | None |
+
+Hindi §3 and Bengali §1 of the published charters chapter were also filled in with a script that calls Google Translate. Those passages were not graded separately.
+
+## Which tool made what
+
+| Batch | Tool | How sure | Quality seen in samples |
+| --- | --- | --- | --- |
+| September 13–14: Preamble, Chapters 1–4, parts of 5, 6, 9, 10 | Cursor (model not recorded) | Recorded in the commits | Good. The Preamble reads well in all 17 languages sampled |
+| September 17: large backfill of Chapters 5–13 | Not recorded | Unknown | Poor in most. "Cutting corners" was translated word for word in 13 of the 17 languages that have the sampled file |
+| October 4–12: Chapters 1 and 6, and updates | Not recorded. Claude Sonnet 5.5 committed the files, but the notes say earlier translation work was swept in | Unknown | Not sampled |
+| October 6: Rights Part E and separation of duties | Claude Sonnet 5.5 | Recorded in the commit | Not sampled |
+| October 15–22: refresh of Chapters 1–6 | Not recorded | Unknown | Not sampled |
+| October 22: charters chapter in `ru`, `te`, `th`, `tr`, `ur`, `vi` | Google Translate, free web endpoint | The [script](2026-10-22/translate_missing_ch07.py) is in the project | Poor |
+| November 11: Chapters 8–12 | Not recorded | Unknown | Good to fair. English "Contribution Axis" or "Violation Axis" is left in often in `bn`, `mr`, `ru`, `ta`, `zh`, and less in `ja` and `ur` |
+| November 26: Chapters 0–1 drafts | GPT-6 Codex | Recorded in the files | Not sampled |
+| December 15–27: current drafts of most chapters | Codex, probably | Inferred from the Codex working folders. The model version is not recorded | See the scorecard above |
+
+### Share of the published text by batch
+
+Percent of each language's published text, by the batch that first wrote each line. Rows may not add to 100 because small batches are left out.
+
+| Language | Sept 13–14 Cursor | Sept 17 unknown | Oct 4–12 unknown | Oct 6 Claude | Oct 15–22 mixed, some Google | Nov 11 unknown |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Spanish | 13 | 30 | 19 | 2 | 9 | 23 |
+| French | 14 | 18 | 27 | 2 | 8 | 29 |
+| Portuguese (Brazil) | 14 | 15 | 34 | 2 | 10 | 24 |
+| Arabic | 14 | 13 | 31 | 3 | 16 | 22 |
+| Tamil | 13 | 17 | 32 | 3 | 10 | 23 |
+| Indonesian | 13 | 14 | 28 | 2 | 12 | 28 |
+| Persian | 13 | 18 | 27 | 2 | 9 | 29 |
+| Marathi | 13 | 17 | 34 | 2 | 9 | 23 |
+| Bengali | 13 | 17 | 29 | 2 | 9 | 28 |
+| Vietnamese | 12 | 16 | 34 | 2 | 10 | 24 |
+| Turkish | 13 | 17 | 32 | 2 | 10 | 23 |
+| Urdu | 12 | 17 | 34 | 2 | 10 | 23 |
+| Japanese | 14 | 17 | 29 | 2 | 8 | 25 |
+| Korean | 13 | 17 | 30 | 3 | 7 | 27 |
+| Russian | 13 | 17 | 33 | 3 | 9 | 23 |
+| Chinese (Simplified) | 13 | 13 | 32 | 2 | 14 | 24 |
+| Hindi | 13 | 17 | 28 | 2 | 9 | 29 |
+| Telugu | 14 | 13 | 35 | 3 | 10 | 24 |
+| Thai | 13 | 15 | 35 | 2 | 10 | 23 |
+
+### Known holes in the published files
+
+- **Left in English:** large parts of three oversight definition files (transparency and audit, truth and publication, materiality and scrutiny) in `bn`, `fa`, `fr`, `ja`, `mr`, `ru`, `te`, `tr`, `ur`, and `vi`. Japanese Rights Part A also has about 107 English lines.
+- **Missing:** the governance chapter in Telugu and Thai, and the Preamble's complexity paragraph marker in Japanese and Korean.
+
+## What to do next, in order
+
+1. **Replace the Google Translate text.** In the six languages, about 48% of the Chapter Five charters draft is unchanged from the October Google file, spread over 59 or 60 of 65 sections. Redraft those passages and stop using that script.
+2. **Settle the key terms, then enforce them.** Choose one word per language for about 25 terms, starting with "sentient" and "forum". Reject a draft that uses another word.
+3. **Record the tool on every batch.** Each batch's `coverage.json` should name the tool, model version, and date. Without this, tools cannot be compared or swapped.
+4. **Run a blind tool test before more drafting.** Translate the same 10 passages with Codex, Gemini, and Claude. Hide which is which, and have a model that did not translate them and, where possible, a fluent reader pick the best. Choose per language.
+5. **Wait for settled English.** Of 1,415 complete drafted sections per language, 601 no longer match the English. Draft chapters only after they are signed and stable.
+6. **Get fluent readers for the first five.** Spanish, Hindi, Arabic, Indonesian, and Chinese come first in the shipping order. One hour on the Rights Floor sheet is worth more than another automatic check.
+7. **Take down or label the September 17 text.** Readers can reach it from the public translations page.
+
+## Which tools to test
+
+The best public evidence is the [WMT26 study](https://aclanthology.org/2026.wmt-main.48.pdf), which used human graders on a 0 to 100 scale. It covers eight of our languages. Gemini 3.1 Pro scored above GPT 5.5 in seven of them. Google Translate was well behind both everywhere. The study did not test Claude alone, GPT-6 Codex, or legal text like ours, so it says what to test, not what to adopt.
+
+| Language | WMT26 human scores | First tool to test against Codex |
+| --- | --- | --- |
+| Spanish | No human-scored result found | Gemini and Claude |
+| French | No human-scored result found | Gemini and Claude |
+| Portuguese (Brazil) | No human-scored result found | Gemini and Claude |
+| Arabic | Gemini 83.7, GPT 80.8 (Egyptian Arabic) | Gemini |
+| Tamil | No human-scored result found | Gemini and Claude |
+| Indonesian | Gemini 83.5, GPT 80.3 | Gemini |
+| Persian | No human-scored result found | Gemini and Claude |
+| Marathi | No human-scored result found | Gemini and Claude |
+| Bengali | No human-scored result found | Gemini and Claude |
+| Vietnamese | GPT 89.5, Gemini 88.5 (from Czech) | Gemini and Claude |
+| Turkish | No human-scored result found | Gemini and Claude |
+| Urdu | No human-scored result found | Gemini and Claude |
+| Japanese | Gemini 90.3, GPT 86.1 | Gemini |
+| Korean | Gemini 83.5, GPT 80.9 | Gemini |
+| Russian | Gemini 79.4, GPT 76.0 | Gemini |
+| Chinese (Simplified) | Gemini 79.3, GPT 73.3 | Gemini |
+| Hindi | No human-scored result found | Gemini and Claude |
+| Telugu | No human-scored result found | Gemini and Claude |
+| Thai | Gemini 86.2, GPT 82.0 | Gemini |
+
+## How this was checked
+
+- **Tool history:** each line of published text was traced to the commit that first added it, ignoring link and number changes.
+- **Reading:** three December passages (special locks §4.1.5, enforcement §3.2, charters §8.8) and up to three published passages per language were read against the English.
+- **Term match:** nine key terms were counted in the December sections that match the current English. Word endings and good synonyms make this undercount, so use it to see change over time, not to rank languages.
+- **Limits:** the reader was Claude (Opus 5.6), not a fluent human, and it is made by one of the companies whose tools are suggested for testing. The samples are small. Grades are a first estimate and do not count as review.
+
+## Progress log
+
+Add a row for each change. Keep old rows.
+
+| Date | Language | What changed | Tool and version | Grade before | Grade after | Checked by |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | All 19 | Baseline | See above | — | See scorecard | Claude Opus 5.6, samples only |
