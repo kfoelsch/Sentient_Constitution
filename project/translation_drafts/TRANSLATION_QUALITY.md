@@ -7,6 +7,8 @@
 - **No language has one tool.** All 19 were done together, batch by batch. Quality follows the batch more than the language.
 - **The Google Translate text is out of the drafts.** Six languages had it in the charters chapter: Russian, Telugu, Thai, Turkish, Urdu, and Vietnamese. On 2026-12-31 all 59 affected sections were [redrafted](2026-12-31/ch05_charters_redraft/README.md). The published pages still show the old text, because publishing is paused.
 - **The charters chapter is fully redrafted in all 19 languages.** On 2026-12-31 Claude redrafted all 68 sections with one key-term list. The grades below still describe the other December drafts, which are older and use mixed terms.
+- **The Preamble is fully drafted in all 19 languages.** On 2027-01-01 Claude [drafted all 12 sections](2026-12-31/ch00_preamble_redraft/README.md) with the same key-term list.
+- **Chapter One is fully drafted in all 19 languages.** On 2027-01-01 Claude [drafted all 21 sections](2026-12-31/ch01_constitutional_map_redraft/README.md).
 - **The biggest problem in almost every language is key terms.** The word for "sentient" changes from section to section. In Hindi, Telugu, Thai, and Chinese it sometimes becomes "living thing" or "life", which would leave out AI.
 - **Nothing has been reviewed by a fluent reader.** Of the 855 published entries in the review manifest, none are reviewed and none match the current English.
 
@@ -53,6 +55,8 @@ Hindi §3 and Bengali §1 of the published charters chapter were also filled in 
 | December 15–27: current drafts of most chapters | Codex, probably | Inferred from the Codex working folders. The model version is not recorded | See the scorecard above |
 | December 31: all 68 sections of the charters chapter in the other 13 languages | Claude Sonnet | Recorded in the files. The exact model version was not reported | Good, by Claude's own reading |
 | December 31: all 68 sections of the charters chapter in `ru`, `te`, `th`, `tr`, `ur`, `vi` | Claude Sonnet; Claude Haiku for 59 of the `vi` sections | Recorded in the files. The exact model version was not reported | Good, by Claude's own reading |
+| January 1: the whole Preamble in all 19 languages | Claude Sonnet | Recorded in the files. The exact model version was not reported | Good, by Claude's own reading |
+| January 1: all of Chapter One in all 19 languages | Claude Sonnet | Recorded in the files. The exact model version was not reported | Good, by Claude's own reading |
 
 ### Share of the published text by batch
 
@@ -176,6 +180,58 @@ Sonnet then drafted the whole charters chapter in these 13 languages. A separate
 
 All 14 serious and 197 minor errors found were fixed. The passes were quick, and one serious error in Bengali was found only when the same passages were compared across languages, so some errors probably remain.
 
+Sonnet also drafted the whole Preamble, 12 sections, in all 19 languages. A separate Sonnet pass compared every line with the English:
+
+| Language | Serious errors | Minor errors |
+| --- | ---: | ---: |
+| Arabic | 0 | 8 |
+| Bengali | 1 | 20 |
+| Chinese | 0 | 13 |
+| French | 0 | 3 |
+| Hindi | 0 | 12 |
+| Indonesian | 2 | 15 |
+| Japanese | 0 | 7 |
+| Korean | 0 | 12 |
+| Marathi | 0 | 18 |
+| Persian | 0 | 4 |
+| Portuguese | 1 | 3 |
+| Russian | 0 | 16 |
+| Spanish | 0 | 11 |
+| Tamil | 4 | 9 |
+| Telugu | 0 | 3 |
+| Thai | 0 | 11 |
+| Turkish | 2 | 14 |
+| Urdu | 0 | 12 |
+| Vietnamese | 1 | 13 |
+
+All 11 serious and 204 minor errors found were fixed. A comparison across languages then found one more problem that the separate pass had missed. In eight languages, a sentence about rewarding harm could be read as paying compensation for it. Checks inside one language miss some errors, so keep comparing key passages across languages.
+
+Sonnet also drafted all 21 sections of Chapter One in all 19 languages. A separate Sonnet pass compared every line with the English:
+
+| Language | Serious errors | Minor errors |
+| --- | ---: | ---: |
+| Arabic | 0 | 6 |
+| Bengali | 0 | 23 |
+| Chinese | 1 | 12 |
+| French | 2 | 10 |
+| Hindi | 0 | 18 |
+| Indonesian | 0 | 8 |
+| Japanese | 0 | 10 |
+| Korean | 0 | 15 |
+| Marathi | 1 | 17 |
+| Persian | 2 | 14 |
+| Portuguese | 1 | 9 |
+| Russian | 1 | 11 |
+| Spanish | 1 | 7 |
+| Tamil | 3 | 15 |
+| Telugu | 1 | 19 |
+| Thai | 0 | 15 |
+| Turkish | 5 | 11 |
+| Urdu | 3 | 23 |
+| Vietnamese | 4 | 15 |
+
+All 25 serious and 258 minor errors found were fixed. A comparison across languages then found four more problems, listed in [how these drafts were made](2026-12-31/ch01_constitutional_map_redraft/guide/rules.md#how-these-drafts-were-made). The most serious: in 14 languages, "apply the prohibited combinations" could be read as an instruction to use them. All four are fixed.
+
 ## How this was checked
 
 - **Tool history:** each line of published text was traced to the commit that first added it, ignoring link and number changes.
@@ -198,3 +254,5 @@ Add a row for each change. Keep old rows.
 | 2026-12-31 | The other 13 | Redrafted all 68 charter sections with one key-term list, replacing the December 25 drafts | Claude Sonnet | Fair to good | Good (first estimate) | Claude Sonnet, separate pass on every section; Claude Opus 5.6, passages with serious errors |
 | 2026-12-31 | Russian, Telugu, Thai, Turkish, Urdu, Vietnamese | Drafted the 9 charter sections still missing or in older wording, which completes the chapter in all 19 languages | Claude Sonnet | Fair or missing | Good (first estimate) | Claude Sonnet, separate pass: 0 serious, 4 minor outside Thai |
 | 2026-12-31 | Thai | Checked the whole charters chapter, which no separate pass had read | Claude Sonnet | Good | Good | Claude Sonnet: 0 serious, 29 minor, all fixed |
+| 2027-01-01 | All 19 | Drafted the whole Preamble, 12 sections, replacing the December 27 drafts of section 2 | Claude Sonnet | 11 of 12 sections missing | Good (first estimate) | Claude Sonnet, separate pass on every line: 11 serious, 204 minor, all fixed; Claude Opus 5.6, key passages across all languages |
+| 2027-01-01 | All 19 | Drafted all of Chapter One, 21 sections; gave the document one name in each language; reworded "merged hosting" in the charters drafts | Claude Sonnet | No current drafts | Good (first estimate) | Claude Sonnet, separate pass on every line: 25 serious, 258 minor, all fixed; Claude Opus 5.6, key lines across all languages |

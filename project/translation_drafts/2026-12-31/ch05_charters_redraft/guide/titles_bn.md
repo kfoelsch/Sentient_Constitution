@@ -117,7 +117,7 @@ Practice Licenses and Practice Clearances | পেশাগত লাইসে�
 Prevention — General Standing Locks | প্রতিরোধ — সাধারণ অবস্থান-তালা
 Proportion and Burden | আনুপাতিকতা ও বোঝা
 Proportional Comprehensibility Right | আনুপাতিক বোধগম্যতার অধিকার
-Proportional Scaling and Merged Hosting | আনুপাতিক মাত্রা-নির্ধারণ ও একীভূত আশ্রয়
+Proportional Scaling and Merged Hosting | আনুপাতিক মাত্রা-নির্ধারণ ও একাধিক আসন একত্রে ধারণ
 Proportionality | আনুপাতিকতা
 Protected Reporting (Whistleblowing) | সুরক্ষিত প্রতিবেদন প্রদান (অনিয়ম ফাঁস)
 Public Stewardship Office | জন দায়িত্বশীল ব্যবস্থাপনা দপ্তর

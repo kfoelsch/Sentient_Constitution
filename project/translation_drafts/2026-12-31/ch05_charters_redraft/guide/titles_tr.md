@@ -83,7 +83,7 @@ Oversight | Gözetim
 Practice License, Practice Clearance, and Joint Professional Practice | Uygulama Lisansı, Uygulama İzni ve Ortak Mesleki Uygulama
 Prevention — General Standing Locks | Önleme — Genel Statü Kilitleri
 Proportion and Burden | Orantı ve Yük
-Proportional Scaling and Merged Hosting | Orantılı Ölçekleme ve Birleşik Barındırma
+Proportional Scaling and Merged Hosting | Orantılı Ölçekleme ve Makamların Birleştirilmesi
 Proportionality | Orantılılık
 Protected Reporting (Whistleblowing) | Korunan Bildirim (İhbarcılık)
 Public Stewardship Office §7 | Kamu Sorumlu Yönetim Ofisi §7

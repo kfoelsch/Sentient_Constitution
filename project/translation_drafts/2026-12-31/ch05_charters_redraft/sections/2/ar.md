@@ -19,7 +19,7 @@
     - [المشاركة](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): تستطيع الكائنات الواعية المتأثرة قراءة الحدود قبل أن تعتمد على نظام أو مؤسسة؛
     - [المساءلة](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): يتولى كل دور مقعد مُسمّى يُسأل عنه؛
     - [الرقابة](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): يستطيع المراجعون مقارنة ما جرى بما وُعد به؛
-  - [هدفان دستوريان](core_00.000_preamble.md#two-constitutional-aims): الهدفان كلاهما، وهذا الفصل يخدمهما:
+  - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): الهدفان كلاهما، وهذا الفصل يخدمهما:
     - [الازدهار](core_00.000_preamble.md#flourishing): تستطيع الكائنات الواعية الاعتماد على الأنظمة والمؤسسات التي تلتزم بالحدود المنشورة؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): الحدود المكتوبة تُبقي النظام أو المؤسسة ضمن الأطر المرسومة مع نموه؛
 - مبادئ الفصل 2 (*القيم والمبادئ*):

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">读者指引（不具约束力）：本节的编排方式</span></strong></summary>
 
 - [§6.1 何为席位及其设立理由](#61-what-the-seats-are-and-why-they-exist)提醒读者四个席位是什么，以及为何任何一方都不得在同一行为上兼任第6章（*职能独立与职责分离*）所禁止的席位组合。
-- [§6.2 席位设置有效的条件](#62-what-makes-a-seat-placement-valid)说明检验标准（独立性、空缺与替补、合并托管）由第6章（*职能独立与职责分离*）设定，角色图只记录谁坐在哪个席位。
+- [§6.2 席位设置有效的条件](#62-what-makes-a-seat-placement-valid)说明检验标准（独立性、空缺与替补、席位兼任）由第6章（*职能独立与职责分离*）设定，角色图只记录谁坐在哪个席位。
 - [§6.3 系统章程或机构章程应如何提供角色图](#63-how-a-system-charter-or-institutional-charter-must-provide-the-map)说明系统章程或机构章程必须包含角色图或指向它，并且角色图缺失、引注失效或角色图过时，都是该系统章程或机构章程的缺陷。
 - [§6.4 何种角色图载于哪一部系统章程或机构章程](#64-which-system-charter-or-institutional-charter-holds-which-map)涵盖一部机构章程之下的多个系统，以及共用的角色图。
 - [§6.5 席位规则与席位任职者的变更](#65-changing-seat-rules-and-seat-holders)说明改变谁可担任某一席位是一项修订，而改变现由谁担任则是角色图的一个注明日期的新版本，且只有经过通知并给予提出异议的机会后才生效。

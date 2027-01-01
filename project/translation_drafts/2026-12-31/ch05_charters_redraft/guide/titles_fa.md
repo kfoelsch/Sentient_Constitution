@@ -117,7 +117,7 @@ Practice Licenses and Practice Clearances | پروانه‌های حرفه‌ا�
 Prevention — General Standing Locks | پیشگیری — قفل‌های عمومی وضعیت
 Proportion and Burden | تناسب و بار
 Proportional Comprehensibility Right | حق فهم‌پذیری متناسب
-Proportional Scaling and Merged Hosting | مقیاس‌بندی متناسب و پشتیبانی ادغام‌شده
+Proportional Scaling and Merged Hosting | مقیاس‌بندی متناسب و ادغام جایگاه‌ها
 Proportionality | تناسب
 Protected Reporting (Whistleblowing) | گزارش‌دهی حفاظت‌شده (افشای تخلف)
 Public Stewardship Office | دفتر مدیریت مسئولانه عمومی

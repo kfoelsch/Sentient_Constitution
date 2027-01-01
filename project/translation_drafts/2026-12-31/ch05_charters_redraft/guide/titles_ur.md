@@ -83,7 +83,7 @@ Oversight | نگرانی
 Practice License, Practice Clearance, and Joint Professional Practice | عمل کا لائسنس، عمل کی اجازت اور مشترکہ پیشہ ورانہ عمل
 Prevention — General Standing Locks | روک تھام — حیثیت کے عمومی تالے
 Proportion and Burden | تناسب اور بوجھ
-Proportional Scaling and Merged Hosting | متناسب توسیع اور مشترکہ میزبانی
+Proportional Scaling and Merged Hosting | متناسب توسیع اور نشستوں کی یکجائی
 Proportionality | تناسب کا اصول
 Protected Reporting (Whistleblowing) | محفوظ اطلاع (بدعنوانی کی نشاندہی)
 Public Stewardship Office §7 | عوامی ذمہ دارانہ انتظام کا دفتر §7

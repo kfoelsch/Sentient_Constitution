@@ -117,7 +117,7 @@ Practice Licenses and Practice Clearances | व्यवसाय परवा�
 Prevention — General Standing Locks | प्रतिबंधन — सर्वसाधारण दर्जा कुलपे
 Proportion and Burden | प्रमाण आणि भार
 Proportional Comprehensibility Right | प्रमाणशीर आकलनसुलभतेचा अधिकार
-Proportional Scaling and Merged Hosting | प्रमाणशीर विस्तार आणि एकत्रित होस्टिंग
+Proportional Scaling and Merged Hosting | प्रमाणशीर विस्तार आणि आसनांचे एकत्रीकरण
 Proportionality | प्रमाणबद्धता
 Protected Reporting (Whistleblowing) | संरक्षित माहिती देणे (गैरप्रकार उघड करणे)
 Public Stewardship Office | सार्वजनिक उत्तरदायी व्यवस्थापन कार्यालय

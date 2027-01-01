@@ -117,7 +117,7 @@ Practice Licenses and Practice Clearances | تراخيص المزاولة وأذ
 Prevention — General Standing Locks | الوقاية — أقفال الوضعية العامة
 Proportion and Burden | التناسب والعبء
 Proportional Comprehensibility Right | الحق المتناسب في قابلية الفهم
-Proportional Scaling and Merged Hosting | التدرج المتناسب والاحتضان المدمج
+Proportional Scaling and Merged Hosting | التدرج المتناسب والجمع بين المقاعد
 Proportionality | التناسب
 Protected Reporting (Whistleblowing) | الإبلاغ المحمي (الإبلاغ عن المخالفات)
 Public Stewardship Office | مكتب الإدارة المسؤولة العامة
@@ -175,7 +175,7 @@ Third Limit: A Lock on the Operating Party Itself | القيد الثالث: ق�
 Time-scale settings | إعدادات المقاييس الزمنية
 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline | الحل في حينه ومستويات الجوهرية وانضباط منع التأخير
 Timing and Formation Re-Check | التوقيت وإعادة فحص التأسيس
-Two Constitutional Aims | هدفان دستوريان
+Two Constitutional Aims | الهدفان الدستوريان
 Two Fundamental Questions | سؤالان أساسيان
 Unorthodox Risk Plans | خطط المخاطر غير المألوفة
 Values and Principles | القيم والمبادئ

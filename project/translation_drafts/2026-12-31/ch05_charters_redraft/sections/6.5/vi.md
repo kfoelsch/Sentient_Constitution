@@ -10,7 +10,7 @@
 
 Bản đồ có thể thay đổi theo hai cách, mỗi cách có lộ trình riêng:
 
-- **Ai được giữ một vị trí:** Quyết định chức vụ nào có thể giữ một vị trí, làm người thay thế, hoặc đặt chung vị trí là thay đổi quy tắc của bản đồ. Việc này chỉ có thể thực hiện qua thủ tục sửa đổi mà Hiến chương Hệ thống hoặc Hiến chương Tổ chức quy định ([§9 Sửa đổi, Rà soát và Lệch khỏi Phạm vi](#9-amendment-review-and-scope-misalignment)).
+- **Ai được giữ một vị trí:** Quyết định chức vụ nào có thể giữ một vị trí, làm người thay thế, hoặc kiêm nhiệm vị trí là thay đổi quy tắc của bản đồ. Việc này chỉ có thể thực hiện qua thủ tục sửa đổi mà Hiến chương Hệ thống hoặc Hiến chương Tổ chức quy định ([§9 Sửa đổi, Rà soát và Lệch khỏi Phạm vi](#9-amendment-review-and-scope-misalignment)).
 - **Ai đang giữ vị trí:** Đổi người đang giữ vị trí là một cập nhật, không phải sửa đổi. Việc này được thực hiện bằng cách công bố một phiên bản mới có ngày tháng của bản đồ.
   - **Thông báo và cơ hội khiếu nại:** Đối với vị trí ghi chép, vị trí khiếu nại và bất kỳ vị trí xác minh hoặc cho phép nào mà bản đồ đặt, phiên bản mới chỉ có hiệu lực sau khi có thông báo và cơ hội khiếu nại. Thông báo được gửi ngay cho đối tượng, từng bên yêu cầu và từng bên khiếu nại đối với mọi Hồ sơ Địa vị đang mở mà vị trí đó liên quan.
   - **Khiếu nại đi đâu:** Khiếu nại được chuyển đến một diễn đàn theo [Tiểu chương 10-B §4.7 Ranh giới giữa các Diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary), không chỉ đến lộ trình mà Hiến chương Hệ thống hoặc Hiến chương Tổ chức quy định cho việc sửa đổi. Khiếu nại đang chờ giải quyết sẽ hoãn việc thay đổi: người giữ hiện tại vẫn ở lại vị trí.

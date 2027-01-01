@@ -117,7 +117,7 @@ Practice Licenses and Practice Clearances | Lisensi Praktik dan Persetujuan Prak
 Prevention — General Standing Locks | Pencegahan — Kunci Status Umum
 Proportion and Burden | Proporsi dan Beban
 Proportional Comprehensibility Right | Hak atas Keterpahaman yang Proporsional
-Proportional Scaling and Merged Hosting | Penskalaan Proporsional dan Penempatan Gabungan
+Proportional Scaling and Merged Hosting | Penskalaan Proporsional dan Penggabungan Kursi
 Proportionality | Proporsionalitas
 Protected Reporting (Whistleblowing) | Pelaporan yang Dilindungi (Pelaporan Pelanggaran)
 Public Stewardship Office | Kantor Pengelolaan Publik

@@ -117,7 +117,7 @@ Practice Licenses and Practice Clearances | 実務免許と実務許可
 Prevention — General Standing Locks | 予防－一般的な地位ロック
 Proportion and Burden | 比例と負担
 Proportional Comprehensibility Right | 比例的な理解可能性の権利
-Proportional Scaling and Merged Hosting | 比例的な規模調整と併合ホスティング
+Proportional Scaling and Merged Hosting | 比例的な規模調整と席の兼任
 Proportionality | 比例性
 Protected Reporting (Whistleblowing) | 保護される通報（内部告発）
 Public Stewardship Office | 公的な責務ある管理局

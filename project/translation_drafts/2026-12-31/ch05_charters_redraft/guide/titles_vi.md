@@ -83,7 +83,7 @@ Oversight | Giám sát
 Practice License, Practice Clearance, and Joint Professional Practice | Giấy phép Hành nghề, Chấp thuận Hành nghề và Hành nghề Chuyên môn Chung
 Prevention — General Standing Locks | Phòng ngừa — Các Khóa Địa vị Chung
 Proportion and Burden | Tương xứng và Gánh nặng
-Proportional Scaling and Merged Hosting | Điều chỉnh Quy mô Tương xứng và Đặt chung Vị trí
+Proportional Scaling and Merged Hosting | Điều chỉnh Quy mô Tương xứng và Kiêm nhiệm Vị trí
 Proportionality | Tính Tương xứng
 Protected Reporting (Whistleblowing) | Tố giác được Bảo vệ (Tố cáo Sai phạm)
 Public Stewardship Office §7 | Văn phòng Quản trị có Trách nhiệm Công §7
