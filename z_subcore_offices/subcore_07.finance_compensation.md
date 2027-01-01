@@ -404,25 +404,53 @@ The office works with other institutions as follows:
 
 *In plain terms: everything about public pay is public except what would identify a sentient, and anyone affected can challenge it.*
 
-These apply in full:
+[Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums) applies in full.
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
-- the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+<a id="81-public-records-and-account-access"></a>
+#### 8.1 Public Records and Account Access
 
-For this office:
+*In plain terms: anyone can check the pay rules and totals. Each role holder can see their own account in full.*
 
-- **Public trail:** the public pay schedule and its formula, every outcome measure and scoring rule, its proxy reviews, and totals of deferred rewards held and paid. Each role holder may see their own account in full.
-- **Yearly report:** the current public pay schedule, every outcome measure added, reviewed, or retired for proxy divergence, and totals of deferred rewards held, adjusted, and paid.
-- **Challenge:** a role holder, a public institution, or any sentient affected by a classification, schedule, measure, score or settlement may challenge it. This includes a suspension or a refusal to correct an account.
+[Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections) applies in full, including its track record requirement. The office publishes:
 
-**Pay equity:** in each yearly report the office compares work of equal value across institutions and, where permitted, across protected characteristics. It examines:
+- the public pay schedule and its formula;
+- every outcome measure and scoring rule, together with the office's proxy reviews; and
+- totals of deferred rewards held and paid.
+
+Each role holder may see their own account in full.
+
+<a id="82-yearly-report"></a>
+#### 8.2 Yearly Report
+
+*In plain terms: the report shows how pay is set, which measures the office reviewed or changed, and how much it held, adjusted and paid.*
+
+The yearly reporting requirements of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section) apply in full. The office includes in each yearly report:
+
+- the current public pay schedule;
+- every outcome measure added, reviewed, or retired for proxy divergence; and
+- totals of deferred rewards held, adjusted, and paid.
+
+<a id="83-pay-equity"></a>
+#### 8.3 Pay Equity
+
+*In plain terms: the office checks whether workers doing work of equal value receive comparable pay, including bonds, supplements and rewards.*
+
+In each yearly report the office compares work of equal value across institutions and, where permitted, across protected characteristics. It examines:
 
 - classification, cash base pay, bond payments, recruitment and retention supplements and access to higher-paid roles;
 - eligibility for rewards, amounts actually paid and adjustments to deferred rewards; and
 - differences in total compensation that separate comparisons might hide.
 
 The office publishes only privacy-protected findings. It explains disparities, corrects unjustified differences and publishes independent verification of whether the corrections worked.
+
+<a id="84-audit-and-challenge"></a>
+#### 8.4 Audit and Challenge
+
+*In plain terms: independent auditors check the office's work. Anyone affected can challenge a pay decision.*
+
+[Subcore 7-A §7.4 Audit and Challenge](../subcore_07.010_independent_body_requirements.md#74-audit-and-challenge) applies in full.
+
+A role holder, a public institution, or any sentient affected by a classification, schedule, measure, score or settlement may challenge it. This includes a suspension or a refusal to correct an account.
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3208
+# Archived doc_architecture move history: moves 3136–3209
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -167,3 +167,5 @@ CF-15.475, its schema, and its validator follow with an optional field for chang
 **Three thousand two hundred and seventh move (Spell out which conflict rules bind contracting evaluators, custodian, asked in session, 2026-12-31; clarification).** [Public Contracting Office](../z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office) §3 said only that "*No stake* and *After leaving* also bind every evaluator". It now separates the named parties (every firm that bids on a public contract, and its affiliates) from the evaluators, links the two rules in Subcore 7-A §7.6, and says what each means for an evaluator. Who is bound and what they must do are unchanged.
 
 **Three thousand two hundred and eighth move (Give the materiality tiers of public purchasing their own subsection, custodian, asked in session, 2026-12-31; structure only).** In [Public Contracting Office](../z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office), the three materiality tiers move out of the §4 bullet list into a new [§4.2 Materiality Tiers](../z_subcore_offices/subcore_07.finance_contracting.md#42-materiality-tiers), with a plain-terms line of its own. It follows §4.1 Standing Contracts, so no existing citation is renumbered. The emergency tier's audit and reserve-production rules are now separate items. No duty, threshold, or scope changes.
+
+**Three thousand two hundred and ninth move (List the bid-scoring rules as sub-bullets, custodian, asked in session, 2026-12-31; layout only).** In [Public Contracting Office](../z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office) §4, *Pre-published mechanical scoring* now lists the four scoring factors one by one and gives blind review its own item. The rule is unchanged.

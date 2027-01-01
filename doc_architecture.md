@@ -1777,11 +1777,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3208:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3208_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3208_ARCHIVED_2026-12-31.md) (base commit `9bef6e7882`). Entries retain their original wording.
+**Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
 **Historical moves 3196–3196:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3196_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3196_ARCHIVED_2027-01-01.md) (base commit `190925a5f`). Entries retain their original wording.
-
-**Three thousand two hundred and ninth move (List the bid-scoring rules as sub-bullets, custodian, asked in session, 2026-12-31; layout only).** In [Public Contracting Office](z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office) §4, *Pre-published mechanical scoring* now lists the four scoring factors one by one and gives blind review its own item. The rule is unchanged.
 
 **Three thousand two hundred and tenth move (Add Large and Huge tiers for public contracts, sized in LEQU, custodian, asked in session, 2026-12-31; changes meaning).** [Public Contracting Office §4.2 Materiality Tiers](z_subcore_offices/subcore_07.finance_contracting.md#42-materiality-tiers) had one threshold, set by the office, and three tiers. It now has four size tiers:
 
@@ -1929,5 +1927,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and fifty-seventh move (Number the deferred reward rules, custodian, asked in session, 2027-01-01, layout and wording only).** Split Public Compensation Office §6 into §§6.1–6.4 on protected accounts and payment, adjustments and forum orders, delays and missing evidence, and continuity and unclaimed rewards. Kept the advance publication rule in the opening paragraph and preserved all eight rules and the §6 link.
 
 **Three thousand two hundred and fifty-eighth move (Match Stewardship cash pay in bonds, custodian, asked in session, 2027-01-01).** Public Compensation Office §4.2 gives each Public Stewardship Office seat, including the Youth Seat, the higher of the role's scheduled cash base and the cash part for assembly members in the area served (national for a polity-wide office). Staff without seats keep the 66th-percentile schedule. Under §4.3 both groups earn a 100% bond match on their respective cash bases. Worker holding periods and forecast accuracy rewards stay unchanged. Other roles on the schedule retain the 50% match. Public Stewardship Office §3.1 points to the schedule. Split a long paragraph in §2 and a long bullet in §8.1 without changing their meaning.
+
+**Three thousand two hundred and fifty-ninth move (Organize the public pay records and sign off on the Public Compensation Office, custodian, asked in session, 2027-01-01).** Split §8 into §§8.1–8.4 on public records and account access, yearly reporting, pay equity, and audit and challenge. Linked directly to Subcore 7-A §§7.3 and 7.4. No duty or right changed. Recorded the custodian's sign-off on the revised file in the sign-off ledger.
 
 **Next file:** [README.md](README.md)
