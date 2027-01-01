@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3231:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3231_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3231_ARCHIVED_2027-01-01.md) (base commit `9fa2b83ede`). Entries retain their original wording.
-
-**Three thousand two hundred and thirty-second move (Clarify how sales, leases and concessions are valued, custodian, asked in session, 2026-12-31; wording only).** Public Contracting Office §4 identifies the property or rights valued for each transaction and links the cost calculation to §4.2.1. The higher of the cost and risk tiers still governs.
+**Historical moves 3196–3232:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3232_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3232_ARCHIVED_2027-01-01.md) (base commit `933bd62c5c`). Entries retain their original wording.
 
 **Three thousand two hundred and thirty-third move (Explain what to subtract from whole-life cost, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 gives remaining value and money from recovered materials their own deduction bullet, separate from disposal costs. The calculation is unchanged.
 
@@ -1880,5 +1878,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Three thousand two hundred and eightieth move (Asset transfers that fulfill an order, custodian, asked in session, 2027-01-01).** Def.A-S1.9 lists the conditions for pausing or ending enforcement and names a required payment or transfer of assets as an example of fulfilling the order. Wording only.
 
 **Three thousand two hundred and eighty-first move (Third-party asset transfers, custodian, asked in session, 2027-01-01).** Def.A-S1.9 explains when a transfer requires a pause and return to the forum. It directs the forum to examine control, benefit, and recipient involvement when evidence points to concealment, corruption, or attempted evasion. It preserves third parties’ rights to be heard and to challenge enforcement.
+
+**Three thousand two hundred and eighty-second move (Enforcement Record in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.9 explains who may act, when to return to the forum, what to publish or protect, and how to challenge a finding or the way an order was carried out. Review questions and grouped examples explain how to recognize a failure. Wording only.
 
 **Next file:** [README.md](README.md)

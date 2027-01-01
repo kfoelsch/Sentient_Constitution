@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3231
+# Archived doc_architecture move history: moves 3196–3232
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -98,3 +98,5 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and thirtieth move (Complete the charters chapter in all 19 languages, custodian, asked in session, 2026-12-31; process record only).** Claude Sonnet drafted the 9 sections of Chapter Five that Russian, Telugu, Thai, Turkish, Urdu, and Vietnamese still needed, so all 68 sections now have [current drafts](../project/translation_drafts/2026-12-31/ch05_charters_redraft/README.md) in all 19 languages. The Thai chapter had its first separate check. The December 25 drafts of this chapter are removed. In the English, Chapter Five section 7 now says "The formation check applies to a Chartered Party of Class L or higher", where "It" could be read as Article XIII-B. The drafts are unreviewed and unpublished. No published translation or constitutional meaning changed.
 
 **Three thousand two hundred and thirty-first move (List the bid comparison criteria, custodian, asked in session, 2026-12-31; layout only).** Public Contracting Office §4 gives the comparison criteria separate subbullets and keeps the new-entrant rule beside past performance. No scoring rule or weight changes.
+
+**Three thousand two hundred and thirty-second move (Clarify how sales, leases and concessions are valued, custodian, asked in session, 2026-12-31; wording only).** Public Contracting Office §4 identifies the property or rights valued for each transaction and links the cost calculation to §4.2.1. The higher of the cost and risk tiers still governs.

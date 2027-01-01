@@ -644,13 +644,16 @@ This file is the constitutional owner of definitions on **accountability and red
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The written authorization that a forum issues for a step routed to special enforcement, entered on the Forum Case Record of the matter.
-      - *Underlying authority:* The Enforcement Record names the [binding order](subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) being carried out, and the Standing Record on which that binding order rests.
-      - *Execution scope and factual basis:* It identifies the enforcement body that carries it out, the steps it authorizes and their limits, and the material facts on which it rests.
+    - **Covers:** An Enforcement Record is a forum's written authorization for a specific action under the special enforcement rules, such as freezing assets.
+      - **Which order applies?** The Enforcement Record identifies the [binding order](subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) and the Standing Record on which the order is based.
+      - **Who can act, and why?** The forum must specify:
+        - which enforcement body may act,
+        - what it may do and what limits apply, and
+        - which facts justify the action, such as evidence that someone is about to move assets.
       - **Timing:** The forum must issue the Enforcement Record before the enforcement body takes the authorized action. If someone's life is in immediate danger, the enforcement body may act first. The forum must then issue the Enforcement Record as soon as safety allows ([Subcore 18-A §3.1.3 Immediate Danger](../subcore_18.010_special_enforcement.md#313-immediate-danger)).
       - **Action and stopping conditions** under [Subcore 18-A §3.1.2 Acting on the Enforcement Record and Pausing a Step](../subcore_18.010_special_enforcement.md#312-acting-on-the-enforcement-record-and-pausing-a-step):
-        - While the named facts hold, the enforcement body acts and negotiates within normal limits without returning to the forum.
-        - If a fact changes enough that the forum would have issued a different Enforcement Record or none, the enforcement body pauses the step and returns the matter to the forum for confirmation, amendment, or withdrawal.
+        - **When to proceed:** As long as the facts the forum relied on remain true, the enforcement body can act and negotiate within the usual limits without going back to the forum.
+        - **When facts change:** Would the forum have issued a different Enforcement Record or declined to issue one if it had known the new facts? If so, the enforcement body must pause the affected action and return to the forum. The forum then confirms, changes, or withdraws the Enforcement Record.
         - **Assets transferred to a third party:** Transferring assets to someone else does not, by itself, satisfy the order or end enforcement.
           - If the transfer materially changes the facts supporting the Enforcement Record, the enforcement body must pause the affected action and return the matter to the forum.
           - If there is evidence of concealment, corruption, or attempted evasion, the forum examines [who actually controls or benefits from the assets](../core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) and whether the recipient participated in the wrongdoing.
@@ -659,42 +662,51 @@ This file is the constitutional owner of definitions on **accountability and red
           - the order has been fulfilled, including through the required payment or transfer of assets,
           - the sentient surrenders, or
           - the forum hearing a challenge suspends or ends reliance on the underlying Standing Record.
-    - **Rule:** Enter the forum’s written authorization for a special-enforcement step on the Forum Case Record, and classify its contents under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications):
-      - **Type O by default once open or completed** ([Subcore 4-C §5 Type O](../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)): the Enforcement Record's existence, issuing authority, authorized scope, and outcome are **Type O**;
-      - **Type S while operational secrecy is needed:** parts whose advance or immediate disclosure would defeat the step or put a sentient, witness, or responder in danger are held as **Type S** ([Subcore 4-D §8 Type S](../subcore_04.040_data_types_restricted_and_non_accessible.md#8-type-s-safety-security-and-restricted-investigation-data)) for a limited period subject to review and independent audit, moving to **Type O** (or a **Type O** summary) as soon as that risk ends.
-      - **Type I:** Victim, witness, contact, location, and private Standing Record details (slots 1–4) that identify a sentient remain protected under [Subcore 4-D §5 Type I](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data). Publication of those details requires lawful authority.
-      - **Type N:** Neither Type O publication authority nor expiry of Type S authorizes access to or disclosure of inner states under [Subcore 4-D §7 Type N](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data), including those inferred from records.
-    - **Not a defense:** An unwritten authorization does not establish an Enforcement Record.
+    - **Rule:** The forum must enter its written authorization on the Forum Case Record. Apply the following rules to each part of the Enforcement Record under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications):
+      - **Public information (Type O):** Once the enforcement action is open or complete, the public can generally see that the Enforcement Record exists, who issued it, what it authorized, and what happened. See [Subcore 4-C §5 Type O](../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data).
+      - **Temporary secrecy (Type S):** Under [Subcore 4-D §8 Type S](../subcore_04.040_data_types_restricted_and_non_accessible.md#8-type-s-safety-security-and-restricted-investigation-data), these limits apply:
+        - **What to withhold:** Keep details secret if releasing them in advance or immediately would prevent the action from succeeding or put a sentient, witness, or responder in danger.
+        - **Review:** Set a time limit, review the restriction, and keep the details available for independent audit.
+        - **When the risk ends:** Make those details public immediately as Type O. If other protections still apply, publish a Type O summary instead.
+      - **Personal information (Type I):** Protect details that identify a sentient, including victim and witness information, contact details, locations, and private details in slots 1–4 of the Standing Record. Publish protected details only with lawful authority. See [Subcore 4-D §5 Type I](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data).
+      - **Inner states (Type N):** Permission to publish the Enforcement Record or the end of temporary secrecy does not give anyone permission to access or share a sentient's thoughts or other inner states. This includes what someone can infer from records. See [Subcore 4-D §7 Type N](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data).
+    - **Not a defense:** Verbal permission alone cannot take the place of a written Enforcement Record.
   - **Out of scope:**
-    - the binding order and findings it carries out, which the merits decision sets;
-    - an [Interim Hold](subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold), which limits an authority while facts are still being verified; and
-    - the floors for each step, which [Subcore 18-A Special Enforcement](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) states.
+    - **The original decision:** The forum decides whether a violation occurred and what the binding order requires. The Enforcement Record explains how to carry out that order.
+    - **An [Interim Hold](subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold):** A hold limits an authority while the facts are still being checked.
+    - **Minimum safeguards:** [Subcore 18-A Special Enforcement](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) sets the safeguards that apply to each action.
   - **Challenges** under [Subcore 18-A §3.3 Checks and Care](../subcore_18.010_special_enforcement.md#33-checks-and-care):
-    - **Underlying violation finding:** Contest the Standing Record under [Chapter Fifteen §5.5 Contests of Standing Records](../core_15.000_forum.md#55-contests-of-standing-records), rather than the Enforcement Record or an individual step.
-    - **Conduct of enforcement:** The bound actor or any affected sentient may challenge excessive force or other mal-enforcement before the issuing forum without contesting the finding. The forum reviews the complaint within the prompt-review window for the matter’s tier and refers it for independent investigation as required.
+    - **If you dispute the violation finding:** Challenge the Standing Record under [Chapter Fifteen §5.5 Contests of Standing Records](../core_15.000_forum.md#55-contests-of-standing-records). Challenging the Enforcement Record or a particular enforcement action does not challenge the violation finding itself.
+    - **If you dispute how the order was carried out:**
+      - **Who can complain:** Anyone bound by the order or any affected sentient can challenge excessive force or other improper enforcement without disputing the finding.
+      - **Where to complain:** Take the complaint directly to the forum that issued the binding order. It must review the complaint within the [prompt-review window](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) for the case's tier.
+      - **Independent investigation:** The forum also sends complaints of improper enforcement, excessive force, or a violation of the Rights Floor during enforcement to the Exceptional Powers Review Office. The forum must continue its review without waiting for the investigation.
   - **Governing rule:** [Subcore 18-A §3.1 Whether to Act](../subcore_18.010_special_enforcement.md#enforcement-record).
 <a id="enforcement-record-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
-
-    **Primary assessment:** Evaluate whether:
-    1. the forum issued the Enforcement Record on time with its material facts stated and the step stayed within its authority and limits,
-    2. the enforcement body paused and returned the matter after a material change or stopped as required on fulfillment, surrender, or a forum order affecting reliance, and
-    3. the issuing forum heard complaints about enforcement independently of any contest of the finding.
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) to check who must answer for enforcement decisions and whether incentives or market power affect how they carry out their duties.
+    - **Primary assessment:** Compare the written authorization with what actually happened.
+      - **Authorization:** Did the forum issue the Enforcement Record on time and state the facts that justified the action?
+      - **Limits:** Did the named enforcement body stay within the authority and limits the forum gave it?
+      - **Pausing or stopping:** Did the enforcement body return to the forum when the facts changed enough to affect the authorization? Did it pause or stop when the order was fulfilled, the sentient surrendered, or the forum suspended or ended reliance on the Standing Record?
+      - **Complaints:** Did the issuing forum hear complaints about enforcement whether or not anyone challenged the original finding?
 <a id="enforcement-record-c"></a>
 - **What must hold**
-  - **Primary failure:**
-    - *Missing or defective authorization:*
-      - acting without an Enforcement Record unless a life is in immediate danger, or failing to obtain it as soon as safety allows afterward, or
-      - an Enforcement Record that does not name the Standing Record and the material facts it rests on;
-    - *Challenges and limits on action:*
-      - directing a contest of the finding to an individual step or requiring a contest of the finding to challenge mal-enforcement,
-      - pausing or abandoning a step without a reason listed above, or
-      - failing to pause or stop when required, or failing to return a material change to the forum.
-    - *Disclosure:*
-      - keeping Type S restrictions after the risk ends,
-      - publishing protected Type I details without lawful authority, or
-      - treating publication authority or the end of secrecy as permission to access or disclose Type N data.
+  - **Primary failure:** Any of the following breaks the rule:
+    - **Missing or incomplete authorization:**
+      - The enforcement body acts before the forum issues the Enforcement Record when no one's life is in immediate danger.
+      - After an emergency action, the forum fails to issue the Enforcement Record as soon as safety allows.
+      - The Enforcement Record fails to identify the Standing Record or explain the key facts that justify the action.
+    - **Misdirected or blocked challenges:**
+      - Someone who disputes the finding is told to challenge an enforcement action instead.
+      - The forum requires someone to dispute the finding before it will hear a complaint about enforcement.
+    - **Improper pauses or continued action:**
+      - The enforcement body pauses or abandons an action without one of the reasons listed above.
+      - It continues when it must pause or stop, or fails to return to the forum when a change in the facts would have affected the authorization.
+    - **Improper secrecy or disclosure:**
+      - Someone keeps Type S restrictions in place after the risk ends.
+      - Someone publishes protected Type I details without lawful authority.
+      - Someone treats permission to publish the Enforcement Record or the end of temporary secrecy as permission to access or share Type N information.
 
 ---
 
