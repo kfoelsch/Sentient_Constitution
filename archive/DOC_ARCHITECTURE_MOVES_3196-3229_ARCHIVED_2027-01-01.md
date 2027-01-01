@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3228
+# Archived doc_architecture move history: moves 3196–3229
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -92,3 +92,5 @@ Section 4 says how sales, leases, and concessions are scored and sized. Section 
 The grounds, the ban on cutoffs, and the fading of old results were set in drafting and are open to the custodian's change.
 
 **Three thousand two hundred and twenty-eighth move (List the contents of the contracting office's yearly report, custodian, asked in session, 2026-12-31; reorganization, changes no rule).** The yearly report in [Public Contracting Office §11](../z_subcore_offices/subcore_07.finance_contracting.md#11-records-audit-and-challenge) was one long sentence. It is now a grouped list with the same items, in its own §8.2. Section 8 is split to hold it: §8.1 Public Trail, §8.2 Yearly Report, and §8.3 Challenge and Sharing.
+
+**Three thousand two hundred and twenty-ninth move (Protect public competition through delivery, custodian, asked in session, 2026-12-31).** The Public Contracting Office separates qualification from scoring, counts whole-life costs once, protects bid preparation and disclosure, and checks low bids, independent control and material subcontractors. Cumulative changes that alter competition require rebidding. Chapter Sixteen and Subcore 15-A route those disputes to the Public Contracting Chamber. Payment protections reach every subcontract level, with automatic compensation for unjustified delay. Supplier transfer tests, linked records and additional monitoring expose dependency and performance risks. Clarified office coordination and authorized payments.
