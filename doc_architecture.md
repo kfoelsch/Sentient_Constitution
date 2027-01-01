@@ -1779,14 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3219:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3219_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3219_ARCHIVED_2027-01-01.md) (base commit `2d10e9db31`). Entries retain their original wording.
-
-**Three thousand two hundred and twentieth move (Let buyers fire contractors who do not perform, custodian, asked in session, 2026-12-31; changes meaning).** The custodian asked for the ability to fire contractors who are not performing, with clear boundaries. [Public Contracting Office §7](z_subcore_offices/subcore_07.finance_contracting.md#7-managing-the-contract) is split into three parts, and its earlier text is now §6.2.1:
-
-- **When (§6.2.2):** four allowed reasons, and three kinds of reason that are never allowed. A buying body that keeps a failing contractor publishes why.
-- **How (§6.2.3):** written notice and a chance to correct, a decision by someone other than the contract manager, and an independent check for Large and Huge contracts. The contractor is paid for good work, the work continues, and only a forum can bar it from bidding.
-
-The reasons, steps, and money terms were set in drafting and are open to the custodian's change. A standing contract now ends early under the same rules (§4.1), and the yearly report counts these cases (§8).
+**Historical moves 3196–3220:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3220_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3220_ARCHIVED_2027-01-01.md) (base commit `fb81a55b27`). Entries retain their original wording.
 
 **Three thousand two hundred and twenty-first move (Test lower-cost translation models in 13 languages, custodian, asked in session, 2026-12-31; process record only).** Claude Haiku and Claude Sonnet each translated four hard sections of Chapter Five into the 13 languages not tested before, and a separate pass scored them against the current drafts with the names hidden. The [test record](project/translation_drafts/2026-12-31/model_test/README.md) and the [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) say which model to use for each language. The [key-term list](project/translation_drafts/KEY_TERMS.md) now separates the holder of a license from the holder of an office, and the Telugu and Vietnamese drafts of section 4.5 are corrected to match. No published translation or constitutional text changed.
 
@@ -1896,5 +1889,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and sixty-eighth move (Liberty restrictions in Binding Order, custodian, asked in session, 2027-01-01).** Def.A-S1.4 names detention, house arrest, and imprisonment as examples of liberty restrictions a forum may order. It distinguishes them from standing locks and links to the existing safeguards in Chapter Twelve §4.4.5. No new enforcement authority.
 
 **Three thousand two hundred and sixty-ninth move (Scope of enforcement, custodian, asked in session, 2027-01-01).** Def.A-S1.4 Binding Order explains excessive enforcement in terms of who and what the order covers, the actions it authorizes, how harsh those actions may be, and when enforcement must stop. Wording only.
+
+**Three thousand two hundred and seventieth move (Class repair deadlines in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.5 Class Repair Window explains what counts as a breakdown, how to choose the deadlines, who keeps work moving, and how to seek review of a missed repair deadline. A Class C example shows that both deadlines run from logged notice. The timing rules in Chapter Sixteen §5.3 and Subcore 16-B §3 are unchanged.
 
 **Next file:** [README.md](README.md)

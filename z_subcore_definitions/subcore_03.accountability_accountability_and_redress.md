@@ -361,8 +361,8 @@ This file is the constitutional owner of definitions on **accountability and red
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#class-repair-window) (16.000 §5) (*class repair window*).
-- Upstream: [Timeliness](subcore_03.apex_timeliness_leg.md#timeliness-constitutional) (*applies the timeliness leg to the repair of constitutional processes*); [**Article XXX-C**](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
+- Canonical owner: [Chapter Sixteen §5.3 Windows for Particular Steps](../core_16.000_forum_families_escalation_timeliness_support.md#class-repair-window) (16.000 §5.3) (*class repair window*).
+- Upstream: [Timeliness](subcore_03.apex_timeliness_leg.md#timeliness-constitutional) (*deadlines for repairing constitutional processes*) and [**Article XXX-C**](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 - Cluster component: none.
 - Read with:
   - [Timely Resolution](subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution),
@@ -374,40 +374,47 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: when a required seat falls vacant or a process stalls, the responsible party has one deadline to respond and another to finish the repair. A stand-in acts while the problem is fixed. The more critical the system or institution, the sooner the repair is due.*
+*In plain terms: when a constitutional process breaks down, the party responsible has two deadlines. One is for responding and the other is for fixing the problem and publishing the fix. Both start when notice of the problem is logged. A stand-in keeps the work moving so no one has to wait for the repair.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:**
-      - **The two time limits:** The responsible party must respond within the intake target and complete repairs within the integrated resolution outer bound.
-      - **What counts as a breakdown:**
-        - a required seat that falls vacant or cannot act;
-        - a required Charter Role Map, System Charter or Institutional Charter, disclosure, or other published document that is missing or out of date; or
-        - a required procedural step (such as intake, notice, review, handoff, or publication) that stops moving forward or misses its required clock without a lawful basis.
-    - **Rule:** Count both limits from logged notice. Use the tier with the same letter as the class of the responsible system, institution, or adopter.
-      - **Missing or disputed class:** Use Tier C if no class is on record. If the class is disputed, use the more critical class.
-      - **Urgency:** Apply any shorter window required by Rights-Floor urgency.
-    - **Not a defense:** An unlogged or unspecified deadline does not establish the class repair window.
+    - **Covers:** These deadlines apply when a constitutional process breaks down in any of the following ways:
+      - **Vacant or unavailable seat:** A required seat is vacant or its holder cannot act.
+      - **Missing or outdated document:** A required [Charter Role Map](subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map), System Charter, Institutional Charter, disclosure, or other published document is missing or out of date.
+      - **Stalled step:** A required step, such as accepting a case, giving notice, reviewing it, handing it over, or publishing a decision, stalls or misses its deadline without a lawful reason.
+    - **Rule:** Count both deadlines from the moment notice of the breakdown is logged.
+      - **Response:** By the [intake target](subcore_03.continuity_timing_and_urgency.md#defc-i24-intake-target), the responsible party must log the breakdown, name who will act in the meantime, and give the date when it will fix the problem.
+      - **Repair:** By the final deadline for the tier (the integrated resolution outer bound), the responsible party must fix the problem and publish the fix.
+      - **Work during the repair:** Use the published substitute, independent route, or backup authority named in the governing rule. Neither the party responsible for the breakdown nor anyone in its [Material Control Line](subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) may take over the affected work.
+    - **Which deadlines apply:** Find the class of the system, institution, or adopter responsible for the repair. Use the tier with the same letter.
+      - **No class on record:** Use Tier C.
+      - **Disputed class:** Use the more critical class.
+      - **Urgent protection:** Use a shorter deadline whenever the Rights Floor requires it.
+    - **Not a defense:** Leaving a deadline vague or failing to record it does not change the time allowed.
   - **Out of scope:**
-    - disputes about the merits of a matter (which run on the materiality tier of the matter);
-    - any breakdown for which a more specific rule sets its own time limit; and
-    - the specific day or hour time limits themselves (the actual numbers for each tier are set in [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds), not in this definition).
+    - **Deciding the case:** The deadlines for deciding the underlying dispute depend on the [materiality tier](subcore_03.oversight_materiality_and_scrutiny.md#defc-i27-materiality-tier) of that dispute. The repair window sets the time to fix the process itself.
+    - **Specific repair rules:** If another rule in this Constitution sets a deadline for this particular breakdown, that deadline governs.
+  - **Deadline table:** [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) sets the hours and days for each tier.
+    - **Example:** For a Class C institution using the standard Tier C deadlines, both periods start when notice is logged:
+      - **Response:** The Tier C intake target gives the institution 4 calendar days to respond.
+      - **Repair:** The Tier C outer bound gives it 30 calendar days in total to fix the problem and publish the fix. Responding does not restart the clock.
   - **Depends on:**
     - [Timely Resolution](subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution)
     - [Materiality Tier](subcore_03.oversight_materiality_and_scrutiny.md#defc-i27-materiality-tier)
-  - **Governing rule:** [Chapter Sixteen §5 Class repair window](../core_16.000_forum_families_escalation_timeliness_support.md#class-repair-window).
 <a id="class-repair-window-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) — checks whether a matter moves toward resolution and is decided within the time its importance and urgency require.
-
-    **Primary assessment:** Evaluate whether:
-    1. the responsible party logs the breakdown, names the stand-in, and gives the repair date within the applicable response limit, and
-    2. the party makes and publishes the fix within the applicable resolution limit.
+  - **Primary measure:** Use the [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) to check whether the responsible party met both deadlines.
+  - **Primary assessment:** Start with the logged notice of the breakdown.
+    - **Timing:** Which tier and deadlines applied? Were both deadlines counted from that notice?
+    - **Response:** Did the responsible party log the problem, name the stand-in, and give a repair date in time?
+    - **Continuity:** Who handled the work while the problem was being fixed? Was the stand-in independent of the party responsible for the breakdown?
+    - **Completion:** Did the responsible party both make and publish the fix by the repair deadline?
 <a id="class-repair-window-c"></a>
 - **What must hold**
-  - **Primary failure:**
-    - a vacant seat, missing record, or stalled step left past the resolution part without a fix; or
-    - a function passed to the party responsible for the breakdown, or to its Material Control Line, while the breakdown is open.
+  - **Primary failure:** The repair process fails in either of these situations:
+    - **Missed repair deadline:** The repair deadline passes before the responsible party fixes the problem.
+    - **Improper handoff:** While the problem remains open, the affected work passes to the party responsible for the breakdown or to anyone in its [Material Control Line](subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
+  - **Review of delay:** If the problem is still unresolved at the deadline, anyone may ask the forum with authority over the matter to review the delay under [Chapter Sixteen §5.3 Class repair window](../core_16.000_forum_families_escalation_timeliness_support.md#class-repair-window).
 
 ---
 
