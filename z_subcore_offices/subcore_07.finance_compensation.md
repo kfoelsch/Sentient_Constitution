@@ -68,7 +68,7 @@ Public Compensation Office is the constitutional owner of the **public pay sched
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- every public role is paid on one published schedule, by the demands of the work under §4 (*Public Pay Schedule*), and base pay alone meets the Fair Compensation standard of **Article III-C** (*Labor and Economic Floor*);
+- every role this office covers is paid on one published schedule, by the demands of the work under §4 (*Public Pay Schedule*), and base pay alone meets the Fair Compensation standard of **Article III-C** (*Labor and Economic Floor*);
 - no public body sets its own pay, and schedule changes take effect only from the next funding cycle and never single out a public institution for what it found or decided;
 - outcome rewards rest on published measures designed to reward honest reporting, never on the volume of acts against others, how a case is decided, or whether a finding is welcome, and measures that stop tracking their outcomes are retired; and
 - it sets no private pay, judges no one's conduct, orders no forfeiture, and directs no public institution's work.
@@ -136,14 +136,14 @@ The Public Compensation Office is an Independent Office and meets [Chapter Seven
 
 <br>
 
-*In plain terms: public roles are paid in a few published pay categories, and each role is placed in one by what the work demands. Workers can challenge how their work is described. Comparable work gets comparable pay, and the schedule changes only at the start of a funding cycle.*
+*In plain terms: the schedule ties cash pay to comparable private work and adds half as much again in public bonds. The office can raise cash pay for roles that are hard to fill or keep staffed. Workers can challenge how their work is described.*
 
 The office publishes one **public pay schedule** for its adopter, by formula.
 
-<a id="41-pay-categories-and-base-pay"></a>
-#### 4.1 Pay Categories and Base Pay
+<a id="41-pay-categories-and-comparable-work"></a>
+#### 4.1 Pay Categories and Comparable Work
 
-*In plain terms: the demands of the work determine the pay category. Base pay alone must meet the Fair Compensation standard.*
+*In plain terms: the demands of the work determine the pay category. The same criteria apply across institutions.*
 
 The schedule has a small number of published pay categories. The office applies the same criteria across institutions so work of equal value receives comparable pay. In placing each role it weighs:
 
@@ -152,10 +152,42 @@ The schedule has a small number of published pay categories. The office applies 
 - responsibility, including responsibility for others' welfare; and
 - working conditions, including disruptive schedules, emergency availability and hazards that remain after required protections. Extra pay never replaces a duty to eliminate or reduce a hazard.
 
-Base pay alone meets the Fair Compensation standard, before any outcome reward.
+<a id="42-cash-compensation-and-the-private-employment-benchmark"></a>
+#### 4.2 Cash Compensation and the Private Employment Benchmark
 
-<a id="42-public-comment-and-worker-participation"></a>
-#### 4.2 Public Comment and Worker Participation
+*In plain terms: the office compares jobs by what workers do, even when the job titles differ. Cash alone must meet the Fair Compensation standard.*
+
+The office sets regular cash base pay at the **66th percentile** of cash wages for comparable private employment in the relevant labor market. If that amount falls short of the Fair Compensation standard, the office raises base pay to meet it. Bonds, supplements and outcome rewards do not count toward that floor.
+
+- **Comparison:** match work under [§4.1 Pay Categories and Comparable Work](#41-pay-categories-and-comparable-work), accounting for qualifications, experience, hours, benefits and location. Compare wages for equivalent working time.
+- **Evidence:** publish the wage data used, the comparison group and the calculation, subject to [§8 Records, Audit, and Challenge](#8-records-audit-and-challenge). The Public Audit Office verifies the inputs.
+- **No reliable private comparison:** use the demands of the work under [§4.1 Pay Categories and Comparable Work](#41-pay-categories-and-comparable-work) to assign the role to a pay category with public work of equal value. Explain the choice and why a private comparison would be unreliable.
+
+<a id="43-public-bonds-as-compensation"></a>
+#### 4.3 Public Bonds as Compensation
+
+*In plain terms: for every 100 in regular cash base pay, the worker earns another 50 in existing public bonds. The worker bond holding period lasts five years from each purchase, even if the worker leaves service.*
+
+The bond part equals **50% of regular cash base pay**, excluding supplements and outcome rewards. It is earned with base pay and does not depend on results.
+
+- **Purchase:** use current budget revenues to buy outstanding public bonds on the open secondary market for the worker. Count their market value at purchase. No authority may issue debt or borrow to fund this payment.
+- **Shortfall:** if suitable bonds are unavailable at reasonable market prices, pay the uncovered amount in cash when due. Only bonds that mature at or after the end of the worker bond holding period qualify.
+- **Ownership and holding period:** the worker owns the bonds from purchase. The **worker bond holding period** runs for five years from each purchase. During that period the bonds cannot be sold, transferred or pledged. Leaving service changes neither ownership nor the end date. On death they pass to the heirs on the same terms.
+- **Protection:** no one may withhold earned compensation to influence the worker or the institution. The bonds receive the same treatment as comparable bonds held by others, including in restructuring or default.
+
+<a id="44-recruitment-and-retention-supplements"></a>
+#### 4.4 Recruitment and Retention Supplements
+
+*In plain terms: when pay makes it hard to recruit or keep qualified workers, the office can add cash for everyone doing the affected work.*
+
+The office may add a cash supplement to the published schedule when evidence under [§9.1 Processes It Watches](#91-processes-it-watches) shows a persistent recruitment or retention problem and pay materially contributes to it.
+
+- **Coverage:** identify the affected roles by occupation, location, working conditions or circumstances specific to an office. Apply the same rule to all similarly situated workers, including those already serving.
+- **Amount:** limit the increase to what the evidence shows is reasonably necessary to address the shortage. It cannot depend on a finding, decision or outcome.
+- **Review:** publish the evidence, reasons, amount, coverage and next review date. At each review, reassess the need and publish the reasons for continuing, changing or ending the supplement. Schedule changes follow [§4.6 Who Can Change Pay and When](#46-who-can-change-pay-and-when).
+
+<a id="45-public-comment-and-worker-participation"></a>
+#### 4.5 Public Comment and Worker Participation
 
 *In plain terms: anyone may comment on the draft. Affected workers and their representatives can challenge errors in how the office assesses the work.*
 
@@ -163,8 +195,8 @@ The office publishes the formula, its inputs, and its reasons. Any sentient may 
 
 Before setting or revising classifications, the office must invite affected workers and their representatives to describe the work, review the assessment and contest errors. The office must publish reasons for accepting or rejecting corrections. This preserves bargaining rights and gives no one power to set their own pay.
 
-<a id="43-who-can-change-pay-and-when"></a>
-#### 4.3 Who Can Change Pay and When
+<a id="46-who-can-change-pay-and-when"></a>
+#### 4.6 Who Can Change Pay and When
 
 *In plain terms: public institutions cannot set their own pay. Schedule changes must wait until the next funding cycle.*
 
@@ -172,8 +204,8 @@ No public institution, and no governing authority for its own seats, sets or cha
 
 A change to the schedule takes effect only from the start of the next [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle), and no one's base pay is cut during a term except by a change that applies to every comparable role alike.
 
-<a id="44-protection-against-pressure-and-retaliation"></a>
-#### 4.4 Protection Against Pressure and Retaliation
+<a id="47-protection-against-pressure-and-retaliation"></a>
+#### 4.7 Protection Against Pressure and Retaliation
 
 *In plain terms: the office cannot use pay to pressure a public institution or punish it for what it finds, decides, or publishes.*
 
@@ -207,7 +239,7 @@ Pay may not be used to pressure any public institution:
 The office designs rewards with each institution. Before using a new or materially changed reward, it must publish evidence that the design passes these tests:
 
 - **Influence:** identify the long-term result and show how the role holder can materially influence it. Account for outside conditions and differences in case difficulty. Where individual contributions cannot be distinguished reliably, test a team reward under the same conditions and publish how it would be shared.
-- **Public benefit:** compare the expected improvement with base pay alone. Show that the benefit justifies the cost of the reward and its administration without compromising other duties.
+- **Public benefit:** compare the expected improvement with pay under [§4 Public Pay Schedule](#4-public-pay-schedule) alone. Show that the benefit justifies the cost of the reward and its administration without compromising other duties.
 - **Trial without pay consequences:** calculate hypothetical payments using past cases or a trial in which pay stays unchanged. Check whether anyone could gain by:
   - hiding problems, avoiding difficult cases or delaying decisions;
   - shifting costs to others or undermining cooperation; or
@@ -219,7 +251,7 @@ The following rules govern pay:
 - **Measures:** each reward rests on published measures of the long-term results the work exists to produce, under [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do), not on activity, volume, or short-term targets.
 - **Scoring:** use a strictly proper scoring rule for forecasts. Reporting the honest probability or distribution uniquely maximizes the expected score. For point estimates, specify the quantity sought and use a score whose expected value is uniquely highest at the honest estimate.
 - **Share:** the outcome reward is a published share of pay on top of base pay, never so large that a role holder depends on it to live.
-- **Base pay only:** if outcomes cannot be measured reliably or neither an individual nor a team reward passes, the role receives base pay only and the office publishes why.
+- **No outcome reward:** if outcomes cannot be measured reliably or neither an individual nor a team reward passes, the office publishes why. The role keeps all pay due under [§4 Public Pay Schedule](#4-public-pay-schedule).
 
 **Enough evidence:** a single outcome can favor a less accurate forecast. Before forecasts count toward pay, publish and justify how many resolved observations are needed and how the rule accounts for related observations and uncertainty. Apply the rule to the full set of eligible forecasts. No pay decision may rest on a single forecast or an insufficient sample.
 
@@ -324,7 +356,7 @@ For this office:
 
 **Pay equity:** in each yearly report the office compares work of equal value across institutions and, where permitted, across protected characteristics. It examines:
 
-- classification, base pay and access to higher-paid roles;
+- classification, cash base pay, bond payments, recruitment and retention supplements and access to higher-paid roles;
 - eligibility for rewards, amounts actually paid and adjustments to deferred rewards; and
 - differences in total compensation that separate comparisons might hide.
 
@@ -361,7 +393,7 @@ The office watches at least these processes:
 - turnover, retention and shortages of critical competencies; and
 - pay differences for comparable external work, taking account of working conditions and total compensation.
 
-Where staffing problems persist, the office examines whether pay contributes and publishes its conclusions. External rates inform review and never automatically set public pay.
+Where staffing problems persist, the office examines whether pay contributes and publishes its conclusions. The private wage benchmark sets cash base pay under [§4.2 Cash Compensation and the Private Employment Benchmark](#42-cash-compensation-and-the-private-employment-benchmark). A shortage may justify additional cash under [§4.4 Recruitment and Retention Supplements](#44-recruitment-and-retention-supplements).
 
 **Not a ranking:** these measures describe the office's processes. They never rank individual role holders, under [Subcore 2-A §7 Comparable Measures and Guardrails](../subcore_02.010_process_monitoring_statistical_process_control.md#7-comparable-measures-and-guardrails).
 

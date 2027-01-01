@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2027-01-01T01:34:28+00:00",
+  "generated_at": "2027-01-01T01:44:37+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -3506,8 +3506,8 @@
 [220,"#2-why-the-public-compensation-office-exists","2. Why the Public Compensation Office Exists"],
 [220,"#3-independence-and-placement","3. Independence and Placement"],
 [220,"#4-public-pay-schedule","4. Public Pay Schedule"],
-[220,"#43-who-can-change-pay-and-when","4.3 Who Can Change Pay and When"],
-[220,"#44-protection-against-pressure-and-retaliation","4.4 Protection Against Pressure and Retaliation"],
+[220,"#46-who-can-change-pay-and-when","4.6 Who Can Change Pay and When"],
+[220,"#47-protection-against-pressure-and-retaliation","4.7 Protection Against Pressure and Retaliation"],
 [220,"#5-outcome-rewards","5. Outcome Rewards"],
 [220,"#51-designing-outcome-rewards","5.1 Designing Outcome Rewards"],
 [220,"#52-keeping-measures-honest","5.2 Keeping Measures Honest"],

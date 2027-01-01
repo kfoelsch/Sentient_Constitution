@@ -17,19 +17,21 @@
 
 - Upstream: [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*how governing authority is authorized and how assembly members are selected*); [Subcore 19-D §7.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#73-tiered-assemblies) (*the tiered local, regional, and national design*).
 - Subsections:
-  - [§1](#1-purpose-role-and-scope);
-  - [§2](#2-why-assemblies-exist);
-  - [§3](#3-what-assemblies-decide);
-  - [§4](#4-dividing-work-between-tiers);
-  - [§5](#5-how-assemblies-decide);
-  - [§6](#6-executives);
-  - [§7](#7-community-referendums);
-  - [§8](#8-emergencies);
-  - [§9](#9-limits-on-every-assembly);
-  - [§10](#10-members-pay);
-  - [§11](#11-foreign-affairs-treaties-and-diplomatic-service).
-- Attached subcore: [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation).
-- Attached subcore: [Subcore 17-B Public Spending and the Economic Cycle](subcore_17.020_public_spending.md#subcore-17-b-public-spending-and-the-economic-cycle).
+  - Purpose and powers:
+    - [§1](#1-purpose-role-and-scope)
+    - [§2](#2-why-assemblies-exist)
+    - [§3](#3-what-assemblies-decide)
+    - [§4](#4-dividing-work-between-tiers)
+  - Decisions and emergencies:
+    - [§5](#5-how-assemblies-decide)
+    - [§6](#6-executives)
+    - [§7](#7-community-referendums)
+    - [§8](#8-emergencies)
+  - Limits, pay and foreign affairs:
+    - [§9](#9-limits-on-every-assembly)
+    - [§10](#10-members-pay)
+    - [§11](#11-foreign-affairs-treaties-and-diplomatic-service)
+- Attached subcore: [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation) and [Subcore 17-B Public Spending and the Economic Cycle](subcore_17.020_public_spending.md#subcore-17-b-public-spending-and-the-economic-cycle).
 - Downstream: [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6) (*forum review of emergency measures*); adopted implementation text that names an adopter's assemblies, tiers, and published tier matters.
 </details>
 
@@ -230,7 +232,7 @@ The following limits apply at every established tier.
 - **Term:** an executive serves for one **executive term** of up to 5 years from being chosen, whether chosen at the start or as a replacement after a vote of no confidence.
 - **One more term:** the assembly may choose the same sentient for one further term, consecutive or not. No sentient serves in the executive of the same tier for more than two terms in all.
 - **No command of the defense forces:** the executive does not command the defense forces. They answer to the national assembly through the Defense Commissioner, under [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).
-- **Separate seats:** the executive initiates and carries out acts; recording and challenge stay in separate seats under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
+- **Separate seats:** the executive initiates and carries out acts. Recording and challenge stay in separate seats under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
 
 <a id="63-tie-breaking-vote"></a>
 #### 6.3 Tie-Breaking Vote
@@ -304,7 +306,10 @@ A declaration lapses unless the assembly confirms it in time, and the renewal ti
 
 Two emergencies start and end by published figures, so *Declared, then confirmed* in §8.2 (*Declaring and Confirming*) and *Revocable by the assembly* in §8.8 (*Ending, Challenge, and Afterward*) do not apply to them:
 
-- **Capacity emergencies:** an *Institutional breakdown* emergency that begins because no backup in a matter's escalation chain has capacity is declared automatically when its published trigger is met, needs no confirmation, cannot be revoked by the assembly while the trigger holds, and ends automatically when capacity is restored, under [Chapter Sixteen §7.3 Starting and Ending a Capacity Emergency](core_16.000_forum_families_escalation_timeliness_support.md#73-starting-and-ending-a-capacity-emergency).
+- **Capacity emergencies:** when no backup in a matter's escalation chain has capacity, these rules govern the *Institutional breakdown* emergency:
+  - it is declared automatically when its published trigger is met;
+  - it needs no confirmation and cannot be revoked by the assembly while the trigger holds; and
+  - it ends automatically when capacity is restored, under [Chapter Sixteen §7.3 Starting and Ending a Capacity Emergency](core_16.000_forum_families_escalation_timeliness_support.md#73-starting-and-ending-a-capacity-emergency).
 - **Automatic health emergencies:** a *Public health emergency* is declared automatically, for the tier matching the spread or the affected area, when the Public Health Office certifies that a published threshold is crossed under [Public Health Office §5 Emergency Thresholds](z_subcore_offices/subcore_07.living_health.md#5-emergency-thresholds):
   - **No confirmation needed:** the declaration needs no confirmation, cannot be revoked while the threshold holds, and ends when the office certifies the exit threshold met; and
   - **Ordinary route stays open:** the tier may still declare one in the ordinary way before a threshold is crossed.
@@ -325,7 +330,10 @@ When a health emergency starts automatically, these measures protect sentients a
     - stopping the supply and use of the named source, such as a water supply, a food, or a medicine, until tests show it is safe;
     - safe food, water, medicine, cooling, clean air, or shelter, free to all who need it, with help to leave for those who choose to; and
     - testing and treatment for those exposed, offered free and at once, never compelled.
-- **Individual process and support:** isolation at home may follow a published rule that applies to anyone who tests positive, with review on request. Any other isolation or quarantine is ordered by the tier's health services for one named sentient on the office's published criteria, with prompt review under [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*). The office's scheduled support comes with each order while it lasts.
+- **Individual process and support:** the following rules apply:
+  - isolation at home may follow a published rule that applies to anyone who tests positive, with review on request;
+  - any other isolation or quarantine is ordered by the tier's health services for one named sentient on the office's published criteria, with prompt review under [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*); and
+  - the office's scheduled support comes with each order while it lasts.
 - **How a measure ends:** no vote ends a preventive measure. Each ends when the office certifies the exit threshold met, or earlier when the office certifies, on data the Public Audit Office verifies, that it no longer helps.
 - **Closures stay with the tier:** the closure of named venues is used only by an act of the tier's executive naming each one. Each such act must be confirmed by the tier's assembly within the Tier 2 window or it lapses, and the assembly may revoke it at any time. The same holds for production orders under §8.5 (*Emergency Production Orders*).
 
@@ -450,7 +458,7 @@ Every assembly is bound by these limits:
 <a id="10-members-pay"></a>
 ### 10. Members' Pay
 
-*In plain terms: assembly members are paid well, so that a bribe is less tempting. Half of their pay comes in public bonds they must hold for years after they leave, so they lose if they let debt or inflation run away. A small part depends on whether ordinary incomes rose while they served. All together, pay is meant to sit near twice the average wage, in line with democracies where corruption is low.*
+*In plain terms: assembly members are paid well, so that a bribe is less tempting. They receive existing public bonds equal in face value to their cash pay and must hold them for years after they leave, so they lose if they let debt or inflation run away. A small part depends on whether ordinary incomes rose while they served. All together, pay is meant to sit near twice the average wage, in line with democracies where corruption is low.*
 
 Every member of an assembly, elected or drawn by lot, is paid by formula, not by the assembly's choice. The formula serves three ends:
 
@@ -472,7 +480,7 @@ The Public Information Office's figures are verified by the [Public Audit Office
 <a id="102-the-bond-part"></a>
 #### 10.2 The Bond Part
 
-The bonds a member receives as pay are held on these terms:
+The Public Tax Office must buy the bond part on the open secondary market from outstanding bonds of the tier the assembly serves. It must pay the market price from current budget revenues. No authority may issue debt or borrow to fund this payment. The face value due under [§10.1 The Three Parts](#101-the-three-parts) stays the same whatever the purchase price.
 
 **Terms and lock**
 
@@ -526,7 +534,9 @@ This section governs foreign affairs, treaties, and diplomatic representation fo
 The national executive conducts foreign policy and diplomatic negotiations, subject to the rules and oversight of the national assembly under [§6 Executives](#6-executives):
 
 - **Accountable direction:** foreign-policy direction, alliances, diplomatic recognition, and treaty negotiation belong to the national executive, which answers to the national assembly and may be removed by a vote of no confidence.
-- **Competency-gated diplomatic service:** ambassadors, envoys, and diplomatic staff are selected through published competency gates under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways). Political donations, personal patronage, or factional loyalty never qualify a candidate or substitute for the competency gate.
+- **Competency-gated diplomatic service:** the following rules apply:
+  - ambassadors, envoys, and diplomatic staff are selected through published competency gates under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways); and
+  - political donations, personal patronage, or factional loyalty never qualify a candidate or substitute for the competency gate.
 - **Influence and conflict disclosure:** diplomatic officials and negotiators are covered by:
   - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
   - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
@@ -539,9 +549,14 @@ No treaty or binding international agreement binds the polity unless it meets al
 
 **Publication, evaluation, and ratification**
 
-- **No secret treaties:** the full text of every negotiated treaty or binding international agreement is published before ratification. Narrow, time-limited operational annexes (such as defense deployment coordinates) may be withheld from public release only on the operational-secrecy standard of [§8 Emergencies](#8-emergencies), and must still be disclosed in full to the national assembly's oversight members and to the [Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office) for independent review.
+- **No secret treaties:** the following rules apply:
+  - the full text of every negotiated treaty or binding international agreement is published before ratification;
+  - narrow, time-limited operational annexes (such as defense deployment coordinates) may be withheld from public release only on the operational-secrecy standard of [§8 Emergencies](#8-emergencies); and
+  - those annexes must still be disclosed in full to the national assembly's oversight members and to the [Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office) for independent review.
 - **Pre-ratification evaluation:** before the national assembly votes, the [Public Policy Office](z_subcore_offices/subcore_07.planning_policy.md#public-policy-office) publishes an evaluation of the agreement's material effects, and the agreement is screened against the Chapter Four Rights Floor and [Chapter Twenty-Two Expansion, Supremacy, and External Legal Orders](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders).
-- **Assembly ratification:** an ordinary binding international agreement requires ratification by a majority of the national assembly. Any treaty or agreement that touches Chapter Four (*Foundational Rights*) rights, defense commitments, territorial or jurisdictional authority, or long-term binding obligations requires two-thirds of the national assembly under [§5 How Assemblies Decide](#5-how-assemblies-decide).
+- **Assembly ratification:** the voting threshold depends on the agreement:
+  - an ordinary binding international agreement requires ratification by a majority of the national assembly; and
+  - any treaty or agreement that touches Chapter Four (*Foundational Rights*) rights, defense commitments, territorial or jurisdictional authority, or long-term binding obligations requires two-thirds of the national assembly under [§5 How Assemblies Decide](#5-how-assemblies-decide).
 
 **Registration and constitutional floor**
 
@@ -553,7 +568,11 @@ No treaty or binding international agreement binds the polity unless it meets al
 
 A polity adopter owes covered sentients abroad neutral, non-discriminatory consular protection and travel or identity credentials:
 
-- **Insulated from executive retaliation:** consular protection, travel and identity credentials, assistance to detained or displaced sentients abroad, and external-law conflict documentation are administered by the independent [Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office) so that no executive may withhold protection or credentials from political opponents, dissenters, or disfavored groups.
+- **Insulated from executive retaliation:** the independent [Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office) administers the following services so that no executive may withhold protection or credentials from political opponents, dissenters, or disfavored groups:
+  - consular protection;
+  - travel and identity credentials;
+  - assistance to detained or displaced sentients abroad; and
+  - external-law conflict documentation.
 - **External-prohibition safeguards:** where a foreign legal order threatens a covered sentient for a [Protected Characteristic](z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics) or constitutionally protected conduct, both the diplomatic service and the Public Consular and Treaty Office apply the exposure-risk and non-assistance protections of [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation).
 
 <a id="12-statistical-process-control-in-assemblies"></a>
