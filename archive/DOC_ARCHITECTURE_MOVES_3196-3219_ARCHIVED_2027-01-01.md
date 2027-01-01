@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3218
+# Archived doc_architecture move history: moves 3196–3219
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -56,3 +56,5 @@ The ledger's safety entry in §5.1 now also shows serious incidents, dangers rem
 The ledger's safety entry in §5.1 shows verified negligence and gaming, and §6.1.3 follows the same line.
 
 **Three thousand two hundred and eighteenth move (Replace the Google Translate drafts in the charters chapter, custodian, asked in session, 2026-12-31; process record only).** 59 sections of Chapter Five are [redrafted](../project/translation_drafts/2026-12-31/ch05_charters_redraft/README.md) in Russian, Telugu, Thai, Turkish, Urdu, and Vietnamese, using the key-term list, and the drafts they replace are removed from the December 25 batch. Claude Sonnet did the drafting, with Claude Haiku for Vietnamese, after a test of both. **Custodian decision:** delegate translation work to lower-cost models wherever their translations are good enough. The rule is in [AGENTS.md](../AGENTS.md) and [MEMLOG.md](../project/MEMLOG.md), and the [quality scorecard](../project/translation_drafts/TRANSLATION_QUALITY.md) records which model passed for each language. The drafts are unreviewed and unpublished. No published translation or constitutional text changed.
+
+**Three thousand two hundred and nineteenth move (Test public outcome rewards and protect public pay, custodian, asked in session, 2026-12-31).** The Public Compensation Office now weighs the full demands of work with worker participation, checks pay equity and staffing, and tests individual or team rewards for influence, public benefit and gaming before use. It stops harmful accruals pending independent review and protects deferred balances through corrections, missing evidence and changes of custody. Chapter Two §19.1.1 aligns public rewards and settlement with these tests. The Risk and Stewardship Offices use the shared forecast rule so honest reporting maximizes the expected score and a single result cannot decide pay.

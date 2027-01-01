@@ -345,7 +345,11 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Primary failure:** Any of the following breaks this rule:
     - **Lack of authority:** Someone issues or enforces an order as binding without lawful constitutional authority.
     - **Failure to comply:** Someone ignores, stalls, or evades a binding order.
-    - **Excessive enforcement:** The enforcement body goes further, acts more harshly, or keeps acting longer than the order allows.
+    - **Excessive enforcement:** The enforcement body exceeds the scope of the order if it:
+      - applies the order to anyone or anything the order does not cover,
+      - takes an action the order does not authorize,
+      - uses harsher measures than the order allows, or
+      - continues any measure longer than the order allows, including after the order has been fulfilled or lifted.
 
 ---
 

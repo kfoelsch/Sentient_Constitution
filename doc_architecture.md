@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3218:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3218_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3218_ARCHIVED_2027-01-01.md) (base commit `ce919b92a8`). Entries retain their original wording.
-
-**Three thousand two hundred and nineteenth move (Test public outcome rewards and protect public pay, custodian, asked in session, 2026-12-31).** The Public Compensation Office now weighs the full demands of work with worker participation, checks pay equity and staffing, and tests individual or team rewards for influence, public benefit and gaming before use. It stops harmful accruals pending independent review and protects deferred balances through corrections, missing evidence and changes of custody. Chapter Two §19.1.1 aligns public rewards and settlement with these tests. The Risk and Stewardship Offices use the shared forecast rule so honest reporting maximizes the expected score and a single result cannot decide pay.
+**Historical moves 3196–3219:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3219_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3219_ARCHIVED_2027-01-01.md) (base commit `2d10e9db31`). Entries retain their original wording.
 
 **Three thousand two hundred and twentieth move (Let buyers fire contractors who do not perform, custodian, asked in session, 2026-12-31; changes meaning).** The custodian asked for the ability to fire contractors who are not performing, with clear boundaries. [Public Contracting Office §7](z_subcore_offices/subcore_07.finance_contracting.md#7-managing-the-contract) is split into three parts, and its earlier text is now §6.2.1:
 
@@ -1896,5 +1894,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and sixty-seventh move (Binding orders in plain language, custodian, asked in session, 2027-01-01).** Rewrote Def.A-S1.4 Binding Order to separate the kinds of orders, what they must say, when they take effect, and what happens during review. Made the existing immediate effect of interim and emergency measures explicit under Chapter Eighteen §3. Turned the assessment into practical questions and grouped failures by cause. No change to the governing rules.
 
 **Three thousand two hundred and sixty-eighth move (Liberty restrictions in Binding Order, custodian, asked in session, 2027-01-01).** Def.A-S1.4 names detention, house arrest, and imprisonment as examples of liberty restrictions a forum may order. It distinguishes them from standing locks and links to the existing safeguards in Chapter Twelve §4.4.5. No new enforcement authority.
+
+**Three thousand two hundred and sixty-ninth move (Scope of enforcement, custodian, asked in session, 2027-01-01).** Def.A-S1.4 Binding Order explains excessive enforcement in terms of who and what the order covers, the actions it authorizes, how harsh those actions may be, and when enforcement must stop. Wording only.
 
 **Next file:** [README.md](README.md)
