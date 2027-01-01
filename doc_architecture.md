@@ -1777,27 +1777,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3202:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3202_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3202_ARCHIVED_2026-12-31.md) (base commit `e1af63e085`). Entries retain their original wording.
+**Historical moves 3136–3206:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3206_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3206_ARCHIVED_2026-12-31.md) (base commit `f09d140ae9`). Entries retain their original wording.
 
 **Historical moves 3196–3196:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3196_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3196_ARCHIVED_2027-01-01.md) (base commit `190925a5f`). Entries retain their original wording.
-
-**Three thousand two hundred and third move (Rename the definition files, Codex, asked in session, 2026-12-31; filenames and links only).** The 39 files in `z_subcore_definitions/` now use the Chapter Three category and topic in their names. Updated live references, the naming rule and audit, and the generated files. The file comparison found no other wording changes. Definition IDs, reading order, and sign-offs stay in place.
-
-**Three thousand two hundred and fourth move (Update translated definition paths, Codex, asked in session, 2026-12-31; links and fingerprints only).** Renamed the translated definition files and updated links and source fingerprints in translations and drafts. The comparison found no changes to translated wording.
-
-**Three thousand two hundred and fifth move (Bring the Sentience and Personhood definitions in line with the core, Claude Code, asked in session, 2026-12-31; changes meaning).** The custodian approved all eight changes and the cleanup from the consistency check on [Sentience and Personhood](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md).
-
-- **Contested status (Def.P1.2, P1.5, P1.6):** the filing rule now carries Article VI-B on the entity's own claim and on training a system to claim or deny sentience. A credible sign means full default inclusion until status is decided, and no longer reads as affirmed status. The limits on changing or inspecting the entity while a case is open are stated, and the status record keeps each order or consent and who holds the preserved prior state.
-- **Filing first (Def.P1.1, P1.3, P1.5):** for AI systems under Article XVII-E, whoever finds a credible sign files before any further inspection or change.
-- **Dignity (Def.P-I3):** humiliation and degradation are never justified. Article VI-C joins the failure line.
-- **LEQU (Def.P-I6):** other uses follow Subcore 10-D §3.2, which now also permits the open-licensing fee that Article XXIII-G already set.
-- **Sentient (Def.P1.7):** every sentient is a member of the Constitutional Community and holds equal dignity, without "possible". The burden falls on whoever would withhold protection once a case is open.
-- **Natural Systems Standing (Def.P-I8):** Continuity is the primary measure and Participation the secondary one.
-- **Cleanup:** the protection levels and the filing rule are each explained once, split lists are rejoined, and the contents table lists Def.P1.1 to Def.P1.8.
-
-CF-15.475, its schema, and its validator follow with an optional field for change and inspection. No signed file changed.
-
-**Three thousand two hundred and sixth move (State that a subclass rule never narrows who counts as a sentient, Claude Code, asked in session, 2026-12-31; changes meaning).** [Def.P1.7](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient) (*Sentient*) let a subclass rule narrow who counts "unless" it "expressly" said so, while the Def.P1 introduction barred it. The custodian chose never. The exception is gone from the entry and its plain-terms line. Rules for a Developing Sentient or a Derived Sentient may only add to the base entry. No signed file changed.
 
 **Three thousand two hundred and seventh move (Spell out which conflict rules bind contracting evaluators, custodian, asked in session, 2026-12-31; clarification).** [Public Contracting Office](z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office) §3 said only that "*No stake* and *After leaving* also bind every evaluator". It now separates the named parties (every firm that bids on a public contract, and its affiliates) from the evaluators, links the two rules in Subcore 7-A §7.6, and says what each means for an evaluator. Who is bound and what they must do are unchanged.
 
@@ -1945,5 +1927,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and fifty-fourth move (Correct the number of parts in Chapter Four, 2026-12-31).** Chapter Four has seven parts, A to G. Chapter One section 6.3 said "four parts" and the chart note in Chapter Four said "five source parts". Both now say seven. Claude found this while preparing the Chapter One translation. No constitutional meaning changed.
 
 **Three thousand two hundred and fifty-fifth move (Draft Chapter One in all 19 languages, custodian, asked in session, 2027-01-01; process record only).** Claude Sonnet drafted all 21 sections of Chapter One in all 19 languages, and a separate pass checked every line against the English. The [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) records the tool and the errors found, and the [drafts](project/translation_drafts/2026-12-31/ch01_constitutional_map_redraft/README.md) include the guide. The name of the whole document now has one wording in each language across the Preamble, Chapter One, and charters drafts, and "merged hosting" is reworded in the charters drafts. The drafts are unreviewed and unpublished. No English text, published translation, or constitutional meaning changed.
+
+**Three thousand two hundred and fifty-sixth move (Value assembly pay bonds at purchase, custodian, asked in session, 2027-01-01).** Chapter Seventeen §§10.1 and 10.2 now credit each purchase at market value on its purchase date so the bond part equals the cash part even when bonds trade above or below face value. The Public Tax Office pays any shortfall in cash when suitable bonds are unavailable at reasonable prices. Later price changes leave the credit unchanged. The funding rules, bond lock and outcome formula stay in force.
 
 **Next file:** [README.md](README.md)

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3202
+# Archived doc_architecture move history: moves 3136–3206
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -145,3 +145,21 @@ One detail changes: the random start is read one digit at a time instead of two,
 **Three thousand two hundred and first move (List what the Public Contracting Office owns as bullets, custodian, asked in session, 2026-12-31; layout only).** The opening ownership statement in [Public Contracting Office](../z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office) now lists its three subjects as bullets. The words and their meaning are unchanged.
 
 **Three thousand two hundred and second move (Prepare the definition rename, Codex, asked in session, 2026-12-31; tooling only).** The definition index and chapter number audit accept the new definition filenames. The owner line audit recognizes apex files under either name. Sign-off comparison ignores displayed Markdown filenames, and the translation definition fixture locates Standing by its topic. No signed wording or sign-offs changed.
+
+**Three thousand two hundred and third move (Rename the definition files, Codex, asked in session, 2026-12-31; filenames and links only).** The 39 files in `z_subcore_definitions/` now use the Chapter Three category and topic in their names. Updated live references, the naming rule and audit, and the generated files. The file comparison found no other wording changes. Definition IDs, reading order, and sign-offs stay in place.
+
+**Three thousand two hundred and fourth move (Update translated definition paths, Codex, asked in session, 2026-12-31; links and fingerprints only).** Renamed the translated definition files and updated links and source fingerprints in translations and drafts. The comparison found no changes to translated wording.
+
+**Three thousand two hundred and fifth move (Bring the Sentience and Personhood definitions in line with the core, Claude Code, asked in session, 2026-12-31; changes meaning).** The custodian approved all eight changes and the cleanup from the consistency check on [Sentience and Personhood](../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md).
+
+- **Contested status (Def.P1.2, P1.5, P1.6):** the filing rule now carries Article VI-B on the entity's own claim and on training a system to claim or deny sentience. A credible sign means full default inclusion until status is decided, and no longer reads as affirmed status. The limits on changing or inspecting the entity while a case is open are stated, and the status record keeps each order or consent and who holds the preserved prior state.
+- **Filing first (Def.P1.1, P1.3, P1.5):** for AI systems under Article XVII-E, whoever finds a credible sign files before any further inspection or change.
+- **Dignity (Def.P-I3):** humiliation and degradation are never justified. Article VI-C joins the failure line.
+- **LEQU (Def.P-I6):** other uses follow Subcore 10-D §3.2, which now also permits the open-licensing fee that Article XXIII-G already set.
+- **Sentient (Def.P1.7):** every sentient is a member of the Constitutional Community and holds equal dignity, without "possible". The burden falls on whoever would withhold protection once a case is open.
+- **Natural Systems Standing (Def.P-I8):** Continuity is the primary measure and Participation the secondary one.
+- **Cleanup:** the protection levels and the filing rule are each explained once, split lists are rejoined, and the contents table lists Def.P1.1 to Def.P1.8.
+
+CF-15.475, its schema, and its validator follow with an optional field for change and inspection. No signed file changed.
+
+**Three thousand two hundred and sixth move (State that a subclass rule never narrows who counts as a sentient, Claude Code, asked in session, 2026-12-31; changes meaning).** [Def.P1.7](../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient) (*Sentient*) let a subclass rule narrow who counts "unless" it "expressly" said so, while the Def.P1 introduction barred it. The custodian chose never. The exception is gone from the entry and its plain-terms line. Rules for a Developing Sentient or a Derived Sentient may only add to the base entry. No signed file changed.
