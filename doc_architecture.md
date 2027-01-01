@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3227:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3227_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3227_ARCHIVED_2027-01-01.md) (base commit `383b336114`). Entries retain their original wording.
-
-**Three thousand two hundred and twenty-eighth move (List the contents of the contracting office's yearly report, custodian, asked in session, 2026-12-31; reorganization, changes no rule).** The yearly report in [Public Contracting Office §11](z_subcore_offices/subcore_07.finance_contracting.md#11-records-audit-and-challenge) was one long sentence. It is now a grouped list with the same items, in its own §8.2. Section 8 is split to hold it: §8.1 Public Trail, §8.2 Yearly Report, and §8.3 Challenge and Sharing.
+**Historical moves 3196–3228:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3228_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3228_ARCHIVED_2027-01-01.md) (base commit `3b99e48520`). Entries retain their original wording.
 
 **Three thousand two hundred and twenty-ninth move (Protect public competition through delivery, custodian, asked in session, 2026-12-31).** The Public Contracting Office separates qualification from scoring, counts whole-life costs once, protects bid preparation and disclosure, and checks low bids, independent control and material subcontractors. Cumulative changes that alter competition require rebidding. Chapter Sixteen and Subcore 15-A route those disputes to the Public Contracting Chamber. Payment protections reach every subcontract level, with automatic compensation for unjustified delay. Supplier transfer tests, linked records and additional monitoring expose dependency and performance risks. Clarified office coordination and authorized payments.
 
@@ -1880,5 +1878,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Three thousand two hundred and seventy-sixth move (Draft Chapter Two, Part A in all 19 languages, custodian, asked in session, 2027-01-01; process record only).** Claude Sonnet drafted all 43 sections of Part A in all 19 languages, and a separate pass checked every line against the English. The [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) records the tool and the errors found, and the [drafts](project/translation_drafts/2026-12-31/ch02_part_a_purpose_and_flourishing/README.md) include the guide and title lists for the whole chapter. Parts B to F are not drafted. The title "Engaging Risk" is reworded in the Chinese and Vietnamese Preamble drafts. The drafts are unreviewed and unpublished. No English text, published translation, or constitutional meaning changed.
 
 **Three thousand two hundred and seventy-seventh move (Due process in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.8 explains notice, the chance to respond, reasons, the official record, and review. Questions follow a decision through review. An example shows how closing a case early can deny a hearing. Wording only.
+
+**Three thousand two hundred and seventy-eighth move (Challenging enforcement, custodian, asked in session, 2027-01-01).** The plain-language summary of Def.A-S1.9 Enforcement Record explains that someone who agrees with the finding can still challenge enforcement that causes unjustified harm or goes beyond what was authorized. Wording only.
 
 **Next file:** [README.md](README.md)

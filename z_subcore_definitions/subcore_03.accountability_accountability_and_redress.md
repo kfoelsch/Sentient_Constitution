@@ -640,7 +640,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: a forum records who may freeze or seize assets or use force, what they may do, and why. Only immediate danger to life permits acting first. You can challenge excessive enforcement even if you agree with the underlying finding.*
+*In plain terms: a forum records who may freeze or seize assets or use force, what they may do, and why. Only immediate danger to life permits acting first. You can challenge enforcement that causes unjustified harm or goes beyond what was authorized, even if you agree with the underlying finding.*
 
 - **What it is**
   - **In scope:**

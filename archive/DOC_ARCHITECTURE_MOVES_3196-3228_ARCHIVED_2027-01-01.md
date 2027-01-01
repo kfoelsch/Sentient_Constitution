@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3227
+# Archived doc_architecture move history: moves 3196–3228
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -90,3 +90,5 @@ Section 4 says how sales, leases, and concessions are scored and sized. Section 
 - **Ratings (new §5.5):** a rating counts only through the published weight, never as a cutoff, and old results fade. A firm that loses every bid because of its rating may ask for a review.
 
 The grounds, the ban on cutoffs, and the fading of old results were set in drafting and are open to the custodian's change.
+
+**Three thousand two hundred and twenty-eighth move (List the contents of the contracting office's yearly report, custodian, asked in session, 2026-12-31; reorganization, changes no rule).** The yearly report in [Public Contracting Office §11](../z_subcore_offices/subcore_07.finance_contracting.md#11-records-audit-and-challenge) was one long sentence. It is now a grouped list with the same items, in its own §8.2. Section 8 is split to hold it: §8.1 Public Trail, §8.2 Yearly Report, and §8.3 Challenge and Sharing.
