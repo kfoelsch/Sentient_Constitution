@@ -786,27 +786,45 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: a Formation Check verifies that covered office-holders meet the published standing requirements and hold office in their own right for the Chartered Party's stated purpose. It is a verification, not a license to form or operate an institution.*
+*In plain terms: A Formation Check asks two questions about each key office. Does the holder meet the published requirements? Do they hold the office in their own right and use it for the organization's stated purpose? The Formation Check does not decide whether an institution may form or operate.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The published, verifiable check under [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](../core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) of covered office-holders' standing and authenticity, plus the structural safeguards for other staff stated there. It creates no lock, hold, bar, or Standing Record.
-    - **Rule:** Apply the published, verifiable standing and authenticity check and the stated structural safeguards for other staff.
-    - **Not a defense:** Belief, identity, or unverified allegations cannot substitute for verified evidence.
+    - **Covers:** A Chartered Party of Class L or higher must check the offices listed in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](../core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity). These include governing roles and roles that control essential funds, keys, or official records.
+    - **Rule:** The Chartered Party must show how it checked each covered office and how it protects other staff.
+      - **Office-holders:** Before someone takes a covered office, check that they qualify and that they will serve the Chartered Party's stated purpose in their own right.
+      - **Other staff:** Check the safeguards for staff as a group:
+        - Do hiring, pay, promotion, or dismissal rules reward conduct that undermines the Chartered Party's stated purpose?
+        - Can staff report problems and refuse unlawful or unconstitutional instructions without penalty?
+        - Are their labor and economic rights protected?
+      - **Published statement:** Before the Chartered Party exercises authority over others, its governing authority must publish the results with the System Charter or Institutional Charter, cite the evidence, and name who verified each part.
+    - **Not a defense:** Beliefs, identity, group membership, reputation, and unverified accusations cannot take the place of verified evidence.
   - **Out of scope:**
-    - substituting belief, identity, group membership, reputation, or unverified allegations for verified standing, conduct, control, rewards, and protected voice,
-    - screening individual staff who hold no covered office.
+    - **Permission to operate:** The Formation Check gives no one the power to approve or block the formation or operation of an institution.
+    - **New restrictions:** The Formation Check itself creates no lock, hold, bar, or Standing Record.
+    - **Individual staff screening:** Staff who hold no covered office are not checked one by one.
 <a id="formation-check-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Accountability and Oversight measurement families, scaled to the office's material authority and the Chartered Party's class.
-
-    **Primary assessment:** Apply [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](../core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) using verified Standing Records:
-    - **Standing limb:** check against locks, any applicable Interim Hold, competency requirements, and disclosed conflicts;
-    - **Authenticity limb:** check from control, interests and rewards, conduct, and protected voice; and
-    - **Observed operation:** [Chapter Nine Institutional Alignment Certification](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification) tests the published statement against observed operation.
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family). Match the depth of the Formation Check to the authority the office actually carries and the Chartered Party's class.
+    - **Primary assessment:** Apply [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](../core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity). Use verified Standing Records. A first-time founder cannot fail simply because they have no Standing Record.
+      - **Standing:** Does the holder qualify for this office?
+        - Does any lock or Interim Hold prevent them from taking this office?
+        - Do they meet the published competency requirements and have any required clearance?
+        - Have they disclosed all conflicts of interest? Has someone independent of the holder cleared each conflict? Has any required cooling-off period passed?
+      - **Authenticity:** Does the holder act in their own right and for the Chartered Party's stated purpose?
+        - **Control:** Who can direct, fund, replace, or reward the holder?
+        - **Interests and rewards:** What does the holder stand to gain? Do their incentives reward serving the stated purpose or breaking the published rules?
+        - **Conduct:** What does verified evidence show about how the holder has acted in this kind of role? For example, have they concealed problems or retaliated against someone who reported them?
+        - **Protected voice:** Can the holder refuse unlawful or unconstitutional instructions and safely report suspected wrongdoing in practice?
+      - **Verification:** Under [Chapter Nine Institutional Alignment Certification](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification), the forum compares the published statement with how the institution actually operates.
+    - **Example:** An Institutional Charter says the treasurer controls payments. The forum finds that an undisclosed donor can direct payments and replace the treasurer for refusing. The forum must take that evidence of control into account.
 <a id="formation-check-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to accept an unsupported attestation, use protected belief or association as a finding, treat the Formation Check as a gate on forming or operating an institution, or label the Formation Check complete when the published evidence does not support it.
+  - **Primary failure:** Any of the following breaks the rule:
+    - **Unsupported assurance:** A reviewer accepts someone's word that the requirements are met without checking the evidence.
+    - **Improper evidence:** A reviewer treats a protected belief or association as proof that someone qualifies or fails to qualify.
+    - **Permission required:** Someone makes forming or running an institution depend on passing the Formation Check.
+    - **Unsupported result:** Someone declares the Formation Check complete even though the published evidence does not support that conclusion.
 
 ---
 

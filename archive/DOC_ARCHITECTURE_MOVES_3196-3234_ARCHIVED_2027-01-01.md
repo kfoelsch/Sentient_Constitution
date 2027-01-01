@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3233
+# Archived doc_architecture move history: moves 3196–3234
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -102,3 +102,5 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and thirty-second move (Clarify how sales, leases and concessions are valued, custodian, asked in session, 2026-12-31; wording only).** Public Contracting Office §4 identifies the property or rights valued for each transaction and links the cost calculation to §4.2.1. The higher of the cost and risk tiers still governs.
 
 **Three thousand two hundred and thirty-third move (Explain what to subtract from whole-life cost, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 gives remaining value and money from recovered materials their own deduction bullet, separate from disposal costs. The calculation is unchanged.
+
+**Three thousand two hundred and thirty-fourth move (Explain whole-life costs and divide planning before bidding, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 now separates plans and estimates, the calculation, its public explanation and time to bid. Four plain-language bullets explain what the buyer publishes. The scoring and supplier transfer references point to §4.3.2. No duty or deadline changes.

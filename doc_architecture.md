@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3233:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3233_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3233_ARCHIVED_2027-01-01.md) (base commit `d676f0e531`). Entries retain their original wording.
-
-**Three thousand two hundred and thirty-fourth move (Explain whole-life costs and divide planning before bidding, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 now separates plans and estimates, the calculation, its public explanation and time to bid. Four plain-language bullets explain what the buyer publishes. The scoring and supplier transfer references point to §4.3.2. No duty or deadline changes.
+**Historical moves 3196–3234:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3234_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3234_ARCHIVED_2027-01-01.md) (base commit `d05db853f9`). Entries retain their original wording.
 
 **Three thousand two hundred and thirty-fifth move (Explain how bids are checked, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.5 separates low prices, independent bid counts, a single independent bid and signs of an arranged result. The default threshold, opportunity to explain and referral rules stay the same.
 
@@ -1880,5 +1878,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Three thousand two hundred and eighty-second move (Enforcement Record in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.9 explains who may act, when to return to the forum, what to publish or protect, and how to challenge a finding or the way an order was carried out. Review questions and grouped examples explain how to recognize a failure. Wording only.
 
 **Three thousand two hundred and eighty-third move (Force Majeure in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.10 uses a power outage and a neglected backup generator to explain the limits of temporary relief. Review questions cover preparation, actual effects, and emergency measures. Separate bullets explain which duties must resume when conditions stabilize. Wording only.
+
+**Three thousand two hundred and eighty-fourth move (Formation Check in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.11 separates checks on office-holders from safeguards for other staff. Questions explain how to verify qualifications, control, incentives, conduct, and protected reporting. A treasurer example shows how actual control can differ from what the Institutional Charter says. Wording only.
 
 **Next file:** [README.md](README.md)
