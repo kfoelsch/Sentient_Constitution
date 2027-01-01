@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3191
+# Archived doc_architecture move history: moves 3136–3192
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -125,3 +125,5 @@ One detail changes: the random start is read one digit at a time instead of two,
 **Three thousand one hundred and ninetieth move (Record the custodian's sign-off on Subcore 19-D, custodian, asked in session, 2026-12-30; record only).** The custodian signed off on Subcore 19-D Sortition Integrity, covering the whole file as of move 3188. `tools/architecture/custodian_signoff.json` now lists it.
 
 **Three thousand one hundred and ninety-first move (Consolidate Subcore 4-I §8.3 into §8.1 and renumber §8.4 to §8.3, antigravity, asked in session, 2026-12-30; reorganization, changes no rule).** Consolidated `subcore_04.090_civil_calendar.md` §8.3 (*Substrate Parity and Anti-Substitution*) into §8.1 (renamed *Double Pay Floor and Substrate Parity*), renumbered §8.4 (*Essential Services and Public Budgeting*) to §8.3, and refreshed AI indexes (`validate_ai_manifests.py --refresh`).
+
+**Three thousand one hundred and ninety-second move (Record the custodian's sign-off on Subcore 4-I, antigravity, asked in session, 2026-12-30; record only).** The custodian signed off on Subcore 4-I (*Civil Calendar*, `subcore_04.090_civil_calendar.md`), covering the whole file as of move 3191. `tools/architecture/custodian_signoff.json` now lists it.

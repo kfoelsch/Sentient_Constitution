@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2027-01-01T00:10:08+00:00",
+  "generated_at": "2027-01-01T00:20:35+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -3523,7 +3523,7 @@
 [221,"#1031-how-firing-low-ratings-and-exclusion-differ","10.3.1 How Firing, Low Ratings, and Exclusion Differ"],
 [221,"#1033-terms-of-exclusion-and-the-way-back","10.3.3 Terms of Exclusion and the Way Back"],
 [221,"#11-records-audit-and-challenge","11. Records, Audit, and Challenge"],
-[221,"#111-public-trail","11.1 Public Trail"],
+[221,"#1111-what-is-public-and-what-stays-protected","11.1.1 What Is Public and What Stays Protected"],
 [221,"#113-challenge-and-sharing","11.3 Challenge and Sharing"],
 [221,"#12-contracts-not-covered","1.2 Contracts Not Covered"],
 [221,"#12-statistical-process-control","12. Statistical Process Control"],

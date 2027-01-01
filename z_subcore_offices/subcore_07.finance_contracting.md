@@ -1035,17 +1035,29 @@ The three parts below add what is particular to this office.
 
 *In plain terms: anyone can follow the contract from planning to completion. During bidding, competitors cannot see each other's offers.*
 
+<a id="1111-what-is-public-and-what-stays-protected"></a>
+##### 11.1.1 What Is Public and What Stays Protected
+
 Records are typed under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications):
 
 - **Open:** solicitations, pre-published scoring weights, anonymized bid tallies, winning contract prices, change orders, beneficial-ownership disclosures, unit-cost benchmarks, and contractor cost-and-quality ratings are **Type O** (*Open Public Oversight Baseline Disclosure Data*);
 - **Protected:** narrow verified proprietary technical methods submitted in a bid are **Type F** (*Confidential Business and Functional Information*), without ever hiding price, ownership, hazards, or performance outcomes; and
 - **Personal:** any personal data of individual sentients stays **Type I** (*Personal Data*).
 
-**During bidding:** publish the requirements and scoring method, and give everyone the same answers without identifying the questioner. Protect submitted bids until opening. Where Chapter Four (*Foundational Rights*) permits, withhold the identities and number of participants from competitors while bidding is open. Record the reason and duration of each restriction. Preserve full authorized independent audit access.
+<a id="1112-disclosure-during-bidding"></a>
+##### 11.1.2 Disclosure During Bidding
 
-Lift each temporary restriction as soon as its reason ends. With the award publish the reasons, scores, winning terms, ownership and competition findings under the data rules above. Give each bidder the reasons required by §4.6 (*Award and the Pause before Signing*). No temporary restriction changes the data class of a procurement document.
+Publish the requirements and scoring method, and give everyone the same answers without identifying the questioner. Protect submitted bids until opening. Where Chapter Four (*Foundational Rights*) permits, withhold the identities and number of participants from competitors while bidding is open. Record the reason and duration of each restriction. Preserve full authorized independent audit access.
 
-**One contract file across institutions:** assign each procurement a persistent identifier at planning. Use an open, documented, interoperable standard to link the following records, retaining previous versions and dated corrections:
+<a id="1113-ending-restrictions-and-publishing-the-award"></a>
+##### 11.1.3 Ending Restrictions and Publishing the Award
+
+Lift each temporary restriction as soon as its reason ends. With the award, publish the reasons, scores, winning terms, ownership and competition findings under the data rules above. Give each bidder the reasons required by §4.6 (*Award and the Pause before Signing*). No temporary restriction changes the data class of a procurement document.
+
+<a id="1114-one-contract-file-across-institutions"></a>
+##### 11.1.4 One Contract File Across Institutions
+
+Assign each procurement a persistent identifier at planning. Use an open, documented, interoperable standard to link the following records, retaining previous versions and dated corrections:
 
 - plans, budget approvals, solicitations, bids and amendments;
 - awards, contractors, subcontracts and changes of control;
