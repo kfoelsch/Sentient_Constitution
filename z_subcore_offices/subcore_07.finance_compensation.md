@@ -138,21 +138,47 @@ The Public Compensation Office is an Independent Office and meets [Chapter Seven
 
 *In plain terms: public roles are paid in a few published pay categories, and each role is placed in one by what the work demands. Workers can challenge how their work is described. Comparable work gets comparable pay, and the schedule changes only at the start of a funding cycle.*
 
-The office publishes one **public pay schedule** for its adopter, by formula:
+The office publishes one **public pay schedule** for its adopter, by formula.
 
-- **Pay categories:** the schedule has a small number of published pay categories. The office applies the same criteria across institutions so work of equal value receives comparable pay. In placing each role it weighs:
-  - the kind of work, its competency gate and what it takes to maintain that competency;
-  - physical and cognitive effort, emotional demands and the work of sustaining relationships;
-  - responsibility, including responsibility for others' welfare; and
-  - working conditions, including disruptive schedules, emergency availability and hazards that remain after required protections. Extra pay never replaces a duty to eliminate or reduce a hazard.
-- **Never below the floor:** base pay alone meets the Fair Compensation standard, before any outcome reward.
-- **Open method:** the formula, its inputs, and its reasons are published, and any sentient may comment on a draft before it takes effect.
-- **Worker participation:** before setting or revising classifications, invite affected workers and their representatives to describe the work, review the assessment and contest errors. Publish reasons for accepting or rejecting corrections. This preserves bargaining rights and gives no one power to set their own pay.
+<a id="41-pay-categories-and-base-pay"></a>
+#### 4.1 Pay Categories and Base Pay
 
-**Protection of pay:** pay may not be used to pressure any public institution:
+*In plain terms: the demands of the work determine the pay category. Base pay alone must meet the Fair Compensation standard.*
 
-- **Cycle protection:** a change to the schedule takes effect only from the start of the next [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle), and no one's base pay is cut during a term except by a change that applies to every comparable role alike.
-- **No one sets its own:** no public institution, and no governing authority for its own seats, sets or changes its own pay.
+The schedule has a small number of published pay categories. The office applies the same criteria across institutions so work of equal value receives comparable pay. In placing each role it weighs:
+
+- the kind of work, its competency gate and what it takes to maintain that competency;
+- physical and cognitive effort, emotional demands and the work of sustaining relationships;
+- responsibility, including responsibility for others' welfare; and
+- working conditions, including disruptive schedules, emergency availability and hazards that remain after required protections. Extra pay never replaces a duty to eliminate or reduce a hazard.
+
+Base pay alone meets the Fair Compensation standard, before any outcome reward.
+
+<a id="42-public-comment-and-worker-participation"></a>
+#### 4.2 Public Comment and Worker Participation
+
+*In plain terms: anyone may comment on the draft. Affected workers and their representatives can challenge errors in how the office assesses the work.*
+
+The office publishes the formula, its inputs, and its reasons. Any sentient may comment on a draft before it takes effect.
+
+Before setting or revising classifications, the office must invite affected workers and their representatives to describe the work, review the assessment and contest errors. The office must publish reasons for accepting or rejecting corrections. This preserves bargaining rights and gives no one power to set their own pay.
+
+<a id="43-who-can-change-pay-and-when"></a>
+#### 4.3 Who Can Change Pay and When
+
+*In plain terms: public institutions cannot set their own pay. Schedule changes must wait until the next funding cycle.*
+
+No public institution, and no governing authority for its own seats, sets or changes its own pay.
+
+A change to the schedule takes effect only from the start of the next [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle), and no one's base pay is cut during a term except by a change that applies to every comparable role alike.
+
+<a id="44-protection-against-pressure-and-retaliation"></a>
+#### 4.4 Protection Against Pressure and Retaliation
+
+*In plain terms: the office cannot use pay to pressure a public institution or punish it for what it finds, decides, or publishes.*
+
+Pay may not be used to pressure any public institution:
+
 - **No pay for findings:** no change to the schedule may single out a public institution, or a role in one public institution, because of what that public institution found, decided, or published.
 - **No indirect pressure (burden on the office):** the office may not punish or pressure a public institution indirectly — such as by recategorizing its roles, rewriting formula weights, or cutting its outcome-reward share — after an unwelcome finding, decision, or publication:
   - if a schedule or reward change follows such an act and disproportionately cuts pay for that institution or its roles, the office must prove the change rests on independent, neutral criteria verified under [Subcore 3-C — Burden of Proof, Traceability, and Verification](../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification); and
