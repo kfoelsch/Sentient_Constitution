@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3201
+# Archived doc_architecture move history: moves 3136–3202
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -143,3 +143,5 @@ One detail changes: the random start is read one digit at a time instead of two,
 **Three thousand two hundredth move (Fix the announcement citation, the chapter list, and duplicate archives, Claude Code, asked in session, 2026-12-31; wiring only).** In [the announcement](../implementation/adoption/ANNOUNCEMENT.md), the "records that follow no one" question now cites Chapter Thirteen instead of Chapter Nineteen for §3.1, §3.3, and §3.4. The chapter list in [TODO.md](../TODO.md) numbered Chapters Fifteen through Twenty-Three one too high, and now matches the files. Fifteen earlier copies of the December 30 move archive are removed: `archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md` holds every line of each, and the pointer above now names it. `tools/archive_logs.py` now drops such a copy itself when it next archives that day's moves, but only when the new file holds every line of it.
 
 **Three thousand two hundred and first move (List what the Public Contracting Office owns as bullets, custodian, asked in session, 2026-12-31; layout only).** The opening ownership statement in [Public Contracting Office](../z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office) now lists its three subjects as bullets. The words and their meaning are unchanged.
+
+**Three thousand two hundred and second move (Prepare the definition rename, Codex, asked in session, 2026-12-31; tooling only).** The definition index and chapter number audit accept the new definition filenames. The owner line audit recognizes apex files under either name. Sign-off comparison ignores displayed Markdown filenames, and the translation definition fixture locates Standing by its topic. No signed wording or sign-offs changed.

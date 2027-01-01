@@ -236,26 +236,48 @@ Pay may not be used to pressure any public institution:
 
 *In plain terms: the office checks what workers can influence and tests the reward before anyone's pay depends on it.*
 
-The office designs rewards with each institution. Before using a new or materially changed reward, it must publish evidence that the design passes these tests:
+The office designs rewards with each institution. Before using a new or materially changed reward, it must publish evidence that the design passes all the tests below.
+
+<a id="511-influence-and-public-benefit"></a>
+##### 5.1.1 Influence and Public Benefit
+
+The office must show both that the workers can influence the result and that the reward serves the public:
 
 - **Influence:** identify the long-term result and show how the role holder can materially influence it. Account for outside conditions and differences in case difficulty. Where individual contributions cannot be distinguished reliably, test a team reward under the same conditions and publish how it would be shared.
 - **Public benefit:** compare the expected improvement with pay under [§4 Public Pay Schedule](#4-public-pay-schedule) alone. Show that the benefit justifies the cost of the reward and its administration without compromising other duties.
+
+<a id="512-trials-and-independent-verification"></a>
+##### 5.1.2 Trials and Independent Verification
+
+The office must test the design without changing anyone's pay and have the evidence independently verified:
+
 - **Trial without pay consequences:** calculate hypothetical payments using past cases or a trial in which pay stays unchanged. Check whether anyone could gain by:
   - hiding problems, avoiding difficult cases or delaying decisions;
   - shifting costs to others or undermining cooperation; or
   - sacrificing long-term resilience.
 - **Independent check:** obtain independent verification of the evidence and trial results. Publish the results and verification with privacy protections before the reward takes effect. A design that rewards any of these practices fails.
 
-The following rules govern pay:
+<a id="513-measures-and-reward-amounts"></a>
+##### 5.1.3 Measures and Reward Amounts
+
+The following rules govern what the office measures and how much it may pay:
 
 - **Measures:** each reward rests on published measures of the long-term results the work exists to produce, under [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do), not on activity, volume, or short-term targets.
-- **Scoring:** use a strictly proper scoring rule for forecasts. Reporting the honest probability or distribution uniquely maximizes the expected score. For point estimates, specify the quantity sought and use a score whose expected value is uniquely highest at the honest estimate.
 - **Share:** the outcome reward is a published share of pay on top of base pay, never so large that a role holder depends on it to live.
 - **No outcome reward:** if outcomes cannot be measured reliably or neither an individual nor a team reward passes, the office publishes why. The role keeps all pay due under [§4 Public Pay Schedule](#4-public-pay-schedule).
 
-**Enough evidence:** a single outcome can favor a less accurate forecast. Before forecasts count toward pay, publish and justify how many resolved observations are needed and how the rule accounts for related observations and uncertainty. Apply the rule to the full set of eligible forecasts. No pay decision may rest on a single forecast or an insufficient sample.
+<a id="514-forecast-scoring-and-evidence"></a>
+##### 5.1.4 Forecast Scoring and Evidence
 
-**Never rewarded:** no reward follows:
+A single outcome can favor a less accurate forecast. The office must apply both rules when using forecasts to determine pay:
+
+- **Scoring:** use a strictly proper scoring rule for forecasts. Reporting the honest probability or distribution uniquely maximizes the expected score. For point estimates, specify the quantity sought and use a score whose expected value is uniquely highest at the honest estimate.
+- **Enough evidence:** before forecasts count toward pay, publish and justify how many resolved observations are needed and how the rule accounts for related observations and uncertainty. Apply the rule to the full set of eligible forecasts. No pay decision may rest on a single forecast or an insufficient sample.
+
+<a id="515-what-the-office-must-never-reward"></a>
+##### 5.1.5 What the Office Must Never Reward
+
+No reward may depend on any of the following:
 
 - **Volume of acts against others:** the number of warnings, referrals, restrictions, fines, locks, findings, or cases closed;
 - **How a case is decided:** the outcome of any case, or which party wins it;
