@@ -1777,11 +1777,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3200:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3200_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3200_ARCHIVED_2026-12-31.md) (base commit `87961fd932`). Entries retain their original wording.
+**Historical moves 3136–3201:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3201_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3201_ARCHIVED_2026-12-31.md) (base commit `3f7c941128`). Entries retain their original wording.
 
 **Historical moves 3196–3196:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3196_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3196_ARCHIVED_2027-01-01.md) (base commit `190925a5f`). Entries retain their original wording.
-
-**Three thousand two hundred and first move (List what the Public Contracting Office owns as bullets, custodian, asked in session, 2026-12-31; layout only).** The opening ownership statement in [Public Contracting Office](z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office) now lists its three subjects as bullets. The words and their meaning are unchanged.
 
 **Three thousand two hundred and second move (Prepare the definition rename, Codex, asked in session, 2026-12-31; tooling only).** The definition index and chapter number audit accept the new definition filenames. The owner line audit recognizes apex files under either name. Sign-off comparison ignores displayed Markdown filenames, and the translation definition fixture locates Standing by its topic. No signed wording or sign-offs changed.
 
@@ -1939,5 +1937,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and forty-ninth move (Number the parts of the Public Pay Schedule, custodian, asked in session, 2027-01-01, layout and wording only).** Split §4 of the Public Compensation Office into §§4.1–4.4 so readers can find pay categories and base pay, public comment and worker participation, who can change pay and when, and protection against pressure and retaliation. Added plain-language summaries and kept the §4 link and all pay rules intact.
 
 **Three thousand two hundred and fiftieth move (Benchmark public pay and buy compensation bonds on the open market, custodian, asked in session, 2027-01-01).** Public Compensation Office §4 sets cash base pay at the 66th percentile of comparable private wages, subject to Fair Compensation, with equal-value placement when comparisons fail. It adds 50% of cash base pay in bonds at market value, a five-year hold per purchase and cash for any shortfall. Registered the worker bond holding period in `tools/time_reference_registry.json` separately from the assembly lock. It permits evidence-based recruitment and retention supplements. §§5, 8 and 9 align rewards, equity review and staffing evidence. Both §4 and Chapter Seventeen §10 require purchases of existing bonds on the open secondary market from current revenues to avoid new borrowing. Assembly face value and lock terms stay unchanged. Also grouped long lists in Chapter Seventeen without changing their rules.
+
+**Three thousand two hundred and fifty-first move (Cover assembly bond shortfalls in cash, custodian, asked in session, 2027-01-01).** Chapter Seventeen §§10.1 and 10.2 require the Public Tax Office to pay any uncovered face value in cash when due if suitable bonds are unavailable at reasonable market prices. This applies the same fallback as for public workers while preserving the assembly's face-value formula. The cash substitute stays within the bond part, funded from current revenues without borrowing. The cash and outcome parts and the lock on purchased bonds are unchanged.
 
 **Next file:** [README.md](README.md)

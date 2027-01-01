@@ -458,7 +458,7 @@ Every assembly is bound by these limits:
 <a id="10-members-pay"></a>
 ### 10. Members' Pay
 
-*In plain terms: assembly members are paid well, so that a bribe is less tempting. They receive existing public bonds equal in face value to their cash pay and must hold them for years after they leave, so they lose if they let debt or inflation run away. A small part depends on whether ordinary incomes rose while they served. All together, pay is meant to sit near twice the average wage, in line with democracies where corruption is low.*
+*In plain terms: assembly members are paid well, so that a bribe is less tempting. They must hold the public bonds they receive for years after leaving office, so they lose if they let debt or inflation run away. If suitable bonds are unavailable at reasonable prices, members receive cash for the shortfall. A small part depends on whether ordinary incomes rose while they served. All together, pay is meant to sit near twice the average wage, in line with democracies where corruption is low.*
 
 Every member of an assembly, elected or drawn by lot, is paid by formula, not by the assembly's choice. The formula serves three ends:
 
@@ -472,7 +472,7 @@ Every member of an assembly, elected or drawn by lot, is paid by formula, not by
 A member's pay has three parts:
 
 - **Cash part:** at least the wage earned at the sixty-sixth percentile of wage earners in the area the assembly serves, as published by the [Public Information Office](z_subcore_offices/subcore_07.records_information.md#public-information-office). This floor applies to the cash part alone, before the bond part is counted.
-- **Bond part:** public bonds of the tier the assembly serves, with a face value equal to the cash part.
+- **Bond part:** public bonds of the tier the assembly serves, with a face value equal to the cash part. Any shortfall is paid in cash under [§10.2 The Bond Part](#102-the-bond-part).
 - **Outcome part:** an amount equal to one quarter of the cash part, held back and paid after the member leaves office under §10.3 (*The Outcome Part*).
 
 The Public Information Office's figures are verified by the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office), and the pay is paid by the [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office).
@@ -480,7 +480,10 @@ The Public Information Office's figures are verified by the [Public Audit Office
 <a id="102-the-bond-part"></a>
 #### 10.2 The Bond Part
 
-The Public Tax Office must buy the bond part on the open secondary market from outstanding bonds of the tier the assembly serves. It must pay the market price from current budget revenues. No authority may issue debt or borrow to fund this payment. The face value due under [§10.1 The Three Parts](#101-the-three-parts) stays the same whatever the purchase price.
+The Public Tax Office must fund the entire bond part from current budget revenues. No authority may issue debt or borrow to fund it.
+
+- **Purchase:** buy outstanding bonds of the tier the assembly serves on the open secondary market at market prices. The face value due under [§10.1 The Three Parts](#101-the-three-parts) stays the same whatever the purchase price.
+- **Cash fallback:** if suitable bonds are unavailable at reasonable market prices, pay the uncovered face value in cash when due. Subtract the face value of any bonds purchased from the face value due. This payment counts only toward the bond part and leaves the cash and outcome parts unchanged.
 
 **Terms and lock**
 

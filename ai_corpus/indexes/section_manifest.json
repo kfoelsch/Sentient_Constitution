@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2027-01-01T01:45:23+00:00",
+  "generated_at": "2027-01-01T01:48:27+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -950,9 +950,9 @@
       ]
     },
     "core_17.000_assemblies.md": {
-      "total_lines": 625,
+      "total_lines": 628,
       "sections": [
-        {"header":"CHAPTER SEVENTEEN: ASSEMBLIES","level":1,"line_start":2,"line_end":625,"anchor":"#chapter-twenty-two-assemblies"},
+        {"header":"CHAPTER SEVENTEEN: ASSEMBLIES","level":1,"line_start":2,"line_end":628,"anchor":"#chapter-twenty-two-assemblies"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":43,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Assemblies Exist","level":3,"line_start":72,"line_end":95,"anchor":"#2-why-assemblies-exist"},
         {"header":"3. What Assemblies Decide","level":3,"line_start":96,"line_end":125,"anchor":"#3-what-assemblies-decide"},
@@ -982,19 +982,19 @@
         {"header":"8.7 What Is Never Allowed","level":4,"line_start":417,"line_end":437,"anchor":"#87-what-is-never-allowed"},
         {"header":"8.8 Ending, Challenge, and Afterward","level":4,"line_start":438,"line_end":446,"anchor":"#88-ending-challenge-and-afterward"},
         {"header":"9. Limits on Every Assembly","level":3,"line_start":447,"line_end":458,"anchor":"#9-limits-on-every-assembly"},
-        {"header":"10. Members' Pay","level":3,"line_start":459,"line_end":513,"anchor":"#10-members-pay"},
+        {"header":"10. Members' Pay","level":3,"line_start":459,"line_end":516,"anchor":"#10-members-pay"},
         {"header":"10.1 The Three Parts","level":4,"line_start":470,"line_end":480,"anchor":"#101-the-three-parts"},
-        {"header":"10.2 The Bond Part","level":4,"line_start":481,"line_end":496,"anchor":"#102-the-bond-part"},
-        {"header":"10.3 The Outcome Part","level":4,"line_start":497,"line_end":504,"anchor":"#103-the-outcome-part"},
-        {"header":"10.4 Balancing the Stake","level":4,"line_start":505,"line_end":513,"anchor":"#104-balancing-the-stake"},
-        {"header":"11. Foreign Affairs, Treaties, and Diplomatic Service","level":3,"line_start":514,"line_end":578,"anchor":"#11-foreign-affairs-treaties-and-diplomatic-service"},
-        {"header":"11.1 Conduct of Foreign Policy and Diplomatic Service","level":4,"line_start":532,"line_end":545,"anchor":"#111-conduct-of-foreign-policy-and-diplomatic-service"},
-        {"header":"11.2 Treaties and International Agreements","level":4,"line_start":546,"line_end":566,"anchor":"#112-treaties-and-international-agreements"},
-        {"header":"11.3 Consular Protection Abroad","level":4,"line_start":567,"line_end":578,"anchor":"#113-consular-protection-abroad"},
-        {"header":"12. Statistical Process Control in Assemblies","level":3,"line_start":579,"line_end":625,"anchor":"#12-statistical-process-control-in-assemblies"},
-        {"header":"12.1 Processes It Watches","level":4,"line_start":595,"line_end":605,"anchor":"#121-processes-it-watches"},
-        {"header":"12.2 Security Incidents","level":4,"line_start":606,"line_end":616,"anchor":"#122-security-incidents"},
-        {"header":"12.3 Learning from Patterns","level":4,"line_start":617,"line_end":625,"anchor":"#123-learning-from-patterns"}
+        {"header":"10.2 The Bond Part","level":4,"line_start":481,"line_end":499,"anchor":"#102-the-bond-part"},
+        {"header":"10.3 The Outcome Part","level":4,"line_start":500,"line_end":507,"anchor":"#103-the-outcome-part"},
+        {"header":"10.4 Balancing the Stake","level":4,"line_start":508,"line_end":516,"anchor":"#104-balancing-the-stake"},
+        {"header":"11. Foreign Affairs, Treaties, and Diplomatic Service","level":3,"line_start":517,"line_end":581,"anchor":"#11-foreign-affairs-treaties-and-diplomatic-service"},
+        {"header":"11.1 Conduct of Foreign Policy and Diplomatic Service","level":4,"line_start":535,"line_end":548,"anchor":"#111-conduct-of-foreign-policy-and-diplomatic-service"},
+        {"header":"11.2 Treaties and International Agreements","level":4,"line_start":549,"line_end":569,"anchor":"#112-treaties-and-international-agreements"},
+        {"header":"11.3 Consular Protection Abroad","level":4,"line_start":570,"line_end":581,"anchor":"#113-consular-protection-abroad"},
+        {"header":"12. Statistical Process Control in Assemblies","level":3,"line_start":582,"line_end":628,"anchor":"#12-statistical-process-control-in-assemblies"},
+        {"header":"12.1 Processes It Watches","level":4,"line_start":598,"line_end":608,"anchor":"#121-processes-it-watches"},
+        {"header":"12.2 Security Incidents","level":4,"line_start":609,"line_end":619,"anchor":"#122-security-incidents"},
+        {"header":"12.3 Learning from Patterns","level":4,"line_start":620,"line_end":628,"anchor":"#123-learning-from-patterns"}
       ]
     },
     "core_18.000_enforcement.md": {
