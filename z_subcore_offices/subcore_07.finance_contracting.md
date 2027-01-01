@@ -848,7 +848,9 @@ The forum gives the contractor and affected third parties notice and a chance to
 - the date the order expires, set as early as practicable, and how those affected can challenge the order; and
 - how the buying body will pay for use and make good any damage under [§9.7 Compensation for Use or Seizure](#97-compensation-for-use-or-seizure).
 
-The order transfers no ownership and compels no one to work. The authorized operator lists what it receives, records its condition and accounts for its use. It stops using the assets and returns them as soon as the need ends or the order expires, whichever comes first. Continued use requires a fresh showing and a new order before expiry.
+The order transfers no ownership and compels no one to work. The operator may offer the contractor's employees temporary work under [§9.6 Required Contract Terms](#96-required-contract-terms).
+
+The authorized operator lists what it receives, records its condition and accounts for its use. It stops using the assets and returns them as soon as the need ends or the order expires, whichever comes first. Continued use requires a fresh showing and a new order before expiry.
 
 <a id="95-emergencies-and-seizure"></a>
 #### 9.5 Emergencies and Seizure
@@ -871,7 +873,14 @@ The buying body must include the terms below in the invitation to bid and in the
 - the contract supplies a service that must not stop, as in [§9.1 Keeping Services Running](#91-keeping-services-running); or
 - changing suppliers could materially disrupt a public function, as in [§9.2 Changing Suppliers](#92-changing-suppliers).
 
-These terms are required even when the contract is awarded without open bidding. The contract must state:
+These terms are required even when the contract is awarded without open bidding.
+
+**Employment during the handover:** the contract must state that the buying body or the authorized operator taking over the work may immediately offer the contractor's employees in good standing paid employment for the duration of the transition. This applies whether the contract already authorizes the handover or a forum orders it.
+
+- **Good standing:** no open violation finding or standing lock bears on the work offered, as in [Chapter Two §15.8.1 Who Keeps a Roster and Who May Be Listed](../core_02.040_stewardship_capacity_principles.md#1581-who-keeps-a-roster-and-who-may-be-listed).
+- **Free choice:** each employee decides whether to accept. Declining carries no penalty. The usual hiring, qualification, pay and labor protections apply.
+
+The contract must also state:
 
 - **Handover:** what the contractor must transfer, to whom and how, including the operating records, instructions and access needed to keep the service running. It must prohibit obstruction under [§9.3 When Someone Blocks a Handover](#93-when-someone-blocks-a-handover).
 - **Temporary use:** the advance arrangements required for every essential asset under [§9.4 Temporary Use of Essential Assets](#94-temporary-use-of-essential-assets), when the operator may act immediately and when a forum order is required.
