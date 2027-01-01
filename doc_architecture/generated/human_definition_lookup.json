@@ -424,7 +424,7 @@
       "term": "Class Repair Window",
       "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#class-repair-window",
-      "plain_terms": "when a constitutional process breaks, such as a seat falling vacant or a required published document going missing, the party responsible must answer and fix it on the same clock as its class: fast for the most critical classes, slower for small and contained ones. Someone else stands in until it is fixed.",
+      "plain_terms": "when a required seat falls vacant or a process stalls, the responsible party has one deadline to respond and another to finish the repair. A stand-in acts while the problem is fixed. The more critical the system or institution, the sooner the repair is due.",
       "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s15-class-repair-window"
     },
     {
@@ -851,7 +851,7 @@
       "term": "Enforcement Record",
       "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#enforcement-record",
-      "plain_terms": "before money or property is frozen or seized, or force is used, a forum issues an Enforcement Record. It says what may be done, by whom, and the facts it rests on. The enforcement body acts on it without going back to the forum, and it is paused or dropped only if one of those facts really changes.",
+      "plain_terms": "a forum records who may freeze or seize assets or use force, what they may do, and why. Only immediate danger to life permits acting first. You can challenge excessive enforcement even if you agree with the underlying finding.",
       "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s19-enforcement-record"
     },
     {
@@ -1383,7 +1383,7 @@
       "term": "Interim Hold",
       "file": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md",
       "anchor": "#interim-hold",
-      "plain_terms": "a clock-limited, narrow, reasoned limit on one named sentient's use of one named role, authority, or gated pathway while the full facts are checked. Unlike a condition-bound Freeze on a process or outcome, an Interim Hold carries a hard lapse date and expires automatically unless actively renewed on fresh review.",
+      "plain_terms": "a forum may briefly limit one named sentient’s use of one role, authority, gated pathway, or matter while it checks the facts. The hold has a firm end date, may be extended only once, and can end earlier.",
       "href": "../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold"
     },
     {

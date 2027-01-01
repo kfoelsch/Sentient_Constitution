@@ -416,8 +416,8 @@ Design a lock in this order:
 - **Apply the special rules:**
   - Apply any special violation rules that shape that attachment ([§4.4 Special Violation Rules](#44-special-violation-rules)).
   - Apply any mandatory special locks, using the same attachment fields ([§4.5 Special Locks](#45-special-locks)).
-- **Keep an Interim Hold apart:**
-  - An Interim Hold is not a lock; keep it apart from all of this ([§4.6 Interim Holds and Locks](#46-interim-holds-and-locks)).
+- **Prior Interim Hold:**
+  - Apply [§4.6 Interim Holds and Locks](#46-interim-holds-and-locks) to any conversion and credit for time already served.
 
 **Contribution does not offset a lock:**
 
@@ -1126,16 +1126,18 @@ The full terms are in [Subcore 12-A — §3.10 Creation Lock](subcore_12.010_spe
 <a id="46-interim-holds-and-locks"></a>
 #### 4.6 Interim Holds and Locks
 
-*In plain terms: a hold is what a forum may do on specific verified facts while the full facts are checked. A lock is what follows a verified violation finding. The two never merge. A hold creates no standing effect, is never turned into a lock, and the time a sentient spent under one counts toward a later lock's time bound.*
+*In plain terms: a forum may place a hold while it checks the facts. Only after a verified violation finding may the hold be converted into a lock. For the same facts and the same gated pathway, time already spent under the hold counts toward the lock’s time limit.*
 
-An [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) is interim protection and not a lock. This subsection keeps the two apart:
+An [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) provides interim protection. The following rules govern its effect and any later lock:
 
-- **Different trigger:** A hold rests on the Interim Hold grounds in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). A lock attaches only to a verified violation finding ([§4.1 Definition and Attachment](#41-definition-and-attachment)).
-- **No standing effect:** A hold is not a verified input, a [Standing Record](z_subcore_definitions/subcore_03.accountability_standing.md#defa312-standing-record), or a standing effect. It supplies nothing to Chapter Ten (*Standing Assessment*), and its lapse or its being set aside supplies nothing either.
-- **Never converted:** A hold is not turned into a lock by passing time, by an extension, or by the merits matter being opened. If a violation finding is verified, the lock is designed and justified on its own integration record from the finding.
-- **Time counts:** Where a lock with a time bound later attaches on the same gated pathway for the same facts, time already spent under a hold on that gated pathway counts toward that bound. It does not count toward the corrective conditions, which are met by what is done.
-- **No substitute for a lock:** Once the hold's bound and its single extension have passed ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)), the gated pathway reopens unless a verified violation finding supports a lock.
-- **Excluded gated pathways:** A hold may not reach a gated pathway that a lock itself may not restrict under [§4.1 Definition and Attachment](#41-definition-and-attachment) (*What a Lock Does Not Itself Restrict*), and it may not reach **governance-voting** at all.
+- **Scope and limits of an Interim Hold:**
+  - **Different trigger:** A hold rests on the Interim Hold grounds in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). A lock attaches only to a verified violation finding ([§4.1 Definition and Attachment](#41-definition-and-attachment)).
+  - **No standing effect:** A hold is not a verified input, a [Standing Record](z_subcore_definitions/subcore_03.accountability_standing.md#defa312-standing-record), or a standing effect. It supplies nothing to Chapter Ten (*Standing Assessment*), and its lapse or its being set aside supplies nothing either.
+  - **No substitute for a lock:** Once the hold's bound and its single extension have passed ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)), the gated pathway reopens unless a verified violation finding supports a lock.
+  - **Excluded gated pathways:** A hold may not reach a gated pathway that a lock itself may not restrict under [§4.1 Definition and Attachment](#41-definition-and-attachment) (*What a Lock Does Not Itself Restrict*), and it may not reach **governance-voting** at all.
+- **Conversion and time credit:**
+  - **Conversion:** An Interim Hold may be converted into a standing lock only after a verified violation finding. The lock’s own integration record must justify its design on that basis. Time passing, an extension, or opening the merits matter does not authorize conversion.
+  - **Credit for time served:** For the same facts and the same gated pathway, all time already spent under a hold counts toward the lock’s time bound, whether the hold is converted or a lock is imposed later. Corrective conditions still require the specified actions.
 
 ---
 

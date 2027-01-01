@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2027-01-01T14:26:12+00:00",
+  "generated_at": "2027-01-01T14:39:35+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -736,9 +736,9 @@
       ]
     },
     "core_12.000_violation_consequences.md": {
-      "total_lines": 1146,
+      "total_lines": 1148,
       "sections": [
-        {"header":"CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS","level":1,"line_start":1,"line_end":1146,"anchor":null},
+        {"header":"CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS","level":1,"line_start":1,"line_end":1148,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":35,"line_end":62,"anchor":null},
         {"header":"2. Why Violation Consequences Exist","level":3,"line_start":63,"line_end":88,"anchor":"#2-why-violation-consequences-exist"},
         {"header":"3. Violation, Correction, and Prevention","level":3,"line_start":89,"line_end":405,"anchor":null},
@@ -759,7 +759,7 @@
         {"header":"3.4.2 Remedy-Parity Tripwire","level":5,"line_start":362,"line_end":380,"anchor":"#342-remedy-parity-tripwire"},
         {"header":"3.4.3 Exemptions from the Tripwire","level":5,"line_start":381,"line_end":393,"anchor":"#343-exemptions-from-the-tripwire"},
         {"header":"3.4.4 Measuring Remedy Parity","level":5,"line_start":394,"line_end":405,"anchor":"#344-measuring-remedy-parity"},
-        {"header":"4. Lock Design and Enforcement","level":3,"line_start":406,"line_end":1146,"anchor":"#4-lock-design-and-enforcement"},
+        {"header":"4. Lock Design and Enforcement","level":3,"line_start":406,"line_end":1148,"anchor":"#4-lock-design-and-enforcement"},
         {"header":"4.1 Definition and Attachment","level":4,"line_start":433,"line_end":564,"anchor":"#41-definition-and-attachment"},
         {"header":"4.1.1 Attachment Fields","level":5,"line_start":449,"line_end":462,"anchor":"#411-attachment-fields"},
         {"header":"4.1.2 What a Lock Attaches To","level":5,"line_start":463,"line_end":492,"anchor":"#412-what-a-lock-attaches-to"},
@@ -791,7 +791,7 @@
         {"header":"4.5.8 Financial Authority Standing Lock","level":5,"line_start":1070,"line_end":1083,"anchor":"#458-financial-authority-standing-lock"},
         {"header":"4.5.9 Risk Authority Standing Lock","level":5,"line_start":1084,"line_end":1108,"anchor":"#459-risk-authority-standing-lock"},
         {"header":"4.5.10 Creation Lock","level":5,"line_start":1109,"line_end":1126,"anchor":"#4510-creation-lock"},
-        {"header":"4.6 Interim Holds and Locks","level":4,"line_start":1127,"line_end":1146,"anchor":"#46-interim-holds-and-locks"}
+        {"header":"4.6 Interim Holds and Locks","level":4,"line_start":1127,"line_end":1148,"anchor":"#46-interim-holds-and-locks"}
       ]
     },
     "core_13.000_final_effect_restoration_enforcement.md": {

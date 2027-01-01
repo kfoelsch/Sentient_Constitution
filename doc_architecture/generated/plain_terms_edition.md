@@ -4014,7 +4014,7 @@ anyone — whether an individual or a frontier lab — who unlawfully instantiat
 
 ##### 4.6 Interim Holds and Locks
 
-a hold is what a forum may do on specific verified facts while the full facts are checked. A lock is what follows a verified violation finding. The two never merge. A hold creates no standing effect, is never turned into a lock, and the time a sentient spent under one counts toward a later lock's time bound.
+a forum may place a hold while it checks the facts. Only after a verified violation finding may the hold be converted into a lock. For the same facts and the same gated pathway, time already spent under the hold counts toward the lock’s time limit.
 
 [Source](../../core_12.000_violation_consequences.md#46-interim-holds-and-locks)
 
@@ -5000,7 +5000,7 @@ no assembly can vote away rights, keep itself in power, or pay itself more this 
 
 #### 10. Members' Pay
 
-assembly members are paid well, so that a bribe is less tempting. They must hold the public bonds they receive for years after leaving office, so they lose if they let debt or inflation run away. If suitable bonds are unavailable at reasonable prices, members receive cash for the shortfall. A small part depends on whether ordinary incomes rose while they served. All together, pay is meant to sit near twice the average wage, in line with democracies where corruption is low.
+assembly members are paid well, so that a bribe is less tempting. The bond part equals the cash part, measured at market prices when the bonds are bought. Members must hold the bonds for years after leaving office, so they lose if they let debt or inflation run away. If suitable bonds are unavailable at reasonable prices, members receive cash for the shortfall. A small part depends on whether ordinary incomes rose while they served. All together, pay is meant to sit near twice the average wage, in line with democracies where corruption is low.
 
 [Source](../../core_17.000_assemblies.md#10-members-pay)
 
