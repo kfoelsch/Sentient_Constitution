@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3213
+# Archived doc_architecture move history: moves 3196–3214
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -27,3 +27,5 @@ Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 - **Exclusion and buyers (§7.3, §7.4):** a published way back after a forum excludes a firm, and training for buyers matched to contract size.
 
 The defaults of 10%, 30 days, and three measures were set in drafting and are open to the custodian's change. Section 6 is retitled *Contract Management and Performance Incentives*, and its earlier text is now §6.1.
+
+**Three thousand two hundred and fourteenth move (Add a key-term list for the translations, custodian, asked in session, 2026-12-31; process record only).** New [key-term list](../project/translation_drafts/KEY_TERMS.md) gives one working word per language for 25 terms, with words to avoid, generated from [key_terms.json](../project/translation_drafts/key_terms.json). New `tools/translation_terms.py` counts how often drafts that match the current English use the chosen words (`make translation-terms`, `make translation-terms-update`). The words are drafting choices that no fluent reader has confirmed, and 30 are marked to ask about first. The [quality scorecard](../project/translation_drafts/TRANSLATION_QUALITY.md) and [progress ledger](../project/translation_drafts/TRANSLATION_PROGRESS.md) link to the list. `translation_remap.py` gains a helper that also returns each section's text. No translation, glossary, or constitutional text changed.

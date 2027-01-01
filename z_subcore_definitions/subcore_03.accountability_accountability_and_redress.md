@@ -247,19 +247,34 @@ This file is the constitutional owner of definitions on **accountability and red
     - **Covers:** Who is responsible at each step when an action has [significant effects or risks](subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality). This includes work done through intermediaries, delegated to others, or handed over to a vendor.
     - **Rule:** Keep the chain of responsibility clear and reliable over time. Reviewers must be able to trace and verify who did what, even if someone tampers with the evidence or denies responsibility.
     - **Not a defense:** Complex systems, handoffs, privacy rules, and the lack of a universal ID system do not excuse losing track of who is responsible. Choose a way to verify responsibility that reveals only what is necessary and what privacy rules allow.
-  - **Out of scope:** A demand for one universal technical mechanism, immutable identity exposure in every context, or stronger attribution than proportionality, privacy, and protected-boundary rules permit.
+  - **Out of scope:** This definition does not require anyone to:
+    - use the same technology everywhere to trace responsibility,
+    - keep someone’s identity permanently visible in every situation, or
+    - trace who did what in more detail than the situation warrants or beyond what privacy rules and other constitutional safeguards allow.
 <a id="attribution-integrity-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether the attribution chain remains answerable and reviewable in practice.
-
-    **Primary assessment:** Evaluate whether responsibility can be obscured by role fragmentation, handoffs, proxy actors, undocumented overrides, layered ownership, or inaccessible records; whether the chain can be audited without dependence on self-serving operator claims alone; and whether tampering, repudiation, or retained ambiguity would defeat reliable attribution.
-  - **Secondary measure:** [Proxy Divergence](subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence), [Auditability](subcore_03.oversight_transparency_and_audit.md#defo11-auditability), and [Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) — co-measures that expose symbolic attribution that does not function under review.
-
-    **Secondary assessment:** When operators rely on nominal identity fields, nominal logs, or contractual role labels, distinguish real attribution integrity from paper-only traceability.
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and the [Oversight measurement family](subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) together.
+    - **Accountability:** Can you tell who must answer for each part of the action?
+    - **Oversight:** Can reviewers independently verify who did what?
+  - **Primary assessment:** Follow the action from start to finish.
+    - **Roles and handoffs:** When several parties divide the work or pass it along, can reviewers tell what each party was responsible for?
+    - **Ownership and control:** If someone acted on another’s behalf or several layers of ownership were involved, can reviewers trace who directed the action and who carried it out?
+    - **Evidence:** Can reviewers access the attribution records and check the operator’s account against other evidence? Could someone override a decision without leaving a trace?
+    - **Reliability:** Could someone hide their responsibility by tampering with the evidence, denying their part, or leaving it unclear who did what?
+  - **Secondary measure:** Check whether the recorded account of responsibility holds up in practice.
+    - **[Proxy Divergence](subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence):** Does the system appear to track responsibility even when no one can tell who actually acted?
+    - **[Auditability](subcore_03.oversight_transparency_and_audit.md#defo11-auditability):** Can a reviewer check the evidence behind the account?
+    - **[Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability):** Can anyone affected challenge an error and seek a correction?
+  - **Secondary assessment:** When an operator relies on a name in a form, a log entry, or a job title in a contract, check what it actually proves. For example, a log may show which account approved a payment. Can a reviewer also tell who used that account and who authorized the payment?
 <a id="attribution-integrity-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to obscure responsibility through indirection, delegation, or system complexity, or to create conditions where materially significant actions cannot be reliably attributed.
-  - **Secondary failure:** Attribution records or mechanisms are present but vulnerable to tampering, repudiation, or unresolved ambiguity such that reliable review, correction, or remedy cannot depend on them.
+  - **Primary failure:** Either of these practices fails the test:
+    - hiding responsibility by acting through others, delegating work, or using a complex system, or
+    - creating conditions in which reviewers cannot reliably tell who was responsible for an action with significant effects or risks.
+  - **Secondary failure:** The system tracks responsibility, but reviewers cannot rely on that information to review a case, correct an error, or provide a remedy because:
+    - someone can tamper with the evidence,
+    - someone can deny their role without reviewers being able to verify it, or
+    - it remains unclear who was responsible.
 
 ---
 

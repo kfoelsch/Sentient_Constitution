@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3213:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3213_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3213_ARCHIVED_2027-01-01.md) (base commit `5528083197`). Entries retain their original wording.
-
-**Three thousand two hundred and fourteenth move (Add a key-term list for the translations, custodian, asked in session, 2026-12-31; process record only).** New [key-term list](project/translation_drafts/KEY_TERMS.md) gives one working word per language for 25 terms, with words to avoid, generated from [key_terms.json](project/translation_drafts/key_terms.json). New `tools/translation_terms.py` counts how often drafts that match the current English use the chosen words (`make translation-terms`, `make translation-terms-update`). The words are drafting choices that no fluent reader has confirmed, and 30 are marked to ask about first. The [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) and [progress ledger](project/translation_drafts/TRANSLATION_PROGRESS.md) link to the list. `translation_remap.py` gains a helper that also returns each section's text. No translation, glossary, or constitutional text changed.
+**Historical moves 3196–3214:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3214_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3214_ARCHIVED_2027-01-01.md) (base commit `b5051ca62d`). Entries retain their original wording.
 
 **Three thousand two hundred and fifteenth move (Create the Public Contracting Chamber, custodian, asked in session, 2026-12-31; changes meaning).** The custodian asked which forum should hear challenges to public contract awards, and chose Integrity with technical members. [Chapter Sixteen §3.5](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) now defines a standing Public Contracting Chamber within the Integrity Forums:
 
@@ -1915,5 +1913,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and sixty-second move (Plain language for assessing disputes, custodian, asked in session, 2027-01-01).** Reworded the primary assessment in Def.A-S1.1 Adjudication and Dispute Resolution as questions about a fair hearing, the decision, the remedy, access, and deadlines. Explained the limits on detailed procedures. Wording only, with all nine links retained.
 
 **Three thousand two hundred and sixty-third move (Plain language for attribution integrity, custodian, asked in session, 2027-01-01).** Reworded Covers, Rule, and Not a defense in Def.A-S1.3 to explain how reviewers can trace responsibility through delegation and handoffs while respecting limits on identity disclosure. Wording only.
+
+**Three thousand two hundred and sixty-fourth move (Plain language for attribution limits and review, custodian, asked in session, 2027-01-01).** Split the exclusions in Def.A-S1.3 Attribution Integrity into three items on technology, identity disclosure, and the limits on tracing responsibility. Rewrote both measures and assessments as practical checks, illustrated the difference between an account and its user, and separated the reasons why a system can fail each test. Wording only.
 
 **Next file:** [README.md](README.md)
