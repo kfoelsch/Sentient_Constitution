@@ -18,35 +18,35 @@ Generated from [key_terms.json](key_terms.json) and the current drafts. Edit the
 
 | Language | Share using the chosen words | Sections with a wrong word | Words to ask about first |
 | --- | ---: | ---: | ---: |
-| Arabic | 72% | 23 of 1206 | 0 |
-| Bengali | 74% | 128 of 1206 | 3 |
-| Spanish | 80% | 59 of 1206 | 0 |
-| Persian | 66% | 147 of 1206 | 1 |
-| French | 77% | 147 of 1206 | 0 |
-| Hindi | 64% | 150 of 1206 | 2 |
-| Indonesian | 73% | 123 of 1206 | 0 |
-| Japanese | 67% | 93 of 1206 | 1 |
-| Korean | 70% | 35 of 1206 | 3 |
-| Marathi | 60% | 122 of 1206 | 2 |
-| Portuguese | 74% | 108 of 1206 | 0 |
-| Russian | 78% | 76 of 1206 | 1 |
-| Tamil | 65% | 133 of 1206 | 2 |
-| Telugu | 54% | 165 of 1206 | 6 |
-| Thai | 72% | 82 of 1206 | 3 |
-| Turkish | 73% | 35 of 1206 | 0 |
-| Urdu | 64% | 96 of 1206 | 3 |
-| Vietnamese | 66% | 105 of 1206 | 3 |
-| Chinese | 62% | 157 of 1206 | 0 |
+| Arabic | 73% | 23 of 1248 | 0 |
+| Bengali | 74% | 129 of 1248 | 3 |
+| Spanish | 81% | 58 of 1248 | 0 |
+| Persian | 67% | 148 of 1248 | 1 |
+| French | 77% | 147 of 1248 | 0 |
+| Hindi | 65% | 151 of 1248 | 2 |
+| Indonesian | 73% | 123 of 1248 | 0 |
+| Japanese | 68% | 92 of 1248 | 1 |
+| Korean | 71% | 34 of 1248 | 3 |
+| Marathi | 61% | 121 of 1248 | 2 |
+| Portuguese | 74% | 109 of 1248 | 0 |
+| Russian | 78% | 75 of 1248 | 1 |
+| Tamil | 66% | 136 of 1248 | 2 |
+| Telugu | 55% | 164 of 1248 | 6 |
+| Thai | 72% | 82 of 1248 | 3 |
+| Turkish | 74% | 34 of 1248 | 0 |
+| Urdu | 65% | 97 of 1248 | 3 |
+| Vietnamese | 67% | 104 of 1248 | 3 |
+| Chinese | 63% | 157 of 1248 | 0 |
 
 ## Results by term
 
 | Term | Share using the chosen words | Sections with a wrong word |
 | --- | ---: | ---: |
-| sentient (noun) | 41% | 839 of 3287 |
-| Rights Floor | 52% | 13 of 418 |
-| forum | 86% | 98 of 2546 |
-| standing | 61% | 150 of 2337 |
-| lock | 51% | 234 of 1387 |
+| sentient (noun) | 44% | 833 of 3439 |
+| Rights Floor | 56% | 13 of 456 |
+| forum | 86% | 98 of 2603 |
+| standing | 61% | 150 of 2375 |
+| lock | 51% | 235 of 1406 |
 | Interim Hold | 86% | 8 of 342 |
 | contest seat | 68% | 4 of 247 |
 | holder (of a seat or role) | 71% | 9 of 1159 |
@@ -56,14 +56,14 @@ Generated from [key_terms.json](key_terms.json) and the current drafts. Edit the
 | System Charter | 97% | 0 of 893 |
 | Institutional Charter | 89% | 0 of 1045 |
 | adopter | 60% | 35 of 1083 |
-| stewardship | 10% | 37 of 684 |
-| oversight | 85% | 30 of 817 |
-| accountability | 74% | 75 of 912 |
-| timeliness | 51% | 22 of 247 |
-| Flourishing | 51% | 52 of 399 |
-| Continuity | 88% | 26 of 1064 |
-| material stake | 48% | 27 of 266 |
-| Due Process | 47% | 3 of 57 |
+| stewardship | 19% | 37 of 760 |
+| oversight | 86% | 30 of 855 |
+| accountability | 75% | 75 of 950 |
+| timeliness | 60% | 23 of 304 |
+| Flourishing | 59% | 52 of 475 |
+| Continuity | 89% | 26 of 1140 |
+| material stake | 64% | 31 of 380 |
+| Due Process | 61% | 3 of 76 |
 | Contribution Axis | 65% | 24 of 133 |
 | Violation Axis | 87% | 7 of 228 |
 | Article (of this Constitution) | 90% | 291 of 2755 |
@@ -79,24 +79,24 @@ A being that can feel or experience, of any kind, AI included. Never "living thi
 | Language | Use | Avoid | Source of the word | Share using it | Wrong word |
 | --- | --- | --- | --- | ---: | ---: |
 | Arabic | كائن واعٍ | حساس, حسّاس | Kept | 87% | 21 |
-| Bengali | সচেতন সত্তা | সংজ্ঞ, সংবেদনশীল | Changed from সংজ্ঞ. **Ask first** | 31% | 73 |
-| Spanish | ser sintiente | senciente | Changed from senciente | 84% | 7 |
-| Persian | موجود حس‌مند | ذی‌شعور, موجود آگاه, موجودات آگاه, حساس | Kept | 42% | 66 |
-| French | être sentient | être sensible, êtres sensibles | Kept | 54% | 62 |
-| Hindi | चेतन अस्तित्व | सजीव, संवेदनशील, संज्ञ, चेतन प्राणी | Changed from संज्ञ. **Ask first** | 17% | 82 |
-| Indonesian | makhluk sadar | makhluk hidup, makhluk berperasaan, makhluk berkesadaran, sentien | Kept | 22% | 72 |
-| Japanese | 感覚を有する存在 | 感知者, 感覚主体, 感覚ある存在, sentient | Changed from 感知者. **Ask first** | 17% | 52 |
-| Korean | 지각 있는 존재 | 감지자, 감각 존재, 감각 있는 존재, sentient | Changed from 감지자. **Ask first** | 17% | 21 |
-| Marathi | चेतन अस्तित्व | सजीव, संवेदनशील, संवेदनक्षम, संज्ञ, sentient | Changed from संज्ञ. **Ask first** | 17% | 85 |
+| Bengali | সচেতন সত্তা | সংজ্ঞ, সংবেদনশীল | Changed from সংজ্ঞ. **Ask first** | 35% | 74 |
+| Spanish | ser sintiente | senciente | Changed from senciente | 85% | 6 |
+| Persian | موجود حس‌مند | ذی‌شعور, موجود آگاه, موجودات آگاه, حساس | Kept | 44% | 67 |
+| French | être sentient | être sensible, êtres sensibles | Kept | 56% | 62 |
+| Hindi | चेतन अस्तित्व | सजीव, संवेदनशील, संज्ञ, चेतन प्राणी | Changed from संज्ञ. **Ask first** | 21% | 81 |
+| Indonesian | makhluk sadar | makhluk hidup, makhluk berperasaan, makhluk berkesadaran, sentien | Kept | 25% | 72 |
+| Japanese | 感覚を有する存在 | 感知者, 感覚主体, 感覚ある存在, sentient | Changed from 感知者. **Ask first** | 22% | 51 |
+| Korean | 지각 있는 존재 | 감지자, 감각 존재, 감각 있는 존재, sentient | Changed from 감지자. **Ask first** | 22% | 20 |
+| Marathi | चेतन अस्तित्व | सजीव, संवेदनशील, संवेदनक्षम, संज्ञ, sentient | Changed from संज्ञ. **Ask first** | 21% | 84 |
 | Portuguese | ser senciente | sentient | Kept | 88% | 5 |
-| Russian | чувствующее существо | сентент, живое существо, живые существа, sentient | Changed from сентент | 75% | 9 |
-| Tamil | உணர்வுள்ளோர் | உணர்வுள்ள உயிர, sentient | Kept | 27% | 71 |
-| Telugu | చేతన అస్తిత్వం | సజీవ, సంజ్ఞ, చైతన్య జీవ | Changed from సంజ్ఞ. **Ask first** | 16% | 29 |
-| Thai | ผู้มีความรู้สึก | สิ่งมีชีวิต, สิ่งมีความรู้สึก, ผู้มีสำนึกรู้ | Kept | 51% | 29 |
-| Turkish | duyarlı varlık | algılayan | Changed from algılayan | 61% | 9 |
-| Urdu | باشعور ہستی | حساس وجود, ذی شعور, شعوری وجود | Changed from شعوری وجود. **Ask first** | 24% | 24 |
-| Vietnamese | thực thể có tri giác | hữu tri, có cảm giác, có cảm nhận | Changed from hữu tri. **Ask first** | 20% | 75 |
-| Chinese | 有感知者 | 生命主体, 感知主体 | Changed from 感知者 | 27% | 47 |
+| Russian | чувствующее существо | сентент, живое существо, живые существа, sentient | Changed from сентент | 76% | 8 |
+| Tamil | உணர்வுள்ளோர் | உணர்வுள்ள உயிர, sentient | Kept | 30% | 73 |
+| Telugu | చేతన అస్తిత్వం | సజీవ, సంజ్ఞ, చైతన్య జీవ | Changed from సంజ్ఞ. **Ask first** | 20% | 28 |
+| Thai | ผู้มีความรู้สึก | สิ่งมีชีวิต, สิ่งมีความรู้สึก, ผู้มีสำนึกรู้ | Kept | 54% | 29 |
+| Turkish | duyarlı varlık | algılayan | Changed from algılayan | 64% | 8 |
+| Urdu | باشعور ہستی | حساس وجود, ذی شعور, شعوری وجود | Changed from شعوری وجود. **Ask first** | 28% | 23 |
+| Vietnamese | thực thể có tri giác | hữu tri, có cảm giác, có cảm nhận | Changed from hữu tri. **Ask first** | 24% | 74 |
+| Chinese | 有感知者 | 生命主体, 感知主体 | Changed from 感知者 | 31% | 47 |
 
 ### Rights Floor
 
@@ -104,24 +104,24 @@ The minimum of rights that nothing may go below. "Floor" is a figure of speech.
 
 | Language | Use | Avoid | Source of the word | Share using it | Wrong word |
 | --- | --- | --- | --- | ---: | ---: |
-| Arabic | أرضية الحقوق | — | Kept | 27% | 0 |
-| Bengali | অধিকার-তল | — | Kept | 27% | 0 |
-| Spanish | Piso de Derechos | — | Kept | 86% | 0 |
-| Persian | کف حقوق | — | Kept | 82% | 0 |
-| French | Socle des droits | plancher des droits | Changed from Plancher des droits | 59% | 6 |
-| Hindi | अधिकार-तल | — | Kept | 23% | 0 |
-| Indonesian | Landasan Hak | lantai hak | Changed from Lantai Hak | 23% | 2 |
-| Japanese | 権利の床 | — | Kept | 23% | 0 |
-| Korean | 권리 최저선 | 권리 바닥 | Changed from 권리 바닥. **Ask first** | 32% | 1 |
-| Marathi | अधिकार-तळ | — | Kept | 27% | 0 |
+| Arabic | أرضية الحقوق | — | Kept | 33% | 0 |
+| Bengali | অধিকার-তল | — | Kept | 33% | 0 |
+| Spanish | Piso de Derechos | — | Kept | 88% | 0 |
+| Persian | کف حقوق | — | Kept | 83% | 0 |
+| French | Socle des droits | plancher des droits | Changed from Plancher des droits | 62% | 6 |
+| Hindi | अधिकार-तल | — | Kept | 29% | 0 |
+| Indonesian | Landasan Hak | lantai hak | Changed from Lantai Hak | 29% | 2 |
+| Japanese | 権利の床 | — | Kept | 29% | 0 |
+| Korean | 권리 최저선 | 권리 바닥 | Changed from 권리 바닥. **Ask first** | 38% | 1 |
+| Marathi | अधिकार-तळ | — | Kept | 33% | 0 |
 | Portuguese | Piso de Direitos | — | Kept | 100% | 0 |
-| Russian | минимальный уровень прав | пол прав | Changed from Пол прав | 41% | 0 |
-| Tamil | உரிமைத் தளம் | — | Kept | 32% | 0 |
-| Telugu | హక్కుల కనీస స్థాయి | హక్కుల నేల | Changed from హక్కుల నేల. **Ask first** | 45% | 1 |
-| Thai | ฐานสิทธิ | พื้นสิทธิ | Changed from พื้นสิทธิ. **Ask first** | 45% | 2 |
-| Turkish | Hak Tabanı | — | Kept | 91% | 0 |
-| Urdu | حقوق کی کم از کم حد | حقوق کی تہہ | Changed from حقوق کی تہہ | 59% | 1 |
-| Vietnamese | Sàn Quyền | — | Kept | 73% | 0 |
+| Russian | минимальный уровень прав | пол прав | Changed from Пол прав | 46% | 0 |
+| Tamil | உரிமைத் தளம் | — | Kept | 38% | 0 |
+| Telugu | హక్కుల కనీస స్థాయి | హక్కుల నేల | Changed from హక్కుల నేల. **Ask first** | 50% | 1 |
+| Thai | ฐานสิทธิ | พื้นสิทธิ | Changed from พื้นสิทธิ. **Ask first** | 50% | 2 |
+| Turkish | Hak Tabanı | — | Kept | 92% | 0 |
+| Urdu | حقوق کی کم از کم حد | حقوق کی تہہ | Changed from حقوق کی تہہ | 62% | 1 |
+| Vietnamese | Sàn Quyền | — | Kept | 75% | 0 |
 | Chinese | 权利底线 | — | Kept | 100% | 0 |
 
 ### forum
@@ -137,10 +137,10 @@ A body that hears and decides cases. Never a discussion board, and never "court"
 | French | forum | tribunal | Kept | 99% | 0 |
 | Hindi | मंच | न्यायालय | Kept | 100% | 0 |
 | Indonesian | forum | pengadilan | Kept | 100% | 1 |
-| Japanese | フォーラム | 裁判所, 審理機関 | Kept | 64% | 6 |
-| Korean | 포럼 | 법원 | Kept | 72% | 0 |
+| Japanese | フォーラム | 裁判所, 審理機関 | Kept | 65% | 6 |
+| Korean | 포럼 | 법원 | Kept | 73% | 0 |
 | Marathi | मंच | न्यायालय | Kept | 99% | 0 |
-| Portuguese | fórum | foro, tribunal | Kept | 69% | 33 |
+| Portuguese | fórum | foro, tribunal | Kept | 70% | 33 |
 | Russian | форум | трибунал | Kept | 100% | 0 |
 | Tamil | மன்றம் | நீதிமன்ற | Kept | 99% | 0 |
 | Telugu | వేదిక | ఫోరమ్, ఫోరం, న్యాయస్థాన | Kept | 97% | 4 |
@@ -148,7 +148,7 @@ A body that hears and decides cases. Never a discussion board, and never "court"
 | Turkish | forum | mahkeme | Kept | 69% | 0 |
 | Urdu | فورم | عدالت | Kept | 100% | 1 |
 | Vietnamese | diễn đàn | tòa án | Kept | 96% | 0 |
-| Chinese | 评议所 | 论坛, 法院 | Kept | 25% | 47 |
+| Chinese | 评议所 | 论坛, 法院 | Kept | 26% | 47 |
 
 ### standing
 
@@ -156,10 +156,10 @@ A sentient's or institution's recorded status. Not the right to sue.
 
 | Language | Use | Avoid | Source of the word | Share using it | Wrong word |
 | --- | --- | --- | --- | ---: | ---: |
-| Arabic | الوضعية | الصفة الإجرائية | Kept | 33% | 1 |
-| Bengali | অবস্থান | — | Changed from প্রস্থিতি নথি / পরিমাপ / প্রভাব / তালা | 89% | 0 |
+| Arabic | الوضعية | الصفة الإجرائية | Kept | 34% | 1 |
+| Bengali | অবস্থান | — | Changed from প্রস্থিতি নথি / পরিমাপ / প্রভাব / তালা | 88% | 0 |
 | Spanish | estatus | trayectoria, legitimación | Changed from registros / medición / efectos / bloqueo de trayectoria | 32% | 24 |
-| Persian | وضعیت | ردپا | Changed from سوابق / اندازه‌گیری / آثار / قفل ردپا | 41% | 1 |
+| Persian | وضعیت | ردپا | Changed from سوابق / اندازه‌گیری / آثار / قفل ردپا | 42% | 1 |
 | French | statut | trajectoire, qualité pour agir | Changed from registres / mesure / effets / verrou de trajectoire | 70% | 18 |
 | Hindi | प्रस्थिति | स्थिति-मंच | Kept | 53% | 0 |
 | Indonesian | status | standing, jejak | Changed from catatan / pengukuran / akibat / kunci jejak | 55% | 24 |
@@ -167,14 +167,14 @@ A sentient's or institution's recorded status. Not the right to sue.
 | Korean | 지위 | 궤적 | Changed from 궤적 기록 / 측정 / 효과 / 잠금 | 82% | 4 |
 | Marathi | दर्जा | प्रस्थिति | Changed from प्रस्थिति अभिलेख / मापन / परिणाम / कुलूप | 30% | 11 |
 | Portuguese | status | trajetória, legitimação | Changed from registros / medição / efeitos / trava de trajetória | 45% | 1 |
-| Russian | статус | траектор | Changed from записи / измерение / эффекты / замок траектории | 84% | 0 |
+| Russian | статус | траектор | Changed from записи / измерение / эффекты / замок траектории | 83% | 0 |
 | Tamil | நிலை | standing, நிலைத்தட | Changed from நிலைத்தடப் பதிவுகள் / அளவீடு / விளைவுகள் / பூட்டு. **Ask first** | 93% | 15 |
 | Telugu | హోదా | ప్రస్థితి, standing | Changed from ప్రస్థితి రికార్డులు / కొలత / ప్రభావాలు / తాళం. **Ask first** | 31% | 13 |
 | Thai | สถานะ | ร่องรอย, standing | Changed from บันทึกร่องรอย / การวัดร่องรอย / ผลของร่องรอย / กุญแจร่องรอย | 82% | 16 |
 | Turkish | statü | güzergâh, standing | Changed from güzergâh kayıtları / ölçümü / etkileri / kilidi | 74% | 1 |
-| Urdu | حیثیت | standing | Changed from کیفیت کے ریکارڈ / پیمائش / اثرات / تالا | 72% | 4 |
+| Urdu | حیثیت | standing | Changed from کیفیت کے ریکارڈ / پیمائش / اثرات / تالا | 71% | 4 |
 | Vietnamese | địa vị | quỹ đạo, standing | Changed from hồ sơ / đo lường / hiệu ứng / khóa quỹ đạo. **Ask first** | 43% | 0 |
-| Chinese | 地位 | 轨迹, standing | Changed from 轨迹记录 / 测量 / 效果 / 锁定 | 76% | 10 |
+| Chinese | 地位 | 轨迹, standing | Changed from 轨迹记录 / 测量 / 效果 / 锁定 | 75% | 10 |
 
 ### lock
 
@@ -184,23 +184,23 @@ A formal bar on a pathway or role until conditions are met. Stronger than "restr
 | --- | --- | --- | --- | ---: | ---: |
 | Arabic | قفل | — | Kept | 23% | 0 |
 | Bengali | তালা | বিধিনিষেধ | Kept | 26% | 23 |
-| Spanish | bloqueo | — | Kept | 97% | 0 |
-| Persian | قفل | — | Kept | 95% | 0 |
-| French | verrou | — | Kept | 99% | 0 |
+| Spanish | bloqueo | — | Kept | 96% | 0 |
+| Persian | قفل | — | Kept | 93% | 0 |
+| French | verrou | — | Kept | 97% | 0 |
 | Hindi | ताला | प्रतिबंध | Kept | 22% | 20 |
-| Indonesian | kunci | — | Kept | 90% | 0 |
-| Japanese | ロック | 制限 | Kept | 40% | 19 |
+| Indonesian | kunci | — | Kept | 89% | 0 |
+| Japanese | ロック | 制限 | Kept | 39% | 19 |
 | Korean | 잠금 | lock | Kept | 42% | 1 |
-| Marathi | कुलूप | — | Kept | 79% | 0 |
+| Marathi | कुलूप | — | Kept | 78% | 0 |
 | Portuguese | trava | bloqueio | Kept | 23% | 26 |
-| Russian | блокировка | замок, ограничение | Changed from Антиконституционный замок доверия | 47% | 13 |
-| Tamil | பூட்டு | தடை | Kept | 48% | 19 |
+| Russian | блокировка | замок, ограничение | Changed from Антиконституционный замок доверия | 46% | 13 |
+| Tamil | பூட்டு | தடை | Kept | 47% | 20 |
 | Telugu | తాళం | నిరోధం | Kept | 23% | 18 |
-| Thai | การล็อก | กุญแจ, ข้อจำกัด | Changed from กุญแจความไว้วางใจที่ต่อต้านรัฐธรรมนูญ | 32% | 21 |
-| Turkish | kilit | kısıtlama | Kept | 58% | 17 |
+| Thai | การล็อก | กุญแจ, ข้อจำกัด | Changed from กุญแจความไว้วางใจที่ต่อต้านรัฐธรรมนูญ | 31% | 21 |
+| Turkish | kilit | kısıtlama | Kept | 57% | 17 |
 | Urdu | تالا | پابندی | Kept | 34% | 22 |
-| Vietnamese | khóa | hạn chế | Kept | 55% | 16 |
-| Chinese | 锁定 | 限制 | Kept | 44% | 19 |
+| Vietnamese | khóa | hạn chế | Kept | 54% | 16 |
+| Chinese | 锁定 | 限制 | Kept | 43% | 19 |
 
 ### Interim Hold
 
@@ -442,25 +442,25 @@ Looking after something on behalf of others, with duties attached.
 
 | Language | Use | Avoid | Source of the word | Share using it | Wrong word |
 | --- | --- | --- | --- | ---: | ---: |
-| Arabic | الإدارة المسؤولة | — | Kept | 11% | 0 |
-| Bengali | দায়িত্বশীল ব্যবস্থাপনা | — | Kept | 11% | 0 |
-| Spanish | administración responsable | custodia | Kept | 14% | 18 |
-| Persian | مدیریت مسئولانه | — | Kept | 8% | 0 |
-| French | administration responsable | garde | Kept | 8% | 1 |
-| Hindi | उत्तरदायी प्रबंधन | संरक्षकता | Kept | 8% | 12 |
-| Indonesian | pengelolaan bertanggung jawab | — | Kept | 6% | 0 |
-| Japanese | 責務ある管理 | スチュワードシップ | Kept | 11% | 1 |
-| Korean | 책임 있는 관리 | — | Kept | 8% | 0 |
-| Marathi | उत्तरदायी व्यवस्थापन | विश्वस्तपालन | Kept | 8% | 0 |
-| Portuguese | administração responsável | — | Kept | 8% | 0 |
-| Russian | ответственное управление | попечительств | Kept | 22% | 3 |
-| Tamil | பொறுப்பான நிர்வாகம் | — | Kept | 8% | 0 |
-| Telugu | బాధ్యతాయుత నిర్వహణ | — | Kept | 11% | 0 |
-| Thai | การบริหารอย่างรับผิดชอบ | — | Kept | 8% | 0 |
-| Turkish | sorumlu yönetim | — | Kept | 19% | 0 |
-| Urdu | ذمہ دارانہ انتظام | نگہبانی | Kept | 8% | 2 |
-| Vietnamese | quản trị có trách nhiệm | — | Kept | 6% | 0 |
-| Chinese | 尽责管理 | — | Kept | 11% | 0 |
+| Arabic | الإدارة المسؤولة | — | Kept | 20% | 0 |
+| Bengali | দায়িত্বশীল ব্যবস্থাপনা | — | Kept | 20% | 0 |
+| Spanish | administración responsable | custodia | Kept | 22% | 18 |
+| Persian | مدیریت مسئولانه | — | Kept | 18% | 0 |
+| French | administration responsable | garde | Kept | 18% | 1 |
+| Hindi | उत्तरदायी प्रबंधन | संरक्षकता | Kept | 18% | 12 |
+| Indonesian | pengelolaan bertanggung jawab | — | Kept | 15% | 0 |
+| Japanese | 責務ある管理 | スチュワードシップ | Kept | 20% | 1 |
+| Korean | 책임 있는 관리 | — | Kept | 18% | 0 |
+| Marathi | उत्तरदायी व्यवस्थापन | विश्वस्तपालन | Kept | 18% | 0 |
+| Portuguese | administração responsável | — | Kept | 18% | 0 |
+| Russian | ответственное управление | попечительств | Kept | 30% | 3 |
+| Tamil | பொறுப்பான நிர்வாகம் | — | Kept | 18% | 0 |
+| Telugu | బాధ్యతాయుత నిర్వహణ | — | Kept | 20% | 0 |
+| Thai | การบริหารอย่างรับผิดชอบ | — | Kept | 15% | 0 |
+| Turkish | sorumlu yönetim | — | Kept | 28% | 0 |
+| Urdu | ذمہ دارانہ انتظام | نگہبانی | Kept | 18% | 2 |
+| Vietnamese | quản trị có trách nhiệm | — | Kept | 12% | 0 |
+| Chinese | 尽责管理 | — | Kept | 20% | 0 |
 
 ### oversight
 
@@ -468,23 +468,23 @@ Watching and checking power. Not a court.
 
 | Language | Use | Avoid | Source of the word | Share using it | Wrong word |
 | --- | --- | --- | --- | ---: | ---: |
-| Arabic | الرقابة | — | Kept | 79% | 0 |
+| Arabic | الرقابة | — | Kept | 80% | 0 |
 | Bengali | তদারকি | তত্ত্বাবধান | Changed from তত্ত্বাবধান | 91% | 6 |
 | Spanish | supervisión | — | Kept | 91% | 0 |
-| Persian | نظارت | — | Kept | 88% | 0 |
-| French | supervision | surveillance | Kept | 37% | 21 |
-| Hindi | निगरानी | निरीक्षण | Kept | 79% | 3 |
-| Indonesian | pengawasan | — | Kept | 95% | 0 |
+| Persian | نظارت | — | Kept | 89% | 0 |
+| French | supervision | surveillance | Kept | 40% | 21 |
+| Hindi | निगरानी | निरीक्षण | Kept | 80% | 3 |
+| Indonesian | pengawasan | — | Kept | 96% | 0 |
 | Japanese | 監督 | — | Kept | 98% | 0 |
 | Korean | 감독 | — | Kept | 98% | 0 |
-| Marathi | देखरेख | — | Kept | 58% | 0 |
-| Portuguese | supervisão | — | Kept | 95% | 0 |
-| Russian | надзор | — | Kept | 95% | 0 |
-| Tamil | மேற்பார்வை | — | Kept | 81% | 0 |
-| Telugu | పర్యవేక్షణ | — | Kept | 77% | 0 |
-| Thai | การกำกับดูแล | — | Kept | 79% | 0 |
-| Turkish | gözetim | — | Kept | 95% | 0 |
-| Urdu | نگرانی | — | Kept | 88% | 0 |
+| Marathi | देखरेख | — | Kept | 60% | 0 |
+| Portuguese | supervisão | — | Kept | 96% | 0 |
+| Russian | надзор | — | Kept | 96% | 0 |
+| Tamil | மேற்பார்வை | — | Kept | 82% | 0 |
+| Telugu | పర్యవేక్షణ | — | Kept | 78% | 0 |
+| Thai | การกำกับดูแล | — | Kept | 80% | 0 |
+| Turkish | gözetim | — | Kept | 96% | 0 |
+| Urdu | نگرانی | — | Kept | 89% | 0 |
 | Vietnamese | giám sát | — | Kept | 98% | 0 |
 | Chinese | 监督 | — | Kept | 98% | 0 |
 
@@ -496,22 +496,22 @@ Having to answer for the use of power.
 | --- | --- | --- | --- | ---: | ---: |
 | Arabic | المساءلة | — | Kept | 88% | 0 |
 | Bengali | জবাবদিহি | — | Kept | 100% | 0 |
-| Spanish | rendición de cuentas | — | Kept | 77% | 0 |
+| Spanish | rendición de cuentas | — | Kept | 78% | 0 |
 | Persian | پاسخگویی | — | Kept | 88% | 0 |
-| French | reddition de comptes | responsabilité | Kept | 12% | 31 |
+| French | reddition de comptes | responsabilité | Kept | 16% | 31 |
 | Hindi | जवाबदेही | — | Kept | 88% | 0 |
 | Indonesian | akuntabilitas | pertanggungjawaban | Changed from pertanggungjawaban | 92% | 5 |
 | Japanese | 説明責任 | — | Kept | 98% | 0 |
-| Korean | 책임성 | 책무 | Changed from 책무 | 54% | 4 |
-| Marathi | उत्तरदायित्व | — | Kept | 83% | 0 |
-| Portuguese | prestação de contas | responsabilização | Kept | 15% | 35 |
-| Russian | подотчетность | — | Kept | 81% | 0 |
-| Tamil | பொறுப்புக்கூறல் | — | Kept | 58% | 0 |
-| Telugu | జవాబుదారీతనం | — | Kept | 85% | 0 |
-| Thai | ความรับผิดรับชอบ | — | Changed from ความรับผิดชอบ | 29% | 0 |
+| Korean | 책임성 | 책무 | Changed from 책무 | 56% | 4 |
+| Marathi | उत्तरदायित्व | — | Kept | 84% | 0 |
+| Portuguese | prestação de contas | responsabilização | Kept | 18% | 35 |
+| Russian | подотчетность | — | Kept | 82% | 0 |
+| Tamil | பொறுப்புக்கூறல் | — | Kept | 60% | 0 |
+| Telugu | జవాబుదారీతనం | — | Kept | 86% | 0 |
+| Thai | ความรับผิดรับชอบ | — | Changed from ความรับผิดชอบ | 32% | 0 |
 | Turkish | hesap verebilirlik | — | Kept | 90% | 0 |
 | Urdu | جوابدہی | احتساب | Kept | 88% | 0 |
-| Vietnamese | trách nhiệm giải trình | — | Kept | 85% | 0 |
+| Vietnamese | trách nhiệm giải trình | — | Kept | 86% | 0 |
 | Chinese | 问责 | — | Kept | 90% | 0 |
 
 ### timeliness
@@ -520,24 +520,24 @@ The duty to act in time. Not punctuality or opportunity.
 
 | Language | Use | Avoid | Source of the word | Share using it | Wrong word |
 | --- | --- | --- | --- | ---: | ---: |
-| Arabic | حسن التوقيت | — | Kept | 31% | 0 |
-| Bengali | সময়োচিততা | সময়ানুবর্তিতা | Changed from সময়ানুবর্তিতা | 23% | 8 |
-| Spanish | actuación a tiempo | oportunidad | Kept | 15% | 10 |
-| Persian | به‌هنگامی | — | Kept | 23% | 0 |
-| French | action en temps utile | — | Changed from action en temps | 23% | 0 |
-| Hindi | समयबद्धता | — | Kept | 85% | 0 |
+| Arabic | حسن التوقيت | — | Kept | 44% | 0 |
+| Bengali | সময়োচিততা | সময়ানুবর্তিতা | Changed from সময়ানুবর্তিতা | 38% | 8 |
+| Spanish | actuación a tiempo | oportunidad | Kept | 31% | 10 |
+| Persian | به‌هنگامی | — | Kept | 38% | 0 |
+| French | action en temps utile | — | Changed from action en temps | 38% | 0 |
+| Hindi | समयबद्धता | — | Kept | 88% | 0 |
 | Indonesian | ketepatan waktu | — | Kept | 100% | 0 |
 | Japanese | 適時性 | — | Kept | 100% | 0 |
 | Korean | 적시성 | — | Kept | 100% | 0 |
-| Marathi | समयबद्धता | — | Kept | 23% | 0 |
-| Portuguese | atuação em tempo | oportunidade | Kept | 15% | 4 |
+| Marathi | समयबद्धता | — | Kept | 38% | 0 |
+| Portuguese | atuação em tempo | oportunidade | Kept | 31% | 5 |
 | Russian | своевременность | — | Kept | 100% | 0 |
-| Tamil | காலந்தவறாமை | — | Kept | 15% | 0 |
-| Telugu | సమయబద్ధత | — | Kept | 8% | 0 |
-| Thai | ความทันเวลา | — | Kept | 54% | 0 |
-| Turkish | zamanındalık | — | Kept | 46% | 0 |
-| Urdu | بروقت کارروائی | — | Kept | 15% | 0 |
-| Vietnamese | kịp thời | — | Kept | 92% | 0 |
+| Tamil | காலந்தவறாமை | — | Kept | 31% | 0 |
+| Telugu | సమయబద్ధత | — | Kept | 25% | 0 |
+| Thai | ความทันเวลา | — | Kept | 62% | 0 |
+| Turkish | zamanındalık | — | Kept | 56% | 0 |
+| Urdu | بروقت کارروائی | — | Kept | 31% | 0 |
+| Vietnamese | kịp thời | — | Kept | 94% | 0 |
 | Chinese | 及时性 | — | Kept | 100% | 0 |
 
 ### Flourishing
@@ -546,25 +546,25 @@ Living well and developing. Not wealth.
 
 | Language | Use | Avoid | Source of the word | Share using it | Wrong word |
 | --- | --- | --- | --- | ---: | ---: |
-| Arabic | الازدهار | — | Kept | 76% | 0 |
-| Bengali | বিকাশ | সমৃদ্ধি, সমুন্নতি | Changed from সমুন্নতি. **Ask first** | 76% | 5 |
-| Spanish | Florecimiento | — | Kept | 38% | 0 |
-| Persian | شکوفایی | — | Kept | 76% | 0 |
-| French | Épanouissement | — | Kept | 86% | 0 |
-| Hindi | समुन्नति | समृद्धि | Kept | 10% | 14 |
-| Indonesian | Berkembang | — | Kept | 33% | 0 |
+| Arabic | الازدهار | — | Kept | 80% | 0 |
+| Bengali | বিকাশ | সমৃদ্ধি, সমুন্নতি | Changed from সমুন্নতি. **Ask first** | 80% | 5 |
+| Spanish | Florecimiento | — | Kept | 48% | 0 |
+| Persian | شکوفایی | — | Kept | 80% | 0 |
+| French | Épanouissement | — | Kept | 88% | 0 |
+| Hindi | समुन्नति | समृद्धि | Kept | 24% | 14 |
+| Indonesian | Berkembang | — | Kept | 44% | 0 |
 | Japanese | 繁栄 | — | Kept | 100% | 0 |
 | Korean | 번영 | — | Kept | 100% | 0 |
-| Marathi | समुन्नती | समृद्धी | Kept | 14% | 10 |
-| Portuguese | Florescimento | — | Kept | 86% | 0 |
-| Russian | процветание | расцвет | Changed from Расцвет | 81% | 2 |
-| Tamil | செழிப்பு | — | Kept | 76% | 0 |
-| Telugu | సమున్నతి | సమృద్ధి | Kept | 5% | 2 |
-| Thai | ความเจริญงอกงาม | — | Kept | 48% | 0 |
-| Turkish | Gelişim | — | Kept | 14% | 0 |
-| Urdu | شگفتگی | — | Kept | 14% | 0 |
-| Vietnamese | Hưng thịnh | — | Kept | 19% | 0 |
-| Chinese | 繁盛 | 繁荣 | Kept | 10% | 19 |
+| Marathi | समुन्नती | समृद्धी | Kept | 28% | 10 |
+| Portuguese | Florescimento | — | Kept | 88% | 0 |
+| Russian | процветание | расцвет | Changed from Расцвет | 84% | 2 |
+| Tamil | செழிப்பு | — | Kept | 80% | 0 |
+| Telugu | సమున్నతి | సమృద్ధి | Kept | 20% | 2 |
+| Thai | ความเจริญงอกงาม | — | Kept | 56% | 0 |
+| Turkish | Gelişim | — | Kept | 28% | 0 |
+| Urdu | شگفتگی | — | Kept | 28% | 0 |
+| Vietnamese | Hưng thịnh | — | Kept | 32% | 0 |
+| Chinese | 繁盛 | 繁荣 | Kept | 24% | 19 |
 
 ### Continuity
 
@@ -572,25 +572,25 @@ Survival and unbroken going on. Not succession.
 
 | Language | Use | Avoid | Source of the word | Share using it | Wrong word |
 | --- | --- | --- | --- | ---: | ---: |
-| Arabic | الاستمرارية | — | Kept | 80% | 0 |
+| Arabic | الاستمرارية | — | Kept | 82% | 0 |
 | Bengali | ধারাবাহিকতা | সাতত্য | Changed from সাতত্য | 98% | 1 |
-| Spanish | Continuidad | — | Kept | 91% | 0 |
-| Persian | تداوم | پیوستگی | Changed from پیوستگی | 84% | 3 |
-| French | Continuité | — | Kept | 91% | 0 |
-| Hindi | निरंतरता | सातत्य | Changed from सातत्य | 86% | 1 |
+| Spanish | Continuidad | — | Kept | 92% | 0 |
+| Persian | تداوم | پیوستگی | Changed from پیوستگی | 85% | 3 |
+| French | Continuité | — | Kept | 92% | 0 |
+| Hindi | निरंतरता | सातत्य | Changed from सातत्य | 87% | 1 |
 | Indonesian | Kesinambungan | — | Kept | 88% | 0 |
 | Japanese | 継続 | — | Kept | 98% | 0 |
-| Korean | 연속 | — | Kept | 82% | 0 |
-| Marathi | सातत्य | — | Kept | 89% | 0 |
-| Portuguese | Continuidade | — | Kept | 96% | 0 |
-| Russian | непрерывность | преемственност | Changed from Преемственность | 77% | 12 |
-| Tamil | தொடர்ச்சி | — | Kept | 89% | 0 |
-| Telugu | కొనసాగింపు | — | Kept | 62% | 0 |
-| Thai | ความต่อเนื่อง | — | Kept | 96% | 0 |
-| Turkish | Süreklilik | — | Kept | 96% | 0 |
+| Korean | 연속 | — | Kept | 83% | 0 |
+| Marathi | सातत्य | — | Kept | 90% | 0 |
+| Portuguese | Continuidade | — | Kept | 97% | 0 |
+| Russian | непрерывность | преемственност | Changed from Преемственность | 78% | 12 |
+| Tamil | தொடர்ச்சி | — | Kept | 90% | 0 |
+| Telugu | కొనసాగింపు | — | Kept | 65% | 0 |
+| Thai | ความต่อเนื่อง | — | Kept | 97% | 0 |
+| Turkish | Süreklilik | — | Kept | 97% | 0 |
 | Urdu | تسلسل | استمرار | Changed from استمرار | 88% | 2 |
 | Vietnamese | Liên tục | — | Kept | 95% | 0 |
-| Chinese | 连续性 | 延续 | Changed from 延续 | 84% | 7 |
+| Chinese | 连续性 | 延续 | Changed from 延续 | 85% | 7 |
 
 ### material stake
 
@@ -598,25 +598,25 @@ A real interest: how much someone is affected, depends, or is at risk. Not a bet
 
 | Language | Use | Avoid | Source of the word | Share using it | Wrong word |
 | --- | --- | --- | --- | ---: | ---: |
-| Arabic | مصلحة جوهرية | رهان | Changed from الرهان المادي | 50% | 1 |
-| Bengali | গুরুত্বপূর্ণ স্বার্থ | বাজি | Changed from বস্তুগত বাজি | 57% | 0 |
-| Spanish | interés sustancial | enjuego | Changed from enjuego material | 36% | 0 |
-| Persian | منفعت اساسی | منافع مادی | Changed from منافع مادی | 36% | 0 |
-| French | intérêt substantiel | enjeu matériel, enjeux matériels | Changed from enjeu matériel | 43% | 8 |
-| Hindi | महत्वपूर्ण हित | दाँव | Changed from भौतिक दाँव | 50% | 4 |
-| Indonesian | kepentingan substansial | taruhan | Changed from taruhan material | 36% | 4 |
-| Japanese | 実質的利害 | — | Kept | 43% | 0 |
-| Korean | 실질 이해관계 | — | Kept | 43% | 0 |
-| Marathi | महत्त्वाचे हितसंबंध | भौतिक दाव | Changed from भौतिक दाव | 43% | 1 |
-| Portuguese | interesse substancial | aposta | Changed from aposta material | 36% | 0 |
-| Russian | существенный интерес | ставка | Changed from материальная ставка | 50% | 0 |
-| Tamil | முக்கிய நலன் | பொருள் பங்கு | Changed from பொருள் பங்கு | 36% | 0 |
-| Telugu | గణనీయ ప్రయోజనం | పందెం | Changed from భౌతిక పందెం | 64% | 0 |
-| Thai | ส่วนได้เสียที่เป็นสาระ | เดิมพัน | Kept | 86% | 2 |
-| Turkish | esaslı menfaat | maddi pay | Changed from maddi pay | 36% | 3 |
-| Urdu | اہم مفاد | داؤ | Changed from مادی داؤ | 50% | 4 |
-| Vietnamese | lợi ích trọng yếu | lợi hại vật chất | Changed from lợi hại vật chất | 79% | 0 |
-| Chinese | 实质利害 | — | Kept | 43% | 0 |
+| Arabic | مصلحة جوهرية | رهان | Changed from الرهان المادي | 65% | 1 |
+| Bengali | গুরুত্বপূর্ণ স্বার্থ | বাজি | Changed from বস্তুগত বাজি | 70% | 0 |
+| Spanish | interés sustancial | enjuego | Changed from enjuego material | 55% | 0 |
+| Persian | منفعت اساسی | منافع مادی | Changed from منافع مادی | 55% | 0 |
+| French | intérêt substantiel | enjeu matériel, enjeux matériels | Changed from enjeu matériel | 60% | 8 |
+| Hindi | महत्वपूर्ण हित | दाँव | Changed from भौतिक दाँव | 65% | 6 |
+| Indonesian | kepentingan substansial | taruhan | Changed from taruhan material | 55% | 4 |
+| Japanese | 実質的利害 | — | Kept | 60% | 0 |
+| Korean | 실질 이해관계 | — | Kept | 60% | 0 |
+| Marathi | महत्त्वाचे हितसंबंध | भौतिक दाव | Changed from भौतिक दाव | 60% | 1 |
+| Portuguese | interesse substancial | aposta | Changed from aposta material | 55% | 0 |
+| Russian | существенный интерес | ставка | Changed from материальная ставка | 65% | 0 |
+| Tamil | முக்கிய நலன் | பொருள் பங்கு | Changed from பொருள் பங்கு | 55% | 0 |
+| Telugu | గణనీయ ప్రయోజనం | పందెం | Changed from భౌతిక పందెం | 75% | 0 |
+| Thai | ส่วนได้เสียที่เป็นสาระ | เดิมพัน | Kept | 90% | 2 |
+| Turkish | esaslı menfaat | maddi pay | Changed from maddi pay | 55% | 3 |
+| Urdu | اہم مفاد | داؤ | Changed from مادی داؤ | 65% | 6 |
+| Vietnamese | lợi ích trọng yếu | lợi hại vật chất | Changed from lợi hại vật chất | 85% | 0 |
+| Chinese | 实质利害 | — | Kept | 60% | 0 |
 
 ### Due Process
 
@@ -624,24 +624,24 @@ Fair steps before a decision binds someone.
 
 | Language | Use | Avoid | Source of the word | Share using it | Wrong word |
 | --- | --- | --- | --- | ---: | ---: |
-| Arabic | الإجراءات الواجبة | — | Kept | 33% | 0 |
+| Arabic | الإجراءات الواجبة | — | Kept | 50% | 0 |
 | Bengali | যথাযথ প্রক্রিয়া | — | Kept | 100% | 0 |
-| Spanish | Debido Proceso | — | Kept | 67% | 0 |
-| Persian | فرایند عادلانه | — | Kept | 0% | 0 |
-| French | procédure régulière | procédure due | Changed from procédure due | 67% | 0 |
-| Hindi | उचित प्रक्रिया | — | Kept | 67% | 0 |
-| Indonesian | proses hukum yang adil | proses yang semestinya | Changed from proses yang semestinya | 0% | 1 |
+| Spanish | Debido Proceso | — | Kept | 75% | 0 |
+| Persian | فرایند عادلانه | — | Kept | 25% | 0 |
+| French | procédure régulière | procédure due | Changed from procédure due | 75% | 0 |
+| Hindi | उचित प्रक्रिया | — | Kept | 75% | 0 |
+| Indonesian | proses hukum yang adil | proses yang semestinya | Changed from proses yang semestinya | 25% | 1 |
 | Japanese | 適正手続 | — | Kept | 100% | 0 |
 | Korean | 적법절차 | — | Kept | 100% | 0 |
-| Marathi | योग्य प्रक्रिया | — | Kept | 33% | 0 |
-| Portuguese | Devido Processo | — | Kept | 67% | 0 |
-| Russian | надлежащая процедура | — | Kept | 67% | 0 |
-| Tamil | முறையான நடைமுறை | — | Kept | 0% | 0 |
-| Telugu | సముచిత ప్రక్రియ | — | Kept | 0% | 0 |
-| Thai | กระบวนการที่ชอบธรรม | — | Kept | 33% | 0 |
-| Turkish | adil usul | usul güvencesi | Changed from usul güvencesi | 33% | 0 |
-| Urdu | منصفانہ کارروائی | واجب العمل | Changed from واجب العمل کارروائی | 0% | 0 |
-| Vietnamese | thủ tục công bằng | thủ tục đúng đắn | Changed from thủ tục đúng đắn | 33% | 2 |
+| Marathi | योग्य प्रक्रिया | — | Kept | 50% | 0 |
+| Portuguese | Devido Processo | — | Kept | 75% | 0 |
+| Russian | надлежащая процедура | — | Kept | 75% | 0 |
+| Tamil | முறையான நடைமுறை | — | Kept | 25% | 0 |
+| Telugu | సముచిత ప్రక్రియ | — | Kept | 25% | 0 |
+| Thai | กระบวนการที่ชอบธรรม | — | Kept | 50% | 0 |
+| Turkish | adil usul | usul güvencesi | Changed from usul güvencesi | 50% | 0 |
+| Urdu | منصفانہ کارروائی | واجب العمل | Changed from واجب العمل کارروائی | 25% | 0 |
+| Vietnamese | thủ tục công bằng | thủ tục đúng đắn | Changed from thủ tục đúng đắn | 50% | 2 |
 | Chinese | 正当程序 | — | Kept | 100% | 0 |
 
 ### Contribution Axis

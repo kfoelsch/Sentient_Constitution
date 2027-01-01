@@ -276,7 +276,7 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/ar.md",
-          "draft_sha256": "8b857874f798e4dc70d392c9771292306c18296ba2b0f6d6ee4c23e2116f5abb",
+          "draft_sha256": "506cee054bdc15762f1d6488924ec252c210c076be60eb9a486d28bd05d0ce98",
           "tool": "Claude Sonnet"
         },
         "bn": {

@@ -175,7 +175,7 @@ Third Limit: A Lock on the Operating Party Itself | القيد الثالث: ق�
 Time-scale settings | إعدادات المقاييس الزمنية
 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline | الحل في حينه ومستويات الجوهرية وانضباط منع التأخير
 Timing and Formation Re-Check | التوقيت وإعادة فحص التأسيس
-Two Constitutional Aims | هدفان دستوريان
+Two Constitutional Aims | الهدفان الدستوريان
 Two Fundamental Questions | سؤالان أساسيان
 Unorthodox Risk Plans | خطط المخاطر غير المألوفة
 Values and Principles | القيم والمبادئ

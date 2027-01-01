@@ -4,9 +4,9 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 99 · Complete 1 · Partial 61 · Recheck 15 · No tracked draft 22
-- Current complete draft units: 9139/53713 (17.0%; heading × language); partial 228, stale 13756, invalid 0, missing 30590, other/duplicate 0
-- Files with source or draft reconciliation flags: 69
+- Source files: 99 · Complete 2 · Partial 60 · Recheck 15 · No tracked draft 22
+- Current complete draft units: 9348/53713 (17.4%; heading × language); partial 228, stale 13756, invalid 0, missing 30381, other/duplicate 0
+- Files with source or draft reconciliation flags: 68
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
 
@@ -20,7 +20,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Chapter | Files | Complete | Partial | Recheck | No tracked draft | Current draft units | Flags |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 00 · Preamble / Foundational Requirements | 1 | 0 | 1 | 0 | 0 | 19/228 | 1 |
+| 00 · Preamble / Foundational Requirements | 1 | 1 | 0 | 0 | 0 | 228/228 | 0 |
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 2 | 0 | 6 | 133/4674 | 2 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 2 | 0 | 2 | 190/1520 | 0 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 481 | 12 | 724 | 1610 | 0 |
-| Bengali (bn) | 481 | 12 | 724 | 1610 | 0 |
-| Spanish (es) | 481 | 12 | 724 | 1610 | 0 |
-| Persian (fa) | 481 | 12 | 724 | 1610 | 0 |
-| French (fr) | 481 | 12 | 724 | 1610 | 0 |
-| Hindi (hi) | 481 | 12 | 724 | 1610 | 0 |
-| Indonesian (id) | 481 | 12 | 724 | 1610 | 0 |
-| Japanese (ja) | 481 | 12 | 724 | 1610 | 0 |
-| Korean (ko) | 481 | 12 | 724 | 1610 | 0 |
-| Marathi (mr) | 481 | 12 | 724 | 1610 | 0 |
-| Portuguese (pt) | 481 | 12 | 724 | 1610 | 0 |
-| Russian (ru) | 481 | 12 | 724 | 1610 | 0 |
-| Tamil (ta) | 481 | 12 | 724 | 1610 | 0 |
-| Telugu (te) | 481 | 12 | 724 | 1610 | 0 |
-| Thai (th) | 481 | 12 | 724 | 1610 | 0 |
-| Turkish (tr) | 481 | 12 | 724 | 1610 | 0 |
-| Urdu (ur) | 481 | 12 | 724 | 1610 | 0 |
-| Vietnamese (vi) | 481 | 12 | 724 | 1610 | 0 |
-| Chinese (zh) | 481 | 12 | 724 | 1610 | 0 |
+| Arabic (ar) | 492 | 12 | 724 | 1599 | 0 |
+| Bengali (bn) | 492 | 12 | 724 | 1599 | 0 |
+| Spanish (es) | 492 | 12 | 724 | 1599 | 0 |
+| Persian (fa) | 492 | 12 | 724 | 1599 | 0 |
+| French (fr) | 492 | 12 | 724 | 1599 | 0 |
+| Hindi (hi) | 492 | 12 | 724 | 1599 | 0 |
+| Indonesian (id) | 492 | 12 | 724 | 1599 | 0 |
+| Japanese (ja) | 492 | 12 | 724 | 1599 | 0 |
+| Korean (ko) | 492 | 12 | 724 | 1599 | 0 |
+| Marathi (mr) | 492 | 12 | 724 | 1599 | 0 |
+| Portuguese (pt) | 492 | 12 | 724 | 1599 | 0 |
+| Russian (ru) | 492 | 12 | 724 | 1599 | 0 |
+| Tamil (ta) | 492 | 12 | 724 | 1599 | 0 |
+| Telugu (te) | 492 | 12 | 724 | 1599 | 0 |
+| Thai (th) | 492 | 12 | 724 | 1599 | 0 |
+| Turkish (tr) | 492 | 12 | 724 | 1599 | 0 |
+| Urdu (ur) | 492 | 12 | 724 | 1599 | 0 |
+| Vietnamese (vi) | 492 | 12 | 724 | 1599 | 0 |
+| Chinese (zh) | 492 | 12 | 724 | 1599 | 0 |
 
 ## Published translations and review
 
@@ -85,7 +85,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [PREAMBLE / FOUNDATIONAL REQUIREMENTS](../../core_00.000_preamble.md) | partial · pin changed | 19/228 | [coverage](2026-12-27/ch00_preamble/coverage.json) |
+| [PREAMBLE / FOUNDATIONAL REQUIREMENTS](../../core_00.000_preamble.md) | complete | 228/228 | [coverage](2026-12-31/ch00_preamble_redraft/coverage.json) |
 
 </details>
 
