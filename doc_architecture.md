@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3236:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3236_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3236_ARCHIVED_2027-01-01.md) (base commit `e01c8f1c9d`). Entries retain their original wording.
-
-**Three thousand two hundred and thirty-seventh move (Explain public contract change orders, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §6.1.3 separates the review of all changes together, rebidding, publication and verification, urgent safety work, and the effects of price increases and overruns. No threshold, exception or duty changes.
+**Historical moves 3196–3237:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3237_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3237_ARCHIVED_2027-01-01.md) (base commit `3863a4a9c6`). Entries retain their original wording.
 
 **Three thousand two hundred and thirty-eighth move (Give public contract duties their own sections, custodian, asked in session, 2026-12-31; layout only).** Public Contracting Office §§6–9 now cover incentives and changes, management, payment and contractor failure. Change Orders has three numbering levels at most. Former §§7–9 become §§10–12. Updated the scope, internal links, Chapter Sixteen's chamber citation and the payment period owner in the time reference registry. No duties or deadlines change.
 
@@ -1880,5 +1878,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Three thousand two hundred and eighty-fifth move (Existing restrictions at formation, custodian, raised in session, 2027-01-01).** Def.A-S1.11 now distinguishes locks on a sentient, an Interim Hold, and locks on the Operating Party itself. The assessment names the applicable locks and asks what each one bars under Article XIII-A and Chapter Five §4. The Formation Check creates no new restriction.
 
 **Three thousand two hundred and eighty-sixth move (Freeze in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.12 explains what a Freeze pauses, what ends it, and how it differs from an Interim Hold or a final decision. A disputed safety finding illustrates how work on unrelated questions can continue during review. Wording only.
+
+**Three thousand two hundred and eighty-seventh move (What ends a Freeze, custodian, asked in session, 2027-01-01).** The opening of Def.A-S1.12 makes the distinction from move 1903 explicit. A Freeze ends when its stated condition is met. An Interim Hold has a fixed lapse date. Constitutional review deadlines still apply. Wording only.
 
 **Next file:** [README.md](README.md)

@@ -864,7 +864,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: A Freeze is a written order that puts a specific action or decision on pause. It says what must wait and which review, referral, or finding will end the pause. A Freeze leaves the main question open.*
+*In plain terms: A Freeze is a written order that pauses or limits a specific action, process, or decision until a stated condition is met. Unlike an Interim Hold, a Freeze ends when that condition is met, rather than when a fixed period expires. The required review must still meet constitutional deadlines. A Freeze never decides the underlying issue.*
 
 - **What it is**
   - **In scope:**
