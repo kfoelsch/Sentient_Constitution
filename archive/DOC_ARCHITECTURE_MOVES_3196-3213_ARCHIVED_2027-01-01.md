@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3212
+# Archived doc_architecture move history: moves 3196–3213
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -17,3 +17,13 @@ Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Three thousand two hundred and eleventh move (Split the contractor ledger section into numbered subsections, custodian, asked in session, 2026-12-31; structure only).** [Public Contracting Office §5 Past-Performance Ledger and New-Entrant Fairness](../z_subcore_offices/subcore_07.finance_contracting.md#5-past-performance-ledger-and-new-entrant-fairness) is now §5.1 Cost and Quality History, §5.2 Real Owners and Renamed Firms, §5.3 New-Entrant Fairness, and §5.4 Right to Respond and Challenge, each with a plain-terms line. §4.2.2 now cites §5.3. No duty changes, and citations to §5 still work.
 
 **Three thousand two hundred and twelfth move (Add a translation quality scorecard, custodian, asked in session, 2026-12-31; process record only).** New [translation quality scorecard](../project/translation_drafts/TRANSLATION_QUALITY.md) records the tool behind each translation batch, a first quality grade for each of the 19 languages, known holes, and next steps, with a log for tracking changes. The [progress ledger](../project/translation_drafts/TRANSLATION_PROGRESS.md) links to it. No translation or constitutional text changed.
+
+**Three thousand two hundred and thirteenth move (Add ten contracting practices from a review of systems elsewhere, custodian, asked in session, 2026-12-31; changes meaning).** The custodian chose all ten additions from a comparison with international standards and national systems. [Public Contracting Office](../z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office) gains these duties:
+
+- **Before bidding (§4.3, §4.4):** published plans and the buyer's own estimate, compared with past projects for Large and Huge contracts. Open bidding may be skipped for three reasons only.
+- **Before signing (§4.5, §4.6):** checks on very low bids, single bidders, and signs of collusion. A pause of 12 workdays on the civil calendar follows the award (custodian decision), and a challenge filed in that time holds the signing.
+- **Huge contracts (§4.2.2):** civic monitors, chosen by lot.
+- **After signing (§6.2 to §6.4):** a named manager and published measures, payment within 30 days down the chain, and plans for a contractor's failure.
+- **Exclusion and buyers (§7.3, §7.4):** a published way back after a forum excludes a firm, and training for buyers matched to contract size.
+
+The defaults of 10%, 30 days, and three measures were set in drafting and are open to the custodian's change. Section 6 is retitled *Contract Management and Performance Incentives*, and its earlier text is now §6.1.

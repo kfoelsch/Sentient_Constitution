@@ -1779,17 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3212:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3212_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3212_ARCHIVED_2027-01-01.md) (base commit `92eba6b852`). Entries retain their original wording.
-
-**Three thousand two hundred and thirteenth move (Add ten contracting practices from a review of systems elsewhere, custodian, asked in session, 2026-12-31; changes meaning).** The custodian chose all ten additions from a comparison with international standards and national systems. [Public Contracting Office](z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office) gains these duties:
-
-- **Before bidding (§4.3, §4.4):** published plans and the buyer's own estimate, compared with past projects for Large and Huge contracts. Open bidding may be skipped for three reasons only.
-- **Before signing (§4.5, §4.6):** checks on very low bids, single bidders, and signs of collusion. A pause of 12 workdays on the civil calendar follows the award (custodian decision), and a challenge filed in that time holds the signing.
-- **Huge contracts (§4.2.2):** civic monitors, chosen by lot.
-- **After signing (§6.2 to §6.4):** a named manager and published measures, payment within 30 days down the chain, and plans for a contractor's failure.
-- **Exclusion and buyers (§7.3, §7.4):** a published way back after a forum excludes a firm, and training for buyers matched to contract size.
-
-The defaults of 10%, 30 days, and three measures were set in drafting and are open to the custodian's change. Section 6 is retitled *Contract Management and Performance Incentives*, and its earlier text is now §6.1.
+**Historical moves 3196–3213:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3213_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3213_ARCHIVED_2027-01-01.md) (base commit `5528083197`). Entries retain their original wording.
 
 **Three thousand two hundred and fourteenth move (Add a key-term list for the translations, custodian, asked in session, 2026-12-31; process record only).** New [key-term list](project/translation_drafts/KEY_TERMS.md) gives one working word per language for 25 terms, with words to avoid, generated from [key_terms.json](project/translation_drafts/key_terms.json). New `tools/translation_terms.py` counts how often drafts that match the current English use the chosen words (`make translation-terms`, `make translation-terms-update`). The words are drafting choices that no fluent reader has confirmed, and 30 are marked to ask about first. The [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) and [progress ledger](project/translation_drafts/TRANSLATION_PROGRESS.md) link to the list. `translation_remap.py` gains a helper that also returns each section's text. No translation, glossary, or constitutional text changed.
 
@@ -1923,5 +1913,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and sixty-first move (Credit time served when a hold becomes a lock, custodian, asked in session, 2027-01-01).** Chapter Twelve §§4 and 4.6 and Chapter Sixteen §4 now permit conversion of an Interim Hold into a standing lock after a verified violation finding. The lock must satisfy its own requirements. For the same facts and gated pathway, time under the hold counts toward the lock's time bound whether the hold is converted or a lock is imposed later. Corrective conditions still require action.
 
 **Three thousand two hundred and sixty-second move (Plain language for assessing disputes, custodian, asked in session, 2027-01-01).** Reworded the primary assessment in Def.A-S1.1 Adjudication and Dispute Resolution as questions about a fair hearing, the decision, the remedy, access, and deadlines. Explained the limits on detailed procedures. Wording only, with all nine links retained.
+
+**Three thousand two hundred and sixty-third move (Plain language for attribution integrity, custodian, asked in session, 2027-01-01).** Reworded Covers, Rule, and Not a defense in Def.A-S1.3 to explain how reviewers can trace responsibility through delegation and handoffs while respecting limits on identity disclosure. Wording only.
 
 **Next file:** [README.md](README.md)

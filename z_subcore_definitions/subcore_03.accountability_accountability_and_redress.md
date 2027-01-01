@@ -244,9 +244,9 @@ This file is the constitutional owner of definitions on **accountability and red
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The constitutional requirement that attribution chains for materially significant actions remain transparent enough, auditable enough, and stable enough to resist obscuring responsibility through indirection, delegation, system complexity, tampering, repudiation, or ambiguity.
-    - **Rule:** Keep material attribution transparent, auditable, and stable enough to resist obscuring responsibility.
-    - **Not a defense:** Privacy limits or the lack of one universal ID system do not excuse leaving a materially significant action unattributable, nor do delegation, layered architecture, or vendor handoffs — where privacy and proportionality limit identity exposure, use a proportionate attribution method rather than dropping attribution.
+    - **Covers:** Who is responsible at each step when an action has [significant effects or risks](subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality). This includes work done through intermediaries, delegated to others, or handed over to a vendor.
+    - **Rule:** Keep the chain of responsibility clear and reliable over time. Reviewers must be able to trace and verify who did what, even if someone tampers with the evidence or denies responsibility.
+    - **Not a defense:** Complex systems, handoffs, privacy rules, and the lack of a universal ID system do not excuse losing track of who is responsible. Choose a way to verify responsibility that reveals only what is necessary and what privacy rules allow.
   - **Out of scope:** A demand for one universal technical mechanism, immutable identity exposure in every context, or stronger attribution than proportionality, privacy, and protected-boundary rules permit.
 <a id="attribution-integrity-constitutional-a"></a>
 - **How to measure and assess**
