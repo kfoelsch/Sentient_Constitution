@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3225
+# Archived doc_architecture move history: moves 3196–3227
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -80,3 +80,13 @@ The reasons, steps, and money terms were set in drafting and are open to the cus
 - **Not covered:** public employment, benefits and grants, homes and land given by published rule, work between public institutions, and private contracts. The line on homes and land was added in drafting, so that leases to growers and tenants are not put out to bid.
 
 Section 4 says how sales, leases, and concessions are scored and sized. Section 7.1 drops its lists of services and buyers, which repeated sections 1, 4.1, 5, and 6.1, and keeps the two arrangements that differ.
+
+**Three thousand two hundred and twenty-sixth move (Number the parts of section 1 of the Public Contracting Office, custodian, asked in session, 2026-12-31; reorganization, changes no rule).** From the list of covered contracts on, [Public Contracting Office §1](../z_subcore_offices/subcore_07.finance_contracting.md#1-purpose-role-and-scope) now has numbered subsections: §1.1 Contracts Covered, §1.2 Contracts Not Covered, §1.3 What the Office Does Not Do, and §1.4 Guarantees to Every Sentient.
+
+**Three thousand two hundred and twenty-seventh move (Make firing, low ratings, and exclusion of contractors fit together, custodian, asked in session, 2026-12-31; changes meaning).** The custodian found that the exclusion rules did not fit the new power to fire contractors, and did not cover a firm shut out in practice by its ratings. In [Public Contracting Office](../z_subcore_offices/subcore_07.finance_contracting.md#103-exclusion-and-return):
+
+- **Three results (§7.3.1):** a table says who decides each, what it does, and what it does not do. Private lists of unwelcome contractors are not allowed.
+- **Exclusion (§7.3.2, §7.3.3):** three grounds, each verified by a forum, and only where a lesser step would not do. A pattern of firings is one ground, and one firing for poor work is not a pattern.
+- **Ratings (new §5.5):** a rating counts only through the published weight, never as a cutoff, and old results fade. A firm that loses every bid because of its rating may ask for a review.
+
+The grounds, the ban on cutoffs, and the fading of old results were set in drafting and are open to the custodian's change.

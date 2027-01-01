@@ -583,34 +583,36 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: decisions that materially affect rights must use a fair, accessible, and reviewable process, give timely notice and a real chance to be heard, explain the reasons, and preserve an official record that supports review.*
+*In plain terms: When a decision could significantly affect your rights, you must get timely notice and a real chance to explain your side. You must be able to understand why the decision was made and challenge it. The official record must show enough for a reviewer to check the decision.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The constitutional process required for decisions and adjudicative outcomes that materially affect rights, including:
-      - **Fair and reviewable procedure:** fair, accessible, and reviewable procedure before and after the decision;
-      - **Scaled Procedural Fairness:** the elements of [Procedural Fairness](subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), scaled to the [material stake](../core_00.000_preamble.md#material-stake); and
-      - **Traceable reasons and evidence:** outcomes traceable to stated reasons and enough evidence to support review under Subcores 3-A to 3-C.
-    - **Rule:** Make procedures before and after material rights-affecting decisions fair, accessible, and reviewable.
-    - **Not a defense:** Courtesy communication alone does not establish the required process.
-  - **Out of scope:** routine or courtesy messages (such as informal updates or reminders) that are not part of an adverse action or any decision that materially affects a sentient's rights, status, or eligibility.
+    - **Covers:** Due process applies to decisions that significantly affect a sentient's rights, including decisions that settle disputes.
+    - **Rule:** The process must be fair, accessible, and open to review both before and after the decision. The safeguards required by [Procedural Fairness](subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) must match [what is at stake](../core_00.000_preamble.md#material-stake).
+      - **Notice and response:** Tell those affected what is at issue in time for them to explain their side and have it considered.
+      - **Decision:** Explain the reasons in language those affected can understand.
+      - **Record:** Keep an official record that connects the decision to those reasons and includes enough evidence for review under Subcores 3-A to 3-C.
+      - **Review:** Give those affected a practical way to challenge the decision or ask for a second review.
+    - **Not a defense:** Sending a polite message alone does not satisfy these requirements.
+  - **Out of scope:** Routine updates and reminders fall outside this definition unless they are part of an adverse action or a decision that significantly affects a sentient's rights, status, or eligibility.
 <a id="due-process-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) — used together to assess whether rights-affecting decisions follow a fair process and avoid harmful delay.
-
-    **Primary assessment:** Read with [Procedural Fairness](subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), [Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability), [Adjudication and Dispute Resolution](subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution), [Timely Resolution](subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution), and [Merits Determination](subcore_03.accountability_accountability_and_redress.md#defa-s114-merits-determination). Judge whether the process works, not whether it merely has the right form. The following are not Due Process:
-    - symbolic consultation;
-    - inaccessible records; or
-    - delay that defeats review.
-
-    Emergency or feasibility limits may change timing or form only as far as justified. They must preserve later review, reasons, and restoration where required.
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) together to check whether the process was fair and whether delay caused harm.
+    - **Primary assessment:** Follow a decision from the first notice through any review.
+      - **[Procedural Fairness](subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness):** Could those affected understand the notice and respond? Did the decision-maker consider what they said?
+      - **[Adjudication and Dispute Resolution](subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution):** If someone had to decide a dispute, were they impartial and as independent as the rules required?
+      - **[Merits Determination](subcore_03.accountability_accountability_and_redress.md#defa-s114-merits-determination):** Could a reviewer access the official record and see how the evidence supported the reasons given for the decision?
+      - **[Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) and [Timely Resolution](subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution):** Did the timing of the decision match the risk of harm? Could those affected challenge it in time for review to make a difference?
+    - **Example:** A forum sets a deadline for your response. You reply on time, but the forum has already closed the case and ignores your reply. You had no real chance to be heard.
+  - **Emergencies and practical limits:** An emergency or a practical obstacle may justify changing when or how the process takes place. Change only what the circumstances justify. Preserve the reasons for the decision, the opportunity for later review, and any required restoration.
 <a id="due-process-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to decide a materially impactful outcome without:
-    - *Notice, hearing, and reasons:* timely notice, a meaningful chance to be heard, or understandable reasons; or
-    - *Independent review and traceability:* impartial or appropriately independent structures where adjudication applies, a way to contest or seek secondary review, or traceability under Subcores 3-A to 3-C.
-
-    A due-process label or procedure that exists only on paper and has no real effect in the situation being evaluated is also non-compliant. Emergency, automation, delegation, private ordering, or technical complexity cannot be used to defeat required process.
+  - **Primary failure:** A decision that significantly affects rights fails the due process requirement if any of the following occurs:
+    - **Notice or response:** Those affected receive no timely notice or have no meaningful chance to be heard.
+    - **Impartiality:** A dispute goes to a decision-maker who lacks the required impartiality or independence.
+    - **Reasons or evidence:** Those affected cannot understand the reasons, or a reviewer cannot check the decision against the reasons and evidence under Subcores 3-A to 3-C.
+    - **Challenge or review:** Those affected have no practical way to challenge the decision or seek a second review, or delay makes review ineffective.
+  - **Safeguards must work in practice:** A written procedure alone is insufficient. The requirements still apply in emergencies, when a system makes the decision automatically, when someone else makes it on behalf of the responsible party, and when private agreements or complex technology govern the process.
 
 ---
 
