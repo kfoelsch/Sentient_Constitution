@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3211:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3211_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3211_ARCHIVED_2027-01-01.md) (base commit `d4d034bb14`). Entries retain their original wording.
-
-**Three thousand two hundred and twelfth move (Add a translation quality scorecard, custodian, asked in session, 2026-12-31; process record only).** New [translation quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) records the tool behind each translation batch, a first quality grade for each of the 19 languages, known holes, and next steps, with a log for tracking changes. The [progress ledger](project/translation_drafts/TRANSLATION_PROGRESS.md) links to it. No translation or constitutional text changed.
+**Historical moves 3196–3212:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3212_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3212_ARCHIVED_2027-01-01.md) (base commit `92eba6b852`). Entries retain their original wording.
 
 **Three thousand two hundred and thirteenth move (Add ten contracting practices from a review of systems elsewhere, custodian, asked in session, 2026-12-31; changes meaning).** The custodian chose all ten additions from a comparison with international standards and national systems. [Public Contracting Office](z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office) gains these duties:
 
@@ -1923,5 +1921,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and sixtieth move (Accountability and redress consistency, custodian, asked in session, 2027-01-01).** Clarified when special enforcement stops and when an urgent step may precede the record. Distinguished contests of findings from challenges to enforcement conduct and separated personal data from inner-state protections in Def.A-S1.9 and Subcore 18-A. Aligned class repair windows, hold extensions, early endings, and credit for time served with Chapter Sixteen and Chapter Twelve. Kept the existing hold-to-lock wording at the custodian's request. Protected reporting turns on substance, reasonable grounds, and channel choice across all covered concerns. Grouped references, split dense passages, and corrected citations throughout the definitions file.
 
 **Three thousand two hundred and sixty-first move (Credit time served when a hold becomes a lock, custodian, asked in session, 2027-01-01).** Chapter Twelve §§4 and 4.6 and Chapter Sixteen §4 now permit conversion of an Interim Hold into a standing lock after a verified violation finding. The lock must satisfy its own requirements. For the same facts and gated pathway, time under the hold counts toward the lock's time bound whether the hold is converted or a lock is imposed later. Corrective conditions still require action.
+
+**Three thousand two hundred and sixty-second move (Plain language for assessing disputes, custodian, asked in session, 2027-01-01).** Reworded the primary assessment in Def.A-S1.1 Adjudication and Dispute Resolution as questions about a fair hearing, the decision, the remedy, access, and deadlines. Explained the limits on detailed procedures. Wording only, with all nine links retained.
 
 **Next file:** [README.md](README.md)

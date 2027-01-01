@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3211
+# Archived doc_architecture move history: moves 3196–3212
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -15,3 +15,5 @@ Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 - **Matching edits:** Subcore 10-D §3.2 and Subcore 2-A §3.4 limit what LEQU may be used for, and each now allows this use. The Public Audit Office's audits (§7.2) and the yearly report (§8) cover the tiers.
 
 **Three thousand two hundred and eleventh move (Split the contractor ledger section into numbered subsections, custodian, asked in session, 2026-12-31; structure only).** [Public Contracting Office §5 Past-Performance Ledger and New-Entrant Fairness](../z_subcore_offices/subcore_07.finance_contracting.md#5-past-performance-ledger-and-new-entrant-fairness) is now §5.1 Cost and Quality History, §5.2 Real Owners and Renamed Firms, §5.3 New-Entrant Fairness, and §5.4 Right to Respond and Challenge, each with a plain-terms line. §4.2.2 now cites §5.3. No duty changes, and citations to §5 still work.
+
+**Three thousand two hundred and twelfth move (Add a translation quality scorecard, custodian, asked in session, 2026-12-31; process record only).** New [translation quality scorecard](../project/translation_drafts/TRANSLATION_QUALITY.md) records the tool behind each translation batch, a first quality grade for each of the 19 languages, known holes, and next steps, with a log for tracking changes. The [progress ledger](../project/translation_drafts/TRANSLATION_PROGRESS.md) links to it. No translation or constitutional text changed.
