@@ -889,7 +889,10 @@ Some steps carry their own windows, and a step without one takes a default:
   - **Meanwhile:** the published substitute, the independent route, or the backup authority the governing rule names acts in the gap, so no one's matter waits on the repair. The function never passes to the party responsible for the breakdown or to its [Material Control Line](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
   - **Which class:** a party with no class on record is counted at Tier C, and a party whose class is disputed is counted at the more critical class, as in [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing).
   - **More specific rules:** a rule elsewhere in this Constitution that sets its own window for a particular breakdown governs that breakdown, and a shorter window required by Rights-Floor urgency governs over this one. Otherwise this window applies.
-  - **If it is missed:** a breakdown not fixed inside the resolution part is a defect that anyone may take to the forum with jurisdiction, and it is reviewed as delay under this section.
+  - **Automatic review of delay:** If the breakdown remains unresolved when the repair deadline passes, the missed deadline is a defect.
+    - **Referral and review:** The delay goes automatically to the forum with jurisdiction. The forum must review the cause of the delay under this section without waiting for a complaint or request.
+    - **Right to report:** Anyone may also bring the delay to that forum.
+    - **Repair work:** The work proceeds under [Chapter Two §15.7.2 Escalation and Backup Capacity](core_02.040_stewardship_capacity_principles.md#1572-escalation-and-backup-capacity) without waiting for the review.
 
 <a id="54-review-cadence-and-delay"></a>
 #### 5.4 Review Cadence and Delay

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3220
+# Archived doc_architecture move history: moves 3196–3221
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -65,3 +65,5 @@ The ledger's safety entry in §5.1 shows verified negligence and gaming, and §6
 - **How (§6.2.3):** written notice and a chance to correct, a decision by someone other than the contract manager, and an independent check for Large and Huge contracts. The contractor is paid for good work, the work continues, and only a forum can bar it from bidding.
 
 The reasons, steps, and money terms were set in drafting and are open to the custodian's change. A standing contract now ends early under the same rules (§4.1), and the yearly report counts these cases (§8).
+
+**Three thousand two hundred and twenty-first move (Test lower-cost translation models in 13 languages, custodian, asked in session, 2026-12-31; process record only).** Claude Haiku and Claude Sonnet each translated four hard sections of Chapter Five into the 13 languages not tested before, and a separate pass scored them against the current drafts with the names hidden. The [test record](../project/translation_drafts/2026-12-31/model_test/README.md) and the [quality scorecard](../project/translation_drafts/TRANSLATION_QUALITY.md) say which model to use for each language. The [key-term list](../project/translation_drafts/KEY_TERMS.md) now separates the holder of a license from the holder of an office, and the Telugu and Vietnamese drafts of section 4.5 are corrected to match. No published translation or constitutional text changed.

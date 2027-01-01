@@ -408,13 +408,16 @@ This file is the constitutional owner of definitions on **accountability and red
     - **Timing:** Which tier and deadlines applied? Were both deadlines counted from that notice?
     - **Response:** Did the responsible party log the problem, name the stand-in, and give a repair date in time?
     - **Continuity:** Who handled the work while the problem was being fixed? Was the stand-in independent of the party responsible for the breakdown?
-    - **Completion:** Did the responsible party both make and publish the fix by the repair deadline?
+    - **Completion and review:** Did the responsible party make and publish the fix by the repair deadline? If the problem was still unresolved, did the forum review the delay without waiting for a request?
 <a id="class-repair-window-c"></a>
 - **What must hold**
   - **Primary failure:** The repair process fails in either of these situations:
     - **Missed repair deadline:** The repair deadline passes before the responsible party fixes the problem.
     - **Improper handoff:** While the problem remains open, the affected work passes to the party responsible for the breakdown or to anyone in its [Material Control Line](subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
-  - **Review of delay:** If the problem is still unresolved at the deadline, anyone may ask the forum with authority over the matter to review the delay under [Chapter Sixteen §5.3 Class repair window](../core_16.000_forum_families_escalation_timeliness_support.md#class-repair-window).
+  - **Automatic review of delay:** If the problem is still unresolved when the repair deadline passes, the delay goes automatically to the forum with authority over the matter under [Chapter Sixteen §5.3 Class repair window](../core_16.000_forum_families_escalation_timeliness_support.md#class-repair-window).
+    - The forum must review why the repair is late without waiting for anyone to ask.
+    - Anyone may still report the delay to that forum.
+    - The repair work continues during the review.
 
 ---
 
