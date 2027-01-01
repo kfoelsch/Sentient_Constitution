@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3221
+# Archived doc_architecture move history: moves 3196–3222
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -67,3 +67,5 @@ The ledger's safety entry in §5.1 shows verified negligence and gaming, and §6
 The reasons, steps, and money terms were set in drafting and are open to the custodian's change. A standing contract now ends early under the same rules (§4.1), and the yearly report counts these cases (§8).
 
 **Three thousand two hundred and twenty-first move (Test lower-cost translation models in 13 languages, custodian, asked in session, 2026-12-31; process record only).** Claude Haiku and Claude Sonnet each translated four hard sections of Chapter Five into the 13 languages not tested before, and a separate pass scored them against the current drafts with the names hidden. The [test record](../project/translation_drafts/2026-12-31/model_test/README.md) and the [quality scorecard](../project/translation_drafts/TRANSLATION_QUALITY.md) say which model to use for each language. The [key-term list](../project/translation_drafts/KEY_TERMS.md) now separates the holder of a license from the holder of an office, and the Telugu and Vietnamese drafts of section 4.5 are corrected to match. No published translation or constitutional text changed.
+
+**Three thousand two hundred and twenty-second move (Fix wrong references and an unclear rule in the charters chapter, custodian, asked in session, 2026-12-31; no change in meaning).** Chapter Five section 1 twice sent disputes about an Institutional Charter to Chapter Twenty-One section 3.3, which is about amendments. It now names Chapter Sixteen section 3.3 (*Institutional Forums*). The same section now names section 6 of CI-6.205, not section 7, for the field template and formation procedure. In Chapter Five sections 7.4 and 7.5 and in Article XIII-B of [Rights Part C](../core_04.020_rights_part_c.md), "that others deserve harm, or discriminatory treatment" now reads "that others deserve harm, or deserve discriminatory treatment", because translators read it two ways. That rule in section 7.4 is also split into a list.

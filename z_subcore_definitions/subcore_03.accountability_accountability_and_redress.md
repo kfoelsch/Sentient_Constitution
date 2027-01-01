@@ -430,13 +430,13 @@ This file is the constitutional owner of definitions on **accountability and red
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream:
-  - Principles:
-    - [Chapter Two §17 Governance under Stewardship Discipline](../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17) (diffuse responsibility and capture)
-    - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (systemic and cumulative evaluation).
+  - [Chapter Two §17 Governance under Stewardship Discipline](../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17) (shared responsibility and capture)
+  - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (how actions across a system add up).
+  - [**Article XXVIII-F**](../core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*) covers how a failure to resist can affect eligibility and standing locks.
 - Read with:
   - **Responsibility:**
-    - [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](subcore_03.apex_accountability_leg.md#accountability)
     - [Accountability](subcore_03.apex_accountability_leg.md#accountability)
+    - [Protected Reporting (Whistleblowing)](#defa-s21-protected-reporting-whistleblowing)
   - **Review and remedy:**
     - [Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)
     - [Adjudication and Dispute Resolution](subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution)
@@ -446,30 +446,42 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: a group or distributed system can be responsible for a constitutional violation even when responsibility is split so widely that no single actor's action explains the whole harm.*
+*In plain terms: a group can cause a constitutional violation even when no one member caused all the harm. To understand who was responsible, look at how the group worked and what each member knew, was required to do, and could actually do.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A group, institution, or distributed decision structure causes, enables, or continues a constitutional violation through:
-      - coordinated action;
-      - split responsibility; or
-      - knowing acceptance.
-
-      This includes cases where no single actor's contribution, viewed alone, fully explains the harm or defeats [Accountability](subcore_03.apex_accountability_leg.md#accountability).
-    - **Rule:** Assess how group or distributed structures cause, enable, or continue constitutional violations.
-    - **Not a defense:** Hierarchy or divided responsibility does not excuse material enabling or failure to resist.
-  - **Out of scope:** ordinary individual error or isolated private wrong with no group, institutional, or distributed-enablement structure.
+    - **Covers:** A group, an institution, or a system with several decision-makers can cause a constitutional violation, make it possible, or let it continue in three ways:
+      - **Coordinated action:** Several parties work together to carry out the actions that lead to the violation.
+      - **Divided responsibility:** The work is split among several parties. What they do or leave undone adds up to a violation.
+      - **Knowing acceptance:** Those involved know what is happening and go along with it.
+    - **Rule:** Examine how the group’s actions and decisions fit together. Then assess each participant’s role. [Accountability](subcore_03.apex_accountability_leg.md#accountability) still applies even when no single participant’s actions explain all the harm.
+    - **Not a defense:** “I was following orders” and “I only handled one part” do not excuse playing a significant role in enabling a violation or a failure to resist it when you had a duty and a real ability to act.
+  - **Out of scope:** An ordinary individual mistake or an isolated private wrong falls outside this definition when the group, institution, or way of sharing decisions played no part in it.
+  - **Example:** One team sends a complaint to another for review. The second team sends it back. Each team closes its own file, and the sentient who filed the complaint never gets the review they were entitled to. Look at how the handoff failed and what each team could have done to prevent it.
 <a id="collective-accountability-failure-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
-
-    **Primary assessment:** For each role, assess duty, knowledge, ability to resist or escalate, command and dependency structure, and documented response pathways.
-
-    Check whether actors reasonably used [Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability), protected reporting, challenge rights, and [Adjudication and Dispute Resolution](subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) when they faced unlawful or unconstitutional directives.
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and the [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) together with any other relevant measures.
+    - **Accountability:** Who was responsible for each step, and how did those steps contribute to the violation?
+    - **Timeliness:** Did those who could act respond in time to prevent harmful delay?
+  - **Primary assessment:** Ask these questions about each role:
+    - **Duties and knowledge:** What was the participant required to do? What did they know at the time?
+    - **Instructions and support:** Who gave instructions? Whose approval or support did the participant need to act?
+    - **Ability to act:** Could the participant resist the instruction or bring it to someone with authority to intervene? What options did the written procedures give them, and which could they actually use?
+    - **Response:** If an instruction broke the law or violated this Constitution, did the participant make reasonable use of the options available to them? These could include:
+      - [challenging the instruction and asking for review](#defa-s17-contestability),
+      - [reporting the problem through a protected channel](#defa-s21-protected-reporting-whistleblowing), or
+      - [asking an impartial decision-maker to resolve the dispute](#defa-s11-adjudication-and-dispute-resolution).
 <a id="collective-accountability-failure-c"></a>
 - **What must hold**
-  - **Primary failure:** Using hierarchy, collective process, or divided responsibility to excuse materially enabling or failing to resist a constitutional violation. A collective-failure label with no real effect in the situation being evaluated is also non-compliant.
-  - **Secondary failure:** Actors with meaningful capacity fail to proportionately resist, contest, document, or escalate unlawful directives when [Accountability](subcore_03.apex_accountability_leg.md#accountability) and [Redress and Remediation](subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) are materially implicated.
+  - **Primary failure:** Either of these defeats accountability:
+    - **Excusing conduct:** The chain of command, a group decision, or the division of work is used to excuse either of these actions or omissions:
+      - someone played a significant role in making the violation possible, or
+      - someone had a duty and the ability to resist the violation but failed to do so.
+    - **Empty label:** Calling the problem a collective failure makes no practical difference to how the case is handled.
+  - **Secondary failure:** An unlawful instruction significantly affects [who must answer for the harm](subcore_03.apex_accountability_leg.md#accountability) and [how it can be put right](#defa-s119-redress-and-remediation), yet someone able to act fails to take steps that fit the situation. Those steps may include:
+    - resisting or challenging the instruction,
+    - documenting what happened, or
+    - bringing the matter to someone with authority to intervene.
 
 ---
 

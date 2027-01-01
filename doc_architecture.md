@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3221:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3221_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3221_ARCHIVED_2027-01-01.md) (base commit `044c1d27ea`). Entries retain their original wording.
-
-**Three thousand two hundred and twenty-second move (Fix wrong references and an unclear rule in the charters chapter, custodian, asked in session, 2026-12-31; no change in meaning).** Chapter Five section 1 twice sent disputes about an Institutional Charter to Chapter Twenty-One section 3.3, which is about amendments. It now names Chapter Sixteen section 3.3 (*Institutional Forums*). The same section now names section 6 of CI-6.205, not section 7, for the field template and formation procedure. In Chapter Five sections 7.4 and 7.5 and in Article XIII-B of [Rights Part C](core_04.020_rights_part_c.md), "that others deserve harm, or discriminatory treatment" now reads "that others deserve harm, or deserve discriminatory treatment", because translators read it two ways. That rule in section 7.4 is also split into a list.
+**Historical moves 3196–3222:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3222_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3222_ARCHIVED_2027-01-01.md) (base commit `8f156d9038`). Entries retain their original wording.
 
 **Three thousand two hundred and twenty-third move (List the contracting office's services and the offices it serves separately, custodian, asked in session, 2026-12-31; reorganization, changes no rule).** [Public Contracting Office §10.1](z_subcore_offices/subcore_07.finance_contracting.md#101-purchasing-and-supply) named the same services again for each office. It now has one list of what the office does and one of the offices it serves. Any institution could already ask for a standing contract under §4.1, and the templates of §6.1 already covered every material contract.
 
@@ -1891,5 +1889,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and seventieth move (Class repair deadlines in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.5 Class Repair Window explains what counts as a breakdown, how to choose the deadlines, who keeps work moving, and how to seek review of a missed repair deadline. A Class C example shows that both deadlines run from logged notice. The timing rules in Chapter Sixteen §5.3 and Subcore 16-B §3 are unchanged.
 
 **Three thousand two hundred and seventy-first move (Automatic review of overdue repairs, custodian, asked in session, 2027-01-01).** Under Chapter Sixteen §5.3 and Def.A-S1.5, a breakdown still unresolved at the repair deadline automatically goes to the forum with jurisdiction for review of the delay. The forum must review the cause without waiting for a request. Anyone may still report the delay. Repair work continues under Chapter Two §15.7.2. No deadline changes.
+
+**Three thousand two hundred and seventy-second move (Collective accountability in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.6 Collective Accountability Failure separates how a group contributes to a violation from what each participant knew, had a duty to do, and could do in practice. Added a complaint handoff example, questions for each role, and examples of proportionate responses. Wording only.
 
 **Next file:** [README.md](README.md)
