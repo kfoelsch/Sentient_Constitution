@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2027-01-01",
   "source_file": "core_00.000_preamble.md",
-  "source_file_sha256": "e6a2ae1af172807435e2b95fb1df7e031cb59bd42e12391862ed3a626400a3d5",
+  "source_file_sha256": "8b54afb6ff2fcec0c1b9e7d2519dd404eadb780654558ffafb14220a2929e1fb",
   "tool_note": "Tool names the model family that drafted each file. The exact model version was not reported to the drafting session.",
   "supported_locales": [
     "ar",
@@ -29,120 +29,120 @@
     "preamble": {
       "source_title": "PREAMBLE / FOUNDATIONAL REQUIREMENTS",
       "source_anchor": "chapter-00-preamble--foundational-requirements",
-      "source_section_sha256": "23120d477e3a2e659edc7a1912606541e3ae5c5ae11a60cecef835cbbfb1991d",
+      "source_section_sha256": "264e4897c9c50f3b153b8bcbc9c7db23e4efa0d81e7f12cdad7c3ce5c2d1476b",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/ar.md",
-          "draft_sha256": "cc1c88cc3aade60b5cb38765cb8d77203b0340246ce27c4e6d5671626c67afa4",
+          "draft_sha256": "356c7dda59481a90f640ad4a61e17c140489c0d939482fd75899e376f4da2770",
           "tool": "Claude Sonnet"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/bn.md",
-          "draft_sha256": "b2c92ca254369627732a1b64b6b50cd21380230d258efd169388d3b7dbd6dd74",
+          "draft_sha256": "de5f3de9b60eed02d5656f71c8855377749f8c15a54cf3b77e9501b5e3cafd5c",
           "tool": "Claude Sonnet"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/es.md",
-          "draft_sha256": "107746c5445576950e56c36e7d7cb9a90dfb2f1dfb4f721c90863771870f00a7",
+          "draft_sha256": "5627146a447a7e29fbcd7cc69dda7c63a015ddc811b10efff4e3c1286dceafb5",
           "tool": "Claude Sonnet"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/fa.md",
-          "draft_sha256": "7355616edbc1ce707fbea3afce2cd801d83b54f26134d8b81a17f22b9983af57",
+          "draft_sha256": "617444c5e63454eb609a6365d19103ff02c44b23fffaf2101e367ec1706f2505",
           "tool": "Claude Sonnet"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/fr.md",
-          "draft_sha256": "9f246ac4887e4d8c112ac1fdef68f70239eb8d29438ae6552ef6b4ac7eae08d5",
+          "draft_sha256": "7759c62caa3424e35821d3a2428eeb95d3b90ecfeedafcab9f4d5337bea65303",
           "tool": "Claude Sonnet"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/hi.md",
-          "draft_sha256": "250ce9681d434d3ff5f958c96c73aa08dedf7ca2d7cbec042658ce74a5a45d62",
+          "draft_sha256": "8d14f7a0879d0b00350b5e0c225c430edc23b47d39f2598765428d430d6f9123",
           "tool": "Claude Sonnet"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/id.md",
-          "draft_sha256": "61790ec15a1e42afe99afd3d01f96aef429dc0b5397272fef761a3294d735d2a",
+          "draft_sha256": "812c94e856103c9d59bc8bad100f7b9cb1c18ed2a4e730b56ce2ab4fcca2a8a3",
           "tool": "Claude Sonnet"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/ja.md",
-          "draft_sha256": "f08c40d71cdaf2b10f02ed4b4914f28c93d5c3f20ef0edfae922875bf6a25a86",
+          "draft_sha256": "4716e1c10b6876119a8a84d04804c26d40c7049586055edf53b5a6f84ae8effa",
           "tool": "Claude Sonnet"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/ko.md",
-          "draft_sha256": "77056b4adea26b014fafdc17fd917d6283abb013e719dc639d511eb6f90669d6",
+          "draft_sha256": "6c7b1fa63443de7a729d43a47bfe4b1f03fc79a8d2f17ce6f67118b8dadf533d",
           "tool": "Claude Sonnet"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/mr.md",
-          "draft_sha256": "3d60525664b6ddf31fdbe70cceed90c84886eb9143c7efcdb63fa5e9c9081217",
+          "draft_sha256": "44a765247b360e6a16a8c4f2f9e7648cef6f3ce0ca50b23b30937af6bcbb0e04",
           "tool": "Claude Sonnet"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/pt.md",
-          "draft_sha256": "a76d599d9ff743cf4a1045fe94316bc18a68a2736478767943b99771732b0e01",
+          "draft_sha256": "1a0eb24defb5ab5e9b343f60b5ccb08c0b4abbabe1146b8a415569f8c5661ff9",
           "tool": "Claude Sonnet"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/ru.md",
-          "draft_sha256": "176ac1c7b3a41505dc6613cbb364ac46b1af37ba16a1c7cdbadc0d6d3cc4f7b9",
+          "draft_sha256": "a9b1050c22e16e279007febed5a86c4df1dc5679d3d4622dacb4a3d6e5020627",
           "tool": "Claude Sonnet"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/ta.md",
-          "draft_sha256": "b577b29b98b66c8b30f34873fa36d925e64f37402f81862cc46c46c367a4d470",
+          "draft_sha256": "31f10f0b88c0a5cccac84cb2951550a71a185ebc17517adb558304cf514162c7",
           "tool": "Claude Sonnet"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/te.md",
-          "draft_sha256": "e5baf2e22dfd381f6f00f75ba5f1023556ccab02fc4242b25972a69768763134",
+          "draft_sha256": "16efa4d4a9167fe23802b858af6030796248b690f88309e979969281ead57498",
           "tool": "Claude Sonnet"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/th.md",
-          "draft_sha256": "7a47bc90b6564c06d46e60496b3f849c82cf212cfd2bacf2de8bfd67ac0e3485",
+          "draft_sha256": "b621b5e3871b5b521a8dbe5810a1ad3022815170dc31a4937af6fdf2812016b5",
           "tool": "Claude Sonnet"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/tr.md",
-          "draft_sha256": "81cece18a898cf96184d606b677a5f0a0d9b2aeaf39ecf17d59c40de521fb6ae",
+          "draft_sha256": "82f69e28efbec6bc8284829b5a2d1fbc65b33ecbf845fcaf4a7ed83e4498f712",
           "tool": "Claude Sonnet"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/ur.md",
-          "draft_sha256": "82a82b3e0a56e9b7ca0c4f856b623ae96e47552690aea5b77399b9bddc2084f5",
+          "draft_sha256": "6610c35f97d0e1b93b7d8d2ef65386506679867fd9e1623410b4053921d9bb39",
           "tool": "Claude Sonnet"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/vi.md",
-          "draft_sha256": "58b45fceb77d451d67c14be529df39633e8f22b74590877dc5f0594fbcde6770",
+          "draft_sha256": "e14b00b2b30606a3849e7966b985111e242b0a9d42c11df238e528d622dce109",
           "tool": "Claude Sonnet"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/preamble/zh.md",
-          "draft_sha256": "e851402d0dd6878e6fb20c6bac65f27af3a3f0fd3d3dbf7fcc155f78eb401f01",
+          "draft_sha256": "3105a00d944b64825f7272630c65b51779fe67dc2b6506cd916b2fa37aa75349",
           "tool": "Claude Sonnet"
         }
       }

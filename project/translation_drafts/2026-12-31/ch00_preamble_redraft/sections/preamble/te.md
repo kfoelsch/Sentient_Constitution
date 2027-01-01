@@ -1,6 +1,6 @@
 <!-- locale: te -->
 <!-- source-file-sha256: e6a2ae1af172807435e2b95fb1df7e031cb59bd42e12391862ed3a626400a3d5 -->
-<!-- canonical-section-sha256: 23120d477e3a2e659edc7a1912606541e3ae5c5ae11a60cecef835cbbfb1991d -->
+<!-- canonical-section-sha256: 264e4897c9c50f3b153b8bcbc9c7db23e4efa0d81e7f12cdad7c3ce5c2d1476b -->
 <!-- source-title: PREAMBLE / FOUNDATIONAL REQUIREMENTS -->
 <!-- source-anchor: #chapter-00-preamble--foundational-requirements -->
 <!-- translation-status: AI-assisted, unreviewed -->

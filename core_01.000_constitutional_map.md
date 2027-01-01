@@ -197,7 +197,7 @@ Chapter Four (*Foundational Rights*) owns and produces the following:
   - justice constraints;
   - timeliness under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*); and
   - Adoption Transition rules.
-  The four parts organize these protections for planet-first reading.
+  The seven parts organize these protections for planet-first reading.
 - **What it produces:** Non-negotiable rights protections and remedy hooks that Chapters Five through Eighteen, forums, governance, and amendment rules must respect and not narrow, bypass, or hollow through procedure or proxy metrics.
 
 ### 7. System and Institutional Charters, Functional Independence, and Separation of Duties

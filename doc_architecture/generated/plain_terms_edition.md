@@ -5000,7 +5000,7 @@ no assembly can vote away rights, keep itself in power, or pay itself more this 
 
 #### 10. Members' Pay
 
-assembly members are paid well, so that a bribe is less tempting. Half of their pay comes in public bonds they must hold for years after they leave, so they lose if they let debt or inflation run away. A small part depends on whether ordinary incomes rose while they served. All together, pay is meant to sit near twice the average wage, in line with democracies where corruption is low.
+assembly members are paid well, so that a bribe is less tempting. They must hold the public bonds they receive for years after leaving office, so they lose if they let debt or inflation run away. If suitable bonds are unavailable at reasonable prices, members receive cash for the shortfall. A small part depends on whether ordinary incomes rose while they served. All together, pay is meant to sit near twice the average wage, in line with democracies where corruption is low.
 
 [Source](../../core_17.000_assemblies.md#10-members-pay)
 

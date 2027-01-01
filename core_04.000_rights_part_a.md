@@ -106,7 +106,7 @@ These **Interpretive Boundaries** apply to every article in this chapter unless 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): chapter structure map</span></strong></summary>
 
-> **Reader map (non-operative).** This chart shows how the five source parts of this chapter sit under the Rights Floor, and that later processes apply the floor rather than shrink it. It adds no definitions or duties, establishes no precedence, and cannot replace the source text.
+> **Reader map (non-operative).** This chart shows how the seven parts of this chapter sit under the Rights Floor, and that later processes apply the floor rather than shrink it. It adds no definitions or duties, establishes no precedence, and cannot replace the source text.
 
 </details>
 

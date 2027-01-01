@@ -83,7 +83,7 @@ Oversight | Надзор
 Practice License, Practice Clearance, and Joint Professional Practice | Лицензия на практику, допуск к практике и совместная профессиональная практика
 Prevention — General Standing Locks | Предупреждение — общие блокировки статуса
 Proportion and Burden | Соразмерность и бремя
-Proportional Scaling and Merged Hosting | Соразмерное масштабирование и объединенное размещение
+Proportional Scaling and Merged Hosting | Соразмерное масштабирование и совмещение мест
 Proportionality | Соразмерность
 Protected Reporting (Whistleblowing) | Защищенное сообщение о нарушении (информирование о нарушениях)
 Public Stewardship Office §7 | Общественная служба ответственного управления §7

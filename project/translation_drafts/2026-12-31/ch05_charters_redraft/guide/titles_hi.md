@@ -117,7 +117,7 @@ Practice Licenses and Practice Clearances | पेशेवर लाइसे�
 Prevention — General Standing Locks | रोकथाम — सामान्य प्रस्थिति ताले
 Proportion and Burden | अनुपात और बोझ
 Proportional Comprehensibility Right | आनुपातिक बोधगम्यता का अधिकार
-Proportional Scaling and Merged Hosting | आनुपातिक विस्तार और संयुक्त होस्टिंग
+Proportional Scaling and Merged Hosting | आनुपातिक विस्तार और आसनों का संयोजन
 Proportionality | आनुपातिकता
 Protected Reporting (Whistleblowing) | संरक्षित सूचना देना (कदाचार का भंडाफोड़)
 Public Stewardship Office | सार्वजनिक उत्तरदायी प्रबंधन कार्यालय

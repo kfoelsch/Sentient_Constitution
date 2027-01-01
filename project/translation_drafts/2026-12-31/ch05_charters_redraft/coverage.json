@@ -52,7 +52,7 @@
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/chapter/fa.md",
-          "draft_sha256": "99350cc7256a8b04c6736b5ce212f07ab22cc3871e0c55fb675819790c22321a",
+          "draft_sha256": "566c69a29c43713780d184a13799dbbd31ac6db229d94937d5daf46a519bf545",
           "tool": "Claude Sonnet"
         },
         "fr": {
@@ -112,7 +112,7 @@
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/chapter/te.md",
-          "draft_sha256": "fa4cccee88ebf8c6272d76dc11648353b8f9caa74b94e13b9f56965547834108",
+          "draft_sha256": "38e0dd0bb3e3ed996fa34d3c5841254e41d1fdc3e45ed231345ef7c05b18b760",
           "tool": "Claude Sonnet"
         },
         "th": {
@@ -136,7 +136,7 @@
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/chapter/vi.md",
-          "draft_sha256": "eece7e2b690489e6a8ec38c412b7baef17d54e65a767f7be56c3ad4a116ede15",
+          "draft_sha256": "52ff33ed01a1981ed31dc6ab9cb1bc4f88f689d0c0ea72fd4839c9e69df12962",
           "tool": "Claude Haiku"
         },
         "zh": {
@@ -3059,13 +3059,13 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/ar.md",
-          "draft_sha256": "ab66bc1f94c64fdcc0d974ec2aa7fa945cc62e675c7afa5da25d2bd5d8fa71ff",
+          "draft_sha256": "0423e91d74eb2b4f3865a46f1535052f19d14b40ab9be42a18aae35945366d0d",
           "tool": "Claude Sonnet"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/bn.md",
-          "draft_sha256": "7daea882a59c8f526dbd354b1a9cce2088bd4bfb873e780987a136174f9cde81",
+          "draft_sha256": "44610c65958c462a600952aa17615ed58794b4e94b80dabda694e5c542191ffc",
           "tool": "Claude Sonnet"
         },
         "es": {
@@ -3077,7 +3077,7 @@
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/fa.md",
-          "draft_sha256": "0f498e631faa837b25aecd8fbedbe9011896bfa79c5b0cdf71e59c35d3067b1d",
+          "draft_sha256": "c545ee419c867509b4dcb26f9d19b48d54ab9c1923cc1ad22b2e8e8737be9c4b",
           "tool": "Claude Sonnet"
         },
         "fr": {
@@ -3089,31 +3089,31 @@
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/hi.md",
-          "draft_sha256": "7248826abc2d2cd2fd0dfe3fe63f033855589995df306eb9e628b42a567560d6",
+          "draft_sha256": "90739871f04fc07987a752f20c7219830f53482276702ee8805c14c4007340c5",
           "tool": "Claude Sonnet"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/id.md",
-          "draft_sha256": "57b43d70d354bf24e9831f052476870cfeb41cc541b1bdb31c53c46b0a149b47",
+          "draft_sha256": "d484e479d3d530bad7d929fb93f32e797192dd9214150f7715edcb61255e5428",
           "tool": "Claude Sonnet"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/ja.md",
-          "draft_sha256": "d46821140adaacf7dc86748ecb31142661d2455b40651a0a341854e25e68ef7e",
+          "draft_sha256": "a9d4560c2dfe83b18528bc9fcefe04be8e0331873d8d616f640be6d4976eff11",
           "tool": "Claude Sonnet"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/ko.md",
-          "draft_sha256": "01214759ad0e8a8aa778c56fecaf6ba00d148ea7ee3a8530198255ef61884485",
+          "draft_sha256": "6a774a0c9f4370c2f21635755575275155784ebd77cf8360fc35167c11e97a52",
           "tool": "Claude Sonnet"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/mr.md",
-          "draft_sha256": "5c77df31e7bb0a2a6bdaaffe51d0d970c5513161fb373f1f659a4a40a871636a",
+          "draft_sha256": "65ee71bbe6eb71fb62b4e8859d586c561b3d2ed690fba9a886a21af35032fa31",
           "tool": "Claude Sonnet"
         },
         "pt": {
@@ -3125,7 +3125,7 @@
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/ru.md",
-          "draft_sha256": "ec10f41c6a4405b79921d8190e397a49c7ffce68c7c43a66086cb16081be8098",
+          "draft_sha256": "184d6d55f92fb18a6cd0620421818d67265cfc6411fbbe8426377180fec6dc7b",
           "tool": "Claude Sonnet"
         },
         "ta": {
@@ -3137,37 +3137,37 @@
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/te.md",
-          "draft_sha256": "aa21c2690e3b25538ee047c2ad0c314c708536b1dc5b7a122e944a6fd5e82e23",
+          "draft_sha256": "15fa30f699c120ecadf34633136e7a7e8ab969065ee6976e99c76a6e36a257f2",
           "tool": "Claude Sonnet"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/th.md",
-          "draft_sha256": "d14b383fef70ef594d8e0c4e707679c6807ecc0e53df8da966d1f133e55a57f2",
+          "draft_sha256": "0ff2e0983d51eedae8993db863812a8423d78595c95fcb529802487719cfda68",
           "tool": "Claude Sonnet"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/tr.md",
-          "draft_sha256": "d88c15e2ad0065bea7886126c0bda8cb7f1f6139a9680cef652da76237c4aa0d",
+          "draft_sha256": "1157e2255830e6a7c503baa73d44bcdb51ba4553ea8db079064e44f71e5523dc",
           "tool": "Claude Sonnet"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/ur.md",
-          "draft_sha256": "6033024ae7f5c18afd25fc8c1cf5fd44bec4d0aa4e3c3f7c728b5fdde9f410f2",
+          "draft_sha256": "2e0a112ff789f39e10458d4abc82106f6550b543544370cc0efb1b4d6a42e243",
           "tool": "Claude Sonnet"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/vi.md",
-          "draft_sha256": "ca8358abec900b03635f74b1bba0c29c1d274276b610cc920811738e20a9259c",
+          "draft_sha256": "c4f35781b9cafd3ca6dcab073d2b39532c29d68b151f0e4d9c86577acaa865b1",
           "tool": "Claude Haiku"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/zh.md",
-          "draft_sha256": "e0be067ec3902d11ed2f9a807189901df00b12ce85626d0c690e094a65997953",
+          "draft_sha256": "017abb3c42dbe705b2d2d73caffc4b2ab6cea04076e121f7fd25b023be95cc19",
           "tool": "Claude Sonnet"
         }
       }
@@ -3301,13 +3301,13 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/ar.md",
-          "draft_sha256": "8b79147d3866fb14638e5b97b52ca9ca75be5629efa2a7aa912e0f83e7234765",
+          "draft_sha256": "faab810b85f2b5b95e3b61fe3d56997f9a0946215be313ae93aba277cd2e16ff",
           "tool": "Claude Sonnet"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/bn.md",
-          "draft_sha256": "929f0e9bb3ca63c0403e9713c9aac12f7d3a15646e9728e2f2df34d39755d009",
+          "draft_sha256": "5d2909a2395910c2a7c2361c175347cb049faf3bba47e29fd661341e500af1e4",
           "tool": "Claude Sonnet"
         },
         "es": {
@@ -3319,7 +3319,7 @@
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/fa.md",
-          "draft_sha256": "5d1c5b63fdeec4fe070bcc82a8ec3f486481a3c771c97d39bfba380ccc94b338",
+          "draft_sha256": "916c3817205dc6bf3d965dd08fb396fae36987a01db0910c7716dfce13487f7c",
           "tool": "Claude Sonnet"
         },
         "fr": {
@@ -3331,31 +3331,31 @@
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/hi.md",
-          "draft_sha256": "699b9ee779a82531705e1c83cc2a6b77e298e8c713a7f83a8bc7bb49027895c8",
+          "draft_sha256": "3df38d5af165f5f023f6c9f625af63876b4c7d4d4482045411a8c412457fbede",
           "tool": "Claude Sonnet"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/id.md",
-          "draft_sha256": "c3d99f62bc380be5f44ea27bf3f77137c5ebc4a97aea4b223758e5865d147af7",
+          "draft_sha256": "835e9a9181bb5d9d922897c62a509b61f57b19acfc849005e9fa882955c1b8bb",
           "tool": "Claude Sonnet"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/ja.md",
-          "draft_sha256": "735c4083bfcac22b06f24517ca3ad4227fbde9eda32730e43ab28a10dd7388e3",
+          "draft_sha256": "28cf0140d7b4d326b649df1a53c1e5e32bcdcd2a6d28f7c5cabbe8fc8f37c309",
           "tool": "Claude Sonnet"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/ko.md",
-          "draft_sha256": "60c104a6e5ec9b96ff6604e925501898b0925537aee1588a1ebe5d5c05c5528f",
+          "draft_sha256": "3eee226cbcc0a0cb1df0fe833556e7bfc55c5cd8fd00f07cd5a9ae57cbc8c7e2",
           "tool": "Claude Sonnet"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/mr.md",
-          "draft_sha256": "ce1be76c05816f46d22b8ad55c8d8a0213b0be1c3c645a5e6eaafa40bd55529a",
+          "draft_sha256": "b9f14fb2ad6f61b4eec0b4c987d21d3c02bb2802944b61778975f98667e27e49",
           "tool": "Claude Sonnet"
         },
         "pt": {
@@ -3367,7 +3367,7 @@
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/ru.md",
-          "draft_sha256": "43b01a4d971d72e8a894245d27a89155b36175b4f136b150664a4f5bfb886324",
+          "draft_sha256": "28752201d0b8f5912e904f5c0f0232164dd5e7fbb0aa458f4efdf0c906e60307",
           "tool": "Claude Sonnet"
         },
         "ta": {
@@ -3379,37 +3379,37 @@
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/te.md",
-          "draft_sha256": "1dee560b9ff21ed545d9170952cba1d55a92b1287de9ec57e6f6ae566cbaa8f2",
+          "draft_sha256": "d7600c9170afe5a52bbc1f01b523548c09ee6b20320ff9958c3ee719c6b23b96",
           "tool": "Claude Sonnet"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/th.md",
-          "draft_sha256": "89fa2832922b43218fb0c4f3c0f1b39ea61a2dd4e7096fb6dcb17b515d1221e7",
+          "draft_sha256": "fc3df59238a066b4db8a2c910d1367f559753ed9be63e1ea20224ec8440b0dcb",
           "tool": "Claude Sonnet"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/tr.md",
-          "draft_sha256": "274c662846952b762ed4b3fe00285f346987d680c9fd5907bb9aee3ff8e8fac6",
+          "draft_sha256": "e29518e9693167c2d89fb0fd55d2e2ac5b8fbd6c2f430d6317b0bd29b86f38e1",
           "tool": "Claude Sonnet"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/ur.md",
-          "draft_sha256": "fa6b1afdc42278a89171ff47c1db3cb4466084d8c40823a1b935234c561df52e",
+          "draft_sha256": "3deefe82916ab00bebee7211000d1b2ca852540ef0a75af57650500fc4f15482",
           "tool": "Claude Sonnet"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/vi.md",
-          "draft_sha256": "86a28c7412ae1e1630b4543d20c767e4dfc251d1c47f0119c784dc150490e09b",
+          "draft_sha256": "4b02cf2f4640013ab07afce927f71d23b82945848ea7d2f4e0190bbc8f7ccd45",
           "tool": "Claude Haiku"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.2/zh.md",
-          "draft_sha256": "d2ffbadbd8062cd00aeec65bdaba944a207ba9f7dbe03dc4fea37633500b78af",
+          "draft_sha256": "57c35512f9e68f484b192c7604784367b910e4fcd126cc4bbd0f55a61bf84b3d",
           "tool": "Claude Sonnet"
         }
       }
@@ -3543,13 +3543,13 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/ar.md",
-          "draft_sha256": "613e20016d0d934181dcef90f0da243d644b166b783f775ec4723cafbdb8a5a5",
+          "draft_sha256": "f2d80b14768124ecfe6baf3c24fde31882d5fa7675334826ac5dd67cbd8ff293",
           "tool": "Claude Sonnet"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/bn.md",
-          "draft_sha256": "2e082a8ce4ec7dfeed44e461df8b8540c9f1d96644c7a4a6f842c5ea14a90b81",
+          "draft_sha256": "9aca9765d76603926a6765a211d7500e9d480f16b4cb217bedd23d166e3caf0d",
           "tool": "Claude Sonnet"
         },
         "es": {
@@ -3561,7 +3561,7 @@
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/fa.md",
-          "draft_sha256": "79d8ab9987b36df4d05788426d5a3d13dde0ceae33769223b130f7aad6f0e726",
+          "draft_sha256": "96d066a8a37425ee7065e34a8b3777a617bcb48463f8f772eaef2beac0413c4d",
           "tool": "Claude Sonnet"
         },
         "fr": {
@@ -3573,31 +3573,31 @@
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/hi.md",
-          "draft_sha256": "b79129ab690af81e453318c1d9797915f3d524a10f6ea472781a7402e291b40a",
+          "draft_sha256": "71b45fc2862892a918574be25e4c3fa0cbf2eaa79380ef9ccb7b0785b4e7d6a0",
           "tool": "Claude Sonnet"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/id.md",
-          "draft_sha256": "a093e72c71d605115a59a5d16f507233b13246e2ac53854f7204d5d4a374d088",
+          "draft_sha256": "055f580f56a9d39a6c0fca39877347a45444e3fcf76b117ea605703fd3728d7c",
           "tool": "Claude Sonnet"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/ja.md",
-          "draft_sha256": "735ca6bb15e88f1be7eca51aca9db63cd04d4a86dbe1d019083d0484e6877e5d",
+          "draft_sha256": "1f4c128a7425595fba87621fcf3d7726e8e4f0e8db56694a7645dc216c06004b",
           "tool": "Claude Sonnet"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/ko.md",
-          "draft_sha256": "eacd4e3a0ce92f38c8b31d5ecb594dca0a535b7b537802f19eb7c073f59617b6",
+          "draft_sha256": "aa82a344cbd3e85e8e0fec88fcfc30b8bdb4f42645f2ef3afc688946c6cc3161",
           "tool": "Claude Sonnet"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/mr.md",
-          "draft_sha256": "a556d55862a1390377b60931f9cd2a620d1a32720c96037e8865cbc9e04a1a21",
+          "draft_sha256": "aeb855cf5384106c948c06dddd599e100cd3db07166da0642430b17d07d35556",
           "tool": "Claude Sonnet"
         },
         "pt": {
@@ -3609,7 +3609,7 @@
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/ru.md",
-          "draft_sha256": "4a7d2ff4ac5db3a8814a4c66e178b9d5db37ab44c652dc4180e7bcfa4bf749ff",
+          "draft_sha256": "aa2da069e0dea0031ce5eda500d40dc16f2900348788adcfd63b04d8afbd93ca",
           "tool": "Claude Sonnet"
         },
         "ta": {
@@ -3621,37 +3621,37 @@
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/te.md",
-          "draft_sha256": "4463ef4ed98ad44b30cf3d9827b397aa86cc885e9c7c159f73d3aaa529d49345",
+          "draft_sha256": "c6a4e34fddd85e9cd7715cc98d8b29d2bca01ac07e66452fd9ebe39d29fdd2a2",
           "tool": "Claude Sonnet"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/th.md",
-          "draft_sha256": "0f8d8665f5681088cbf47f4c4cdbad896b66ce02629773608515a4c247c1d2f0",
+          "draft_sha256": "8df5cccf92a544700acecb0e57cc86e1e3f26b127aa504a8f791dc3e98ddca2e",
           "tool": "Claude Sonnet"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/tr.md",
-          "draft_sha256": "15b028dc0a5efd50919838002e4a83b9b93582a7d2a3abb8ae018366eb0be044",
+          "draft_sha256": "b554086835739532cf88e2d21f4946eb2e84729c10c850cb6c78aad4deeaadd2",
           "tool": "Claude Sonnet"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/ur.md",
-          "draft_sha256": "ed8c947f86c85c04573454fc3c32cb557fc032dd5fed68f55a0af9194f7072d8",
+          "draft_sha256": "59b4d0f6db2f1f9dd04f3d0c0719d406423304c9659514bb5b302246df8131f0",
           "tool": "Claude Sonnet"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/vi.md",
-          "draft_sha256": "4a065d4a10a579b07bd805cbe77c383dcf4121c0e6c0477f196e9048eeac19c0",
+          "draft_sha256": "da3e37a43e57544a83e9a2a9f92004155f40ee16faa88577a734de027699b7ab",
           "tool": "Claude Haiku"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.4/zh.md",
-          "draft_sha256": "3284e3ec9fb694708d7ad167b8ad0024ae6f09d0bc3b1fc34d912439e3e8b3c8",
+          "draft_sha256": "922e92e15faf5648eb4fdec790db96a19c526afc2670d2500f1922e628a78e57",
           "tool": "Claude Sonnet"
         }
       }
@@ -3730,7 +3730,7 @@
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.5/ru.md",
-          "draft_sha256": "02e0b5a11511853df7ef0fa0a5a79a285238ff7c100688bec5b421f552be7449",
+          "draft_sha256": "063b22b7cd7af539dca0169fe36939a9ceadf8bba3c3ab0b75aa428761f611b8",
           "tool": "Claude Sonnet"
         },
         "ta": {
@@ -3766,7 +3766,7 @@
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/6.5/vi.md",
-          "draft_sha256": "4e1bbf71a1754209eddb84be9498b4e454622cdd8cbb55cb285c4bdb3f0c8f76",
+          "draft_sha256": "bd265553c77112428ee61db4757972d2b275025a37c3a748bef9f07c76415b5d",
           "tool": "Claude Haiku"
         },
         "zh": {

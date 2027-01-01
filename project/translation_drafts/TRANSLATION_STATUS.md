@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 99 · Complete 2 · Partial 60 · Recheck 15 · No tracked draft 22
-- Current complete draft units: 9348/53713 (17.4%; heading × language); partial 228, stale 13756, invalid 0, missing 30381, other/duplicate 0
+- Source files: 99 · Complete 3 · Partial 60 · Recheck 15 · No tracked draft 21
+- Current complete draft units: 9709/53713 (18.1%; heading × language); partial 228, stale 13794, invalid 0, missing 29982, other/duplicate 0
 - Files with source or draft reconciliation flags: 68
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -21,7 +21,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | Chapter | Files | Complete | Partial | Recheck | No tracked draft | Current draft units | Flags |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 00 · Preamble / Foundational Requirements | 1 | 1 | 0 | 0 | 0 | 228/228 | 0 |
-| 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
+| 01 · Chapter One: Constitutional Map | 1 | 1 | 0 | 0 | 0 | 399/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 2 | 0 | 6 | 133/4674 | 2 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 2 | 0 | 2 | 190/1520 | 0 |
 | 04 · Chapter Four: Foundational Rights | 16 | 0 | 12 | 2 | 2 | 1577/9709 | 10 |
@@ -37,7 +37,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 418/1805 | 2 |
 | 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 2 | 1 | 0 | 418/1159 | 3 |
 | 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 3 | 2 | 0 | 418/1710 | 5 |
-| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 3 | 0 | 0 | 399/2850 | 3 |
+| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 3 | 0 | 0 | 361/2850 | 3 |
 | 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 304/3230 | 5 |
 | 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 6 | 2 | 0 | 456/4541 | 8 |
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 0 | 2 | 0 | 0 | 76/399 | 2 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 492 | 12 | 724 | 1599 | 0 |
-| Bengali (bn) | 492 | 12 | 724 | 1599 | 0 |
-| Spanish (es) | 492 | 12 | 724 | 1599 | 0 |
-| Persian (fa) | 492 | 12 | 724 | 1599 | 0 |
-| French (fr) | 492 | 12 | 724 | 1599 | 0 |
-| Hindi (hi) | 492 | 12 | 724 | 1599 | 0 |
-| Indonesian (id) | 492 | 12 | 724 | 1599 | 0 |
-| Japanese (ja) | 492 | 12 | 724 | 1599 | 0 |
-| Korean (ko) | 492 | 12 | 724 | 1599 | 0 |
-| Marathi (mr) | 492 | 12 | 724 | 1599 | 0 |
-| Portuguese (pt) | 492 | 12 | 724 | 1599 | 0 |
-| Russian (ru) | 492 | 12 | 724 | 1599 | 0 |
-| Tamil (ta) | 492 | 12 | 724 | 1599 | 0 |
-| Telugu (te) | 492 | 12 | 724 | 1599 | 0 |
-| Thai (th) | 492 | 12 | 724 | 1599 | 0 |
-| Turkish (tr) | 492 | 12 | 724 | 1599 | 0 |
-| Urdu (ur) | 492 | 12 | 724 | 1599 | 0 |
-| Vietnamese (vi) | 492 | 12 | 724 | 1599 | 0 |
-| Chinese (zh) | 492 | 12 | 724 | 1599 | 0 |
+| Arabic (ar) | 511 | 12 | 726 | 1578 | 0 |
+| Bengali (bn) | 511 | 12 | 726 | 1578 | 0 |
+| Spanish (es) | 511 | 12 | 726 | 1578 | 0 |
+| Persian (fa) | 511 | 12 | 726 | 1578 | 0 |
+| French (fr) | 511 | 12 | 726 | 1578 | 0 |
+| Hindi (hi) | 511 | 12 | 726 | 1578 | 0 |
+| Indonesian (id) | 511 | 12 | 726 | 1578 | 0 |
+| Japanese (ja) | 511 | 12 | 726 | 1578 | 0 |
+| Korean (ko) | 511 | 12 | 726 | 1578 | 0 |
+| Marathi (mr) | 511 | 12 | 726 | 1578 | 0 |
+| Portuguese (pt) | 511 | 12 | 726 | 1578 | 0 |
+| Russian (ru) | 511 | 12 | 726 | 1578 | 0 |
+| Tamil (ta) | 511 | 12 | 726 | 1578 | 0 |
+| Telugu (te) | 511 | 12 | 726 | 1578 | 0 |
+| Thai (th) | 511 | 12 | 726 | 1578 | 0 |
+| Turkish (tr) | 511 | 12 | 726 | 1578 | 0 |
+| Urdu (ur) | 511 | 12 | 726 | 1578 | 0 |
+| Vietnamese (vi) | 511 | 12 | 726 | 1578 | 0 |
+| Chinese (zh) | 511 | 12 | 726 | 1578 | 0 |
 
 ## Published translations and review
 
@@ -93,7 +93,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER ONE: CONSTITUTIONAL MAP](../../core_01.000_constitutional_map.md) | untracked | 0/399 | — |
+| [CHAPTER ONE: CONSTITUTIONAL MAP](../../core_01.000_constitutional_map.md) | complete | 399/399 | [coverage](2026-12-31/ch01_constitutional_map_redraft/coverage.json) |
 
 </details>
 
@@ -279,7 +279,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER SEVENTEEN: ASSEMBLIES](../../core_17.000_assemblies.md) | partial · pin changed | 114/817 | [coverage](2026-12-26/ch17_assemblies/coverage.json) |
+| [CHAPTER SEVENTEEN: ASSEMBLIES](../../core_17.000_assemblies.md) | partial · pin changed | 76/817 | [coverage](2026-12-26/ch17_assemblies/coverage.json) |
 | [SUBCORE 17-A: TAXATION](../../subcore_17.010_taxation.md) | partial · pin changed | 95/1444 | [coverage](2026-12-26/ch17a_taxation/coverage.json) |
 | [SUBCORE 17-B: PUBLIC SPENDING AND THE ECONOMIC CYCLE](../../subcore_17.020_public_spending.md) | partial · pin changed | 190/589 | [coverage](2026-12-27/ch17b_public_spending_and_economic_cycle/coverage.json) |
 

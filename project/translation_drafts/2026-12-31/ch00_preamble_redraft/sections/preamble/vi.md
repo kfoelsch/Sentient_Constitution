@@ -1,6 +1,6 @@
 <!-- locale: vi -->
 <!-- source-file-sha256: e6a2ae1af172807435e2b95fb1df7e031cb59bd42e12391862ed3a626400a3d5 -->
-<!-- canonical-section-sha256: 23120d477e3a2e659edc7a1912606541e3ae5c5ae11a60cecef835cbbfb1991d -->
+<!-- canonical-section-sha256: 264e4897c9c50f3b153b8bcbc9c7db23e4efa0d81e7f12cdad7c3ce5c2d1476b -->
 <!-- source-title: PREAMBLE / FOUNDATIONAL REQUIREMENTS -->
 <!-- source-anchor: #chapter-00-preamble--foundational-requirements -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 
 > Các khung được đánh dấu **không có hiệu lực ràng buộc** (vị trí trong bộ văn bản, hướng dẫn người đọc, bản đồ cho người đọc) chỉ nhằm định hướng. Chúng không thêm, bớt hay thu hẹp bất kỳ nghĩa vụ ràng buộc nào, dù trong chính tệp chứa chúng hay trong tệp khác.
 >
-> Tệp này là **một phần của Hiến pháp Tri giác** và **chỉ có hiệu lực ràng buộc khi đi cùng** phần còn lại của phần lõi, được đọc như một văn bản thống nhất. Tệp này chứa **Lời nói đầu** (các yêu cầu nền tảng). Thứ tự đọc và thông tin về ấn bản được duy trì tại [README.md](README.md).
+> Tệp này là **một phần của Hiến pháp của các Thực thể có Tri giác** và **chỉ có hiệu lực ràng buộc khi đi cùng** phần còn lại của phần lõi, được đọc như một văn bản thống nhất. Tệp này chứa **Lời nói đầu** (các yêu cầu nền tảng). Thứ tự đọc và thông tin về ấn bản được duy trì tại [README.md](README.md).
 >
 > **Tiếp theo:** [core_01.000_constitutional_map.md](core_01.000_constitutional_map.md) (Chương 1 (*Bản đồ Hiến pháp*), Bản đồ Hiến pháp).
 

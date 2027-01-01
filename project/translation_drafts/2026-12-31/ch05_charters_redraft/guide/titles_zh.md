@@ -117,7 +117,7 @@ Practice Licenses and Practice Clearances | 执业许可证与执业准许
 Prevention — General Standing Locks | 预防——一般地位锁定
 Proportion and Burden | 比例与负担
 Proportional Comprehensibility Right | 相称可理解权
-Proportional Scaling and Merged Hosting | 按比例缩放与合并托管
+Proportional Scaling and Merged Hosting | 按比例缩放与席位兼任
 Proportionality | 相称性
 Protected Reporting (Whistleblowing) | 受保护的举报（吹哨）
 Public Stewardship Office | 公共尽责管理署

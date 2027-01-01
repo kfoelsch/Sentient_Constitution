@@ -117,7 +117,7 @@ Practice Licenses and Practice Clearances | تراخيص المزاولة وأذ
 Prevention — General Standing Locks | الوقاية — أقفال الوضعية العامة
 Proportion and Burden | التناسب والعبء
 Proportional Comprehensibility Right | الحق المتناسب في قابلية الفهم
-Proportional Scaling and Merged Hosting | التدرج المتناسب والاحتضان المدمج
+Proportional Scaling and Merged Hosting | التدرج المتناسب والجمع بين المقاعد
 Proportionality | التناسب
 Protected Reporting (Whistleblowing) | الإبلاغ المحمي (الإبلاغ عن المخالفات)
 Public Stewardship Office | مكتب الإدارة المسؤولة العامة

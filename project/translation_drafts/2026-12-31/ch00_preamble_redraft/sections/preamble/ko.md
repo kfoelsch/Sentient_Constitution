@@ -1,6 +1,6 @@
 <!-- locale: ko -->
 <!-- source-file-sha256: e6a2ae1af172807435e2b95fb1df7e031cb59bd42e12391862ed3a626400a3d5 -->
-<!-- canonical-section-sha256: 23120d477e3a2e659edc7a1912606541e3ae5c5ae11a60cecef835cbbfb1991d -->
+<!-- canonical-section-sha256: 264e4897c9c50f3b153b8bcbc9c7db23e4efa0d81e7f12cdad7c3ce5c2d1476b -->
 <!-- source-title: PREAMBLE / FOUNDATIONAL REQUIREMENTS -->
 <!-- source-anchor: #chapter-00-preamble--foundational-requirements -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 
 > **구속력 없음**으로 표시된 요소(문서 모음 내 배치, 독자 안내, 독자용 지도)는 방향을 잡기 위한 것일 뿐입니다. 이러한 요소는 해당 파일에서든 다른 어느 파일에서든 구속력 있는 의무를 추가하거나 삭제하거나 좁히지 않습니다.
 >
-> 이 파일은 **지각 있는 존재 헌법의 일부**이며, 나머지 핵심 문서와 **함께할 때에만 구속력을 가지고**, 이들은 하나의 본문으로 읽습니다. 이 파일에는 **전문**(기초 요건)이 담겨 있습니다. 읽는 순서와 판 정보는 [README.md](README.md)에서 관리합니다.
+> 이 파일은 **지각 있는 존재의 헌법의 일부**이며, 나머지 핵심 문서와 **함께할 때에만 구속력을 가지고**, 이들은 하나의 본문으로 읽습니다. 이 파일에는 **전문**(기초 요건)이 담겨 있습니다. 읽는 순서와 판 정보는 [README.md](README.md)에서 관리합니다.
 >
 > **다음:** [core_01.000_constitutional_map.md](core_01.000_constitutional_map.md) (제1장 (*헌법 지도*), 헌법 지도).
 

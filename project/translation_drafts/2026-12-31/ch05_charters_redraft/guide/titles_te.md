@@ -83,7 +83,7 @@ Oversight | పర్యవేక్షణ
 Practice License, Practice Clearance, and Joint Professional Practice | వృత్తి లైసెన్స్, వృత్తి అనుమతి, ఉమ్మడి వృత్తి ఆచరణ
 Prevention — General Standing Locks | నివారణ — సాధారణ హోదా తాళాలు
 Proportion and Burden | అనుపాతం, భారం
-Proportional Scaling and Merged Hosting | అనుపాత విస్తరణ, విలీన ఆతిథ్యం
+Proportional Scaling and Merged Hosting | అనుపాత విస్తరణ, స్థానాల విలీనం
 Proportionality | అనుపాతత
 Protected Reporting (Whistleblowing) | రక్షిత ఫిర్యాదు (అక్రమాలను బయటపెట్టడం)
 Public Stewardship Office §7 | ప్రజా బాధ్యతాయుత నిర్వహణ కార్యాలయం §7

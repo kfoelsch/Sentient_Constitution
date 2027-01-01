@@ -117,7 +117,7 @@ Practice Licenses and Practice Clearances | 업무 면허와 업무 승인
 Prevention — General Standing Locks | 예방 — 일반 지위 잠금
 Proportion and Burden | 비례와 부담
 Proportional Comprehensibility Right | 비례적 이해가능성의 권리
-Proportional Scaling and Merged Hosting | 비례적 규모 조정과 통합 호스팅
+Proportional Scaling and Merged Hosting | 비례적 규모 조정과 자리 겸직
 Proportionality | 비례성
 Protected Reporting (Whistleblowing) | 보호되는 신고(공익 신고)
 Public Stewardship Office | 공공 책임 있는 관리청

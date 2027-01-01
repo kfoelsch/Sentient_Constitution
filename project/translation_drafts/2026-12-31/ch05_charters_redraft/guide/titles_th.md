@@ -83,7 +83,7 @@ Oversight | การกำกับดูแล
 Practice License, Practice Clearance, and Joint Professional Practice | ใบอนุญาตประกอบการ การอนุญาตให้ปฏิบัติ และการประกอบวิชาชีพร่วมกัน
 Prevention — General Standing Locks | การป้องกัน — การล็อกสถานะทั่วไป
 Proportion and Burden | ความได้สัดส่วนและภาระ
-Proportional Scaling and Merged Hosting | การปรับขนาดตามสัดส่วนและการรวมที่ตั้ง
+Proportional Scaling and Merged Hosting | การปรับขนาดตามสัดส่วนและการควบที่นั่ง
 Proportionality | ความได้สัดส่วน
 Protected Reporting (Whistleblowing) | การแจ้งเบาะแสที่ได้รับการคุ้มครอง (การเปิดโปงการกระทำผิด)
 Public Stewardship Office §7 | สำนักงานบริหารอย่างรับผิดชอบเพื่อสาธารณะ §7
