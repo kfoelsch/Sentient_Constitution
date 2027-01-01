@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3234:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3234_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3234_ARCHIVED_2027-01-01.md) (base commit `d05db853f9`). Entries retain their original wording.
-
-**Three thousand two hundred and thirty-fifth move (Explain how bids are checked, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.5 separates low prices, independent bid counts, a single independent bid and signs of an arranged result. The default threshold, opportunity to explain and referral rules stay the same.
+**Historical moves 3196–3235:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3235_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3235_ARCHIVED_2027-01-01.md) (base commit `06beca1d2a`). Entries retain their original wording.
 
 **Three thousand two hundred and thirty-sixth move (Explain the signing pause and how ratings affect bids, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.6 separates notice, counting the pause and the effect of a challenge. Section 5.5.1 illustrates the published scoring weight and distinguishes it from the independent review of capacity for one job. No deadline, scoring weight or power changes.
 
@@ -1880,5 +1878,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Three thousand two hundred and eighty-third move (Force Majeure in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.10 uses a power outage and a neglected backup generator to explain the limits of temporary relief. Review questions cover preparation, actual effects, and emergency measures. Separate bullets explain which duties must resume when conditions stabilize. Wording only.
 
 **Three thousand two hundred and eighty-fourth move (Formation Check in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.11 separates checks on office-holders from safeguards for other staff. Questions explain how to verify qualifications, control, incentives, conduct, and protected reporting. A treasurer example shows how actual control can differ from what the Institutional Charter says. Wording only.
+
+**Three thousand two hundred and eighty-fifth move (Existing restrictions at formation, custodian, raised in session, 2027-01-01).** Def.A-S1.11 now distinguishes locks on a sentient, an Interim Hold, and locks on the Operating Party itself. The assessment names the applicable locks and asks what each one bars under Article XIII-A and Chapter Five §4. The Formation Check creates no new restriction.
 
 **Next file:** [README.md](README.md)

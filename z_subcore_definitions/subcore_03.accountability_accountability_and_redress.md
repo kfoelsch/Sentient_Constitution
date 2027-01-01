@@ -786,12 +786,13 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: A Formation Check asks two questions about each key office. Does the holder meet the published requirements? Do they hold the office in their own right and use it for the organization's stated purpose? The Formation Check does not decide whether an institution may form or operate.*
+*In plain terms: A Formation Check looks for existing locks on the institution or business itself and for locks or temporary holds on those who would exercise authority. It also checks whether each key office-holder qualifies, acts in their own right, and serves the stated purpose. The Formation Check creates no new restrictions, but an existing lock can prevent a dissolved institution from reopening under a new name.*
 
 - **What it is**
   - **In scope:**
     - **Covers:** A Chartered Party of Class L or higher must check the offices listed in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](../core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity). These include governing roles and roles that control essential funds, keys, or official records.
-    - **Rule:** The Chartered Party must show how it checked each covered office and how it protects other staff.
+    - **Rule:** The Chartered Party must show how it applied the existing restrictions, checked each covered office, and assessed safeguards for other staff.
+      - **Existing restrictions:** Check who or what each restriction covers and exactly what it bars under [Article XIII-A](../core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*).
       - **Office-holders:** Before someone takes a covered office, check that they qualify and that they will serve the Chartered Party's stated purpose in their own right.
       - **Other staff:** Check the safeguards for staff as a group:
         - Do hiring, pay, promotion, or dismissal rules reward conduct that undermines the Chartered Party's stated purpose?
@@ -800,15 +801,21 @@ This file is the constitutional owner of definitions on **accountability and red
       - **Published statement:** Before the Chartered Party exercises authority over others, its governing authority must publish the results with the System Charter or Institutional Charter, cite the evidence, and name who verified each part.
     - **Not a defense:** Beliefs, identity, group membership, reputation, and unverified accusations cannot take the place of verified evidence.
   - **Out of scope:**
-    - **Permission to operate:** The Formation Check gives no one the power to approve or block the formation or operation of an institution.
+    - **Permission to operate:** The Formation Check itself gives no one the power to grant or deny permission to form or run an institution.
     - **New restrictions:** The Formation Check itself creates no lock, hold, bar, or Standing Record.
     - **Individual staff screening:** Staff who hold no covered office are not checked one by one.
 <a id="formation-check-a"></a>
 - **How to measure and assess**
   - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family). Match the depth of the Formation Check to the authority the office actually carries and the Chartered Party's class.
     - **Primary assessment:** Apply [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](../core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity). Use verified Standing Records. A first-time founder cannot fail simply because they have no Standing Record.
-      - **Standing:** Does the holder qualify for this office?
-        - Does any lock or Interim Hold prevent them from taking this office?
+      - **Existing locks and holds:** Apply the first three limits in [Chapter Five §4 The Right to Form, and Five Narrow Limits](../core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits) separately:
+        - **Lock on a sentient:** Does an Institutional Authority Standing Lock, Anti-Constitutional Trust Lock, Risk Authority Standing Lock, or another applicable lock bar this sentient from exercising the authority in question or forming a successor, directly or through others?
+        - **Interim Hold on a sentient:** Has a forum temporarily barred this sentient from exercising the named authority or moving it into a new institution or business? An Interim Hold is separate from a lock.
+        - **Lock on the Operating Party:** Check the institution or business itself, including whether it is a successor, a controlled entity, or a front for a party under a lock.
+          - **Dissolution Reformation Lock:** Would this bring back a dissolved party under the same or a different name or form?
+          - **Anti-Constitutional Trust Lock:** Does the lock cover this party and prohibit the authority or activity it proposes?
+          - **Risk Authority Standing Lock:** What risky activity must the party reduce, and what expansion does the lock prohibit?
+      - **Qualifications and conflicts:** Does the holder meet the other requirements for this office?
         - Do they meet the published competency requirements and have any required clearance?
         - Have they disclosed all conflicts of interest? Has someone independent of the holder cleared each conflict? Has any required cooling-off period passed?
       - **Authenticity:** Does the holder act in their own right and for the Chartered Party's stated purpose?
@@ -823,7 +830,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Primary failure:** Any of the following breaks the rule:
     - **Unsupported assurance:** A reviewer accepts someone's word that the requirements are met without checking the evidence.
     - **Improper evidence:** A reviewer treats a protected belief or association as proof that someone qualifies or fails to qualify.
-    - **Permission required:** Someone makes forming or running an institution depend on passing the Formation Check.
+    - **Permission required:** Someone treats the Formation Check itself as a license that an institution must obtain to form or operate.
     - **Unsupported result:** Someone declares the Formation Check complete even though the published evidence does not support that conclusion.
 
 ---
