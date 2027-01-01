@@ -651,6 +651,10 @@ This file is the constitutional owner of definitions on **accountability and red
       - **Action and stopping conditions** under [Subcore 18-A §3.1.2 Acting on the Enforcement Record and Pausing a Step](../subcore_18.010_special_enforcement.md#312-acting-on-the-enforcement-record-and-pausing-a-step):
         - While the named facts hold, the enforcement body acts and negotiates within normal limits without returning to the forum.
         - If a fact changes enough that the forum would have issued a different Enforcement Record or none, the enforcement body pauses the step and returns the matter to the forum for confirmation, amendment, or withdrawal.
+        - **Assets transferred to a third party:** Transferring assets to someone else does not, by itself, satisfy the order or end enforcement.
+          - If the transfer materially changes the facts supporting the Enforcement Record, the enforcement body must pause the affected action and return the matter to the forum.
+          - If there is evidence of concealment, corruption, or attempted evasion, the forum examines [who actually controls or benefits from the assets](../core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) and whether the recipient participated in the wrongdoing.
+          - Third parties retain their right to be heard and to [challenge any action affecting their legitimate interests](#defa-s17-contestability). See [Subcore 18-B §3.3 Seizure, Third Parties, and Return](../subcore_18.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return).
         - Even without such a change, the enforcement body must pause or end the relevant enforcement action, as appropriate, when:
           - the order has been fulfilled, including through the required payment or transfer of assets,
           - the sentient surrenders, or
