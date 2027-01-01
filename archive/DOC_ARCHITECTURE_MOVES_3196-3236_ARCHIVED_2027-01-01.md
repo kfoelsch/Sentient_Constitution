@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3235
+# Archived doc_architecture move history: moves 3196–3236
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -106,3 +106,5 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and thirty-fourth move (Explain whole-life costs and divide planning before bidding, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 now separates plans and estimates, the calculation, its public explanation and time to bid. Four plain-language bullets explain what the buyer publishes. The scoring and supplier transfer references point to §4.3.2. No duty or deadline changes.
 
 **Three thousand two hundred and thirty-fifth move (Explain how bids are checked, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.5 separates low prices, independent bid counts, a single independent bid and signs of an arranged result. The default threshold, opportunity to explain and referral rules stay the same.
+
+**Three thousand two hundred and thirty-sixth move (Explain the signing pause and how ratings affect bids, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.6 separates notice, counting the pause and the effect of a challenge. Section 5.5.1 illustrates the published scoring weight and distinguishes it from the independent review of capacity for one job. No deadline, scoring weight or power changes.

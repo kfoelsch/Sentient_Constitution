@@ -864,46 +864,43 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: a condition-bound, documented pause on a process, action, reliance, or outcome while a named review, referral, or required finding finishes. A Freeze targets a process or outcome (not a sentient's role), lifts once its stated condition is met, and never decides the merits.*
+*In plain terms: A Freeze is a written order that puts a specific action or decision on pause. It says what must wait and which review, referral, or finding will end the pause. A Freeze leaves the main question open.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A temporary order that pauses or limits a process, action, reliance, or outcome until a named review, referral, or required finding is complete. It may:
-      - pause action, prevent reliance on a finding, or delay enforcement of a restriction, or
-      - reserve a question for later referral or postpone certification or a similar final outcome.
-
-      A Freeze targets a process or outcome and controls timing or sequence until its named condition is met (unlike an [Interim Hold](subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold), which targets a sentient's role or authority on a hard lapse clock). Its underlying review remains subject to [**Article XXX-C**](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) so a condition cannot stall indefinitely. A Freeze never decides the main issue; any binding decision on the main issue must be issued separately as a [Merits Determination](subcore_03.accountability_accountability_and_redress.md#defa-s114-merits-determination) by a sentient or institution with lawful authority to make it.
-    - **Rule:** Use a documented, condition-bound order naming the review, referral, or required finding that ends it to pause or limit a specific process, action, reliance, or outcome.
-    - **Not a defense:** Silence or an ordinary calendar pause does not constitute a Freeze.
+    - **Covers:** A Freeze can pause or limit all or part of a process. For example, it can:
+      - put an action on hold or delay enforcement of a restriction,
+      - prevent someone from relying on a disputed finding,
+      - set a question aside for another forum to consider, or
+      - postpone certification or another final decision.
+    - **Rule:** Whoever issues a Freeze must have lawful authority to do so and must put the order in writing.
+      - **Scope:** State exactly what must pause or what limits apply.
+      - **End of the pause:** Name the review, referral, or required finding that must be completed. The Freeze ends when that condition is met.
+      - **Timing:** The review must still meet the deadlines in [**Article XXX-C**](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*). The forum cannot leave the matter unresolved indefinitely.
+      - **Final decision:** When the main issue is ready for a decision, a sentient or institution with lawful authority must issue a separate [Merits Determination](subcore_03.accountability_accountability_and_redress.md#defa-s114-merits-determination).
+    - **Not a defense:** Silence counts as neither a Freeze nor approval to proceed.
   - **Out of scope:**
-    - ordinary scheduling breaks, routine waiting periods, or informal delays that are not a formal, written Freeze order; and
-    - an [Interim Hold](subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold), which limits a named sentient's role, authority, gated pathway, or matter on a clock-limited lapse date.
+    - **Ordinary delays:** A scheduling break, routine waiting period, or informal delay does not count as a Freeze.
+    - **Restrictions on a sentient:** An [Interim Hold](subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) temporarily limits a named sentient's role, authority, or ability to act in a particular matter or through a specific gated pathway. It has a firm end date. A Freeze applies to a process or outcome.
 <a id="freeze-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
-
-    **Primary assessment:** Identify:
-    - what is paused — action, reliance, finalization, or enforcement;
-    - the lawful authority issuing the Freeze, the Freeze's scope, and the named condition (review, referral, or required finding) that lifts it, subject to [**Article XXX-C**](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); and
-    - whether it is proportionate under [Necessity](subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality).
-
-    A Freeze may prevent foreseeable harm, preserve evidence, prevent irreversible dependence, or allow required component review.
-
-    Separate a Freeze from a final decision, informal delay, or silence treated as approval. When substantive issues are ready, issue a separate [Merits Determination](subcore_03.accountability_accountability_and_redress.md#defa-s114-merits-determination); do not hide merits outcomes inside the Freeze. Read [Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) and [Timely Resolution](subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) for challenge and review timing.
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) alongside other relevant measures to check who is responsible and whether delay causes harm.
+    - **Primary assessment:** Compare the written order with what actually happened.
+      - **Authority and scope:** Who issued the Freeze? What gave them that authority? What did the order actually stop or limit?
+      - **Purpose:** Was the pause needed to prevent foreseeable harm, protect evidence, keep others from relying on a result in a way they could not undo, or allow a required review of one part of the case?
+      - **[Necessity](subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality):** Could a narrower pause have achieved the same purpose? Was the burden on those affected justified?
+      - **Challenge and timing:** Could those affected [challenge the Freeze](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)? Did the review begin on time and follow the rules for [Timely Resolution](subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution)? What event ends the Freeze, and has it happened?
+    - **Example:** A forum reviewing a system for certification learns that someone has challenged a safety finding. The forum orders that no one may rely on that finding for certification until the responsible forum finishes its review. Work on unrelated questions can continue. Ending the Freeze does not automatically certify the system.
 <a id="freeze-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to:
-    - *Informal, indefinite, or obstructive pauses:*
-      - use informal delay or silence instead of a documented Freeze when one is required;
-      - [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*): keep a Freeze indefinite without a documented review trigger or review begun inside the **prompt-review window**; or
-      - block [Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) or required component review;
-    - *Conflation with merits decisions:*
-      - treat a Freeze as final approval or a merits decision;
-      - label a [Merits Determination](subcore_03.accountability_accountability_and_redress.md#defa-s114-merits-determination) as a Freeze; or
-      - include merits outcomes without a separate merits ruling; or
-    - *Failure to lift:* refuse to lift or narrow a Freeze after review is complete or the stated grounds for the Freeze no longer hold.
-
-    A pause in name only that does not actually stop or limit anything is also non-compliant.
+  - **Primary failure:** Any of the following breaks the rule:
+    - **No effective order:** Someone substitutes silence or informal delay for a required written Freeze, or issues a Freeze that stops or limits nothing in practice.
+    - **Blocked or delayed review:**
+      - The order leaves the pause open-ended without stating what will trigger review.
+      - The required review fails to begin within the **prompt-review window** under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*).
+      - Someone blocks [a challenge to the Freeze](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) or prevents a required review of part of the case.
+    - **Deciding the case through a Freeze:** Someone treats a Freeze as final approval, calls a [Merits Determination](subcore_03.accountability_accountability_and_redress.md#defa-s114-merits-determination) a Freeze, or uses the order to decide the main issue without a separate ruling.
+    - **Keeping the Freeze in place:** The responsible authority refuses to lift or narrow the Freeze after the review ends or the reasons for the pause no longer apply.
 
 ---
 
