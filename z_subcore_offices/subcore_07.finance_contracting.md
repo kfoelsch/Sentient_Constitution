@@ -1047,12 +1047,22 @@ Records are typed under [Subcore 4-A §7 Data Classifications](../subcore_04.010
 <a id="1112-disclosure-during-bidding"></a>
 ##### 11.1.2 Disclosure During Bidding
 
-Publish the requirements and scoring method, and give everyone the same answers without identifying the questioner. Protect submitted bids until opening. Where Chapter Four (*Foundational Rights*) permits, withhold the identities and number of participants from competitors while bidding is open. Record the reason and duration of each restriction. Preserve full authorized independent audit access.
+During bidding, the following rules apply:
+
+- **Equal information:** Publish the requirements and scoring method, and give everyone the same answers without identifying the questioner.
+- **Submitted bids:** Protect submitted bids until opening.
+- **Participants:** Where Chapter Four (*Foundational Rights*) permits, withhold the identities and number of participants from competitors while bidding is open.
+- **Restrictions and audit access:** Record the reason and duration of each restriction. Preserve full authorized independent audit access.
 
 <a id="1113-ending-restrictions-and-publishing-the-award"></a>
 ##### 11.1.3 Ending Restrictions and Publishing the Award
 
-Lift each temporary restriction as soon as its reason ends. With the award, publish the reasons, scores, winning terms, ownership and competition findings under the data rules above. Give each bidder the reasons required by §4.6 (*Award and the Pause before Signing*). No temporary restriction changes the data class of a procurement document.
+These rules govern temporary restrictions and award notices:
+
+- **Ending restrictions:** Lift each temporary restriction as soon as its reason ends.
+- **Public notice:** With the award, publish the reasons, scores, winning terms, ownership and competition findings under the data rules above.
+- **Notice to bidders:** Give each bidder the reasons required by §4.6 (*Award and the Pause before Signing*).
+- **Data classification:** No temporary restriction changes the data class of a procurement document.
 
 <a id="1114-one-contract-file-across-institutions"></a>
 ##### 11.1.4 One Contract File Across Institutions
