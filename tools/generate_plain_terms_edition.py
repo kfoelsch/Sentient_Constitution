@@ -22,6 +22,7 @@ be generated now (advisory freshness gate; not in ``make regression``).
 from __future__ import annotations
 
 import argparse
+import posixpath
 import re
 import sys
 from dataclasses import dataclass, field
@@ -188,7 +189,8 @@ def rewrite_links(text: str, source_file: str, prefix: str) -> str:
             return match.group(0)
         if target.startswith("#"):
             return f"[{label}]({prefix}{source_file}{target})"
-        return f"[{label}]({prefix}{target})"
+        resolved = posixpath.normpath(posixpath.join(posixpath.dirname(source_file), target))
+        return f"[{label}]({prefix}{resolved})"
 
     return LINK_RE.sub(repl, text)
 

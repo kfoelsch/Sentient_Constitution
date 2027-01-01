@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-31T16:32:42+00:00
+Generated: 2027-01-01T00:31:26+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **361/361** terms pass tier audit.
+Approved progress: **363/363** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -293,6 +293,8 @@ Approved progress: **361/361** terms pass tier audit.
 | Contest Seat | approved | primary_secondary | cluster_member | `z_subcore_definitions/subcore_03.accountability_governance_architecture.md` | yes | pass |
 | Contestability | approved | full | cluster_member | `z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md` | yes | pass |
 | Contingent Claim | approved | primary_only | cluster_member | `z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md` | yes | pass |
+| Contract Record | approved | primary_secondary | cluster_member | `z_subcore_definitions/subcore_03.accountability_governance_architecture.md` | yes | pass |
+| Contractor Record | approved | primary_secondary | cluster_member | `z_subcore_definitions/subcore_03.accountability_governance_architecture.md` | yes | pass |
 | Contribution Nature | approved | primary_only | cluster_member | `z_subcore_definitions/subcore_03.accountability_standing.md` | yes | pass |
 | Covered Body | approved | primary_only | cluster_member | `z_subcore_definitions/subcore_03.accountability_governance_architecture.md` | yes | pass |
 | Decentralization | approved | primary_only | cluster_member | `z_subcore_definitions/subcore_03.accountability_governance_architecture.md` | yes | pass |

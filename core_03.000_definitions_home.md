@@ -394,6 +394,8 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Contested-Sentient Life](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life)
 - [Contingent Claim](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s61-contingent-claim)
 - [Continuity (Constitutional Aim)](z_subcore_definitions/subcore_03.apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim)
+- [Contract Record](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s313-contract-record)
+- [Contractor Record](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s314-contractor-record)
 - [Contribution Nature](z_subcore_definitions/subcore_03.accountability_standing.md#defa34-contribution-nature)
 - [Corpus](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)
 - [Correction Urgency](z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i13-correction-urgency)

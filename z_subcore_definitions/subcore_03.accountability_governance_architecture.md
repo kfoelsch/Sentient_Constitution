@@ -28,6 +28,8 @@ This file is the constitutional owner of definitions on **governance architectur
     - [Governance](subcore_03.accountability_governance_architecture.md#defa-s43-governance) — structures, rules, and processes by which systems are directed and held accountable.
     - [Standardization](subcore_03.accountability_governance_architecture.md#defa-s410-standardization) — the default of one common, published, openly available form for terms, interfaces, procedures, and like cases wherever no binding reason supports variation.
   - *Binding acts and records:*
+    - [Contract Record](subcore_03.accountability_governance_architecture.md#defa-s313-contract-record) — the linked history of one public procurement from planning through completion or termination.
+    - [Contractor Record](subcore_03.accountability_governance_architecture.md#defa-s314-contractor-record) — one contractor’s ownership and performance history across public procurements.
     - [Materially Binding Act](subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) — an attributable act under constitutional, adopted, or delegated authority that others must follow or may rely on as settled. It materially creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state.
     - [Materially Binding Act Record](subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) — the attributable, versioned official record for a materially binding act (short form: **Act Record**).
   - *Market concentration controls:*
@@ -82,7 +84,9 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Materially Binding Act](#defa-s33-materially-binding-act)
   - [Materially Binding Act Record](#defa-s34-materially-binding-act-record)
   - [Primary Role](#defa-s35-primary-role)
-- **Record custody and opening:**
+- **Contracting records, custody and access:**
+  - [Contract Record](#defa-s313-contract-record)
+  - [Contractor Record](#defa-s314-contractor-record)
   - [Record Custodian](#defa-s36-record-custodian)
   - [Record-Opening Authority](#defa-s38-record-opening-authority)
 - **Filling seats:**
@@ -195,6 +199,102 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - **What must hold**
   - **Primary failure:** The Contest Seat is unavailable, controlled by a materially interested party, held by the seat that verified or authorized the challenged act, or unable to order any authorized correction or limit or route issues beyond its authority.
   - **Secondary failure:** A nominal complaint path receives but does not preserve, review, act on, or route the challenge, or delay is used to make the challenge practically ineffective.
+
+---
+
+
+<a id="contract-record"></a>
+
+#### Def.A-S3.13 Contract Record
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
+- Downstream:
+  - [Public Contracting Office §7.1 Running the Contract](../z_subcore_offices/subcore_07.finance_contracting.md#71-running-the-contract);
+  - [Public Contracting Office §7.3.2 After the Decision](../z_subcore_offices/subcore_07.finance_contracting.md#732-after-the-decision); and
+  - [Public Contracting Office §11.1.4 Contract Record](../z_subcore_offices/subcore_07.finance_contracting.md#1114-contract-record).
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Materially Binding Act Record](#defa-s34-materially-binding-act-record); and
+  - [Record Integrity](subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
+
+</details>
+
+<br>
+
+*In plain terms: the Contract Record lets anyone follow one public purchase from the original plan to what was delivered, what changed and what the public paid.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** the official history of one public procurement, including a sale, lease or concession. One persistent identifier links the documents held by the institutions involved, starting at planning.
+    - **Rule:** [Public Contracting Office §11.1 Public Trail](../z_subcore_offices/subcore_07.finance_contracting.md#111-public-trail) governs the contents, links, earlier versions, dated corrections and public access. Linking information does not change who may see it.
+  - **Out of scope:**
+    - The signed contract alone is only one part of the Contract Record.
+    - A [Contractor Record](#defa-s314-contractor-record) follows one contractor across procurements. It cannot replace the history of an individual procurement.
+  - **Depends on:**
+    - [Record Integrity](subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity)
+<a id="contract-record-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
+
+    **Primary assessment:** Follow the identifier from the plan to the latest stage. Can a reader with lawful access connect the decisions, changes and payments to the work delivered or the reason the contract ended?
+  - **Secondary measure:** [Record Integrity](subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
+
+    **Secondary assessment:** Can the reader trace a correction back to the earlier version? Do the links across institutions preserve the original access protections?
+<a id="contract-record-c"></a>
+- **What must hold**
+  - **Primary failure:** a missing or broken link prevents a reader with lawful access from tracing a required part of the procurement.
+  - **Secondary failure:** a correction hides the earlier version or a link exposes protected information.
+
+---
+
+
+<a id="contractor-record"></a>
+
+#### Def.A-S3.14 Contractor Record
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
+- Downstream:
+  - [Public Contracting Office §5 Past-Performance Ledger and New-Entrant Fairness](../z_subcore_offices/subcore_07.finance_contracting.md#5-past-performance-ledger-and-new-entrant-fairness);
+  - [Public Contracting Office §8.1 When Payment Is Due](../z_subcore_offices/subcore_07.finance_contracting.md#81-when-payment-is-due); and
+  - [Public Contracting Office §10.3 Exclusion and Return](../z_subcore_offices/subcore_07.finance_contracting.md#103-exclusion-and-return).
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Contract Record](#defa-s313-contract-record); and
+  - [Record Integrity](subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
+
+</details>
+
+<br>
+
+*In plain terms: the Contractor Record shows who owns and controls a contractor and how its work has turned out across public contracts.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** the entry for one bidder or contractor in the Contractor Performance and Ownership Ledger shared by public institutions. It brings together the ownership disclosures and performance history required for that bidder or contractor.
+    - **Rule:** [Public Contracting Office §5 Past-Performance Ledger and New-Entrant Fairness](../z_subcore_offices/subcore_07.finance_contracting.md#5-past-performance-ledger-and-new-entrant-fairness) governs how past work follows owners and principals, how ratings may be challenged and how much they may count.
+  - **Out of scope:**
+    - The [Contract Record](#defa-s313-contract-record) follows one procurement, even if several contractors worked on it.
+    - A low rating does not exclude a contractor. Only a forum may order exclusion under [Public Contracting Office §10.3 Exclusion and Return](../z_subcore_offices/subcore_07.finance_contracting.md#103-exclusion-and-return).
+  - **Depends on:**
+    - [Record Integrity](subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity)
+<a id="contractor-record-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
+
+    **Primary assessment:** Compare the ownership disclosures and the relevant Contract Records with the contractor's history. Do the results belong to the right contractor, including after a change of name?
+  - **Secondary measure:** [Record Integrity](subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
+
+    **Secondary assessment:** Check ratings against their evidence, the contractor's published responses and any corrections ordered after a challenge.
+<a id="contractor-record-c"></a>
+- **What must hold**
+  - **Primary failure:** a change of name hides past performance or one contractor is credited or blamed for another's work contrary to the ownership rules.
+  - **Secondary failure:** a rating omits an attached response or still shows a result that a forum ordered corrected.
 
 ---
 

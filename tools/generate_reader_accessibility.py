@@ -345,6 +345,10 @@ def build_all(root: Path) -> dict[str, str]:
     reports = {
         rel: parse_file(root, rel) for rel in CORE_FILES if (root / rel).is_file()
     }
+    # Chapter Three entries also live in the definitions directory.
+    for path in sorted((root / DEFINITIONS_DIR).glob("*.md")):
+        rel = path.relative_to(root).as_posix()
+        reports[rel] = parse_file(root, rel)
     by_anchor = section_map(reports)
     prefix = prefix_for(f"{GENERATED_DIR}/rights_floor_sheet.md")
 

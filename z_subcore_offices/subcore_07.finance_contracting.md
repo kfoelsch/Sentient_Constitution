@@ -227,7 +227,7 @@ A **standing contract** agrees in advance the prices, quality, and response time
   - **Fast orders:** an institution orders under it without a new bid. Each order is published with its price, contractor, and result.
   - **Only what was bid:** an order outside the agreed kind of work, price, or total amount goes to open bidding.
   - **Bid again:** it ends within one [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) and is then bid again. No contract renews itself.
-  - **Ended early:** poor, late, or unsafe work can end it early under [§7.2 When a Contractor May Be Fired](#72-when-a-contractor-may-be-fired), and the result goes into the performance ledger.
+  - **Ended early:** poor, late, or unsafe work can end it early under [§7.2 When a Contractor May Be Fired](#72-when-a-contractor-may-be-fired), and the result goes into the Contractor Record.
 
 Emergency standby contracts under [§4.2.3 Declared Emergencies](#423-declared-emergencies) are one kind of standing contract.
 
@@ -448,14 +448,14 @@ If the parties sign before the pause ends or while a hold is in effect, the cham
 
 *In plain terms: every contractor's real track record on cost overruns, deadlines, and build quality is public and follows its real owners so bad firms cannot rebrand under a shell company. At the same time, new firms are never locked out for lacking past public contracts.*
 
-The office maintains one cross-agency **Contractor Performance and Ownership Ledger**, on the terms of the five subsections below.
+The office maintains one **Contractor Performance and Ownership Ledger** across public institutions. Each [Contractor Record](../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s314-contractor-record) is the entry for one bidder or contractor in that ledger. It follows that contractor across procurements. The [Contract Record](#1114-contract-record) follows one procurement across institutions.
 
 <a id="51-cost-and-quality-history"></a>
 #### 5.1 Cost and Quality History
 
 *In plain terms: anyone can look up how a contractor's past public work turned out.*
 
-For every completed or active material public contract, the ledger publishes:
+For every completed or active material public contract, the office publishes the following in the Contractor Record:
 
 - **Cost:** the original bid price versus the final cost;
 - **Schedule:** how well the work kept to its schedule;
@@ -469,7 +469,7 @@ For every completed or active material public contract, the ledger publishes:
 
 The ledger draws on the beneficial-ownership and controlling-entity disclosure required in every Institutional Charter under [Chapter Five §5.3 What an Institutional Charter Adds](../core_05.000_charters.md#53-what-an-institutional-charter-adds):
 
-- **Kept current:** every material bidder must keep its beneficial owners, controlling entities, and key project principals current in the ledger.
+- **Kept current:** every material bidder must keep its beneficial owners, controlling entities, and key project principals current in its Contractor Record.
 - **Scores follow the owners:** past cost and quality scores follow those beneficial owners and principals across legal entities, so a poor performer cannot erase its history by dissolving and re-incorporating under a new shell name.
 
 **Who will do the work:** a subcontractor is material if its capability affects selection, it performs a substantial share of the work or its failure could compromise safety or continuity. Throughout the subcontracting chain:
@@ -496,7 +496,7 @@ New and small contractors compete on these terms:
 
 *In plain terms: a contractor sees the evidence before a bad rating is published, and can answer or contest it.*
 
-Before a negative performance rating enters the ledger, the contractor receives the underlying evidence and may attach a published response or challenge the rating under §11 (*Records, Audit, and Challenge*).
+Before a negative performance rating enters the Contractor Record, the contractor receives the underlying evidence and may attach a published response or challenge the rating under §11 (*Records, Audit, and Challenge*).
 
 <a id="55-what-a-rating-can-and-cannot-do"></a>
 #### 5.5 What a Rating Can and Cannot Do
@@ -636,7 +636,7 @@ Declared emergencies follow §4.4 (*When Open Bidding May Be Skipped*). Neither 
 
 If a single price increase or several increases together exceed the published threshold, publish the cause and audit the increase.
 
-A cost overrun reduces or cancels the contractor's performance bonus and lowers its cost score in the ledger. Neither consequence applies to costs caused by:
+A cost overrun reduces or cancels the contractor's performance bonus and lowers the cost score in its Contractor Record. Neither consequence applies to costs caused by:
 
 - a documented change in the work that the buying body ordered; or
 - a safety change that [§6.2 Safety and Risk Elimination](#62-safety-and-risk-elimination) excludes from the contractor's overruns.
@@ -666,9 +666,9 @@ Every material contract is managed under the three parts below.
 Management follows these terms:
 
 - **A named manager:** the buying body names one role-holder who is responsible for the contract until it ends.
-- **Published measures:** the contract sets at least three measures of good performance. They are scored at least yearly and at the end, and the scores are published and entered in the ledger. A simple one-time delivery may use fewer.
-- **One public file:** the plan, bids, contract, changes, payments, completion certificate, and final cost are kept together in one public contract file, in an open format that software can also read.
-- **Poor work is acted on:** a contractor that falls short gets a written chance to improve. If it does not, the failure is published and entered in the ledger under [§5.4 Right to Respond and Challenge](#54-right-to-respond-and-challenge), and the buying body decides whether to end the contract.
+- **Published measures:** the contract sets at least three measures of good performance. They are scored at least yearly and at the end, and the scores are published and entered in the Contractor Record. A simple one-time delivery may use fewer.
+- **Contract Record:** keep the plan, bids, contract, changes, payments, completion certificate and final cost together in the [Contract Record](#1114-contract-record), in an open format that software can also read.
+- **Poor work is acted on:** a contractor that falls short gets a written chance to improve. If it does not, the failure is published and entered in the Contractor Record under [§5.4 Right to Respond and Challenge](#54-right-to-respond-and-challenge), and the buying body decides whether to end the contract.
 
 <a id="72-when-a-contractor-may-be-fired"></a>
 #### 7.2 When a Contractor May Be Fired
@@ -707,7 +707,7 @@ Before ending a contract for poor performance, the buying body follows these ste
 
 When the buying body ends the contract, these rules apply:
 
-- **Published:** the decision, its reasons, and the contractor's answer go into the public contract file and the ledger.
+- **Published:** the decision, its reasons, and the contractor's answer go into both the [Contract Record](#1114-contract-record) and the [Contractor Record](#5-past-performance-ledger-and-new-entrant-fairness).
 - **Money:** the contractor is paid for work properly done. The buying body may recover the documented extra cost of finishing the work, first from money held back. Subcontractors are still paid under [§8 Paying Contractors and Subcontractors](#8-paying-contractors-and-subcontractors).
 - **The work goes on:** the contractor hands over what a successor needs. The rest of the work goes to a standing contract that covers it or is bid again, unless [§4.4 When Open Bidding May Be Skipped](#44-when-open-bidding-may-be-skipped) applies.
 
@@ -716,7 +716,7 @@ When the buying body ends the contract, these rules apply:
 
 A contractor that has been fired keeps these protections:
 
-- **Challenge:** the contractor may challenge the decision before a forum. The challenge does not put it back on the job. If the decision was wrong, the forum has the ledger corrected and the contractor compensated.
+- **Challenge:** the contractor may challenge the decision before a forum. The challenge does not put it back on the job. If the decision was wrong, the forum has the Contractor Record corrected and the contractor compensated.
 - **Not a ban:** being fired counts in the contractor's past performance under [§5.5 What a Rating Can and Cannot Do](#55-what-a-rating-can-and-cannot-do), but only a forum can bar it from bidding, under [§10.3 Exclusion and Return](#103-exclusion-and-return).
 
 <a id="8-paying-contractors-and-subcontractors"></a>
@@ -741,7 +741,7 @@ Payment on a material contract follows these rules:
 
 - **Paid on time:** the **contract payment period** is 30 days from a valid invoice. It binds every payer down the chain from receipt of the invoice. No payer may wait for payment from someone else.
 - **Protected account:** on Large and Huge contracts, money owed to subcontractors is held in a separate account that the main contractor and its creditors cannot use for anything else.
-- **Late payment counts:** a subcontractor may report late payment to the office. A verified pattern is entered in the contractor's ledger record, and a buying body that pays late is named in the yearly report.
+- **Late payment counts:** a subcontractor may report late payment to the office. A verified pattern is entered in the Contractor Record, and a buying body that pays late is named in the yearly report.
 
 <a id="82-invoice-disputes"></a>
 #### 8.2 Invoice Disputes
@@ -936,7 +936,7 @@ The office coordinates purchases and shares performance records with other insti
 Every public institution buys through this office on the terms of sections 4 to 9. Two offices also rely on it in a way of their own:
 
 - **[Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office):** this office runs the bidding for its advance purchase commitments, which promise to buy food, utilities, treatment places, or school places before the supply exists.
-- **[Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office):** it receives the bidding and contractor records it needs to check major defense purchases.
+- **[Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office):** it receives the bidding and contractor records it needs to check major defense purchases, including relevant Contractor Records.
 
 <a id="102-disclosure-audit-incentives-and-standards"></a>
 #### 10.2 Disclosure, Audit, Incentives, and Standards
@@ -962,7 +962,7 @@ A contractor that does badly can face three different results, set out in the pa
 
 | Result | Who decides | What it does | What it does not do |
 |---|---|---|---|
-| **Fired** | the buying body, under [§7.2 When a Contractor May Be Fired](#72-when-a-contractor-may-be-fired) | ends one contract and enters the ledger | stop the contractor from bidding on others |
+| **Fired** | the buying body, under [§7.2 When a Contractor May Be Fired](#72-when-a-contractor-may-be-fired) | ends one contract and enters the Contractor Record | stop the contractor from bidding on others |
 | **Low rating** | the office, from ledger evidence, under [§5.5 What a Rating Can and Cannot Do](#55-what-a-rating-can-and-cannot-do) | lowers the contractor's score in later bids | bar it from bidding, or set a score below which it cannot win |
 | **Exclusion** | an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) only | bars the contractor from public contracts, within the limits the forum sets | last longer or reach further than those limits |
 
@@ -989,11 +989,11 @@ The office refers a contractor to the forum when its ledger shows evidence of an
 The office carries out an exclusion on these terms:
 
 - **While it lasts:**
-  - **Terms published:** the ledger shows the forum's reasons, how long the exclusion lasts, and what the contractor must repair or change. It covers no more kinds of work, and lasts no longer, than protecting the public requires.
+  - **Terms published:** the Contractor Record shows the forum's reasons, how long the exclusion lasts, and what the contractor must repair or change. It covers no more kinds of work, and lasts no longer, than protecting the public requires.
   - **Contracts already under way:** an exclusion does not end them by itself. Each buying body decides under [§7.2 When a Contractor May Be Fired](#72-when-a-contractor-may-be-fired), and publishes its reasons if it keeps the contractor.
   - **Follows the owners:** the exclusion reaches renamed firms as [§5.2 Real Owners and Renamed Firms](#52-real-owners-and-renamed-firms) provides for scores, within the limits the forum set.
 - **Return, and exclusions elsewhere:**
-  - **The way back:** the forum decides on return under [Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](../core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes). A contractor allowed back may bid again, and its past record stays in the ledger.
+  - **The way back:** the forum decides on return under [Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](../core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes). A contractor allowed back may bid again, and its past performance stays in its Contractor Record.
   - **Exclusions elsewhere:** an exclusion by another adopter is a reason to look into a bidder, not an automatic bar. The office refers what it finds to an Integrity Forum.
 
 <a id="104-trained-buyers"></a>
@@ -1064,10 +1064,10 @@ These rules govern temporary restrictions and award notices:
 - **Notice to bidders:** Give each bidder the reasons required by §4.6 (*Award and the Pause before Signing*).
 - **Data classification:** No temporary restriction changes the data class of a procurement document.
 
-<a id="1114-one-contract-file-across-institutions"></a>
-##### 11.1.4 One Contract File Across Institutions
+<a id="1114-contract-record"></a>
+##### 11.1.4 Contract Record
 
-Assign each procurement a persistent identifier at planning. Use an open, documented, interoperable standard to link the following records, retaining previous versions and dated corrections:
+At planning, assign each procurement a persistent identifier. Use it to link the following information across institutions in one [Contract Record](../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s313-contract-record). Use an open, documented, interoperable standard and keep earlier versions and dated corrections:
 
 - plans, budget approvals, solicitations, bids and amendments;
 - awards, contractors, subcontracts and changes of control;

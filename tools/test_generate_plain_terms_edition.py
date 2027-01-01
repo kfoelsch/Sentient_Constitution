@@ -28,6 +28,17 @@ class GeneratePlainTermsEditionTest(unittest.TestCase):
         self.assertIn("[Other](../../core_01.md#a)", rewritten)
         self.assertIn("[Web](https://example.org)", rewritten)
 
+    def test_gloss_links_relative_to_a_definition_file(self) -> None:
+        rewritten = gen.rewrite_links(
+            "[Sibling](other.md#term) and [Chapter](../core_03.md)",
+            "z_subcore_definitions/records.md",
+            "../../",
+        )
+        self.assertEqual(
+            rewritten,
+            "[Sibling](../../z_subcore_definitions/other.md#term) and [Chapter](../../core_03.md)",
+        )
+
     def test_parse_file_extracts_anchors_glosses_and_skips_details_and_fences(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp)

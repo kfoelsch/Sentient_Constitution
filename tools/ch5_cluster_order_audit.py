@@ -61,6 +61,8 @@ EXPECTED_TOPIC_GROUPS = {'### Def.A-S1 Accountability, Contestability, and Redre
                                                                                                  'Source'],
  '### Def.A-S3 Governance Seats, Records, and Binding Acts': ['Def.A-S3.10 Competency Gate',
                                                               'Def.A-S3.1 Contest Seat',
+                                                              'Def.A-S3.13 Contract Record',
+                                                              'Def.A-S3.14 Contractor Record',
                                                               'Def.A-S3.2 Initiating Seat',
                                                               'Def.A-S3.3 Materially Binding Act',
                                                               'Def.A-S3.4 Materially Binding Act Record',
