@@ -24,7 +24,7 @@ Một hệ thống chỉ đạt khi câu trả lời cho câu hỏi thứ nhất
 - báo cáo một vấn đề một cách thiện chí ([Tố giác được Bảo vệ (Tố cáo Sai phạm)](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing))
 - khiếu nại một quyết định một cách thiện chí
 - [Chương 2 §16.5 Nghĩa vụ Kháng cự](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist): từ chối tham gia vào việc sai trái
-- [Chương 2 §4.1 Chấp nhận Rủi ro](core_02.000_values_principles.md#41-engaging-risk): nêu ra hoặc giảm bớt một rủi ro đối với bên khác
+- [Chương 2 §4.1 Ứng xử với Rủi ro](core_02.000_values_principles.md#41-engaging-risk): nêu ra hoặc giảm bớt một rủi ro đối với bên khác
 
 Sự trừng phạt có thể là bị gạt ra bên lề, bị trả đũa ([Trả đũa đối với Tố giác được Bảo vệ và Cản trở Tiếp cận](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference)), hoặc bị bào mòn đến mức phải bỏ cuộc. Tưởng thưởng ở đây nghĩa là sự ghi nhận, bảo vệ và ghi công tương xứng từ tổ chức đối với việc quản trị có trách nhiệm đích thực ([Chương 2 §3.2.1 Ghi nhận và Khích lệ](core_02.000_values_principles.md#321-recognition-and-reinforcement)), chứ không phải trả thưởng cho mọi khiếu nại bất kể có xác đáng hay không.
 
@@ -38,7 +38,7 @@ Sự trừng phạt có thể là bị gạt ra bên lề, bị trả đũa ([Tr
   - trì hoãn
   - lãng phí
   - đẩy phí tổn sang bên khác một cách không công bằng
-  - [Chương 2 §4.1 Chấp nhận Rủi ro](core_02.000_values_principles.md#41-engaging-risk): đặt bên khác trước những rủi ro họ không chấp nhận, kể cả khi không có tổn hại nào xảy ra
+  - [Chương 2 §4.1 Ứng xử với Rủi ro](core_02.000_values_principles.md#41-engaging-risk): đặt bên khác trước những rủi ro họ không chấp nhận, kể cả khi không có tổn hại nào xảy ra
 
 Phần thưởng có thể là sự ghi nhận, thăng tiến, che chở, được tính công trong chỉ số thành tích, hoặc sự làm ngơ ([Chương 2 §3.2.7 Không Tưởng thưởng cho Hành vi Chống Hiến pháp](core_02.000_values_principles.md#327-anti-reward-for-anti-constitutional-conduct)).
 

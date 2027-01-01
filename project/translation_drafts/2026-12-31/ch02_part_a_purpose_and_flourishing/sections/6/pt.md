@@ -1,0 +1,90 @@
+<!-- locale: pt -->
+<!-- source-file-sha256: 674b3fe2b8b3b8bc097b073366f2dc399b44c27b56bba1fd74b4ed12dddffce8 -->
+<!-- canonical-section-sha256: da9f54402f459e7cd6f9bd2bdb34991fb265a82504293749a5a51686ebcbbad9 -->
+<!-- source-title: 6. Trust and Trustworthiness (Coordination Integrity) -->
+<!-- source-anchor: #6-trust-and-trustworthiness-coordination-integrity -->
+<!-- translation-status: AI-assisted, unreviewed -->
+<!-- translation-tool: Claude Sonnet, 2027-01-01; checked against the English by a separate Claude Sonnet pass -->
+
+### 6. Confiança e confiabilidade (integridade da coordenação)
+<details>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
+
+- Ler em conjunto com: [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad) — dever de **participação** (dependência justificada que torna possíveis a capacidade de agir efetiva e a contestabilidade); dever de **supervisão** (detecção contestável do risco sistêmico e da confiabilidade); dever de **prestação de contas** (responder por dependência enganosa); escalonamento por [interesse substancial](core_00.000_preamble.md#material-stake).
+- Ler em conjunto com: [Dois objetivos constitucionais](core_00.000_preamble.md#two-constitutional-aims) — objetivo do **Florescimento** (a **confiabilidade** é um elemento constitutivo nomeado no [Preâmbulo §1](core_00.000_preamble.md#flourishing)); objetivo da **Continuidade** (integridade duradoura da coordenação e estabilidade dos sistemas ao longo do tempo).
+- A montante: Princípios: [§2.1 Restrições inegociáveis de princípio: Segurança e Verdade](#21-non-negotiable-principle-constraints-safety-and-truth); [§3.2 Reconhecimento, reforço e aspiração](#32-recognition-reinforcement-and-aspiration); [Dois objetivos constitucionais](core_00.000_preamble.md#two-constitutional-aims).
+- A jusante:
+  - [§15 Administração responsável em profundidade](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth),
+  - [12.2.1 Preservação da integridade epistêmica](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity),
+  - [12.2.2 Alinhamento entre confiança e verdade](core_02.020_interaction_interpretation.md#1222-trust-truth-alignment),
+  - [13. Proibição da prevalência absoluta](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
+- Subseções: [§6.1 Correção e reparação](#61-correction-and-remedy).
+- A jusante: [§10 Projeto para resiliência e autorrecuperação](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) — o desenvolvimento, na Continuidade, da recuperação e da autorrecuperação de que a Confiança depende.
+- A jusante: Molda o alcance dos direitos quanto à capacidade de agir, à dependência segura, à transparência, ao status e à revisão contra a captura.
+  - Especialmente
+    - [Artigo III-F: Produtos seguros e informações de saúde](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information),
+    - [Artigo X: Autodeterminação, capacidade de agir e participação](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation),
+    - [Artigo XVII: Direito a sistemas seguros e dignos de confiança](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems),
+    - [Artigo XVIII: Auditoria, transparência e verificação independente](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
+    - [Artigo XXII: Integridade da esfera da informação](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity),
+    - [Artigo XXVIII: Status e condição de participação](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status),
+    - [Artigo XXXI: Interpretação constitucional, revisão e salvaguardas contra a captura](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards).
+  - Isso abrange também qualquer contexto do Capítulo 4 (*Direitos fundamentais*) em que estejam em jogo a dependência, a legitimidade ou a contestabilidade.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Definições (O · M · A · C)</span></strong></summary>
+
+- [Confiança](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [Confiabilidade](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [Verdade (restrição constitucional)](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Segurança (restrição constitucional)](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-c)
+- [Substancialidade](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [Degradação da confiança e dependência enganosa](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance) · [O](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-degradation-and-misleading-reliance-o) · [M](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-degradation-and-misleading-reliance-a) · [A](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-degradation-and-misleading-reliance-a) · [C](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-degradation-and-misleading-reliance-c)
+- [Prestação de contas](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Contra a captura](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [O](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [M](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-a) · [A](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-a) · [C](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-c)
+- [Contestabilidade](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Integridade epistêmica](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [Capacidade de agir efetiva](z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
+- [Supervisão](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [Participação](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional) · [O](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional) · [M](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional-m) · [A](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional-a) · [C](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional-c)
+- [Risco](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-c)
+- [Autorrecuperação](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s68-self-healing) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s68-self-healing) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#self-healing-constitutional-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#self-healing-constitutional-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#self-healing-constitutional-c)
+- [Administração responsável](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship) · [O](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship) · [M](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-a) · [A](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-a) · [C](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-c)
+- [Certificação de Alinhamento de Sistema](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [O](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [M](z_subcore_definitions/subcore_03.continuity_system_certification.md#system-alignment-certification-constitutional-a) · [A](z_subcore_definitions/subcore_03.continuity_system_certification.md#system-alignment-certification-constitutional-a) · [C](z_subcore_definitions/subcore_03.continuity_system_certification.md#system-alignment-certification-constitutional-c)
+- [Transparência](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+
+</details>
+
+<br>
+
+*Em termos simples: os sistemas compartilhados pedem que os seres sencientes dependam deles — para segurança, informação, acesso e coordenação. Sob esta Constituição, Confiança significa que essa dependência deve ser conquistada pela forma como os sistemas realmente se comportam, e não fabricada por meio de discurso enviesado, sigilo ou transferência oculta de riscos.*
+
+Os seres sencientes precisam de sistemas dos quais possam de fato depender:
+
+- A [**Confiança**](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) é o princípio constitucional que torna legítima a dependência: os sistemas devem conquistá-la por meio de conduta honesta e funcionamento consistente demonstrado ao longo do tempo, e não induzi-la por engano ou ocultação.
+- A [**Confiabilidade**](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) é o histórico que conquista a confiança.
+
+A confiabilidade é um elemento constitutivo nomeado do [**Florescimento**](#flourishing), e a Confiança que ela conquista é essencial à [**Continuidade**](#continuity) — uma coordenação duradoura exige sistemas com os quais os seres sencientes possam contar.
+
+A Confiança liga as restrições de princípio à vida compartilhada do dia a dia:
+- A [**Verdade**](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) proíbe o engano.
+- A [**Segurança**](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) limita até onde a dependência pode ir quando há risco real.
+- A [**Substancialidade**](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) determina quanto deve ser demonstrado e explicado — quanto mais estiver em jogo para os seres sencientes que dependem de um sistema, mais esse sistema deve divulgar e justificar.
+- A [**Degradação da confiança e dependência enganosa**](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance) nomeia o modo de falha — quando os sistemas criam, preservam ou pontuam a dependência de formas constitucionalmente enganosas.
+
+A Confiança falha quando:
+
+- a dependência é construída ou mantida por meio de supressão, engano, deslocamento oculto de riscos ou táticas semelhantes — incluindo tudo o que comprometa de modo substancial a capacidade dos seres sencientes de detectar e contestar o risco sistêmico; ou
+- a dependência é endossada ou mantida enquanto problemas documentados ameaçam de modo substancial o alinhamento de um sistema com esta Constituição ou causam desalinhamento em relação a ela.
+
+O processo de [Subcapítulo 8-B — **Certificação de Alinhamento de Sistema**](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), nos termos do [Subcapítulo 8-B Certificação de Alinhamento de Sistema: avaliação](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), é onde os sistemas demonstram que suas alegações de confiança se sustentam: a certificação deve verificar se o comportamento real de um sistema corresponde ao que ele declara, em um Registro de Certificação de Sistema contestável — e não apenas com base na afirmação do operador.
+
+A Confiança depende também do que acontece quando um sistema falha. Um sistema confiável corrige o que faz de errado: o [§6.1 Correção e reparação](#61-correction-and-remedy) torna a correção parte da Confiança, e não um remendo posterior.
+
+A certificação e os direitos dos seres sencientes são duas salvaguardas que atuam juntas:
+
+- A certificação torna um sistema digno de confiança.
+- Os direitos dos seres sencientes de [contestá-lo](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline), [buscar compensação](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) e [submetê-lo a auditoria](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) o mantêm honesto.
+
+Nenhuma substitui a outra — o [Artigo XVII](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Direito a sistemas seguros e dignos de confiança*) enuncia como as duas se combinam.

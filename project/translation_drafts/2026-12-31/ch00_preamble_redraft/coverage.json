@@ -257,13 +257,13 @@
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/reward/vi.md",
-          "draft_sha256": "57375191d263cbfa4171d7da3283302fcc3bcc493f9fbff684708660b3f09565",
+          "draft_sha256": "948ab80a98cfc3a4213d2d871c783c63f65ff9784b7defedc04b2c36ff077e29",
           "tool": "Claude Sonnet"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/reward/zh.md",
-          "draft_sha256": "ea67bb5bcff18b329dab933b5c9497ef81fc7cbcce5928414c8fa37bb445914f",
+          "draft_sha256": "73a2004565454b8d76bc60ae5b9b8f2f2316d9d578eab6fca5ff1599701f8d19",
           "tool": "Claude Sonnet"
         }
       }

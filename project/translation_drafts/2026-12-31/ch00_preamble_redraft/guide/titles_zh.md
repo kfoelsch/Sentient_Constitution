@@ -14,7 +14,7 @@ Dispute sequencing | 争议处理次序
 Due Process | 正当程序
 Ecological footprint and environmental preconditions | 生态足迹与环境前提条件
 Effect of the Categories | 类别的效力
-Engaging Risk | 承担风险
+Engaging Risk | 应对风险
 Fairness, access, and agency | 公平、获取与能动性
 Forum Families, Escalation, and Timeliness | 评议所体系、升级与及时性
 Governance Layers | 治理层级

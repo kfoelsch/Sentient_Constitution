@@ -1,0 +1,69 @@
+<!-- locale: fr -->
+<!-- source-file-sha256: 674b3fe2b8b3b8bc097b073366f2dc399b44c27b56bba1fd74b4ed12dddffce8 -->
+<!-- canonical-section-sha256: e90f9fe78928e7d430b3bd9088e9668e2cc02d6d5b88dfdd40be6af9ddf657cf -->
+<!-- source-title: 5. Truth (Epistemic Integrity Constraint) -->
+<!-- source-anchor: #5-truth-epistemic-integrity-constraint -->
+<!-- translation-status: AI-assisted, unreviewed -->
+<!-- translation-tool: Claude Sonnet, 2027-01-01; checked against the English by a separate Claude Sonnet pass -->
+
+### 5. Vérité (contrainte d’intégrité épistémique)
+<details>
+<summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
+
+- À lire avec : [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) — devoirs de **supervision** et de **reddition de comptes** ; modulation selon l’[intérêt substantiel](core_00.000_preamble.md#material-stake).
+- À lire avec : [Deux objectifs constitutionnels](core_00.000_preamble.md#two-constitutional-aims) — objectif d’**épanouissement** (la **vérité** en est une composante) ; objectif de **continuité** (administration responsable honnête de conditions épistémiques et institutionnelles durables).
+- En amont : Principes : [3. Objectif fondamental : le bien-être](#3-foundational-objective-wellbeing-flourishing-aim) ; [Deux objectifs constitutionnels](core_00.000_preamble.md#two-constitutional-aims).
+- En aval :
+  - [5.1 Recherche et aide à la décision éclairées par la science](#51-science-informed-inquiry-and-decision-support),
+  - [6. Confiance](#6-trust-and-trustworthiness-coordination-integrity),
+  - [12. Processus de règlement des conflits constitutionnels](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process),
+  - [12.2.1 Préservation de l’intégrité épistémique](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity),
+  - [12.2.2 Alignement entre confiance et vérité](core_02.020_interaction_interpretation.md#1222-trust-truth-alignment),
+  - [13. Interdiction de toute prévalence absolue](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
+- En aval : Fonde l’étendue des droits en matière de preuves véridiques, d’auditabilité, d’intégrité scientifique, d’examen rétrospectif et de divulgation contestable.
+  - En particulier
+    - [Article III-F : Produits sûrs et informations de santé](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information),
+    - [Article XVII : Droit à des systèmes fiables et dignes de confiance](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems),
+    - [Article XVIII : Audit, transparence et vérification indépendante](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
+    - [Article XXII : Intégrité de la sphère informationnelle](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity),
+    - [Article XXII-D : Intégrité de la publication, de l’évaluation et de la réplication scientifiques](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity),
+    - [Article XXX-A : Examen rétrospectif et divulgation](core_04.050_rights_part_f.md#article-xxx-a-retrospective-review-and-disclosure),
+    - [Article XXXI : Interprétation constitutionnelle, réexamen et garanties contre la mainmise](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards).
+  - Cela couvre également tout Socle des droits du Chapitre 4 dans lequel la véracité, la preuve, la divulgation ou la contestabilité sont en jeu.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Définitions (O · M · A · C)</span></strong></summary>
+
+- [Intégrité épistémique](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [Vérité (contrainte constitutionnelle)](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Caractère substantiel](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [Dépendance](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [Prévisibilité](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo22-foreseeability) · [O](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo22-foreseeability) · [M](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-diligence-a) · [A](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-diligence-a) · [C](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-diligence-c)
+- [Reddition de comptes](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Prévention de la mainmise](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [O](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [M](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-a) · [A](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-a) · [C](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-c)
+- [Auditabilité](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Conflit constitutionnel](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i2-constitutional-collision) · [O](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i2-constitutional-collision) · [M](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#constitutional-collision-a) · [A](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#constitutional-collision-a) · [C](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#constitutional-collision-c)
+- [Contrainte constitutionnelle](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [O](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [M](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#constitutional-constraint-a) · [A](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#constitutional-constraint-a) · [C](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#constitutional-constraint-c)
+- [Contestabilité](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Supervision](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [Administration responsable](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship) · [O](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship) · [M](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-a) · [A](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-a) · [C](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-c)
+- [Transparence](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Confiance](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [Bien-être](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-c)
+
+</details>
+
+<br>
+
+*En termes simples : les systèmes ne peuvent ni tromper, ni déformer, ni supprimer, ni structurer ce qu’ils produisent de manière à induire en erreur — et les décisions à fort impact doivent reposer sur des preuves honnêtes, des méthodes énoncées, une incertitude reconnue et une réelle ouverture aux constats contraires.*
+
+La vérité n’est pas négociable : soyez honnête dans votre façon de travailler et dans ce que vous dites aux autres. Elle est une composante essentielle de l’[**épanouissement**](#flourishing). Elle est aussi nécessaire à la [**continuité**](#continuity), car tout ce qui est construit pour durer dépend de preuves honnêtes et d’une image exacte de ce qui se passe réellement. Les définitions détaillées, les critères d’évaluation et les tests de conformité figurent au [**Chapitre 3 (*Définitions fondamentales*), y compris son sous-chapitre**](subcore_03.010_definition_structure.md), en particulier :
+
+- [Intégrité épistémique](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)
+- [Vérité (contrainte constitutionnelle)](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)
+- [Caractère substantiel](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality)
+- [Dépendance](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency)
+- [Prévisibilité](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable)
+
+Les systèmes ne peuvent pas saper la capacité des êtres sentients à comprendre ce qui se passe, à prendre des décisions éclairées ou à vérifier ce qu’on leur dit. Cela comprend le fait de mentir, de déformer, de cacher des informations, de ne rapporter que les résultats favorables en omettant les résultats défavorables, ou de présenter les choses d’une manière conçue pour induire en erreur.

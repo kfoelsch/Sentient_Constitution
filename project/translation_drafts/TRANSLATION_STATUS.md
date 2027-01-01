@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 99 · Complete 3 · Partial 60 · Recheck 15 · No tracked draft 21
-- Current complete draft units: 9709/53713 (18.1%; heading × language); partial 228, stale 13794, invalid 0, missing 29982, other/duplicate 0
+- Source files: 99 · Complete 4 · Partial 60 · Recheck 15 · No tracked draft 20
+- Current complete draft units: 10507/53713 (19.6%; heading × language); partial 228, stale 13813, invalid 0, missing 29165, other/duplicate 0
 - Files with source or draft reconciliation flags: 68
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -22,7 +22,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 00 · Preamble / Foundational Requirements | 1 | 1 | 0 | 0 | 0 | 228/228 | 0 |
 | 01 · Chapter One: Constitutional Map | 1 | 1 | 0 | 0 | 0 | 399/399 | 0 |
-| 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 2 | 0 | 6 | 133/4674 | 2 |
+| 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 1 | 2 | 0 | 5 | 950/4674 | 2 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 2 | 0 | 2 | 190/1520 | 0 |
 | 04 · Chapter Four: Foundational Rights | 16 | 0 | 12 | 2 | 2 | 1577/9709 | 10 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 1 | 0 | 0 | 0 | 1292/1292 | 0 |
@@ -32,7 +32,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 4 | 1 | 2 | 209/2774 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 646/3933 | 7 |
 | 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 1 | 1 | 0 | 57/893 | 2 |
-| 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 0 | 1 | 3 | 0 | 703/2508 | 4 |
+| 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 0 | 1 | 3 | 0 | 684/2508 | 4 |
 | 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 1 | 1 | 0 | 266/798 | 2 |
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 418/1805 | 2 |
 | 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 2 | 1 | 0 | 418/1159 | 3 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 511 | 12 | 726 | 1578 | 0 |
-| Bengali (bn) | 511 | 12 | 726 | 1578 | 0 |
-| Spanish (es) | 511 | 12 | 726 | 1578 | 0 |
-| Persian (fa) | 511 | 12 | 726 | 1578 | 0 |
-| French (fr) | 511 | 12 | 726 | 1578 | 0 |
-| Hindi (hi) | 511 | 12 | 726 | 1578 | 0 |
-| Indonesian (id) | 511 | 12 | 726 | 1578 | 0 |
-| Japanese (ja) | 511 | 12 | 726 | 1578 | 0 |
-| Korean (ko) | 511 | 12 | 726 | 1578 | 0 |
-| Marathi (mr) | 511 | 12 | 726 | 1578 | 0 |
-| Portuguese (pt) | 511 | 12 | 726 | 1578 | 0 |
-| Russian (ru) | 511 | 12 | 726 | 1578 | 0 |
-| Tamil (ta) | 511 | 12 | 726 | 1578 | 0 |
-| Telugu (te) | 511 | 12 | 726 | 1578 | 0 |
-| Thai (th) | 511 | 12 | 726 | 1578 | 0 |
-| Turkish (tr) | 511 | 12 | 726 | 1578 | 0 |
-| Urdu (ur) | 511 | 12 | 726 | 1578 | 0 |
-| Vietnamese (vi) | 511 | 12 | 726 | 1578 | 0 |
-| Chinese (zh) | 511 | 12 | 726 | 1578 | 0 |
+| Arabic (ar) | 553 | 12 | 727 | 1535 | 0 |
+| Bengali (bn) | 553 | 12 | 727 | 1535 | 0 |
+| Spanish (es) | 553 | 12 | 727 | 1535 | 0 |
+| Persian (fa) | 553 | 12 | 727 | 1535 | 0 |
+| French (fr) | 553 | 12 | 727 | 1535 | 0 |
+| Hindi (hi) | 553 | 12 | 727 | 1535 | 0 |
+| Indonesian (id) | 553 | 12 | 727 | 1535 | 0 |
+| Japanese (ja) | 553 | 12 | 727 | 1535 | 0 |
+| Korean (ko) | 553 | 12 | 727 | 1535 | 0 |
+| Marathi (mr) | 553 | 12 | 727 | 1535 | 0 |
+| Portuguese (pt) | 553 | 12 | 727 | 1535 | 0 |
+| Russian (ru) | 553 | 12 | 727 | 1535 | 0 |
+| Tamil (ta) | 553 | 12 | 727 | 1535 | 0 |
+| Telugu (te) | 553 | 12 | 727 | 1535 | 0 |
+| Thai (th) | 553 | 12 | 727 | 1535 | 0 |
+| Turkish (tr) | 553 | 12 | 727 | 1535 | 0 |
+| Urdu (ur) | 553 | 12 | 727 | 1535 | 0 |
+| Vietnamese (vi) | 553 | 12 | 727 | 1535 | 0 |
+| Chinese (zh) | 553 | 12 | 727 | 1535 | 0 |
 
 ## Published translations and review
 
@@ -101,7 +101,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER 02, PART A: PURPOSE AND THE FLOURISHING AIM](../../core_02.000_values_principles.md) | untracked | 0/817 | — |
+| [CHAPTER 02, PART A: PURPOSE AND THE FLOURISHING AIM](../../core_02.000_values_principles.md) | complete | 817/817 | [coverage](2026-12-31/ch02_part_a_purpose_and_flourishing/coverage.json) |
 | [CHAPTER 02, PART B: THE CONTINUITY AIM](../../core_02.010_values_principles_continuity_aim.md) | untracked | 0/437 | — |
 | [CHAPTER 02, PART C: COLLISION RESOLUTION AND THE OVERRIDE LIMIT](../../core_02.020_interaction_interpretation.md) | untracked | 0/342 | — |
 | [CHAPTER 02, PART D: CONSTITUTIONAL INTERPRETATION](../../core_02.030_constitutional_interpretation.md) | untracked | 0/228 | — |
@@ -228,7 +228,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](../../core_12.000_violation_consequences.md) | partial · pin changed | 703/1026 | [coverage](2026-12-25/ch12_violation_consequences/coverage.json) |
+| [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](../../core_12.000_violation_consequences.md) | partial · pin changed | 684/1026 | [coverage](2026-12-25/ch12_violation_consequences/coverage.json) |
 | [SUBCORE 12-A: SPECIAL LOCKS IN DETAIL](../../subcore_12.010_special_locks.md) | recheck · pin changed | 0/893 | [coverage](2026-12-25/ch12a_special_locks/coverage.json) |
 | [SUBCORE 12-B: PROTECTIVE CONTAINMENT, ADJUDICATION SANDBOXES, AND LONG-TERM STASIS](../../subcore_12.020_protective_containment_and_stasis.md) | recheck · pin changed | 0/152 | [coverage](2026-12-25/ch12b_protective_containment_and_stasis/coverage.json) |
 | [SUBCORE 12-C: CONSEQUENCE ORDERS AND DISSOLUTION](../../subcore_12.030_consequence_orders_dissolution.md) | recheck · pin changed | 0/437 | [coverage](2026-12-25/ch12c_consequence_orders_dissolution/coverage.json) |

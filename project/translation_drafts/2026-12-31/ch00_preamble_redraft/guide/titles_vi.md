@@ -14,7 +14,7 @@ Dispute sequencing | Trình tự giải quyết tranh chấp
 Due Process | Thủ tục Công bằng
 Ecological footprint and environmental preconditions | Dấu chân sinh thái và các điều kiện môi trường tiên quyết
 Effect of the Categories | Hiệu lực của các Hạng mục
-Engaging Risk | Chấp nhận Rủi ro
+Engaging Risk | Ứng xử với Rủi ro
 Fairness, access, and agency | Công bằng, khả năng tiếp cận và quyền tự chủ hành động
 Forum Families, Escalation, and Timeliness | Các Hệ Diễn đàn, Chuyển cấp và Kịp thời
 Governance Layers | Các Tầng Quản trị

@@ -1,0 +1,76 @@
+<!-- locale: ru -->
+<!-- source-file-sha256: 674b3fe2b8b3b8bc097b073366f2dc399b44c27b56bba1fd74b4ed12dddffce8 -->
+<!-- canonical-section-sha256: 6c6ec4286c5141a2b083a17b1108cda4fcebf101389688de0b8d5d9d1ae77d9d -->
+<!-- source-title: 4. Safety (Harm Constraint) -->
+<!-- source-anchor: #4-safety-harm-constraint -->
+<!-- translation-status: AI-assisted, unreviewed -->
+<!-- translation-tool: Claude Sonnet, 2027-01-01; checked against the English by a separate Claude Sonnet pass -->
+
+### 4. Безопасность (ограничение вреда)
+<details>
+<summary><strong><span style="color: #2563eb;">Трассировка</span></strong></summary>
+
+- Читать вместе с: [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad) — составляющие **«надзор»** и **«подотчетность»**; соразмерность [существенному интересу](core_00.000_preamble.md#material-stake).
+- Читать вместе с: [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims) — цель **процветания** (**безопасность** как ее составной элемент); цель **непрерывности** (предотвращение необратимого вреда и долгосрочное ответственное управление рисками).
+- Вышестоящие: Принципы: [3. Основополагающая задача: благополучие](#3-foundational-objective-wellbeing-flourishing-aim); [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims).
+- Нижестоящие:
+  - [4.1 Обращение с риском](#41-engaging-risk),
+  - [5.1 Научно обоснованное исследование и поддержка решений](#51-science-informed-inquiry-and-decision-support),
+  - [6. Доверие](#6-trust-and-trustworthiness-coordination-integrity),
+  - [§7 Свобода](#7-freedom-bounded-agency),
+  - [12. Процесс разрешения конституционных коллизий](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process),
+  - [12.2.1 Сохранение эпистемической добросовестности](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity).
+- Нижестоящие: Определяет содержание прав, касающихся надежных систем, целостности инфосферы, аудита и пересмотра, контроля жизненного цикла, границ экспериментирования, понятности, адаптивного реагирования и действий в чрезвычайных ситуациях.
+  - Особенно
+    - [Статья III-F: Безопасные продукты и информация о здоровье](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information),
+    - [Статья XVII: Право на надежные и заслуживающие доверия системы](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems),
+    - [Статья XVIII: Аудит, прозрачность и независимая проверка](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
+    - [Статья XIX: Жизненный цикл систем, среды и обратимость](core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility),
+    - [Статья XX: Понятность и ответственное управление сложностью](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship),
+    - [Статья XXI: Анализ коренных причин и адаптивное реагирование](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response),
+    - [Статья XXII: Целостность инфосферы](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity),
+    - [Статья XXIII: Инновации, экспериментирование и свобода творчества](core_04.030_rights_part_d.md#article-xxiii-innovation-experimentation-and-creative-freedom),
+    - [Статья XXIX: Правосудие после подтвержденного нарушения](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation),
+    - [Статья XXXI: Конституционное толкование, пересмотр и гарантии защиты от захвата](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards).
+  - Это охватывает также все гарантии минимального уровня прав Главы 4, осуществление или ограничение которых зависит от риска, доказательств, раскрытия информации или целостности системы.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Определения (O · M · A · C)</span></strong></summary>
+
+- [Безопасность (конституционное ограничение)](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-c)
+- [Вред](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [O](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [M](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [A](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [C](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#harm-c)
+- [Необратимый вред](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) · [O](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) · [M](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#irreversible-harm-a) · [A](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#irreversible-harm-a) · [C](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#irreversible-harm-c)
+- [Риск](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-c)
+- [Существенность](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [Зависимость](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [Предвидимость](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo22-foreseeability) · [O](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo22-foreseeability) · [M](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-diligence-a) · [A](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-diligence-a) · [C](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-diligence-c)
+- [Подотчетность](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Защита от захвата](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [O](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [M](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-a) · [A](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-a) · [C](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-c)
+- [Каскадный сбой](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-c)
+- [Конституционная коллизия](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i2-constitutional-collision) · [O](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i2-constitutional-collision) · [M](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#constitutional-collision-a) · [A](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#constitutional-collision-a) · [C](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#constitutional-collision-c)
+- [Эпистемическая добросовестность](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [Управление](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-c)
+- [Надзор](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [Обратимость](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Ответственное управление](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship) · [O](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship) · [M](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-a) · [A](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-a) · [C](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-c)
+- [Прозрачность](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Доверие](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [Благополучие](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-c)
+
+</details>
+
+<br>
+
+*Простыми словами: системы нельзя создавать или эксплуатировать так, чтобы это предвидимым образом повышало риск неудержимого вреда, каскадного сбоя или необратимого ущерба чувствующим существам и системам, от которых они зависят.*
+
+Безопасность — не подлежащее торгу принципиальное ограничение на проектирование, работу и управление системами, названный составной элемент [**процветания**](#flourishing) и минимальная гарантия для [**непрерывности**](#continuity) всюду, где общие системы создают предвидимый риск вреда. Подробные определения, критерии оценки и проверки соответствия содержатся в [**Главе 3, включая ее подглавы**](subcore_03.010_definition_structure.md), особенно:
+
+- [Вред](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm)
+- [Необратимый вред](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)
+- [Риск](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk)
+- [Существенность](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality)
+- [Зависимость](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency)
+- [Предвидимость](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable)
+
+Системы не вправе действовать — или бездействовать — так, чтобы это предвидимым образом повышало риск неудержимого вреда, вероятность каскадного сбоя или подверженность необратимому вреду вопреки настоящей Конституции.

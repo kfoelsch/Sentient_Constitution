@@ -1,0 +1,76 @@
+<!-- locale: vi -->
+<!-- source-file-sha256: 674b3fe2b8b3b8bc097b073366f2dc399b44c27b56bba1fd74b4ed12dddffce8 -->
+<!-- canonical-section-sha256: 6c6ec4286c5141a2b083a17b1108cda4fcebf101389688de0b8d5d9d1ae77d9d -->
+<!-- source-title: 4. Safety (Harm Constraint) -->
+<!-- source-anchor: #4-safety-harm-constraint -->
+<!-- translation-status: AI-assisted, unreviewed -->
+<!-- translation-tool: Claude Sonnet, 2027-01-01; checked against the English by a separate Claude Sonnet pass -->
+
+### 4. An toàn (Ràng buộc về Tổn hại)
+<details>
+<summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
+
+- Đọc cùng: [Bộ Tứ Hiến pháp](core_00.000_preamble.md#constitutional-tetrad) — các trụ cột **giám sát** và **trách nhiệm giải trình**; điều chỉnh theo [lợi ích trọng yếu](core_00.000_preamble.md#material-stake).
+- Đọc cùng: [Hai Mục tiêu Hiến pháp](core_00.000_preamble.md#two-constitutional-aims) — mục tiêu **Hưng thịnh** (**An toàn** là một thành tố); mục tiêu **Liên tục** (phòng ngừa tổn hại không thể đảo ngược và quản trị có trách nhiệm đối với rủi ro trong dài hạn).
+- Thượng nguồn: Nguyên tắc: [3. Mục tiêu Nền tảng: An sinh](#3-foundational-objective-wellbeing-flourishing-aim); [Hai Mục tiêu Hiến pháp](core_00.000_preamble.md#two-constitutional-aims).
+- Hạ nguồn:
+  - [4.1 Ứng xử với Rủi ro](#41-engaging-risk),
+  - [5.1 Tìm hiểu dựa trên Khoa học và Hỗ trợ Quyết định](#51-science-informed-inquiry-and-decision-support),
+  - [6. Tín nhiệm](#6-trust-and-trustworthiness-coordination-integrity),
+  - [§7 Tự do](#7-freedom-bounded-agency),
+  - [12. Quy trình Giải quyết Xung đột Hiến pháp](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process),
+  - [12.2.1 Bảo tồn Tính Toàn vẹn Nhận thức](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity).
+- Hạ nguồn: Định hình bề mặt quyền đối với các hệ thống ổn định, tính toàn vẹn của không gian thông tin, kiểm toán và rà soát, kiểm soát vòng đời, ranh giới thử nghiệm, khả năng hiểu được, ứng phó thích ứng và xử lý khẩn cấp.
+  - Đặc biệt
+    - [Điều III-F: Sản phẩm An toàn và Thông tin Sức khỏe](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information),
+    - [Điều XVII: Quyền có Các Hệ thống Ổn định và Đáng tin cậy](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems),
+    - [Điều XVIII: Kiểm toán, Minh bạch và Xác minh Độc lập](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification),
+    - [Điều XIX: Vòng đời Hệ thống, Môi trường và Khả năng Đảo ngược](core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility),
+    - [Điều XX: Khả năng Hiểu được và Quản trị có Trách nhiệm đối với Độ phức tạp](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship),
+    - [Điều XXI: Phân tích Nguyên nhân Gốc rễ và Ứng phó Thích ứng](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response),
+    - [Điều XXII: Tính Toàn vẹn của Không gian Thông tin](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity),
+    - [Điều XXIII: Đổi mới, Thử nghiệm và Tự do Sáng tạo](core_04.030_rights_part_d.md#article-xxiii-innovation-experimentation-and-creative-freedom),
+    - [Điều XXIX: Công lý sau Vi phạm đã Xác minh](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation),
+    - [Điều XXXI: Giải thích Hiến pháp, Rà soát và Biện pháp Bảo vệ Chống Thâu tóm](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards).
+  - Điều này cũng bao gồm mọi Sàn Quyền của Chương 4 mà việc thực hiện hoặc hạn chế chúng phụ thuộc vào rủi ro, bằng chứng, việc công khai hoặc tính toàn vẹn của hệ thống.
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Định nghĩa (O · M · A · C)</span></strong></summary>
+
+- [An toàn (Ràng buộc Hiến pháp)](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-c)
+- [Tổn hại](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [O](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [M](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [A](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [C](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#harm-c)
+- [Tổn hại Không thể Đảo ngược](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) · [O](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) · [M](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#irreversible-harm-a) · [A](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#irreversible-harm-a) · [C](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#irreversible-harm-c)
+- [Rủi ro](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-c)
+- [Tính Trọng yếu](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [Sự Phụ thuộc](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [Khả năng Thấy trước](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo22-foreseeability) · [O](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo22-foreseeability) · [M](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-diligence-a) · [A](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-diligence-a) · [C](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-diligence-c)
+- [Trách nhiệm giải trình](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Chống Thâu tóm](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [O](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [M](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-a) · [A](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-a) · [C](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#anti-capture-c)
+- [Sự cố Dây chuyền](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-c)
+- [Xung đột Hiến pháp](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i2-constitutional-collision) · [O](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i2-constitutional-collision) · [M](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#constitutional-collision-a) · [A](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#constitutional-collision-a) · [C](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#constitutional-collision-c)
+- [Tính Toàn vẹn Nhận thức](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [Quản trị](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-c)
+- [Giám sát](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [Khả năng Đảo ngược](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
+- [Quản trị có Trách nhiệm](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship) · [O](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship) · [M](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-a) · [A](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-a) · [C](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-c)
+- [Minh bạch](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Tín nhiệm](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [An sinh](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-c)
+
+</details>
+
+<br>
+
+*Nói đơn giản: không được xây dựng hoặc vận hành hệ thống theo những cách làm tăng, theo mức có thể thấy trước, rủi ro gây tổn hại không được ngăn chặn, sự cố dây chuyền hoặc thiệt hại không thể đảo ngược đối với các thực thể có tri giác và các hệ thống mà họ phụ thuộc vào.*
+
+An toàn là một ràng buộc nguyên tắc không thể thương lượng đối với việc thiết kế, vận hành và quản trị hệ thống — một thành tố được nêu tên của [**Hưng thịnh**](#flourishing) và là mức sàn cho [**Liên tục**](#continuity) ở mọi nơi các hệ thống chung tạo ra rủi ro gây tổn hại có thể thấy trước. Các định nghĩa chi tiết, tiêu chí đánh giá và phép thử tuân thủ nằm trong [**Chương 3, bao gồm tiểu chương của chương này**](subcore_03.010_definition_structure.md), đặc biệt là:
+
+- [Tổn hại](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm)
+- [Tổn hại Không thể Đảo ngược](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)
+- [Rủi ro](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk)
+- [Tính Trọng yếu](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality)
+- [Sự Phụ thuộc](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency)
+- [Khả năng Thấy trước](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable)
+
+Các hệ thống không được hành động — hoặc không hành động — theo những cách làm tăng, theo mức có thể thấy trước, rủi ro gây tổn hại không được ngăn chặn, khả năng xảy ra sự cố dây chuyền hoặc mức độ phơi nhiễm trước tổn hại không thể đảo ngược, trái với Hiến pháp này.

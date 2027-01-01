@@ -24,7 +24,7 @@
 - 善意举报问题（[受保护的举报（吹哨）](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)）
 - 善意地对决定提出异议
 - [第2章 §16.5 抵制义务](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)：拒绝参与不当行为
-- [第2章 §4.1 承担风险](core_02.000_values_principles.md#41-engaging-risk)：揭示或降低他人面临的风险
+- [第2章 §4.1 应对风险](core_02.000_values_principles.md#41-engaging-risk)：揭示或降低他人面临的风险
 
 这种惩罚可以是边缘化、报复（[针对受保护举报的报复与渠道干扰](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference)），或者被长期消磨直至放弃。这里所说的奖励，是指对真正的尽责管理给予相称的认可、保护和机构记功（[第2章 §3.2.1 认可与强化](core_02.000_values_principles.md#321-recognition-and-reinforcement)），而不是不论是非曲直、凡提出异议就给予回报。
 
@@ -38,7 +38,7 @@
   - 拖延
   - 浪费
   - 不公平的代价转嫁
-  - [第2章 §4.1 承担风险](core_02.000_values_principles.md#41-engaging-risk)：使他人面临其未曾接受的风险，即使并未造成危害
+  - [第2章 §4.1 应对风险](core_02.000_values_principles.md#41-engaging-risk)：使他人面临其未曾接受的风险，即使并未造成危害
 
 这种奖励可以是认可、晋升、保护、在绩效数字上记功，或者视而不见（[第2章 §3.2.7 不得奖励违宪行为](core_02.000_values_principles.md#327-anti-reward-for-anti-constitutional-conduct)）。
 

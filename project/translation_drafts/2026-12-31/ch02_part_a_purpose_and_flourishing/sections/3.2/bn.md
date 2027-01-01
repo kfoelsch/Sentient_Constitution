@@ -1,0 +1,75 @@
+<!-- locale: bn -->
+<!-- source-file-sha256: 674b3fe2b8b3b8bc097b073366f2dc399b44c27b56bba1fd74b4ed12dddffce8 -->
+<!-- canonical-section-sha256: edb09ee57e68e5f80cdfa1ff63d72c9a56d0d8f908580717c4f4fb2b2b35ffb2 -->
+<!-- source-title: 3.2 Recognition, Reinforcement, and Aspiration -->
+<!-- source-anchor: #32-recognition-reinforcement-and-aspiration -->
+<!-- translation-status: AI-assisted, unreviewed -->
+<!-- translation-tool: Claude Sonnet, 2027-01-01; checked against the English by a separate Claude Sonnet pass -->
+
+#### 3.2 স্বীকৃতি, উৎসাহদান ও আকাঙ্ক্ষা
+<details>
+<summary><strong><span style="color: #2563eb;">সূত্রসন্ধান</span></strong></summary>
+
+- সঙ্গে পড়ুন: [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad) — **অংশগ্রহণ** স্তম্ভ, যেখানে স্বীকৃতি, প্রশংসা বা আকাঙ্ক্ষার পথ মতপ্রকাশ, অবস্থান বা বাস্তব প্রভাবসম্পন্ন ভূমিকায় প্রবেশাধিকারকে গুরুত্বপূর্ণভাবে প্রভাবিত করে; **জবাবদিহি** স্তম্ভ (বিশ্বাসঘাতকতা, গোপন করা ও জবাবদিহি এড়ানোর জন্য পুরস্কার-নিষেধ); **তদারকি** স্তম্ভ (অনুসরণযোগ্য, বিভ্রান্তিহীন প্রশংসা)।
+- ভিত্তি: নীতি: [§3 ভিত্তিগত উদ্দেশ্য: কল্যাণ](#3-foundational-objective-wellbeing-flourishing-aim) — [অংশগ্রহণের](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional) ভিত্তি হিসেবে কল্যাণ-সহ; [§3.1 ন্যায্যতা](#31-fairness)।
+- নির্ভরশীল অংশ:
+  - [6. আস্থা](#6-trust-and-trustworthiness-coordination-integrity);
+  - [§15 গভীরতায় দায়িত্বশীল ব্যবস্থাপনা](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth);
+  - [§17 দায়িত্বশীল ব্যবস্থাপনার শৃঙ্খলার অধীনে শাসন](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
+  - [§7 স্বাধীনতা](#7-freedom-bounded-agency)।
+- সঙ্গে পড়ুন: [উপ-অধ্যায় 10-D §§5.1–5.2 — প্রমিতকৃত বর্ণনাকারী তালিকা](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles), যেখানে **ক্ষেত্র-সামঞ্জস্যপূর্ণ** স্বীকৃতি বা তুলনামূলক **অবদান অক্ষ / লঙ্ঘন অক্ষ** বর্ণনাকারী বিবরণ গুরুত্বপূর্ণ।
+- সঙ্গে পড়ুন: [উপ-অধ্যায় 10-D §5.1 — অবদান-পক্ষের বর্ণনাকারী](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles), যেখানে অবদানের প্রকৃতি ও স্বীকৃতির বিবরণ গুরুত্বপূর্ণ; প্রশ্ন 3-এ সেগুলোর সমন্বয়ের জন্য [উপ-অধ্যায় 10-F §5](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization)।
+- সঙ্গে পড়ুন: [অনুচ্ছেদ X: আত্মনিয়ন্ত্রণ, কর্তৃক্ষমতা ও অংশগ্রহণ](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation), যেখানে স্বীকৃতির ধরন, দৃশ্যমানতা বা তা থেকে সরে থাকার পছন্দ গুরুত্বপূর্ণ।
+- উপধারা (পাঠের ক্রমে):
+  - [§3.2.1](#321-recognition-and-reinforcement) ·
+  - [§3.2.2](#322-celebration-of-success) ·
+  - [§3.2.3](#323-aspiration) ·
+  - [§3.2.4](#324-preference-aligned-recognition) ·
+  - [§3.2.5](#325-aligned-recognition-pathways) ·
+  - [§3.2.6](#326-no-reward-for-violations) ·
+  - [§3.2.7](#327-anti-reward-for-anti-constitutional-conduct)।
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">সংজ্ঞাসমূহ (O · M · A · C)</span></strong></summary>
+
+- [কল্যাণ](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-c)
+- [অংশগ্রহণ](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional) · [O](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional) · [M](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional-m) · [A](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional-a) · [C](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional-c)
+- [মর্যাদা ও সমান নৈতিক অবস্থান](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [O](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [M](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
+- [সারগত ন্যায্যতা](z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) · [O](z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) · [M](z_subcore_definitions/subcore_03.participation_community_and_fairness.md#substantive-fairness-constitutional-a) · [A](z_subcore_definitions/subcore_03.participation_community_and_fairness.md#substantive-fairness-constitutional-a) · [C](z_subcore_definitions/subcore_03.participation_community_and_fairness.md#substantive-fairness-constitutional-c)
+- [গুরুত্ব](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [প্রক্সি-বিচ্যুতি](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence) · [O](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence) · [M](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#proxy-divergence-a) · [A](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#proxy-divergence-a) · [C](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#proxy-divergence-c)
+- [জবাবদিহি](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [সাংবিধানিক সংঘাত](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i2-constitutional-collision) · [O](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i2-constitutional-collision) · [M](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#constitutional-collision-a) · [A](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#constitutional-collision-a) · [C](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#constitutional-collision-c)
+- [আপত্তিযোগ্যতা](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [বাজার কাঠামো](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s53-market-structure) · [O](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s53-market-structure) · [M](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#market-structure-constitutional-a) · [A](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#market-structure-constitutional-a) · [C](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#market-structure-constitutional-c)
+- [অর্থবহ কর্তৃক্ষমতা](z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
+- [স্বয়ং-পুনরুদ্ধার](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s68-self-healing) · [O](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s68-self-healing) · [M](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#self-healing-constitutional-a) · [A](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#self-healing-constitutional-a) · [C](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#self-healing-constitutional-c)
+- [অভিন্ন ব্যবস্থার সক্ষমতা](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s25-shared-system-capacity) · [O](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s25-shared-system-capacity) · [M](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#shared-system-capacity-constitutional-a) · [A](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#shared-system-capacity-constitutional-a) · [C](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#shared-system-capacity-constitutional-c)
+- [দায়িত্বশীল ব্যবস্থাপনা](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship) · [O](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship) · [M](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-a) · [A](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-a) · [C](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#stewardship-constitutional-c)
+- [আস্থা](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [আস্থাযোগ্যতা](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [প্রণোদনার সামঞ্জস্য](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [শাসন](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-c)
+- [তদারকি](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+
+</details>
+
+<br>
+
+*সহজ কথায়: কল্যাণ কেবল কী নিষিদ্ধ আর কী ন্যায্য তা নয় — অভিন্ন ব্যবস্থাগুলোর উচিত যে আচরণ তারা আবার দেখতে চায়, সত্য ও অধিকারের সীমার মধ্যে থেকে, সৎভাবে তার প্রশংসা করা ও পুরস্কার দেওয়া, এমনভাবে যা প্রকৃত অংশগ্রহণের স্থান না নিয়ে তাকে সমর্থন করে। সাফল্য উদ্‌যাপন মানে প্রকৃত অবদান, মেরামত ও কাজ সম্পন্ন করার কৃতিত্ব দেওয়া, ফাঁপা প্রচার বা কারসাজি করা পরিমাপকের নয়। এর মানে আরও হলো, সাংবিধানিক বিশ্বাসঘাতকতা, গোপন করা, প্রতিশোধ বা জবাবদিহি এড়ানোকে পুরস্কৃত করতে অস্বীকার করা — এমনকি সেসব কাজ প্রতিষ্ঠানকে সুবিধা এনে দিলেও।*
+
+**তিনটি মাত্রা।** কল্যাণ নির্ভর করে ব্যবস্থাগুলো কী নিষিদ্ধ করে এবং কতটা ন্যায্যভাবে খরচ বণ্টন করে তার ওপর — আর তারা দৃশ্যমানভাবে কীসের মূল্য দেয়, কীসে উৎসাহ দেয় এবং সচেতন সত্তাদের কী অন্বেষণে সাহায্য করে তার ওপরও। এই ধারা নিচের বিষয়গুলোর জন্য কর্তব্য স্থির করে:
+
+- ব্যবস্থাগুলো কী স্বীকৃতি দেয় ও প্রশংসা করে;
+- ব্যবস্থাগুলো কীসে উৎসাহ দেয়; এবং
+- সচেতন সত্তাদের কী অন্বেষণে সাহায্য করা হয়।
+
+অনুষ্ঠান, পাঠ্যক্রম, বাজেট, কর্মসূচি ও পরিমাপকের খুঁটিনাটি গ্রহণকারীর বাস্তবায়ন-স্তরে থাকে।
+
+স্বীকৃতি বা প্রশংসা যখন কোনো সচেতন সত্তার মতপ্রকাশ, অবস্থান বা প্রবেশাধিকারকে অর্থবহভাবে প্রভাবিত করতে পারে, তখন [কল্যাণ](#3-foundational-objective-wellbeing-flourishing-aim) ও [ন্যায্যতা](#31-fairness) যেমন আবশ্যক করে, তা অবশ্যই [অংশগ্রহণকে](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation-constitutional) সম্মান করবে। এই ধারাটি [§3.1 ন্যায্যতা](#31-fairness)-র পাশাপাশি পড়ুন। এটি কোনোভাবেই নিরাপত্তা, সত্য বা অধ্যায় 4 (*মৌলিক অধিকারসমূহ*)-এ নিশ্চিত করা ন্যূনতম অধিকারগুলোর ওপর প্রাধান্য পেতে পারবে না।
+
+এই ধারাতেই প্রস্তাবনার [দুটি মৌলিক প্রশ্ন](core_00.000_preamble.md#two-fundamental-questions) নীতিগুলোর সঙ্গে মিলিত হয়:
+
+- [§3.2.1 স্বীকৃতি ও উৎসাহদান](#321-recognition-and-reinforcement) প্রথম প্রশ্নের সঙ্গে সম্পর্কিত।
+- [§3.2.7 সাংবিধানিক আচরণের বিরোধী কাজে পুরস্কার-নিষেধ](#327-anti-reward-for-anti-constitutional-conduct) দ্বিতীয়টির সঙ্গে সম্পর্কিত।

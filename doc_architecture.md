@@ -1887,4 +1887,6 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 
 **Three thousand two hundred and seventy-fifth move (Contestability in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.7 explains how to challenge a decision, obtain review, and seek correction and remedy. It separates access, protected rights, and required independent review. Questions and an example of appeals closed by an automatic reply explain how to check that the process works. Wording only.
 
+**Three thousand two hundred and seventy-sixth move (Draft Chapter Two, Part A in all 19 languages, custodian, asked in session, 2027-01-01; process record only).** Claude Sonnet drafted all 43 sections of Part A in all 19 languages, and a separate pass checked every line against the English. The [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) records the tool and the errors found, and the [drafts](project/translation_drafts/2026-12-31/ch02_part_a_purpose_and_flourishing/README.md) include the guide and title lists for the whole chapter. Parts B to F are not drafted. The title "Engaging Risk" is reworded in the Chinese and Vietnamese Preamble drafts. The drafts are unreviewed and unpublished. No English text, published translation, or constitutional meaning changed.
+
 **Next file:** [README.md](README.md)
