@@ -136,7 +136,7 @@ The Public Compensation Office is an Independent Office and meets [Chapter Seven
 
 <br>
 
-*In plain terms: the schedule ties cash pay to comparable private work and adds half as much again in public bonds. The office can raise cash pay for roles that are hard to fill or keep staffed. Workers can challenge how their work is described.*
+*In plain terms: the schedule ties cash pay to comparable private work and adds public bonds worth half the cash base or, for Public Stewardship Office members and staff, the full cash base. The office can raise cash pay for roles that are hard to fill or keep staffed. Workers can challenge how their work is described.*
 
 The office publishes one **public pay schedule** for its adopter, by formula.
 
@@ -155,7 +155,7 @@ The schedule has a small number of published pay categories. The office applies 
 <a id="42-cash-compensation-and-the-private-employment-benchmark"></a>
 #### 4.2 Cash Compensation and the Private Employment Benchmark
 
-*In plain terms: the office compares jobs by what workers do, even when the job titles differ. Cash alone must meet the Fair Compensation standard.*
+*In plain terms: the office compares jobs by what workers do, even when the job titles differ. Cash alone must meet the Fair Compensation standard. Every Public Stewardship Office seat also carries at least the cash pay of an assembly member.*
 
 The office sets regular cash base pay at the **66th percentile** of cash wages for comparable private employment in the relevant labor market. If that amount falls short of the Fair Compensation standard, the office raises base pay to meet it. Bonds, supplements and outcome rewards do not count toward that floor.
 
@@ -163,12 +163,24 @@ The office sets regular cash base pay at the **66th percentile** of cash wages f
 - **Evidence:** publish the wage data used, the comparison group and the calculation, subject to [§8 Records, Audit, and Challenge](#8-records-audit-and-challenge). The Public Audit Office verifies the inputs.
 - **No reliable private comparison:** use the demands of the work under [§4.1 Pay Categories and Comparable Work](#41-pay-categories-and-comparable-work) to assign the role to a pay category with public work of equal value. Explain the choice and why a private comparison would be unreliable.
 
+**Public Stewardship Office seats:** for every seated member, including each Youth Seat holder, set regular cash base pay at the higher of:
+
+- the cash base calculated above for the role, including the Fair Compensation floor; or
+- the cash part paid to a member of the assembly for the area the office serves under [Chapter Seventeen §10.1 The Three Parts](../core_17.000_assemblies.md#101-the-three-parts). Use the national assembly for a polity-wide office.
+
+Compare cash alone, before supplements, bonds or outcome rewards. Staff without a seat receive the regular cash base calculated above. The full bond match applies to the resulting cash base in each case.
+
 <a id="43-public-bonds-as-compensation"></a>
 #### 4.3 Public Bonds as Compensation
 
-*In plain terms: for every 100 in regular cash base pay, the worker earns another 50 in existing public bonds. The worker bond holding period lasts five years from each purchase, even if the worker leaves service.*
+*In plain terms: for every 100 in regular cash base pay, Public Stewardship Office members and staff earn 100 in bonds. Other workers on this schedule earn 50 in bonds for every 100 in base pay. The worker bond holding period lasts five years from each purchase, even if the worker leaves service.*
 
-The bond part equals **50% of regular cash base pay**, excluding supplements and outcome rewards. It is earned with base pay and does not depend on results.
+The office calculates the bond part on regular cash base pay under [§4.2 Cash Compensation and the Private Employment Benchmark](#42-cash-compensation-and-the-private-employment-benchmark), excluding supplements and outcome rewards. It is earned with base pay and does not depend on results.
+
+- **Full match:** every member and staff member of the [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office) earns bonds worth **100% of regular cash base pay**.
+- **Standard match:** every other role on this schedule earns bonds worth **50% of regular cash base pay**.
+
+Both rates follow the same rules:
 
 - **Purchase:** use current budget revenues to buy outstanding public bonds on the open secondary market for the worker. Count their market value at purchase. No authority may issue debt or borrow to fund this payment.
 - **Shortfall:** if suitable bonds are unavailable at reasonable market prices, pay the uncovered amount in cash when due. Only bonds that mature at or after the end of the worker bond holding period qualify.

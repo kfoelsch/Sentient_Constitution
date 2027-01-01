@@ -101,7 +101,9 @@ Public Stewardship Office is the constitutional owner of the **Long-Term Outlook
 
 *In plain terms: the future cannot vote, and the present is always tempted to borrow from it. Someone independent has to keep the long view in front of decision-makers.*
 
-Those who govern answer to the sentients alive and able to vote now, over terms of a few years. Costs that fall decades away, slow-building risks, and harms that cannot be undone are easy to discount. Future generations, whom [Article I-C](../core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*) protects, have no one to speak for them when today's choices are made. An office that is independent of the political cycle, that looks ahead in public, and that may speak for the future without power to command it, keeps the long view in the room without taking the decision away from those who are accountable for it.
+Those who govern answer to the sentients alive and able to vote now, over terms of a few years. Costs that fall decades away, slow-building risks, and harms that cannot be undone are easy to discount. Future generations, whom [Article I-C](../core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*) protects, have no one to speak for them when today's choices are made.
+
+An office that is independent of the political cycle, that looks ahead in public, and that may speak for the future without power to command it, keeps the long view in the room without taking the decision away from those who are accountable for it.
 
 **Grounded in:**
 
@@ -153,6 +155,8 @@ These rules govern who may hold a seat on the office, for how long, and what its
 - *Conflict scope and funding separation:*
   - **Named parties:** every planning body whose stewardship plan the office reviews, and every applicant for a Stewardship Fund award.
   - **Separate fund:** the office's running costs come under [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding). The Stewardship Fund is a separate budget under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
+
+**Pay:** every seated member, including each Youth Seat holder, receives the higher of the role's cash base and the applicable assembly member's cash part. Staff without a seat receive the regular cash base. The calculation follows [Public Compensation Office §4.2 Cash Compensation and the Private Employment Benchmark](subcore_07.finance_compensation.md#42-cash-compensation-and-the-private-employment-benchmark). Members and staff both receive a full bond match under [Public Compensation Office §4.3 Public Bonds as Compensation](subcore_07.finance_compensation.md#43-public-bonds-as-compensation).
 
 <a id="32-rewarded-for-accuracy"></a>
 
@@ -556,7 +560,9 @@ Each review under §7.4 (*Review and Limits*) ends with an **alignment rating** 
 
 The rating works as follows:
 
-- **What the rating measures:** how well the plan and progress report answer the outlook and guidance, not whether the planning body agrees with them. A planning body that departs from the guidance with credible, published reasons can still rate well, so the ladder never limits the pluralism protected by [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](../core_19.000_governance.md#314-contestation-correction-and-pluralism).
+- **What the rating measures:**
+  - the rating measures how well the plan and progress report answer the outlook and guidance, not whether the planning body agrees with them; and
+  - a planning body that departs from the guidance with credible, published reasons can still rate well, so the ladder never limits the pluralism protected by [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](../core_19.000_governance.md#314-contestation-correction-and-pluralism).
 - **The ladder:**
   - **Aligned:**
     - **5, fully aligned:** deals with every relevant risk and priority, with realistic steps, resources, and indicators, and progress is on track;
