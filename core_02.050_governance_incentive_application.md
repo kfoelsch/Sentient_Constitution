@@ -1367,7 +1367,7 @@ Authorization, design, and operation must do four things:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - [Chapter Thirteen §5.1](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding) (13.000 §5.1)and
+  - [Chapter Thirteen §5.1](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding) (13.000 §5.1) and
   - [§5.4](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority);
   - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability);
   - **[CS-4.320 — Justice safeguards, restitution, and rehabilitation](z_corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*Entity continuity checks*).
@@ -1439,7 +1439,7 @@ This subsection sets out how verified duties survive successor and formal-struct
 - **What they inherit:** proportionate duties to:
   - satisfy those obligations; or
   - lawfully transfer them.
-- **Unless:** less harmful alternatives are demonstrably infeasible under [Necessity](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) review.
+- **Unless:** less harmful alternatives are demonstrably feasible under [Necessity](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) review.
 
 <a id="20-integrated-application"></a>
 ### 20. Integrated Application

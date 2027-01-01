@@ -58,7 +58,7 @@
 
 <br>
 
-Chapter Two, Part A, is the constitutional owner of **the Flourishing and Continuity principles**, including wellbeing, Safety, Truth, Trust, bounded freedom, shared-system capacity, resilience, market structure, and systemic evaluation. Collision resolution and interpretation are in **Parts C and D**; stewardship and governance are in **Parts E and F**.
+Chapter Two, Part A, is the constitutional owner of **the Flourishing principles**: wellbeing, Safety, Truth, Trust, and bounded freedom. The Continuity aim (shared-system capacity, resilience, and market structure) is in **Part B**. Collision resolution and interpretation are in **Parts C and D**; stewardship, governance, and systemic evaluation are in **Parts E and F**.
 
 ### 1. Purpose, Role, and Scope
 <details>
@@ -315,7 +315,7 @@ Safety and Truth determinations can change a sentient's Standing Record, includi
 - how severe those violations are classified
 - what consequences attach
 
-The standing model — [Subcore 10-B — **Standing Records**](subcore_10.020_standing_assessment.md) and [Subcore 10-D — **Standing Measurement**](subcore_10.040_standing_measurement.md) — governs how those determinations are classified, verified, and applied, with evaluation and compliance requirements drawn from [**, including its subcore**](subcore_03.010_definition_structure.md).
+The standing model governs how those determinations are classified, verified, and applied. It is set out in [Subcore 10-B — **Standing Records**](subcore_10.020_standing_assessment.md) and [Subcore 10-D — **Standing Measurement**](subcore_10.040_standing_measurement.md). Its evaluation and compliance requirements are drawn from [Chapter Three (*Foundational Definitions*), including its subcore](subcore_03.010_definition_structure.md).
 
 ### 3. Foundational Objective: Wellbeing (Flourishing Aim)
 <details>
@@ -742,7 +742,7 @@ Where the prohibited character is suffering as an end in itself, or gratuitous o
 - deter sentients;
 - silence them;
 - coerce them; or
-- control them beyond what a lawful purpose requires.
+- control them.
 
 Fear caused by a process bounded by necessity and proportionality is not prohibited. A measure may frighten someone and still be lawful, including:
 
@@ -1179,7 +1179,7 @@ Writing something in simpler language does not change what it means. If a plain-
 <a id="524-complexity-as-defeat-discipline"></a>
 ##### 5.2.4 Complexity-as-Defeat Discipline
 
-Systems may not use complicated language, confusing procedures, or deliberate obscurity to stop sentients from [contesting](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) decisions, using their [meaningful agency](z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency), getting to [audits](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification), or exercising their [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) rights.
+Systems may not use complicated language, confusing procedures, or deliberate obscurity to stop sentients from [contesting](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) decisions, using their [meaningful agency](z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency), getting to [audits](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification), or exercising their [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights).
 
 The same holds for structure, not only language. Complexity may not be used — through technical, organizational, contractual, or procedural layering — to defeat audit, contest, or correction. Components, handoffs between organizations, agreements, or procedural steps may not be stacked so that no one can see through them, or so that responsibility, observability, or the path to a remedy is lost between the layers.
 
@@ -1688,9 +1688,9 @@ A high-stakes life-direction matter may not be treated as voluntary through form
 - comparable decisions where voluntariness depends on jointly testing consent, self-determination, coercion/manipulation, information, dependency pressure, and reversibility
 
 **No ordinary-consent import.** Outside that admission scope, these Chapter Three (*Foundational Definitions*) definitions remain reusable:
-- *Consent* (§3 (*Foundational Objective: Wellbeing*))
+- *Consent* (Def.P-S1.2)
 - *Self-Determination*
-- *Coercion and Manipulation* (§3 (*Foundational Objective: Wellbeing*))
+- *Coercion and Manipulation* (Def.P-S1.1)
 
 This subsection does **not** import voluntary-discontinuation discipline into these contexts:
 - ordinary consent

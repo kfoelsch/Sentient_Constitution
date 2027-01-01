@@ -831,7 +831,7 @@ Operative remedy selection follows **CJS-3.125 §11.2** (*Anti-domination conduc
 
 *In plain terms: consolidation can steal real choice long before a market looks locked down. **Consolidation ceilings** give governance and stewards an early-warning power — to scrutinize, intervene, and correct pile-ups while exit and rivalry still exist.*
 
-Consolidation that predictably impairs contestability before lock-in is obvious is a [Governance](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) and [Stewardship](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship) problem, not only a post-hoc domination problem, and is principle-layer consolidation-ceiling discipline under:
+Consolidation that predictably impairs contestability before lock-in is obvious is a [Governance](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) and [Stewardship](z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc36-stewardship) problem, not only a post-hoc domination problem, and is subject to principle-layer consolidation-ceiling discipline under:
 - [§11 Market Structure](#11-market-structure);
 - [§11.2 Pro-Competition and Anti-Domination](#112-pro-competition-and-anti-domination).
 
@@ -861,7 +861,7 @@ It advances the following under the [Two Constitutional Aims](core_00.000_preamb
 - **Flourishing** aim (livelihood, agency, and innovation pathways while alternatives remain real).
 
 Operative ceiling-setting rules live in:
-- [§11.3.2 Ceiling Discipline (Adopter Requirements)](#1132-consolidation-ceiling-mechanism-adopter-tunable);
+- [§11.3.2 Consolidation Ceiling Mechanism (Adopter-Tunable)](#1132-consolidation-ceiling-mechanism-adopter-tunable);
 - the Chapter Three (*Foundational Definitions*) definition [Consolidation Ceiling](z_subcore_definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s51-consolidation-ceiling); and
 - **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)** for the trigger lists.
 

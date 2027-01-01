@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2027-01-01T15:16:48+00:00",
+  "generated_at": "2027-01-01T15:20:33+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -122,10 +122,10 @@
       ]
     },
     "core_02.020_interaction_interpretation.md": {
-      "total_lines": 1119,
+      "total_lines": 1120,
       "sections": [
-        {"header":"CHAPTER 02, PART C: COLLISION RESOLUTION AND THE OVERRIDE LIMIT","level":1,"line_start":1,"line_end":1119,"anchor":null},
-        {"header":"12. Constitutional Collision Resolution Process","level":3,"line_start":79,"line_end":1051,"anchor":"#12-constitutional-collision-resolution-process"},
+        {"header":"CHAPTER 02, PART C: COLLISION RESOLUTION AND THE OVERRIDE LIMIT","level":1,"line_start":1,"line_end":1120,"anchor":null},
+        {"header":"12. Constitutional Collision Resolution Process","level":3,"line_start":79,"line_end":1052,"anchor":"#12-constitutional-collision-resolution-process"},
         {"header":"12.1 Core Tradeoff Principles","level":4,"line_start":178,"line_end":618,"anchor":"#121-core-tradeoff-principles"},
         {"header":"12.1.1 Necessity","level":5,"line_start":269,"line_end":327,"anchor":"#1211-necessity"},
         {"header":"12.1.2 Harm Minimization","level":5,"line_start":328,"line_end":396,"anchor":"#1212-harm-minimization"},
@@ -135,30 +135,30 @@
         {"header":"Rights-Floor Minimums Principle","level":6,"line_start":520,"line_end":528,"anchor":"#rights-floor-minimums-principle"},
         {"header":"Anti-Degrading-Process Principle","level":6,"line_start":529,"line_end":535,"anchor":"#anti-degrading-process-principle"},
         {"header":"12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle","level":5,"line_start":536,"line_end":618,"anchor":null},
-        {"header":"12.2 Epistemic Disclosure Constraints","level":4,"line_start":619,"line_end":986,"anchor":"#122-epistemic-disclosure-constraints"},
-        {"header":"12.2.1 Preservation of Epistemic Integrity","level":5,"line_start":702,"line_end":768,"anchor":"#1221-preservation-of-epistemic-integrity"},
-        {"header":"12.2.2 Trust-Truth Alignment","level":5,"line_start":769,"line_end":815,"anchor":"#1222-trust-truth-alignment"},
-        {"header":"12.2.3 Privacy and Informational Self-Determination","level":5,"line_start":816,"line_end":934,"anchor":"#1223-privacy-and-informational-self-determination"},
-        {"header":"12.2.4 Proxy-Divergence Invalidation","level":5,"line_start":935,"line_end":986,"anchor":"#1224-proxy-divergence-invalidation"},
-        {"header":"12.3 Minimization of Avoidable Burden","level":4,"line_start":987,"line_end":1051,"anchor":"#123-minimization-of-avoidable-burden"},
-        {"header":"13. Prohibition on Absolute Override","level":3,"line_start":1052,"line_end":1119,"anchor":null}
+        {"header":"12.2 Epistemic Disclosure Constraints","level":4,"line_start":619,"line_end":987,"anchor":"#122-epistemic-disclosure-constraints"},
+        {"header":"12.2.1 Preservation of Epistemic Integrity","level":5,"line_start":703,"line_end":769,"anchor":"#1221-preservation-of-epistemic-integrity"},
+        {"header":"12.2.2 Trust-Truth Alignment","level":5,"line_start":770,"line_end":816,"anchor":"#1222-trust-truth-alignment"},
+        {"header":"12.2.3 Privacy and Informational Self-Determination","level":5,"line_start":817,"line_end":935,"anchor":"#1223-privacy-and-informational-self-determination"},
+        {"header":"12.2.4 Proxy-Divergence Invalidation","level":5,"line_start":936,"line_end":987,"anchor":"#1224-proxy-divergence-invalidation"},
+        {"header":"12.3 Minimization of Avoidable Burden","level":4,"line_start":988,"line_end":1052,"anchor":"#123-minimization-of-avoidable-burden"},
+        {"header":"13. Prohibition on Absolute Override","level":3,"line_start":1053,"line_end":1120,"anchor":null}
       ]
     },
     "core_02.030_constitutional_interpretation.md": {
-      "total_lines": 477,
+      "total_lines": 476,
       "sections": [
-        {"header":"CHAPTER 02, PART D: CONSTITUTIONAL INTERPRETATION","level":1,"line_start":1,"line_end":477,"anchor":null},
-        {"header":"14. Constitutional Interpretation","level":3,"line_start":23,"line_end":477,"anchor":null},
-        {"header":"14.1 Constitutional No-Bypass Principle","level":4,"line_start":81,"line_end":249,"anchor":null},
-        {"header":"14.1.1 Anti-Segmentation Principle","level":5,"line_start":154,"line_end":185,"anchor":"#1411-anti-segmentation-principle"},
-        {"header":"14.1.2 Derived-Information Principle","level":5,"line_start":186,"line_end":249,"anchor":"#1412-derived-information-principle"},
-        {"header":"14.2 Definitional Layer and Required Disciplines","level":4,"line_start":250,"line_end":319,"anchor":"#142-definitional-layer-and-required-disciplines"},
-        {"header":"14.3 Ambiguity Resolution","level":4,"line_start":320,"line_end":352,"anchor":"#143-ambiguity-resolution"},
-        {"header":"14.4 Constitutional Meaning Conflict Resolution","level":4,"line_start":353,"line_end":477,"anchor":"#144-constitutional-meaning-conflict-resolution"},
-        {"header":"14.4.1 Integrated Reading","level":5,"line_start":391,"line_end":398,"anchor":"#1441-integrated-reading"},
-        {"header":"14.4.2 Last-Resort Internal Hierarchy","level":5,"line_start":399,"line_end":410,"anchor":"#1442-last-resort-internal-hierarchy"},
-        {"header":"14.4.3 Incorporation Layer","level":5,"line_start":411,"line_end":430,"anchor":"#1443-incorporation-layer"},
-        {"header":"14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations","level":5,"line_start":431,"line_end":477,"anchor":"#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations"}
+        {"header":"CHAPTER 02, PART D: CONSTITUTIONAL INTERPRETATION","level":1,"line_start":1,"line_end":476,"anchor":null},
+        {"header":"14. Constitutional Interpretation","level":3,"line_start":23,"line_end":476,"anchor":null},
+        {"header":"14.1 Constitutional No-Bypass Principle","level":4,"line_start":80,"line_end":248,"anchor":null},
+        {"header":"14.1.1 Anti-Segmentation Principle","level":5,"line_start":153,"line_end":184,"anchor":"#1411-anti-segmentation-principle"},
+        {"header":"14.1.2 Derived-Information Principle","level":5,"line_start":185,"line_end":248,"anchor":"#1412-derived-information-principle"},
+        {"header":"14.2 Definitional Layer and Required Disciplines","level":4,"line_start":249,"line_end":318,"anchor":"#142-definitional-layer-and-required-disciplines"},
+        {"header":"14.3 Ambiguity Resolution","level":4,"line_start":319,"line_end":351,"anchor":"#143-ambiguity-resolution"},
+        {"header":"14.4 Constitutional Meaning Conflict Resolution","level":4,"line_start":352,"line_end":476,"anchor":"#144-constitutional-meaning-conflict-resolution"},
+        {"header":"14.4.1 Integrated Reading","level":5,"line_start":390,"line_end":397,"anchor":"#1441-integrated-reading"},
+        {"header":"14.4.2 Last-Resort Internal Hierarchy","level":5,"line_start":398,"line_end":409,"anchor":"#1442-last-resort-internal-hierarchy"},
+        {"header":"14.4.3 Incorporation Layer","level":5,"line_start":410,"line_end":429,"anchor":"#1443-incorporation-layer"},
+        {"header":"14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations","level":5,"line_start":430,"line_end":476,"anchor":"#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations"}
       ]
     },
     "core_02.040_stewardship_capacity_principles.md": {

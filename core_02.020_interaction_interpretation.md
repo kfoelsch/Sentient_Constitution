@@ -72,7 +72,7 @@
 
 <br>
 
-Chapter Two, Part C, is the constitutional owner of **constitutional collision resolution, the prohibition on absolute override, and constitutional interpretation**. Constitutional interpretation is in **Part D**. The principles these rules apply are in **Parts A and B**; stewardship and governance are in **Parts E and F**.
+Chapter Two, Part C, is the constitutional owner of **constitutional collision resolution and the prohibition on absolute override**. Constitutional interpretation is in **Part D**. The principles these rules apply are in **Parts A and B**; stewardship and governance are in **Parts E and F**.
 
 <a id="12-constitutional-collision-resolution-process"></a>
 
@@ -674,10 +674,11 @@ Once the tradeoff stack is satisfied, [§12.3 Minimization of Avoidable Burden](
 
 *In plain terms: limits on what sentients can know are the exception, not the default. When disclosure could directly cause serious harm and nothing lighter will do, restrict as little as possible, for as short as possible, on the official record — and release information once the danger passes. Hiding problems to keep sentients calm is not allowed.*
 
-**Epistemic disclosure constraints** govern conflicts between **Truth**, transparency duties, and **Safety** when immediate or full disclosure would directly and materially enable harm. Its three subsections each state one part:
+**Epistemic disclosure constraints** govern conflicts between **Truth**, transparency duties, and **Safety** when immediate or full disclosure would directly and materially enable harm. Its four subsections each state one part:
 - **[§12.2.1 Preservation of Epistemic Integrity](#1221-preservation-of-epistemic-integrity):** states when justified limits on disclosure are permitted.
 - **[§12.2.2 Trust-Truth Alignment](#1222-trust-truth-alignment):** states that **Trust** may not be preserved through deception or suppression of truth.
 - **[§12.2.3 Privacy and Informational Self-Determination](#1223-privacy-and-informational-self-determination):** states when privacy may limit disclosure.
+- **[§12.2.4 Proxy-Divergence Invalidation](#1224-proxy-divergence-invalidation):** states when a claim based on a proxy loses its force.
 
 This section distinguishes three patterns:
 - **Distortion or suppression of truth** — **not permitted**, including for:

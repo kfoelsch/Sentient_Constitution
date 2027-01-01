@@ -44,9 +44,8 @@ Chapter Two, Part D is the constitutional owner of **constitutional interpretati
 - Read with:
   - [Authority Stack and Internal Hierarchy](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*source-layer status*);
   - [Chapter Twenty-Three](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) (23.000)(*custody, editions, adoption framing* — not a second conflict-order home);
-  - [Chapter Twenty](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000)and
-  - [Chapter Twenty-Two](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) (22.000)(*non-regression and adopter hierarchy gates under
-  - [§14.4 Constitutional Meaning Conflict Resolution](#144-constitutional-meaning-conflict-resolution)*).
+  - [Chapter Twenty](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) and
+  - [Chapter Twenty-Two](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) (22.000) (*non-regression and adopter hierarchy gates under [§14.4 Constitutional Meaning Conflict Resolution](#144-constitutional-meaning-conflict-resolution)*).
 - Read with: [Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) for institutional interpretation safeguards (not a substitute for this section).
 - Read with: [Chapter Six: Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000) — the seat-architecture floor that the anti-bypass list in [§14.1 Constitutional No-Bypass Principle](#141-constitutional-no-bypass-principle) protects (not restated here).
 </details>
@@ -405,7 +404,7 @@ If a genuine incompatibility remains after integrated reading under **§14.4.1**
 - articles control over definitions read as independent substantive glosses
 - canonical definitions continue to govern the meaning of the terms used at each step in this order
 
-This hierarchy is an interpretive rule of last resort. It applies only to a genuine incompatibility that survives integrated reading under **§14.4.1** (*Integrated Reading*), and it does not let one layer stand in for another under ordinary operation. The limits in **[§14.3 Ambiguity Resolution](#143-ambiguity-resolution)** and **§14.4.1** (*Integrated Reading*) continue to apply. They bar [Abstract Strictness](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i1-abstract-strictness), and they bar contraction of **Chapter Four** (*Foundational Rights*) rights outside expressly permitted **Chapter Two** (*Values and Principles*) interaction rules.
+This hierarchy is an interpretive rule of last resort. It applies only to a genuine incompatibility that survives integrated reading under **§14.4.1** (*Integrated Reading*), and it does not let one layer stand in for another under ordinary operation. The limits in **[§14.3 Ambiguity Resolution](#143-ambiguity-resolution)** and **§14.4.1** (*Integrated Reading*) continue to apply. They bar [Abstract Strictness](z_subcore_definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i1-abstract-strictness), and they bar contraction of **Chapter Four** (*Foundational Rights*) rights outside what **Chapter Two** (*Values and Principles*) interaction rules expressly permit.
 
 <a id="1443-incorporation-layer"></a>
 ##### 14.4.3 Incorporation Layer
