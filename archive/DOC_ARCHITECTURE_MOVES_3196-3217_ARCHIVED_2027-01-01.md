@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3214
+# Archived doc_architecture move history: moves 3196–3217
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -29,3 +29,28 @@ Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 The defaults of 10%, 30 days, and three measures were set in drafting and are open to the custodian's change. Section 6 is retitled *Contract Management and Performance Incentives*, and its earlier text is now §6.1.
 
 **Three thousand two hundred and fourteenth move (Add a key-term list for the translations, custodian, asked in session, 2026-12-31; process record only).** New [key-term list](../project/translation_drafts/KEY_TERMS.md) gives one working word per language for 25 terms, with words to avoid, generated from [key_terms.json](../project/translation_drafts/key_terms.json). New `tools/translation_terms.py` counts how often drafts that match the current English use the chosen words (`make translation-terms`, `make translation-terms-update`). The words are drafting choices that no fluent reader has confirmed, and 30 are marked to ask about first. The [quality scorecard](../project/translation_drafts/TRANSLATION_QUALITY.md) and [progress ledger](../project/translation_drafts/TRANSLATION_PROGRESS.md) link to the list. `translation_remap.py` gains a helper that also returns each section's text. No translation, glossary, or constitutional text changed.
+
+**Three thousand two hundred and fifteenth move (Create the Public Contracting Chamber, custodian, asked in session, 2026-12-31; changes meaning).** The custodian asked which forum should hear challenges to public contract awards, and chose Integrity with technical members. [Chapter Sixteen §3.5](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) now defines a standing Public Contracting Chamber within the Integrity Forums:
+
+- **Reach:** it hears challenges to specifications, bid scores, awards, and awards made without open bidding. Challenges to a past-performance rating keep the default venue.
+- **Panel and time:** an expert in the work sits where technical matters are disputed, and a challenge that holds a signing is at least Tier B.
+- **Safeguards:** only the chamber lifts the hold, with published reasons. Its panelists do not hear a later exclusion case, and another family hears a challenge where an Integrity Forum is the buyer.
+
+[Subcore 15-A §7.1](../subcore_15.010_forum_intake_default_venue.md#71-cases-that-go-to-integrity-forums) routes these cases to the chamber, and its section 7 is now split into Integrity cases (§7.1) and Technical cases (§7.2) with their rules unchanged. [Public Contracting Office §4.6 and §8](../z_subcore_offices/subcore_07.finance_contracting.md#46-award-and-the-pause-before-signing) name it.
+
+**Three thousand two hundred and sixteenth move (Add safety and risk elimination to public contracts, custodian, asked in session, 2026-12-31; changes meaning).** The custodian asked for safety and risk elimination among the contract incentives, and chose all four proposed rules. [Public Contracting Office §6](../z_subcore_offices/subcore_07.finance_contracting.md#6-incentives-safety-and-change-orders) is retitled *Incentives, Safety, and Change Orders* and split into three parts. The new §6.1.2 says:
+
+- **Remove the risk first:** eliminate a danger at its source where practicable, then reduce it in a stated order.
+- **No bonus over a serious safety failure:** good cost and schedule results do not save it.
+- **Paid for removing danger:** safety bonuses never depend on low injury counts.
+- **Safety never costs the score:** confirmed safety stops and unforeseeable safety changes do not count as delay or overrun, and §6.1.3 now says so.
+
+The ledger's safety entry in §5.1 now also shows serious incidents, dangers removed, and how quickly they were fixed.
+
+**Three thousand two hundred and seventeenth move (Make negligence and gaming cost a contractor its safety score, custodian, asked in session, 2026-12-31; changes meaning).** The custodian kept the rule that acting for safety never costs a contractor its score, and asked that negligence and gaming clearly do. [Public Contracting Office §6.2](../z_subcore_offices/subcore_07.finance_contracting.md#62-safety-and-risk-elimination) now says:
+
+- **Negligence:** a danger the contractor's own negligence caused or made worse counts as its delay and its overrun.
+- **Gaming:** the same follows for inventing, exaggerating, hiding, or saving up a danger. The contractor also repays any safety bonus gained that way, and the matter goes to an Integrity Forum.
+- **Honest mistakes:** a good-faith stop is neither (added in drafting, so that the rule does not discourage stopping work).
+
+The ledger's safety entry in §5.1 shows verified negligence and gaming, and §6.1.3 follows the same line.

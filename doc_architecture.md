@@ -1779,32 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3214:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3214_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3214_ARCHIVED_2027-01-01.md) (base commit `b5051ca62d`). Entries retain their original wording.
-
-**Three thousand two hundred and fifteenth move (Create the Public Contracting Chamber, custodian, asked in session, 2026-12-31; changes meaning).** The custodian asked which forum should hear challenges to public contract awards, and chose Integrity with technical members. [Chapter Sixteen §3.5](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) now defines a standing Public Contracting Chamber within the Integrity Forums:
-
-- **Reach:** it hears challenges to specifications, bid scores, awards, and awards made without open bidding. Challenges to a past-performance rating keep the default venue.
-- **Panel and time:** an expert in the work sits where technical matters are disputed, and a challenge that holds a signing is at least Tier B.
-- **Safeguards:** only the chamber lifts the hold, with published reasons. Its panelists do not hear a later exclusion case, and another family hears a challenge where an Integrity Forum is the buyer.
-
-[Subcore 15-A §7.1](subcore_15.010_forum_intake_default_venue.md#71-cases-that-go-to-integrity-forums) routes these cases to the chamber, and its section 7 is now split into Integrity cases (§7.1) and Technical cases (§7.2) with their rules unchanged. [Public Contracting Office §4.6 and §8](z_subcore_offices/subcore_07.finance_contracting.md#46-award-and-the-pause-before-signing) name it.
-
-**Three thousand two hundred and sixteenth move (Add safety and risk elimination to public contracts, custodian, asked in session, 2026-12-31; changes meaning).** The custodian asked for safety and risk elimination among the contract incentives, and chose all four proposed rules. [Public Contracting Office §6](z_subcore_offices/subcore_07.finance_contracting.md#6-incentives-safety-and-change-orders) is retitled *Incentives, Safety, and Change Orders* and split into three parts. The new §6.1.2 says:
-
-- **Remove the risk first:** eliminate a danger at its source where practicable, then reduce it in a stated order.
-- **No bonus over a serious safety failure:** good cost and schedule results do not save it.
-- **Paid for removing danger:** safety bonuses never depend on low injury counts.
-- **Safety never costs the score:** confirmed safety stops and unforeseeable safety changes do not count as delay or overrun, and §6.1.3 now says so.
-
-The ledger's safety entry in §5.1 now also shows serious incidents, dangers removed, and how quickly they were fixed.
-
-**Three thousand two hundred and seventeenth move (Make negligence and gaming cost a contractor its safety score, custodian, asked in session, 2026-12-31; changes meaning).** The custodian kept the rule that acting for safety never costs a contractor its score, and asked that negligence and gaming clearly do. [Public Contracting Office §6.2](z_subcore_offices/subcore_07.finance_contracting.md#62-safety-and-risk-elimination) now says:
-
-- **Negligence:** a danger the contractor's own negligence caused or made worse counts as its delay and its overrun.
-- **Gaming:** the same follows for inventing, exaggerating, hiding, or saving up a danger. The contractor also repays any safety bonus gained that way, and the matter goes to an Integrity Forum.
-- **Honest mistakes:** a good-faith stop is neither (added in drafting, so that the rule does not discourage stopping work).
-
-The ledger's safety entry in §5.1 shows verified negligence and gaming, and §6.1.3 follows the same line.
+**Historical moves 3196–3217:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3217_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3217_ARCHIVED_2027-01-01.md) (base commit `3d92b8950f`). Entries retain their original wording.
 
 **Three thousand two hundred and eighteenth move (Replace the Google Translate drafts in the charters chapter, custodian, asked in session, 2026-12-31; process record only).** 59 sections of Chapter Five are [redrafted](project/translation_drafts/2026-12-31/ch05_charters_redraft/README.md) in Russian, Telugu, Thai, Turkish, Urdu, and Vietnamese, using the key-term list, and the drafts they replace are removed from the December 25 batch. Claude Sonnet did the drafting, with Claude Haiku for Vietnamese, after a test of both. **Custodian decision:** delegate translation work to lower-cost models wherever their translations are good enough. The rule is in [AGENTS.md](AGENTS.md) and [MEMLOG.md](project/MEMLOG.md), and the [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) records which model passed for each language. The drafts are unreviewed and unpublished. No published translation or constitutional text changed.
 
@@ -1919,5 +1894,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and sixty-fifth move (Correct a reversed condition in Chapter Two §19.6, custodian, asked in session, 2027-01-01).** The rule said a successor stops inheriting the duties when less harmful alternatives are "demonstrably infeasible". It now says "demonstrably feasible", which matches the section's own plain-terms summary. The custodian chose this wording.
 
 **Three thousand two hundred and sixty-sixth move (Correct small mistakes in Chapter Two, 2027-01-01; no change in meaning).** Claude found these while preparing to translate the chapter. The opening of Part A no longer claims the Continuity principles, which belong to Part B, and the opening of Part C no longer claims constitutional interpretation, which belongs to Part D. §2.1 has its missing link label. §3.3 and §5.2.4 lose a repeated phrase. §7.4 now cites the definitions of Consent and Coercion and Manipulation by their codes. §11.3 says consolidation is subject to the ceiling discipline, and its link uses the current title of §11.3.2. §12.2 now lists all four of its subsections. §14.4.2 states the exception as §14.3 does. The reference in §15 to Chapter Fifteen §4 has the right file number. Missing spaces and one split note are fixed.
+
+**Three thousand two hundred and sixty-seventh move (Binding orders in plain language, custodian, asked in session, 2027-01-01).** Rewrote Def.A-S1.4 Binding Order to separate the kinds of orders, what they must say, when they take effect, and what happens during review. Made the existing immediate effect of interim and emergency measures explicit under Chapter Eighteen §3. Turned the assessment into practical questions and grouped failures by cause. No change to the governing rules.
 
 **Next file:** [README.md](README.md)

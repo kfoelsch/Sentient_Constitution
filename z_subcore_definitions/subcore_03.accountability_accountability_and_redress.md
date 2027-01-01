@@ -302,33 +302,49 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: a formal, binding instruction from a forum, the standing pipeline, or a certification process that requires a specific sentient, system, or institution to act or stop acting — such as a final standing effect, a remedy order, a standing lock, a forum interim or emergency order, or a binding certification requirement. Recommendations, advisory opinions, and informal requests are not binding orders.*
+*In plain terms: a binding order tells a named sentient, system, or institution what it must do or stop doing. For example, a forum may order an institution to correct an error. Asking for a review does not by itself put the order on hold.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Any formal, binding directive issued under lawful constitutional authority that requires a named sentient, system, or institution to act or stop acting:
-      - **Standing and violation directives:**
-        - [Chapter Thirteen §3 Final Standing Effect](../core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect): a final standing effect;
-        - [Chapter Twelve §3.1 Remedy and Correction](../core_12.000_violation_consequences.md#31-remedy-and-correction): a remedy or correction order; or
-        - [Chapter Twelve §4 Lock Design and Enforcement](../core_12.000_violation_consequences.md#4-lock-design-and-enforcement): a standing lock or special lock; and
-      - **Forum and certification directives:** a forum order — including an interim or emergency measure ([Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)) — or a certification outcome that requires a system or institution to act.
-    - **Rule:** Every binding order must name the specific sentient, system, or institution bound by it, the enforcement body responsible for carrying it out or verifying compliance, and its time limit under [Chapter Eighteen Enforcement](../core_18.000_enforcement.md#chapter-eighteen-enforcement), and takes effect from its stated or final date unless paused by a [Freeze](subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze).
-    - **Not a defense:** Filing a challenge, appeal, or secondary review does not suspend a binding order without a forum-ordered [Freeze](subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze), and a missing enforcement-body assignment does not excuse compliance in the meantime.
-  - **Out of scope:** advisory opinions, non-binding recommendations, informal requests, or purely internal case-management notes that do not direct a sentient, system, or institution to act or stop acting.
+    - **Covers:** A formal instruction issued under lawful constitutional authority that requires a named sentient, system, or institution to act or stop acting. It can take any of these forms:
+      - **Standing and consequences:**
+        - a [final standing effect under Chapter Thirteen §3](../core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect) that says which roles or powers a sentient may exercise,
+        - an order to [remedy harm or correct a problem under Chapter Twelve §3.1](../core_12.000_violation_consequences.md#31-remedy-and-correction), or
+        - a [standing lock or special lock under Chapter Twelve §4](../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) that restricts a specific role or activity.
+      - **Forum orders and certification decisions:**
+        - a forum order, including an interim or emergency measure under [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden), or
+        - a decision requiring action under [Chapter Eight System Alignment Certification](../core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (SAC) or [Chapter Nine Institutional Alignment Certification](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification) (IAC).
+    - **Rule:** Under [Chapter Eighteen §4.2 Naming Who Acts](../core_18.000_enforcement.md#42-naming-who-acts), each binding order must say:
+      - who must comply and what they must do or stop doing,
+      - which enforcement body must carry out the order or check that it was followed, and
+      - what time limit applies.
+    - **When the order takes effect** under [Chapter Eighteen §3 What Must Be Carried Out, and From When](../core_18.000_enforcement.md#3-what-must-be-carried-out-and-from-when):
+      - **Interim and emergency measures:** The measure takes effect as soon as it is issued.
+      - **Other orders:** The order takes effect on the date stated in it. If no date is given, it takes effect when it becomes final.
+    - **Not a defense:** Neither of these circumstances, by itself, excuses someone from following the order:
+      - **Challenge, appeal, or secondary review:** The order stays in effect unless the forum hearing the matter orders a [Freeze](#defa-s112-freeze). The forum must explain why and say what will end the pause.
+      - **Missing assignment:** If the order names no enforcement body, any party may ask the issuing forum to name one. The duty to comply continues in the meantime.
+  - **Out of scope:** The following do not count as binding orders:
+    - advisory opinions,
+    - recommendations that leave the choice to the recipient,
+    - informal requests, and
+    - internal notes about managing a case that do not direct anyone to act or stop acting.
 <a id="binding-order-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) — used together to test whether binding directives are lawfully issued, clearly assigned, and carried out on time without exceeding their terms.
-
-    **Primary assessment:**
-    - **Lawful issuance and clarity:** check that the issuing body held lawful authority and that the binding order names the bound party, the required action or restraint, the responsible enforcement body, and the time limit;
-    - **Timely delivery:** verify that the binding order was carried out within its window under [Chapter Eighteen §5 Time Limits and Missed Deadlines](../core_18.000_enforcement.md#5-time-limits-and-missed-deadlines) and was not stalled or evaded; and
-    - **Bounded execution** ([Chapter Eighteen §7 Delivered as Found, and No Further](../core_18.000_enforcement.md#7-delivered-as-found-and-no-further)): verify that enforcement stopped at the terms of the binding order and ended when the order completed or lifted.
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and the [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) together.
+    - **Accountability:** Can you tell who had authority to issue the order, who had to follow it, and who was responsible for enforcement?
+    - **Timeliness:** Did everyone carry out their part within the time allowed?
+  - **Primary assessment:** Check the order and what actually happened.
+    - **Authority:** Did the Constitution authorize whoever issued the order to do so?
+    - **Instructions:** Did the order name who had to do what, which enforcement body would act or check compliance, and the deadline?
+    - **Delivery:** Was the order carried out on time under [Chapter Eighteen §5 Time Limits and Missed Deadlines](../core_18.000_enforcement.md#5-time-limits-and-missed-deadlines)? Did anyone stall or try to avoid complying?
+    - **Limits:** Did the enforcement body stay within the order’s terms and stop as soon as the order was fulfilled or lifted, as [Chapter Eighteen §7 Delivered as Found, and No Further](../core_18.000_enforcement.md#7-delivered-as-found-and-no-further) requires?
 <a id="binding-order-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to:
-    - ignore, stall, or evade a binding order;
-    - issue or enforce a directive as a binding order without lawful constitutional authority; or
-    - carry out a binding order wider, longer, or more harshly than its terms allow.
+  - **Primary failure:** Any of the following breaks this rule:
+    - **Lack of authority:** Someone issues or enforces an order as binding without lawful constitutional authority.
+    - **Failure to comply:** Someone ignores, stalls, or evades a binding order.
+    - **Excessive enforcement:** The enforcement body goes further, acts more harshly, or keeps acting longer than the order allows.
 
 ---
 
