@@ -494,59 +494,65 @@ This file is the constitutional owner of definitions on **accountability and red
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream:
-  - Principles:
-    - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) (participation leg)
-    - [12. Constitutional Collision Resolution Process](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (review, escalation, and emergency proportionality read-with)
-    - [2.1. Non-Negotiable Constraints: Safety and Truth](../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (where contestability operationalizes Truth / Safety).
+  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) (*participation*)
+  - [Chapter Two §12 Constitutional Collision Resolution Process](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (*review and escalation*)
+  - [Chapter Two §2.1 Non-Negotiable Principle Constraints: Safety and Truth](../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (*how challenges help protect safety and truth*).
 - Read with:
   - **Accountability and transparency:**
-    - [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](subcore_03.apex_accountability_leg.md#accountability)
     - [Accountability](subcore_03.apex_accountability_leg.md#accountability)
     - [Auditability](subcore_03.oversight_transparency_and_audit.md#defo11-auditability)
     - [Transparency](subcore_03.oversight_transparency_and_audit.md#defo17-transparency)
   - **Remedies and safeguards:**
+    - [**Article XVII-A**](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*)
     - [Redress and Remediation](subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)
     - [Proposal Publication Integrity](subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*being able to answer a proposal before it is decided*)
     - [Subcore 14-A §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](../subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms) (S14-A §4.1)
-- Downstream: [Chapter Twenty-One §8 Procedural Test 4](../core_21.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) (21.000 §8) (*a proposed amendment*).
+- Downstream: [Chapter Twenty-One §8 Procedural Test 4 — Contestability and Independent Review Validity](../core_21.000_amendment_ratification.md#8-procedural-test-4--contestability-and-independent-review-validity) (21.000 §8) (*a proposed amendment*).
 
 </details>
 
 <br>
 
-*In plain terms: parties affected by a system or decision must have a real way to challenge it, get it reviewed, and seek correction and remedy. No one can be made to give up that right as the price of taking part, and where a rule calls for independent review, it has to actually happen.*
+*In plain terms: if a system or decision affects you, you must have a way to challenge it, get a review, and ask for mistakes to be corrected and harm repaired. No one can make you give up those rights to use a service or take part in a process. If the rules require independent review, someone independent must examine your challenge.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The practical ability of affected parties to challenge system behavior or decisions, obtain review, seek correction, and use working remedy pathways to [Redress and Remediation](subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation). It includes:
-      - **No waiver as the price of taking part:** access to a process, service, or participation is never conditioned on giving up a right to challenge, to audit, or to standing that this Constitution protects;
-      - **Independent review where required:** where a rule requires review by someone independent of the decision-maker, that review takes place and is not skipped, suppressed, or reduced to a formality.
-    - **Rule:** Provide practical challenge, review, correction, and remedy pathways for affected parties.
-    - **Not a defense:** A complaint inbox alone does not establish a working review pathway.
-  - **Out of scope:** ordinary feedback forms, suggestion boxes, or general comment inboxes that are not offered as a review or challenge pathway.
+    - **Covers:** Anyone affected by a system or decision must be able to:
+      - challenge what the system did, what it reported, or what was decided,
+      - have the challenge reviewed, and
+      - seek a correction and [a remedy for any harm](#defa-s119-redress-and-remediation).
+    - **Rule:** The process must work in practice for those who need it.
+      - **Access:** No one may require you to give up a constitutionally protected right to challenge, to audit, or to standing as a condition of using a service, entering a process, or taking part.
+      - **Independent review:** When the rules require an [independent reviewer](subcore_03.accountability_governance_architecture.md#defa-s44-independence), someone independent of the original decision-maker must actually examine the challenge. Simply signing off on the original decision is insufficient.
+    - **Not a defense:** Providing an inbox for complaints does not show that anyone reviews them or can correct a mistake.
+  - **Out of scope:** Feedback forms, suggestion boxes, and general comment inboxes fall outside this definition unless they are offered as a way to challenge a system or decision or to request a review.
 <a id="contestability-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) — checks whether affected parties have a practical way to challenge a system or decision, obtain review, and seek correction.
-
-    **Primary assessment:** Check that challenge mechanisms work, are accessible, can be [audited](subcore_03.oversight_transparency_and_audit.md#defo11-auditability), and are [trustworthy](subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness).
-  - **Secondary measure:** Check whether a challenge can work in practice even when forms or appeal buttons exist. Apply these related checks:
-    - [Accountability](subcore_03.apex_accountability_leg.md#accountability)
-    - [Auditability](subcore_03.oversight_transparency_and_audit.md#defo11-auditability)
-    - [Transparency](subcore_03.oversight_transparency_and_audit.md#defo17-transparency)
-    - [Redress and Remediation](subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)
-
-    **Secondary assessment:** While checking the challenge process, look for whether weak [Accountability](subcore_03.apex_accountability_leg.md#accountability) or missing [Redress and Remediation](subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) leaves a challenge with no real effect.
-  - **Tertiary measure:** [Proxy Divergence](subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence) — where nominal access, utilization, or completion metrics substitute for functional review and correction.
-
-    **Tertiary assessment:** When operators rely on challenge or review counts, apply [Proxy Divergence](subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence). Separate lasting Contestability from symbolic participation.
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) to check whether those affected can raise a challenge, get a review, and seek correction.
+    - **Primary assessment:** Follow a challenge from start to finish.
+      - **Access:** Can those affected find and use the process?
+      - **Review:** Does someone examine the issue raised? If independent review is required, is the reviewer independent of whoever made the decision?
+      - **Verification:** Can an [audit](subcore_03.oversight_transparency_and_audit.md#defo11-auditability) show what happened to the challenge? Can those affected [rely on the process](subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) to work as promised?
+  - **Secondary measure:** Check what gives a challenge practical effect.
+    - **Secondary assessment:** Ask these questions even if the system has a complaint form or an appeal button:
+      - **[Accountability](subcore_03.apex_accountability_leg.md#accountability):** Who must answer the challenge and act on the result?
+      - **[Auditability](subcore_03.oversight_transparency_and_audit.md#defo11-auditability):** Can a reviewer verify what was decided and why?
+      - **[Transparency](subcore_03.oversight_transparency_and_audit.md#defo17-transparency):** Can those affected understand how to challenge the decision and what happened afterward?
+      - **[Redress and Remediation](#defa-s119-redress-and-remediation):** If the review finds an error or harm, can those affected get the correction or remedy they are owed?
+  - **Tertiary measure:** Use [Proxy Divergence](subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence) to check whether the figures reported for the process match what happens to those who use it.
+    - **Tertiary assessment:** When a system reports who can file a challenge, how many challenges it receives, or how many it closes, check what happens in practice. Can those affected use the process? What did reviewers examine, and what errors were corrected?
+    - **Example:** A system marks every appeal as closed when it sends an automatic reply. It reports that every appeal is complete even though no reviewer has read any of them.
 <a id="contestability-c"></a>
 - **What must hold**
-  - **Primary failure:** The system lacks working ways to challenge, review, and correct decisions that are strong enough to support [Accountability](subcore_03.apex_accountability_leg.md#accountability) and [Redress and Remediation](subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation). A challenge or review option that exists only as a label or paperwork and has no real effect in the situation being evaluated is also non-compliant.
-  - **Secondary failure:** any of these conditions applies
-    - Challenge pathways exist on paper, but [Dependency](subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency), capture, or access interference makes them unusable
-    - taking part is conditioned on waiving a protected right to challenge, audit, or standing
-    - independent review that a rule requires is skipped or suppressed
-  - **Tertiary failure:** The system treats a challenge process as sufficient merely because it exists on paper, even when it is reasonably clear that the process does not work in practice ([Proxy Divergence](subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence)).
+  - **Primary failure:** Those affected lack a practical way to challenge a system or decision, get a genuine review, or obtain a correction or remedy when one is owed. This includes a process that exists only on paper.
+  - **Secondary failure:** Any of the following undermines the right to challenge:
+    - **Blocked access:** Those affected cannot use the challenge process because:
+      - [dependence](subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) makes it impractical to speak up, for example because they risk losing an essential service,
+      - [powerful interests control the review](subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture), or
+      - someone blocks access to the process.
+    - **Forced waiver:** Someone demands that those affected give up a protected right to challenge, to audit, or to standing before they can use a service or take part.
+    - **Missing independent review:** Someone skips, blocks, or reduces a required independent review to a formality.
+  - **Tertiary failure:** The system treats the existence of a challenge process as proof that it works, even when it is reasonably clear that the process fails in practice.
 
 ---
 

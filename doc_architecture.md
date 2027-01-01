@@ -1779,14 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3224:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3224_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3224_ARCHIVED_2027-01-01.md) (base commit `d3a76eb305`). Entries retain their original wording.
-
-**Three thousand two hundred and twenty-fifth move (Say which contracts the Public Contracting Office covers, custodian, asked in session, 2026-12-31; changes meaning).** The custodian asked for an early list of what is in and out of scope for the office's contracts, and chose to include leases, sales, and concessions. [Public Contracting Office §1](z_subcore_offices/subcore_07.finance_contracting.md#1-purpose-role-and-scope) now lists both:
-
-- **Covered:** all buying by public institutions, sales and leases of public property, concessions, and private purchases paid for mostly with public money. Subcontracts are covered for ownership, payment, and safety only.
-- **Not covered:** public employment, benefits and grants, homes and land given by published rule, work between public institutions, and private contracts. The line on homes and land was added in drafting, so that leases to growers and tenants are not put out to bid.
-
-Section 4 says how sales, leases, and concessions are scored and sized. Section 7.1 drops its lists of services and buyers, which repeated sections 1, 4.1, 5, and 6.1, and keeps the two arrangements that differ.
+**Historical moves 3196–3225:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3225_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3225_ARCHIVED_2027-01-01.md) (base commit `e1624cafc0`). Entries retain their original wording.
 
 **Three thousand two hundred and twenty-sixth move (Number the parts of section 1 of the Public Contracting Office, custodian, asked in session, 2026-12-31; reorganization, changes no rule).** From the list of covered contracts on, [Public Contracting Office §1](z_subcore_offices/subcore_07.finance_contracting.md#1-purpose-role-and-scope) now has numbered subsections: §1.1 Contracts Covered, §1.2 Contracts Not Covered, §1.3 What the Office Does Not Do, and §1.4 Guarantees to Every Sentient.
 
@@ -1891,5 +1884,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and seventy-third move (Divided responsibility and knowing acceptance, custodian, asked in session, 2027-01-01).** Def.A-S1.6 Collective Accountability Failure now explains how several parties can contribute to a violation through what they do or fail to do, even when no one party’s conduct would have caused it alone. Knowing acceptance includes doing nothing to stop a violation despite a duty and the ability to act. Wording only.
 
 **Three thousand two hundred and seventy-fourth move (Coordinated action or inaction, custodian, asked in session, 2027-01-01).** Def.A-S1.6 Collective Accountability Failure now describes how parties can contribute to a violation by acting together or jointly omitting a required step they could take. A missed complaint review illustrates the distinction.
+
+**Three thousand two hundred and seventy-fifth move (Contestability in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.7 explains how to challenge a decision, obtain review, and seek correction and remedy. It separates access, protected rights, and required independent review. Questions and an example of appeals closed by an automatic reply explain how to check that the process works. Wording only.
 
 **Next file:** [README.md](README.md)

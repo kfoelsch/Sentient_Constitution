@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3224
+# Archived doc_architecture move history: moves 3196–3225
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -73,3 +73,10 @@ The reasons, steps, and money terms were set in drafting and are open to the cus
 **Three thousand two hundred and twenty-third move (List the contracting office's services and the offices it serves separately, custodian, asked in session, 2026-12-31; reorganization, changes no rule).** [Public Contracting Office §10.1](../z_subcore_offices/subcore_07.finance_contracting.md#101-purchasing-and-supply) named the same services again for each office. It now has one list of what the office does and one of the offices it serves. Any institution could already ask for a standing contract under §4.1, and the templates of §6.1 already covered every material contract.
 
 **Three thousand two hundred and twenty-fourth move (Redraft the charters chapter in 13 languages, custodian, asked in session, 2026-12-31; process record only).** All 68 sections of Chapter Five are [redrafted](../project/translation_drafts/2026-12-31/ch05_charters_redraft/README.md) by Claude Sonnet in the 13 languages that still had the December 25 drafts, using the key-term list. A separate pass compared every section with the English and fixed 14 serious and 197 minor errors. The six earlier languages are updated to match the English corrected in move 3222. The [quality scorecard](../project/translation_drafts/TRANSLATION_QUALITY.md) has the results. The drafts are unreviewed and unpublished. In the English, one stray parenthesis in Chapter Five section 4.6 is removed. No published translation or constitutional meaning changed.
+
+**Three thousand two hundred and twenty-fifth move (Say which contracts the Public Contracting Office covers, custodian, asked in session, 2026-12-31; changes meaning).** The custodian asked for an early list of what is in and out of scope for the office's contracts, and chose to include leases, sales, and concessions. [Public Contracting Office §1](../z_subcore_offices/subcore_07.finance_contracting.md#1-purpose-role-and-scope) now lists both:
+
+- **Covered:** all buying by public institutions, sales and leases of public property, concessions, and private purchases paid for mostly with public money. Subcontracts are covered for ownership, payment, and safety only.
+- **Not covered:** public employment, benefits and grants, homes and land given by published rule, work between public institutions, and private contracts. The line on homes and land was added in drafting, so that leases to growers and tenants are not put out to bid.
+
+Section 4 says how sales, leases, and concessions are scored and sized. Section 7.1 drops its lists of services and buyers, which repeated sections 1, 4.1, 5, and 6.1, and keeps the two arrangements that differ.
