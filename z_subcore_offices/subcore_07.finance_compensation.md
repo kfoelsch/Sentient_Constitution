@@ -54,10 +54,12 @@ Public Compensation Office is the constitutional owner of the **public pay sched
 
 **Who it covers:** every decision seat and staff role of a public institution, as [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover) defines public institution, including members of the Public Backup Office's reserve corps when they answer a call.
 
+**Model incentives:** The office may publish model incentive designs. These models bind no one. Private bodies are free to adopt or ignore them.
+
 **Out of scope:** The office sets pay by published formula and holds deferred rewards. It does not:
 
 - **Single anyone out:** decide the pay of a named sentient. It sets pay only by published formula and schedule;
-- **Set others' money:** set private pay, or any Independent Office's or Forum's funding floor. It may publish model incentive designs, which bind no one and which private bodies are free to adopt or ignore;
+- **Set private pay or funding floors:** set private pay or the funding floor of any Independent Office or Forum;
 - **Judge:** decide any case, find a violation, order forfeiture, or assess individual conduct outside the published measures; or
 - **Direct:** direct any institution's work, findings, or decisions. No measure it designs may require a particular finding.
 

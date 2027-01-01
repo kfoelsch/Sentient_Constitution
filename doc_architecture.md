@@ -1777,11 +1777,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3195:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3195_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3195_ARCHIVED_2026-12-31.md) (base commit `8940a47970`). Entries retain their original wording.
+**Historical moves 3136–3197:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3197_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3197_ARCHIVED_2026-12-31.md) (base commit `c574656c7d`). Entries retain their original wording.
 
 **Historical moves 3196–3196:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3196_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3196_ARCHIVED_2027-01-01.md) (base commit `190925a5f`). Entries retain their original wording.
-
-**Three thousand one hundred and ninety-seventh move (Charge home utilities by the workday in Subcore 4-I §4.2, Claude Code, asked in session, 2026-12-30; changes meaning).** The workday rule for rent in `subcore_04.090_civil_calendar.md` §4.2 (*Civil Months*) now also covers home utilities: water, power, heat, connectivity, and hosting. A metered utility charges a daily rate from expected yearly use and settles it against actual use each civil quarter, crediting overpayments at once and spreading shortfalls over the next civil quarter's workdays without interest or fee. A resident may choose to pay for actual use as metered. Added a pointer in the Public Essentials Supply Office file §6 and widened the one in the Public Housing Office file (wiring only), and refreshed the AI indexes. Subcore 4-I stays unsigned until the custodian renews it.
 
 **Three thousand one hundred and ninety-eighth move (Renew the custodian's sign-off on Chapter Four Part A and Subcore 4-I, custodian, asked in session, 2026-12-30; record only).** The custodian renewed sign-off for Chapter Four Part A (`core_04.000_rights_part_a.md`) and Subcore 4-I Civil Calendar (`subcore_04.090_civil_calendar.md`), covering each whole file as of move 3197. `tools/architecture/custodian_signoff.json` lists both again.
 
@@ -1939,5 +1937,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and forty-fifth move (Record the custodian's sign-off on Subcore Seven finance and contracting, custodian, asked in session, 2026-12-31).** Recorded the exact text of `z_subcore_offices/subcore_07.finance_contracting.md` in the custodian sign-off ledger. The file itself is unchanged.
 
 **Three thousand two hundred and forty-sixth move (Draft the Preamble in all 19 languages, custodian, asked in session, 2027-01-01; process record only).** Claude Sonnet drafted all 12 sections of the Preamble in all 19 languages, and a separate pass checked every line against the English. The [drafts](project/translation_drafts/2026-12-31/ch00_preamble_redraft/README.md) replace the December 27 batch, which covered section 2 only. The [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) records the tool and the errors found. In the Arabic charters draft, the link to the Two Constitutional Aims now uses the definite form, to match. The drafts are unreviewed and unpublished. No English text, published translation, or constitutional meaning changed.
+
+**Three thousand two hundred and forty-seventh move (Clarify the limits on the Public Compensation Office, custodian, asked in session, 2027-01-01, wording and layout only).** In §1 of the Public Compensation Office, moved permission to publish model incentive designs out of the list of prohibited acts. The models bind no one, and private bodies remain free to adopt or ignore them. The prohibition now names private pay and funding floors directly. No authority or duty changed.
 
 **Next file:** [README.md](README.md)
