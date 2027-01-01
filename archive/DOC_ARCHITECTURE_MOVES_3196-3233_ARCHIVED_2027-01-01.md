@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3232
+# Archived doc_architecture move history: moves 3196–3233
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -100,3 +100,5 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and thirty-first move (List the bid comparison criteria, custodian, asked in session, 2026-12-31; layout only).** Public Contracting Office §4 gives the comparison criteria separate subbullets and keeps the new-entrant rule beside past performance. No scoring rule or weight changes.
 
 **Three thousand two hundred and thirty-second move (Clarify how sales, leases and concessions are valued, custodian, asked in session, 2026-12-31; wording only).** Public Contracting Office §4 identifies the property or rights valued for each transaction and links the cost calculation to §4.2.1. The higher of the cost and risk tiers still governs.
+
+**Three thousand two hundred and thirty-third move (Explain what to subtract from whole-life cost, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 gives remaining value and money from recovered materials their own deduction bullet, separate from disposal costs. The calculation is unchanged.

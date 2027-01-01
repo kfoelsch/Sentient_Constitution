@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3232:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3232_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3232_ARCHIVED_2027-01-01.md) (base commit `933bd62c5c`). Entries retain their original wording.
-
-**Three thousand two hundred and thirty-third move (Explain what to subtract from whole-life cost, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 gives remaining value and money from recovered materials their own deduction bullet, separate from disposal costs. The calculation is unchanged.
+**Historical moves 3196–3233:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3233_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3233_ARCHIVED_2027-01-01.md) (base commit `d676f0e531`). Entries retain their original wording.
 
 **Three thousand two hundred and thirty-fourth move (Explain whole-life costs and divide planning before bidding, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.3 now separates plans and estimates, the calculation, its public explanation and time to bid. Four plain-language bullets explain what the buyer publishes. The scoring and supplier transfer references point to §4.3.2. No duty or deadline changes.
 
@@ -1880,5 +1878,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Three thousand two hundred and eighty-first move (Third-party asset transfers, custodian, asked in session, 2027-01-01).** Def.A-S1.9 explains when a transfer requires a pause and return to the forum. It directs the forum to examine control, benefit, and recipient involvement when evidence points to concealment, corruption, or attempted evasion. It preserves third parties’ rights to be heard and to challenge enforcement.
 
 **Three thousand two hundred and eighty-second move (Enforcement Record in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.9 explains who may act, when to return to the forum, what to publish or protect, and how to challenge a finding or the way an order was carried out. Review questions and grouped examples explain how to recognize a failure. Wording only.
+
+**Three thousand two hundred and eighty-third move (Force Majeure in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.10 uses a power outage and a neglected backup generator to explain the limits of temporary relief. Review questions cover preparation, actual effects, and emergency measures. Separate bullets explain which duties must resume when conditions stabilize. Wording only.
 
 **Next file:** [README.md](README.md)

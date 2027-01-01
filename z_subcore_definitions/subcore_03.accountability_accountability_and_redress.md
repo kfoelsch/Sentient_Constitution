@@ -719,11 +719,8 @@ This file is the constitutional owner of definitions on **accountability and red
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream:
-  - [12. Constitutional Collision Resolution Process](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (emergency / rights-collision read-with, including
-  - [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](../core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) and
-  - [**Chapter sixteen §6**](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6) (*Emergency Measures and Continuation Burden*));
-  - [12.1 Core Tradeoff Principles](../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Proportionality**, **Necessity**, bounded emergency carve-outs read with **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*)).
+- **When rights conflict:** Apply [12. Constitutional Collision Resolution Process](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) and [12.1 Core Tradeoff Principles](../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), including the requirements of necessity and proportionality.
+- **Emergency measures and review:** See [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) and [**Article XXX** (*Timely Retrospective Review and Restorative Alignment*)](../core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment).
 - Read with:
   - **Emergency and responsibility:**
     - [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](subcore_03.apex_accountability_leg.md#accountability)
@@ -738,37 +735,38 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: a severe outside event that reasonable diligence could not control may justify temporary relief. It does not excuse risks the system caused, risks it should have prepared for, or permanent abandonment of safety, truth, review, or audit duties.*
+*In plain terms: Even a well-prepared system may face a severe outside event it cannot control. That may justify a temporary change to the usual rules. The system remains responsible for problems it caused or should have prepared for. Its duties to protect safety, tell the truth, allow challenges, and permit audits cannot be waived permanently.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** An outside event or condition beyond a system's reasonable control even after due diligence. Examples include:
-      - severe natural disasters;
-      - broad infrastructure failure not caused by the system invoking Force Majeure; and
-      - comparable unavoidable disruption.
-
-      It may justify temporary relief under [Emergency and Contingency](subcore_03.continuity_safety_resilience_emergency.md#defc-s52-emergency-and-contingency).
-    - **Rule:** Assess whether an outside event remains beyond reasonable control after due diligence.
-    - **Not a defense:** An ordinary disruption within reasonable control does not establish force majeure.
-  - **Out of scope:** ordinary operational disruption within reasonable control and preparedness.
+    - **Covers:** Force Majeure means an outside event or condition that remains beyond a system's reasonable control even after it has taken reasonable steps to prepare and respond. Examples include:
+      - a severe natural disaster,
+      - a widespread breakdown of essential services such as power or communications that the system did not cause, or
+      - another unavoidable disruption of similar severity.
+    - **Rule:** Check what the system could reasonably have done before and during the disruption. If the event qualifies, [Emergency and Contingency](subcore_03.continuity_safety_resilience_emergency.md#defc-s52-emergency-and-contingency) governs whether the system may temporarily depart from its usual rules.
+    - **Not a defense:** A system cannot use an outside event to excuse its own failure to prepare for a risk it should have anticipated.
+      - **Example:** A regional power outage may be beyond a hospital's control. If the hospital knew its backup generator needed repairs and could reasonably have fixed it, the outage does not excuse the hospital's failure to make those repairs.
+  - **Out of scope:** Routine problems the system could reasonably prevent or manage with ordinary preparation.
 <a id="force-majeure-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
-
-    **Primary assessment:** Satisfy every requirement in [Emergency and Contingency](subcore_03.continuity_safety_resilience_emergency.md#defc-s52-emergency-and-contingency) and the [Accountability, Contestability, Adjudication and Dispute Resolution, Collective Accountability Failure, and Force Majeure cluster](subcore_03.apex_accountability_leg.md#accountability). During acute uncertainty, some duties may be temporarily limited, but the following must resume when conditions stabilize:
-    - [Truth](subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)-related reporting;
-    - attribution;
-    - [Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability); and
-    - later audit.
-
-    Procedural emergency controls remain in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden), and owner-layer governance implementation. Implementation-layer contracts may add detail but cannot narrow [Safety (Constitutional Constraint)](subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint).
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) together with any other relevant measures to check who was responsible and whether delays caused harm.
+    - **Primary assessment:** Apply all requirements in [Emergency and Contingency](subcore_03.continuity_safety_resilience_emergency.md#defc-s52-emergency-and-contingency) and the [related accountability rules](subcore_03.apex_accountability_leg.md#accountability). Ask:
+      - **Cause and effect:** What happened outside the system, and how did it affect the system's ability to carry out a particular duty?
+      - **Preparation and response:** What risks could the system reasonably have foreseen? What did it do to prepare, and what could it still control once the disruption began?
+      - **Temporary measures:** Was each change necessary and proportionate? When was it due to end, who reviewed it independently, and what justified any extension?
+  - **When conditions stabilize:** Some duties may be temporarily limited while the situation is highly uncertain. As soon as conditions stabilize, the system must resume any of these duties it had to limit:
+    - **Reporting:** Report what happened in line with the [Truth](subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) requirement.
+    - **Responsibility:** Identify who did what and who was responsible.
+    - **[Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability):** Give those affected a practical way to challenge decisions and actions.
+    - **Audit:** Make it possible to check afterward what happened and why.
+  - **Emergency procedures:** Follow [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) and the procedures set by the responsible governing body. Contracts may add details but cannot weaken the constitutional requirements for [Safety](subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth](subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint).
 <a id="force-majeure-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to:
-    - treat Force Majeure as a permanent waiver of [Safety (Constitutional Constraint)](subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth (Constitutional Constraint)](subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), [Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability), or audit;
-    - apply a Force Majeure label to a self-caused, reasonably controllable, or insufficiently prepared-for condition;
-    - use a Force Majeure label with no real effect in the situation being evaluated; or
-    - call foreseeable risks unforeseeable without the [Foreseeability](subcore_03.oversight_truth_and_publication.md#defo22-foreseeability) analysis.
+  - **Primary failure:** Any of the following breaks the rule:
+    - **Permanent exemption:** A system uses Force Majeure to permanently set aside [Safety](subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth](subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), [Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability), or audit duties.
+    - **Avoidable disruption:** A system claims Force Majeure for a problem it caused, could reasonably control, or failed to prepare for adequately.
+    - **No actual effect:** A system cites an outside event to excuse a failure even though the event did not affect its ability to carry out the duty in question.
+    - **Unsupported claim:** A system overlooks a foreseeable risk and calls it unpredictable without applying the [Foreseeability](subcore_03.oversight_truth_and_publication.md#defo22-foreseeability) test.
 
 ---
 
